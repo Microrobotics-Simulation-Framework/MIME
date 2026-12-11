@@ -1,0 +1,3725 @@
+{
+ "builds": {
+  "GL4": {
+   "diff_sha": "1d267ea60cfe5e0d",
+   "doc": "hl3d's gauge lead (the hl3d2 diag L4; every 3-D Stokes number before the hold)",
+   "over": {
+    "chain": [
+     {
+      "dshift": 1e-06,
+      "name": "ds6"
+     },
+     {
+      "name": "def"
+     }
+    ],
+    "endflux": 1,
+    "g": 0.0001,
+    "pend": 1,
+    "plap": 0.0001,
+    "qin": 1,
+    "qpt": 1,
+    "rcons": 2,
+    "rimq": 0,
+    "soft": 0.1,
+    "wsub": true
+   },
+   "vs_L3": {
+    "added": {
+     "g": 0.0001,
+     "plap": 0.0001
+    },
+    "changed": {
+     "chain": [
+      [
+       {
+        "dshift": 1e-06,
+        "name": "ds6"
+       },
+       {
+        "dshift": 0.001,
+        "name": "ds3"
+       },
+       {
+        "name": "p6",
+        "over": {
+         "10": 6
+        }
+       },
+       {
+        "name": "def"
+       }
+      ],
+      [
+       {
+        "dshift": 1e-06,
+        "name": "ds6"
+       },
+       {
+        "name": "def"
+       }
+      ]
+     ]
+    },
+    "missing": [
+     "bflow",
+     "ch",
+     "ctol",
+     "heps",
+     "hold",
+     "holdp",
+     "htgt",
+     "inlet",
+     "km",
+     "kmax",
+     "kpar",
+     "krule",
+     "lu0",
+     "pgx",
+     "preuse",
+     "tform"
+    ]
+   }
+  },
+  "HL4t1": {
+   "diff_sha": "b834d6a47480eb90",
+   "doc": "hl3d2's candidate: L4 + the hold 1e-4 with htgt 1 (d3's held gate and x march)",
+   "over": {
+    "chain": [
+     {
+      "dshift": 1e-06,
+      "name": "ds6"
+     },
+     {
+      "name": "def"
+     }
+    ],
+    "endflux": 1,
+    "g": 0.0001,
+    "hold": 0.0001,
+    "htgt": 1,
+    "pend": 1,
+    "plap": 0.0001,
+    "qin": 1,
+    "qpt": 1,
+    "rcons": 2,
+    "rimq": 0,
+    "soft": 0.1,
+    "wsub": true
+   },
+   "vs_L3": {
+    "added": {
+     "g": 0.0001,
+     "plap": 0.0001
+    },
+    "changed": {
+     "chain": [
+      [
+       {
+        "dshift": 1e-06,
+        "name": "ds6"
+       },
+       {
+        "dshift": 0.001,
+        "name": "ds3"
+       },
+       {
+        "name": "p6",
+        "over": {
+         "10": 6
+        }
+       },
+       {
+        "name": "def"
+       }
+      ],
+      [
+       {
+        "dshift": 1e-06,
+        "name": "ds6"
+       },
+       {
+        "name": "def"
+       }
+      ]
+     ]
+    },
+    "missing": [
+     "bflow",
+     "ch",
+     "ctol",
+     "heps",
+     "holdp",
+     "inlet",
+     "km",
+     "kmax",
+     "kpar",
+     "krule",
+     "lu0",
+     "pgx",
+     "preuse",
+     "tform"
+    ]
+   }
+  },
+  "L3": {
+   "diff_sha": "3fbe98fa52e9df31",
+   "doc": "the lead law as PLAN_W76_U6 defines it: GF (pend, the C1 end 0.1a, qin) + the transfer pieces (qpt, rcons 2, wsub) + rimq 0 + the hold (sigma 1e-4, its pressure half, htgt 1, heps 1) + O1 (ch 4) + L2 (endflux 1) + transport outside the core (conv, bflow) under K's loop (rel 3e-2) + the natural inlet nb + the factor chain (ds6 first) + c3d2's held-solve keys (lu0 6, pgx none, preuse off, ctol 1e-3). eoff, g and plap absent (L2 replaces eoff; the hold sets g and zeroes plap).",
+   "over": {
+    "bflow": 1,
+    "ch": 4,
+    "chain": [
+     {
+      "dshift": 1e-06,
+      "name": "ds6"
+     },
+     {
+      "dshift": 0.001,
+      "name": "ds3"
+     },
+     {
+      "name": "p6",
+      "over": {
+       "10": 6
+      }
+     },
+     {
+      "name": "def"
+     }
+    ],
+    "ctol": 0.001,
+    "endflux": 1,
+    "heps": 1,
+    "hold": 0.0001,
+    "holdp": 1,
+    "htgt": 1,
+    "inlet": "nb",
+    "km": "gm",
+    "kmax": 200,
+    "kpar": 0.03,
+    "krule": "rel",
+    "lu0": 6,
+    "pend": 1,
+    "pgx": 1e+300,
+    "preuse": false,
+    "qin": 1,
+    "qpt": 1,
+    "rcons": 2,
+    "rimq": 0,
+    "soft": 0.1,
+    "tform": "conv",
+    "wsub": true
+   },
+   "vs_L3": {
+    "added": {},
+    "changed": {},
+    "missing": []
+   }
+  },
+  "L4a": {
+   "diff_sha": "410cfabde4d600a9",
+   "doc": "l4: L4s with the anchored claim (G-a, anch 1)",
+   "lead": true,
+   "over": {
+    "anch": 1,
+    "bflow": 1,
+    "ch": 0,
+    "chain": [
+     {
+      "dshift": 1e-06,
+      "name": "ds6"
+     },
+     {
+      "dshift": 0.001,
+      "name": "ds3"
+     },
+     {
+      "name": "p6",
+      "over": {
+       "10": 6
+      }
+     },
+     {
+      "name": "def"
+     }
+    ],
+    "ctol": 0.001,
+    "endflux": 1,
+    "heps": 1,
+    "hold": 0.0001,
+    "holdp": 1,
+    "htgt": 1,
+    "inlet": "nb",
+    "km": "gm",
+    "kmax": 200,
+    "kpar": 0.03,
+    "krule": "rel",
+    "lu0": 5,
+    "lu1": 4,
+    "pend": 1,
+    "pgx": 1e+300,
+    "pix": true,
+    "preuse": false,
+    "qin": 1,
+    "qpt": 1,
+    "rcons": 2,
+    "rimq": 0,
+    "soft": 0.1,
+    "tform": "conv",
+    "wsrc": "claim",
+    "wsub": true
+   },
+   "vs_L3": {
+    "added": {
+     "anch": 1,
+     "lu1": 4,
+     "pix": true,
+     "wsrc": "claim"
+    },
+    "changed": {
+     "ch": [
+      4,
+      0
+     ],
+     "lu0": [
+      6,
+      5
+     ]
+    }
+   }
+  },
+  "L4s": {
+   "diff_sha": "cc851d23d5ffcb90",
+   "doc": "l4 (wave 78, his decisions of 4 Dec): L3 with the claim sampled (G-s, wsrc claim), the plain history (ch 0), lu0 5 with the distinct fallback lu1 4, and Pi_X booked (pix). wallin retired (refused under the claim).",
+   "lead": true,
+   "over": {
+    "bflow": 1,
+    "ch": 0,
+    "chain": [
+     {
+      "dshift": 1e-06,
+      "name": "ds6"
+     },
+     {
+      "dshift": 0.001,
+      "name": "ds3"
+     },
+     {
+      "name": "p6",
+      "over": {
+       "10": 6
+      }
+     },
+     {
+      "name": "def"
+     }
+    ],
+    "ctol": 0.001,
+    "endflux": 1,
+    "heps": 1,
+    "hold": 0.0001,
+    "holdp": 1,
+    "htgt": 1,
+    "inlet": "nb",
+    "km": "gm",
+    "kmax": 200,
+    "kpar": 0.03,
+    "krule": "rel",
+    "lu0": 5,
+    "lu1": 4,
+    "pend": 1,
+    "pgx": 1e+300,
+    "pix": true,
+    "preuse": false,
+    "qin": 1,
+    "qpt": 1,
+    "rcons": 2,
+    "rimq": 0,
+    "soft": 0.1,
+    "tform": "conv",
+    "wsrc": "claim",
+    "wsub": true
+   },
+   "vs_L3": {
+    "added": {
+     "lu1": 4,
+     "pix": true,
+     "wsrc": "claim"
+    },
+    "changed": {
+     "ch": [
+      4,
+      0
+     ],
+     "lu0": [
+      6,
+      5
+     ]
+    }
+   }
+  },
+  "c3d2.H4r": {
+   "diff_sha": "1fab20dc9241257a",
+   "doc": "c3d's locked held build (the S4r rows, with the case's eoff 0.6)",
+   "over": {
+    "bflow": 1,
+    "ctol": 0.001,
+    "g": 0.0001,
+    "lu0": 6,
+    "pend": 1,
+    "pgx": 1e+300,
+    "plap": 0.0001,
+    "preuse": false,
+    "qin": 1,
+    "qpt": 1,
+    "rcons": 2,
+    "rimq": 0,
+    "soft": 0.1,
+    "tform": "conv",
+    "wsub": true
+   },
+   "vs_L3": {
+    "added": {
+     "g": 0.0001,
+     "plap": 0.0001
+    },
+    "changed": {},
+    "missing": [
+     "ch",
+     "chain",
+     "endflux",
+     "heps",
+     "hold",
+     "holdp",
+     "htgt",
+     "inlet",
+     "km",
+     "kmax",
+     "kpar",
+     "krule"
+    ]
+   }
+  },
+  "c3d2.O4tr": {
+   "diff_sha": "96512038954335f2",
+   "doc": "c3d's locked march build (O, K's loop rel 3e-2, twins pl and ch)",
+   "over": {
+    "bflow": 1,
+    "ch": 2,
+    "chain": [
+     {
+      "dshift": 1e-06,
+      "name": "ds6"
+     },
+     {
+      "dshift": 0.001,
+      "name": "ds3"
+     },
+     {
+      "name": "p6",
+      "over": {
+       "10": 6
+      }
+     },
+     {
+      "name": "def"
+     }
+    ],
+    "ctol": 0.001,
+    "g": 0.0001,
+    "kmax": 200,
+    "kpar": 0.03,
+    "krule": "rel",
+    "lu0": 6,
+    "max_sec": 43000,
+    "pend": 1,
+    "pgx": 1e+300,
+    "plap": 0.0001,
+    "preuse": false,
+    "qin": 1,
+    "qpt": 1,
+    "rcons": 2,
+    "rimq": 0,
+    "soft": 0.1,
+    "tform": "conv",
+    "twins": "pl,ch",
+    "wsub": true
+   },
+   "vs_L3": {
+    "added": {
+     "g": 0.0001,
+     "max_sec": 43000,
+     "plap": 0.0001,
+     "twins": "pl,ch"
+    },
+    "changed": {
+     "ch": [
+      4,
+      2
+     ]
+    },
+    "missing": [
+     "endflux",
+     "heps",
+     "hold",
+     "holdp",
+     "htgt",
+     "inlet",
+     "km"
+    ]
+   }
+  }
+ },
+ "case_rule": {
+  "case_keys": [
+   "Re",
+   "Rt",
+   "Vabs",
+   "XT",
+   "alpha",
+   "closed",
+   "cps",
+   "cy",
+   "cz",
+   "fdat",
+   "hM",
+   "k",
+   "kM",
+   "kind",
+   "lat",
+   "mode",
+   "n",
+   "nM",
+   "nb",
+   "ngl",
+   "nr",
+   "nsteps",
+   "rc",
+   "s",
+   "svals",
+   "win",
+   "x0",
+   "x1",
+   "x_start",
+   "xbs"
+  ],
+  "note": "l4 G3: a case table carries geometry and flow parameters only. A lead build refuses any other arm key (harness and readout keys aside) unless the arm's own `declares` names it. wallin's layer 'case' was how it hid: it is a transfer repair, not a case length, and is not in this set."
+ },
+ "consts": [
+  {
+   "census": "H1.26, H22",
+   "class": "repair",
+   "id": "deadthr",
+   "note": "velocity dofs with diagonal <= 1e-14 max dropped (cz.py: 0 under the hold)",
+   "site": "solve, saddle_parts",
+   "value": 1e-14
+  },
+  {
+   "census": "H1.29, S03",
+   "class": "machinery",
+   "id": "asym_sym",
+   "note": "the solver path picked by the measured asymmetry",
+   "site": "solve",
+   "value": 1e-12
+  },
+  {
+   "census": "H6.03, C6.08",
+   "class": "machinery",
+   "id": "ref_tol",
+   "note": "refinement stop",
+   "site": "linsolve, nsolve, kloop",
+   "value": 1e-13
+  },
+  {
+   "census": "H1.36, C1.24",
+   "class": "machinery",
+   "id": "ref_stall",
+   "note": "GMRES rescue above it",
+   "site": "linsolve, nsolve",
+   "value": 1e-10
+  },
+  {
+   "census": "C1.25, C1.26, C12",
+   "class": "machinery",
+   "id": "lu_accept",
+   "note": "a fresh LU try accepted; steady3's linear-solve check (G2)",
+   "site": "nsolve, steady3",
+   "value": 1e-08
+  },
+  {
+   "census": "C1.23",
+   "class": "machinery",
+   "id": "lu_reuse",
+   "note": "reuse accepted",
+   "site": "nsolve",
+   "value": 1e-10
+  },
+  {
+   "census": "H1.38, C1.18",
+   "class": "harness",
+   "id": "blowup",
+   "note": "the one stop rule",
+   "site": "step_ok",
+   "value": 1000000000000.0
+  },
+  {
+   "census": "C1.18",
+   "class": "harness",
+   "id": "cempty_dev",
+   "note": "empty window blow-up",
+   "site": "run_cempty",
+   "value": 1000000.0
+  },
+  {
+   "census": "G2",
+   "class": "machinery",
+   "id": "kres_slack",
+   "note": "K loop's criterion re-read: kres <= kpar (1 + 1e-6)",
+   "site": "kloop",
+   "value": 1e-06
+  },
+  {
+   "census": "H8",
+   "class": "declared choice",
+   "id": "ENDSIGN",
+   "note": "L2's sign (measured by D1)",
+   "site": "module",
+   "value": 1.0
+  },
+  {
+   "census": "H1.24, H08",
+   "class": "structure",
+   "id": "psi_sel",
+   "note": "M nodes carrying the velocity hold",
+   "site": "Split3.build",
+   "value": 1e-12
+  },
+  {
+   "census": "H1.21, O24",
+   "class": "structure",
+   "id": "wn_ne_1",
+   "note": "weighted cells by exact inequality",
+   "site": "Split3.build, transport_M",
+   "value": 1.0
+  },
+  {
+   "census": "H1.07, O23",
+   "class": "repair",
+   "id": "loc_tol",
+   "note": "a located point accepted within 1e-10",
+   "site": "Locator",
+   "value": 1e-10
+  },
+  {
+   "census": "H6.12, O23",
+   "class": "repair",
+   "id": "newton_its",
+   "note": "fixed Newton count, no convergence test",
+   "site": "Locator",
+   "value": 14
+  },
+  {
+   "census": "H2.01, O23",
+   "class": "repair",
+   "id": "newton_clip",
+   "note": "Newton step clip",
+   "site": "Locator",
+   "value": 3.0
+  },
+  {
+   "census": "H6.12",
+   "class": "machinery",
+   "id": "loc_k",
+   "note": "candidates (block locator 40)",
+   "site": "Locator",
+   "value": 10
+  },
+  {
+   "census": "H2.02, H05",
+   "class": "repair",
+   "id": "xi_clip",
+   "note": "reference coordinates clipped before shape tables",
+   "site": "everywhere",
+   "value": 1.0
+  },
+  {
+   "census": "H6.13",
+   "class": "machinery",
+   "id": "nps",
+   "note": "contact curve samples",
+   "site": "Block.ext_dist",
+   "value": 65536
+  },
+  {
+   "census": "H6.13, O12",
+   "class": "repair",
+   "id": "qin_bis",
+   "note": "qin bisections",
+   "site": "qpt_pull",
+   "value": 50
+  },
+  {
+   "census": "H1.16",
+   "class": "structure",
+   "id": "ins_tol",
+   "note": "inside-R tolerance",
+   "site": "Block.where",
+   "value": 1e-09
+  },
+  {
+   "census": "H1.18",
+   "class": "structure",
+   "id": "nearn_tol",
+   "note": "M nodes within RG + 1e-9 sampled",
+   "site": "Split3.build",
+   "value": 1e-09
+  },
+  {
+   "census": "H1.08",
+   "class": "structure",
+   "id": "wall_tol",
+   "note": "wall nodes",
+   "site": "Tube",
+   "value": 1e-09
+  },
+  {
+   "census": "C4.11, C11",
+   "class": "machinery",
+   "id": "lu_ladder",
+   "note": "pivot ladder when lu0 is unset",
+   "site": "nsolve",
+   "value": "(None, {10: 8}, {10: 6})"
+  },
+  {
+   "census": "H6.01",
+   "class": "machinery",
+   "id": "pardiso_iparm",
+   "note": "",
+   "site": "factor_pardiso",
+   "value": "{1:1,2:2,8:0,10:8|13,11:1,13:1,18:-1,21:1|0,24:0,27:0}"
+  },
+  {
+   "census": "H6.05, H6.06",
+   "class": "machinery",
+   "id": "gm_inner",
+   "note": "gsym GMRES",
+   "site": "linsolve",
+   "value": "rtol 1e-12, restart 40, maxiter 5"
+  },
+  {
+   "census": "H6.03",
+   "class": "machinery",
+   "id": "gm_rescue",
+   "note": "",
+   "site": "linsolve",
+   "value": "rtol 1e-13, restart 60, maxiter 2"
+  },
+  {
+   "census": "H6.03",
+   "class": "machinery",
+   "id": "nref_held",
+   "note": "refinement passes",
+   "site": "linsolve",
+   "value": 16
+  },
+  {
+   "census": "C6.09",
+   "class": "machinery",
+   "id": "nref_lu",
+   "note": "",
+   "site": "nsolve",
+   "value": 10
+  },
+  {
+   "census": "C1.19, C08",
+   "class": "switch",
+   "id": "nat_sign",
+   "note": "an end node is Dirichlet where the far field enters (sign test)",
+   "site": "make_odata",
+   "value": 0.0
+  },
+  {
+   "census": "C1.34",
+   "class": "structure",
+   "id": "cell_P0_drop",
+   "note": "M alone: one dependent P0 row",
+   "site": "run_cempty",
+   "value": "first cell"
+  },
+  {
+   "census": "G2",
+   "class": "plant",
+   "id": "unconv_seed",
+   "note": "",
+   "site": "plant_unconv",
+   "value": 12345
+  }
+ ],
+ "keys": {
+  "Kb": {
+   "census": "O16, B42",
+   "class": "declared length",
+   "default": {
+    "cheld": 4,
+    "cmarch": 4,
+    "held": 4,
+    "march": 4,
+    "s1op": 4
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "R's band layers",
+   "source": "both"
+  },
+  "Kf": {
+   "census": "O16, B42",
+   "class": "declared length",
+   "default": {
+    "cheld": 10,
+    "cmarch": 10,
+    "held": 10,
+    "march": 10,
+    "s1op": 10
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "R's free layers",
+   "source": "both"
+  },
+  "L": {
+   "census": "O16",
+   "class": "declared length",
+   "default": {
+    "cheld": 2.5,
+    "cmarch": 2.5,
+    "held": 2.5,
+    "march": 2.5,
+    "s1op": 2.5
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "R's box",
+   "source": "both"
+  },
+  "RG": {
+   "census": "O16, B42",
+   "class": "declared length",
+   "default": {
+    "cheld": 2.0,
+    "cmarch": 2.0,
+    "held": 2.0,
+    "march": 2.0,
+    "s1op": 2.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "hull reach radius",
+   "source": "both"
+  },
+  "Re": {
+   "census": "C15",
+   "class": "case",
+   "default": {
+    "cempty": 0.0,
+    "cheld": 0.0,
+    "cmarch": 0.0
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "case",
+   "note": "U_m = Re_a (a = nu = 1)",
+   "source": "c3d2"
+  },
+  "Rt": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cempty": 2.5,
+    "cheld": 2.5,
+    "cmarch": 2.5,
+    "held": 2.5,
+    "march": 2.5,
+    "s1op": 2.5
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "tube radius (a = 1)",
+   "source": "both"
+  },
+  "Us_rel": {
+   "census": "B33",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "Vabs": {
+   "census": "",
+   "class": "case",
+   "default": {},
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "case",
+   "note": "absolute body speed (presence switch)",
+   "source": "c3d2"
+  },
+  "XT": {
+   "census": "O16",
+   "class": "declared length",
+   "default": {
+    "cheld": 8.0,
+    "cmarch": 8.0,
+    "held": 8.0,
+    "march": 8.0,
+    "s1op": 8.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "closed tube half-length",
+   "source": "s3hl"
+  },
+  "adj": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "held": true
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "adv": {
+   "census": "C13",
+   "class": "law piece",
+   "default": {},
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "law",
+   "note": "M's advector in the held Picard: absent raw (E1), 4 the owner read O1 (tr77a; not the default)",
+   "source": "l4"
+  },
+  "ale": {
+   "census": "O26, B33",
+   "class": "declared choice",
+   "default": {
+    "held": true
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "case",
+   "note": "held: R's ALE term in the core",
+   "source": "s3hl"
+  },
+  "alias": {
+   "census": "H3.12",
+   "class": "readout",
+   "default": {
+    "cheld": false,
+    "cmarch": false,
+    "held": false,
+    "march": false,
+    "s1op": false
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "readout",
+   "note": "aliased-row readout",
+   "source": "both"
+  },
+  "alpha": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cempty": 0.0,
+    "cheld": 0.0,
+    "cmarch": 0.0
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "case",
+   "note": "V = alpha u_c",
+   "source": "c3d2"
+  },
+  "anch": {
+   "census": "H3.03",
+   "class": "control",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "c6b anchor",
+   "source": "s3hl c6b"
+  },
+  "bflow": {
+   "census": "C08",
+   "class": "declared choice",
+   "default": {
+    "cempty": 1,
+    "cheld": 1,
+    "cmarch": 1
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "port",
+   "note": "backflow term on open ends",
+   "source": "c3d2"
+  },
+  "build": {
+   "census": "G3",
+   "class": "harness",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op",
+    "noop"
+   ],
+   "layer": "harness",
+   "note": "a registry build name",
+   "source": "e076"
+  },
+  "ch": {
+   "census": "O01, O02, B08",
+   "class": "law piece",
+   "default": {
+    "cmarch": 0,
+    "march": 0
+   },
+   "kinds": [
+    "march",
+    "cmarch"
+   ],
+   "layer": "history",
+   "note": "history: 0 plain, 1 C2-H, 2 O, 4 O1 (L3), 5 O1q, 9 plant",
+   "source": "both"
+  },
+  "chain": {
+   "census": "S01, S02",
+   "class": "machinery",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "solver",
+   "note": "factor chain (ds6 first)",
+   "source": "both"
+  },
+  "chi": {
+   "census": "G5, B48",
+   "class": "law piece",
+   "default": {},
+   "kinds": [
+    "held",
+    "cheld",
+    "s1op"
+   ],
+   "layer": "law",
+   "note": "the constraint law's multiplier compliance 1/kappa (absent: zero); held only in sitting 1 (no multiplier history)",
+   "source": "e2a"
+  },
+  "chm": {
+   "census": "",
+   "class": "declared choice",
+   "default": {
+    "march": 1.0
+   },
+   "kinds": [
+    "march"
+   ],
+   "layer": "history",
+   "note": "history blend exponent",
+   "source": "s3hl"
+  },
+  "chs": {
+   "census": "",
+   "class": "control",
+   "default": {
+    "march": 0
+   },
+   "kinds": [
+    "march"
+   ],
+   "layer": "history",
+   "note": "C2-HS (out)",
+   "source": "s3hl"
+  },
+  "ck": {
+   "census": "C07",
+   "class": "machinery",
+   "default": {
+    "cempty": 8,
+    "cmarch": 8
+   },
+   "kinds": [
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "wgm count",
+   "source": "c3d2"
+  },
+  "closed": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cheld": true,
+    "cmarch": true,
+    "held": true,
+    "march": true,
+    "s1op": true
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "closed tube (a pin) or open ends",
+   "source": "both"
+  },
+  "cont": {
+   "census": "C16",
+   "class": "machinery",
+   "default": {
+    "cheld": [
+     0.3,
+     1.0
+    ],
+    "cmarch": [
+     0.3,
+     1.0
+    ]
+   },
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "solver",
+   "note": "data continuation",
+   "source": "c3d2"
+  },
+  "cps": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "march": 0.137
+   },
+   "kinds": [
+    "march"
+   ],
+   "layer": "case",
+   "note": "march speed in cells per step",
+   "source": "s3hl"
+  },
+  "ctl": {
+   "census": "H3.14",
+   "class": "control",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "control",
+   "note": "'seal' control",
+   "source": "both"
+  },
+  "ctol": {
+   "census": "C16",
+   "class": "machinery",
+   "default": {},
+   "derived": "= ptol for the kinds that read it, unless set",
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "solver",
+   "note": "tol before the last level (= ptol)",
+   "source": "c3d2"
+  },
+  "cy": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "body centre y",
+   "source": "both"
+  },
+  "cz": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "body centre z",
+   "source": "both"
+  },
+  "declares": {
+   "census": "G3",
+   "class": "harness",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op",
+    "noop"
+   ],
+   "layer": "harness",
+   "note": "l4 G3: the build keys this arm sets on purpose (a lead build refuses any other)",
+   "source": "l4"
+  },
+  "diag": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "dropF1": {
+   "census": "H3.22",
+   "class": "control",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "control",
+   "note": "w57g rows dropped",
+   "source": "s3hl"
+  },
+  "e1": {
+   "census": "G3",
+   "class": "harness",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op",
+    "noop"
+   ],
+   "layer": "harness",
+   "note": "the resolver's record (registry hash, build, inert keys)",
+   "source": "e076"
+  },
+  "eclip": {
+   "census": "O14",
+   "class": "repair",
+   "default": {
+    "cheld": false,
+    "cmarch": false,
+    "held": false,
+    "march": false,
+    "s1op": false
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "energy weight clipped",
+   "source": "both"
+  },
+  "efs": {
+   "census": "H3.16",
+   "class": "plant",
+   "default": {
+    "cheld": "end",
+    "cmarch": "end",
+    "held": "end",
+    "march": "end",
+    "s1op": "end"
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "plant",
+   "note": "L2's surface plants",
+   "source": "s3hl rc6"
+  },
+  "efsign": {
+   "census": "H8",
+   "class": "plant",
+   "default": {
+    "cheld": 1.0,
+    "cmarch": 1.0,
+    "held": 1.0,
+    "march": 1.0,
+    "s1op": 1.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "plant",
+   "note": "L2's sign (ENDSIGN 1)",
+   "source": "s3hl rc6"
+  },
+  "ej": {
+   "census": "H3.04",
+   "class": "control",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "L1, the order-2 join (no case)",
+   "source": "s3hl c6a"
+  },
+  "ejf": {
+   "census": "H2.13",
+   "class": "plant",
+   "default": {
+    "cheld": "q2",
+    "cmarch": "q2",
+    "held": "q2",
+    "march": "q2",
+    "s1op": "q2"
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "plant",
+   "note": "L1's form plants",
+   "source": "s3hl rc6"
+  },
+  "ekappa": {
+   "census": "H2.18",
+   "class": "control",
+   "default": {
+    "cheld": 4.0,
+    "cmarch": 4.0,
+    "held": 4.0,
+    "march": 4.0,
+    "s1op": 4.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "erosion kappa",
+   "source": "both"
+  },
+  "endflux": {
+   "census": "O15, B09",
+   "class": "law piece",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "L2: the weak no-flux term on R end surface (1 in L3)",
+   "source": "s3hl c6a"
+  },
+  "env": {
+   "census": "",
+   "class": "harness",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op",
+    "noop"
+   ],
+   "layer": "harness",
+   "note": "env vars",
+   "source": "both"
+  },
+  "eoff": {
+   "census": "O15, SYNTH_W67_C6",
+   "class": "switch",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "rule W end offset; L2 replaces it in 3-D (absent in L3)",
+   "source": "both"
+  },
+  "esoft": {
+   "census": "H3.08",
+   "class": "control",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "W55C erosion",
+   "source": "both"
+  },
+  "f": {
+   "census": "O25, H1.12",
+   "class": "repair",
+   "default": {
+    "cheld": 0.02,
+    "cmarch": 0.02,
+    "held": 0.02,
+    "march": 0.02,
+    "s1op": 0.02
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "stop when a column is shorter (0.02a): no film below it (B39)",
+   "source": "both"
+  },
+  "f32id": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "fbat": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "fdat": {
+   "census": "F1, F2, F3, F4 (SUITE_W78); O01, O03, O04, O05, C05, C10, H01, H25, H27, C04, E4, X2",
+   "class": "case",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "case",
+   "note": "har80: an exact field u(x, t) supplying the data of M's walls, R's skin and R's wall-ended ends: {f: plug | corot | pois | es, params, t0, h0: exact}; every row carries the read-out fx",
+   "source": "har80"
+  },
+  "fplant": {
+   "census": "",
+   "class": "plant",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "plant",
+   "note": "har80 plant: {skin: e} or {wall: e}, that data times (1 + e) (the harness's control that must fail)",
+   "source": "har80"
+  },
+  "g": {
+   "census": "H01",
+   "class": "declared strength",
+   "default": {
+    "cheld": 1.0,
+    "cmarch": 1.0,
+    "held": 1.0,
+    "march": 1.0,
+    "s1op": 1.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "gauge strength; under hold set to sigma (dead in L3)",
+   "source": "both"
+  },
+  "gf": {
+   "census": "",
+   "class": "declared choice",
+   "default": {
+    "cheld": 1.89,
+    "cmarch": 1.89,
+    "held": 1.89,
+    "march": 1.89,
+    "s1op": 1.89
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "R's free-layer grading",
+   "source": "both"
+  },
+  "gmax_eps": {
+   "census": "H1.25",
+   "class": "control",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "control",
+   "note": "gauge control",
+   "source": "both"
+  },
+  "gs": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "h32": {
+   "census": "H26",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "hM": {
+   "census": "O16",
+   "class": "declared length",
+   "default": {
+    "cempty": 0.5,
+    "cheld": 0.25,
+    "cmarch": 0.25,
+    "held": 0.25,
+    "march": 0.25,
+    "s1op": 0.25
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "M's core cell size",
+   "source": "both"
+  },
+  "hcert": {
+   "census": "H1.23",
+   "class": "readout",
+   "default": {
+    "cheld": false,
+    "cmarch": false,
+    "held": false,
+    "march": false,
+    "s1op": false
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "readout",
+   "note": "cell certificate",
+   "source": "s3hl"
+  },
+  "hcount": {
+   "census": "G4, B36",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "hold floor count",
+   "source": "s3hl"
+  },
+  "heps": {
+   "census": "H04, H22",
+   "class": "law piece",
+   "default": {
+    "cheld": 1,
+    "cmarch": 1,
+    "held": 1,
+    "march": 1,
+    "s1op": 1
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "seen fraction: 1 M's own (3-D default); cz.py's 2-D default 0",
+   "source": "s3hl"
+  },
+  "hepsp": {
+   "census": "H04",
+   "class": "control",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "mass fraction (not adopted)",
+   "source": "s3hl hl3d2"
+  },
+  "hmarch": {
+   "census": "",
+   "class": "declared strength",
+   "default": {},
+   "kinds": [
+    "cmarch"
+   ],
+   "layer": "form",
+   "note": "G4 control: the hold's strength in the march's steps (the start keeps hold) (l4)",
+   "source": "l4"
+  },
+  "hold": {
+   "census": "H01, B07, B22",
+   "class": "declared strength",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "the hold law sigma (1e-4 in L3)",
+   "source": "s3hl"
+  },
+  "holdp": {
+   "census": "H23",
+   "class": "law piece",
+   "default": {
+    "cheld": 1,
+    "cmarch": 1,
+    "held": 1,
+    "march": 1,
+    "s1op": 1
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "the hold's pressure half (1); 0 is the control",
+   "source": "s3hl"
+  },
+  "hps": {
+   "census": "",
+   "class": "control",
+   "default": {
+    "cheld": 1.0,
+    "cmarch": 1.0,
+    "held": 1.0,
+    "march": 1.0,
+    "s1op": 1.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "exploratory tie strength",
+   "source": "s3hl hl3d2"
+  },
+  "htgt": {
+   "census": "H02, H03, B23",
+   "class": "law piece",
+   "default": {
+    "cheld": 2,
+    "cmarch": 2,
+    "held": 2,
+    "march": 2,
+    "s1op": 2
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "pressure target map: 2 code default, 1 in L3 (his provisional adoption)",
+   "source": "s3hl"
+  },
+  "hx": {
+   "census": "H03",
+   "class": "control",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "exactly empty rows leave the saddle (not built for c-kinds)",
+   "source": "s3hl hl3d2"
+  },
+  "iguard": {
+   "census": "H6.07",
+   "class": "machinery",
+   "default": {
+    "cheld": false,
+    "cmarch": false,
+    "held": false,
+    "march": false,
+    "s1op": false
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "solver",
+   "note": "inertia guard",
+   "source": "both"
+  },
+  "inlet": {
+   "census": "C08, B12",
+   "class": "declared choice",
+   "default": {
+    "cempty": "nbs",
+    "cheld": "nbs",
+    "cmarch": "nbs"
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "port",
+   "note": "'nb' natural inlet (L3); 'nbs', 'dir'",
+   "source": "c3d2"
+  },
+  "k": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cheld": 3,
+    "cmarch": 3,
+    "held": 3,
+    "march": 3,
+    "s1op": 3
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "R's radial",
+   "source": "both"
+  },
+  "kM": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cempty": 5,
+    "cheld": 5,
+    "cmarch": 5,
+    "held": 5,
+    "march": 5,
+    "s1op": 5
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "M section rings",
+   "source": "both"
+  },
+  "kind": {
+   "census": "S07",
+   "class": "case",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op",
+    "noop"
+   ],
+   "layer": "case",
+   "note": "held march cheld cmarch cempty s1op noop; strict in E1",
+   "source": "both"
+  },
+  "kjudge": {
+   "census": "G2, C07",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "cmarch"
+   ],
+   "layer": "readout",
+   "note": "{amps, n}: K's judge re-read on n planted iterates per amplitude, every loop",
+   "source": "e2a"
+  },
+  "km": {
+   "census": "C07",
+   "class": "machinery",
+   "default": {
+    "cempty": "gm",
+    "cmarch": "gm"
+   },
+   "kinds": [
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "'gm' or 'wgm'",
+   "source": "c3d2"
+  },
+  "kmax": {
+   "census": "C07",
+   "class": "machinery",
+   "default": {
+    "cempty": 200,
+    "cmarch": 200
+   },
+   "kinds": [
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "cap",
+   "source": "c3d2"
+  },
+  "kpar": {
+   "census": "C07, B11",
+   "class": "declared strength",
+   "default": {
+    "cempty": 0.03,
+    "cmarch": 0.03
+   },
+   "kinds": [
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "K's loop tolerance 3e-2",
+   "source": "c3d2"
+  },
+  "kref": {
+   "census": "C1.22",
+   "class": "machinery",
+   "default": {
+    "cempty": 8,
+    "cmarch": 8
+   },
+   "kinds": [
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "explicit-step refinements",
+   "source": "c3d2"
+  },
+  "krst": {
+   "census": "H6.05",
+   "class": "machinery",
+   "default": {
+    "march": 80
+   },
+   "kinds": [
+    "march"
+   ],
+   "layer": "solver",
+   "note": "GMRES restart on chs 2",
+   "source": "s3hl"
+  },
+  "krule": {
+   "census": "C07, B11",
+   "class": "machinery",
+   "default": {
+    "cempty": "rel",
+    "cmarch": "rel"
+   },
+   "kinds": [
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "K's loop rule 'rel'",
+   "source": "c3d2"
+  },
+  "kunc": {
+   "census": "G2, C07",
+   "class": "plant",
+   "default": {},
+   "kinds": [
+    "cmarch"
+   ],
+   "layer": "plant",
+   "note": "K's loop alone returns an unconverged iterate of this relative size (the start untouched)",
+   "source": "e2a"
+  },
+  "lat": {
+   "census": "",
+   "class": "case",
+   "default": {},
+   "kinds": [
+    "march"
+   ],
+   "layer": "case",
+   "note": "lateral march direction",
+   "source": "s3hl g9lat"
+  },
+  "laws": {
+   "census": "G5",
+   "class": "law piece",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "law",
+   "note": "the law set: absent or 'flow' (storage, dissipation, constraint, exchange, compliance); 'flow_own' (the storage law weights itself, a swap); 'flow_T' (U2's T as the exchange law, a swap)",
+   "source": "e2a"
+  },
+  "leak": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "held": true
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "ledger": {
+   "census": "G4, B47",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "cmarch"
+   ],
+   "layer": "readout",
+   "note": "per-law power ledger (cmarch primary)",
+   "source": "e076"
+  },
+  "lplant": {
+   "census": "G5",
+   "class": "plant",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "plant",
+   "note": "[[law, coef, rel(, index)], ...]: a declared law coefficient times (1 + rel)",
+   "source": "e2a"
+  },
+  "lu0": {
+   "census": "C11",
+   "class": "machinery",
+   "default": {},
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "solver",
+   "note": "first LU pivot exponent",
+   "source": "c3d2"
+  },
+  "lu1": {
+   "census": "lu0",
+   "class": "machinery",
+   "default": {},
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "solver",
+   "note": "nsolve's fallback factor setting (PARDISO iparm 10) after lu0; must differ from lu0 (l4)",
+   "source": "l4"
+  },
+  "lufail": {
+   "census": "",
+   "class": "plant",
+   "default": {},
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "plant",
+   "note": "G7 plant: nsolve's first factor try is declared failed (l4)",
+   "source": "l4"
+  },
+  "marg": {
+   "census": "H2.09",
+   "class": "control",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "c6b margin",
+   "source": "s3hl c6b"
+  },
+  "massid": {
+   "census": "B05",
+   "class": "readout",
+   "default": {
+    "held": true
+   },
+   "kinds": [
+    "held",
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "readout",
+   "note": "mass identity (held default on; c-kinds off)",
+   "source": "both"
+  },
+  "max_sec": {
+   "census": "",
+   "class": "harness",
+   "default": {},
+   "kinds": [
+    "march",
+    "cmarch"
+   ],
+   "layer": "harness",
+   "note": "job budget",
+   "source": "both"
+  },
+  "mbat": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "march"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "mexp": {
+   "census": "H2.20",
+   "class": "declared choice",
+   "default": {
+    "cheld": 4,
+    "cmarch": 4,
+    "held": 4,
+    "march": 4,
+    "s1op": 4
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "gauge exponent; 1 under hold",
+   "source": "both"
+  },
+  "midflux": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "mis": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "march": false
+   },
+   "kinds": [
+    "march"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "mkl_threads": {
+   "census": "",
+   "class": "harness",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op",
+    "noop"
+   ],
+   "layer": "harness",
+   "note": "MKL threads",
+   "source": "both"
+  },
+  "mode": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "held": "x"
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "case",
+   "note": "held motion: x, y, bg (background flow), v",
+   "source": "s3hl"
+  },
+  "n": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cheld": 6,
+    "cmarch": 6,
+    "held": 6,
+    "march": 6,
+    "s1op": 6
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "R's base grid",
+   "source": "both"
+  },
+  "nM": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cempty": 8,
+    "cheld": 8,
+    "cmarch": 8,
+    "held": 8,
+    "march": 8,
+    "s1op": 8
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "M section",
+   "source": "both"
+  },
+  "name": {
+   "census": "",
+   "class": "harness",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op",
+    "noop"
+   ],
+   "layer": "harness",
+   "note": "arm name",
+   "source": "both"
+  },
+  "nb": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cheld": 9,
+    "cmarch": 9,
+    "held": 9,
+    "march": 9,
+    "s1op": 9
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "R's base grid band",
+   "source": "both"
+  },
+  "ngl": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cheld": 6,
+    "cmarch": 6,
+    "held": 6,
+    "march": 6,
+    "s1op": 6
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "M end grading cells",
+   "source": "s3hl"
+  },
+  "nm_it": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "held": 5
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "nm_p": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "held": 40
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "nm_seed": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "held": 7
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "nm_show": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "held": 8
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "nm_thr": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "held": 1e-10
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "nq": {
+   "census": "",
+   "class": "structure",
+   "default": {
+    "cempty": 5,
+    "cheld": 5,
+    "cmarch": 5,
+    "held": 5,
+    "march": 5,
+    "s1op": 5
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "mesh",
+   "note": "Gauss points per direction",
+   "source": "both"
+  },
+  "nr": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "march": 41
+   },
+   "kinds": [
+    "march"
+   ],
+   "layer": "case",
+   "note": "ramp steps",
+   "source": "s3hl"
+  },
+  "nrep": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "cheld": 1,
+    "cmarch": 1,
+    "held": 1,
+    "march": 1,
+    "s1op": 1
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "nsteps": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cempty": 20,
+    "cmarch": 20,
+    "march": 41
+   },
+   "kinds": [
+    "march",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "case",
+   "note": "march length",
+   "source": "both"
+  },
+  "over": {
+   "census": "H6.01",
+   "class": "machinery",
+   "default": {},
+   "kinds": [
+    "held",
+    "march"
+   ],
+   "layer": "solver",
+   "note": "PARDISO iparm overrides",
+   "source": "both"
+  },
+  "pand": {
+   "census": "C16",
+   "class": "machinery",
+   "default": {
+    "cempty": 6,
+    "cheld": 6,
+    "cmarch": 6
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "Anderson depth",
+   "source": "c3d2"
+  },
+  "pcount": {
+   "census": "G4, B36",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "readout",
+   "note": "pressure floor count",
+   "source": "s3hl hl3d2"
+  },
+  "pend": {
+   "census": "O09",
+   "class": "law piece",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "GF's pend (the law's p)",
+   "source": "both"
+  },
+  "pgm": {
+   "census": "C6.09",
+   "class": "machinery",
+   "default": {
+    "cempty": 30,
+    "cheld": 30,
+    "cmarch": 30
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "reuse GMRES restart",
+   "source": "c3d2"
+  },
+  "pgx": {
+   "census": "C6.09",
+   "class": "machinery",
+   "default": {
+    "cheld": Infinity,
+    "cmarch": Infinity
+   },
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "solver",
+   "note": "GMRES rescue range",
+   "source": "c3d2"
+  },
+  "pin": {
+   "census": "O16",
+   "class": "declared length",
+   "default": {
+    "cheld": 0.05,
+    "cmarch": 0.05,
+    "held": 0.05,
+    "march": 0.05,
+    "s1op": 0.05
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "weight ramp foot",
+   "source": "both"
+  },
+  "pix": {
+   "census": "C05",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "cmarch"
+   ],
+   "layer": "readout",
+   "note": "Pi_X = 1/2 sum_k int Gamma_k |u_k|^2 booked per description every step, with the energy line storage + dissipation - work - Pi_X (l4; THEORY_W77_TR_A item 1)",
+   "source": "l4"
+  },
+  "plap": {
+   "census": "H5.03",
+   "class": "declared strength",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "W53C Laplacian; zeroed under hold (dead in L3)",
+   "source": "both"
+  },
+  "plaps": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "pmax": {
+   "census": "C16",
+   "class": "machinery",
+   "default": {
+    "cempty": 40,
+    "cheld": 40,
+    "cmarch": 40
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "Picard cap",
+   "source": "c3d2"
+  },
+  "preuse": {
+   "census": "C6.09",
+   "class": "machinery",
+   "default": {
+    "cheld": true,
+    "cmarch": true
+   },
+   "kinds": [
+    "cheld",
+    "cmarch"
+   ],
+   "layer": "solver",
+   "note": "LU reuse",
+   "source": "c3d2"
+  },
+  "pthr": {
+   "census": "H1.27, B45",
+   "class": "repair",
+   "default": {
+    "cheld": 1e-13,
+    "cmarch": 1e-13,
+    "held": 1e-13,
+    "march": 1e-13,
+    "s1op": 1e-13
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "row liveness threshold (unused under hold)",
+   "source": "both"
+  },
+  "ptol": {
+   "census": "C16, C09",
+   "class": "machinery",
+   "default": {
+    "cempty": 1e-09,
+    "cheld": 1e-07,
+    "cmarch": 1e-07
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "solver",
+   "note": "Picard tol: 1e-7 steady3, 1e-9 cempty (kind defaults)",
+   "source": "c3d2"
+  },
+  "qflux": {
+   "census": "",
+   "class": "declared choice",
+   "default": {
+    "cheld": "prod",
+    "cmarch": "prod",
+    "held": "prod",
+    "march": "prod",
+    "s1op": "prod"
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "'prod'",
+   "source": "both"
+  },
+  "qin": {
+   "census": "O12",
+   "class": "repair",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "lost band points pulled back",
+   "source": "both"
+  },
+  "qpt": {
+   "census": "O13",
+   "class": "repair",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "R band tested by M's hats",
+   "source": "both"
+  },
+  "qpt_ng": {
+   "census": "O13",
+   "class": "structure",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "its Gauss",
+   "source": "both"
+  },
+  "ratio": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "march"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "rc": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cempty": 0.0
+   },
+   "kinds": [
+    "cempty"
+   ],
+   "layer": "case",
+   "note": "cempty: radius for V",
+   "source": "c3d2"
+  },
+  "rcons": {
+   "census": "O13",
+   "class": "repair",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "R band weight from M's",
+   "source": "both"
+  },
+  "ref": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "rfl": {
+   "census": "H5.04",
+   "class": "control",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "w62a constraint-only weight",
+   "source": "both"
+  },
+  "rimq": {
+   "census": "H06, B44",
+   "class": "switch",
+   "default": {
+    "cheld": 2,
+    "cmarch": 2,
+    "held": 2,
+    "march": 2,
+    "s1op": 2
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "rim split: code default 2, every 3-D lead 0",
+   "source": "both"
+  },
+  "rpin": {
+   "census": "H10",
+   "class": "structure",
+   "default": {
+    "cheld": false,
+    "cmarch": false,
+    "held": false,
+    "march": false,
+    "s1op": false
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "R constant pin (False in 3-D; 1 in 2-D)",
+   "source": "both"
+  },
+  "s": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cempty": 1381.0,
+    "cheld": 1381.0,
+    "cmarch": 1381.0,
+    "held": 1381.0,
+    "march": 1381.0,
+    "s1op": 1381.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "a^2 / (nu dt)",
+   "source": "both"
+  },
+  "sect": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "seed": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "s1op": 3
+   },
+   "kinds": [
+    "s1op"
+   ],
+   "layer": "readout",
+   "note": "s1op random field seed",
+   "source": "c3d2"
+  },
+  "soft": {
+   "census": "O10",
+   "class": "declared length",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "GF's C1 column end length (0.1a in L3)",
+   "source": "both"
+  },
+  "solver": {
+   "census": "H3.23, S03",
+   "class": "machinery",
+   "default": {
+    "held": "auto",
+    "march": "gsym"
+   },
+   "kinds": [
+    "held",
+    "march"
+   ],
+   "layer": "solver",
+   "note": "'auto' held, 'gsym' march (kind defaults)",
+   "source": "s3hl"
+  },
+  "stepid": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "march": false
+   },
+   "kinds": [
+    "march"
+   ],
+   "layer": "readout",
+   "note": "mass identity each step",
+   "source": "s3hl g9lat"
+  },
+  "stol": {
+   "census": "C12, G2",
+   "class": "machinery",
+   "default": {
+    "cheld": 1e-06,
+    "cmarch": 1e-06,
+    "held": 1e-06,
+    "march": 1e-06,
+    "s1op": 1e-06
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "solver",
+   "note": "a direct solve's declared criterion (s3hl's march 1e-6)",
+   "source": "e076"
+  },
+  "svals": {
+   "census": "",
+   "class": "case",
+   "default": {},
+   "kinds": [
+    "cmarch"
+   ],
+   "layer": "case",
+   "note": "step rates marched in turn from one start, steps scaled to the same path (r2t's; l4)",
+   "source": "l4"
+  },
+  "tb": {
+   "census": "H3.01",
+   "class": "declared choice",
+   "default": {
+    "cheld": "ext",
+    "cmarch": "ext",
+    "held": "ext",
+    "march": "ext",
+    "s1op": "ext"
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "band rule 'ext'",
+   "source": "both"
+  },
+  "tfloor": {
+   "census": "O22, H2.11",
+   "class": "repair",
+   "default": {
+    "cheld": 1e-06,
+    "cmarch": 1e-06,
+    "held": 1e-06,
+    "march": 1e-06,
+    "s1op": 1e-06
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "sliver floor of the band thickness",
+   "source": "both"
+  },
+  "tform": {
+   "census": "C05, C06, B28",
+   "class": "declared choice",
+   "default": {
+    "cempty": "conv",
+    "cheld": "conv",
+    "cmarch": "conv"
+   },
+   "kinds": [
+    "cheld",
+    "cmarch",
+    "cempty"
+   ],
+   "layer": "law",
+   "note": "transport 'conv' (L3) or 'skew'",
+   "source": "c3d2"
+  },
+  "twins": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "march",
+    "cmarch"
+   ],
+   "layer": "readout",
+   "note": "laws beside the primary on one factor",
+   "source": "both"
+  },
+  "unconv": {
+   "census": "G2",
+   "class": "plant",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "plant",
+   "note": "an unconverged solve of this relative size",
+   "source": "e076"
+  },
+  "vin": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "vin_every": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "march": 0
+   },
+   "kinds": [
+    "march"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "vin_guard": {
+   "census": "H1.34",
+   "class": "machinery",
+   "default": {
+    "cheld": false,
+    "cmarch": false,
+    "held": false,
+    "march": false,
+    "s1op": false
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "solver",
+   "note": "velocity inertia guard",
+   "source": "both"
+  },
+  "vin_noale_steps": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "march"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "vin_steps": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "march"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "vinert": {
+   "census": "",
+   "class": "readout",
+   "default": {
+    "held": true
+   },
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "w": {
+   "census": "O16, B42",
+   "class": "declared length",
+   "default": {
+    "cheld": 0.3,
+    "cmarch": 0.3,
+    "held": 0.3,
+    "march": 0.3,
+    "s1op": 0.3
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "band width",
+   "source": "both"
+  },
+  "wallin": {
+   "census": "H3.05",
+   "class": "declared length",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "M's wall nodes sampled this far inside the wall",
+   "source": "both"
+  },
+  "wallzero": {
+   "census": "H3.13",
+   "class": "declared choice",
+   "default": {
+    "cheld": true,
+    "cmarch": true,
+    "held": true,
+    "march": true,
+    "s1op": true
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "wall-ended column ends at rest",
+   "source": "both"
+  },
+  "wface": {
+   "census": "H3.13",
+   "class": "control",
+   "default": {
+    "cheld": 0,
+    "cmarch": 0,
+    "held": 0,
+    "march": 0,
+    "s1op": 0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "c6b end face rule",
+   "source": "s3hl c6b"
+  },
+  "wfl": {
+   "census": "H5.04",
+   "class": "control",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "form",
+   "note": "V's floor on M weight (withdrawn route)",
+   "source": "both"
+  },
+  "wfls": {
+   "census": "",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "held"
+   ],
+   "layer": "readout",
+   "note": "",
+   "source": "s3hl"
+  },
+  "wfp": {
+   "census": "H3.13",
+   "class": "plant",
+   "default": {
+    "cheld": "",
+    "cmarch": "",
+    "held": "",
+    "march": "",
+    "s1op": ""
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "plant",
+   "note": "rule W's face plants",
+   "source": "s3hl rc6"
+  },
+  "win": {
+   "census": "C15",
+   "class": "declared length",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "open window [x_in, x_out, n_in, n_out]",
+   "source": "c3d2"
+  },
+  "wjump": {
+   "census": "X2",
+   "class": "readout",
+   "default": {},
+   "kinds": [
+    "march"
+   ],
+   "layer": "readout",
+   "note": "per march step, M's and R's nodal weights against the last pose: largest change, count above 0.5 (a jump), M's second difference (l4 G5)",
+   "source": "l4"
+  },
+  "wmode": {
+   "census": "H3.06",
+   "class": "declared choice",
+   "default": {
+    "cheld": "nod",
+    "cmarch": "nod",
+    "held": "nod",
+    "march": "nod",
+    "s1op": "nod"
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "nodal weight 'nod'",
+   "source": "both"
+  },
+  "wsrc": {
+   "census": "X2, O23, H3.05",
+   "class": "declared choice",
+   "default": {},
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "M's nodal weight: absent or 'blk' samples R's mesh (theta_at: locate + the 1e-9 in/out test); 'claim' samples R's claim in closed form (Block.claim_at; THEORY_W76_X2FIX G; x2b). claim refuses wallin",
+   "source": "l4"
+  },
+  "wsub": {
+   "census": "O13",
+   "class": "repair",
+   "default": {
+    "cheld": false,
+    "cmarch": false,
+    "held": false,
+    "march": false,
+    "s1op": false
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "positive interpolant of M weight",
+   "source": "both"
+  },
+  "wsub_ng": {
+   "census": "O13",
+   "class": "structure",
+   "default": {
+    "cheld": 4,
+    "cmarch": 4,
+    "held": 4,
+    "march": 4,
+    "s1op": 4
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "transfer",
+   "note": "its Gauss",
+   "source": "both"
+  },
+  "wthr": {
+   "census": "H1.28",
+   "class": "control",
+   "default": {
+    "cheld": 0.0,
+    "cmarch": 0.0,
+    "held": 0.0,
+    "march": 0.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "control",
+   "note": "w53h row drop control",
+   "source": "both"
+  },
+  "x0": {
+   "census": "O16",
+   "class": "declared length",
+   "default": {
+    "cempty": -3.0,
+    "cheld": -3.0,
+    "cmarch": -3.0,
+    "held": -3.0,
+    "march": -3.0,
+    "s1op": -3.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "M's core x-range start",
+   "source": "both"
+  },
+  "x1": {
+   "census": "O16",
+   "class": "declared length",
+   "default": {
+    "cempty": 3.0,
+    "cheld": 3.0,
+    "cmarch": 3.0,
+    "held": 3.0,
+    "march": 3.0,
+    "s1op": 3.0
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "cempty",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "M's core x-range end",
+   "source": "both"
+  },
+  "x_start": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cmarch": 0.0,
+    "march": -1.0,
+    "s1op": 0.0
+   },
+   "kinds": [
+    "march",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "case",
+   "note": "march start x",
+   "source": "both"
+  },
+  "xbs": {
+   "census": "",
+   "class": "case",
+   "default": {
+    "cheld": [
+     0.0
+    ],
+    "held": [
+     0.0
+    ]
+   },
+   "kinds": [
+    "held",
+    "cheld"
+   ],
+   "layer": "case",
+   "note": "held poses along x",
+   "source": "both"
+  },
+  "xplant": {
+   "census": "",
+   "class": "plant",
+   "default": {},
+   "kinds": [
+    "cmarch"
+   ],
+   "layer": "plant",
+   "note": "G6 plant: an energy source xplant * Esv^T Ms Esv in the primary's transport, in no law (l4)",
+   "source": "l4"
+  },
+  "zmid": {
+   "census": "H2.12",
+   "class": "declared choice",
+   "default": {
+    "cheld": true,
+    "cmarch": true,
+    "held": true,
+    "march": true,
+    "s1op": true
+   },
+   "kinds": [
+    "held",
+    "march",
+    "cheld",
+    "cmarch",
+    "s1op"
+   ],
+   "layer": "end",
+   "note": "mid nodes averaged",
+   "source": "both"
+  }
+ },
+ "kinds": [
+  "held",
+  "march",
+  "cheld",
+  "cmarch",
+  "cempty",
+  "s1op",
+  "noop"
+ ],
+ "locked": {
+  "L3": {
+   "cheld": "7244ee397984a7935325a8f7074baa92d4cb2c9bda9871c1ae992ee2eea86816",
+   "cmarch": "445358cdcd2f95facb7b4496e0cfe16f9fa3448bf34322614c92bc1a01d1cd86",
+   "held": "ffd2a8d3edfcb70f075b1c690d1b226c3f013c731f665490d103ef4de5e4a8de",
+   "march": "f31638b2da4fac6e78b7e80ab6e3961bdba72879e413f112365620c602e9277d"
+  },
+  "L4a": {
+   "cempty": "9585349835dc9052fef8fa0eaa08fb0073866c1615fd12d9b7a341e174f295fc",
+   "cheld": "c03f8613b4522edfb34deaa219f0bbff7ac1d49da45ffa6315968489e68382e5",
+   "cmarch": "fba0459d134da6f0e8fe804de79386ff43d2ddf0768d6644f9c8107b1094b9e3",
+   "held": "ec7a8fbaf75825ae48563f55da7e64408e9c4cac33cbae615270792ca090895c",
+   "march": "b3bc760e012003b6c9b92646acab011035bde34f800209ec651a7127fc91f020",
+   "noop": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "s1op": "b29bfce1f7f27bf515b7a396301a8705ac7c80755f0c9f37c9b7d00eb346cdbd"
+  },
+  "L4s": {
+   "cempty": "9585349835dc9052fef8fa0eaa08fb0073866c1615fd12d9b7a341e174f295fc",
+   "cheld": "4e40512b464cec6128b890cc85896e71270700096bfcd6d08c45dd2800ab1e82",
+   "cmarch": "f4a3fa9d3b4a8c08cebe10030c546bad604bd22d96a2df2a95ee2e251de35771",
+   "held": "16be02d624250225aa9dd115074a7deb27281111dcfe92a864a33b1b405b68fa",
+   "march": "324a2936c594bc9a6c31d98030913be5dbe3e07f98cfd3ff0ecd412578f95ae0",
+   "noop": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "s1op": "ddf6aa945202eba9d54768005662a34d72ad35953d514667496f0b8f23e40f4c"
+  }
+ },
+ "version": "1+e2a+l4+har80"
+}

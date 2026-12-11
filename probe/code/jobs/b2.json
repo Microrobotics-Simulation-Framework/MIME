@@ -1,0 +1,146 @@
+[
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e8_U4_0.01.npz",
+"tag": "T_n8",
+"mesh_npz": "e8_U4_0.01.npz"
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e8_U4_0.01.npz",
+"tag": "L1_n8",
+"Ro": 1.6,
+"soft": 0.0,
+"K": 4,
+"q": 1.0
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e8_U4_0.01.npz",
+"tag": "L2_n8",
+"Ro": 2.0,
+"soft": 0.0,
+"K": 4,
+"q": 1.0
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e8_U4_0.01.npz",
+"tag": "L3_n8",
+"Ro": 4.0,
+"soft": 0.0,
+"K": 4,
+"q": 1.0
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e8_U4_0.01.npz",
+"tag": "L4_n8",
+"Ro": 4.0,
+"soft": 0.1,
+"K": 4,
+"q": 1.0
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e8_U4_0.01.npz",
+"tag": "L5_n8",
+"Ro": 4.0,
+"soft": 0.1,
+"K": 6,
+"q": 1.4
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "T_n12",
+"mesh_npz": "e12_U4_0.01.npz"
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "L1_n12",
+"Ro": 1.6,
+"soft": 0.0,
+"K": 4,
+"q": 1.0
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "L2_n12",
+"Ro": 2.0,
+"soft": 0.0,
+"K": 4,
+"q": 1.0
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "L3_n12",
+"Ro": 4.0,
+"soft": 0.0,
+"K": 4,
+"q": 1.0
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "L4_n12",
+"Ro": 4.0,
+"soft": 0.1,
+"K": 4,
+"q": 1.0
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "L5_n12",
+"Ro": 4.0,
+"soft": 0.1,
+"K": 6,
+"q": 1.4
+},
+{
+"m": 8,
+"eps": 0.01,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "plant_T_n12",
+"mesh_npz": "e12_U4_0.01.npz",
+"plant_ref": 1.01
+},
+{
+"m": 8,
+"eps": null,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "cav_H80_R1.6",
+"Ro": 1.6,
+"soft": 0.0,
+"K": 4,
+"q": 1.0,
+"field_check": false
+},
+{
+"m": 8,
+"eps": null,
+"lattice_npz": "e12_U4_0.01.npz",
+"tag": "cav_H80_R4",
+"Ro": 4.0,
+"soft": 0.1,
+"K": 6,
+"q": 1.4,
+"field_check": false
+}
+]
