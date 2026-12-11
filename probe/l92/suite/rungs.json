@@ -1,0 +1,44 @@
+{
+ "small": {
+  "hM": 1.0,
+  "ny": 8,
+  "n": 2,
+  "h80": {
+   "XT": 4.0,
+   "ngl": 1,
+   "Kf": 4,
+   "declares": [
+    "Kf"
+   ]
+  }
+ },
+ "picked": "s8",
+ "census": {
+  "centred": {
+   "M_cells": 512,
+   "R_cells": 512,
+   "nz": 28617,
+   "n_p": 3289,
+   "ncut": 88,
+   "npieces": 2090,
+   "n_body": 79,
+   "n_located": 178,
+   "n_dead_p": 9,
+   "theta_p_min_live": 0.013993545580175596,
+   "n_p_live_below_0p05": 20
+  },
+  "off": {
+   "M_cells": 512,
+   "R_cells": 512,
+   "nz": 28617,
+   "n_p": 3289,
+   "ncut": 94,
+   "npieces": 2283,
+   "n_body": 90,
+   "n_located": 175,
+   "n_dead_p": 9,
+   "theta_p_min_live": 0.00026129381004915797,
+   "n_p_live_below_0p05": 11
+  }
+ }
+}

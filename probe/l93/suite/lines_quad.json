@@ -1,0 +1,142 @@
+{
+ "gl1d_3": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 9.992007221626405e-16,
+  "floor_sum": 0.0,
+  "floor_degree": 4.996003610813202e-16,
+  "mult": 2
+ },
+ "gl1d_4": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 1.6653345369377362e-15,
+  "floor_sum": 0.0,
+  "floor_degree": 8.326672684688681e-16,
+  "mult": 2
+ },
+ "gl1d_5": {
+  "quad_sum": 2.220446049250313e-16,
+  "quad_degree": 1.554312234475218e-15,
+  "floor_sum": 1.1102230246251565e-16,
+  "floor_degree": 7.77156117237609e-16,
+  "mult": 2
+ },
+ "gl1d_8": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 1.2073675392798505e-14,
+  "floor_sum": 0.0,
+  "floor_degree": 6.0368376963992524e-15,
+  "mult": 2
+ },
+ "gl1d_16": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 4.32986979603812e-15,
+  "floor_sum": 0.0,
+  "floor_degree": 2.16493489801906e-15,
+  "mult": 2
+ },
+ "gl1d_24": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 1.0436096431475927e-13,
+  "floor_sum": 0.0,
+  "floor_degree": 5.218048215737964e-14,
+  "mult": 2
+ },
+ "gl1d_32": {
+  "quad_sum": 2.220446049250313e-16,
+  "quad_degree": 4.939798570191434e-14,
+  "floor_sum": 1.1102230246251565e-16,
+  "floor_degree": 2.469899285095717e-14,
+  "mult": 2
+ },
+ "gl1d_41": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 7.573629223770011e-13,
+  "floor_sum": 0.0,
+  "floor_degree": 3.7868146118850054e-13,
+  "mult": 2
+ },
+ "gl1d_48": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 6.591949208709694e-13,
+  "floor_sum": 0.0,
+  "floor_degree": 3.295974604354847e-13,
+  "mult": 2
+ },
+ "hex_rule5 (m.rule(5): storage rule, calibrate, dg_basis)": {
+  "quad_sum": 4.440892098500626e-16,
+  "quad_degree": 3.867565989690284e-15,
+  "floor_sum": 2.220446049250313e-16,
+  "floor_degree": 1.933782994845142e-15,
+  "mult": 2
+ },
+ "face_gl5x5 (skin, DG faces)": {
+  "quad_sum": 2.220446049250313e-16,
+  "quad_degree": 2.72004641033163e-15,
+  "floor_sum": 1.1102230246251565e-16,
+  "floor_degree": 1.360023205165815e-15,
+  "mult": 2
+ },
+ "face_gl3x3 (walls)": {
+  "quad_sum": 4.440892098500626e-16,
+  "quad_degree": 1.6653345369377334e-15,
+  "floor_sum": 2.220446049250313e-16,
+  "floor_degree": 8.326672684688667e-16,
+  "mult": 2
+ },
+ "subface_gl3 (Gram sub-faces)": {
+  "quad_sum": 4.440892098500626e-16,
+  "quad_degree": 9.992007221626405e-16,
+  "floor_sum": 2.220446049250313e-16,
+  "floor_degree": 4.996003610813202e-16,
+  "mult": 2
+ },
+ "hex_gl3 (gap2 synthetic)": {
+  "quad_sum": 8.881784197001252e-16,
+  "quad_degree": 2.4980018054065995e-15,
+  "floor_sum": 4.440892098500626e-16,
+  "floor_degree": 1.2490009027032997e-15,
+  "mult": 2
+ },
+ "tet8 (Duffy, out_moments)": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 1.457167719820519e-15,
+  "floor_sum": 0.0,
+  "floor_degree": 7.285838599102595e-16,
+  "mult": 2
+ },
+ "tri5 (Duffy, rim pieces, poly_rule)": {
+  "quad_sum": 2.2e-16,
+  "quad_degree": 6.245004513516508e-16,
+  "floor_sum": 0.0,
+  "floor_degree": 3.122502256758254e-16,
+  "mult": 2
+ },
+ "tet8 CTL_numpy (Duffy, out_moments)": {
+  "quad_sum": 9.992007221626409e-16,
+  "quad_degree": 2.4407559306993376e-14,
+  "floor_sum": 4.996003610813204e-16,
+  "floor_degree": 1.2203779653496688e-14,
+  "mult": 2
+ },
+ "tri5 CTL_numpy (Duffy, rim pieces, poly_rule)": {
+  "quad_sum": 2.220446049250313e-16,
+  "quad_degree": 1.639313684798084e-15,
+  "floor_sum": 1.1102230246251565e-16,
+  "floor_degree": 8.19656842399042e-16,
+  "mult": 2
+ },
+ "ball_sph_rules (H80 read-out: GL16 r, GL24 mu, trapezoid 48)": {
+  "quad_sum": 4.2407395752846894e-16,
+  "quad_degree": 6.304400514700046e-14,
+  "floor_sum": 2.1203697876423447e-16,
+  "floor_degree": 3.152200257350023e-14,
+  "mult": 2
+ },
+ "sphere_sph_rules (H80 read-out: GL32 mu, trapezoid 64)": {
+  "quad_sum": 2.8271597168564594e-16,
+  "quad_degree": 4.898054209453696e-14,
+  "floor_sum": 1.4135798584282297e-16,
+  "floor_degree": 2.449027104726848e-14,
+  "mult": 2
+ }
+}

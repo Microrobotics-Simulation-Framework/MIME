@@ -1,0 +1,252 @@
+{
+ "small": {
+  "K0_closure": {
+   "kind": "max",
+   "floor": 3.2210900096866314e-15,
+   "mult": 100.0,
+   "line": 3.2210900096866314e-13,
+   "note": "identity / exact rows",
+   "plant_min": 7.505906026235118e-10,
+   "window_ok": true
+  },
+  "K0_volumes_nonpos": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "K1_closure": {
+   "kind": "max",
+   "floor": 8.272960027408701e-16,
+   "mult": 100.0,
+   "line": 8.272960027408701e-14,
+   "note": "identity / exact rows",
+   "plant_min": 2.7803699483437098e-11,
+   "window_ok": true
+  },
+  "K2_P_M": {
+   "kind": "max",
+   "floor": 2.61054803384075e-14,
+   "mult": 100.0,
+   "line": 2.6105480338407498e-12,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_inner_skin": {
+   "kind": "max",
+   "floor": 1.5531398427587934e-15,
+   "mult": 100.0,
+   "line": 1.5531398427587934e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_rimlayer": {
+   "kind": "max",
+   "line": 0.00496900152247285,
+   "floor": 0.0033126676816485666,
+   "mult": 1.5,
+   "note": "regression line (curved row): CURVED x this rung's own unplanted value; detects a change from the record, no accuracy claim"
+  },
+  "K3_L_M": {
+   "kind": "max",
+   "floor": 9.692750898569892e-15,
+   "mult": 100.0,
+   "line": 9.692750898569892e-13,
+   "note": "identity / exact rows"
+  },
+  "K3_L_R": {
+   "kind": "max",
+   "line": 3.067410769538267e-15,
+   "floor": 2.044940513025511e-15,
+   "mult": 1.5,
+   "note": "regression line (curved row): CURVED x this rung's own unplanted value; detects a change from the record, no accuracy claim"
+  },
+  "K3_hold_own": {
+   "kind": "max",
+   "floor": 8.089651196579714e-17,
+   "mult": 100.0,
+   "line": 8.089651196579715e-15,
+   "note": "identity / exact rows"
+  },
+  "K5_mass_identity": {
+   "kind": "max",
+   "floor": 1.039014365272321e-15,
+   "mult": 100.0,
+   "line": 1.039014365272321e-13,
+   "note": "identity / exact rows",
+   "plant_min": 0.004808660262806671,
+   "window_ok": true
+  },
+  "L4_Pstar_raw": {
+   "kind": "max",
+   "floor": 8.720556061044336e-15,
+   "mult": 100.0,
+   "line": 8.720556061044336e-13,
+   "note": "identity / exact rows",
+   "plant_min": 0.005363165904074138,
+   "window_ok": true
+  },
+  "hold_scale_per_role": {
+   "kind": "max",
+   "floor": 8.633646792879961e-17,
+   "mult": 100.0,
+   "line": 8.63364679287996e-15,
+   "note": "identity / exact rows"
+  },
+  "K_inertia_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count",
+   "plant_min": 138.0,
+   "window_ok": true
+  },
+  "dead_velocity_rows": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "saddle_S_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "pressure_nulls": {
+   "kind": "eq",
+   "line": {
+    "rule": "S_NULLS + n_dead_p",
+    "S_NULLS": 2.0
+   },
+   "note": "count; the line is S_NULLS (2, the null vectors of the Schur complement S) + n_dead_p (the census's M P0 rows on dead cells, computed per pose by the test): F0 10 Dec 2026, evidence flow/SPIKE_W84_V041.md (sha256 f50070ab...): at off 13 = 2 + 11, at centred 11 = 2 + 9. Was 11 at both poses (centred's count, hard-wired). A line change, not a build change."
+  },
+  "G_nulls_dg": {
+   "kind": "eq",
+   "line": {
+    "centred": 1.0,
+    "off": 1.0
+   },
+   "note": "count"
+  }
+ },
+ "duct": {
+  "K0_closure": {
+   "kind": "max",
+   "floor": 3.2210900096866314e-15,
+   "mult": 100.0,
+   "line": 3.2210900096866314e-13,
+   "note": "identity / exact rows",
+   "plant_min": 7.505906026235118e-10,
+   "window_ok": true
+  },
+  "K0_volumes_nonpos": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "K1_closure": {
+   "kind": "max",
+   "floor": 8.272960027408701e-16,
+   "mult": 100.0,
+   "line": 8.272960027408701e-14,
+   "note": "identity / exact rows",
+   "plant_min": 2.7803699483437098e-11,
+   "window_ok": true
+  },
+  "K2_P_M": {
+   "kind": "max",
+   "floor": 2.61054803384075e-14,
+   "mult": 100.0,
+   "line": 2.6105480338407498e-12,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_inner_skin": {
+   "kind": "max",
+   "floor": 1.5531398427587934e-15,
+   "mult": 100.0,
+   "line": 1.5531398427587934e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_rimlayer": {
+   "kind": "max",
+   "line": 0.03897105607651508,
+   "floor": 0.025980704051010054,
+   "mult": 1.5,
+   "note": "regression line (curved row): CURVED x this rung's own unplanted value; detects a change from the record, no accuracy claim"
+  },
+  "K3_L_M": {
+   "kind": "max",
+   "floor": 9.692750898569892e-15,
+   "mult": 100.0,
+   "line": 9.692750898569892e-13,
+   "note": "identity / exact rows"
+  },
+  "K3_L_R": {
+   "kind": "max",
+   "line": 1.7506770457428238e-14,
+   "floor": 1.1671180304952159e-14,
+   "mult": 1.5,
+   "note": "regression line (curved row): CURVED x this rung's own unplanted value; detects a change from the record, no accuracy claim"
+  },
+  "K3_hold_own": {
+   "kind": "max",
+   "floor": 8.089651196579714e-17,
+   "mult": 100.0,
+   "line": 8.089651196579715e-15,
+   "note": "identity / exact rows"
+  },
+  "K5_mass_identity": {
+   "kind": "max",
+   "floor": 1.039014365272321e-15,
+   "mult": 100.0,
+   "line": 1.039014365272321e-13,
+   "note": "identity / exact rows",
+   "plant_min": 0.004808660262806671,
+   "window_ok": true
+  },
+  "L4_Pstar_raw": {
+   "kind": "max",
+   "floor": 8.720556061044336e-15,
+   "mult": 100.0,
+   "line": 8.720556061044336e-13,
+   "note": "identity / exact rows",
+   "plant_min": 0.005363165904074138,
+   "window_ok": true
+  },
+  "hold_scale_per_role": {
+   "kind": "max",
+   "floor": 8.633646792879961e-17,
+   "mult": 100.0,
+   "line": 8.63364679287996e-15,
+   "note": "identity / exact rows"
+  },
+  "K_inertia_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count",
+   "plant_min": 138.0,
+   "window_ok": true
+  },
+  "dead_velocity_rows": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "saddle_S_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "pressure_nulls": {
+   "kind": "eq",
+   "line": {
+    "rule": "S_NULLS + n_dead_p",
+    "S_NULLS": 2.0
+   },
+   "note": "count; the line is S_NULLS (2, the null vectors of the Schur complement S) + n_dead_p (the census's M P0 rows on dead cells, computed per pose by the test): F0 10 Dec 2026, evidence flow/SPIKE_W84_V041.md (sha256 f50070ab...): at off 13 = 2 + 11, at centred 11 = 2 + 9. Was 11 at both poses (centred's count, hard-wired). A line change, not a build change."
+  },
+  "G_nulls_dg": {
+   "kind": "eq",
+   "line": {
+    "centred": 1.0,
+    "off": 1.0
+   },
+   "note": "count"
+  }
+ }
+}

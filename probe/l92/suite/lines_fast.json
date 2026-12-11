@@ -1,0 +1,431 @@
+{
+ "small": {
+  "K0_rim_tiling": {
+   "kind": "max",
+   "floor": 1.9921619408559088e-14,
+   "mult": 100.0,
+   "line": 1.9921619408559087e-12,
+   "note": "identity / exact rows",
+   "plant_min": 2.6175833799181934e-07,
+   "window_ok": true
+  },
+  "dup_rows": {
+   "kind": "eq",
+   "line": {
+    "centred": 0.0,
+    "off": 0.0
+   },
+   "note": "count"
+  }
+ },
+ "micro": {
+  "K0_closure": {
+   "kind": "max",
+   "floor": 4.017025423863478e-15,
+   "mult": 100.0,
+   "line": 4.0170254238634783e-13,
+   "note": "identity / exact rows",
+   "plant_min": 3.0582278954470766e-09,
+   "window_ok": true
+  },
+  "K0_volumes_nonpos": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "K1_closure": {
+   "kind": "max",
+   "floor": 8.268552392777149e-16,
+   "mult": 100.0,
+   "line": 8.268552392777149e-14,
+   "note": "identity / exact rows",
+   "plant_min": 1.873316642661402e-12,
+   "window_ok": true
+  },
+  "K2_P_M": {
+   "kind": "max",
+   "floor": 3.313045056080913e-15,
+   "mult": 100.0,
+   "line": 3.313045056080913e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_inner_skin": {
+   "kind": "max",
+   "floor": 1.5531398427587934e-15,
+   "mult": 100.0,
+   "line": 1.5531398427587934e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_rimlayer": {
+   "kind": "max",
+   "line": 0.004955146142012891,
+   "floor": 0.003303430761341927,
+   "mult": 1.5,
+   "note": "regression line (curved row, Rule B)"
+  },
+  "K3_L_M": {
+   "kind": "max",
+   "floor": 1.0878388410426083e-14,
+   "mult": 100.0,
+   "line": 1.0878388410426082e-12,
+   "note": "identity / exact rows"
+  },
+  "K3_L_R": {
+   "kind": "max",
+   "line": 3.1048182179472697e-15,
+   "floor": 2.0698788119648465e-15,
+   "mult": 1.5,
+   "note": "regression line (curved row, Rule B)"
+  },
+  "K3_hold_own": {
+   "kind": "max",
+   "floor": 2.935374536432866e-17,
+   "mult": 100.0,
+   "line": 2.9353745364328662e-15,
+   "note": "identity / exact rows"
+  },
+  "K5_mass_identity": {
+   "kind": "max",
+   "floor": 8.757019465435087e-16,
+   "mult": 100.0,
+   "line": 8.757019465435087e-14,
+   "note": "identity / exact rows",
+   "plant_min": 0.0037324400129388254,
+   "window_ok": true
+  },
+  "L4_Pstar_raw": {
+   "kind": "max",
+   "floor": 1.1128365349072765e-14,
+   "mult": 100.0,
+   "line": 1.1128365349072764e-12,
+   "note": "identity / exact rows",
+   "plant_min": 0.005363165904074138,
+   "window_ok": true
+  },
+  "hold_scale_per_role": {
+   "kind": "max",
+   "floor": 7.923642944781283e-17,
+   "mult": 100.0,
+   "line": 7.923642944781283e-15,
+   "note": "identity / exact rows"
+  },
+  "K_inertia_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count",
+   "plant_min": 54.0,
+   "window_ok": true
+  },
+  "dead_velocity_rows": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "saddle_S_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "pressure_nulls": {
+   "kind": "eq",
+   "line": {
+    "centred": 11.0,
+    "off": 6.0
+   },
+   "note": "count"
+  },
+  "G_nulls_dg": {
+   "kind": "eq",
+   "line": {
+    "centred": 1.0,
+    "off": 1.0
+   },
+   "note": "count"
+  },
+  "K0_rim_tiling": {
+   "kind": "max",
+   "floor": 1.9335242024377447e-14,
+   "mult": 100.0,
+   "line": 1.9335242024377445e-12,
+   "note": "identity / exact rows"
+  },
+  "dup_rows": {
+   "kind": "eq",
+   "line": {
+    "centred": 0.0,
+    "off": 0.0
+   },
+   "note": "count"
+  }
+ },
+ "micro:fold_liftsub_S": {
+  "K0_closure": {
+   "kind": "max",
+   "floor": 4.839312371818358e-15,
+   "mult": 100.0,
+   "line": 4.839312371818358e-13,
+   "note": "identity / exact rows"
+  },
+  "K0_volumes_nonpos": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "K0_rim_tiling": {
+   "kind": "max",
+   "floor": 1.9845052800243152e-14,
+   "mult": 100.0,
+   "line": 1.9845052800243153e-12,
+   "note": "identity / exact rows",
+   "plant_min": 8.764953470838798e-08,
+   "window_ok": true
+  },
+  "K1_closure": {
+   "kind": "max",
+   "floor": 1.7346285687468588e-15,
+   "mult": 100.0,
+   "line": 1.7346285687468588e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_M": {
+   "kind": "max",
+   "floor": 3.3087596990419507e-15,
+   "mult": 100.0,
+   "line": 3.308759699041951e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_inner_skin": {
+   "kind": "max",
+   "floor": 1.1430822733309743e-15,
+   "mult": 100.0,
+   "line": 1.1430822733309743e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_rimlayer": {
+   "kind": "max",
+   "floor": 3.6679320773135256e-15,
+   "mult": 100.0,
+   "line": 3.6679320773135257e-13,
+   "note": "curved row at rounding: identity rule"
+  },
+  "K3_L_M": {
+   "kind": "max",
+   "floor": 4.0165459715840347e-14,
+   "mult": 100.0,
+   "line": 4.016545971584035e-12,
+   "note": "identity / exact rows"
+  },
+  "K3_L_R": {
+   "kind": "max",
+   "floor": 5.12126574782669e-16,
+   "mult": 100.0,
+   "line": 5.12126574782669e-14,
+   "note": "curved row at rounding: identity rule"
+  },
+  "K3_hold_own": {
+   "kind": "max",
+   "floor": 3.0178154635134314e-17,
+   "mult": 100.0,
+   "line": 3.0178154635134313e-15,
+   "note": "identity / exact rows"
+  },
+  "K5_mass_identity": {
+   "kind": "max",
+   "floor": 9.069021487088935e-16,
+   "mult": 100.0,
+   "line": 9.069021487088934e-14,
+   "note": "identity / exact rows",
+   "plant_min": 0.004022676944792225,
+   "window_ok": true
+  },
+  "L4_Pstar_raw": {
+   "kind": "max",
+   "floor": 2.422175474698571e-14,
+   "mult": 100.0,
+   "line": 2.422175474698571e-12,
+   "note": "identity / exact rows",
+   "plant_min": 0.20580203823883192,
+   "window_ok": true
+  },
+  "hold_scale_per_role": {
+   "kind": "max",
+   "floor": 7.923642944781283e-17,
+   "mult": 100.0,
+   "line": 7.923642944781283e-15,
+   "note": "identity / exact rows"
+  },
+  "K_inertia_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count",
+   "plant_min": 54.0,
+   "window_ok": true
+  },
+  "dead_velocity_rows": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "saddle_S_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "pressure_nulls": {
+   "kind": "eq",
+   "line": {
+    "off/fold_liftsub_S": 6.0
+   },
+   "note": "count"
+  },
+  "G_nulls_dg": {
+   "kind": "eq",
+   "line": {
+    "off/fold_liftsub_S": 1.0
+   },
+   "note": "count"
+  },
+  "dup_rows": {
+   "kind": "eq",
+   "line": {
+    "off/fold_liftsub_S": 0.0
+   },
+   "note": "count"
+  }
+ },
+ "micro:fold_lift_S": {
+  "K0_closure": {
+   "kind": "max",
+   "floor": 4.839312371818358e-15,
+   "mult": 100.0,
+   "line": 4.839312371818358e-13,
+   "note": "identity / exact rows"
+  },
+  "K0_volumes_nonpos": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "K0_rim_tiling": {
+   "kind": "max",
+   "floor": 1.9845052800243152e-14,
+   "mult": 100.0,
+   "line": 1.9845052800243153e-12,
+   "note": "identity / exact rows",
+   "plant_min": 8.764953470838798e-08,
+   "window_ok": true
+  },
+  "K1_closure": {
+   "kind": "max",
+   "floor": 1.7346285687468588e-15,
+   "mult": 100.0,
+   "line": 1.7346285687468588e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_M": {
+   "kind": "max",
+   "floor": 3.3087596990419507e-15,
+   "mult": 100.0,
+   "line": 3.308759699041951e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_inner_skin": {
+   "kind": "max",
+   "floor": 1.1430822733309743e-15,
+   "mult": 100.0,
+   "line": 1.1430822733309743e-13,
+   "note": "identity / exact rows"
+  },
+  "K2_P_R_rimlayer": {
+   "kind": "max",
+   "floor": 3.6679320773135256e-15,
+   "mult": 100.0,
+   "line": 3.6679320773135257e-13,
+   "note": "curved row at rounding: identity rule"
+  },
+  "K3_L_M": {
+   "kind": "max",
+   "floor": 3.900270240800985e-14,
+   "mult": 100.0,
+   "line": 3.900270240800985e-12,
+   "note": "identity / exact rows"
+  },
+  "K3_L_R": {
+   "kind": "max",
+   "floor": 5.12126574782669e-16,
+   "mult": 100.0,
+   "line": 5.12126574782669e-14,
+   "note": "curved row at rounding: identity rule"
+  },
+  "K3_hold_own": {
+   "kind": "max",
+   "floor": 3.025365751081333e-17,
+   "mult": 100.0,
+   "line": 3.0253657510813327e-15,
+   "note": "identity / exact rows"
+  },
+  "K5_mass_identity": {
+   "kind": "max",
+   "floor": 9.069021487088935e-16,
+   "mult": 100.0,
+   "line": 9.069021487088934e-14,
+   "note": "identity / exact rows",
+   "plant_min": 0.004022676944792225,
+   "window_ok": true
+  },
+  "L4_Pstar_raw": {
+   "kind": "max",
+   "floor": 2.422175474698571e-14,
+   "mult": 100.0,
+   "line": 2.422175474698571e-12,
+   "note": "identity / exact rows",
+   "plant_min": 0.20580203823883192,
+   "window_ok": true
+  },
+  "hold_scale_per_role": {
+   "kind": "max",
+   "floor": 7.923642944781283e-17,
+   "mult": 100.0,
+   "line": 7.923642944781283e-15,
+   "note": "identity / exact rows"
+  },
+  "K_inertia_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count",
+   "plant_min": 54.0,
+   "window_ok": true
+  },
+  "dead_velocity_rows": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "saddle_S_neg": {
+   "kind": "max",
+   "line": 0.0,
+   "note": "count"
+  },
+  "pressure_nulls": {
+   "kind": "eq",
+   "line": {
+    "off/fold_lift_S": 6.0
+   },
+   "note": "count"
+  },
+  "G_nulls_dg": {
+   "kind": "eq",
+   "line": {
+    "off/fold_lift_S": 1.0
+   },
+   "note": "count"
+  },
+  "dup_rows": {
+   "kind": "eq",
+   "line": {
+    "off/fold_lift_S": 0.0
+   },
+   "note": "count"
+  }
+ }
+}

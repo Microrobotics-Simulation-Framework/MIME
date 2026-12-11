@@ -1,0 +1,1 @@
+{"allow": ["fold_floor", "skin"], "arms": ["S"], "c": 0.2, "dtypes": ["float64"], "hM": 1.0, "ny": 8, "refusal_expected": false, "stages": ["build", "plant", "face", "locate", "held"], "n": 4, "poses": [["p1", {"cy": 0.0, "cz": 0.0, "xbs": [0.0]}]], "seam": "H2", "tag": "u4_p1_n4", "uniform": 4}
