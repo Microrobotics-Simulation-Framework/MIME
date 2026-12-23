@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-23T19:39:57+00:00, committed before the probe ran: diag probe sc25b-c, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q0": "python spike.py 2 1.215 .001 38 direct=1 ng=12,qtol=1e-6 threads=2",
+   "q1": "python spike.py 2 1.215 .0005 72 direct=1",
+   "q2": "python spike.py 2 1.215 .002 22 direct=1 ng=12,qtol=1e-6",
+   "q3": "python spike.py 2 1.215 .001 38 ng=12 qtol=1e-6 h=.5,scale=.5"
+  },
+  "files": [
+   "a.json",
+   "b.json",
+   "c.json",
+   "cases2.py",
+   "cases25.py",
+   "d.json",
+   "e.json",
+   "f.json",
+   "front.py",
+   "geo.py",
+   "h.json",
+   "l.json",
+   "model.py",
+   "motion.py",
+   "n.json",
+   "n2.json",
+   "p.json",
+   "place.py",
+   "s.json",
+   "softmove.py",
+   "solve.py",
+   "space.py",
+   "spike.py",
+   "t.json",
+   "y.json",
+   "y1.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "67063cae1e5da0fff2240c87ed1744bde7ee38790bbe10bd9a473da6e3aa7f8c",
+   "seat_commit": "ad69ca964debe0d0b993eca545d2e033e29d1073",
+   "committed": "2026-12-23T19:39:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
