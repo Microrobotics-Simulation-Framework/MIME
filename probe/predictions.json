@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-23T12:07:59+00:00, committed before the probe ran: diag probe ref25-s6f, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f_1": "python spin6.py S6f.N1,4,2,.8,.2,bdf2,.3 S6f.N1,4,2,.8,.2,bdf2,.5",
+   "f_2": "python spin6.py S6f.N1,4,2,.8,.1,bdf2,.3",
+   "f_3": "python spin6.py S6f.N1,5,1.6,.65,.2,bdf2,.3",
+   "f_4": "python spin6.py S6f.N1,4,2,.8,1,be,.3 S6f.N1,4,2,.8,.5,be,.3 S6f.N1,4,2,.8,.25,be,.3",
+   "f_5": "python spin6.py S6f.N0.1,4,2,.8,.1,be,.3",
+   "f_6": "python spin6.py S6f.N0.1,3,2,.8,.05,be,.3"
+  },
+  "files": [
+   "cases25.py",
+   "common.py",
+   "ends.json",
+   "fem25.py",
+   "spin6.py"
+  ],
+  "python": "3.13.18",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "mkl==2026.3.0",
+   "netgen-mesher==6.2.2608",
+   "netgen_occt==7.8.1",
+   "ngsolve==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libgl1",
+   "libglu1-mesa",
+   "libgomp1",
+   "libx11-6",
+   "libxmu6"
+  ],
+  "threads": 1,
+  "env": [
+   "MKL_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "467c814dba9c5c54702ba6874b2a2e9829b6fcf1cda8e2c3118e2f9032034b81",
+   "seat_commit": "648356331f5d3d358f2a80e7ae6c207a23d1af62",
+   "committed": "2026-12-23T12:07:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
