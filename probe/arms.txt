@@ -1,0 +1,13 @@
+s0
+z0
+v2
+e8
+kb
+m12
+m3
+kd
+kh
+kr
+n0
+nd
+nm
