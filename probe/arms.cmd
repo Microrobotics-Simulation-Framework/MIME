@@ -1,0 +1,13 @@
+b0	python sd_run.py b0.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4
+dt2	python sd_run.py dt2.jsonl --case S6d.soft0.3 --pose 0 --dt .02 --steps 100 --budget 3000 --dump 10 --set threads=4
+ds2	python sd_run.py ds2.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,ds=.2
+mp12	python sd_run.py mp12.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,mp=12
+cap	python sd_run.py cap.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,nit=2000
+k0	python sd_run.py k0.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,K_max=0
+nor	python sd_run.py nor.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,ridge=0,kinks=0
+h2	python sd_run.py h2.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,h=.5
+p1	python sd_run.py p1.jsonl --case S6d.soft0.3 --pose 1 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4
+e0	python sd_run.py e0.jsonl --case S6d.soft0.4999 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4
+e1	python sd_run.py e1.jsonl --case S6d.soft0.4999 --pose 0 --dt .02 --steps 100 --budget 3000 --dump 10 --set threads=4
+e2	python sd_run.py e2.jsonl --case S6d.soft0.4999 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,mp=12
+g0	python sd_run.py g0.jsonl --case S6g --pose 0 --dt .04 --steps 125 --budget 3000 --dump 5 --set threads=4
