@@ -1,0 +1,16 @@
+k.03_m3_p0	python fb.py --h 1 --ecc 3.97 --pose 0 --lev 3 --m 3 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.03_m3_p0.json
+k.03_m4_p0	python fb.py --h 1 --ecc 3.97 --pose 0 --lev 3 --m 4 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.03_m4_p0.json
+k.1_m4_p0	python fb.py --h 1 --ecc 3.9 --pose 0 --lev 2 --m 4 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.1_m4_p0.json
+k.1_m6_p0	python fb.py --h 1 --ecc 3.9 --pose 0 --lev 2 --m 6 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.1_m6_p0.json
+k.03_m3_p1	python fb.py --h 1 --ecc 3.97 --pose 1 --lev 3 --m 3 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.03_m3_p1.json
+k.03_m4_p1	python fb.py --h 1 --ecc 3.97 --pose 1 --lev 3 --m 4 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.03_m4_p1.json
+k.1_m4_p1	python fb.py --h 1 --ecc 3.9 --pose 1 --lev 2 --m 4 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.1_m4_p1.json
+k.1_m6_p1	python fb.py --h 1 --ecc 3.9 --pose 1 --lev 2 --m 6 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.1_m6_p1.json
+k.03_m3_p2	python fb.py --h 1 --ecc 3.97 --pose 2 --lev 3 --m 3 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.03_m3_p2.json
+k.03_m4_p2	python fb.py --h 1 --ecc 3.97 --pose 2 --lev 3 --m 4 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.03_m4_p2.json
+k.1_m4_p2	python fb.py --h 1 --ecc 3.9 --pose 2 --lev 2 --m 4 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.1_m4_p2.json
+k.1_m6_p2	python fb.py --h 1 --ecc 3.9 --pose 2 --lev 2 --m 6 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.1_m6_p2.json
+k.03_m3_p3	python fb.py --h 1 --ecc 3.97 --pose 3 --lev 3 --m 3 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.03_m3_p3.json
+k.03_m4_p3	python fb.py --h 1 --ecc 3.97 --pose 3 --lev 3 --m 4 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.03_m4_p3.json
+k.1_m4_p3	python fb.py --h 1 --ecc 3.9 --pose 3 --lev 2 --m 4 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.1_m4_p3.json
+k.1_m6_p3	python fb.py --h 1 --ecc 3.9 --pose 3 --lev 2 --m 6 --lk form --iface 3 --patch cell+star --do sad --loads load --maxit 400 --out out/k.1_m6_p3.json
