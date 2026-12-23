@@ -1,0 +1,12 @@
+eg2w0	python chain.py eg2w0.jsonl --case S6b.N0.1 --poses 0 --dt .001 --tag s --set threads=4 --budget 3150
+eg2w1	python chain.py eg2w1.jsonl --case S6b.N0.1 --poses 1 --dt .001 --tag s --set threads=4 --budget 3150
+eg2w2	python chain.py eg2w2.jsonl --case S6b.N0.1 --poses 2 --dt .001 --tag s --set threads=4 --budget 3150
+eg2w3	python chain.py eg2w3.jsonl --case S6b.N0.1 --poses 3 --dt .001 --tag s --set threads=4 --budget 3150
+eg2w4	python chain.py eg2w4.jsonl --case S6b.N0.1 --poses 4 --dt .001 --tag s --set threads=4 --budget 3150
+eg2w5	python chain.py eg2w5.jsonl --case S6b.N0.1 --poses 5 --dt .001 --tag s --set threads=4 --budget 3150
+eg2x0	python chain.py eg2x0.jsonl --case S6f.N1 --poses 0 --dt .25 --tag s --set threads=4 --budget 3150
+eg2x1	python chain.py eg2x1.jsonl --case S6f.N1 --poses 1 --dt .25 --tag s --set threads=4 --budget 3150
+eg2x2	python chain.py eg2x2.jsonl --case S6f.N1 --poses 2 --dt .25 --tag s --set threads=4 --budget 3150
+eg2x3	python chain.py eg2x3.jsonl --case S6f.N1 --poses 3 --dt .25 --tag s --set threads=4 --budget 3150
+eg2x4	python chain.py eg2x4.jsonl --case S6f.N1 --poses 4 --dt .25 --tag s --set threads=4 --budget 3150
+eg2x5	python chain.py eg2x5.jsonl --case S6f.N1 --poses 5 --dt .25 --tag s --set threads=4 --budget 3150
