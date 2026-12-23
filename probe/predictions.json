@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-23T10:23:15+00:00, committed before the probe ran: diag probe bld25-rec1, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bld25",
+  "arms": {
+   "recS1": "python records.py recS1.jsonl --letter S1 --poses public,named --procs 3",
+   "recS2": "python records.py recS2.jsonl --letter S2 --poses public,named --procs 3",
+   "recS3": "python records.py recS3.jsonl --letter S3 --poses public,named --procs 3",
+   "recS5": "python records.py recS5.jsonl --letter S5 --poses public,named --procs 3",
+   "sharp7": "python records.py sharp7.jsonl --letter S2 --poses public,named --procs 2 --sharp 0",
+   "sharp8": "python records.py sharp8.jsonl --letter S2 --poses public,named --procs 1 --sharp 1",
+   "sharp9a": "python records.py sharp9a.jsonl --letter S2 --poses public,named --procs 1 --sharp 2 --part 0/2",
+   "sharp9b": "python records.py sharp9b.jsonl --letter S2 --poses public,named --procs 1 --sharp 2 --part 1/2",
+   "half1": "python records.py half1.jsonl --letter S1,S5 --poses three --procs 2 --arms h=.5,scale=.5",
+   "half2": "python records.py half2.jsonl --letter S2,S3 --poses two --procs 1 --arms h=.5,scale=.5"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "place.py",
+   "records.py",
+   "run25.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e650ef377c28e4f983edfbad32d1ab8b9b1423fc023a45ff1ef3f4b260aa0417",
+   "seat_commit": "1ac16682a2d52e20218e9fbda62b30ca5bc6fbb2",
+   "committed": "2026-12-23T10:23:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
