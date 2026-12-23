@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-23T09:43:14+00:00, committed before the probe ran: diag probe s3b-b, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3b",
+  "arms": {
+   "b0_h1": "python fb.py --h 1 --pose 0 --patch blk --out out/b0_h1.json",
+   "b1_h1": "python fb.py --h 1 --pose 1 --patch blk --out out/b1_h1.json",
+   "b2_h1": "python fb.py --h 1 --pose 2 --patch blk --out out/b2_h1.json",
+   "b3_h1": "python fb.py --h 1 --pose 3 --patch blk --out out/b3_h1.json",
+   "b4_h1": "python fb.py --h 1 --pose 4 --patch blk --out out/b4_h1.json",
+   "b5_h1": "python fb.py --h 1 --pose 5 --patch blk --out out/b5_h1.json",
+   "b6_h1": "python fb.py --h 1 --pose 6 --patch blk --out out/b6_h1.json",
+   "b7_h1": "python fb.py --h 1 --pose 7 --patch blk --out out/b7_h1.json",
+   "b8_h1": "python fb.py --h 1 --pose 8 --patch blk --out out/b8_h1.json",
+   "b9_h1": "python fb.py --h 1 --pose 9 --patch blk --out out/b9_h1.json",
+   "b10_h1": "python fb.py --h 1 --pose 10 --patch blk --out out/b10_h1.json",
+   "b11_h1": "python fb.py --h 1 --pose 11 --patch blk --out out/b11_h1.json",
+   "b12_h1": "python fb.py --h 1 --pose 12 --patch blk --out out/b12_h1.json",
+   "b13_h1": "python fb.py --h 1 --pose 13 --patch blk --out out/b13_h1.json",
+   "b14_h1": "python fb.py --h 1 --pose 14 --patch blk --out out/b14_h1.json",
+   "b15_h1": "python fb.py --h 1 --pose 15 --patch blk --out out/b15_h1.json"
+  },
+  "files": [
+   "core.py",
+   "fb.py",
+   "poses.py",
+   "refs.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "MKL_NUM_THREADS=2"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "42af95c3a78f6d6306de1d4eb903bc16449f3cb72eb4bf9a39109c00cf29ce17",
+   "seat_commit": "1db604655b0facb95f60345f7c24217c42cb9f8a",
+   "committed": "2026-12-23T09:42:35+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
