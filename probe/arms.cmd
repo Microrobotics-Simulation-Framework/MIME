@@ -1,0 +1,16 @@
+b0_h1	python fb.py --h 1 --pose 0 --patch blk --out out/b0_h1.json
+b1_h1	python fb.py --h 1 --pose 1 --patch blk --out out/b1_h1.json
+b2_h1	python fb.py --h 1 --pose 2 --patch blk --out out/b2_h1.json
+b3_h1	python fb.py --h 1 --pose 3 --patch blk --out out/b3_h1.json
+b4_h1	python fb.py --h 1 --pose 4 --patch blk --out out/b4_h1.json
+b5_h1	python fb.py --h 1 --pose 5 --patch blk --out out/b5_h1.json
+b6_h1	python fb.py --h 1 --pose 6 --patch blk --out out/b6_h1.json
+b7_h1	python fb.py --h 1 --pose 7 --patch blk --out out/b7_h1.json
+b8_h1	python fb.py --h 1 --pose 8 --patch blk --out out/b8_h1.json
+b9_h1	python fb.py --h 1 --pose 9 --patch blk --out out/b9_h1.json
+b10_h1	python fb.py --h 1 --pose 10 --patch blk --out out/b10_h1.json
+b11_h1	python fb.py --h 1 --pose 11 --patch blk --out out/b11_h1.json
+b12_h1	python fb.py --h 1 --pose 12 --patch blk --out out/b12_h1.json
+b13_h1	python fb.py --h 1 --pose 13 --patch blk --out out/b13_h1.json
+b14_h1	python fb.py --h 1 --pose 14 --patch blk --out out/b14_h1.json
+b15_h1	python fb.py --h 1 --pose 15 --patch blk --out out/b15_h1.json
