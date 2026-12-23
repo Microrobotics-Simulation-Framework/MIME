@@ -1,0 +1,16 @@
+ha0
+hb0
+hc0
+hd0
+ha1
+hb1
+hc1
+hd1
+ha3
+hb3
+hc3
+hd3
+ha8
+hb8
+hc8
+hd8
