@@ -1,0 +1,102 @@
+[
+ {
+  "path": "cases2.py",
+  "sha256_local": "0024632896ed88e4b3dd2cb50e4c42b5791fd6e2aef8f40445982b99acc16bd1",
+  "sha256_copied": "0024632896ed88e4b3dd2cb50e4c42b5791fd6e2aef8f40445982b99acc16bd1"
+ },
+ {
+  "path": "cases25.py",
+  "sha256_local": "af9d7b110bddb9ba5e4320eb58b8b4edfe1af2b35cf2f8aa6da002fbc1e3319f",
+  "sha256_copied": "af9d7b110bddb9ba5e4320eb58b8b4edfe1af2b35cf2f8aa6da002fbc1e3319f"
+ },
+ {
+  "path": "ct.json",
+  "sha256_local": "da1f39a4554a40504355ae55d9a6701d769f12cef836ac245afe1698b97df938",
+  "sha256_copied": "da1f39a4554a40504355ae55d9a6701d769f12cef836ac245afe1698b97df938"
+ },
+ {
+  "path": "front.py",
+  "sha256_local": "d00465c44f413f0ea006d85e24213db88d33b395e351b6d052a7876ee621505c",
+  "sha256_copied": "d00465c44f413f0ea006d85e24213db88d33b395e351b6d052a7876ee621505c"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "e05626574856de81e11b76accd9c199a4aa60be5a60aa3a6697717e4795997bc",
+  "sha256_copied": "e05626574856de81e11b76accd9c199a4aa60be5a60aa3a6697717e4795997bc"
+ },
+ {
+  "path": "go.py",
+  "sha256_local": "eba1488dcbed0b79df768023f18490427f00f9d2334dd2dbbc8eb00703e19294",
+  "sha256_copied": "eba1488dcbed0b79df768023f18490427f00f9d2334dd2dbbc8eb00703e19294"
+ },
+ {
+  "path": "ha.json",
+  "sha256_local": "8e1665564dd5ff1c57ee231e822c313f960a8adff7a5464761013e5fe88837bc",
+  "sha256_copied": "8e1665564dd5ff1c57ee231e822c313f960a8adff7a5464761013e5fe88837bc"
+ },
+ {
+  "path": "hb.json",
+  "sha256_local": "b65d7fa48912b2b0d0ee3e625e4145a2f349799341c5585a0068b18452404f8f",
+  "sha256_copied": "b65d7fa48912b2b0d0ee3e625e4145a2f349799341c5585a0068b18452404f8f"
+ },
+ {
+  "path": "hc.json",
+  "sha256_local": "3057b88f1c0ac778053199aabaa2bd52d8a06ff57c2561988a20defcf26287a1",
+  "sha256_copied": "3057b88f1c0ac778053199aabaa2bd52d8a06ff57c2561988a20defcf26287a1"
+ },
+ {
+  "path": "hd.json",
+  "sha256_local": "8da699f7da079b79c41a284cecb4fb857b671ae0d3cb5cc5eab6ebe7b786ea95",
+  "sha256_copied": "8da699f7da079b79c41a284cecb4fb857b671ae0d3cb5cc5eab6ebe7b786ea95"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "2ec76ea751f5e5c86e5f579eb4509e6f29d2bfbef22d3644508e219a6b029851",
+  "sha256_copied": "2ec76ea751f5e5c86e5f579eb4509e6f29d2bfbef22d3644508e219a6b029851"
+ },
+ {
+  "path": "na.json",
+  "sha256_local": "16ca79a9399dc1ddd1ee6f8e8993fe73956aa13cd50181c5d72c2a99c4e6e80d",
+  "sha256_copied": "16ca79a9399dc1ddd1ee6f8e8993fe73956aa13cd50181c5d72c2a99c4e6e80d"
+ },
+ {
+  "path": "nb.json",
+  "sha256_local": "feb38269d1d83f3775a6c5e5e8d6f76154424979704107fce7254638e2ec2193",
+  "sha256_copied": "feb38269d1d83f3775a6c5e5e8d6f76154424979704107fce7254638e2ec2193"
+ },
+ {
+  "path": "place.py",
+  "sha256_local": "e799cb94dd380805c4861cf8793309016d8a511ef3353ee5964163ab069677c1",
+  "sha256_copied": "e799cb94dd380805c4861cf8793309016d8a511ef3353ee5964163ab069677c1"
+ },
+ {
+  "path": "run25.py",
+  "sha256_local": "3ca2dacac6f746d49d5b682db897cd385701b51e5a883043bcc0ab3297c3a0f6",
+  "sha256_copied": "3ca2dacac6f746d49d5b682db897cd385701b51e5a883043bcc0ab3297c3a0f6"
+ },
+ {
+  "path": "sa.json",
+  "sha256_local": "31e16be4a5031cb2ce8fd84058478af2e9063f764ddcf1e62318e7f982272f0c",
+  "sha256_copied": "31e16be4a5031cb2ce8fd84058478af2e9063f764ddcf1e62318e7f982272f0c"
+ },
+ {
+  "path": "sb.json",
+  "sha256_local": "e5f1b743a320f45ea339d98a8d63f6c2230fa82806870248a1b3faf1dd425e75",
+  "sha256_copied": "e5f1b743a320f45ea339d98a8d63f6c2230fa82806870248a1b3faf1dd425e75"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "3debc9051b3a6a049ee4ffefd9f8a590a2f8f4a58fcb7c07951ceadfb03d324e",
+  "sha256_copied": "3debc9051b3a6a049ee4ffefd9f8a590a2f8f4a58fcb7c07951ceadfb03d324e"
+ },
+ {
+  "path": "space.py",
+  "sha256_local": "94dd7dbab331674b3f77e82669d8e52e152b352a1b6ff45c21573df86215e082",
+  "sha256_copied": "94dd7dbab331674b3f77e82669d8e52e152b352a1b6ff45c21573df86215e082"
+ },
+ {
+  "path": "st.json",
+  "sha256_local": "3afae3a270cc553f80586f07bacd98296b9ddf582a09be7bc889d040bbb7d0c5",
+  "sha256_copied": "3afae3a270cc553f80586f07bacd98296b9ddf582a09be7bc889d040bbb7d0c5"
+ }
+]
