@@ -1,0 +1,14 @@
+a4	python jump.py j.jsonl disc:0.01 0,0 BKZ q=.25 0.443630 1.397052 0.359369
+b4	python jump.py j.jsonl disc:0.01 0,0 BKZ q=.25 0.345629 0.579348 0.415842
+c4	python jump.py j.jsonl disc:0.01 0,0 BKZ q=.25 1.018511 0.257659 1.327944
+d4	python jump.py j.jsonl disc:0.01 0,0 BKZ q=.25 1.275639 0.103873 0.841809
+v4	python jump.py j.jsonl disc:0.01 0,0 BKZ q=.25 0.7853981633974483
+x4	python jump.py j.jsonl disc:0.01 5,0 BKZ q=.25 0.443630 1.397052 0.359369 0.345629
+g4	python jump.py j.jsonl disc:0.1 0,0 BKZ q=.25 n6
+h4	python jump.py j.jsonl disc:0.1 5,0 BKZ q=.25 n6
+g2	python jump.py j.jsonl disc:0.1 0,0 BKZ q=.5 n6
+h2	python jump.py j.jsonl disc:0.1 5,0 BKZ q=.5 n6
+e4	python jump.py j.jsonl disc:0.01 face:0 BKZ q=.25 n4
+f4	python jump.py j.jsonl disc:0.01 face:0.3 BKZ q=.25 n4
+s4	python jump.py j.jsonl disc:11.9:0.1 face:0 BKZ q=.25 n4
+t4	python jump.py j.jsonl disc:11.9:0.1 face:1 BKZ q=.25 n4
