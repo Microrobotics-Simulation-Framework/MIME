@@ -1,0 +1,14 @@
+c_disc_rho0_3
+c_disc_rho1_0
+c_disc_rho3_0
+c_stadium_rho0_3
+c_stadium_rho1_0
+c_stadium_rho3_0
+d_soft0_3
+d_soft0_4999
+d_shape
+b_1
+b_2
+b_3
+g_1
+g_2
