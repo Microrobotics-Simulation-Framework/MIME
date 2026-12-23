@@ -1,0 +1,12 @@
+s7a	python go.py s7.json s7a.jsonl --part 0/2 --procs 2
+s7b	python go.py s7.json s7b.jsonl --part 1/2 --procs 2
+s8a	python go.py s8.json s8a.jsonl --part 0/4 --procs 1
+s8b	python go.py s8.json s8b.jsonl --part 1/4 --procs 1
+s8c	python go.py s8.json s8c.jsonl --part 2/4 --procs 1
+s8d	python go.py s8.json s8d.jsonl --part 3/4 --procs 1
+s9a	python go.py s9.json s9a.jsonl --part 0/6 --procs 1
+s9b	python go.py s9.json s9b.jsonl --part 1/6 --procs 1
+s9c	python go.py s9.json s9c.jsonl --part 2/6 --procs 1
+s9d	python go.py s9.json s9d.jsonl --part 3/6 --procs 1
+s9e	python go.py s9.json s9e.jsonl --part 4/6 --procs 1
+s9f	python go.py s9.json s9f.jsonl --part 5/6 --procs 1
