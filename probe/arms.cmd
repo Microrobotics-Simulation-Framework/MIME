@@ -1,0 +1,16 @@
+f0	python fb.py --h 1 --pose 0 --patch cell+star --f32 1 --maxit 120 --out out/f0.json
+f1	python fb.py --h 1 --pose 1 --patch cell+star --f32 1 --maxit 120 --out out/f1.json
+f2	python fb.py --h 1 --pose 2 --patch cell+star --f32 1 --maxit 120 --out out/f2.json
+f3	python fb.py --h 1 --pose 3 --patch cell+star --f32 1 --maxit 120 --out out/f3.json
+f4	python fb.py --h 1 --pose 4 --patch cell+star --f32 1 --maxit 120 --out out/f4.json
+f5	python fb.py --h 1 --pose 5 --patch cell+star --f32 1 --maxit 120 --out out/f5.json
+f6	python fb.py --h 1 --pose 6 --patch cell+star --f32 1 --maxit 120 --out out/f6.json
+f7	python fb.py --h 1 --pose 7 --patch cell+star --f32 1 --maxit 120 --out out/f7.json
+f8	python fb.py --h 1 --pose 8 --patch cell+star --f32 1 --maxit 120 --out out/f8.json
+f9	python fb.py --h 1 --pose 9 --patch cell+star --f32 1 --maxit 120 --out out/f9.json
+f10	python fb.py --h 1 --pose 10 --patch cell+star --f32 1 --maxit 120 --out out/f10.json
+f11	python fb.py --h 1 --pose 11 --patch cell+star --f32 1 --maxit 120 --out out/f11.json
+f12	python fb.py --h 1 --pose 12 --patch cell+star --f32 1 --maxit 120 --out out/f12.json
+f13	python fb.py --h 1 --pose 13 --patch cell+star --f32 1 --maxit 120 --out out/f13.json
+f14	python fb.py --h 1 --pose 14 --patch cell+star --f32 1 --maxit 120 --out out/f14.json
+f15	python fb.py --h 1 --pose 15 --patch cell+star --f32 1 --maxit 120 --out out/f15.json
