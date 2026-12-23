@@ -1,0 +1,16 @@
+i.03_p0	python fb.py --h 1 --ecc 3.97 --pose 0 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p0.json
+i.03_p1	python fb.py --h 1 --ecc 3.97 --pose 1 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p1.json
+i.03_p2	python fb.py --h 1 --ecc 3.97 --pose 2 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p2.json
+i.03_p3	python fb.py --h 1 --ecc 3.97 --pose 3 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p3.json
+i.03_p4	python fb.py --h 1 --ecc 3.97 --pose 4 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p4.json
+i.03_p5	python fb.py --h 1 --ecc 3.97 --pose 5 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p5.json
+i.03_p6	python fb.py --h 1 --ecc 3.97 --pose 6 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p6.json
+i.03_p7	python fb.py --h 1 --ecc 3.97 --pose 7 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p7.json
+i.03_p8	python fb.py --h 1 --ecc 3.97 --pose 8 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p8.json
+i.03_p9	python fb.py --h 1 --ecc 3.97 --pose 9 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p9.json
+i.03_p10	python fb.py --h 1 --ecc 3.97 --pose 10 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p10.json
+i.03_p11	python fb.py --h 1 --ecc 3.97 --pose 11 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p11.json
+i.03_p12	python fb.py --h 1 --ecc 3.97 --pose 12 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p12.json
+i.03_p13	python fb.py --h 1 --ecc 3.97 --pose 13 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p13.json
+i.03_p14	python fb.py --h 1 --ecc 3.97 --pose 14 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p14.json
+i.03_p15	python fb.py --h 1 --ecc 3.97 --pose 15 --lev 2 --m 6 --lk form --iface 2 --patch cell+star --do sad --loads load --maxit 300 --out out/i.03_p15.json
