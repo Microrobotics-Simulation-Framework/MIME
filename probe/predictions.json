@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-23T03:20:30+01:00, committed before the probe ran: diag probe stabp2-a1, 39 arm(s) on GitHub runners",
+ "labels": "written by diag_probe.sh; the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "stab_p2",
+  "arms": {
+   "smoke": "python p2.py smoke.jsonl '{\"h\": 2, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"box\": 6.0}'",
+   "w3closed": "python p2.py w3closed.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": false, \"bub\": false, \"anat\": true, \"sides\": [\"left\", \"right\", \"bottom\", \"top\"]}'",
+   "w3closedb": "python p2.py w3closedb.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": false, \"bub\": true, \"anat\": true, \"sides\": [\"left\", \"right\", \"bottom\", \"top\"]}'",
+   "o12_m_f1_b0_h2": "python p2.py o12_m_f1_b0_h2.jsonl '{\"h\": 2, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f1_b1_h2": "python p2.py o12_m_f1_b1_h2.jsonl '{\"h\": 2, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f0_b0_h2": "python p2.py o12_m_f0_b0_h2.jsonl '{\"h\": 2, \"off\": 1, \"kind\": \"m\", \"film\": false, \"bub\": false, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f0_b1_h2": "python p2.py o12_m_f0_b1_h2.jsonl '{\"h\": 2, \"off\": 1, \"kind\": \"m\", \"film\": false, \"bub\": true, \"anat\": true, \"nmode\": 6}'",
+   "g12_m_b0_h2": "python p2.py g12_m_b0_h2.jsonl '{\"h\": 2, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"nmode\": 6, \"gap\": 0.01}'",
+   "g12_m_b1_h2": "python p2.py g12_m_b1_h2.jsonl '{\"h\": 2, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"nmode\": 6, \"gap\": 0.01}'",
+   "g12_n_b0_h2": "python p2.py g12_n_b0_h2.jsonl '{\"h\": 2, \"off\": 1, \"kind\": \"n\", \"film\": true, \"bub\": false, \"anat\": true, \"gap\": 0.01}'",
+   "o12_m_f1_b0_h1": "python p2.py o12_m_f1_b0_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f1_b1_h1": "python p2.py o12_m_f1_b1_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f0_b0_h1": "python p2.py o12_m_f0_b0_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": false, \"bub\": false, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f0_b1_h1": "python p2.py o12_m_f0_b1_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": false, \"bub\": true, \"anat\": true, \"nmode\": 6}'",
+   "g12_m_b0_h1": "python p2.py g12_m_b0_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"nmode\": 6, \"gap\": 0.01}'",
+   "g12_m_b1_h1": "python p2.py g12_m_b1_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"nmode\": 6, \"gap\": 0.01}'",
+   "g12_n_b0_h1": "python p2.py g12_n_b0_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"n\", \"film\": true, \"bub\": false, \"anat\": true, \"gap\": 0.01}'",
+   "o12_m_f1_b0_h05": "python p2.py o12_m_f1_b0_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f1_b1_h05": "python p2.py o12_m_f1_b1_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f0_b0_h05": "python p2.py o12_m_f0_b0_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": false, \"bub\": false, \"anat\": true, \"nmode\": 6}'",
+   "o12_m_f0_b1_h05": "python p2.py o12_m_f0_b1_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": false, \"bub\": true, \"anat\": true, \"nmode\": 6}'",
+   "g12_m_b0_h05": "python p2.py g12_m_b0_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"nmode\": 6, \"gap\": 0.01}'",
+   "g12_m_b1_h05": "python p2.py g12_m_b1_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"nmode\": 6, \"gap\": 0.01}'",
+   "g12_n_b0_h05": "python p2.py g12_n_b0_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"n\", \"film\": true, \"bub\": false, \"anat\": true, \"gap\": 0.01}'",
+   "o12_n_f1_b1_h1": "python p2.py o12_n_f1_b1_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"n\", \"film\": true, \"bub\": true, \"anat\": true}'",
+   "o12_n_f1_b0_h1": "python p2.py o12_n_f1_b0_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"n\", \"film\": true, \"bub\": false, \"anat\": true}'",
+   "o12_m_f1_b1_h1_off2": "python p2.py o12_m_f1_b1_h1_off2.jsonl '{\"h\": 1, \"off\": 2, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true}'",
+   "o6_m_f1_b0_h1": "python p2.py o6_m_f1_b0_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"box\": 6.0}'",
+   "g6_m_b0_h1": "python p2.py g6_m_b0_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"box\": 6.0, \"R\": 3.0, \"gap\": 0.01}'",
+   "o6_m_f1_b1_h1": "python p2.py o6_m_f1_b1_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"box\": 6.0}'",
+   "g6_m_b1_h1": "python p2.py g6_m_b1_h1.jsonl '{\"h\": 1, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"box\": 6.0, \"R\": 3.0, \"gap\": 0.01}'",
+   "o6_m_f1_b0_h05": "python p2.py o6_m_f1_b0_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"box\": 6.0}'",
+   "g6_m_b0_h05": "python p2.py g6_m_b0_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"box\": 6.0, \"R\": 3.0, \"gap\": 0.01}'",
+   "o6_m_f1_b1_h05": "python p2.py o6_m_f1_b1_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"box\": 6.0}'",
+   "g6_m_b1_h05": "python p2.py g6_m_b1_h05.jsonl '{\"h\": 0.5, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"box\": 6.0, \"R\": 3.0, \"gap\": 0.01}'",
+   "o6_m_f1_b0_h025": "python p2.py o6_m_f1_b0_h025.jsonl '{\"h\": 0.25, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"box\": 6.0}'",
+   "g6_m_b0_h025": "python p2.py g6_m_b0_h025.jsonl '{\"h\": 0.25, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": false, \"anat\": true, \"box\": 6.0, \"R\": 3.0, \"gap\": 0.01}'",
+   "o6_m_f1_b1_h025": "python p2.py o6_m_f1_b1_h025.jsonl '{\"h\": 0.25, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"box\": 6.0}'",
+   "g6_m_b1_h025": "python p2.py g6_m_b1_h025.jsonl '{\"h\": 0.25, \"off\": 1, \"kind\": \"m\", \"film\": true, \"bub\": true, \"anat\": true, \"box\": 6.0, \"R\": 3.0, \"gap\": 0.01}'"
+  },
+  "files": [
+   "cases.py",
+   "core.py",
+   "p2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [
+   "libc6",
+   "libgcc-s1",
+   "libstdc++6",
+   "zlib1g"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f8002606362f789c1bc07630f480ecf48257291d51f610517466cb460d8ec6f3",
+   "seat_commit": "6c9648ce11f56f0ef908a82e7745a64190ba1782",
+   "committed": "2026-12-23T03:20:12+01:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
