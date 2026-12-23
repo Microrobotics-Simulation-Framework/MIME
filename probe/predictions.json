@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-23T22:37:36+00:00, committed before the probe ran: diag probe soft25-b, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "soft25",
+  "arms": {
+   "s0": "python sd_run.py s0.jsonl --steps 25 --dump 5 --start 2:1:0.3:0 --set threads=4,K_max=0",
+   "z0": "python sd_run.py z0.jsonl --steps 25 --dump 5 --start 0:0:0.3:0.4 --set threads=4,K_max=0",
+   "v2": "python sd_run.py v2.jsonl --steps 25 --dump 5 --start 4:2:0.3:0.4 --set threads=4,K_max=0",
+   "e8": "python sd_run.py e8.jsonl --steps 25 --dump 5 --start 2:1:0.3:0.8 --set threads=4,K_max=0",
+   "kb": "python sd_run.py kb.jsonl --steps 50 --dump 5 --set threads=4,K_max=0",
+   "m12": "python sd_run.py m12.jsonl --steps 50 --dump 5 --set threads=4,K_max=0,mp=12",
+   "m3": "python sd_run.py m3.jsonl --steps 50 --dump 5 --set threads=4,K_max=0,mp=3",
+   "kd": "python sd_run.py kd.jsonl --dt .02 --steps 100 --dump 10 --set threads=4,K_max=0",
+   "kh": "python sd_run.py kh.jsonl --steps 50 --dump 5 --budget 3000 --set threads=4,K_max=0,h=.5",
+   "kr": "python sd_run.py kr.jsonl --steps 50 --dump 5 --set threads=4,K_max=0,ridge=0,kinks=0",
+   "n0": "python sd_run.py n0.jsonl --case S6d.soft0.4999 --steps 50 --dump 5 --set threads=4,K_max=0",
+   "nd": "python sd_run.py nd.jsonl --case S6d.soft0.4999 --dt .02 --steps 100 --dump 10 --set threads=4,K_max=0",
+   "nm": "python sd_run.py nm.jsonl --case S6d.soft0.4999 --steps 50 --dump 5 --set threads=4,K_max=0,mp=12"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "sd_run.py",
+   "soft.py",
+   "softmove.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "39d5e908defc33fd1c3248d9c5985d2e74c608a11ad1b19e957eaedb7c5eb1c8",
+   "seat_commit": "106cda0e38056bb3e7f2aefbf2ddafee03280849",
+   "committed": "2026-12-23T22:37:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
