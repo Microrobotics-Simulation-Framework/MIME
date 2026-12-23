@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-23T12:20:17+00:00, committed before the probe ran: diag probe bld25-s4b, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bld25",
+  "arms": {
+   "ks4disc": "python records.py ks4disc.jsonl --letter S4 --only S4.disc.nu0.3,S4.disc.nu0.45,S4.disc.nu0.4999 --poses public,named --procs 3 --arms dt=.025,direct=1",
+   "ks4w1": "python records.py ks4w1.jsonl --letter S4 --only S4.wall.g0.5.nu0.3 --poses public,named --procs 3 --arms dt=.025,direct=1",
+   "ks4w2": "python records.py ks4w2.jsonl --letter S4 --only S4.wall.g0.5.nu0.4999 --poses public,named --procs 3 --arms dt=.025,direct=1",
+   "ks4w3": "python records.py ks4w3.jsonl --letter S4 --only S4.wall.g0.1.nu0.3 --poses public,named --procs 3 --arms dt=.025,direct=1",
+   "ks4w4": "python records.py ks4w4.jsonl --letter S4 --only S4.wall.g0.1.nu0.4999 --poses public,named --procs 3 --arms dt=.025,direct=1",
+   "ks4p1": "python records.py ks4p1.jsonl --letter S4 --only S4.pair.nu0.3 --poses public,named --procs 3 --arms dt=.025,direct=1",
+   "ks4p2": "python records.py ks4p2.jsonl --letter S4 --only S4.pair.nu0.4999 --poses public,named --procs 3 --arms dt=.025,direct=1",
+   "ks4plate": "python records.py ks4plate.jsonl --letter S4 --only S4.plate --poses public,named --procs 3 --arms dt=.025,direct=1",
+   "ks4dt2": "python records.py ks4dt2.jsonl --letter S4 --poses two --procs 3 --arms dt=.05,direct=1",
+   "ks4dt1a": "python records.py ks4dt1a.jsonl --letter S4 --poses two --procs 3 --arms dt=.0125,direct=1 --part 0/2",
+   "ks4dt1b": "python records.py ks4dt1b.jsonl --letter S4 --poses two --procs 3 --arms dt=.0125,direct=1 --part 1/2",
+   "ks4spd": "python records.py ks4spd.jsonl --letter S4 --poses public --procs 3 --arms dt=1+dt=1,direct=1",
+   "ks4half": "python records.py ks4half.jsonl --letter S4 --poses two --procs 2 --arms dt=1,direct=1,h=.5,scale=.5",
+   "ks4dec1": "python records.py ks4dec1.jsonl --letter S4 --poses two --procs 3 --arms dt=1,direct=1,rho=.8+dt=1,direct=1,rho=3.2+dt=1,direct=1,gamma=1+dt=1,direct=1,gamma=4+dt=1,direct=1,kappa=4+dt=1,direct=1,kappa=16",
+   "ks4dec2": "python records.py ks4dec2.jsonl --letter S4 --poses two --procs 2 --arms dt=1,direct=1,beta=.0625+dt=1,direct=1,beta=.25+dt=1,direct=1,qtol=5e-7+dt=1,direct=1,qtol=2e-6+dt=1,direct=1,ng=16+dt=1,direct=1,ridge=0+dt=1,direct=1,K_max=0",
+   "ks4ng": "python records.py ks4ng.jsonl --letter S4 --poses two --procs 3 --arms dt=1,direct=1,ng=4",
+   "ks7s2": "python records.py ks7s2.jsonl --letter S4 --only S4.disc.nu0.3 --poses three --procs 3 --arms h=2,scale=2,dt=.025+h=1,scale=1,dt=.025",
+   "ks7s1": "python records.py ks7s1.jsonl --letter S4 --only S4.disc.nu0.3 --poses three --procs 3 --arms h=.5,scale=.5,dt=.025"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "records.py",
+   "run25.py",
+   "soft.py",
+   "softmove.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fa028023ed10c39423583e761f1535b91a4875b8817e0fb8c3ef8ce25b7d5e94",
+   "seat_commit": "52b9cbfa26489a3007c4b047c4db70a0b6e2c0b2",
+   "committed": "2026-12-23T12:20:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
