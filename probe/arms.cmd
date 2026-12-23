@@ -1,0 +1,10 @@
+j0	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j0.jsonl --part 0/10 --procs 1
+j1	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j1.jsonl --part 1/10 --procs 1
+j2	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j2.jsonl --part 2/10 --procs 1
+j3	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j3.jsonl --part 3/10 --procs 1
+j4	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j4.jsonl --part 4/10 --procs 1
+j5	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j5.jsonl --part 5/10 --procs 1
+j6	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j6.jsonl --part 6/10 --procs 1
+j7	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j7.jsonl --part 7/10 --procs 1
+j8	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j8.jsonl --part 8/10 --procs 1
+j9	mkdir -p st && cp st3/*.npz st/ && python go6.py k2.json j9.jsonl --part 9/10 --procs 1
