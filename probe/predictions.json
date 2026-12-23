@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-23T18:35:54+00:00, committed before the probe ran: diag probe bld25b-c5, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bld25",
+  "arms": {
+   "ef3c0": "python chain.py ef3c0.jsonl --case S6f.N1 --poses 0 --dt .125 --set direct=1,threads=4 --budget 3150",
+   "ef3c1": "python chain.py ef3c1.jsonl --case S6f.N1 --poses 1 --dt .125 --set direct=1,threads=4 --budget 3150",
+   "ef3c2": "python chain.py ef3c2.jsonl --case S6f.N1 --poses 2 --dt .125 --set direct=1,threads=4 --budget 3150",
+   "ef3c3": "python chain.py ef3c3.jsonl --case S6f.N1 --poses 3 --dt .125 --set direct=1,threads=4 --budget 3150",
+   "ef3c4": "python chain.py ef3c4.jsonl --case S6f.N1 --poses 4 --dt .125 --set direct=1,threads=4 --budget 3150",
+   "ef3c5": "python chain.py ef3c5.jsonl --case S6f.N1 --poses 5 --dt .125 --set direct=1,threads=4 --budget 3150"
+  },
+  "files": [
+   "cases25.py",
+   "chain.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "softmove.py",
+   "solve.py",
+   "space.py",
+   "st/S6f.N1_p0_d.125.npz",
+   "st/S6f.N1_p1_d.125.npz",
+   "st/S6f.N1_p2_d.125.npz",
+   "st/S6f.N1_p3_d.125.npz",
+   "st/S6f.N1_p4_d.125.npz",
+   "st/S6f.N1_p5_d.125.npz"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "eac4cc3fd8d674be6bfac8160fa30a874efb7b1b62bd53a0fc0619eae78148d5",
+   "seat_commit": "8f2681a6261b686985fe15e86ca4970c50a2536d",
+   "committed": "2026-12-23T18:35:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
