@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-23T17:51:14+00:00, committed before the probe ran: diag probe bld25b-c4, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bld25",
+  "arms": {
+   "ew0": "python chain.py ew0.jsonl --case S6b.N0.1 --poses 0 --dt .001 --tag s --set threads=4 --budget 3150",
+   "ex0": "python chain.py ex0.jsonl --case S6f.N1 --poses 0 --dt .25 --tag s --set threads=4 --budget 3150",
+   "ew1": "python chain.py ew1.jsonl --case S6b.N0.1 --poses 1 --dt .001 --tag s --set threads=4 --budget 3150",
+   "ex1": "python chain.py ex1.jsonl --case S6f.N1 --poses 1 --dt .25 --tag s --set threads=4 --budget 3150",
+   "ew2": "python chain.py ew2.jsonl --case S6b.N0.1 --poses 2 --dt .001 --tag s --set threads=4 --budget 3150",
+   "ex2": "python chain.py ex2.jsonl --case S6f.N1 --poses 2 --dt .25 --tag s --set threads=4 --budget 3150",
+   "ew3": "python chain.py ew3.jsonl --case S6b.N0.1 --poses 3 --dt .001 --tag s --set threads=4 --budget 3150",
+   "ex3": "python chain.py ex3.jsonl --case S6f.N1 --poses 3 --dt .25 --tag s --set threads=4 --budget 3150",
+   "ew4": "python chain.py ew4.jsonl --case S6b.N0.1 --poses 4 --dt .001 --tag s --set threads=4 --budget 3150",
+   "ex4": "python chain.py ex4.jsonl --case S6f.N1 --poses 4 --dt .25 --tag s --set threads=4 --budget 3150",
+   "ew5": "python chain.py ew5.jsonl --case S6b.N0.1 --poses 5 --dt .001 --tag s --set threads=4 --budget 3150",
+   "ex5": "python chain.py ex5.jsonl --case S6f.N1 --poses 5 --dt .25 --tag s --set threads=4 --budget 3150"
+  },
+  "files": [
+   "cases25.py",
+   "chain.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "softmove.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7c60e575f65ccd53ff85ae3bd792324b213d9299f9a105b9cf7cfbe9e866106b",
+   "seat_commit": "eeb8ae206357b86f05c5429fa861ab59c661ae0c",
+   "committed": "2026-12-23T17:51:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
