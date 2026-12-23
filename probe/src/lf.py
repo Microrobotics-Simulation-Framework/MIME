@@ -1,0 +1,185 @@
+"""lf.py (S3E): the LEAF system of S3D's span, and S3D's cycle carried into it by interpolation.
+The space is the rig's (fd.Rig, one weight, every level-k Q2 function strictly inside region k). The leaf basis of that span: one function a node of the leaf mesh
+that is no hanging node (the node's own Q2 function on every leaf cell around it, times w); a NEW node on a region's surface is no unknown and takes the coarser
+cell's interpolated value. Nothing dropped but a function that is exactly zero (no fluid in its support). No threshold.
+Assembly: each leaf cell's OWN 27 functions only (fd.asm called with the leaf as a level-0 cell of size h_K: same quadrature, same rows, same code), then the
+hanging-node gather Gm. No subtraction of functions anywhere.
+T (leaf unknowns x generating columns): a level-k function's values at the leaf nodes (chained Q2 interpolation); a surface psi is its node's leaf function.
+So S3D's generating system is D_leaf T in exact arithmetic, and S3D's cycle C (same patch index sets, built on D_leaf T) gives the leaf cycle T C T'.
+The outer iteration (MINRES, true residual every step) runs on the leaf saddle system, which has no exact dependence."""
+import numpy as np, scipy.sparse as sp, scipy.linalg as sla, time, json, argparse, types, sys
+import fd, dev, dev2, dv, poses, refs
+from core import gauss
+from solve import cg
+from sp import minres_true, first
+O3 = fd.O3
+W1 = {1: (0.375, 0.75, -0.125), 3: (-0.125, 0.75, 0.375)}
+
+def build(pose, L, m=2., r=100., doff=(0, 0, 0), h=2., ecc=3.9, two=True):
+    """dv.build, returning the direction too (the leaf assembly needs it); two = False: only the rig (no auxiliary rig with the surface nodes)"""
+    O, Dd = poses.poses(); off, d = O[pose] + h * np.array(doff, float), Dd[pose]; mid = O[pose] + (ecc + 3 + (4 - ecc) / 2) * d
+    reg = [(mid, m * h / 2**k) for k in range(1, L + 1)]; lk = [h] * (L + 1)
+    S = fd.Rig(3, 7, ecc, off, d, h, reg, lk, r, 1); S2 = fd.Rig(3, 7, ecc, off, d, h, reg, lk, r, 1, bnd=1) if two else None
+    return S, S2, d
+
+def nid(S, k, A):
+    """node id of the level-k node with absolute level-k half-cell coordinates A (n x 3): the rig's padded slot / 3"""
+    return S.sz[k] // 3 + np.ravel_multi_index(tuple(A[:, q] - 2 * S.o[k][q] + 1 for q in range(3)), S.sh[k])
+def canon(S, K, A):
+    """the same point at the COARSEST level where it is a node: (id, level, coordinates)"""
+    A = A.copy(); k = np.full(len(A), K)
+    for j in range(K, 0, -1):
+        ev = (k == j) & (A % 2 == 0).all(1); A[ev] //= 2; k[ev] -= 1
+    ids = np.empty(len(A), np.int64)
+    for j in range(K + 1):
+        q = k == j
+        if q.any(): ids[q] = nid(S, j, A[q])
+    return ids, k, A
+def surf(S, k, A):
+    """on the TRUE surface of region k (a face on the box boundary is none)"""
+    if k == 0: return np.zeros(len(A), bool)
+    nn = A - 2 * S.o[k]; n = S.n[k]; tlo = S.o[k] != 0; thi = S.o[k] + n != S.n[0] * 2**k
+    return (((nn == 0) & tlo) | ((nn == 2 * n) & thi)).any(1)
+
+class Leaf:
+    def __init__(s, S, d, phi=0, ng=4):
+        t0 = time.time(); s.S = S; L = S.L; s.r = S.r; lv = np.array([K for K, x in S.leaf]); X = np.array([x for K, x in S.leaf], np.int64); assert (np.diff(lv) >= 0).all()
+        gx, gw = gauss(ng); fx, fw = gauss(4); nl = len(lv); Re = np.empty((nl, 81, 81)); Be = np.empty((nl, 4, 81)); fe = np.empty((nl, 81)); s.vol = np.empty(nl)
+        rows, cols, vals = [], [], []
+        for K in range(L + 1):
+            q = np.flatnonzero(lv == K); nc = len(q)
+            if nc == 0: continue
+            I = X[q]; o = [np.empty((nc, 81, 81)), np.empty((nc, 4, 81)), np.empty((nc, 81)), np.empty((nc, 4)), np.empty((nc, 4)), np.empty(nc), np.empty(nc, np.int64), np.empty((nc, 3))]
+            fd.asm(I, 0, S.h0 / 2**K, S.org, S.C, S.R, np.asarray(d, float).copy(), np.array([S.lk[0]]), gx, gw, fx, fw, np.ones((nc, 1, 27)), phi, *o); assert (o[6] > 0).all()
+            Re[q] = fd.strain_root(o[0]); Be[q] = o[1]; fe[q] = o[2]; s.vol[q] = o[7][:, 0]
+            A = (2 * I[:, None, :] + O3[None]).reshape(-1, 3); loc = np.repeat(q, 27) * 27 + np.tile(np.arange(27), nc)          # local node index: 27 * leaf + a
+            hang = surf(S, K, A) & (A % 2 != 0).any(1)
+            ids, _, _ = canon(S, K, A[~hang]); rows.append(loc[~hang]); cols.append(ids); vals.append(np.ones(len(ids)))
+            for i in np.flatnonzero(hang):                                    # a new node on the region's surface: the coarser cell's interpolated value
+                opt = []
+                for c in A[i]:
+                    if c % 2 == 0: opt.append([(c // 2, 1.)])
+                    else: b = c // 4; opt.append([(2 * b + j, W1[c - 4 * b][j]) for j in range(3)])
+                P = np.array([[x[0], y[0], z[0]] for x in opt[0] for y in opt[1] for z in opt[2]], np.int64); w = np.array([x[1] * y[1] * z[1] for x in opt[0] for y in opt[1] for z in opt[2]])
+                assert not (surf(S, K - 1, P) & (P % 2 != 0).any(1)).any(), 'a hanging node whose parent hangs (coincident surfaces): not handled'
+                ids, _, _ = canon(S, K - 1, P); rows.append(np.full(len(ids), loc[i])); cols.append(ids); vals.append(w)
+        rows, cols, vals = map(np.concatenate, (rows, cols, vals)); pts, ci = np.unique(cols, return_inverse=True); npt = len(pts)
+        Gn_ = sp.csr_matrix((vals, (rows, ci)), (27 * nl, npt)); Gm = sp.kron(Gn_, sp.identity(3)).tocsr()                           # (leaf, node, component) -> (point, component)
+        Rb = sp.bsr_matrix((Re, np.arange(nl), np.arange(nl + 1)), shape=(81 * nl, 81 * nl)); Bb = sp.bsr_matrix((Be, np.arange(nl), np.arange(nl + 1)), shape=(4 * nl, 81 * nl))
+        K_ = (Rb @ Gm).tocsc(); B_ = (Bb @ Gm).tocsc(); cn = np.asarray(K_.multiply(K_).sum(0)).ravel(); act = np.flatnonzero(cn > 0)                # an exactly zero function is no unknown
+        s.pts = pts; s.act = act; s.n = len(act); s.npt = npt; s.nhang = int((np.abs(vals) != 1).sum()); s.nzero = 3 * npt - len(act)
+        K_ = K_[:, act]; B_ = B_[:, act].tocsr(); s.B = B_; s.Bt = B_.T.tocsr(); s.f = (Gm.T @ fe.ravel())[act]
+        s.D = sp.vstack([K_, np.sqrt(s.r) * B_]).tocsc(); s.D.sort_indices(); s.Dt = s.D.T; s.nk = K_.shape[0]; s.diag = np.asarray(s.D.multiply(s.D).sum(0)).ravel(); s.kdiag = cn[act]
+        s.lv = lv; s.t_asm = time.time() - t0
+    def H(s, x): return s.Dt @ (s.D @ x)
+    def A(s, x): return [s.H(x[0]) + s.Bt @ s.S.proj(x[1]), s.S.proj(s.B @ x[0])]
+    def rhs(s): return [s.f + s.r * (s.Bt @ s.S.ge), s.S.ge]
+    def drag(s, x): Dx = s.D @ x; Bx = s.B @ x; return float(s.S.e0 - 2 * s.f @ x + Dx @ Dx - s.r * Bx @ Bx)
+    def point_info(s):
+        """for every point: finest level where it is a node of the closed region, and its node id there"""
+        S = s.S; lev = np.searchsorted(S.sz // 3, s.pts, side='right') - 1; fin = np.empty(s.npt, np.int64); fid = np.empty(s.npt, np.int64)
+        for k in range(S.L + 1):
+            q = np.flatnonzero(lev == k)
+            if len(q) == 0: continue
+            A = np.array(np.unravel_index(s.pts[q] - S.sz[k] // 3, S.sh[k])).T - 1 + 2 * S.o[k]; j = np.full(len(q), k)
+            for u in range(k, S.L):
+                A2 = 2 * A; nn = A2 - 2 * S.o[u + 1]; go = (j == u) & ((nn >= 0) & (nn <= 2 * S.n[u + 1])).all(1); A = np.where(go[:, None], A2, A); j[go] += 1
+            fin[q] = j
+            for u in range(k, S.L + 1):
+                g = j == u
+                if g.any(): fid[q[g]] = nid(S, u, A[g])
+        return fin, fid
+    def T(s, inv, ngen):
+        """leaf unknowns x generating columns (inv: the rig's padded slots -> generating column, as dev.build_G's)"""
+        S = s.S; L = S.L; fin, fid = s.point_info(); N3 = S.sz[-1] // 3; P = []
+        def lat(k):                                                           # closed lattice of region k -> node ids
+            g = np.argwhere(np.ones((2 * S.n[k] + 1,) * 3, bool)); return S.sz[k] // 3 + np.ravel_multi_index(tuple(g[:, q] + 1 for q in range(3)), S.sh[k]), g
+        for k in range(L):                                                    # Q2 interpolation, closed region k -> closed region k + 1
+            m = S.n[k + 1] // 2; lo = S.o[k + 1] // 2 - S.o[k]; P1 = []
+            for q in range(3):
+                M = np.zeros((4 * m + 1, 2 * S.n[k] + 1))
+                for c in range(m): M[4 * c:4 * c + 5, 2 * (lo[q] + c):2 * (lo[q] + c) + 3] = [[1, 0, 0], W1[1], [0, 1, 0], W1[3], [0, 0, 1]]
+                P1.append(sp.csr_matrix(M))
+            P.append(sp.kron(sp.kron(P1[0], P1[1]), P1[2]).tocsr())
+        cols = []; pos = {}; rows_all = []
+        for j in range(L + 1): ids, g = lat(j); look = np.full(N3, -1, np.int64); look[ids] = np.arange(len(ids)); pos[j] = look
+        Tn = sp.lil_matrix((s.npt, N3)) if False else None; blocks = []; colids = []
+        for k in range(L + 1):
+            ids, g = lat(k); A = g + 2 * S.o[k]; sf = surf(S, k, A); E = sp.identity(len(ids), format='csr'); V = sp.csr_matrix((s.npt, len(ids)))
+            for j in range(k, L + 1):
+                if j > k: E = (P[j - 1] @ E).tocsr()
+                q = np.flatnonzero(fin == j)
+                if len(q): Sel = sp.csr_matrix((np.ones(len(q)), (q, pos[j][fid[q]])), (s.npt, E.shape[0])); V = V + Sel @ E
+            V = V.tocsc()
+            if sf.any():                                                      # a node on the true surface: its generating column is the psi = the node's leaf function
+                cid, _, _ = canon(S, k, A[sf]); p = np.searchsorted(s.pts, cid); ok = (p < s.npt) & (s.pts[np.minimum(p, s.npt - 1)] == cid)
+                U = sp.csc_matrix((np.ones(ok.sum()), (p[ok], np.flatnonzero(sf)[ok])), (s.npt, len(ids))); keep = sp.diags((~sf).astype(float)); V = (V @ keep + U).tocsc()
+            blocks.append(V); colids.append(ids)
+        Tn = sp.hstack(blocks).tocsc(); colids = np.concatenate(colids); look = np.full(N3, -1, np.int64); look[colids] = np.arange(len(colids))
+        slots = np.flatnonzero(inv >= 0); gcol = inv[slots]; assert len(np.unique(gcol)) == len(gcol) == ngen, 'generating columns and slots do not match one to one'
+        Tn = Tn[:, look[slots // 3]].tocoo(); comp = (slots % 3)[Tn.col]
+        Tf = sp.csr_matrix((Tn.data, (3 * Tn.row + comp, gcol[Tn.col])), (3 * s.npt, ngen)); return Tf[s.act].tocsr()
+
+class Dev:
+    """S3D's kept cycle (level-wise cell + star patches, face patches, outside cell patches O, block patches B1: the same index sets, from the same functions)
+    built on Dg = D_leaf T, applied to the leaf system as T C T'. control: the level-wise patches alone (no psi column, no extra patch), also through T."""
+    def __init__(s, S, Lf, inv, ngen, kind='cell+star', faces=1, outside=1, block=1, nrig=None):
+        t = time.time(); s.S, s.Lf = S, Lf; s.T = Lf.T(inv, ngen); s.Tt = s.T.T.tocsr(); Dg = (Lf.D @ s.T).tocsc(); Dg.eliminate_zeros(); Dg.sort_indices(); s.Dg = Dg; s.inv = inv; s.ngen = ngen
+        s.Bg = (Lf.B @ s.T).tocsr(); s.zero_cols = int((np.diff(Dg.indptr) == 0).sum())
+        ex = dev.face_patches(S, inv) if faces else {k: [] for k in range(1, S.L + 1)}
+        for fn, on in ((dev2.outside_patches, outside), (dev2.block_patches, block)):
+            if on:
+                o = fn(S, inv) if fn is dev2.outside_patches else fn(S, inv, block)
+                for k in o: ex[k] = ex.get(k, []) + o[k]
+        old = S.Dh, S.Dht, S.nu, S.inv
+        try: S.Dh, S.Dht, S.nu, S.inv = Dg, Dg.T, Dg.shape[1], inv; S.setup(kind, extra=ex)
+        finally: S.Dh, S.Dht, S.nu, S.inv = old
+        s.SS, s.PP, s.npatch, s.pmin = S.S, S.P, S.npatch, S.pmin; s.t = time.time() - t
+    def cyc_gen(s, b): s.S.S, s.S.P = s.SS, s.PP; return s.S.cycle(b)
+    def cyc(s, b): return s.T @ s.cyc_gen(s.Tt @ b)
+    def metric(s): return dv.metric_gen(s.S, types.SimpleNamespace(Dg=s.Dg, Bg=s.Bg, inv=s.inv), 'fine')
+
+def gram_check(Lf, Dv, Gn, seed=3):
+    """the same span, the same functions: Gn's generating Gram matrix against (D_leaf T)'(D_leaf T), its rows and its load, on random vectors (relative)"""
+    g = np.random.default_rng(seed); v = g.standard_normal(Gn.ngen) / np.sqrt(Gn.diag); a = Gn.H(v); b = Dv.Dg.T @ (Dv.Dg @ v)
+    e = (Gn.Dg @ v); e2 = (Dv.Dg @ v); dB = Gn.Bg @ v - Dv.Bg @ v
+    return dict(H=float(np.linalg.norm(a - b) / np.linalg.norm(a)), energy=float(abs(e @ e - e2 @ e2) / (e @ e)), B=float(np.linalg.norm(dB) / np.linalg.norm(Gn.Bg @ v)),
+                f=float(np.linalg.norm(Dv.Tt @ Lf.f - Gn.fg) / np.linalg.norm(Gn.fg)), diag=float(np.abs(np.asarray(Dv.Dg.multiply(Dv.Dg).sum(0)).ravel() / Gn.diag - 1).max()))
+
+def main():
+    ap = argparse.ArgumentParser(); A = ap.add_argument; A('pose', type=int); A('lev', type=int); A('--doff', default='0,0,0'); A('--m', type=float, default=2.); A('--r', type=float, default=100.); A('--h', type=float, default=2.); A('--ecc', type=float, default=3.9)
+    A('--do', default='check,control,cond,sad'); A('--maxit', type=int, default=400); A('--carry', type=int, default=0); A('--gen', type=int, default=0); A('--out', default=''); a = ap.parse_args()
+    res = dict(vars(a)); t0 = time.time(); out = a.out or 'out/lf_p%d_L%d.json' % (a.pose, a.lev); do = a.do.split(',')
+    def save(): res['wall'] = time.time() - t0; json.dump(res, open(out, 'w'), indent=0)
+    S, S2, d = build(a.pose, a.lev, a.m, a.r, [float(v) for v in a.doff.split(',')], a.h, a.ecc, two='check' in do or a.gen); F0 = refs.drag(3, 7, a.ecc); Lf = Leaf(S, d)
+    res.update(n_leaf=Lf.n, npt=Lf.npt, nzero=Lf.nzero, nhang=Lf.nhang, nu_rig=S.nu, nleaf=S.nleaf, t_rig=time.time() - t0, t_leaf=Lf.t_asm, piece_min_rel=float((S.piv[:, 0] / np.array([(S.h0 / 2**K)**3 for K, x in S.leaf])).min()))
+    if 'check' in do or a.gen:
+        Gn = dev2.Gen3(S, S2, outside=1, block=1); inv, ngen = Gn.inv, Gn.ngen
+    else:
+        G_, inv, added = dev.build_G(S, 0, 0, closed=2); ngen = G_.shape[1]; Gn = None                     # the same slots; a psi with no fluid is then a zero column of D_leaf T: dropped below
+    Dv = Dev(S, Lf, inv, ngen) if Gn is not None else None
+    if Gn is None:                                                            # without the auxiliary rig: drop the generating columns that are exactly zero, as dev2.Gen3 does
+        Tm = Lf.T(inv, ngen); Dz = (Lf.D @ Tm).tocsc(); Dz.eliminate_zeros(); nz = np.diff(Dz.indptr) > 0; del Dz; new = np.full(ngen, -1, np.int64); new[nz] = np.arange(nz.sum()); inv = np.where(inv >= 0, new[np.maximum(inv, 0)], -1); ngen = int(nz.sum()); Dv = Dev(S, Lf, inv, ngen)
+    res.update(ngen=ngen, npatch=Dv.npatch, zero_cols=Dv.zero_cols, t_dev=Dv.t); print({k: v for k, v in res.items()}, flush=True); save()
+    if 'check' in do: res['check'] = gram_check(Lf, Dv, Gn); print('check', res['check'], flush=True); save()
+    rng = poses.load_rng(a.pose); xi = np.zeros(Lf.D.shape[0]); xi[:Lf.nk] = rng.standard_normal(Lf.nk); br = Lf.Dt @ xi
+    def cond(Aop, M, b):
+        try: x, it, kap, hist = cg(Aop, M, b, maxit=40); return dict(it=it, cond=float(kap) if np.isfinite(kap) and kap > 0 else None, last=float(hist[-1]))
+        except Exception as e: return 'failed: ' + type(e).__name__
+    if 'control' in do:                                                       # level-wise patches only, carried into the leaf system the same way
+        G0, inv0, _ = dev.build_G(S, 0, 0, closed=2); inv0 = S.inv.copy(); C0 = Dev(S, Lf, inv0, S.nu, faces=0, outside=0, block=0); res['control'] = cond(Lf.H, C0.cyc, br); res['control_zero_cols'] = C0.zero_cols; print('control', res['control'], flush=True); save(); del C0
+    if 'cond' in do: res['cond'] = cond(Lf.H, Dv.cyc, br); print('cond', res['cond'], flush=True); save()
+    S.Rb = Dv.metric(); rhs = Lf.rhs(); Mop = lambda v: [Dv.cyc(v[0]), S.rowP(v[1])]
+    if 'sad' in do:
+        t = time.time()
+        try:
+            x, hist, tr, trs, dr = minres_true(Lf.A, Mop, rhs, 0. if a.carry else 1e-8, a.carry or a.maxit, None, 1, Lf.drag); i = int(np.nanargmin(tr))
+            z = dict(steps_true=first(tr, 1e-8), steps_own=first(hist, 1e-8), run=len(hist), min_true=float(tr[i]), min_at=i + 1, last_true=float(tr[-1]), last_own=float(hist[-1]), drag_err_pct=float(100 * (dr[-1] / F0 - 1)),
+                     drag_at_min=float(100 * (dr[i] / F0 - 1)), true=[float(v) for v in tr], own=[float(v) for v in hist], t=time.time() - t)
+        except Exception as e: z = 'failed: ' + type(e).__name__ + ' ' + str(e)[:200]
+        res['sad'] = z; print('sad', {k: v for k, v in z.items() if k not in ('true', 'own')} if isinstance(z, dict) else z, flush=True); save()
+    if 'gensad' in do and Gn is not None:                                     # S3D's own device beside it, same machine, same stop
+        t = time.time(); S.Rb = dv.metric_gen(S, Gn, 'fine'); x, hist, tr, trs, dr = minres_true(Gn.A, lambda v: [Gn.cyc(v[0]), S.rowP(v[1])], Gn.rhs(), 0. if a.carry else 1e-8, a.carry or a.maxit, None, 1, Gn.drag); i = int(np.nanargmin(tr))
+        res['gensad'] = dict(steps_true=first(tr, 1e-8), run=len(hist), min_true=float(tr[i]), min_at=i + 1, last_true=float(tr[-1]), drag_err_pct=float(100 * (dr[-1] / F0 - 1)), drag_at_min=float(100 * (dr[i] / F0 - 1)), t=time.time() - t); print('gensad', res['gensad'], flush=True); save()
+    print('done %.0f s' % (time.time() - t0))
+if __name__ == '__main__': main()
