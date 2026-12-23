@@ -1,0 +1,16 @@
+ha0	python dv.py 0 2 --h 1 --m 3 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/ha0.json
+hb0	python dv.py 0 2 --h 1 --m 4 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hb0.json
+hc0	python dv.py 0 3 --h 1 --m 3 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hc0.json
+hd0	python dv.py 0 3 --h 1 --m 3 --ecc 3.97 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hd0.json
+ha1	python dv.py 1 2 --h 1 --m 3 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/ha1.json
+hb1	python dv.py 1 2 --h 1 --m 4 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hb1.json
+hc1	python dv.py 1 3 --h 1 --m 3 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hc1.json
+hd1	python dv.py 1 3 --h 1 --m 3 --ecc 3.97 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hd1.json
+ha3	python dv.py 3 2 --h 1 --m 3 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/ha3.json
+hb3	python dv.py 3 2 --h 1 --m 4 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hb3.json
+hc3	python dv.py 3 3 --h 1 --m 3 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hc3.json
+hd3	python dv.py 3 3 --h 1 --m 3 --ecc 3.97 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hd3.json
+ha8	python dv.py 8 2 --h 1 --m 3 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/ha8.json
+hb8	python dv.py 8 2 --h 1 --m 4 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hb8.json
+hc8	python dv.py 8 3 --h 1 --m 3 --ecc 3.9 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hc8.json
+hd8	python dv.py 8 3 --h 1 --m 3 --ecc 3.97 --vars outb1 --metrics gen:fine --restart 6 --maxit 400 --control 0 --out out/hd8.json
