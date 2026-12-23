@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-23T22:15:37+00:00, committed before the probe ran: diag probe soft25-a, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "soft25",
+  "arms": {
+   "b0": "python sd_run.py b0.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4",
+   "dt2": "python sd_run.py dt2.jsonl --case S6d.soft0.3 --pose 0 --dt .02 --steps 100 --budget 3000 --dump 10 --set threads=4",
+   "ds2": "python sd_run.py ds2.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,ds=.2",
+   "mp12": "python sd_run.py mp12.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,mp=12",
+   "cap": "python sd_run.py cap.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,nit=2000",
+   "k0": "python sd_run.py k0.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,K_max=0",
+   "nor": "python sd_run.py nor.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,ridge=0,kinks=0",
+   "h2": "python sd_run.py h2.jsonl --case S6d.soft0.3 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,h=.5",
+   "p1": "python sd_run.py p1.jsonl --case S6d.soft0.3 --pose 1 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4",
+   "e0": "python sd_run.py e0.jsonl --case S6d.soft0.4999 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4",
+   "e1": "python sd_run.py e1.jsonl --case S6d.soft0.4999 --pose 0 --dt .02 --steps 100 --budget 3000 --dump 10 --set threads=4",
+   "e2": "python sd_run.py e2.jsonl --case S6d.soft0.4999 --pose 0 --dt .04 --steps 50 --budget 3000 --dump 5 --set threads=4,mp=12",
+   "g0": "python sd_run.py g0.jsonl --case S6g --pose 0 --dt .04 --steps 125 --budget 3000 --dump 5 --set threads=4"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "sd_run.py",
+   "soft.py",
+   "softmove.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "445b610235a5306300a39e1a58da134feae117f45e87f80ba92e39d2878f865a",
+   "seat_commit": "e4312922a3258cb757e7164de916f9054bcdec5c",
+   "committed": "2026-12-23T22:15:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
