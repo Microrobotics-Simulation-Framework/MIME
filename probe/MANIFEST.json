@@ -1,0 +1,27 @@
+[
+ {
+  "path": "dense.json",
+  "sha256_local": "bf535248f4c04dcc014bff3a5c2c5ac8c76898abcbc70d2e7a128f04cc7c3e31",
+  "sha256_copied": "bf535248f4c04dcc014bff3a5c2c5ac8c76898abcbc70d2e7a128f04cc7c3e31"
+ },
+ {
+  "path": "dv.py",
+  "sha256_local": "d56f34f1fcfa2bd412d444b0eb00b812b70d3f3fffbf9dc6eb81d21d5c271533",
+  "sha256_copied": "d56f34f1fcfa2bd412d444b0eb00b812b70d3f3fffbf9dc6eb81d21d5c271533"
+ },
+ {
+  "path": "org40.json",
+  "sha256_local": "b6f0daf5178d436b58a797559d192af03c0dbf851787d758bb010cf95ac16309",
+  "sha256_copied": "b6f0daf5178d436b58a797559d192af03c0dbf851787d758bb010cf95ac16309"
+ },
+ {
+  "path": "plant.json",
+  "sha256_local": "3379238ee07943f286db79fe1b5fff45580d384c3f9e2a4485bf4eb27069eccc",
+  "sha256_copied": "3379238ee07943f286db79fe1b5fff45580d384c3f9e2a4485bf4eb27069eccc"
+ },
+ {
+  "path": "strip.py",
+  "sha256_local": "20cd4cc771c581b2e077b0f93e1ded4918ac7ea21291110d33de073d35742a60",
+  "sha256_copied": "20cd4cc771c581b2e077b0f93e1ded4918ac7ea21291110d33de073d35742a60"
+ }
+]
