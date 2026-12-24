@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-24T17:29:45+00:00, committed before the probe ran: diag probe aref-b, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub2",
+  "arms": {
+   "o0": "mkdir -p out && python aref2.py o0 --out out/o0.json",
+   "o7": "mkdir -p out && python aref2.py o7 --out out/o7.json",
+   "o12": "mkdir -p out && python aref2.py o12 --out out/o12.json",
+   "r0": "mkdir -p out && python aref2.py r0 --out out/r0.json",
+   "r1": "mkdir -p out && python aref2.py r1 --out out/r1.json",
+   "r2": "mkdir -p out && python aref2.py r2 --out out/r2.json",
+   "r3": "mkdir -p out && python aref2.py r3 --out out/r3.json",
+   "r4": "mkdir -p out && python aref2.py r4 --out out/r4.json",
+   "r5": "mkdir -p out && python aref2.py r5 --out out/r5.json",
+   "r6": "mkdir -p out && python aref2.py r6 --out out/r6.json",
+   "r7": "mkdir -p out && python aref2.py r7 --out out/r7.json",
+   "r8": "mkdir -p out && python aref2.py r8 --out out/r8.json",
+   "r9": "mkdir -p out && python aref2.py r9 --out out/r9.json",
+   "r10": "mkdir -p out && python aref2.py r10 --out out/r10.json",
+   "r11": "mkdir -p out && python aref2.py r11 --out out/r11.json",
+   "s0": "mkdir -p out && python aref2.py s0 --out out/s0.json",
+   "s1": "mkdir -p out && python aref2.py s1 --out out/s1.json",
+   "s2": "mkdir -p out && python aref2.py s2 --out out/s2.json",
+   "s3": "mkdir -p out && python aref2.py s3 --out out/s3.json"
+  },
+  "files": [
+   "aref2.py",
+   "casetab.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "measure.py",
+   "poses.csv",
+   "ref.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "LINE.md",
+   "sha256": "5e80ad30b59ee2b8c18304eaadc6581deab77fd89bc405c42018d623a6592e04",
+   "seat_commit": "b1e0e34703f856cecbdd2f81727a214cb3daa676",
+   "committed": "2026-12-24T17:29:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
