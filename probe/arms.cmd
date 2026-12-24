@@ -1,0 +1,9 @@
+x_xe_m3	mkdir -p out && python cross.py xe_m3 out/cross_xe_m3.json
+x_xe_m6	mkdir -p out && python cross.py xe_m6 out/cross_xe_m6.json
+x_xe_m9	mkdir -p out && python cross.py xe_m9 out/cross_xe_m9.json
+x_xe_z	mkdir -p out && python cross.py xe_z out/cross_xe_z.json
+x_xe_p9	mkdir -p out && python cross.py xe_p9 out/cross_xe_p9.json
+x_xe_p6	mkdir -p out && python cross.py xe_p6 out/cross_xe_p6.json
+x_xe_p3	mkdir -p out && python cross.py xe_p3 out/cross_xe_p3.json
+x_n8	mkdir -p out && python cross.py n8 out/cross_n8.json
+x_n9	mkdir -p out && python cross.py n9 out/cross_n9.json
