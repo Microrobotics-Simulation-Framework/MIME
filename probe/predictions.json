@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-24T23:55:48+00:00, committed before the probe ran: diag probe b3face-a1, 40 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "sq1": "python -B audit.py 201 square 1.0 out/sq1.json",
+   "sq2": "python -B audit.py 202 square 1.0 out/sq2.json",
+   "sq3": "python -B audit.py 203 square 1.0 out/sq3.json",
+   "sq4": "python -B audit.py 204 square 1.0 out/sq4.json",
+   "sq5": "python -B audit.py 205 square 1.0 out/sq5.json",
+   "sq6": "python -B audit.py 206 square 1.0 out/sq6.json",
+   "sq7": "python -B audit.py 207 square 1.0 out/sq7.json",
+   "sq8": "python -B audit.py 208 square 1.0 out/sq8.json",
+   "sq9": "python -B audit.py 209 square 1.0 out/sq9.json",
+   "sq10": "python -B audit.py 210 square 1.0 out/sq10.json",
+   "sq11": "python -B audit.py 211 square 1.0 out/sq11.json",
+   "sq12": "python -B audit.py 212 square 1.0 out/sq12.json",
+   "sq13": "python -B audit.py 213 square 1.0 out/sq13.json",
+   "sq14": "python -B audit.py 214 square 1.0 out/sq14.json",
+   "sq15": "python -B audit.py 215 square 1.0 out/sq15.json",
+   "sq16": "python -B audit.py 216 square 1.0 out/sq16.json",
+   "tri1": "python -B audit.py 301 tri 1.0 out/tri1.json",
+   "tri2": "python -B audit.py 302 tri 1.0 out/tri2.json",
+   "tri3": "python -B audit.py 303 tri 1.0 out/tri3.json",
+   "tri4": "python -B audit.py 304 tri 1.0 out/tri4.json",
+   "tri5": "python -B audit.py 305 tri 1.0 out/tri5.json",
+   "tri6": "python -B audit.py 306 tri 1.0 out/tri6.json",
+   "tri7": "python -B audit.py 307 tri 1.0 out/tri7.json",
+   "tri8": "python -B audit.py 308 tri 1.0 out/tri8.json",
+   "plate1": "python -B audit.py 301 plate 1.0 out/plate1.json",
+   "plate2": "python -B audit.py 302 plate 1.0 out/plate2.json",
+   "plate3": "python -B audit.py 303 plate 1.0 out/plate3.json",
+   "plate4": "python -B audit.py 304 plate 1.0 out/plate4.json",
+   "plate5": "python -B audit.py 305 plate 1.0 out/plate5.json",
+   "plate6": "python -B audit.py 306 plate 1.0 out/plate6.json",
+   "plate7": "python -B audit.py 307 plate 1.0 out/plate7.json",
+   "plate8": "python -B audit.py 308 plate 1.0 out/plate8.json",
+   "wedge1": "python -B audit.py 301 wedge 1.0 out/wedge1.json",
+   "wedge2": "python -B audit.py 302 wedge 1.0 out/wedge2.json",
+   "wedge3": "python -B audit.py 303 wedge 1.0 out/wedge3.json",
+   "wedge4": "python -B audit.py 304 wedge 1.0 out/wedge4.json",
+   "wedge5": "python -B audit.py 305 wedge 1.0 out/wedge5.json",
+   "wedge6": "python -B audit.py 306 wedge 1.0 out/wedge6.json",
+   "wedge7": "python -B audit.py 307 wedge 1.0 out/wedge7.json",
+   "wedge8": "python -B audit.py 308 wedge 1.0 out/wedge8.json"
+  },
+  "files": [
+   "audit.py",
+   "bf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d7e4481c06a1651cedce6602272fcf106122d65e786a61a8b9238840fa6b50da",
+   "seat_commit": "cdd52892e32cb1068d9a096f25551d5993fc9c70",
+   "committed": "2026-12-24T23:52:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
