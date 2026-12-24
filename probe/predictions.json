@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-24T23:39:31+00:00, committed before the probe ran: diag probe d2unex-t0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t0": "python strip.py --o 0.0 0.6510416666666667 --L 3 5 --kinds thick thin plates2 --splits none wall --out t0.jsonl"
+  },
+  "files": [
+   "dv.py",
+   "org40.json",
+   "strip.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "21416c6177861f10373919b3ab2fa717df025207996d528c2967ff5e3290cabc",
+   "seat_commit": "6c08c8ceaa5a6ca173ee341ddb160f9833dda83e",
+   "committed": "2026-12-24T23:39:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
