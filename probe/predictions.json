@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-24T01:57:44+00:00, committed before the probe ran: diag probe l2p-c, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "l2p",
+  "arms": {
+   "s8a": "python go.py o.jsonl cav gam=1e-4,1e-3,1e-2 str=1 q=.125 tag=strip c0.0001 c0.0005 c0.001 c0.002 c0.004",
+   "s8b": "python go.py o.jsonl cav gam=1e-4,1e-3,1e-2 str=1 q=.125 tag=strip c0.00631 c0.01 c0.01585 c0.02512 c0.03981",
+   "s8c": "python go.py o.jsonl cav gam=1e-4,1e-3,1e-2 str=1 q=.125 tag=strip c0.0631 c0.1 c0.2 c0.5 c0.8",
+   "s8d": "python go.py o.jsonl cav gam=1e-4,1e-3,1e-2 str=1 q=.125 tag=tilt b0 b1 b2 b3 b4 b5",
+   "s8e": "python go.py o.jsonl cav gam=1e-4,1e-3,1e-2 str=1 q=.125 tag=tilt b6 b7 b8 b9 b10 b11",
+   "s4": "python go.py o.jsonl cav gam=1e-3 str=1 q=.25 tag=strip c0.0001 c0.0005 c0.001 c0.002 c0.004 c0.00631 c0.01 c0.01585 c0.02512 c0.03981 c0.0631 c0.1",
+   "s2": "python go.py o.jsonl cav gam=1e-3 str=1 q=.5 tag=strip c0.0001 c0.0005 c0.001 c0.002 c0.004 c0.00631 c0.01 c0.01585 c0.02512 c0.03981 c0.0631 c0.1"
+  },
+  "files": [
+   "bench_cases.py",
+   "bz.py",
+   "drv.py",
+   "form.py",
+   "go.py",
+   "phi.py",
+   "rule4.py",
+   "solve.py",
+   "tie.py",
+   "tw.py",
+   "volb.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "604abcf2c8fe45dd5a2f64fc7ebb1753e42a717d4e2162cd0c0a6a475f96f5e8",
+   "seat_commit": "27a555dac26228358c7af2f9559ba010f38e7681",
+   "committed": "2026-12-24T01:57:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
