@@ -1,0 +1,8 @@
+l0r2
+l0r4
+l0r6
+l1r2
+l1r6
+l2r2
+l2r4
+l2r6
