@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-24T02:49:13+00:00, committed before the probe ran: diag probe l3dt-4, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "e_tight_0": "python -B kick.py out/e_tight_h.5_d.002_t0.50.json t0=0.476000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_1": "python -B kick.py out/e_tight_h.5_d.002_t0.60.json t0=0.576000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_2": "python -B kick.py out/e_tight_h.5_d.002_t0.70.json t0=0.676000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_3": "python -B kick.py out/e_tight_h.5_d.002_t0.80.json t0=0.776000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_4": "python -B kick.py out/e_tight_h.5_d.002_t0.90.json t0=0.876000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_5": "python -B kick.py out/e_tight_h.5_d.002_t1.00.json t0=0.976000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_6": "python -B kick.py out/e_tight_h.5_d.002_t1.10.json t0=1.076000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_7": "python -B kick.py out/e_tight_h.5_d.002_t1.20.json t0=1.176000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_8": "python -B kick.py out/e_tight_h.5_d.002_t1.30.json t0=1.276000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_tight_9": "python -B kick.py out/e_tight_h.5_d.002_t1.40.json t0=1.376000 dt=.002 n=52 direct=1 h=.5 scale=.5",
+   "e_ref_0": "python -B kick.py out/e_ref_h.5_d.002_t0.50.json t0=0.476000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_1": "python -B kick.py out/e_ref_h.5_d.002_t0.60.json t0=0.576000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_2": "python -B kick.py out/e_ref_h.5_d.002_t0.70.json t0=0.676000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_3": "python -B kick.py out/e_ref_h.5_d.002_t0.80.json t0=0.776000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_4": "python -B kick.py out/e_ref_h.5_d.002_t0.90.json t0=0.876000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_5": "python -B kick.py out/e_ref_h.5_d.002_t1.00.json t0=0.976000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_6": "python -B kick.py out/e_ref_h.5_d.002_t1.10.json t0=1.076000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_7": "python -B kick.py out/e_ref_h.5_d.002_t1.20.json t0=1.176000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_8": "python -B kick.py out/e_ref_h.5_d.002_t1.30.json t0=1.276000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5",
+   "e_ref_9": "python -B kick.py out/e_ref_h.5_d.002_t1.40.json t0=1.376000 dt=.002 n=52 qtol=1e-9 ng=12 direct=1 h=.5 scale=.5"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "kick.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7be9a8847de5d092fc2bffb3a47cd6bca18af9ea34921a43dc3269a4aa2ae78b",
+   "seat_commit": "8eca1af801648e068f1a19395f7bee5a88cfb840",
+   "committed": "2026-12-24T02:49:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
