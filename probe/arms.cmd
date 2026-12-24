@@ -1,0 +1,1 @@
+t1	mkdir -p out && python sl2.py out/t1.jsonl '{"name":"a","mode":"abs","delta":"1e-3","tilt":"0"}' '{"name":"b","mode":"ex","delta":"1e-3","tilt":"0"}' '{"name":"c","mode":"abs","delta":"1e-12","tilt":"1e-14"}' '{"name":"d","mode":"ex","delta":"1e-12","tilt":"1e-14"}' '{"name":"e","mode":"ex","delta":"-1e-12","tilt":"1e-14"}'
