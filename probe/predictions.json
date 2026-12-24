@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-24T02:10:58+00:00, committed before the probe ran: diag probe l3dt-2, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "b_tight": "python -B kick2.py out/b_tight_d.0005.json dt=.0005 n=63 win=1.2305:1.2335,1.2415:1.2455",
+   "b_tight1": "python -B kick2.py out/b_tight_d.001.json dt=.001 n=33 win=1.230:1.235,1.241:1.247",
+   "b_loose": "python -B kick2.py out/b_loose_d.001.json dt=.001 n=33 win=1.230:1.235,1.241:1.247 qtol=1e-4 ng=6 r=1e6 stop=1e-9 direct=1",
+   "c_h2_d.002_0": "python -B kick3.py out/c_h2_d.002_0.json tc=0.5787898984 sg=1 h=2 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.002_1.json tc=0.8526728279 sg=1 h=2 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.002_2.json tc=0.9652858556 sg=1 h=2 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.002_3.json tc=1.1236425389 sg=1 h=2 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.002_4.json tc=1.3153803034 sg=1 h=2 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.002_5.json tc=1.4557206240 sg=1 h=2 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.002_6.json tc=0.5210622971 sg=-1 h=2 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.002_7.json tc=1.0066597429 sg=-1 h=2 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.002_8.json tc=1.4004878640 sg=-1 h=2 dt=.002 n=12 eps=1e-5,1e-6",
+   "c_h2_d.008_0": "python -B kick3.py out/c_h2_d.008_0.json tc=0.5787898984 sg=1 h=2 dt=.008 n=3 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.008_1.json tc=0.8526728279 sg=1 h=2 dt=.008 n=3 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.008_2.json tc=0.9652858556 sg=1 h=2 dt=.008 n=3 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.008_3.json tc=1.1236425389 sg=1 h=2 dt=.008 n=3 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.008_4.json tc=1.3153803034 sg=1 h=2 dt=.008 n=3 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.008_5.json tc=1.4557206240 sg=1 h=2 dt=.008 n=3 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.008_6.json tc=0.5210622971 sg=-1 h=2 dt=.008 n=3 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.008_7.json tc=1.0066597429 sg=-1 h=2 dt=.008 n=3 eps=1e-5,1e-6 && python -B kick3.py out/c_h2_d.008_8.json tc=1.4004878640 sg=-1 h=2 dt=.008 n=3 eps=1e-5,1e-6",
+   "c_h1_d.002_0": "python -B kick3.py out/c_h1_d.002_0.json tc=0.5889906923 sg=1 h=1 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.002_1.json tc=0.7328685001 sg=1 h=1 dt=.002 n=12 eps=1e-5,1e-6 r=1e4,1e6,1e8 && python -B kick3.py out/c_h1_d.002_2.json tc=0.9175562389 sg=1 h=1 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.002_3.json tc=1.0661593128 sg=1 h=1 dt=.002 n=12 eps=1e-5,1e-6 r=1e4,1e6,1e8 && python -B kick3.py out/c_h1_d.002_4.json tc=1.2462116364 sg=1 h=1 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.002_5.json tc=1.4656160190 sg=1 h=1 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.002_6.json tc=0.5105590529 sg=-1 h=1 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.002_7.json tc=0.9949670933 sg=-1 h=1 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.002_8.json tc=1.3755311502 sg=-1 h=1 dt=.002 n=12 eps=1e-5,1e-6",
+   "c_h1_d.004_0": "python -B kick3.py out/c_h1_d.004_1.json tc=0.7328685001 sg=1 h=1 dt=.004 n=6 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.004_2.json tc=0.9175562389 sg=1 h=1 dt=.004 n=6 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.004_3.json tc=1.0661593128 sg=1 h=1 dt=.004 n=6 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.004_8.json tc=1.3755311502 sg=-1 h=1 dt=.004 n=6 eps=1e-5,1e-6",
+   "c_h1_d.001_0": "python -B kick3.py out/c_h1_d.001_1.json tc=0.7328685001 sg=1 h=1 dt=.001 n=24 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.001_2.json tc=0.9175562389 sg=1 h=1 dt=.001 n=24 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.001_3.json tc=1.0661593128 sg=1 h=1 dt=.001 n=24 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.001_8.json tc=1.3755311502 sg=-1 h=1 dt=.001 n=24 eps=1e-5,1e-6",
+   "c_h1_d.0005_0": "python -B kick3.py out/c_h1_d.0005_1.json tc=0.7328685001 sg=1 h=1 dt=.0005 n=48 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.0005_2.json tc=0.9175562389 sg=1 h=1 dt=.0005 n=48 eps=1e-5,1e-6 && python -B kick3.py out/c_h1_d.0005_3.json tc=1.0661593128 sg=1 h=1 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h1_d.0005_3": "python -B kick3.py out/c_h1_d.0005_8.json tc=1.3755311502 sg=-1 h=1 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.002_0": "python -B kick3.py out/c_h0.5_d.002_0.json tc=0.5038144480 sg=1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h0.5_d.002_1.json tc=0.7596264828 sg=1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h0.5_d.002_2.json tc=0.9269243305 sg=1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6",
+   "c_h0.5_d.002_3": "python -B kick3.py out/c_h0.5_d.002_3.json tc=1.1061528200 sg=1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h0.5_d.002_4.json tc=1.2677479760 sg=1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h0.5_d.002_5.json tc=1.4633337015 sg=1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6",
+   "c_h0.5_d.002_6": "python -B kick3.py out/c_h0.5_d.002_6.json tc=0.5180244709 sg=-1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h0.5_d.002_7.json tc=0.9880215173 sg=-1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6 && python -B kick3.py out/c_h0.5_d.002_8.json tc=1.4875958234 sg=-1 h=0.5 dt=.002 n=12 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_0": "python -B kick3.py out/c_h0.5_d.0005_0.json tc=0.5038144480 sg=1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_1": "python -B kick3.py out/c_h0.5_d.0005_1.json tc=0.7596264828 sg=1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_2": "python -B kick3.py out/c_h0.5_d.0005_2.json tc=0.9269243305 sg=1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_3": "python -B kick3.py out/c_h0.5_d.0005_3.json tc=1.1061528200 sg=1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_4": "python -B kick3.py out/c_h0.5_d.0005_4.json tc=1.2677479760 sg=1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_5": "python -B kick3.py out/c_h0.5_d.0005_5.json tc=1.4633337015 sg=1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_6": "python -B kick3.py out/c_h0.5_d.0005_6.json tc=0.5180244709 sg=-1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_7": "python -B kick3.py out/c_h0.5_d.0005_7.json tc=0.9880215173 sg=-1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6",
+   "c_h0.5_d.0005_8": "python -B kick3.py out/c_h0.5_d.0005_8.json tc=1.4875958234 sg=-1 h=0.5 dt=.0005 n=48 eps=1e-5,1e-6"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "kick2.py",
+   "kick3.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d4b4ae7f4a8c3a349f585fcbdd3a5bd5f4edd71771785b9be6ccb249adf3f46e",
+   "seat_commit": "2bfb0a4d1ed70cac9539af870596a76d5e18e81c",
+   "committed": "2026-12-24T02:10:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
