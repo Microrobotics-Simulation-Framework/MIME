@@ -1,0 +1,25 @@
+na1r1	python one.py out.jsonl disc:0.1 r1 L=12 tr=1 nu=2 tag=rule
+na1r2	python one.py out.jsonl disc:0.1 r2 L=12 tr=1 nu=2 tag=rule
+na1r3	python one.py out.jsonl disc:0.1 r3 L=12 tr=1 nu=2 tag=rule
+na0r1	python one.py out.jsonl disc:0.1 r1 L=12 tr=0 nu=2 tag=rule
+na0r2	python one.py out.jsonl disc:0.1 r2 L=12 tr=0 nu=2 tag=rule
+na0r3	python one.py out.jsonl disc:0.1 r3 L=12 tr=0 nu=2 tag=rule
+nb1r1	python one.py out.jsonl disc:0.03 r1 L=12 tr=1 nu=2 tag=rule
+nb1r2	python one.py out.jsonl disc:0.03 r2 L=12 tr=1 nu=2 tag=rule
+nb1r3	python one.py out.jsonl disc:0.03 r3 L=12 tr=1 nu=2 tag=rule
+nb0r1	python one.py out.jsonl disc:0.03 r1 L=12 tr=0 nu=2 tag=rule
+nb0r2	python one.py out.jsonl disc:0.03 r2 L=12 tr=0 nu=2 tag=rule
+nb0r3	python one.py out.jsonl disc:0.03 r3 L=12 tr=0 nu=2 tag=rule
+nc1r1	python one.py out.jsonl disc:0.01 r1 L=12 tr=1 nu=2 tag=rule
+nc1r2	python one.py out.jsonl disc:0.01 r2 L=12 tr=1 nu=2 tag=rule
+nc1r3	python one.py out.jsonl disc:0.01 r3 L=12 tr=1 nu=2 tag=rule
+nc0r1	python one.py out.jsonl disc:0.01 r1 L=12 tr=0 nu=2 tag=rule
+nc0r2	python one.py out.jsonl disc:0.01 r2 L=12 tr=0 nu=2 tag=rule
+nc0r3	python one.py out.jsonl disc:0.01 r3 L=12 tr=0 nu=2 tag=rule
+nd1r1	python one.py out.jsonl disc:0.001 r1 L=12 tr=1 nu=2 tag=rule
+nd1r2	python one.py out.jsonl disc:0.001 r2 L=12 tr=1 nu=2 tag=rule
+nd1r3	python one.py out.jsonl disc:0.001 r3 L=12 tr=1 nu=2 tag=rule
+nd0r1	python one.py out.jsonl disc:0.001 r1 L=12 tr=0 nu=2 tag=rule
+nd0r2	python one.py out.jsonl disc:0.001 r2 L=12 tr=0 nu=2 tag=rule
+nd0r3	python one.py out.jsonl disc:0.001 r3 L=12 tr=0 nu=2 tag=rule
+m0	python one.py out.jsonl disc:0.1 r0 L=12 tr=1 nu=3 nest_=0 tag=rule3 && python one.py out.jsonl disc:0.03 r0 L=12 tr=1 nu=3 nest_=0 tag=rule3
