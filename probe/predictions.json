@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-24T23:53:16+00:00, committed before the probe ran: diag probe b3face-a0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "s0": "python -B audit.py 101 square 0.3 out/s0.json"
+  },
+  "files": [
+   "audit.py",
+   "bf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d7e4481c06a1651cedce6602272fcf106122d65e786a61a8b9238840fa6b50da",
+   "seat_commit": "cdd52892e32cb1068d9a096f25551d5993fc9c70",
+   "committed": "2026-12-24T23:52:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
