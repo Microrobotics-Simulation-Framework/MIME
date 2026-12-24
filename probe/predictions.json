@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-24T16:16:40+00:00, committed before the probe ran: diag probe natt-s2, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "natt",
+  "arms": {
+   "Fa": "mkdir -p out; python drive.py out/Fa.jsonl capF cyl@0.001 0.21 0.37 0 rho=6.4 K_max=1; python drive.py out/Fa.jsonl capF cyl@0.001 0.21 0.37 0 rho=6.4 K_max=2; python drive.py out/Fa.jsonl capF cyl@0.001 0.21 0.37 0 rho=6.4 K_max=3; python drive.py out/Fa.jsonl capF cyl@0.001 0.21 0.37 0 rho=6.4 K_max=4; python drive.py out/Fa.jsonl capF cyl@0.001 0.21 0.37 0 rho=6.4 K_max=5; python drive.py out/Fa.jsonl capF cyl@0.001 0.21 0.37 0 rho=6.4 K_max=6",
+   "Ft": "mkdir -p out; python drive.py out/Ft.jsonl capF cyl@0.001 0.21 0.37 0.5 rho=6.4 K_max=1; python drive.py out/Ft.jsonl capF cyl@0.001 0.21 0.37 0.5 rho=6.4 K_max=2; python drive.py out/Ft.jsonl capF cyl@0.001 0.21 0.37 0.5 rho=6.4 K_max=3; python drive.py out/Ft.jsonl capF cyl@0.001 0.21 0.37 0.5 rho=6.4 K_max=4; python drive.py out/Ft.jsonl capF cyl@0.001 0.21 0.37 0.5 rho=6.4 K_max=5; python drive.py out/Ft.jsonl capF cyl@0.001 0.21 0.37 0.5 rho=6.4 K_max=6",
+   "G": "mkdir -p out; python drive.py out/G.jsonl capF cyl@0.0001 0.21 0.37 0 rho=6.4 K_max=2; python drive.py out/G.jsonl capF cyl@0.0001 0.21 0.37 0 rho=6.4 K_max=5; python drive.py out/G.jsonl capF cyl@0.0001 0.21 0.37 0.5 rho=6.4 K_max=2; python drive.py out/G.jsonl capF cyl@0.0001 0.21 0.37 0.5 rho=6.4 K_max=5",
+   "R001a": "mkdir -p out; python drive.py out/R001a.jsonl randR cyl@0.001 0.702832 0.617203 0.846583 rho=6.4 K_max=14; python drive.py out/R001a.jsonl randR cyl@0.001 0.058086 0.341849 1.074967 rho=6.4 K_max=14; python drive.py out/R001a.jsonl randR cyl@0.001 0.302754 0.002261 1.423805 rho=6.4 K_max=14; python drive.py out/R001a.jsonl randR cyl@0.001 0.441850 0.059744 0.801279 rho=6.4 K_max=14",
+   "R001b": "mkdir -p out; python drive.py out/R001b.jsonl randR cyl@0.001 0.095978 0.784246 0.428891 rho=6.4 K_max=14; python drive.py out/R001b.jsonl randR cyl@0.001 0.477939 0.452098 0.687195 rho=6.4 K_max=14; python drive.py out/R001b.jsonl randR cyl@0.001 0.199384 0.366122 1.360110 rho=6.4 K_max=14; python drive.py out/R001b.jsonl randR cyl@0.001 0.147065 0.418400 0.361681 rho=6.4 K_max=14",
+   "R0001a": "mkdir -p out; python drive.py out/R0001a.jsonl randR cyl@0.0001 0.702832 0.617203 0.846583 rho=6.4 K_max=14; python drive.py out/R0001a.jsonl randR cyl@0.0001 0.058086 0.341849 1.074967 rho=6.4 K_max=14; python drive.py out/R0001a.jsonl randR cyl@0.0001 0.302754 0.002261 1.423805 rho=6.4 K_max=14; python drive.py out/R0001a.jsonl randR cyl@0.0001 0.441850 0.059744 0.801279 rho=6.4 K_max=14",
+   "R0001b": "mkdir -p out; python drive.py out/R0001b.jsonl randR cyl@0.0001 0.095978 0.784246 0.428891 rho=6.4 K_max=14; python drive.py out/R0001b.jsonl randR cyl@0.0001 0.477939 0.452098 0.687195 rho=6.4 K_max=14; python drive.py out/R0001b.jsonl randR cyl@0.0001 0.199384 0.366122 1.360110 rho=6.4 K_max=14; python drive.py out/R0001b.jsonl randR cyl@0.0001 0.147065 0.418400 0.361681 rho=6.4 K_max=14",
+   "H": "mkdir -p out; python drive.py out/H.jsonl capH flat@0.001 0.21 0.37 0 rho=6.4 K_max=3; python drive.py out/H.jsonl capH flat@0.001 0.21 0.37 0 rho=6.4 K_max=5; python drive.py out/H.jsonl capH flat@0.001 0.21 0.37 0.5 rho=6.4 K_max=3; python drive.py out/H.jsonl capH flat@0.001 0.21 0.37 0.5 rho=6.4 K_max=5"
+  },
+  "files": [
+   "cases25.py",
+   "drive.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "natt_cases.py",
+   "place.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "53797cb2aeca83d9ec797f5c4a0b61fc4d2755a1db3d6543fb5346d45baf3d68",
+   "seat_commit": "4caabdcf47e870a5d89cbd5bda025d8219e7f36a",
+   "committed": "2026-12-24T16:16:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
