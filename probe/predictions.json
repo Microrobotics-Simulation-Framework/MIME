@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-24T18:42:18+00:00, committed before the probe ran: diag probe dtime-1, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a1": "python -B par.py 3 \"kd.py out/p1_tw_d0.00025_t0.80.json path=1 t0=0.776000 dt=0.00025 n=296 pc=2 fc=1 ng=8 direct=1 tw=2\" \"kd.py out/p1_tw_d0.0005_t0.80.json path=1 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=2\" \"kd.py out/p1_tw_d0.001_t0.80.json path=1 t0=0.776000 dt=0.001 n=74 pc=2 fc=1 ng=8 direct=1 tw=2\" \"kd.py out/p1_tw_d0.002_t0.80.json path=1 t0=0.776000 dt=0.002 n=37 pc=2 fc=1 ng=8 direct=1 tw=2\"",
+   "b1": "python -B par.py 3 \"kd.py out/p1_nb_d0.00025_t0.80.json path=1 t0=0.776000 dt=0.00025 n=296 pc=2 fc=1 ng=8 direct=1 nb=1\" \"kd.py out/p1_nb_d0.0005_t0.80.json path=1 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 nb=1\" \"kd.py out/p1_r0_d0.0005_t0.80.json path=1 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=1 rho=1e-6\" \"kd.py out/p1_r0_d0.002_t0.80.json path=1 t0=0.776000 dt=0.002 n=37 pc=2 fc=1 ng=8 direct=1 tw=1 rho=1e-6\"",
+   "c1": "python -B par.py 3 \"kd.py out/p1_r05_d0.0005_t0.80.json path=1 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=1 rho=0.5\" \"kd.py out/p1_r2_d0.0005_t0.80.json path=1 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=1 rho=2\" \"kd.py out/p1_nt_d0.0005_t0.80.json path=1 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=1 transport=0\"",
+   "d1": "python -B par.py 3 \"kd.py out/p1_sm_d0.00025_t0.80.json path=1 t0=0.776000 dt=0.00025 n=296 pc=2 fc=1 ng=8 direct=1 sm=0.004\" \"kd.py out/p1_sm_d0.0005_t0.80.json path=1 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 sm=0.004\" \"kd.py out/p1_sm8_d0.0005_t0.80.json path=1 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 sm=0.008\" \"kd.py out/p1_sm_d0.001_t0.80.json path=1 t0=0.776000 dt=0.001 n=74 pc=2 fc=1 ng=8 direct=1 sm=0.004\"",
+   "e1": "python -B par.py 3 \"kd.py out/p1_now_d0.00025_t0.80.json path=1 t0=0.776000 dt=0.00025 n=200 direct=1\" \"kd.py out/p1_s10_d0.00025_t0.80.json path=1 t0=0.776000 dt=0.00025 n=200 pc=2 fc=1 ng=10 direct=1\"",
+   "a2": "python -B par.py 3 \"kd.py out/p2_tw_d0.00025_t0.80.json path=2 t0=0.776000 dt=0.00025 n=296 pc=2 fc=1 ng=8 direct=1 tw=2\" \"kd.py out/p2_tw_d0.0005_t0.80.json path=2 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=2\" \"kd.py out/p2_tw_d0.001_t0.80.json path=2 t0=0.776000 dt=0.001 n=74 pc=2 fc=1 ng=8 direct=1 tw=2\" \"kd.py out/p2_tw_d0.002_t0.80.json path=2 t0=0.776000 dt=0.002 n=37 pc=2 fc=1 ng=8 direct=1 tw=2\"",
+   "b2": "python -B par.py 3 \"kd.py out/p2_nb_d0.00025_t0.80.json path=2 t0=0.776000 dt=0.00025 n=296 pc=2 fc=1 ng=8 direct=1 nb=1\" \"kd.py out/p2_nb_d0.0005_t0.80.json path=2 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 nb=1\" \"kd.py out/p2_r0_d0.0005_t0.80.json path=2 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=1 rho=1e-6\" \"kd.py out/p2_r0_d0.002_t0.80.json path=2 t0=0.776000 dt=0.002 n=37 pc=2 fc=1 ng=8 direct=1 tw=1 rho=1e-6\"",
+   "c2": "python -B par.py 3 \"kd.py out/p2_r05_d0.0005_t0.80.json path=2 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=1 rho=0.5\" \"kd.py out/p2_r2_d0.0005_t0.80.json path=2 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=1 rho=2\" \"kd.py out/p2_nt_d0.0005_t0.80.json path=2 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 tw=1 transport=0\"",
+   "d2": "python -B par.py 3 \"kd.py out/p2_sm_d0.00025_t0.80.json path=2 t0=0.776000 dt=0.00025 n=296 pc=2 fc=1 ng=8 direct=1 sm=0.004\" \"kd.py out/p2_sm_d0.0005_t0.80.json path=2 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 sm=0.004\" \"kd.py out/p2_sm8_d0.0005_t0.80.json path=2 t0=0.776000 dt=0.0005 n=148 pc=2 fc=1 ng=8 direct=1 sm=0.008\" \"kd.py out/p2_sm_d0.001_t0.80.json path=2 t0=0.776000 dt=0.001 n=74 pc=2 fc=1 ng=8 direct=1 sm=0.004\"",
+   "e2": "python -B par.py 3 \"kd.py out/p2_now_d0.00025_t0.80.json path=2 t0=0.776000 dt=0.00025 n=200 direct=1\" \"kd.py out/p2_s10_d0.00025_t0.80.json path=2 t0=0.776000 dt=0.00025 n=200 pc=2 fc=1 ng=10 direct=1\""
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "kd.py",
+   "model.py",
+   "motion.py",
+   "par.py",
+   "paths.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "945f39719a5b7053dceb45c3d1800a3f059d29815489d4fe2386ddbfef5053d9",
+   "seat_commit": "2718a2ffe0957744cbc7a85f3e412a8cbffdd5af",
+   "committed": "2026-12-24T18:41:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
