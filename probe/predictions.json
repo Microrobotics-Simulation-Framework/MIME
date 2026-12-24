@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-24T02:49:44+00:00, committed before the probe ran: diag probe l23d-b, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "flu0": "mkdir -p out && python drv.py 0 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu0.json",
+   "glu0": "mkdir -p out && python drv.py 0 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu0.json",
+   "flu4": "mkdir -p out && python drv.py 4 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu4.json",
+   "glu4": "mkdir -p out && python drv.py 4 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu4.json",
+   "flu6": "mkdir -p out && python drv.py 6 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu6.json",
+   "glu6": "mkdir -p out && python drv.py 6 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu6.json",
+   "flu7": "mkdir -p out && python drv.py 7 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu7.json",
+   "glu7": "mkdir -p out && python drv.py 7 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu7.json",
+   "flu13": "mkdir -p out && python drv.py 13 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu13.json",
+   "glu13": "mkdir -p out && python drv.py 13 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu13.json",
+   "fcboxvolblock0": "mkdir -p out && python drv.py 0 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock0.json",
+   "fcboxvolblock4": "mkdir -p out && python drv.py 4 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock4.json",
+   "fcboxvolblock6": "mkdir -p out && python drv.py 6 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock6.json",
+   "fcboxvolblock7": "mkdir -p out && python drv.py 7 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock7.json",
+   "fcboxvolblock13": "mkdir -p out && python drv.py 13 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock13.json"
+  },
+  "files": [
+   "bx.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "drv.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "met.py",
+   "poses.py",
+   "refs.py",
+   "rw.py",
+   "solve.py",
+   "sp.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "42756dd736eb4c23c96de09236e705ed88dd4c0222189ecd967fa8e8100a2a94",
+   "seat_commit": "fb7dac2d7af102ec897aa7411ae06b5cc30a8a90",
+   "committed": "2026-12-24T02:49:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
