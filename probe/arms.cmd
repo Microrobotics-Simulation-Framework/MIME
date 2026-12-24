@@ -1,0 +1,1 @@
+test0	python -B par.py 4 "kick.py out/p_now_h1_d0.002_t1.20.json t0=1.176000 dt=0.002 n=17 direct=1" "kick.py out/p_c8_h1_d0.002_t1.20.json t0=1.176000 dt=0.002 n=17 pc=1 ng=8 direct=1" "kick.py out/p_c10D_h1_d0.002_t1.20.json t0=1.176000 dt=0.002 n=17 pc=1 ng=10 direct=1 drop=1"
