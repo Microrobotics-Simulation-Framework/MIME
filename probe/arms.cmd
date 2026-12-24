@@ -1,0 +1,5 @@
+refL0	python -B par.py 1 "kick.py out/p_refL_h1_d0.002_t0.50.json t0=0.476000 dt=0.002 n=112 qtol=1e-9 ng=12 xb=1 direct=1"
+refL1	python -B par.py 1 "kick.py out/p_refL_h1_d0.002_t0.70.json t0=0.676000 dt=0.002 n=112 qtol=1e-9 ng=12 xb=1 direct=1"
+refL2	python -B par.py 1 "kick.py out/p_refL_h1_d0.002_t0.90.json t0=0.876000 dt=0.002 n=112 qtol=1e-9 ng=12 xb=1 direct=1"
+refL3	python -B par.py 1 "kick.py out/p_refL_h1_d0.002_t1.10.json t0=1.076000 dt=0.002 n=112 qtol=1e-9 ng=12 xb=1 direct=1"
+refL4	python -B par.py 1 "kick.py out/p_refL_h1_d0.002_t1.30.json t0=1.276000 dt=0.002 n=112 qtol=1e-9 ng=12 xb=1 direct=1"
