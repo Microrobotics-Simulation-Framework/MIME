@@ -1,0 +1,13 @@
+f0r0
+f0r2
+f0r3
+f0r4
+f0r6
+f8r0
+f8r2
+f8r4
+f8r6
+g3r0
+g3r2
+g3r4
+g3r6
