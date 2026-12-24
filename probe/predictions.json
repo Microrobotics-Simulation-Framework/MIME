@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-24T16:23:34+00:00, committed before the probe ran: diag probe a2nd-film, 23 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "a2nd",
+  "arms": {
+   "p00_g03": "mkdir -p out && python run.py 0 0.03 out/film_p00_g03.json",
+   "p01_g03": "mkdir -p out && python run.py 1 0.03 out/film_p01_g03.json",
+   "p02_g03": "mkdir -p out && python run.py 2 0.03 out/film_p02_g03.json",
+   "p03_g03": "mkdir -p out && python run.py 3 0.03 out/film_p03_g03.json",
+   "p04_g03": "mkdir -p out && python run.py 4 0.03 out/film_p04_g03.json",
+   "p05_g03": "mkdir -p out && python run.py 5 0.03 out/film_p05_g03.json",
+   "p06_g03": "mkdir -p out && python run.py 6 0.03 out/film_p06_g03.json",
+   "p07_g03": "mkdir -p out && python run.py 7 0.03 out/film_p07_g03.json",
+   "p08_g03": "mkdir -p out && python run.py 8 0.03 out/film_p08_g03.json",
+   "p09_g03": "mkdir -p out && python run.py 9 0.03 out/film_p09_g03.json",
+   "p10_g03": "mkdir -p out && python run.py 10 0.03 out/film_p10_g03.json",
+   "p11_g03": "mkdir -p out && python run.py 11 0.03 out/film_p11_g03.json",
+   "p12_g03": "mkdir -p out && python run.py 12 0.03 out/film_p12_g03.json",
+   "p13_g03": "mkdir -p out && python run.py 13 0.03 out/film_p13_g03.json",
+   "p14_g03": "mkdir -p out && python run.py 14 0.03 out/film_p14_g03.json",
+   "p15_g03": "mkdir -p out && python run.py 15 0.03 out/film_p15_g03.json",
+   "p00_g01": "mkdir -p out && python run.py 0 0.01 out/film_p00_g01.json",
+   "p01_g01": "mkdir -p out && python run.py 1 0.01 out/film_p01_g01.json",
+   "p03_g01": "mkdir -p out && python run.py 3 0.01 out/film_p03_g01.json",
+   "p05_g01": "mkdir -p out && python run.py 5 0.01 out/film_p05_g01.json",
+   "p06_g01": "mkdir -p out && python run.py 6 0.01 out/film_p06_g01.json",
+   "p14_g01": "mkdir -p out && python run.py 14 0.01 out/film_p14_g01.json",
+   "h4_p07": "mkdir -p out && python run.py 7 0.1 out/small_h4_p07_g10.json 4 1 2 dense"
+  },
+  "files": [
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fe646cb66ca4abf0af7538294e57d9bdac0959ea1b184e3c2f7618fa059f9212",
+   "seat_commit": "14d088bfa00ddbeb065731804ebc90add101fba2",
+   "committed": "2026-12-24T16:15:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
