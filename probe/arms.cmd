@@ -1,0 +1,9 @@
+m_n17_merge	mkdir -p out && python d2.py n17 out/m_n17_merge.json --kcut 1e-8 --where merge --seeds 4
+m_n19_merge	mkdir -p out && python d2.py n19 out/m_n19_merge.json --kcut 1e-8 --where merge --seeds 4
+m_n21_merge	mkdir -p out && python d2.py n21 out/m_n21_merge.json --kcut 1e-8 --where merge --seeds 4
+m_n8_merge	mkdir -p out && python d2.py n8 out/m_n8_merge.json --kcut 1e-8 --where merge --seeds 4
+m_xa_z_merge	mkdir -p out && python d2.py xa_z out/m_xa_z_merge.json --kcut 1e-8 --where merge --seeds 4
+m_n8_all	mkdir -p out && python d2.py n8 out/m_n8_all.json --kcut 1e-8 --where all --seeds 4
+m_n19_all	mkdir -p out && python d2.py n19 out/m_n19_all.json --kcut 1e-8 --where all --seeds 4
+m_n21_all	mkdir -p out && python d2.py n21 out/m_n21_all.json --kcut 1e-8 --where all --seeds 4
+m_xa_z_all	mkdir -p out && python d2.py xa_z out/m_xa_z_all.json --kcut 1e-8 --where all --seeds 4
