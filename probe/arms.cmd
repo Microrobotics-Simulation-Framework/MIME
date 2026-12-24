@@ -1,0 +1,8 @@
+lens24	mkdir -p out && python drv.py 6 1 --off=0.98,0.9,0.8 --w plain,cell:vol:mass,box:vol:mass,box:parts:block --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens24.json
+lens26	mkdir -p out && python drv.py 6 1 --off=0.98,0.9,0.8 --w cell:vol:mass:6,box:vol:mass:6,box:parts:block:6:10 --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens26.json
+lens44	mkdir -p out && python drv.py 6 1 --off=0.9998,0.9,0.8 --w plain,cell:vol:mass,box:vol:mass,box:parts:block --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens44.json
+lens46	mkdir -p out && python drv.py 6 1 --off=0.9998,0.9,0.8 --w cell:vol:mass:6,box:vol:mass:6,box:parts:block:6:10 --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens46.json
+lens64	mkdir -p out && python drv.py 6 1 --off=0.999998,0.9,0.8 --w plain,cell:vol:mass,box:vol:mass,box:parts:block --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens64.json
+lens66	mkdir -p out && python drv.py 6 1 --off=0.999998,0.9,0.8 --w cell:vol:mass:6,box:vol:mass:6,box:parts:block:6:10 --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens66.json
+lens84	mkdir -p out && python drv.py 6 1 --off=0.99999998,0.9,0.8 --w plain,cell:vol:mass,box:vol:mass,box:parts:block --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens84.json
+lens86	mkdir -p out && python drv.py 6 1 --off=0.99999998,0.9,0.8 --w cell:vol:mass:6,box:vol:mass:6,box:parts:block:6:10 --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens86.json
