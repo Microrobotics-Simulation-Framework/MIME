@@ -1,0 +1,1 @@
+test0	python -B par.py 4 "kick.py out/p_now_h1_d0.002_t1.20.json t0=1.176000 dt=0.002 n=17 direct=1" "kick.py out/p_k2d1o8x_h1_d0.002_t1.20.json t0=1.176000 dt=0.002 n=17 qk=2 qd=1 ng=8 xb=1 direct=1" "kick4.py out/w_test.json t0=1.226 dt=.002 n=3 direct=1 win=1.2319:1.2321 rules=k1d1o12x,now,k1dinfo8x" "rowerr.py out/r_test.json 1.232 1.232 1 k2d1o12x,t6o8,k1dinfo8x"
