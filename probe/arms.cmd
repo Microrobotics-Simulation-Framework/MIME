@@ -1,0 +1,12 @@
+n910	python tipsweep.py out.jsonl notch9 25 42 -8.5 -5.5 1
+n911	python tipsweep.py out.jsonl notch9 25 43 -8.5 -5.5 1
+n912	python tipsweep.py out.jsonl notch9 25 44 -8.5 -5.5 1
+n913	python tipsweep.py out.jsonl notch9 25 45 -8.5 -5.5 1
+n710	python tipsweep.py out.jsonl notch27 25 46 -8.5 -5.5 1
+n711	python tipsweep.py out.jsonl notch27 25 47 -8.5 -5.5 1
+cr10	python tipsweep.py out.jsonl corner 25 48 -8.5 -5.5 1
+cr11	python tipsweep.py out.jsonl corner 25 49 -8.5 -5.5 1
+n930	python tipsweep.py out.jsonl notch9 25 50 -8.5 -5.5 3
+n931	python tipsweep.py out.jsonl notch9 25 51 -8.5 -5.5 3
+n730	python tipsweep.py out.jsonl notch27 25 52 -8.5 -5.5 3
+cr30	python tipsweep.py out.jsonl corner 25 53 -8.5 -5.5 3
