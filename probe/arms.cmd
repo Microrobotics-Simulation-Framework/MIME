@@ -1,0 +1,10 @@
+s_p07	mkdir -p out && python steps.py 7 3.97 out/steps_p07.json
+s_p12	mkdir -p out && python steps.py 12 3.97 out/steps_p12.json
+s_p01	mkdir -p out && python steps.py 1 3.97 out/steps_p01.json
+s_p06	mkdir -p out && python steps.py 6 3.97 out/steps_p06.json
+s_p15	mkdir -p out && python steps.py 15 3.97 out/steps_p15.json
+s_p00	mkdir -p out && python steps.py 0 3.97 out/steps_p00.json
+c_p00_g03	mkdir -p out && python coarse.py 0 3.97 out/coarse_p00_g03.json
+c_p00_g01	mkdir -p out && python coarse.py 0 3.99 out/coarse_p00_g01.json
+c_p03_g10	mkdir -p out && python coarse.py 3 3.9 out/coarse_p03_g10.json
+c_p06_g10	mkdir -p out && python coarse.py 6 3.9 out/coarse_p06_g10.json

@@ -1,0 +1,42 @@
+[
+ {
+  "path": "coarse.py",
+  "sha256_local": "8898bb787ba5f5212b2bb8bc8cbf18f9fadfc248e76c92dfdae0b2610688df82",
+  "sha256_copied": "8898bb787ba5f5212b2bb8bc8cbf18f9fadfc248e76c92dfdae0b2610688df82"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12",
+  "sha256_copied": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b",
+  "sha256_copied": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e",
+  "sha256_copied": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e"
+ },
+ {
+  "path": "loop.py",
+  "sha256_local": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9",
+  "sha256_copied": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9"
+ },
+ {
+  "path": "poses.csv",
+  "sha256_local": "3bcad5a678d1bf0f2139d741a6e2ae75d9db2cf036b448b36c7fc12190e71d07",
+  "sha256_copied": "3bcad5a678d1bf0f2139d741a6e2ae75d9db2cf036b448b36c7fc12190e71d07"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "240a75ffe13b30f05b682aabafb9b9ddb073c4cdf72effd2132de42c6021fc81",
+  "sha256_copied": "240a75ffe13b30f05b682aabafb9b9ddb073c4cdf72effd2132de42c6021fc81"
+ },
+ {
+  "path": "steps.py",
+  "sha256_local": "3c1254f523df67726116d23c4cd6bb1390ea1095bbd77345d0da04e0b82bb568",
+  "sha256_copied": "3c1254f523df67726116d23c4cd6bb1390ea1095bbd77345d0da04e0b82bb568"
+ }
+]
