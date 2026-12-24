@@ -1,0 +1,12 @@
+do0	mkdir -p out && python drive.py o0 --steps 30 --out out/do0.json
+dn13	mkdir -p out && python drive.py n13 --steps 30 --out out/dn13.json
+dn5	mkdir -p out && python drive.py n5 --steps 30 --out out/dn5.json
+dn22	mkdir -p out && python drive.py n22 --steps 30 --out out/dn22.json
+dn6	mkdir -p out && python drive.py n6 --steps 30 --out out/dn6.json
+dn2	mkdir -p out && python drive.py n2 --steps 30 --out out/dn2.json
+dm4	mkdir -p out && python drive.py m4 --steps 30 --out out/dm4.json
+dm1	mkdir -p out && python drive.py m1 --steps 30 --out out/dm1.json
+dxd_p3	mkdir -p out && python drive.py xd_p3 --steps 30 --out out/dxd_p3.json
+dxc_z	mkdir -p out && python drive.py xc_z --steps 30 --out out/dxc_z.json
+dn9	mkdir -p out && python drive.py n9 --steps 30 --out out/dn9.json
+do6	mkdir -p out && python drive.py o6 --steps 30 --out out/do6.json
