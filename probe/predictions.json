@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-24T23:37:42+00:00, committed before the probe ran: diag probe a3b-one, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "a3b",
+  "arms": {
+   "one": "mkdir -p out && python depth.py b 3 1 out/one.json 2 2"
+  },
+  "files": [
+   "depth.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "rigs.py",
+   "run.py",
+   "steps.py",
+   "xcases.json"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0533bce69c30a7a216d4ea618877a3aa433a6db630ffdf883a310fba5a96fe05",
+   "seat_commit": "4e204eb31e72989e46e7d6fff9482b5160bd8a6a",
+   "committed": "2026-12-24T23:37:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
