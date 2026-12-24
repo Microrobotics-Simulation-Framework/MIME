@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-24T23:58:17+00:00, committed before the probe ran: diag probe bcount-sweep1, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bcount",
+  "arms": {
+   "rate-d": "python run.py rate_d_pos d 2 3 0 1e-1 3e-2 1e-2 1e-3 2e-4 1e-4 2e-5 1e-5 1e-6 1e-7 1e-8 1e-10 1e-12 1e-15 1e-18 && python run.py rate_d_neg d 2 3 0 -1e-1 -3e-2 -1e-2 -1e-3 -2e-4 -1e-4 -2e-5 -1e-5 -1e-6 -1e-7 -1e-8 -1e-10 -1e-12 -1e-15 -1e-18",
+   "rate-l": "python run.py rate_l_pos l 2 3 0 1e-1 3e-2 1e-2 1e-3 2e-4 1e-4 2e-5 1e-5 1e-6 1e-7 1e-8 1e-10 1e-12 1e-15 1e-18 && python run.py rate_l_neg l 2 3 0 -1e-1 -3e-2 -1e-2 -1e-3 -2e-4 -1e-4 -2e-5 -1e-5 -1e-6 -1e-7 -1e-8 -1e-10 -1e-12 -1e-15 -1e-18",
+   "rate-m": "python run.py rate_m_pos m 2 3 0 1e-1 3e-2 1e-2 1e-3 2e-4 1e-4 2e-5 1e-5 1e-6 1e-7 1e-8 1e-10 1e-12 1e-15 1e-18 && python run.py rate_m_neg m 2 3 0 -1e-1 -3e-2 -1e-2 -1e-3 -2e-4 -1e-4 -2e-5 -1e-5 -1e-6 -1e-7 -1e-8 -1e-10 -1e-12 -1e-15 -1e-18",
+   "rel-34": "python run.py rel_l_34_0 l 3 4 0 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_34_0 d 3 4 0 1e-9 1e-15 -1e-15 && python run.py rel_m_34_0 m 3 4 0 1e-15 -1e-15 && python run.py rel_l_34_1 l 3 4 1 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_34_1 d 3 4 1 1e-9 1e-15 -1e-15 && python run.py rel_m_34_1 m 3 4 1 1e-15 -1e-15 && python run.py rel_l_34_2 l 3 4 2 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_34_2 d 3 4 2 1e-9 1e-15 -1e-15 && python run.py rel_m_34_2 m 3 4 2 1e-15 -1e-15",
+   "rel-35": "python run.py rel_l_35_0 l 3 5 0 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_35_0 d 3 5 0 1e-9 1e-15 -1e-15 && python run.py rel_m_35_0 m 3 5 0 1e-15 -1e-15 && python run.py rel_l_35_1 l 3 5 1 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_35_1 d 3 5 1 1e-9 1e-15 -1e-15 && python run.py rel_m_35_1 m 3 5 1 1e-15 -1e-15 && python run.py rel_l_35_2 l 3 5 2 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_35_2 d 3 5 2 1e-9 1e-15 -1e-15 && python run.py rel_m_35_2 m 3 5 2 1e-15 -1e-15",
+   "rel-25": "python run.py rel_l_25_0 l 2 5 0 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_25_0 d 2 5 0 1e-9 1e-15 -1e-15 && python run.py rel_m_25_0 m 2 5 0 1e-15 -1e-15 && python run.py rel_l_25_1 l 2 5 1 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_25_1 d 2 5 1 1e-9 1e-15 -1e-15 && python run.py rel_m_25_1 m 2 5 1 1e-15 -1e-15 && python run.py rel_l_25_2 l 2 5 2 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_25_2 d 2 5 2 1e-9 1e-15 -1e-15 && python run.py rel_m_25_2 m 2 5 2 1e-15 -1e-15",
+   "rel-45": "python run.py rel_l_45_0 l 4 5 0 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_45_0 d 4 5 0 1e-9 1e-15 -1e-15 && python run.py rel_m_45_0 m 4 5 0 1e-15 -1e-15 && python run.py rel_l_45_1 l 4 5 1 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_45_1 d 4 5 1 1e-9 1e-15 -1e-15 && python run.py rel_m_45_1 m 4 5 1 1e-15 -1e-15 && python run.py rel_l_45_2 l 4 5 2 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_45_2 d 4 5 2 1e-9 1e-15 -1e-15 && python run.py rel_m_45_2 m 4 5 2 1e-15 -1e-15",
+   "rel-53": "python run.py rel_l_53_0 l 5 3 0 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_53_0 d 5 3 0 1e-9 1e-15 -1e-15 && python run.py rel_m_53_0 m 5 3 0 1e-15 -1e-15 && python run.py rel_l_53_1 l 5 3 1 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_53_1 d 5 3 1 1e-9 1e-15 -1e-15 && python run.py rel_m_53_1 m 5 3 1 1e-15 -1e-15 && python run.py rel_l_53_2 l 5 3 2 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_53_2 d 5 3 2 1e-9 1e-15 -1e-15 && python run.py rel_m_53_2 m 5 3 2 1e-15 -1e-15",
+   "rel-23": "python run.py rel_l_23_1 l 2 3 1 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_23_1 d 2 3 1 1e-9 1e-15 -1e-15 && python run.py rel_m_23_1 m 2 3 1 1e-15 -1e-15 && python run.py rel_l_23_2 l 2 3 2 1e-3 1e-5 1e-7 1e-15 -1e-3 -1e-5 -1e-7 -1e-15 && python run.py rel_d_23_2 d 2 3 2 1e-9 1e-15 -1e-15 && python run.py rel_m_23_2 m 2 3 2 1e-15 -1e-15"
+  },
+  "files": [
+   "bc.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "33f1839b99d1230783b099e4245c7db11f708fef0ed0614eb7d601853a92a9cd",
+   "seat_commit": "771de654019475062dff75ced8176f324ae14f39",
+   "committed": "2026-12-24T23:41:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
