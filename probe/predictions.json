@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-24T00:38:46+00:00, committed before the probe ran: diag probe l2bld-b, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "l2bld",
+  "arms": {
+   "r0": "python drv.py out.jsonl disc:0.001 BKZ/BKX/BKS L=7 r0 r1 r2",
+   "r1": "python drv.py out.jsonl disc:0.001 BKZ/BKX/BKS L=7 r3 r4 r5",
+   "r2": "python drv.py out.jsonl disc:0.001 BKZ/BKX/BKS L=7 r6 r7 r8",
+   "r3": "python drv.py out.jsonl disc:0.001 BKZ/BKX/BKS L=7 r9 r10 r11",
+   "r4": "python drv.py out.jsonl disc:0.001 BKZ/BKX/BKS L=7 r12 r13 r14",
+   "r5": "python drv.py out.jsonl disc:0.001 BKZ/BKX/BKS L=7 r15 r16 r17",
+   "r6": "python drv.py out.jsonl disc:0.001 BKZ/BKX/BKS L=7 r18 r19 r20",
+   "r7": "python drv.py out.jsonl disc:0.001 BKZ/BKX/BKS L=7 r21 r22 r23",
+   "a0": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 V0,0,1e-9,0.443630 V0,0,1e-9,1.397052 V0,0,1e-9,0.359369",
+   "a1": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 V0,0,1e-9,0.345629 V0,0,1e-9,0.579348 V0,0,1e-9,0.415842",
+   "a2": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 V0,0,1e-9,1.018511 V0,0,1e-9,0.257659 V0,0,1e-9,1.327944",
+   "a3": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 V0,0,1e-9,1.275639 V0,0,1e-9,0.103873 V0,0,1e-9,0.841809",
+   "s0": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 0@0 1e-6@0 1e-5@0 1e-4@0",
+   "s1": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 3e-4@0 .001@0 .002@0 .003@0",
+   "s2": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 .005@0 .001@.001 .001@.01",
+   "c": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 V0,0,1e-6,0.7853981633974483 V0,0,1e-8,0.7853981633974483 V0,0,1e-10,0.7853981633974483 V0,0,1e-12,0.7853981633974483",
+   "d": "python drv.py out.jsonl disc:0.01 BKZ/BKX/BKS L=6 V0,0.01,1e-9,0.6 V0,0.01,1e-9,1.2 V0,0.01,1e-7,0.6 V0,0.01,1e-11,0.6",
+   "hb": "python drv.py out.jsonl disc:0.01 B0Z/B0X/B0S L=6 T18,0,1e-6,2.5 T18,0,1e-8,2.5 T18,0,1e-10,2.5 T18,0,1e-12,2.5",
+   "hn": "python drv.py out.jsonl notch:1.5 B0Z/B0X/B0S L=3 T0,9,1e-6,-2.0 T0,9,1e-8,-2.0 T0,9,1e-10,-2.0 T0,9,1e-12,-2.0",
+   "hm": "python drv.py out.jsonl notch:0.5 B0Z/B0X/B0S L=3 T0,9,1e-6,-2.0 T0,9,1e-8,-2.0 T0,9,1e-10,-2.0 T0,9,1e-12,-2.0",
+   "f": "python drv.py out.jsonl disc:1e-5 BKZ/BKX/BKS L=4 r3 r7 .37:.5:0",
+   "g": "python drv.py out.jsonl flat:1e-5 BKZ/BKX/BKS L=4 .37:.5:0 .37:.3:0 r3"
+  },
+  "files": [
+   "bench_cases.py",
+   "boxp.py",
+   "bz.py",
+   "drv.py",
+   "form.py",
+   "phi.py",
+   "rule4.py",
+   "solve.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "89dde688cf748d3689e43d55eab115af29f49ff12604f21e5a7d4961a3748e96",
+   "seat_commit": "9f6b7a785ad4fa0437044fcee4220032cb6770a6",
+   "committed": "2026-12-24T00:38:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
