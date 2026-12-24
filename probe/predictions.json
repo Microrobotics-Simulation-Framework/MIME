@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-24T15:56:19+00:00, committed before the probe ran: diag probe beig-e, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "beig",
+  "arms": {
+   "ev": "python op.py out.jsonl p 0.04092935237426067 0.5274428983135561 0.00783775628055423 0.10658241119740877 0.5360501789069284"
+  },
+  "files": [
+   "bench_cases.py",
+   "boxq.py",
+   "bz.py",
+   "drv.py",
+   "form.py",
+   "kern.py",
+   "op.py",
+   "path.py",
+   "phi.py",
+   "rigsys.py",
+   "rule4.py",
+   "solve.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b078bc12dc1fd522349dd9f2306e522ff258ea4c38b6a52a46c9a3c78a90a031",
+   "seat_commit": "7ed70f9a1b53910d09314cc8dbbe58354d847cfb",
+   "committed": "2026-12-24T15:49:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
