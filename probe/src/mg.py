@@ -1,0 +1,221 @@
+"""mg.py: multigrid whose every correction satisfies the rows of the leaf system. Levels: the leaf mesh, the mesh with the finest region merged, ..., the lattice, the
+lattice merged 2 x 2 x 2 ... Each merge keeps one row a cell (the common mean of its children); the other rows are restored inside the cell by a least-energy correction.
+Smoother: the least-energy correction over the functions inside a node's support cells that change no row."""
+import numpy as np, scipy.sparse as sp, scipy.linalg as sla, time
+from numba import njit, prange
+import fd, lf, poses
+from core import W0, W1
+O3 = fd.O3; NB = 1 << 20; KCUT = 1e-10
+
+def q1(c2):
+    """1-D: weights of a coarse cell's 3 nodes at the 3 nodes of its child on side c2 (None: the cell itself)"""
+    return np.eye(3) if c2 is None else (np.array(W0) if c2 == 0 else np.array(W1))
+
+class Mesh:
+    """the leaf mesh with every cell finer than level K merged to K (K < 0: lattice cells 2^-K times as wide)"""
+    def __init__(s, S, K):
+        lv = np.array([k for k, x in S.leaf]); X = np.array([x for k, x in S.leaf], np.int64); s.S, s.K = S, K; s.F = S.L + 8; L = S.L
+        k = np.minimum(lv, K); I = X >> (lv - k)[:, None]
+        w = getattr(S, 'want', None); key = np.column_stack([k + 64, I, np.zeros(len(k), np.int64) if w is None else np.where(lv <= K, w, 0)]); u, first, inv = np.unique(key, axis=0, return_index=True, return_inverse=True); inv = inv.ravel()
+        s.k = u[:, 0] - 64; s.I = u[:, 1:4]; s.of_leaf = inv; s.nc = len(u); s.true = np.array([(lv[first[c]] == s.k[c]) for c in range(s.nc)])
+        rows, cols, vals = [], [], []                                          # (cell, node) -> point key, with the coarser cell's values at hanging nodes
+        for kk in np.unique(s.k):
+            q = np.flatnonzero(s.k == kk); A = (2 * s.I[q][:, None] + O3[None]).reshape(-1, 3); loc = np.repeat(q, 27) * 27 + np.tile(np.arange(27), len(q))
+            hang = (lf.surf(S, kk, A) if kk >= 1 else np.zeros(len(A), bool)) & (A % 2 != 0).any(1)
+            rows.append(loc[~hang]); cols.append(s.key(kk, A[~hang])); vals.append(np.ones((~hang).sum()))
+            for i in np.flatnonzero(hang):
+                opt = []
+                for c in A[i]:
+                    if c % 2 == 0: opt.append([(c // 2, 1.)])
+                    else: b = c // 4; opt.append([(2 * b + j, lf.W1[c - 4 * b][j]) for j in range(3)])
+                P = np.array([[x[0], y[0], z[0]] for x in opt[0] for y in opt[1] for z in opt[2]], np.int64); w = np.array([x[1] * y[1] * z[1] for x in opt[0] for y in opt[1] for z in opt[2]])
+                rows.append(np.full(len(w), loc[i])); cols.append(s.key(kk - 1, P)); vals.append(w)
+        rows, cols, vals = map(np.concatenate, (rows, cols, vals)); s.pts, ci = np.unique(cols, return_inverse=True)
+        s.G = sp.csr_matrix((vals, (rows, ci.ravel())), (27 * s.nc, len(s.pts)))
+    def key(s, k, A): m = 2 ** (s.S.L - k); B = A * m; return (B[:, 0] * NB + B[:, 1]) * NB + B[:, 2]
+
+def interp(Mf, Mc):
+    """values of Mc's functions at Mf's points (points x points)"""
+    par = np.full(Mf.nc, -1); par[Mf.of_leaf] = Mc.of_leaf; r, c, v = [], [], []; W = {}
+    for e in range(Mf.nc):
+        p = par[e]; dk = Mf.k[e] - Mc.k[p]
+        if dk == 0: t = None
+        else: t = tuple(Mf.I[e] - 2 * Mc.I[p])
+        if t not in W: qs = [q1(None if t is None else t[j]) for j in range(3)]; W[t] = np.kron(np.kron(qs[0], qs[1]), qs[2])
+        i, j = np.nonzero(W[t]); r.append(27 * e + i); c.append(27 * p + j); v.append(W[t][i, j])
+    I = sp.csr_matrix((np.concatenate(v), (np.concatenate(r), np.concatenate(c))), (27 * Mf.nc, 27 * Mc.nc)) @ Mc.G
+    g = Mf.G.tocoo(); one = np.flatnonzero(np.diff(Mf.G.indptr) == 1); pick = np.full(len(Mf.pts), -1); pick[Mf.G.indices[Mf.G.indptr[one]]] = one
+    I = I.tocsr(); no = np.flatnonzero(pick < 0)                            # a point that only serves hanging nodes: a node of the coarser mesh
+    if len(no):
+        w = np.searchsorted(Mc.pts, Mf.pts[no]); assert (Mc.pts[w] == Mf.pts[no]).all()
+        I = sp.vstack([I, sp.csr_matrix((np.ones(len(no)), (np.arange(len(no)), w)), (len(no), len(Mc.pts)))]).tocsr(); pick[no] = 27 * Mf.nc + np.arange(len(no))
+    return I[pick].tocsr(), par
+
+def local(D, G, cols, rows, Q, tol, want_T):
+    """D csc root, G csc rows. On the functions cols: Y with Y'KY = 1 spanning {v: Q G[rows] v = 0}; if want_T also T: r -> the least-energy v with Q G v = Q r."""
+    n = len(cols); lo = D.indptr[cols]; hi = D.indptr[cols + 1]; ii = np.concatenate([np.arange(a, b) for a, b in zip(lo, hi)]); jj = np.repeat(np.arange(n), hi - lo)
+    ru, rl = np.unique(D.indices[ii], return_inverse=True); A = np.zeros((max(len(ru), n), n)); A[rl, jj] = D.data[ii]; dc = 1 / np.linalg.norm(A, axis=0); Aq, A = np.linalg.qr(A * dc)
+    g = np.zeros((len(rows), n)); pos = {int(q): i for i, q in enumerate(rows)}
+    for j, c in enumerate(cols):
+        for q in range(G.indptr[c], G.indptr[c + 1]):
+            i = pos.get(int(G.indices[q]))
+            if i is not None: g[i, j] = G.data[q]
+            elif G.data[q] != 0: raise ValueError('a row outside the patch')
+    Ua, sa, Va = np.linalg.svd(A); kp = sa > KCUT * sa[0]; F = Va[kp].T / sa[kp]                                 # K-orthonormal functions of the patch; combinations under the cut (no energy to rounding) are left out and counted
+    M = ((g if Q is None else Q @ g) * dc) @ F; rn = np.linalg.norm(M, axis=1); sc = np.where(rn > 0, 1 / np.where(rn > 0, rn, 1), 0) if Q is None else np.ones(len(rn)); M = M * sc[:, None]
+    U, sv, Vt = np.linalg.svd(M, full_matrices=True); rk = int((sv > tol * max(sv[0], 1e-300)).sum()) if len(sv) else 0
+    info = [float(sv[rk - 1] / sv[0]) if rk else 1., float(sv[rk] / sv[0]) if rk < len(sv) else 0., n, len(rows), rk, float(sa[kp].min() / sa[0]), int((~kp).sum()), float(sa[-1] / sa[0])]
+    Ek = Aq @ Ua[:, kp]; Y = F @ Vt[rk:].T; E = (Ek @ Vt[rk:].T)[:len(ru)]; T = TE = None    # E = D Y, orthonormal columns, formed without D Y
+    if want_T: w = Vt[:rk].T @ ((U[:, :rk].T * sc) / sv[:rk, None]); w = w if Q is None else w @ Q; T = dc[:, None] * (F @ w); TE = (Ek @ w)[:len(ru)]
+    return dc[:, None] * Y, T, (ru, E, TE), info, sv / max(sv[0], 1e-300) if len(sv) else sv
+
+def _sub(G, rows, cols): return G[:, cols].tocsr()[rows].toarray()
+class Level: pass
+
+class MG:
+    def __init__(s, S, Lf, tol=1e-10, depth=99, nmin=2, log=None, patch='star', every=False, null='keep'):
+        """depth: the number of merges at most; the last level is solved exactly. tol: relative cut of the local singular value lists (reported, see info)."""
+        t0 = time.time(); s.S, s.Lf = S, Lf; s.patch = patch; s.every = every; s.null = null; s.lev = []; L = S.L; M = Mesh(S, L); nl = M.nc
+        # order of the leaf system's points
+        lev = np.searchsorted(S.sz // 3, Lf.pts, side='right') - 1; key = np.empty(Lf.npt, np.int64)
+        for k in range(L + 1):
+            q = np.flatnonzero(lev == k)
+            if len(q): A = np.array(np.unravel_index(Lf.pts[q] - S.sz[k] // 3, S.sh[k])).T - 1 + 2 * S.o[k]; key[q] = M.key(k, A)
+        o = np.argsort(key); assert (key[o] == M.pts).all(), 'the leaf points differ'
+        look = np.empty(Lf.npt, np.int64); look[o] = np.arange(Lf.npt)          # leaf point -> mesh point
+        col = 3 * look[Lf.act // 3] + Lf.act % 3; s.perm = np.argsort(col); act = col[s.perm]
+        Dk = Lf.D[:Lf.nk].tocsc()[:, s.perm]; B = Lf.B.tocsc()[:, s.perm]
+        ro = np.argsort(M.of_leaf); vol = S.piv[:, 0]                          # mesh cell order -> leaf order
+        leaf_of = np.empty(nl, np.int64); leaf_of[M.of_leaf] = np.arange(nl)
+        rowc = (81 * leaf_of[:, None] + np.arange(81)).ravel(); rowb = (4 * leaf_of[:, None] + np.arange(4)).ravel(); s.rowb = rowb; s.rowd = rowc
+        l = Level(); l.M = M; l.act = act; l.D = Dk[rowc].tocsc(); l.drow = np.repeat(np.arange(nl), 81); l.G = B[rowb].tocsc(); l.grow = np.repeat(np.arange(nl), 4); l.gmean = np.tile([True, False, False, False], nl); l.vol = vol[leaf_of]; s.lev.append(l)
+        s.info = {}
+        while True:
+            l = s.lev[-1]; l.D.eliminate_zeros(); l.D.sort_indices(); l.G.eliminate_zeros(); l.n = l.D.shape[1]; K = l.M.K
+            c = l.D.tocoo(); Sp = sp.csc_matrix((np.ones(len(c.data)), (l.drow[c.row], c.col)), (l.M.nc, l.n)); Sp.sum_duplicates(); l.Sp = Sp; Sr = Sp.tocsr(); l.Sr = Sr
+            l.last = len(s.lev) > depth or K <= -20 or l.M.nc == 1 or (K <= 0 and 2 ** K * S.n[0] <= nmin)
+            l.byc = [np.flatnonzero(l.grow == e) for e in range(l.M.nc)]
+            if l.last: s.last(l, tol); break
+            s.stars(l, tol); s.merge(l, tol)
+            if log: log('level', K, 'cells', l.M.nc, 'unknowns', l.n, 'stars', len(l.pl), '%.0f s' % (time.time() - t0))
+        s.t = time.time() - t0
+    def inside(s, l, cells):
+        """functions of level l whose support lies in the cells"""
+        w = np.zeros(l.M.nc); w[cells] = 1; cand = np.unique(np.concatenate([l.Sr.indices[l.Sr.indptr[e]:l.Sr.indptr[e + 1]] for e in cells]))
+        cnt = np.array([w[l.Sp.indices[l.Sp.indptr[j]:l.Sp.indptr[j + 1]]].all() for j in cand]); return cand[cnt]
+    def stars(s, l, tol):
+        sets = {}; fine = l.M.k == l.M.K
+        for j in range(l.n): t = tuple(l.Sp.indices[l.Sp.indptr[j]:l.Sp.indptr[j + 1]]); t = tuple(sorted(t)); sets[t] = 1
+        by = {}                                                                # drop a set that lies in another
+        ss = sorted(sets, key=len, reverse=True); kept = []; where = [[] for _ in range(l.M.nc)]
+        for t in ss:
+            f = set(t)
+            if any(f <= kept[i][1] for i in where[t[0]]): continue
+            for e in t: where[e].append(len(kept))
+            kept.append((t, f))
+        l.pl = []; l.Y = []; l.E = []; inf = []; l.starcells = []; eps = []; l.nstar_all = len(kept)
+        for t, f in sorted(kept):
+            t = np.array(t)
+            if l.M.K > 0 and not fine[t].any() and not s.every: continue                      # the same star, unchanged, sits on the next level
+            if s.patch == 'star': cols = s.inside(l, t); rows = np.concatenate([l.byc[e] for e in t])
+            else:                                                             # 'node': every function alive on the star's cells, with every row it touches
+                cols = np.unique(np.concatenate([l.Sr.indices[l.Sr.indptr[e]:l.Sr.indptr[e + 1]] for e in t])); rows = np.concatenate([l.byc[e] for e in np.unique(np.concatenate([l.Sp.indices[l.Sp.indptr[j]:l.Sp.indptr[j + 1]] for j in cols]))])
+            tq = np.where(l.gmean[rows], np.sqrt(l.vol[l.grow[rows]]), 0.); tq /= np.linalg.norm(tq)          # the sum of the cells' net rows: zero for functions that vanish outside, but for the quadrature
+            Y, _, X, i, sv = local(l.D, l.G, cols, rows, np.linalg.svd(tq[None])[2][1:] if s.null == 'drop' else None, tol, False); inf.append(i); eps.append(float(np.linalg.norm(((tq @ _sub(l.G, rows, cols)) @ Y))) if s.null == 'drop' and Y.shape[1] else i[0])
+            if Y.shape[1]: l.pl.append(cols); l.Y.append(Y); l.E.append(X); l.starcells.append(t)
+        s.info['star%d' % l.M.K] = np.array(inf); l.eps = np.array(eps)
+        l.pack = pack(l.pl, l.Y, l.E)
+    def cons(s, l, cells):
+        """rows of the cells, and Q: the rows other than the common mean of the cells"""
+        rows = np.concatenate([l.byc[e] for e in cells]); m = l.gmean[rows]; t = np.where(m, np.sqrt(l.vol[l.grow[rows]]), 0.); t /= np.linalg.norm(t); return rows, t, np.linalg.svd(t[None])[2][1:]          # an orthonormal basis of the complement of the mean
+    def merge(s, l, tol):
+        Mc = Mesh(s.S, l.M.K - 1); E, par = interp(l.M, Mc); E = sp.kron(E, sp.identity(3)).tocsr()[l.act]; new = np.flatnonzero(np.diff(E.tocsc().indptr) > 0); kids = [np.flatnonzero(par == c) for c in range(Mc.nc)]
+        merged = np.array([not (len(k) == 1 and l.M.k[k[0]] == Mc.k[c]) for c, k in enumerate(kids)]); r, c, v = [], [], []; inf = []; l.badT = []; l.svT = []; l.Tcells = []
+        r2, c2, v2 = [], [], []; l.kids = kids; g_r, g_c, g_v = [], [], []; grow, gmean = [], []; ng = 0
+        for e in range(Mc.nc):
+            if not merged[e]:
+                rows = l.byc[kids[e][0]]; g_r += list(range(ng, ng + len(rows))); g_c += list(rows); g_v += [1.] * len(rows); grow += [e] * len(rows); gmean += list(l.gmean[rows]); ng += len(rows); continue
+            rows, t, Q = s.cons(l, kids[e]); g_r += [ng] * len(rows); g_c += list(rows); g_v += list(t); grow.append(e); gmean.append(True); ng += 1
+            if len(rows) == 1: continue
+            cols = s.inside(l, kids[e]) 
+            if len(cols) == 0: inf.append([0, 0, 0, len(rows), 0, 1, 0, 1]); l.badT.append((e, len(rows) - 1, 0)); continue
+            _, T, X, i, sv = local(l.D, l.G, cols, rows, Q, tol, True); inf.append(i); l.svT.append(sv); l.Tcells.append(e)
+            if i[4] < len(rows) - 1: l.badT.append((e, len(rows) - 1, i[4]))
+            a, b = np.meshgrid(cols, rows, indexing='ij'); r.append(a.ravel()); c.append(b.ravel()); v.append(T.ravel()); a, b = np.meshgrid(X[0], rows, indexing='ij'); r2.append(a.ravel()); c2.append(b.ravel()); v2.append(X[2].ravel())
+        l.Tt = sp.csr_matrix((np.concatenate(v), (np.concatenate(r), np.concatenate(c))), (l.n, l.G.shape[0])); l.TE = sp.csr_matrix((np.concatenate(v2), (np.concatenate(r2), np.concatenate(c2))), (l.D.shape[0], l.G.shape[0])); l.R = sp.csr_matrix((g_v, (g_r, g_c)), (ng, l.G.shape[0]))
+        s.info['T%d' % l.M.K] = np.array(inf); GE = l.G.tocsr() @ E; P = (E - l.Tt @ GE).tocsc(); Gc = (l.R @ (l.G @ P)).tocsc(); DP = (l.D @ E - l.TE @ GE).tocsr()
+        z = np.flatnonzero(np.asarray(abs(DP).sum(0)).ravel() > 0); P = P[:, z]; Gc = Gc[:, z]; DP = DP[:, z].tocsr(); n = Level(); n.M = Mc; n.act = z; l.P = P.tocsr(); l.Pt = P.T.tocsr()
+        dr, dc, dv, drow = [], [], [], []; nr = 0; q_r, q_c, q_v = [], [], []; rows_of = [np.flatnonzero(l.drow == e) for e in range(l.M.nc)]
+        for e in range(Mc.nc):                                                # the cell's root rows, its children's stacked, compressed by a QR
+            rr = np.concatenate([rows_of[k] for k in kids[e]]); X = DP[rr]; q = np.unique(X.indices)
+            if len(q) == 0: continue
+            X = X[:, q].toarray(); Qc, X = np.linalg.qr(X) if X.shape[0] > len(q) else (np.eye(X.shape[0]), X); a, b = np.nonzero(Qc); q_r.append(rr[a]); q_c.append(nr + b); q_v.append(Qc[a, b])
+            a, b = np.nonzero(X); dr.append(nr + a); dc.append(q[b]); dv.append(X[a, b]); drow.append(np.full(X.shape[0], e)); nr += X.shape[0]
+        n.D = sp.csc_matrix((np.concatenate(dv), (np.concatenate(dr), np.concatenate(dc))), (nr, len(z))); l.C = sp.csr_matrix((np.concatenate(q_v), (np.concatenate(q_r), np.concatenate(q_c))), (l.D.shape[0], nr)); l.Ct = l.C.T.tocsr(); n.drow = np.concatenate(drow); n.G = Gc; n.grow = np.array(grow); n.gmean = np.array(gmean); n.vol = np.array([l.vol[k].sum() for k in kids]); s.lev.append(n)
+    def last(s, l, tol):
+        rows, t, Q = s.cons(l, np.arange(l.M.nc)); Y, T, X, i, sv = local(l.D, l.G, np.arange(l.n), rows, Q, tol, True); l.pl = [np.arange(l.n)]; l.Y = [Y]; l.T0 = T[:, np.argsort(rows)]; l.TE0 = np.zeros((l.D.shape[0], len(rows))); l.TE0[X[0]] = X[2][:, np.argsort(rows)]; l.t0 = t; l.sv = sv; s.info['last%d' % l.M.K] = np.array([i]); l.E = [X]; l.pack = pack(l.pl, l.Y, l.E); l.badT = [] if i[4] == len(rows) - 1 else [(0, len(rows) - 1, i[4])]
+        l.rows0 = rows
+    # --- use (leaf system's own ordering outside)
+    def out(s, x): u = np.empty_like(x); u[s.perm] = x; return u
+    def tree(s, g, skip=None):
+        """u with B u = g up to the constant row, one pass, and D_K u. skip = (level position, cell position): leaves one cell's solve out (control)."""
+        r = np.asarray(g, float)[s.rowb]; w = []
+        for i, l in enumerate(s.lev[:-1]):
+            rr = r
+            if skip and skip[0] == i: rr = r.copy(); rr[np.isin(l.grow, l.kids[l.Tcells[skip[1]]])] = 0
+            x = l.Tt @ rr; w.append((x, l.TE @ rr)); r = l.R @ (r - l.G @ x)
+        x = s.lev[-1].T0 @ r; y = s.lev[-1].TE0 @ r
+        for l, (a, b) in zip(s.lev[:-1][::-1], w[::-1]): x = l.P @ x + a; y = l.C @ y + b
+        return s.out(x), s.outD(y)
+    def outD(s, y): z = np.empty_like(y); z[s.rowd] = y; return z
+    def treeT(s, f):
+        """the transpose of tree: returns p with p'g = f'tree(g)"""
+        x = np.asarray(f, float)[s.perm]; rs = []
+        for l in s.lev[:-1]: rs.append(l.Tt.T @ x); x = l.Pt @ x
+        p = s.lev[-1].T0.T @ x
+        for l, y in zip(s.lev[:-1][::-1], rs[::-1]): p = l.R.T @ p; p = p - l.Tt.T @ (l.G.T @ p) + y
+        q = np.empty_like(p); q[s.rowb] = p; return q
+    def cycle(s, b, coarse=True, want_x=True):
+        """symmetric cycle in the row space of D_K (K = D_K'D_K): b with load D_K'b -> (x, D_K x), x a kernel function; b: (nk,) or (nk, m)"""
+        one = b.ndim == 1; x, y = s._c(np.ascontiguousarray((b[:, None] if one else b)[s.rowd], float), 0, coarse, want_x); y = s.outD(y); x = s.out(x) if want_x else x
+        return (x[:, 0] if want_x else None, y[:, 0]) if one else (x, y)
+    def _c(s, b, i, coarse, wx):
+        l = s.lev[i]; x = np.zeros((l.n if wx else 0, b.shape[1])); y = np.zeros_like(b)
+        sweep(*l.pack, b, x, y, False, wx)
+        if i == len(s.lev) - 1: return x, y
+        if coarse:
+            xc, yc = s._c(np.ascontiguousarray(l.Ct @ (b - y)), i + 1, True, wx); y = np.ascontiguousarray(y + l.C @ yc)
+            if wx: x = np.ascontiguousarray(x + l.P @ xc)
+        sweep(*l.pack, b, x, y, True, wx); return x, y
+    def half(s, e, coarse=True):
+        """the way down on an error in the row space, coarsest level included (the way up is its transpose): e -> (product of the complements) e, at every level"""
+        l0 = s.lev; e = np.ascontiguousarray(e[s.rowd]); keep = []
+        for i, l in enumerate(l0 if coarse else l0[:1]):
+            y = np.zeros_like(e); sweep(*l.pack, e, np.zeros((0, e.shape[1])), y, False, False); e = e - y
+            if i < len(l0) - 1 and coarse: c = np.ascontiguousarray(l.Ct @ e); keep.append(e - l.C @ c); e = c
+        for l, k in zip(l0[:-1][::-1], keep[::-1]): e = k + l.C @ e
+        return s.outD(e)
+    def stored(s): return dict(patch=int(sum(sum(Y.size for Y in l.Y) for l in s.lev)), rowblock=int(sum(sum(X[1].size for X in l.E) for l in s.lev)), P=int(sum(l.P.nnz for l in s.lev[:-1])), tree=int(sum(l.Tt.nnz for l in s.lev[:-1])))
+
+def pack(pl, Ys, Es):
+    pp = np.cumsum([0] + [len(p) for p in pl]).astype(np.int64); rp = np.cumsum([0] + [len(X[0]) for X in Es]).astype(np.int64); q = np.array([Y.shape[1] for Y in Ys], np.int64)
+    cat = lambda L: np.concatenate([np.ascontiguousarray(a).ravel() for a in L]); return pp, cat(pl).astype(np.int64), np.cumsum([0] + [Y.size for Y in Ys]).astype(np.int64), cat(Ys), rp, cat([X[0] for X in Es]).astype(np.int64), np.cumsum([0] + [X[1].size for X in Es]).astype(np.int64), cat([X[1] for X in Es]), q
+
+@njit(cache=False, fastmath=True)
+def sweep(pp, pi, yp, yv, rp, ri, ep, ev, qq, b, x, y, rev, wx):
+    m = b.shape[1]; npat = len(qq)
+    for a in range(npat):
+        p = npat - 1 - a if rev else a; q = qq[p]; nr = rp[p + 1] - rp[p]; n = pp[p + 1] - pp[p]
+        E = ev[ep[p]:ep[p + 1]].reshape(nr, q); d = np.empty((nr, m))
+        for i in range(nr):
+            j = ri[rp[p] + i]
+            for t in range(m): d[i, t] = b[j, t] - y[j, t]
+        c = E.T @ d; d = E @ c
+        for i in range(nr):
+            j = ri[rp[p] + i]
+            for t in range(m): y[j, t] += d[i, t]
+        if wx:
+            z = yv[yp[p]:yp[p + 1]].reshape(n, q) @ c
+            for i in range(n):
+                j = pi[pp[p] + i]
+                for t in range(m): x[j, t] += z[i, t]
