@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-24T01:24:13+00:00, committed before the probe ran: diag probe l4proto-c, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "l4proto",
+  "arms": {
+   "c_k2": "python cases.py c_k2.json S6g --pose 0 --set dt=.04,K_max=2,H=.5,log=5,threads=4,budget=3000",
+   "c_k2d": "python cases.py c_k2d.json S6g --pose 0 --set dt=.02,K_max=2,H=.5,log=5,threads=4,budget=3000",
+   "c_k2p1": "python cases.py c_k2p1.json S6g --pose 1 --set dt=.04,K_max=2,H=.5,log=5,threads=4,budget=3000",
+   "c_k2H": "python cases.py c_k2H.json S6g --pose 0 --set dt=.04,K_max=2,H=.25,log=5,threads=4,budget=3000",
+   "c_own": "python cases.py c_own.json S6d.soft0.4999 --pose 0 --set dt=.04,H=.5,group=0,log=5,threads=4,budget=3000",
+   "c_ownH": "python cases.py c_ownH.json S6d.soft0.4999 --pose 0 --set dt=.04,H=.25,group=0,log=5,threads=4,budget=3000"
+  },
+  "files": [
+   "carry.py",
+   "cases.py",
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ee7086d0ed26ba8dca69e4ac97ffc6aac92d02aa87a299ff7ca2605e27a41ee6",
+   "seat_commit": "e638b4a69acb951f50fe4644f85409c0b6de6e03",
+   "committed": "2026-12-24T01:24:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
