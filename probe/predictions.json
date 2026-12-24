@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-24T23:57:29+00:00, committed before the probe ran: diag probe d3ib-0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3ib",
+  "arms": {
+   "t0": "python t0.py",
+   "t2": "python t2.py"
+  },
+  "files": [
+   "film1d.py",
+   "film2d.py",
+   "t0.py",
+   "t2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b34e4d59702280be7c8375496adc5c1fec5f41444f1918350d73095435a5bc28",
+   "seat_commit": "d6aa7ec7510050864b4b8868d122eec29a35927f",
+   "committed": "2026-12-24T23:43:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
