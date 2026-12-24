@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-24T18:05:20+00:00, committed before the probe ran: diag probe ast2-m, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ast2",
+  "arms": {
+   "m_n17_merge": "mkdir -p out && python d2.py n17 out/m_n17_merge.json --kcut 1e-8 --where merge --seeds 4",
+   "m_n19_merge": "mkdir -p out && python d2.py n19 out/m_n19_merge.json --kcut 1e-8 --where merge --seeds 4",
+   "m_n21_merge": "mkdir -p out && python d2.py n21 out/m_n21_merge.json --kcut 1e-8 --where merge --seeds 4",
+   "m_n8_merge": "mkdir -p out && python d2.py n8 out/m_n8_merge.json --kcut 1e-8 --where merge --seeds 4",
+   "m_xa_z_merge": "mkdir -p out && python d2.py xa_z out/m_xa_z_merge.json --kcut 1e-8 --where merge --seeds 4",
+   "m_n8_all": "mkdir -p out && python d2.py n8 out/m_n8_all.json --kcut 1e-8 --where all --seeds 4",
+   "m_n19_all": "mkdir -p out && python d2.py n19 out/m_n19_all.json --kcut 1e-8 --where all --seeds 4",
+   "m_n21_all": "mkdir -p out && python d2.py n21 out/m_n21_all.json --kcut 1e-8 --where all --seeds 4",
+   "m_xa_z_all": "mkdir -p out && python d2.py xa_z out/m_xa_z_all.json --kcut 1e-8 --where all --seeds 4"
+  },
+  "files": [
+   "cases.json",
+   "d2.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f8b070a64cc16a3eab5a769d4909b1a3643eb3a91cf99edae9492ce856f20e50",
+   "seat_commit": "61ba9de727bbf94af10fb491355a573a9face695",
+   "committed": "2026-12-24T18:05:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
