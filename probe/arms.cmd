@@ -1,0 +1,15 @@
+flu0	mkdir -p out && python drv.py 0 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu0.json
+glu0	mkdir -p out && python drv.py 0 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu0.json
+flu4	mkdir -p out && python drv.py 4 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu4.json
+glu4	mkdir -p out && python drv.py 4 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu4.json
+flu6	mkdir -p out && python drv.py 6 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu6.json
+glu6	mkdir -p out && python drv.py 6 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu6.json
+flu7	mkdir -p out && python drv.py 7 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu7.json
+glu7	mkdir -p out && python drv.py 7 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu7.json
+flu13	mkdir -p out && python drv.py 13 3 --h 1 --m 3 --ecc 3.97 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/flu13.json
+glu13	mkdir -p out && python drv.py 13 3 --h 2 --m 2 --ecc 3.9 --w plain,cell:vol:mass,box:vol:mass,box:parts1:block,box:parts:block,box:vol:mass:6,box:parts:block:6:10 --solver par --do lu,shape --out out/glu13.json
+fcboxvolblock0	mkdir -p out && python drv.py 0 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock0.json
+fcboxvolblock4	mkdir -p out && python drv.py 4 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock4.json
+fcboxvolblock6	mkdir -p out && python drv.py 6 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock6.json
+fcboxvolblock7	mkdir -p out && python drv.py 7 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock7.json
+fcboxvolblock13	mkdir -p out && python drv.py 13 3 --h 1 --m 3 --ecc 3.97 --w box:vol:block --do shape,cond,setC,upA,upP --loads rig,field --out out/fcboxvolblock13.json
