@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-24T18:35:38+00:00, committed before the probe ran: diag probe dspace-b, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "l2p_copy",
+  "arms": {
+   "b3": "python go.py o.jsonl flat:0.01 gam=0 L=10 q=1 m=8 ng=16 tol=1e-6 reg=throat tag=b3 .37:.3:0",
+   "b3n": "python go.py o.jsonl flat:0.01 gam=0 L=10 q=1 m=8 ng=16 reg=throat tag=b3n .37:.3:0",
+   "b3t": "python go.py o.jsonl flat:0.01 gam=0 L=10 q=1 m=8 tol=1e-6 reg=throat tag=b3t .37:.3:0",
+   "b3h": "python go.py o.jsonl flat:0.01 gam=0 L=10 q=1 m=8 ng=16 tol=1e-6 wl=0 reg=throat tag=b3h .37:.3:0",
+   "b4": "python go.py o.jsonl flat:0.01 gam=0 L=9 q=1 m=8 reg=throat tag=b4 .37:.3:0 && python go.py o.jsonl flat:0.01 gam=0 L=7 q=1 m=8 reg=throat tag=b4 .37:.3:0 && python go.py o.jsonl flat:0.01 gam=0 L=9 q=1 m=8 wl=0 reg=throat tag=b4h .37:.3:0",
+   "bq": "python go.py o.jsonl flat:0.01 gam=0 L=10 q=1 m=8 qr=1 reg=throat tag=bq .37:.3:0 && python go.py o.jsonl flat:0.01 gam=0 L=10 q=1 m=8 qr=1 wl=0 reg=throat tag=bqh .37:.3:0",
+   "bg1": "python go.py o.jsonl flat:0.1 gam=0 L=7 q=1 m=8 reg=throat tag=bg1 .37:.3:0 && python go.py o.jsonl flat:0.1 gam=0 L=7 q=1 m=8 wl=0 reg=throat tag=bg1h .37:.3:0 && python go.py o.jsonl flat:0.1 gam=0 L=5 q=1 m=8 reg=throat tag=bg1 .37:.3:0 && python go.py o.jsonl flat:0.1 gam=0 L=5 q=1 m=8 wl=0 reg=throat tag=bg1h .37:.3:0",
+   "bg2": "python go.py o.jsonl flat:0.001 gam=0 L=10 q=1 m=8 reg=throat tag=bg2 .37:.3:0 && python go.py o.jsonl flat:0.001 gam=0 L=10 q=1 m=8 wl=0 reg=throat tag=bg2h .37:.3:0"
+  },
+  "files": [
+   "bench_cases.py",
+   "bz.py",
+   "drv.py",
+   "form.py",
+   "go.py",
+   "phi.py",
+   "rule4.py",
+   "solve.py",
+   "tie.py",
+   "tw.py",
+   "volb.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1381e66b5e67ac02747a659ce90cbb80956a4107a29cbe60d8807165f3c7ff5f",
+   "seat_commit": "4ed7f78702ea0446e326107eb2c8b5b38fab9898",
+   "committed": "2026-12-24T18:32:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
