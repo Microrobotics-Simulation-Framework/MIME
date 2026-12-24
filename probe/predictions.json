@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-24T03:18:15+00:00, committed before the probe ran: diag probe l23d-d, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "lens24": "mkdir -p out && python drv.py 6 1 --off=0.98,0.9,0.8 --w plain,cell:vol:mass,box:vol:mass,box:parts:block --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens24.json",
+   "lens26": "mkdir -p out && python drv.py 6 1 --off=0.98,0.9,0.8 --w cell:vol:mass:6,box:vol:mass:6,box:parts:block:6:10 --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens26.json",
+   "lens44": "mkdir -p out && python drv.py 6 1 --off=0.9998,0.9,0.8 --w plain,cell:vol:mass,box:vol:mass,box:parts:block --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens44.json",
+   "lens46": "mkdir -p out && python drv.py 6 1 --off=0.9998,0.9,0.8 --w cell:vol:mass:6,box:vol:mass:6,box:parts:block:6:10 --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens46.json",
+   "lens64": "mkdir -p out && python drv.py 6 1 --off=0.999998,0.9,0.8 --w plain,cell:vol:mass,box:vol:mass,box:parts:block --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens64.json",
+   "lens66": "mkdir -p out && python drv.py 6 1 --off=0.999998,0.9,0.8 --w cell:vol:mass:6,box:vol:mass:6,box:parts:block:6:10 --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens66.json",
+   "lens84": "mkdir -p out && python drv.py 6 1 --off=0.99999998,0.9,0.8 --w plain,cell:vol:mass,box:vol:mass,box:parts:block --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens84.json",
+   "lens86": "mkdir -p out && python drv.py 6 1 --off=0.99999998,0.9,0.8 --w cell:vol:mass:6,box:vol:mass:6,box:parts:block:6:10 --do lu,shape,cond,setC,upA,upP --solver par --loads rig,field --out out/lens86.json"
+  },
+  "files": [
+   "bx.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "drv.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "met.py",
+   "poses.py",
+   "refs.py",
+   "rw.py",
+   "solve.py",
+   "sp.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "20482b4e9b1f96ae6c1afed5461be99e3f2b794598e58bc406f5454dc648f941",
+   "seat_commit": "1cd82ab263fc6bd057e3ceab11d5f8536fba6a7a",
+   "committed": "2026-12-24T03:18:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
