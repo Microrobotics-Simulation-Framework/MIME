@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-24T16:36:51+00:00, committed before the probe ran: diag probe aatt-d, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "do0": "mkdir -p out && python drive.py o0 --steps 30 --out out/do0.json",
+   "dn13": "mkdir -p out && python drive.py n13 --steps 30 --out out/dn13.json",
+   "dn5": "mkdir -p out && python drive.py n5 --steps 30 --out out/dn5.json",
+   "dn22": "mkdir -p out && python drive.py n22 --steps 30 --out out/dn22.json",
+   "dn6": "mkdir -p out && python drive.py n6 --steps 30 --out out/dn6.json",
+   "dn2": "mkdir -p out && python drive.py n2 --steps 30 --out out/dn2.json",
+   "dm4": "mkdir -p out && python drive.py m4 --steps 30 --out out/dm4.json",
+   "dm1": "mkdir -p out && python drive.py m1 --steps 30 --out out/dm1.json",
+   "dxd_p3": "mkdir -p out && python drive.py xd_p3 --steps 30 --out out/dxd_p3.json",
+   "dxc_z": "mkdir -p out && python drive.py xc_z --steps 30 --out out/dxc_z.json",
+   "dn9": "mkdir -p out && python drive.py n9 --steps 30 --out out/dn9.json",
+   "do6": "mkdir -p out && python drive.py o6 --steps 30 --out out/do6.json"
+  },
+  "files": [
+   "bx.py",
+   "casetab.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "drive.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "light.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "run3.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "twist.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9e26e2fbe9a82e311ed55d55ba16ef232e95bc770faf3a6047b5129fb768cbda",
+   "seat_commit": "d927555338fa56d2b97d2758ee614b34b69d1698",
+   "committed": "2026-12-24T16:36:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
