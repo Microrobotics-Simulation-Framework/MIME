@@ -1,0 +1,23 @@
+p00_g03	mkdir -p out && python run.py 0 0.03 out/film_p00_g03.json
+p01_g03	mkdir -p out && python run.py 1 0.03 out/film_p01_g03.json
+p02_g03	mkdir -p out && python run.py 2 0.03 out/film_p02_g03.json
+p03_g03	mkdir -p out && python run.py 3 0.03 out/film_p03_g03.json
+p04_g03	mkdir -p out && python run.py 4 0.03 out/film_p04_g03.json
+p05_g03	mkdir -p out && python run.py 5 0.03 out/film_p05_g03.json
+p06_g03	mkdir -p out && python run.py 6 0.03 out/film_p06_g03.json
+p07_g03	mkdir -p out && python run.py 7 0.03 out/film_p07_g03.json
+p08_g03	mkdir -p out && python run.py 8 0.03 out/film_p08_g03.json
+p09_g03	mkdir -p out && python run.py 9 0.03 out/film_p09_g03.json
+p10_g03	mkdir -p out && python run.py 10 0.03 out/film_p10_g03.json
+p11_g03	mkdir -p out && python run.py 11 0.03 out/film_p11_g03.json
+p12_g03	mkdir -p out && python run.py 12 0.03 out/film_p12_g03.json
+p13_g03	mkdir -p out && python run.py 13 0.03 out/film_p13_g03.json
+p14_g03	mkdir -p out && python run.py 14 0.03 out/film_p14_g03.json
+p15_g03	mkdir -p out && python run.py 15 0.03 out/film_p15_g03.json
+p00_g01	mkdir -p out && python run.py 0 0.01 out/film_p00_g01.json
+p01_g01	mkdir -p out && python run.py 1 0.01 out/film_p01_g01.json
+p03_g01	mkdir -p out && python run.py 3 0.01 out/film_p03_g01.json
+p05_g01	mkdir -p out && python run.py 5 0.01 out/film_p05_g01.json
+p06_g01	mkdir -p out && python run.py 6 0.01 out/film_p06_g01.json
+p14_g01	mkdir -p out && python run.py 14 0.01 out/film_p14_g01.json
+h4_p07	mkdir -p out && python run.py 7 0.1 out/small_h4_p07_g10.json 4 1 2 dense
