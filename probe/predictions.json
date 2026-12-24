@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-24T02:01:17+00:00, committed before the probe ran: diag probe l3dt-1, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a_tight": "python -B kick.py out/a_tight_d.002.json dt=.002 n=22  both=1 && python -B kick.py out/a_tight_d.001.json dt=.001 n=40  both=1",
+   "a_o6": "python -B kick.py out/a_o6_d.002.json dt=.002 n=22 ng=6 both=1 && python -B kick.py out/a_o6_d.001.json dt=.001 n=40 ng=6 both=1",
+   "a_o12": "python -B kick.py out/a_o12_d.002.json dt=.002 n=22 ng=12 both=1 && python -B kick.py out/a_o12_d.001.json dt=.001 n=40 ng=12 both=1",
+   "a_r1e5": "python -B kick.py out/a_r1e5_d.002.json dt=.002 n=22 r=1e5 both=1 && python -B kick.py out/a_r1e5_d.001.json dt=.001 n=40 r=1e5 both=1",
+   "a_r1e6": "python -B kick.py out/a_r1e6_d.002.json dt=.002 n=22 r=1e6 both=1 && python -B kick.py out/a_r1e6_d.001.json dt=.001 n=40 r=1e6 both=1",
+   "a_r1e8": "python -B kick.py out/a_r1e8_d.002.json dt=.002 n=22 r=1e8 both=1 && python -B kick.py out/a_r1e8_d.001.json dt=.001 n=40 r=1e8 both=1",
+   "a_dir": "python -B kick.py out/a_dir_d.002.json dt=.002 n=22 direct=1 && python -B kick.py out/a_dir_d.001.json dt=.001 n=40 direct=1",
+   "a_t8": "python -B kick.py out/a_t8_d.002.json dt=.002 n=22 qtol=1e-8 both=1 && python -B kick.py out/a_t8_d.001.json dt=.001 n=40 qtol=1e-8 both=1",
+   "a_s13": "python -B kick.py out/a_s13_d.002.json dt=.002 n=22 stop=1e-13 both=1 && python -B kick.py out/a_s13_d.001.json dt=.001 n=40 stop=1e-13 both=1",
+   "a_loose": "python -B kick.py out/a_loose_d.002.json dt=.002 n=22 qtol=1e-4 ng=6 r=1e6 stop=1e-9 direct=1 && python -B kick.py out/a_loose_d.001.json dt=.001 n=40 qtol=1e-4 ng=6 r=1e6 stop=1e-9 direct=1",
+   "a_loosei": "python -B kick.py out/a_loosei_d.002.json dt=.002 n=22 qtol=1e-4 ng=6 r=1e6 stop=1e-9 both=1 && python -B kick.py out/a_loosei_d.001.json dt=.001 n=40 qtol=1e-4 ng=6 r=1e6 stop=1e-9 both=1",
+   "a_clean": "python -B kick.py out/a_clean_d.002.json dt=.002 n=22 ng=6 r=1e6 stop=1e-9 direct=1 && python -B kick.py out/a_clean_d.001.json dt=.001 n=40 ng=6 r=1e6 stop=1e-9 direct=1",
+   "a_cleani4": "python -B kick.py out/a_cleani4_d.002.json dt=.002 n=22 ng=6 r=1e4 stop=1e-9 both=1 && python -B kick.py out/a_cleani4_d.001.json dt=.001 n=40 ng=6 r=1e4 stop=1e-9 both=1",
+   "a_cleani6": "python -B kick.py out/a_cleani6_d.002.json dt=.002 n=22 ng=6 r=1e6 stop=1e-9 both=1 && python -B kick.py out/a_cleani6_d.001.json dt=.001 n=40 ng=6 r=1e6 stop=1e-9 both=1",
+   "b_tight": "python -B kick.py out/a_tight_d.0005.json dt=.0005 n=78  both=1",
+   "b_dir": "python -B kick.py out/a_dir_d.0005.json dt=.0005 n=78 direct=1",
+   "b_r1e6": "python -B kick.py out/a_r1e6_d.0005.json dt=.0005 n=78 r=1e6 both=1",
+   "b_t8": "python -B kick.py out/a_t8_d.0005.json dt=.0005 n=78 qtol=1e-8 both=1",
+   "b_clean": "python -B kick.py out/a_clean_d.0005.json dt=.0005 n=78 ng=6 r=1e6 stop=1e-9 direct=1"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "kick.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5339e2af3fc67c0f4008a63b789c20e9a2040bf77db2f1af0e683c2acb1f3ba1",
+   "seat_commit": "5cc32c329610aa4b3b0778ee6949f7ce201bd9d8",
+   "committed": "2026-12-24T01:45:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
