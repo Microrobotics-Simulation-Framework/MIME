@@ -1,0 +1,3 @@
+st0	python -B par.py 3 "stepsw.py 2 w8 near=1" "stepsw.py 2 s8 near=1" "stepsw.py 2 v8 near=1" "stepsw.py 2 w10 near=1" "stepsw.py 2 s10 near=1" "stepsw.py 2 v10 near=1" "stepsw.py 2 w12 near=1" "stepsw.py 2 s12 near=1" "stepsw.py 2 v12 near=1"
+sc0	python -B par.py 4 "stepsw.py 1 now scan=60" "stepsw.py 1 noww scan=60" "stepsw.py 1 v8 scan=60 first=1" "stepsw.py 1 v8 scan=60" "stepsw.py 1 w8 scan=60" "stepsw.py 1 s8 scan=60"
+sc1	python -B par.py 4 "stepsw.py 2 now scan=60" "stepsw.py 2 noww scan=60" "stepsw.py 2 v8 scan=60 first=1" "stepsw.py 2 v8 scan=60" "stepsw.py 2 w8 scan=60" "stepsw.py 2 s8 scan=60"
