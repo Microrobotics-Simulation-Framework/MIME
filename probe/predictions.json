@@ -1,0 +1,92 @@
+{
+ "written": "2026-12-24T04:06:01+00:00, committed before the probe ran: diag probe l3k-6, 29 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "Dh0": "python -B par.py 3 \"kick.py out/p_nowD_h0.5_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_nowD_h0.5_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_nowD_h0.5_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh1": "python -B par.py 3 \"kick.py out/p_nowD_h0.5_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_nowD_h0.5_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_nowD_h0.5_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh2": "python -B par.py 3 \"kick.py out/p_nowD_h0.5_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_nowD_h0.5_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_nowD_h0.5_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh3": "python -B par.py 3 \"kick.py out/p_nowD_h0.5_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_t8o8xD_h0.5_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_t8o8xD_h0.5_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh4": "python -B par.py 3 \"kick.py out/p_t8o8xD_h0.5_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_t8o8xD_h0.5_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_t8o8xD_h0.5_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh5": "python -B par.py 3 \"kick.py out/p_t8o8xD_h0.5_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_t8o8xD_h0.5_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_t8o8xD_h0.5_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh6": "python -B par.py 3 \"kick.py out/p_t8o8xD_h0.5_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_t8o8xD_h0.5_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh7": "python -B par.py 3 \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh8": "python -B par.py 3 \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh9": "python -B par.py 3 \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k1dinfo8xD_h0.5_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh10": "python -B par.py 3 \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh11": "python -B par.py 3 \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh12": "python -B par.py 3 \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dh13": "python -B par.py 3 \"kick.py out/p_k2d1o8xD_h0.5_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dhr0": "python -B par.py 2 \"kick.py out/p_refD_h0.5_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_refD_h0.5_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dhr1": "python -B par.py 2 \"kick.py out/p_refD_h0.5_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_refD_h0.5_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dhr2": "python -B par.py 2 \"kick.py out/p_refD_h0.5_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_refD_h0.5_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dhr3": "python -B par.py 2 \"kick.py out/p_refD_h0.5_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_refD_h0.5_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dhr4": "python -B par.py 2 \"kick.py out/p_refD_h0.5_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\" \"kick.py out/p_refD_h0.5_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=0.5 scale=0.5\"",
+   "Dtwo0": "python -B par.py 4 \"kick.py out/p_nowD_h2_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_nowD_h2_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_nowD_h2_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_nowD_h2_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_nowD_h2_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo1": "python -B par.py 4 \"kick.py out/p_nowD_h2_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_nowD_h2_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_nowD_h2_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_nowD_h2_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_nowD_h2_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo2": "python -B par.py 4 \"kick.py out/p_t8o8xD_h2_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_t8o8xD_h2_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_t8o8xD_h2_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_t8o8xD_h2_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_t8o8xD_h2_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo3": "python -B par.py 4 \"kick.py out/p_t8o8xD_h2_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_t8o8xD_h2_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_t8o8xD_h2_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_t8o8xD_h2_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_t8o8xD_h2_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 qtol=1e-8 xb=1 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo4": "python -B par.py 4 \"kick.py out/p_k1dinfo8xD_h2_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k1dinfo8xD_h2_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k1dinfo8xD_h2_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k1dinfo8xD_h2_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k1dinfo8xD_h2_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo5": "python -B par.py 4 \"kick.py out/p_k1dinfo8xD_h2_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k1dinfo8xD_h2_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k1dinfo8xD_h2_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k1dinfo8xD_h2_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k1dinfo8xD_h2_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 qk=1 qd=inf ng=8 xb=1 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo6": "python -B par.py 4 \"kick.py out/p_k2d1o8xD_h2_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k2d1o8xD_h2_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k2d1o8xD_h2_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k2d1o8xD_h2_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k2d1o8xD_h2_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo7": "python -B par.py 4 \"kick.py out/p_k2d1o8xD_h2_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k2d1o8xD_h2_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k2d1o8xD_h2_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k2d1o8xD_h2_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_k2d1o8xD_h2_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 qk=2 qd=1 ng=8 xb=1 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo8": "python -B par.py 4 \"kick.py out/p_refD_h2_d0.002_t0.50.json t0=0.476000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_refD_h2_d0.002_t0.60.json t0=0.576000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_refD_h2_d0.002_t0.70.json t0=0.676000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_refD_h2_d0.002_t0.80.json t0=0.776000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_refD_h2_d0.002_t0.90.json t0=0.876000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\"",
+   "Dtwo9": "python -B par.py 4 \"kick.py out/p_refD_h2_d0.002_t1.00.json t0=0.976000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_refD_h2_d0.002_t1.10.json t0=1.076000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_refD_h2_d0.002_t1.20.json t0=1.176000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_refD_h2_d0.002_t1.30.json t0=1.276000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\" \"kick.py out/p_refD_h2_d0.002_t1.40.json t0=1.376000 dt=0.002 n=62 qtol=1e-9 ng=12 xb=1 direct=1 drop=1 h=2 scale=2\""
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "kick.py",
+   "kick4.py",
+   "model.py",
+   "motion.py",
+   "par.py",
+   "place.py",
+   "rowerr.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "52802cfcd31124fe7ea466587d00f79fdd8c26a100d81340225108da11a86368",
+   "seat_commit": "1519a91d73fd80d468f1984793085ed65be64bd8",
+   "committed": "2026-12-24T04:05:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
