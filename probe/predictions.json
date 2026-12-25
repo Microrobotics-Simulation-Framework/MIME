@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-25T07:02:23+00:00, committed before the probe ran: diag probe aset2-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f0": "python -W ignore drive.py twin f0 3 --same 1 --ctl 2 ; OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 python -W ignore drive.py scatter f0 3 --form old ; python -W ignore drive.py resident f0 3 ; python -W ignore drive.py resident f0 3 --form old"
+  },
+  "files": [
+   "cas.py",
+   "cells.py",
+   "disc.py",
+   "drive.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "lp.py",
+   "old.py",
+   "slots.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1a7f7e7c7b83f329d2dabfca033a1de435a700e001b87de9274576ca494e6e21",
+   "seat_commit": "260de947c5784a4e3b4c024b9fbe945ba9ae0dbb",
+   "committed": "2026-12-25T07:02:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
