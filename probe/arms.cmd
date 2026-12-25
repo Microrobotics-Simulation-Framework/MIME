@@ -1,0 +1,9 @@
+ds05	mkdir -p out && python d3.py s05 --gonly --limit 80
+de02	mkdir -p out && python d3.py e02 --gonly --limit 80
+dl01	mkdir -p out && python d3.py l01 --gonly --limit 80
+dl04	mkdir -p out && python d3.py l04 --gonly --limit 80
+dl07	mkdir -p out && python d3.py l07 --gonly --limit 80
+de00	mkdir -p out && python d3.py e00 --gonly --limit 80
+de01	mkdir -p out && python d3.py e01 --gonly --limit 80
+de07	mkdir -p out && python d3.py e07 --gonly --limit 80
+dt01	mkdir -p out && python d3.py t01 --gonly --limit 80
