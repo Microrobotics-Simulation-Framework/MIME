@@ -1,0 +1,15 @@
+q00_q15_4	mkdir -p out && python aug.py q00 && python aug.py q15 && python aug.py q30 && python aug.py q45
+q01_q16_4	mkdir -p out && python aug.py q01 && python aug.py q16 && python aug.py q31 && python aug.py q46
+q02_q17_4	mkdir -p out && python aug.py q02 && python aug.py q17 && python aug.py q32 && python aug.py q47
+q03_q18_4	mkdir -p out && python aug.py q03 && python aug.py q18 && python aug.py q33 && python aug.py q48
+q04_q19_4	mkdir -p out && python aug.py q04 && python aug.py q19 && python aug.py q34 && python aug.py q49
+q05_q20_4	mkdir -p out && python aug.py q05 && python aug.py q20 && python aug.py q35 && python aug.py q50
+q06_q21_4	mkdir -p out && python aug.py q06 && python aug.py q21 && python aug.py q36 && python aug.py q51
+q07_q22_4	mkdir -p out && python aug.py q07 && python aug.py q22 && python aug.py q37 && python aug.py q52
+q08_q23_4	mkdir -p out && python aug.py q08 && python aug.py q23 && python aug.py q38 && python aug.py q53
+q09_q24_4	mkdir -p out && python aug.py q09 && python aug.py q24 && python aug.py q39 && python aug.py q54
+q10_q25_4	mkdir -p out && python aug.py q10 && python aug.py q25 && python aug.py q40 && python aug.py q55
+q11_q26_4	mkdir -p out && python aug.py q11 && python aug.py q26 && python aug.py q41 && python aug.py q56
+q12_q27_4	mkdir -p out && python aug.py q12 && python aug.py q27 && python aug.py q42 && python aug.py q57
+q13_q28_4	mkdir -p out && python aug.py q13 && python aug.py q28 && python aug.py q43 && python aug.py q58
+q14_q29_4	mkdir -p out && python aug.py q14 && python aug.py q29 && python aug.py q44 && python aug.py q59
