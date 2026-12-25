@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-25T10:30:49+00:00, committed before the probe ran: diag probe gatt-two, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "boxb",
+  "arms": {
+   "w00": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,3e-2:u two:1,1e-2:u two:2,3e-3:u two:3,1e-3:u two:4,1e-4:u two:5,1e-6:u two:6,1e-8:u two:7,1e-10:u two:116,0:u two:136,0:u two:156,0:u two:176,0:u two:196,0:u two:216,0:u",
+   "w01": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,3e-2:t two:1,1e-2:t two:2,3e-3:t two:3,1e-3:t two:4,1e-4:t two:5,1e-6:t two:6,1e-8:t two:7,1e-10:t two:117,0:h two:137,0:h two:157,0:h two:177,0:h two:197,0:h two:217,0:h",
+   "w02": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-2:u two:1,3e-3:u two:2,1e-3:u two:3,1e-4:u two:4,1e-6:u two:5,1e-8:u two:6,1e-10:u two:7,1e-12:u two:118,0:r two:138,0:r two:158,0:r two:178,0:r two:198,0:r two:218,0:r",
+   "w03": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-2:t two:1,3e-3:t two:2,1e-3:t two:3,1e-4:t two:4,1e-6:t two:5,1e-8:t two:6,1e-10:t two:7,1e-12:t two:119,0:t two:139,0:t two:159,0:t two:179,0:t two:199,0:t two:219,0:t",
+   "w04": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,3e-3:u two:1,1e-3:u two:2,1e-4:u two:3,1e-6:u two:4,1e-8:u two:5,1e-10:u two:6,1e-12:u two:100,0:u two:120,0:u two:140,0:u two:160,0:u two:180,0:u two:200,0:u",
+   "w05": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,3e-3:t two:1,1e-3:t two:2,1e-4:t two:3,1e-6:t two:4,1e-8:t two:5,1e-10:t two:6,1e-12:t two:101,0:h two:121,0:h two:141,0:h two:161,0:h two:181,0:h two:201,0:h",
+   "w06": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-3:u two:1,1e-4:u two:2,1e-6:u two:3,1e-8:u two:4,1e-10:u two:5,1e-12:u two:7,3e-2:u two:102,0:r two:122,0:r two:142,0:r two:162,0:r two:182,0:r two:202,0:r",
+   "w07": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-3:t two:1,1e-4:t two:2,1e-6:t two:3,1e-8:t two:4,1e-10:t two:5,1e-12:t two:7,3e-2:t two:103,0:t two:123,0:t two:143,0:t two:163,0:t two:183,0:t two:203,0:t",
+   "w08": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-4:u two:1,1e-6:u two:2,1e-8:u two:3,1e-10:u two:4,1e-12:u two:6,3e-2:u two:7,1e-2:u two:104,0:u two:124,0:u two:144,0:u two:164,0:u two:184,0:u two:204,0:u",
+   "w09": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-4:t two:1,1e-6:t two:2,1e-8:t two:3,1e-10:t two:4,1e-12:t two:6,3e-2:t two:7,1e-2:t two:105,0:h two:125,0:h two:145,0:h two:165,0:h two:185,0:h two:205,0:h",
+   "w10": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-6:u two:1,1e-8:u two:2,1e-10:u two:3,1e-12:u two:5,3e-2:u two:6,1e-2:u two:7,3e-3:u two:106,0:r two:126,0:r two:146,0:r two:166,0:r two:186,0:r two:206,0:r",
+   "w11": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-6:t two:1,1e-8:t two:2,1e-10:t two:3,1e-12:t two:5,3e-2:t two:6,1e-2:t two:7,3e-3:t two:107,0:t two:127,0:t two:147,0:t two:167,0:t two:187,0:t two:207,0:t",
+   "w12": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-8:u two:1,1e-10:u two:2,1e-12:u two:4,3e-2:u two:5,1e-2:u two:6,3e-3:u two:7,1e-3:u two:108,0:u two:128,0:u two:148,0:u two:168,0:u two:188,0:u two:208,0:u",
+   "w13": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-8:t two:1,1e-10:t two:2,1e-12:t two:4,3e-2:t two:5,1e-2:t two:6,3e-3:t two:7,1e-3:t two:109,0:h two:129,0:h two:149,0:h two:169,0:h two:189,0:h two:209,0:h",
+   "w14": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-10:u two:1,1e-12:u two:3,3e-2:u two:4,1e-2:u two:5,3e-3:u two:6,1e-3:u two:7,1e-4:u two:110,0:r two:130,0:r two:150,0:r two:170,0:r two:190,0:r two:210,0:r",
+   "w15": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-10:t two:1,1e-12:t two:3,3e-2:t two:4,1e-2:t two:5,3e-3:t two:6,1e-3:t two:7,1e-4:t two:111,0:t two:131,0:t two:151,0:t two:171,0:t two:191,0:t two:211,0:t",
+   "w16": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-12:u two:2,3e-2:u two:3,1e-2:u two:4,3e-3:u two:5,1e-3:u two:6,1e-4:u two:7,1e-6:u two:112,0:u two:132,0:u two:152,0:u two:172,0:u two:192,0:u two:212,0:u",
+   "w17": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:0,1e-12:t two:2,3e-2:t two:3,1e-2:t two:4,3e-3:t two:5,1e-3:t two:6,1e-4:t two:7,1e-6:t two:113,0:h two:133,0:h two:153,0:h two:173,0:h two:193,0:h two:213,0:h",
+   "w18": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:1,3e-2:u two:2,1e-2:u two:3,3e-3:u two:4,1e-3:u two:5,1e-4:u two:6,1e-6:u two:7,1e-8:u two:114,0:r two:134,0:r two:154,0:r two:174,0:r two:194,0:r two:214,0:r",
+   "w19": "mkdir -p out ; CUTS=1e-14 LIMIT=90 python -W ignore boxrun.py out two:1,3e-2:t two:2,1e-2:t two:3,3e-3:t two:4,1e-3:t two:5,1e-4:t two:6,1e-6:t two:7,1e-8:t two:115,0:t two:135,0:t two:155,0:t two:175,0:t two:195,0:t two:215,0:t"
+  },
+  "files": [
+   "block.py",
+   "boxrig.py",
+   "boxrun.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "geom.py",
+   "gmap.py",
+   "graph.py",
+   "gscene.py",
+   "levels.py",
+   "loop.py",
+   "ref.py",
+   "slots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8de798afb4bea94f98e43cbc2de2ee3768466d75278acab3e1406126db3b22d8",
+   "seat_commit": "ed0ba419730a72f6b63bc14303f81642ebd2f506",
+   "committed": "2026-12-25T10:30:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
