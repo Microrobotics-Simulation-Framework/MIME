@@ -1,0 +1,17 @@
+c00	mkdir -p out ; python run.py out 88101:2 88101:155
+c01	mkdir -p out ; python run.py out 88101:11 88101:164
+c02	mkdir -p out ; python run.py out 88101:20 88101:173
+c03	mkdir -p out ; python run.py out 88101:29 88101:182
+c04	mkdir -p out ; python run.py out 88101:38 88101:191
+c05	mkdir -p out ; python run.py out 88101:47 88101:200
+c06	mkdir -p out ; python run.py out 88101:56 88101:209
+c07	mkdir -p out ; python run.py out 88101:65 88101:218
+c08	mkdir -p out ; python run.py out 88101:74 88101:227
+c09	mkdir -p out ; python run.py out 88101:83 88101:236
+c10	mkdir -p out ; python run.py out 88101:92 88101:245
+c11	mkdir -p out ; python run.py out 88101:101 88101:254
+c12	mkdir -p out ; python run.py out 88101:110 88101:263
+c13	mkdir -p out ; python run.py out 88101:119 88101:272
+c14	mkdir -p out ; python run.py out 88101:128 88101:281
+c15	mkdir -p out ; python run.py out 88101:137 88101:290
+c16	mkdir -p out ; python run.py out 88101:146 88101:299
