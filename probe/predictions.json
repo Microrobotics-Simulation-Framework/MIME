@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-25T06:43:15+00:00, committed before the probe ran: diag probe asmb-r, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "src2",
+  "arms": {
+   "r0": "mkdir -p out ; python join.py out b:vi:1:1e-10 --arms up --tail _u ; python join.py out d:g01_010 --arms up --tail _u ; python join.py out d:g03_036 --arms up --tail _u ; python join.py out b:ed:22:1e-6 --arms tree,all,up --tail _u ; python join.py out b:vo:21:1e-7 --arms tree,all,up --tail _u",
+   "r1": "mkdir -p out ; CUT=1e-14 python join.py out b:vi:1:1e-10 --arms all,up --tail _c ; CUT=1e-14 python join.py out d:g01_010 --arms all,up --tail _c ; CUT=1e-14 python join.py out d:g03_036 --arms all,up --tail _c ; CUT=1e-14 python join.py out b:ed:22:1e-6 --arms up --tail _c ; CUT=1e-14 python join.py out b:vo:21:1e-7 --arms up --tail _c",
+   "r2": "mkdir -p out ; python join.py out b:ed:1:1e-10 --arms up --tail _u ; python join.py out d:g01_015 --arms up --tail _u ; python join.py out d:g1_052 --arms up --tail _u ; python join.py out b:vi:20:1e-10 --arms tree,all,up --tail _u ; python join.py out b:vo:22:1e-4 --arms tree,all,up --tail _u",
+   "r3": "mkdir -p out ; CUT=1e-14 python join.py out b:ed:1:1e-10 --arms all,up --tail _c ; CUT=1e-14 python join.py out d:g01_015 --arms all,up --tail _c ; CUT=1e-14 python join.py out d:g1_052 --arms all,up --tail _c ; CUT=1e-14 python join.py out b:vi:20:1e-10 --arms up --tail _c ; CUT=1e-14 python join.py out b:vo:22:1e-4 --arms up --tail _c",
+   "r4": "mkdir -p out ; python join.py out w:1 --arms up --tail _u ; python join.py out d:g03_089 --arms up --tail _u ; python join.py out d:g3_084 --arms up --tail _u ; python join.py out b:vi:21:1e-8 --arms tree,all,up --tail _u ; python join.py out b:po:20:1e-9 --arms tree,all,up --tail _u",
+   "r5": "mkdir -p out ; CUT=1e-14 python join.py out w:1 --arms all,up --tail _c ; CUT=1e-14 python join.py out d:g03_089 --arms all,up --tail _c ; CUT=1e-14 python join.py out d:g3_084 --arms all,up --tail _c ; CUT=1e-14 python join.py out b:vi:21:1e-8 --arms up --tail _c ; CUT=1e-14 python join.py out b:po:20:1e-9 --arms up --tail _c",
+   "r6": "mkdir -p out ; python join.py out m:b:0:3 --arms up --tail _u ; python join.py out d:g1_069 --arms up --tail _u ; python join.py out b:ed:20:1e-10 --arms tree,all,up --tail _u ; python join.py out b:vi:22:1e-5 --arms tree,all,up --tail _u ; python join.py out b:po:21:1e-6 --arms tree,all,up --tail _u",
+   "r7": "mkdir -p out ; CUT=1e-14 python join.py out m:b:0:3 --arms all,up --tail _c ; CUT=1e-14 python join.py out d:g1_069 --arms all,up --tail _c ; CUT=1e-14 python join.py out b:ed:20:1e-10 --arms up --tail _c ; CUT=1e-14 python join.py out b:vi:22:1e-5 --arms up --tail _c ; CUT=1e-14 python join.py out b:po:21:1e-6 --arms up --tail _c",
+   "r8": "mkdir -p out ; python join.py out a:c:9:4 --arms up --tail _u ; python join.py out d:g03_056 --arms up --tail _u ; python join.py out b:ed:21:1e-8 --arms tree,all,up --tail _u ; python join.py out b:vo:20:1e-10 --arms tree,all,up --tail _u ; python join.py out b:po:22:1e-4 --arms tree,all,up --tail _u",
+   "r9": "mkdir -p out ; CUT=1e-14 python join.py out a:c:9:4 --arms all,up --tail _c ; CUT=1e-14 python join.py out d:g03_056 --arms all,up --tail _c ; CUT=1e-14 python join.py out b:ed:21:1e-8 --arms up --tail _c ; CUT=1e-14 python join.py out b:vo:20:1e-10 --arms up --tail _c ; CUT=1e-14 python join.py out b:po:22:1e-4 --arms up --tail _c"
+  },
+  "files": [
+   "cases.json",
+   "cases.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "geom.py",
+   "gmap.py",
+   "graph.py",
+   "join.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "slots.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f65724074ac0bb919d866eab27dd78765da74e0fd2021a48a2f0600f022314f0",
+   "seat_commit": "48803a0f4bc5ae3890130dfd076a8070b33c95d7",
+   "committed": "2026-12-25T06:37:53+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
