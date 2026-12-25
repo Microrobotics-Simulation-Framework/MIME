@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-25T00:57:23+00:00, committed before the probe ran: diag probe b3face-f1, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "f506": "python -B flip.py 506 square out/f506.json",
+   "f504": "python -B flip.py 504 square out/f504.json",
+   "fs1": "python -B flip.py 801 square out/fs1.json",
+   "fs2": "python -B flip.py 802 square out/fs2.json",
+   "fs3": "python -B flip.py 803 square out/fs3.json",
+   "fs4": "python -B flip.py 804 square out/fs4.json",
+   "fs5": "python -B flip.py 805 square out/fs5.json",
+   "fs6": "python -B flip.py 806 square out/fs6.json",
+   "fs7": "python -B flip.py 807 square out/fs7.json",
+   "fs8": "python -B flip.py 808 square out/fs8.json",
+   "fs9": "python -B flip.py 809 square out/fs9.json",
+   "fs10": "python -B flip.py 810 square out/fs10.json",
+   "fs11": "python -B flip.py 811 square out/fs11.json",
+   "fs12": "python -B flip.py 812 square out/fs12.json",
+   "ftri1": "python -B flip.py 821 tri out/ftri1.json",
+   "ftri2": "python -B flip.py 822 tri out/ftri2.json",
+   "fplate1": "python -B flip.py 821 plate out/fplate1.json",
+   "fplate2": "python -B flip.py 822 plate out/fplate2.json",
+   "fwedge1": "python -B flip.py 821 wedge out/fwedge1.json",
+   "fwedge2": "python -B flip.py 822 wedge out/fwedge2.json"
+  },
+  "files": [
+   "audit.py",
+   "bf.py",
+   "flip.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "16ea156bbb5ef7ed819837ab73c911755a0cebf194a8acdcf567184586202082",
+   "seat_commit": "aaee105a5af67e93f4f912890aae6d2d054ddf1c",
+   "committed": "2026-12-25T00:57:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
