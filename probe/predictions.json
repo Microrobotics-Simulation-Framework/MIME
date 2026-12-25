@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T10:55:21+00:00, committed before the probe ran: diag probe solc-ih, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solc",
+  "arms": {
+   "inh0": "python inv.py 000 12 guard",
+   "inh1": "python inv.py 100 12 guard",
+   "inh2": "python inv.py 200 12 guard",
+   "inh3": "python inv.py 300 12 guard",
+   "inh4": "python inv.py 400 12 guard",
+   "inh5": "python inv.py 500 12 guard",
+   "inh6": "python inv.py 600 12 guard",
+   "inh7": "python inv.py 700 12 guard"
+  },
+  "files": [
+   "inv.py",
+   "sol.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "16a0e9e045e59a0c25c1b45c381c7122c6aa02aea0ffed76eac3a15c8eaa7e32",
+   "seat_commit": "0dcedb867a001e8b20670e47b64cf13c8202bb6d",
+   "committed": "2026-12-25T10:55:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
