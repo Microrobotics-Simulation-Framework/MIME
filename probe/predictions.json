@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T21:53:51+00:00, committed before the probe ran: diag probe r4cont-l, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4cont",
+  "arms": {
+   "l2r0": "python run.py l2r0.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 kap=2 rot=0",
+   "l2r1": "python run.py l2r1.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 kap=2 rot=0.384",
+   "l4r0": "python run.py l4r0.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 kap=4 rot=0",
+   "l4r1": "python run.py l4r1.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 kap=4 rot=0.384",
+   "lh2r1": "python run.py lh2r1.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 bR=.05 kap=2 rot=.384",
+   "lh4r1": "python run.py lh4r1.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 bR=.05 kap=4 rot=.384",
+   "lh2r0": "python run.py lh2r0.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 bR=.05 kap=2",
+   "lbig": "python run.py lbig.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 kap=2 rot=.384 grow_t=2 dtmax=9 tend=20",
+   "lop1": "python run.py lop1.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 bR=.1 kap=2 rot=.384 release=2 dtmax=.3 dtev=.1 gopen=11",
+   "lsl": "python run.py lsl.json lat=1 th=0 tol=1e-5 dt0=.005 grow_t=1.25 dtmax=.2 tend=2.1 budget=2900 log=1 grow=.3 kap=2 side=.01 sidet=2 tend=2.5 dtev=.1"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "con.py",
+   "el.py",
+   "film1.py",
+   "front.py",
+   "geo.py",
+   "lat.py",
+   "law.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "run.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9e00d34606c3cc3fcd410d0ea7585dbc0113b44e4090b2c044bf9bddd3fd53fa",
+   "seat_commit": "d8a51a5309098a5fd1343602681813104395da5f",
+   "committed": "2026-12-25T21:53:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
