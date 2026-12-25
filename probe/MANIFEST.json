@@ -1,0 +1,52 @@
+[
+ {
+  "path": "cases.json",
+  "sha256_local": "792691b4fca155b8dece2dabffc246e94f6b930b766452c387bdfd0d01dbb1de",
+  "sha256_copied": "792691b4fca155b8dece2dabffc246e94f6b930b766452c387bdfd0d01dbb1de"
+ },
+ {
+  "path": "cases2.json",
+  "sha256_local": "55bff0ff24b1caad54341c54257fb4183b6c3560e724f5860c1809a0323c013a",
+  "sha256_copied": "55bff0ff24b1caad54341c54257fb4183b6c3560e724f5860c1809a0323c013a"
+ },
+ {
+  "path": "fcase.py",
+  "sha256_local": "62a2858ab425353cdad7e6d90ba070b777e3f783bc14ed69591792f43be50e81",
+  "sha256_copied": "62a2858ab425353cdad7e6d90ba070b777e3f783bc14ed69591792f43be50e81"
+ },
+ {
+  "path": "flu.py",
+  "sha256_local": "4eeb2a9d7e45702c9a5164523de758956952d560bf13bab9bc9a2664a2efe9cf",
+  "sha256_copied": "4eeb2a9d7e45702c9a5164523de758956952d560bf13bab9bc9a2664a2efe9cf"
+ },
+ {
+  "path": "fref.py",
+  "sha256_local": "fe57320f9c9f454aa0b0d4930ec953dfd7b7358f7217915b0a6259977bd0d8d4",
+  "sha256_copied": "fe57320f9c9f454aa0b0d4930ec953dfd7b7358f7217915b0a6259977bd0d8d4"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "b26927932de99e4d845329a8b1de64f4e9ffe12024360939b275fb8bc6fcab14",
+  "sha256_copied": "b26927932de99e4d845329a8b1de64f4e9ffe12024360939b275fb8bc6fcab14"
+ },
+ {
+  "path": "law.py",
+  "sha256_local": "1c28a31eb0e4b0573af87e53ea7a53025e63aeba50481eb71581aa2edb79d4d9",
+  "sha256_copied": "1c28a31eb0e4b0573af87e53ea7a53025e63aeba50481eb71581aa2edb79d4d9"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "b96795a209228bc5202bf228caffe61c9c7f404b3714d14efedd879582ef2b14",
+  "sha256_copied": "b96795a209228bc5202bf228caffe61c9c7f404b3714d14efedd879582ef2b14"
+ },
+ {
+  "path": "sf.py",
+  "sha256_local": "af78e729b737b3c3d4d42e92c2e342eac5a1714ed0001a43be1eabf6ea924f6e",
+  "sha256_copied": "af78e729b737b3c3d4d42e92c2e342eac5a1714ed0001a43be1eabf6ea924f6e"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "5740d14e417aa52ed797179b6c1e260b5fd84f5e2c4905834c3760ec125ae3d7",
+  "sha256_copied": "5740d14e417aa52ed797179b6c1e260b5fd84f5e2c4905834c3760ec125ae3d7"
+ }
+]
