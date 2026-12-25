@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-25T22:20:39+00:00, committed before the probe ran: diag probe r4score2-3r, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a00": "python run.py coder path 1591673979 lom03 0.5 1 ; python run.py coder path 1591673979 lom03 0.4 1 ; python run.py coder path 1591673979 mam05 0.5 0 ; python run.py coder path 1591673979 mam05 0.4 0",
+   "a01": "python run.py coder path 1591673979 lom02 0.5 1 ; python run.py coder path 1591673979 lom02 0.4 1 ; python run.py coder path 1591673979 pom05 0.5 1 ; python run.py coder path 1591673979 pom05 0.4 1 ; python run.py coder path 1591673979 thm05 0.5 0 ; python run.py coder path 1591673979 thm05 0.4 0",
+   "a02": "python run.py coder path 1591673979 mam05 0.5 1 ; python run.py coder path 1591673979 mam05 0.4 1 ; python run.py coder path 1591673979 lom03 0.5 0 ; python run.py coder path 1591673979 lom03 0.4 0 ; python run.py coder path 1591673979 rom03 0.5 0 ; python run.py coder path 1591673979 rom03 0.4 0",
+   "a03": "python run.py coder path 1591673979 mam06 0.5 1 ; python run.py coder path 1591673979 mam06 0.4 1 ; python run.py coder path 1591673979 mam07 0.5 1 ; python run.py coder path 1591673979 mam07 0.4 1 ; python run.py coder path 1591673979 clm05 0.5 1 ; python run.py coder path 1591673979 clm05 0.4 1",
+   "a04": "python run.py coder path 1591673979 mam04 0.5 1 ; python run.py coder path 1591673979 mam04 0.4 1 ; python run.py coder path 1591673979 lom02 0.5 0 ; python run.py coder path 1591673979 lom02 0.4 0 ; python run.py coder path 1591673979 rom03 0.5 1 ; python run.py coder path 1591673979 rom03 0.4 1",
+   "a05": "python run.py coder path 1591673979 bim07 0.5 1 ; python run.py coder path 1591673979 bim07 0.4 1 ; python run.py coder path 1591673979 clm03 0.5 1 ; python run.py coder path 1591673979 clm03 0.4 1 ; python run.py coder path 1591673979 rom04 0.5 1 ; python run.py coder path 1591673979 rom04 0.4 1 ; python run.py coder path 1591673979 pom03 0.5 1 ; python run.py coder path 1591673979 pom03 0.4 1",
+   "a06": "python run.py coder path 1591673979 edm05 0.5 1 ; python run.py coder path 1591673979 edm05 0.4 1 ; python run.py coder path 1591673979 edm04 0.5 1 ; python run.py coder path 1591673979 edm04 0.4 1 ; python run.py coder path 1591673979 rom05 0.5 1 ; python run.py coder path 1591673979 rom05 0.4 1 ; python run.py coder path 1591673979 pom04 0.5 1 ; python run.py coder path 1591673979 pom04 0.4 1",
+   "a07": "python run.py coder path 1591673979 bim06 0.5 1 ; python run.py coder path 1591673979 bim06 0.4 1 ; python run.py coder path 1591673979 bim05 0.5 1 ; python run.py coder path 1591673979 bim05 0.4 1 ; python run.py coder path 1591673979 slm03 0.5 1 ; python run.py coder path 1591673979 slm03 0.4 1 ; python run.py coder path 1591673979 slm02 0.5 1 ; python run.py coder path 1591673979 slm02 0.4 1 ; python run.py coder path 1591673979 fim03 0.5 1 ; python run.py coder path 1591673979 fim03 0.4 1 ; python run.py coder path 1591673979 thm04 0.5 0 ; python run.py coder path 1591673979 thm04 0.4 0",
+   "a08": "python run.py coder path 1591673979 fim02 0.5 1 ; python run.py coder path 1591673979 fim02 0.4 1 ; python run.py coder path 1591673979 edm03 0.5 1 ; python run.py coder path 1591673979 edm03 0.4 1 ; python run.py coder path 1591673979 bim04 0.5 1 ; python run.py coder path 1591673979 bim04 0.4 1 ; python run.py coder path 1591673979 clm04 0.5 1 ; python run.py coder path 1591673979 clm04 0.4 1 ; python run.py coder path 1591673979 thm05 0.5 1 ; python run.py coder path 1591673979 thm05 0.4 1 ; python run.py coder path 1591673979 thm04 0.5 1 ; python run.py coder path 1591673979 thm04 0.4 1",
+   "a09": "python run.py coder path 1591673979 thm03 0.5 1 ; python run.py coder path 1591673979 thm03 0.4 1 ; python run.py coder path 1591673979 mam06 0.5 0 ; python run.py coder path 1591673979 mam06 0.4 0 ; python run.py coder path 1591673979 mam07 0.5 0 ; python run.py coder path 1591673979 mam07 0.4 0 ; python run.py coder path 1591673979 mam04 0.5 0 ; python run.py coder path 1591673979 mam04 0.4 0 ; python run.py coder path 1591673979 pom05 0.5 0 ; python run.py coder path 1591673979 pom05 0.4 0 ; python run.py coder path 1591673979 bim07 0.5 0 ; python run.py coder path 1591673979 bim07 0.4 0 ; python run.py coder path 1591673979 rom04 0.5 0 ; python run.py coder path 1591673979 rom04 0.4 0 ; python run.py coder path 1591673979 edm05 0.5 0 ; python run.py coder path 1591673979 edm05 0.4 0 ; python run.py coder path 1591673979 edm04 0.5 0 ; python run.py coder path 1591673979 edm04 0.4 0 ; python run.py coder path 1591673979 clm03 0.5 0 ; python run.py coder path 1591673979 clm03 0.4 0",
+   "a10": "python run.py coder path 1591673979 rom05 0.5 0 ; python run.py coder path 1591673979 rom05 0.4 0 ; python run.py coder path 1591673979 pom04 0.5 0 ; python run.py coder path 1591673979 pom04 0.4 0 ; python run.py coder path 1591673979 pom03 0.5 0 ; python run.py coder path 1591673979 pom03 0.4 0 ; python run.py coder path 1591673979 bim06 0.5 0 ; python run.py coder path 1591673979 bim06 0.4 0 ; python run.py coder path 1591673979 bim05 0.5 0 ; python run.py coder path 1591673979 bim05 0.4 0 ; python run.py coder path 1591673979 slm03 0.5 0 ; python run.py coder path 1591673979 slm03 0.4 0 ; python run.py coder path 1591673979 slm02 0.5 0 ; python run.py coder path 1591673979 slm02 0.4 0 ; python run.py coder path 1591673979 fim03 0.5 0 ; python run.py coder path 1591673979 fim03 0.4 0 ; python run.py coder path 1591673979 fim02 0.5 0 ; python run.py coder path 1591673979 fim02 0.4 0 ; python run.py coder path 1591673979 edm03 0.5 0 ; python run.py coder path 1591673979 edm03 0.4 0 ; python run.py coder path 1591673979 clm05 0.5 0 ; python run.py coder path 1591673979 clm05 0.4 0 ; python run.py coder path 1591673979 bim04 0.5 0 ; python run.py coder path 1591673979 bim04 0.4 0 ; python run.py coder path 1591673979 clm04 0.5 0 ; python run.py coder path 1591673979 clm04 0.4 0 ; python run.py coder path 1591673979 thm03 0.5 0 ; python run.py coder path 1591673979 thm03 0.4 0"
+  },
+  "files": [
+   "coder.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "ref.py",
+   "run.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0522e1c78841074a74110b919fcd63eacdfd223d4a7b1733796506ee5843db51",
+   "seat_commit": "45ca0501183d29a379a514a2d7eae709c028ed9b",
+   "committed": "2026-12-25T22:12:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
