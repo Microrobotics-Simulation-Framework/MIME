@@ -1,0 +1,11 @@
+f00a_L4	mkdir -p out && python walk1.py 0 3.97 4 out/f00a_L4.json
+f03a_L3	mkdir -p out && python walk1.py 3 3.97 3 out/f03a_L3.json
+f03a_L4	mkdir -p out && python walk1.py 3 3.97 4 out/f03a_L4.json
+f06a_L3	mkdir -p out && python walk1.py 6 3.97 3 out/f06a_L3.json
+f06a_L4	mkdir -p out && python walk1.py 6 3.97 4 out/f06a_L4.json
+f07a_L3	mkdir -p out && python walk1.py 7 3.97 3 out/f07a_L3.json
+f07a_L4	mkdir -p out && python walk1.py 7 3.97 4 out/f07a_L4.json
+f14a_L3	mkdir -p out && python walk1.py 14 3.97 3 out/f14a_L3.json
+f14a_L4	mkdir -p out && python walk1.py 14 3.97 4 out/f14a_L4.json
+f03b_L3	mkdir -p out && python walk1.py 3 3.99 3 out/f03b_L3.json
+f03b_L4	mkdir -p out && python walk1.py 3 3.99 4 out/f03b_L4.json
