@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-25T01:37:43+00:00, committed before the probe ran: diag probe gbuild-1, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gbuild",
+  "arms": {
+   "g_bar-2_32": "python t1d.py grid bar-2 32 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_bar-2_64": "python t1d.py grid bar-2 64 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_bar-2_128": "python t1d.py grid bar-2 128 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_bar-1000_32": "python t1d.py grid bar-1000 32 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_bar-1000_64": "python t1d.py grid bar-1000 64 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_bar-1000_128": "python t1d.py grid bar-1000 128 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_gas-2_32": "python t1d.py grid gas-2 32 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_gas-2_64": "python t1d.py grid gas-2 64 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_gas-2_128": "python t1d.py grid gas-2 128 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_porous-2_32": "python t1d.py grid porous-2 32 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_porous-2_64": "python t1d.py grid porous-2 64 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_porous-2_128": "python t1d.py grid porous-2 128 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_vac_32": "python t1d.py grid vac 32 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_vac_64": "python t1d.py grid vac 64 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_vac_128": "python t1d.py grid vac 128 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_wall-2_32": "python t1d.py grid wall-2 32 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_wall-2_64": "python t1d.py grid wall-2 64 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "g_wall-2_128": "python t1d.py grid wall-2 128 4,2,1,0.5 1,0.5,0.25,0.125 PC",
+   "f_gas-1": "python t1d.py free gas-1 2 && python t1d.py free gas-1 1 && python t1d.py free gas-1 8",
+   "f_gas-2": "python t1d.py free gas-2 2 && python t1d.py free gas-2 1 && python t1d.py free gas-2 8",
+   "f_bar-2": "python t1d.py free bar-2 2 && python t1d.py free bar-2 1 && python t1d.py free bar-2 8",
+   "f_porous-2": "python t1d.py free porous-2 2 && python t1d.py free porous-2 1 && python t1d.py free porous-2 8",
+   "f_vac": "python t1d.py free vac 2 && python t1d.py free vac 1 && python t1d.py free vac 8",
+   "m_bar": "python t1d.py mass bar-2 32 && python t1d.py mass bar-2 64 && python t1d.py mass gas-2 32",
+   "d_vac": "python t1d.py dens vac 64 1 && python t1d.py dens vac 64 0.5 && python t1d.py dens bar-2 64 0.5"
+  },
+  "files": [
+   "g1d.py",
+   "t1d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3ce385f177aab40ef7a2d018a29f1f2bf6a3a737e8a8b094b8dce75f86dda1e4",
+   "seat_commit": "55e9340d09326b3e54040121800e969911729ee6",
+   "committed": "2026-12-25T01:37:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
