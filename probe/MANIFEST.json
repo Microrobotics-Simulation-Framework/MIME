@@ -1,0 +1,32 @@
+[
+ {
+  "path": "fem.py",
+  "sha256_local": "0a7ee0b60204cd38855933ba3942af8042ed9edc8fff1b86c6693f8d7caf5782",
+  "sha256_copied": "0a7ee0b60204cd38855933ba3942af8042ed9edc8fff1b86c6693f8d7caf5782"
+ },
+ {
+  "path": "laws.py",
+  "sha256_local": "142e750d2dcc2f6d84f2c333d60e0bfca74b1e1c051bfbd47efec7792a9b3bb0",
+  "sha256_copied": "142e750d2dcc2f6d84f2c333d60e0bfca74b1e1c051bfbd47efec7792a9b3bb0"
+ },
+ {
+  "path": "porous.py",
+  "sha256_local": "a42ac2a2d0031ffcabffeeffc5bbcdde78324e0df823ca973ed03d9718e099d6",
+  "sha256_copied": "a42ac2a2d0031ffcabffeeffc5bbcdde78324e0df823ca973ed03d9718e099d6"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "fa4fc1be8d252d77e76b8eeb8620258eb55c28ecfccf3e1f313d62272b75bd99",
+  "sha256_copied": "fa4fc1be8d252d77e76b8eeb8620258eb55c28ecfccf3e1f313d62272b75bd99"
+ },
+ {
+  "path": "shear.py",
+  "sha256_local": "c270af095034c24edb8743316af0864070b2ca351a29875ad680e57c7bab44a4",
+  "sha256_copied": "c270af095034c24edb8743316af0864070b2ca351a29875ad680e57c7bab44a4"
+ },
+ {
+  "path": "visco.py",
+  "sha256_local": "10c5a97abe46612408b08bb61d79ac459a975c2ac0d3fe019003353956dd4a23",
+  "sha256_copied": "10c5a97abe46612408b08bb61d79ac459a975c2ac0d3fe019003353956dd4a23"
+ }
+]
