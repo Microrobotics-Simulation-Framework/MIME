@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T07:42:25+00:00, committed before the probe ran: diag probe filmx-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "filmx",
+  "arms": {
+   "one": "mkdir -p out && python run.py c2 0.1 1 1 Pp,Lg,Dh0,S"
+  },
+  "files": [
+   "fm.py",
+   "fx.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "074a728aa22474ecca9f43cb781414f204f04b675a6db53c758c479b78ec0b6a",
+   "seat_commit": "03182ee1baa8d9cb6cd24f3f9c64eb7ca6e70c1b",
+   "committed": "2026-12-25T07:42:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
