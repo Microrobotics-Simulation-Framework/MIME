@@ -1,0 +1,6 @@
+w00	python solve.py o.json "box 0.1 0.5 z1 0 3 2 1e-24 1e-10 gs/box 0.1 0.5 z1 1 3 2 1e-24 1e-10 gs/box 0.1 0.25 z1 0 3 2 1e-24 1e-10 gs"
+w01	python solve.py o.json "box 0.001 0.5 z1 0 3 2 1e-24 1e-10 gs/box 0.001 0.5 z1 1 3 2 1e-24 1e-10 gs/box 0.001 0.25 z1 0 3 2 1e-24 1e-10 gs"
+w02	python solve.py o.json "chamber 0.01 0.5 z1 0 3 2 1e-24 1e-10 gs/chamber 0.01 0.5 z1 1 3 2 1e-24 1e-10 gs/chamber 0.01 0.25 z1 0 3 2 1e-24 1e-10 gs"
+w03	python solve.py o.json "comb 0.1 0.5 z1 0 3 2 1e-24 1e-10 gs/comb 0.1 0.5 z1 1 3 2 1e-24 1e-10 gs/comb 0.1 0.25 z1 0 3 2 1e-24 1e-10 gs"
+w04	python solve.py o.json "pair 0.003 1 2100 0 3 3 1e-24 1e-8 gs/pair 0.003 1 2111 0 3 3 1e-24 1e-8 gs/pair 0.03 1 2100 1 2 3 1e-24 1e-8 gs"
+w05	python solve.py o.json "three 0.001 1 2100 0 2 3 1e-24 1e-8 gs/three 0.001 1 2100 0 3 3 1e-24 1e-8 gs/pair 0.001 1 2100 1 2 3 1e-24 1e-8 gs"
