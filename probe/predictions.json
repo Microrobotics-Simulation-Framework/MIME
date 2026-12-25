@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-25T02:10:55+00:00, committed before the probe ran: diag probe s7film-1, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "c0": "python -B run.py out/c0.jsonl cyl 0 9",
+   "c1": "python -B run.py out/c1.jsonl cyl 1 9",
+   "c2": "python -B run.py out/c2.jsonl cyl 2 9",
+   "c3": "python -B run.py out/c3.jsonl cyl 3 9",
+   "c4": "python -B run.py out/c4.jsonl cyl 4 9",
+   "c5": "python -B run.py out/c5.jsonl cyl 5 9",
+   "c6": "python -B run.py out/c6.jsonl cyl 6 9",
+   "c7": "python -B run.py out/c7.jsonl cyl 7 9",
+   "c8": "python -B run.py out/c8.jsonl cyl 8 9"
+  },
+  "files": [
+   "cases.py",
+   "cases25.py",
+   "filmlift.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "run.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "93bb7959e2c5b50b51b3de675eca3fdb55a83c04982aeabe1a02493ed2ff2668",
+   "seat_commit": "1c4c1f10d94b6b7d31a2405260298fb94fd48c7a",
+   "committed": "2026-12-25T02:09:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
