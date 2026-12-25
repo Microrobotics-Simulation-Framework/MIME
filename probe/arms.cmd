@@ -1,0 +1,12 @@
+r4propl-l0	python lay.py 0 0.03125 0.02 1 k,ko,kr 8,16,24,32,48
+r4propl-l1	python lay.py 0 0.03125 1 1 k,ko,kr 8,16,24,32,48
+r4propl-l2	python lay.py 0 0.003125 0.02 1 k,ko,kr 8,16,24,32,48
+r4propl-l3	python lay.py 0 0.003125 1 1 k,ko,kr 8,16,24,32,48
+r4propl-l4	python lay.py 0 0.0003125 0.02 1 k,ko,kr 8,16,24,32,48
+r4propl-l5	python lay.py 0 0.0003125 1 1 k,ko,kr 8,16,24,32,48
+r4propl-l6	python lay.py 0.47 0.03125 0.02 1 k,ko,kr,ku,kud 8,16,24,32,48
+r4propl-l7	python lay.py 0.47 0.03125 1 1 k,ko,kr,ku,kud 8,16,24,32,48
+r4propl-l8	python lay.py 0.47 0.003125 0.02 1 k,ko,kr,ku,kud 8,16,24,32,48
+r4propl-l9	python lay.py 0.47 0.003125 1 1 k,ko,kr,ku,kud 8,16,24,32,48
+r4propl-l10	python lay.py 0.47 0.0003125 0.02 1 k,ko,kr,ku,kud 8,16,24,32,48
+r4propl-l11	python lay.py 0.47 0.0003125 1 1 k,ko,kr,ku,kud 8,16,24,32,48
