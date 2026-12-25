@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T04:05:02+00:00, committed before the probe ran: diag probe place-h, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "h3",
+  "arms": {
+   "count": "python count3.py out3.json"
+  },
+  "files": [
+   "cellfn.py",
+   "count3.py",
+   "countrule.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "mesh.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "86c0829cf7b55e3b846c4b25a2f015ba95f3344658ca0a2307973c74243c979b",
+   "seat_commit": "069325ac379871ca12b5628791078d7e3b701cbc",
+   "committed": "2026-12-25T04:04:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
