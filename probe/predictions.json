@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T00:10:50+00:00, committed before the probe ran: diag probe csliv-2e, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "csliv",
+  "arms": {
+   "gH": "mkdir -p out && python run2d.py H out/H.jsonl",
+   "gIabs": "mkdir -p out && python run2d.py Iabs out/Iabs.jsonl",
+   "gIex": "mkdir -p out && python run2d.py Iex out/Iex.jsonl",
+   "gJ": "mkdir -p out && python run2d.py J out/J.jsonl",
+   "gKabs": "mkdir -p out && python run2d.py Kabs out/Kabs.jsonl",
+   "gKex": "mkdir -p out && python run2d.py Kex out/Kex.jsonl",
+   "gKexr": "mkdir -p out && python run2d.py Kexr out/Kexr.jsonl",
+   "gKexc": "mkdir -p out && python run2d.py Kexc out/Kexc.jsonl",
+   "gKvol": "mkdir -p out && python run2d.py Kvol out/Kvol.jsonl",
+   "gKexrc": "mkdir -p out && python run2d.py Kexrc out/Kexrc.jsonl"
+  },
+  "files": [
+   "run2d.py",
+   "sl2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c28ed188f8cf004e5d82c7d7226eecd9e604ddae49bbfef28038e31e05fc0b26",
+   "seat_commit": "02b61724661490062da1ef7c7910a4ba91cbee1f",
+   "committed": "2026-12-25T00:10:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
