@@ -1,0 +1,23 @@
+x18	mkdir -p out && python arm.py out fix b:ed:1:1e-10 a:22
+x19	mkdir -p out && python arm.py out fix b:vi:0:1e-9 a:23
+x20	mkdir -p out && python arm.py out fix b:vo:0:1e-6 a:24
+x21	mkdir -p out && python arm.py out fix b:vo:0:1e-9 a:25
+x22	mkdir -p out && python arm.py out fix b:vo:1:1e-10 a:26
+x23	mkdir -p out && python arm.py out fix f:48 a:27
+x24	mkdir -p out && python arm.py out fix f:33 a:28
+x25	mkdir -p out && python arm.py out fix f:2 a:29
+x26	mkdir -p out && python arm.py out fix f:52 a:30
+x27	mkdir -p out && python arm.py out fix b:vo:2:1e-3 a:31
+x28	mkdir -p out && python arm.py out fix b:vo:2:1e-6 a:32
+x29	mkdir -p out && python arm.py out fix b:vo:3:1e-9 a:33
+x30	mkdir -p out && python arm.py out fix b:vi:2:1e-6 a:34
+x31	mkdir -p out && python arm.py out fix b:vi:3:1e-9 a:35
+x32	mkdir -p out && python arm.py out fix b:ed:2:1e-3 a:36
+x33	mkdir -p out && python arm.py out fix b:ed:2:1e-6 a:37
+x34	mkdir -p out && python arm.py out fix b:ed:3:1e-9 a:38
+x35	mkdir -p out && python arm.py out fix b:po:2:1e-6 a:39
+x36	mkdir -p out && python arm.py out fix b:po:4:1e-9 m:f1:6:3
+x37	mkdir -p out && python arm.py out fix a:0 m:f1:6:5
+x38	mkdir -p out && python arm.py out fix a:1 m:f2:6:5
+x39	mkdir -p out && python arm.py out fix a:2 m:f2:1:6
+x40	mkdir -p out && python arm.py out fix a:3
