@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T05:08:06+00:00, committed before the probe ran: diag probe frow-d2a, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3",
+  "arms": {
+   "th-um-b": "python -W ignore run3.py out/a.jsonl rest=1e-6 th:0.3:u:m th:0.1:u:m th:0.03:u:m th:0.01:u:m th:3e-3:u:m th:1e-3:u:m th:1e-4:u:m th:1e-5:u:m th:1e-6:u:m th:1e-8:u:m th:1e-10:u:m",
+   "th-ue-b": "python -W ignore run3.py out/a.jsonl rest=1e-6 th:0.3:u:e th:0.1:u:e th:0.03:u:e th:0.01:u:e th:3e-3:u:e th:1e-3:u:e th:1e-4:u:e th:1e-5:u:e th:1e-6:u:e th:1e-8:u:e th:1e-10:u:e",
+   "th-uv-b": "python -W ignore run3.py out/a.jsonl rest=1e-6 th:0.3:u:v th:0.1:u:v th:0.03:u:v th:0.01:u:v th:3e-3:u:v th:1e-3:u:v th:1e-4:u:v th:1e-5:u:v th:1e-6:u:v th:1e-8:u:v th:1e-10:u:v",
+   "th-uf-b": "python -W ignore run3.py out/a.jsonl rest=1e-6 th:0.3:u:f th:0.1:u:f th:0.03:u:f th:0.01:u:f th:3e-3:u:f th:1e-3:u:f th:1e-4:u:f th:1e-5:u:f th:1e-6:u:f th:1e-8:u:f th:1e-10:u:f",
+   "th-rm-b": "python -W ignore run3.py out/a.jsonl rest=1e-6 th:0.3:r:m th:0.1:r:m th:0.03:r:m th:0.01:r:m th:3e-3:r:m th:1e-3:r:m th:1e-4:r:m th:1e-5:r:m th:1e-6:r:m th:1e-8:r:m th:1e-10:r:m",
+   "th-tm-b": "python -W ignore run3.py out/a.jsonl rest=1e-6 th:0.3:t:m th:0.1:t:m th:0.03:t:m th:0.01:t:m th:3e-3:t:m th:1e-3:t:m th:1e-4:t:m th:1e-5:t:m th:1e-6:t:m th:1e-8:t:m th:1e-10:t:m",
+   "th-hf-b": "python -W ignore run3.py out/a.jsonl rest=1e-6 th:0.3:h:f th:0.1:h:f th:0.03:h:f th:0.01:h:f th:3e-3:h:f th:1e-3:h:f th:1e-4:h:f th:1e-5:h:f th:1e-6:h:f th:1e-8:h:f th:1e-10:h:f",
+   "th-two-b": "python -W ignore run3.py out/a.jsonl rest=1e-6 th:0.1:u:m:0.1 th:0.01:u:m:0.01 th:1e-3:u:m:1e-3 th:1e-5:u:m:1e-5 th:1e-8:u:m:1e-8 th:0.01:h:m:0.05 th:1e-3:h:m:0.05 th:1e-5:h:m:0.05 th:1e-8:h:m:0.05"
+  },
+  "files": [
+   "boxrig.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "gcases.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "maps.py",
+   "parts.py",
+   "poses.csv",
+   "rigs.py",
+   "run3.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8ec54b2e19a39d042cbb0c931d2b6e99a0de27ef53df2cf742a98430423361d5",
+   "seat_commit": "1d0362126fc20998109d05ba78c164011baab4b8",
+   "committed": "2026-12-25T05:07:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
