@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-25T03:53:39+00:00, committed before the probe ran: diag probe refbi-i, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refbi",
+  "arms": {
+   "i1": "mkdir -p out && ROD=5 python run.py rods_1_6_r016 5:2/5:1 6:3/5:1",
+   "i2": "mkdir -p out && ROD=5 python run.py rods_1_3_r016 5:2/5:1 6:3/5:1"
+  },
+  "files": [
+   "bi.py",
+   "run.py",
+   "scenes.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f4e9a5df62d4eeababd9a9f64b0707dae119cf51ca0221e8455b4af82fb6c25e",
+   "seat_commit": "30d9fde1ed8789b07c03d12451d5f5f5175e2af2",
+   "committed": "2026-12-25T03:53:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
