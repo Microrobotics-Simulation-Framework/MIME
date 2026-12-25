@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T06:31:35+00:00, committed before the probe ran: diag probe f3att-s0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "f3att",
+  "arms": {
+   "s0": "python chk.py"
+  },
+  "files": [
+   "chk.py",
+   "fm.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b4ebfdd6535c374fbdd18365b855ac12f79d5290e648e46033bbc930b45df7b9",
+   "seat_commit": "2ae504b6045e9b50c78e62d7a3bef203f62a2c3a",
+   "committed": "2026-12-25T06:31:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
