@@ -1,0 +1,10 @@
+ev_c2	mkdir -p out && python cross.py event c2 0.05 Pp,Dp0,Dh0,S
+ev_c3	mkdir -p out && python cross.py event c3 0.05 Pp,Dp0,Dh0,S
+ev_cor	mkdir -p out && python cross.py event cor 0.05 Pp,Dp0,Dh0,S
+ev_c1	mkdir -p out && python cross.py event c1 0.5 Pp,Dp0,Dh0,S
+sw_c2_0	mkdir -p out && python cross.py sweep c2 0.1,1,41 Pp,Dh0,S
+sw_c2_1	mkdir -p out && python cross.py sweep c2 0.01,0.1,41 Pp,Dh0,S
+sw_c2_2	mkdir -p out && python cross.py sweep c2 0.001,0.01,41 Pp,Dh0,S
+sw_c3_0	mkdir -p out && python cross.py sweep c3 0.1,1,41 Pp,Dh0,S
+sw_c3_1	mkdir -p out && python cross.py sweep c3 0.01,0.1,41 Pp,Dh0,S
+sw_c3_2	mkdir -p out && python cross.py sweep c3 0.001,0.01,41 Pp,Dh0,S
