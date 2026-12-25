@@ -1,0 +1,17 @@
+sf1	python -W ignore solve3.py out/s_F_0.1.json F 0.1 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+sf01	python -W ignore solve3.py out/s_F_0.01.json F 0.01 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+sf21	python -W ignore solve3.py out/s_F2_0.1.json F2 0.1 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+tf21	python -W ignore solve3.py out/t_F2_0.1.json F2 0.1 L30 2,2,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+uf21	python -W ignore solve3.py out/u_F2_0.1.json F2 0.1 L54 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+sf201	python -W ignore solve3.py out/s_F2_0.01.json F2 0.01 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+tf201	python -W ignore solve3.py out/t_F2_0.01.json F2 0.01 L30 2,2,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+uf201	python -W ignore solve3.py out/u_F2_0.01.json F2 0.01 L54 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+se21	python -W ignore solve3.py out/s_E2_0.1.json E2 0.1 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+te21	python -W ignore solve3.py out/t_E2_0.1.json E2 0.1 L30 2,2,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+ue21	python -W ignore solve3.py out/u_E2_0.1.json E2 0.1 L54 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+se201	python -W ignore solve3.py out/s_E2_0.01.json E2 0.01 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+te201	python -W ignore solve3.py out/t_E2_0.01.json E2 0.01 L30 2,2,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+ue201	python -W ignore solve3.py out/u_E2_0.01.json E2 0.01 L54 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+sc21	python -W ignore solve3.py out/s_C2_0.1.json C2 0.1 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+sc201	python -W ignore solve3.py out/s_C2_0.01.json C2 0.01 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
+sw1	python -W ignore solve3.py out/s_W_0.1.json W 0.1 L30 1,1,1 6:1.5:0.1 222/221/pair/one/222-f4/222-f2/222-r0.1/222-r0.03/pair-f4/pair-f2/pair-r0.1/pair-r0.03/one-f2/add
