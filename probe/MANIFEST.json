@@ -1,0 +1,42 @@
+[
+ {
+  "path": "cases.json",
+  "sha256_local": "2898786efd54472615d7f21239156487bb93ceae5b0c64632e4335d2ad4ab4c6",
+  "sha256_copied": "2898786efd54472615d7f21239156487bb93ceae5b0c64632e4335d2ad4ab4c6"
+ },
+ {
+  "path": "cases.py",
+  "sha256_local": "a9fd4c6979c26c7d3e3414e0aa2a92999938b5b589343111055d4f59232763f2",
+  "sha256_copied": "a9fd4c6979c26c7d3e3414e0aa2a92999938b5b589343111055d4f59232763f2"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "23f09a5cbe788ea16c20a94e4c407a321d262b8a371c2de676b8f563779a1e26",
+  "sha256_copied": "23f09a5cbe788ea16c20a94e4c407a321d262b8a371c2de676b8f563779a1e26"
+ },
+ {
+  "path": "go.py",
+  "sha256_local": "6a7b16d5f6f614ef5f044ade03b148f3887a9fc39f56bfa71ea73ff0b85437f9",
+  "sha256_copied": "6a7b16d5f6f614ef5f044ade03b148f3887a9fc39f56bfa71ea73ff0b85437f9"
+ },
+ {
+  "path": "own.py",
+  "sha256_local": "1e66713498f1c64fc5224c7d652abeae3ea8b99cf8240348d029b32aa0fdcd76",
+  "sha256_copied": "1e66713498f1c64fc5224c7d652abeae3ea8b99cf8240348d029b32aa0fdcd76"
+ },
+ {
+  "path": "poses.csv",
+  "sha256_local": "3bcad5a678d1bf0f2139d741a6e2ae75d9db2cf036b448b36c7fc12190e71d07",
+  "sha256_copied": "3bcad5a678d1bf0f2139d741a6e2ae75d9db2cf036b448b36c7fc12190e71d07"
+ },
+ {
+  "path": "rigs.py",
+  "sha256_local": "94d57bd4b7a9c283fba4c205a7e223e9c4f399c9716cf029608000bb3a4e6140",
+  "sha256_copied": "94d57bd4b7a9c283fba4c205a7e223e9c4f399c9716cf029608000bb3a4e6140"
+ },
+ {
+  "path": "xcases.json",
+  "sha256_local": "4c26a70bb722a8858ac08d4e228c11444d0c47455164e12fde55fbae41f337bb",
+  "sha256_copied": "4c26a70bb722a8858ac08d4e228c11444d0c47455164e12fde55fbae41f337bb"
+ }
+]
