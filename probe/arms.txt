@@ -1,0 +1,7 @@
+tip
+tip2
+pinch
+hcross
+hole
+plate8
+plate16
