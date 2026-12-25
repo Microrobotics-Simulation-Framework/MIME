@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T22:02:30+00:00, committed before the probe ran: diag probe r4propx-6, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4propx",
+  "arms": {
+   "r4propx-n16": "python march.py count 16",
+   "r4propx-n32": "python march.py count 32",
+   "r4propx-n64": "python march.py count 64",
+   "r4propx-f16": "python march.py count 16 fixed",
+   "r4propx-f32": "python march.py count 32 fixed",
+   "r4propx-g16": "python march.py march 16 40 fixed",
+   "r4propx-h16": "python march.py march 16 80 fixed"
+  },
+  "files": [
+   "fa.py",
+   "march.py",
+   "sem.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fb2163fbe168f63d064197a8128af19e0d5240fcabd5467fc2a409544e7f70ed",
+   "seat_commit": "21e22d499809b3ddbad52a5991cd588f7499dabf",
+   "committed": "2026-12-25T22:02:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
