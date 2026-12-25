@@ -1,0 +1,24 @@
+fq0	NQ=6 python -W ignore j2.py out b:ed:5:1e-10 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:308 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:342 --tail _fq6
+fq1	NQ=6 python -W ignore j2.py out b:ed:6:1e-8 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:309 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:343 --tail _fq6
+fq2	NQ=6 python -W ignore j2.py out b:ed:7:1e-6 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:310 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:344 --tail _fq6
+fq3	NQ=6 python -W ignore j2.py out b:ed:8:1e-4 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:311 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:345 --tail _fq6
+fq4	NQ=6 python -W ignore j2.py out b:vo:5:1e-10 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:312 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:346 --tail _fq6
+fq5	NQ=6 python -W ignore j2.py out b:vo:6:1e-8 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:313 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:347 --tail _fq6
+fq6	NQ=6 python -W ignore j2.py out b:vo:7:1e-6 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:314 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:348 --tail _fq6
+fq7	NQ=6 python -W ignore j2.py out b:vo:8:1e-4 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:315 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:349 --tail _fq6
+fq8	NQ=6 python -W ignore j2.py out b:vi:5:1e-10 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:316 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:350 --tail _fq6
+fq9	NQ=6 python -W ignore j2.py out b:vi:6:1e-8 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:317 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:351 --tail _fq6
+fq10	NQ=6 python -W ignore j2.py out b:vi:7:1e-6 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:318 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:352 --tail _fq6
+fq11	NQ=6 python -W ignore j2.py out b:vi:8:1e-4 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:319 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:353 --tail _fq6
+fq12	NQ=6 python -W ignore j2.py out b:po:5:1e-10 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:320 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:354 --tail _fq6
+fq13	NQ=6 python -W ignore j2.py out b:po:6:1e-8 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:321 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:16 --tail _fq6
+fq14	NQ=6 python -W ignore j2.py out b:po:7:1e-6 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:322 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:17 --tail _fq6
+fq15	NQ=6 python -W ignore j2.py out b:po:8:1e-4 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:323 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:20 --tail _fq6
+fq16	NQ=6 python -W ignore j2.py out o:300 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:330:5 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:21 --tail _fq6
+fq17	NQ=6 python -W ignore j2.py out o:301 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:330:7 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:24 --tail _fq6
+fq18	NQ=6 python -W ignore j2.py out o:302 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:331:5 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:25 --tail _fq6
+fq19	NQ=6 python -W ignore j2.py out o:303 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:331:7 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:28 --tail _fq6
+fq20	NQ=6 python -W ignore j2.py out o:304 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:332:5 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:29 --tail _fq6
+fq21	NQ=6 python -W ignore j2.py out o:305 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:332:7 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:30 --tail _fq6
+fq22	NQ=6 python -W ignore j2.py out o:306 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:340 --tail _fq6 ; NQ=6 python -W ignore j2.py out w:31 --tail _fq6
+fq23	NQ=6 python -W ignore j2.py out o:307 --tail _fq6 ; NQ=6 python -W ignore j2.py out o:341 --tail _fq6
