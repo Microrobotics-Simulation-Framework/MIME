@@ -1,0 +1,5 @@
+r_1	python sweep.py r_1.json "case=T law=nh mu=.5 H=.5 dt=.02 T=1.2"
+r_2	python sweep.py r_2.json "case=T law=nh mu=.5 H=1 dt=.02 T=1.2" "case=T law=nh mu=.5 H=2 dt=.02 T=1.2"
+r_3	python sweep.py r_3.json "case=T law=nh H=.5 dt=.02 T=1.2 part=.4"
+r_4	python sweep.py r_4.json "case=T law=nh mu=.5 h=.5 H=.5 dt=.02 T=1.2"
+r_5	python sweep.py r_5.json "nu=.3 V=0 W=1 E=0 Om=0 wide=.3 ox=5.2 oy=.6 T=.5 dt=.01" "nu=.3 V=0 W=1 E=0 Om=0 wide=.3 ox=5.2 oy=.6 T=.5 h=.5 dt=.01"
