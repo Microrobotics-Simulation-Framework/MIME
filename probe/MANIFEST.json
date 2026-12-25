@@ -1,0 +1,12 @@
+[
+ {
+  "path": "e2d.py",
+  "sha256_local": "19ff0de0c1957290b195a580b70531bcb0ac207e17fecc8f1ae1ecc5f52ae319",
+  "sha256_copied": "19ff0de0c1957290b195a580b70531bcb0ac207e17fecc8f1ae1ecc5f52ae319"
+ },
+ {
+  "path": "m2d.py",
+  "sha256_local": "8aed320e077c203a3703c6f27553223e8190027d32a81320b81dfa0a6002aa73",
+  "sha256_copied": "8aed320e077c203a3703c6f27553223e8190027d32a81320b81dfa0a6002aa73"
+ }
+]
