@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-25T14:28:35+00:00, committed before the probe ran: diag probe hlat-n, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "hlat",
+  "arms": {
+   "n1": "python rest.py n1.json up=1 bR=.1 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=3 tend=60 kap=4 Kmax=12 xtol=3e-4 budget=480",
+   "n1t": "python rest.py n1t.json up=1 bR=.1 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=3 tend=60 kap=2 Kmax=12 rot=.384 xtol=3e-4 budget=480",
+   "n05": "python rest.py n05.json up=1 bR=.05 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=3 tend=60 kap=2 Kmax=13 xtol=3e-4 budget=480",
+   "n05t": "python rest.py n05t.json up=1 bR=.05 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=3 tend=60 kap=2 Kmax=13 rot=.7854 xtol=3e-4 budget=480",
+   "n2": "python rest.py n2.json up=1 bR=.2 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=3 tend=60 kap=4 Kmax=12 xtol=3e-4 budget=480",
+   "n2f": "python rest.py n2f.json up=1 bR=.2 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=3 tend=60 kap=8 Kmax=12 xtol=3e-4 budget=480"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "law.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "rest.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b62c641aa9815f920cbefdd9308cb95664f34f726765ff9535e5ddb07c571a75",
+   "seat_commit": "55bbb3300e3c676e154c750444947482c4c49147",
+   "committed": "2026-12-25T14:28:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
