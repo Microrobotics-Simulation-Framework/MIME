@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T15:13:28+00:00, committed before the probe ran: diag probe normat-7, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "normat",
+  "arms": {
+   "n10lead0": "python run.py move scene=side end=lead s0=0 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10",
+   "n10lead3": "python run.py move scene=side end=lead s0=3 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10",
+   "n10lead6": "python run.py move scene=side end=lead s0=6 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10",
+   "n10lead9": "python run.py move scene=side end=lead s0=9 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10",
+   "n10trail0": "python run.py move scene=side end=trail s0=0 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10",
+   "n10trail3": "python run.py move scene=side end=trail s0=3 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10",
+   "n10trail6": "python run.py move scene=side end=trail s0=6 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10",
+   "n10trail9": "python run.py move scene=side end=trail s0=9 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10",
+   "n14lead0": "python run.py move scene=side end=lead s0=0 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14",
+   "n14lead3": "python run.py move scene=side end=lead s0=3 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14",
+   "n14lead6": "python run.py move scene=side end=lead s0=6 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14",
+   "n14lead9": "python run.py move scene=side end=lead s0=9 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14",
+   "n14trail0": "python run.py move scene=side end=trail s0=0 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14",
+   "n14trail3": "python run.py move scene=side end=trail s0=3 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14",
+   "n14trail6": "python run.py move scene=side end=trail s0=6 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14",
+   "n14trail9": "python run.py move scene=side end=trail s0=9 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14"
+  },
+  "files": [
+   "geo.py",
+   "lat.py",
+   "nm.py",
+   "ref.py",
+   "run.py",
+   "scene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7900b0cd0ca1634b571cb268b3678147326753494dbae99b02e595c897fd9573",
+   "seat_commit": "d29ac9474e3a20b3bab608a9d0b85e8ed03f9e2b",
+   "committed": "2026-12-25T15:13:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
