@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T02:43:15+00:00, committed before the probe ran: diag probe zvol-smoke, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zvol",
+  "arms": {
+   "smoke": "python run.py smoke > smoke.txt 2>&1"
+  },
+  "files": [
+   "run.py",
+   "t0.py",
+   "vol2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "57ae6e80f0e74ccf597c8627d88eb5a0744501a3b3a72815d9bab3fe50454dd4",
+   "seat_commit": "7984a4b503eb82ef548f9f8b5e8ab985d8ab08d9",
+   "committed": "2026-12-25T02:42:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
