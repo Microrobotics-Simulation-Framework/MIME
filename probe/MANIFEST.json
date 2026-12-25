@@ -1,0 +1,17 @@
+[
+ {
+  "path": "g2.py",
+  "sha256_local": "2edb641c94c8e0d5307aa2230cbe40224f57a3fd63678aef55e9dda7059927a9",
+  "sha256_copied": "2edb641c94c8e0d5307aa2230cbe40224f57a3fd63678aef55e9dda7059927a9"
+ },
+ {
+  "path": "g2m.py",
+  "sha256_local": "8b55db6fa1f9ba966b6240d2d0463194683e772e677c9f09e99c5b919e5bbdcf",
+  "sha256_copied": "8b55db6fa1f9ba966b6240d2d0463194683e772e677c9f09e99c5b919e5bbdcf"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "1cb030fa84de6a9c86bdb80c37190acfd7a40752482fbbe8b108f8014c0ff231",
+  "sha256_copied": "1cb030fa84de6a9c86bdb80c37190acfd7a40752482fbbe8b108f8014c0ff231"
+ }
+]
