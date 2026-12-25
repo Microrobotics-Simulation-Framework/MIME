@@ -1,0 +1,14 @@
+r2b_n1_m0_L0	python za.py gen '{"n": 1, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 0, "L": 0}' r2b_n1_m0_L0
+r2b_n1_m0_L4	python za.py gen '{"n": 1, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 0, "L": 4}' r2b_n1_m0_L4
+r2b_n1_m1_L0	python za.py gen '{"n": 1, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 1, "L": 0}' r2b_n1_m1_L0
+r2b_n1_m1_L4	python za.py gen '{"n": 1, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 1, "L": 4}' r2b_n1_m1_L4
+r2b_n1p5_m0_L0	python za.py gen '{"n": 1.5, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 0, "L": 0}' r2b_n1p5_m0_L0
+r2b_n1p5_m0_L4	python za.py gen '{"n": 1.5, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 0, "L": 4}' r2b_n1p5_m0_L4
+r2b_n1p5_m1_L0	python za.py gen '{"n": 1.5, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 1, "L": 0}' r2b_n1p5_m1_L0
+r2b_n1p5_m1_L4	python za.py gen '{"n": 1.5, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 1, "L": 4}' r2b_n1p5_m1_L4
+r2b_n2_m0_L4	python za.py gen '{"n": 2, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 0, "L": 4}' r2b_n2_m0_L4
+r2b_n2_m1_L4	python za.py gen '{"n": 2, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, -1.6500000000000001], "r": 1.6}, {"kind": "ball", "c": [0, 0, 1.6500000000000001], "r": 1.6}], "modes": [2, 0], "norm": 1, "L": 4}' r2b_n2_m1_L4
+rb01_n1_L0	python za.py gen '{"n": 1, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, 3.9], "r": 3.0}], "modes": [2, 0], "L": 0}' rb01_n1_L0
+rb01_n1_L4	python za.py gen '{"n": 1, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, 3.9], "r": 3.0}], "modes": [2, 0], "L": 4}' rb01_n1_L4
+rb01_n1p5_L0	python za.py gen '{"n": 1.5, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, 3.9], "r": 3.0}], "modes": [2, 0], "L": 0}' rb01_n1p5_L0
+rb01_n1p5_L4	python za.py gen '{"n": 1.5, "R": 7.0, "bodies": [{"kind": "ball", "c": [0, 0, 3.9], "r": 3.0}], "modes": [2, 0], "L": 4}' rb01_n1p5_L4
