@@ -1,0 +1,86 @@
+{
+ "written": "2026-12-25T02:15:50+00:00, committed before the probe ran: diag probe fgate-g, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "src",
+  "arms": {
+   "g0": "mkdir -p out && python gates.py out/g0.json b=p0_0.1 b=g4 b=p1_0.01 b=b:0:3 a=p3_0.1 a=xe_z a=p14_0.01",
+   "g1": "mkdir -p out && python gates.py out/g1.json b=p3_0.1 b=xe_z b=p14_0.01 b=c:1:4 a=p9_0.1 a=xe_m9 a=n8",
+   "g2": "mkdir -p out && python gates.py out/g2.json b=p9_0.1 b=xe_m9 b=n8 b=c:6:7 a=q1 a=xe_m6 a=n21",
+   "g3": "mkdir -p out && python gates.py out/g3.json b=q1 b=xe_m6 b=n21 b=d1:5:3 a=q3 a=xe_p9 a=n11",
+   "g4": "mkdir -p out && python gates.py out/g4.json b=q3 b=xe_p9 b=n9 b=d1:5:7 a=q5 a=xa_z a=n17",
+   "g5": "mkdir -p out && python gates.py out/g5.json b=q5 b=xa_z b=n11 b=d2:5:4 a=g1 a=p7_0.03",
+   "g6": "mkdir -p out && python gates.py out/g6.json b=g1 b=p7_0.03 b=n17 b=d2:5:7 a=g2 a=p6_0.03",
+   "g7": "mkdir -p out && python gates.py out/g7.json b=g2 b=p6_0.03 b=n19 a=p0_0.1 a=g4 a=p1_0.01"
+  },
+  "files": [
+   "bx.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "disc.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "gates.py",
+   "geom.py",
+   "lf.py",
+   "light.py",
+   "mg.py",
+   "mot.py",
+   "poses.csv",
+   "poses.py",
+   "raw3.py",
+   "refs.py",
+   "rigs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "two.py",
+   "use.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "61121fa1017bb24dba8b5705516ced96367973be7e6c9aa2917bf771995dd860",
+   "seat_commit": "b8af0bfa3ff55ed74164841754c6228cf88a86e1",
+   "committed": "2026-12-25T02:10:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
