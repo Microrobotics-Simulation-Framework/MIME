@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-25T08:49:48+00:00, committed before the probe ran: diag probe bnvatt-q, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bnvatt",
+  "arms": {
+   "pq0": "python plat.py 0 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 1 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq2": "python plat.py 2 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 3 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq4": "python plat.py 4 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 5 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq6": "python plat.py 6 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 7 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq8": "python plat.py 8 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 9 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq10": "python plat.py 10 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 11 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq12": "python plat.py 12 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 13 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq14": "python plat.py 14 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 15 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq16": "python plat.py 16 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 17 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq18": "python plat.py 18 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 19 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq20": "python plat.py 20 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 21 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1",
+   "pq22": "python plat.py 22 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 23 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1"
+  },
+  "files": [
+   "bx.py",
+   "ev.py",
+   "mot.py",
+   "plat.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "654522921ee8ebe595c5bc06be32db9232fec5224a9cc41b7d735f8299602369",
+   "seat_commit": "3714c0b6e163e91c0463ad0dc2200aa2a4aa016e",
+   "committed": "2026-12-25T08:49:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
