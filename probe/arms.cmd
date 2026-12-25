@@ -1,0 +1,12 @@
+d0	python run.py out/d0.jsonl design2 0 20
+d1	python run.py out/d1.jsonl design2 1 20
+d2	python run.py out/d2.jsonl design2 2 20
+d3	python run.py out/d3.jsonl design2 3 20
+d4	python run.py out/d4.jsonl design2 4 20
+d5	python run.py out/d5.jsonl design2 5 20
+d6	python run.py out/d6.jsonl design2 6 20
+d7	python run.py out/d7.jsonl design2 7 20
+d8	python run.py out/d8.jsonl design2 8 20
+d9	python run.py out/d9.jsonl design2 9 20
+d10	python run.py out/d10.jsonl design2 10 20
+d11	python run.py out/d11.jsonl design2 11 20
