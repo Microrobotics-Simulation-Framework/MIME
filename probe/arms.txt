@@ -1,0 +1,10 @@
+in1000
+out1000
+in100
+out100
+in1000x
+in1000y
+out1000x
+out1000y
+eb
+w05b
