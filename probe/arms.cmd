@@ -1,0 +1,15 @@
+x00	SEED=31634 timeout 3400 python -W ignore join.py W0 --arms J,X,L --lines tubeS; true
+x01	SEED=31634 timeout 3400 python -W ignore join.py W1 --arms J,X,L --lines tubeS; true
+x02	SEED=31634 timeout 3400 python -W ignore join.py W2 --arms J,X,L --lines tubeS; true
+x03	SEED=31634 timeout 3400 python -W ignore join.py W3 --arms J,X,L --lines tubeS; true
+x04	SEED=31634 timeout 3400 python -W ignore join.py W4 --arms J,X,L --lines tubeS; true
+x05	SEED=31634 timeout 3400 python -W ignore join.py W5 --arms J,X,L --lines tubeS; true
+x06	SEED=31634 timeout 3400 python -W ignore join.py W6 --arms J,X,L --lines tubeS; true
+x07	SEED=31634 timeout 3400 python -W ignore join.py W7 --arms J,X,L --lines tubeS; true
+x08	SEED=31634 timeout 3400 python -W ignore join.py W8 --arms J,X,L --lines tubeS; true
+x09	SEED=31634 timeout 3400 python -W ignore join.py W9 --arms J,X,L --lines tubeS; true
+x10	SEED=31634 timeout 3400 python -W ignore join.py W10 --arms J,X,L --lines tubeS; true
+x11	SEED=31634 timeout 3400 python -W ignore join.py W11 --arms J,X,L --lines tubeS; true
+x12	SEED=31634 timeout 3400 python -W ignore join.py W12 --arms J,X,L --lines tubeS; true
+x13	SEED=31634 timeout 3400 python -W ignore join.py W13 --arms J,X,L --lines tubeS; true
+x14	SEED=31634 timeout 3400 python -W ignore join.py W14 --arms J,X,L --lines tubeS; true
