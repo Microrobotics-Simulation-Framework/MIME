@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T03:43:46+00:00, committed before the probe ran: diag probe bthroat-f, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bthroat",
+  "arms": {
+   "g0": "mkdir -p out && python run.py out/f_dd-face_bw.jsonl dd:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_dw-face_bw.jsonl dw:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_cw-hang_bw.jsonl cw:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_two-face_bw.jsonl two:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_plate-hang_bwi.jsonl plate:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw,bwi; python run.py out/f_dd-hang_bwi.jsonl dd:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 bwi",
+   "g1": "mkdir -p out && python run.py out/f_dd-end_bw.jsonl dd:end 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_dw-end_bw.jsonl dw:end 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_cw-fine_bw.jsonl cw:fine 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_two-hang_bw.jsonl two:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_plate1-face_bwi.jsonl plate1:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw,bwi",
+   "g2": "mkdir -p out && python run.py out/f_dd-vertex_bw.jsonl dd:vertex 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_dw-hang_bw.jsonl dw:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_cw-cell_bw.jsonl cw:cell 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_two-cell_bw.jsonl two:cell 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_plate1-hang_bwi.jsonl plate1:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw,bwi",
+   "g3": "mkdir -p out && python run.py out/f_dd-hang_bw.jsonl dd:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_dw-fine_bw.jsonl dw:fine 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_tt-face_bw.jsonl tt:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_twoopen-face_bw.jsonl twoopen:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_dd-face_bwi.jsonl dd:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 bwi",
+   "g4": "mkdir -p out && python run.py out/f_dd-fine_bw.jsonl dd:fine 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_dw-cell_bw.jsonl dw:cell 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_tt-hang_bw.jsonl tt:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_twoopen-hang_bw.jsonl twoopen:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_two-face_bwi.jsonl two:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 bwi",
+   "g5": "mkdir -p out && python run.py out/f_dd-cell_bw.jsonl dd:cell 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_cw-face_bw.jsonl cw:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_tt-cell_bw.jsonl tt:cell 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw; python run.py out/f_plate-face_bwi.jsonl plate:face 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 none,bw,bwi; python run.py out/f_dw-hang_bwi.jsonl dw:hang 0.3,0.1,1e-2,1e-3,1e-4,1e-5,1e-6,1e-7,1e-8,1e-10,1e-12,0,-1e-9 bwi"
+  },
+  "files": [
+   "bf.py",
+   "run.py",
+   "sv.py",
+   "t2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "977093fdedd2542648fca3cd7f161505bf2f44466a0e9918788fe724fdb26f52",
+   "seat_commit": "d7b1f424783eef106312311ecc65dc27bcdf34cc",
+   "committed": "2026-12-25T03:43:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
