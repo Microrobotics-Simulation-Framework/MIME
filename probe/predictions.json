@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T03:56:08+00:00, committed before the probe ran: diag probe split2-g, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "js": "python run.py js kind=plate len=0.9 t=0.02 h0=0.25 split=1 'L=1;2;3;4;5' Lface=1 Lall=1 seed=1 phi=0 'off=[0.074999999,0.0537];[0.075000001,0.0537]'",
+   "jw": "python run.py jw kind=plate len=0.9 t=0.02 h0=0.25 split=1 lift=whole 'L=1;2;3;4;5' Lface=1 Lall=1 seed=1 phi=0 'off=[0.074999999,0.0537];[0.075000001,0.0537]'",
+   "jp": "python run.py jp kind=plate len=0.9 t=0.02 h0=0.25 split=0 'L=1;2;3;4;5' Lface=1 Lall=1 seed=1 phi=0 'off=[0.074999999,0.0537];[0.075000001,0.0537]'",
+   "rj": "python ref2.py refj kind=plate len=0.9 t=0.02 'h=[[0.08,0.004],[0.04,0.001]]'"
+  },
+  "files": [
+   "bx.py",
+   "cases.py",
+   "core.py",
+   "form.py",
+   "gs.py",
+   "mg.py",
+   "ref2.py",
+   "run.py",
+   "sec.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "577bbd2fe9ebe37701f9398eeb3718e00f0da38a9b5a42d8ac27f35fa270cb3c",
+   "seat_commit": "a3127568378f865e602131b5013ab6f3934016b6",
+   "committed": "2026-12-25T03:56:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
