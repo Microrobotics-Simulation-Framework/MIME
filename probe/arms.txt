@@ -1,0 +1,16 @@
+hp
+hp01
+hp10
+c01
+c1
+c10
+c100
+cs01
+cs10
+dbl
+fz1
+fz10
+fz100
+dy8
+dy1
+dy1q
