@@ -1,0 +1,12 @@
+[
+ {
+  "path": "bend.py",
+  "sha256_local": "3bbb03c362c33a9d95803239924d05641aa3cfdc551ce8c5b9dab67f8f612f3c",
+  "sha256_copied": "3bbb03c362c33a9d95803239924d05641aa3cfdc551ce8c5b9dab67f8f612f3c"
+ },
+ {
+  "path": "el.py",
+  "sha256_local": "9810461a47758bccf1773b4a2ffe52f4a6696da976cdfd13080d6bb3faec0cda",
+  "sha256_copied": "9810461a47758bccf1773b4a2ffe52f4a6696da976cdfd13080d6bb3faec0cda"
+ }
+]
