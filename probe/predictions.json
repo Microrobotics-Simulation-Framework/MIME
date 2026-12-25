@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-25T02:05:09+00:00, committed before the probe ran: diag probe ags2-z1, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ags2",
+  "arms": {
+   "k00": "mkdir -p out && python arm.py out -z x:n8 x:n17 x:n19",
+   "k01": "mkdir -p out && python arm.py out -z x:n21 x:p7_0.03 x:xa_z",
+   "k02": "mkdir -p out && python arm.py out -z x:xe_m9 x:xe_m6 x:xa_p3",
+   "k03": "mkdir -p out && python arm.py out -z x:p12_0.03 x:p14_0.01 x:xe_m3",
+   "k04": "mkdir -p out && python arm.py out -z x:xe_z x:xe_p9 x:xe_p6",
+   "k05": "mkdir -p out && python arm.py out -z x:xe_p3 m:b:0:3 m:b:12:3",
+   "k06": "mkdir -p out && python arm.py out -z m:d1:5:3 m:d2:5:4 m:d1:5:5",
+   "k07": "mkdir -p out && python arm.py out -z m:c:1:4 s:d3s1:3 s:d5s1:3",
+   "k08": "mkdir -p out && python arm.py out -z s:d5s3:3 s:d3s1:5 m:b:20:3",
+   "k09": "mkdir -p out && python arm.py out -z m:b:3:3",
+   "kc6": "mkdir -p out && python arm.py out -z m:c:6:7",
+   "kf6": "mkdir -p out && python arm.py out -z m:f2:6:6",
+   "b0": "mkdir -p out && python arm.py out -z b:vo:0:1e-3 b:vo:0:1e-6 b:vo:0:1e-9 b:vo:0:-1e-6",
+   "b1": "mkdir -p out && python arm.py out -z b:vo:1:1e-10 b:vi:0:1e-3 b:vi:0:1e-6 b:vi:0:1e-9",
+   "b2": "mkdir -p out && python arm.py out -z b:vi:0:-1e-6 b:vi:1:1e-10 b:ed:0:1e-3 b:ed:0:1e-6",
+   "b3": "mkdir -p out && python arm.py out -z b:ed:0:1e-9 b:ed:0:-1e-6 b:ed:1:1e-10 b:po:0:1e-3",
+   "b4": "mkdir -p out && python arm.py out -z b:po:0:1e-6 b:po:0:1e-9 b:po:0:-1e-6 b:po:1:1e-10",
+   "w4": "mkdir -p out && python arm.py out -z w:4:1",
+   "w0a": "mkdir -p out && python arm.py out -z w:0:0.5:0",
+   "w0b": "mkdir -p out && python arm.py out -z w:0:0.5:1"
+  },
+  "files": [
+   "arm.py",
+   "boxrig.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "gcases.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "806f43c9e21184756469b813d5210189199eae74d768370af36cbe6b89066196",
+   "seat_commit": "325e69efa4e6574f7072c6ad4eac3a75a23d927b",
+   "committed": "2026-12-25T01:53:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
