@@ -1,0 +1,5 @@
+va	python fe.py ./ thin_.1_.4_200 && python go.py o.jsonl ./ 'P thin_.1_.4_200 2 0 1'
+vb	python fe.py ./ thin_.1_.4_200 && python go.py o.jsonl ./ 'P thin_.1_.4_200 1 0 1'
+vc	python fe.py ./ thin_.1_.4_200 && python go.py o.jsonl ./ 'P thin_.1_.4_200 0.5 0 1'
+vd	python fe.py ./ thin_.3_.4_50 && python go.py o.jsonl ./ 'P thin_.3_.4_50 0.35 0 1'
+ve	python fe.py ./ thin_.3_.4_50 && python go.py o.jsonl ./ 'P thin_.3_.4_50 1 0.23 1'
