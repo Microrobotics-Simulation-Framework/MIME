@@ -1,0 +1,34 @@
+{
+ "written": "2026-12-25T04:50:52+00:00, committed before the probe ran: diag probe bfatt-n0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bfatt",
+  "arms": {
+   "ring0": "mkdir -p out && python net.py out/ring0.jsonl ring"
+  },
+  "files": [
+   "net.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0e70153c0e7f8f3fc6006e288fb4d7037f9a142512a577df41b3e4233f4542e7",
+   "seat_commit": "7daa0cb37cc2cd0df6506b6911a0452ed1b92d49",
+   "committed": "2026-12-25T04:50:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
