@@ -1,0 +1,10 @@
+q244	python za.py sph '{"n":2,"gap":1.0,"dense":1,"nnz":1,"sub":2,"q":4,"qz":4}' q244
+q255	python za.py sph '{"n":2,"gap":1.0,"dense":1,"sub":2,"q":5,"qz":5}' q255
+q344	python za.py sph '{"n":2,"gap":1.0,"dense":1,"sub":3,"q":4,"qz":4}' q344
+q166	python za.py sph '{"n":2,"gap":1.0,"dense":1,"sub":1,"q":6,"qz":6}' q166
+q446	python za.py sph '{"n":2,"gap":1.0,"dense":1,"sub":4,"q":4,"qz":6}' q446
+a244	python za.py sph '{"n":2,"gap":1.0,"dense":1,"sub":2,"q":4,"qz":4,"wt":"alg"}' a244
+a344	python za.py sph '{"n":2,"gap":1.0,"dense":1,"sub":3,"q":4,"qz":4,"wt":"alg"}' a344
+v244	python za.py sph '{"n":2,"gap":1.0,"dense":1,"sub":2,"q":4,"qz":4,"velw":1}' v244
+c3	python za.py sph '{"n":3,"gap":1.0,"sub":2,"q":4,"qz":4,"nnz":1}' c3
+c3a	python za.py sph '{"n":3,"gap":1.0,"sub":1,"q":4,"qz":4}' c3a
