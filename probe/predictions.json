@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T23:27:28+00:00, committed before the probe ran: diag probe r4propl-a0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4propl-t0": "python one.py dd 0.01 1 1 kf12:disc:q 32",
+   "r4propl-t1": "python mv.py march 16 40 kf12 2"
+  },
+  "files": [
+   "fa.py",
+   "lf.py",
+   "mv.py",
+   "one.py",
+   "sem.py",
+   "sq.py",
+   "xrun.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ce3fd26d92b6e04dfa5fe6deac01e8f500aa85a4bb54296ec5f040d2ae0dc319",
+   "seat_commit": "e4590934afe19a44104f6e53e061635d623c8488",
+   "committed": "2026-12-25T23:27:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
