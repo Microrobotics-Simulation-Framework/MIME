@@ -1,0 +1,54 @@
+{
+ "written": "2026-12-25T02:47:38+00:00, committed before the probe ran: diag probe eold-t1b, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "toypub",
+  "arms": {
+   "t0-nn": "python -B t3.py out/t0-nn.json off=0.42913 dmax=.4 steps=1500 n=6 noise=0",
+   "t0-n8": "python -B t3.py out/t0-n8.json off=0.42913 dmax=.4 steps=1500 n=8",
+   "t0-h5": "python -B t3.py out/t0-h5.json off=0.42913 dmax=.2 steps=400 n=6 h=.5",
+   "t0-h25": "python -B t3.py out/t0-h25.json off=0.42913 dmax=.1 steps=400 n=6 h=.25",
+   "t0-h1": "python -B t3.py out/t0-h1.json off=0.42913 dmax=.4 steps=400 n=6 h=1",
+   "t1-nn": "python -B t3.py out/t1-nn.json off=0.29760 dmax=.4 steps=1500 n=6 noise=0",
+   "t1-n8": "python -B t3.py out/t1-n8.json off=0.29760 dmax=.4 steps=1500 n=8",
+   "t1-h5": "python -B t3.py out/t1-h5.json off=0.29760 dmax=.2 steps=400 n=6 h=.5",
+   "t1-h25": "python -B t3.py out/t1-h25.json off=0.29760 dmax=.1 steps=400 n=6 h=.25",
+   "t1-h1": "python -B t3.py out/t1-h1.json off=0.29760 dmax=.4 steps=400 n=6 h=1",
+   "t2-nn": "python -B t3.py out/t2-nn.json off=0.89549 dmax=.4 steps=1500 n=6 noise=0",
+   "t2-n8": "python -B t3.py out/t2-n8.json off=0.89549 dmax=.4 steps=1500 n=8",
+   "t2-h5": "python -B t3.py out/t2-h5.json off=0.89549 dmax=.2 steps=400 n=6 h=.5",
+   "t2-h25": "python -B t3.py out/t2-h25.json off=0.89549 dmax=.1 steps=400 n=6 h=.25",
+   "t2-h1": "python -B t3.py out/t2-h1.json off=0.89549 dmax=.4 steps=400 n=6 h=1",
+   "t3-nn": "python -B t3.py out/t3-nn.json off=0.48964 dmax=.4 steps=1500 n=6 noise=0",
+   "t3-n8": "python -B t3.py out/t3-n8.json off=0.48964 dmax=.4 steps=1500 n=8",
+   "t3-h5": "python -B t3.py out/t3-h5.json off=0.48964 dmax=.2 steps=400 n=6 h=.5",
+   "t3-h25": "python -B t3.py out/t3-h25.json off=0.48964 dmax=.1 steps=400 n=6 h=.25",
+   "t3-h1": "python -B t3.py out/t3-h1.json off=0.48964 dmax=.4 steps=400 n=6 h=1"
+  },
+  "files": [
+   "t3.py",
+   "toy.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dab57d1d54323b5ff7ae1ff22967b26c0faf592bd9241c935d1b1bcb3993b7a7",
+   "seat_commit": "28c024d2d462c44a1cf97c7ce37a69842696fb31",
+   "committed": "2026-12-25T02:45:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
