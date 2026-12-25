@@ -1,0 +1,12 @@
+[
+ {
+  "path": "m2.py",
+  "sha256_local": "05010b0de81b3e455f5c5f8d1953d9aaab281eeee0d0aa60b46230068b40f1c6",
+  "sha256_copied": "05010b0de81b3e455f5c5f8d1953d9aaab281eeee0d0aa60b46230068b40f1c6"
+ },
+ {
+  "path": "t5.py",
+  "sha256_local": "9987902133fa75eeaed3e1ad559e3757383c3acecb4724910951836cf823cd5d",
+  "sha256_copied": "9987902133fa75eeaed3e1ad559e3757383c3acecb4724910951836cf823cd5d"
+ }
+]
