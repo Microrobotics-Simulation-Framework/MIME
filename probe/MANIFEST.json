@@ -1,0 +1,17 @@
+[
+ {
+  "path": "et3.py",
+  "sha256_local": "4d5ef08d2284ad7bddf33ab16a3aa7ee4054f0f457a8b20e5bf78136d428ff55",
+  "sha256_copied": "4d5ef08d2284ad7bddf33ab16a3aa7ee4054f0f457a8b20e5bf78136d428ff55"
+ },
+ {
+  "path": "geo3.py",
+  "sha256_local": "143bcddf112c606868984a5d54caf650ca6014150f6f371917bfbd6e3c39fd1d",
+  "sha256_copied": "143bcddf112c606868984a5d54caf650ca6014150f6f371917bfbd6e3c39fd1d"
+ },
+ {
+  "path": "run4.py",
+  "sha256_local": "b9dcfde1cc0854394181378f51488d4132d843c14c67a972b55018913f413147",
+  "sha256_copied": "b9dcfde1cc0854394181378f51488d4132d843c14c67a972b55018913f413147"
+ }
+]
