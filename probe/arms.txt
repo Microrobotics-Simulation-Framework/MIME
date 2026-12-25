@@ -1,0 +1,13 @@
+films
+slots
+edges
+closing
+births
+posts
+many
+thin
+rotor
+nan
+pc
+pc1
+pf
