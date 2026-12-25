@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T05:28:27+00:00, committed before the probe ran: diag probe layer-b, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "layer",
+  "arms": {
+   "b1": "python t5.py out=o_b1.jsonl plain:1e-4:8:et=1e-4 big:1e-4:8:et=1e-4 two:1e-4:8:et=1e-4 up:1e-4:8:et=1e-4 plain:1e-4:8:et=1e-4:ny=4 big:1e-4:8:et=1e-4:ny=4 two:1e-4:8:et=1e-4:ny=4 up:1e-4:8:et=1e-4:ny=4",
+   "b2": "python t5.py out=o_b2.jsonl plain:1e-4:8:et=1e-4:ny=1 big:1e-4:8:et=1e-4:ny=1 two:1e-4:8:et=1e-4:ny=1 plain:1e-4:8:et=1e-4:ny=2 big:1e-4:8:et=1e-4:ny=2 two:1e-4:8:et=1e-4:ny=2 plain:1e-3:16:et=1e-3:ny=2 big:1e-3:16:et=1e-3:ny=2 two:1e-3:16:et=1e-3:ny=2",
+   "b3": "python t5.py out=o_b3.jsonl big:1e-4:8:sig=-1e-4 big:1e-4:8:sig=-1e-3 big:1e-4:8:sig=-1e-2 big:1e-4:8:sig=-1e-1 two:1e-4:8:sig=-1e-2 two:1e-4:8:sig=-1e-1 plain:1e-4:8:sig=-1e-2 plain:1e-4:8:sig=-1e-1 big:1e-4:8:sig=1e-5 two:1e-4:8:sig=1e-5 plain:1e-4:8:sig=1e-5 big:1e-9:16:sig=-1e-3 two:1e-9:16:sig=-1e-3 plain:1e-9:16:sig=-1e-3"
+  },
+  "files": [
+   "m2.py",
+   "t5.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ecf8c42717fc18fcb2025f06ff14a546dd9dfc09fbb22d3b9d69c25e1a2a4f9d",
+   "seat_commit": "ff4492d1e35542e8a9f52aa19dd84a84bd4e07c7",
+   "committed": "2026-12-25T05:28:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
