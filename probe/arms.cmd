@@ -1,0 +1,8 @@
+g00	python digits.py o.json "stack 1 2100 .01 .001 .0001"
+g01	python digits.py o.json "stack 1 2100 1e-5 1e-6"
+g02	python digits.py o.json "stack 1 2111 .001 1e-5"
+g03	python digits.py o.json "pair 1 2100 .01 .001"
+g04	python digits.py o.json "pair 1 2100 .0001"
+g05	python digits.py o.json "pair 1 2100 .00001"
+g06	python digits.py o.json "box 1 2100 .001 .0001 .00001"
+g07	python digits.py o.json "disc 1 2100 .001 .0001 .00001 1e-6"
