@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-25T22:40:35+00:00, committed before the probe ran: diag probe r4upx-h, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "hs00x05": "mkdir -p out && python upx.py out s00 shrink=.005 tag=_h05",
+   "hs00x2": "mkdir -p out && python upx.py out s00 shrink=.02 tag=_h2",
+   "hs00x5": "mkdir -p out && python upx.py out s00 shrink=.05 tag=_h5",
+   "he01x05": "mkdir -p out && python upx.py out e01 shrink=.005 tag=_h05",
+   "he01x2": "mkdir -p out && python upx.py out e01 shrink=.02 tag=_h2",
+   "he01x5": "mkdir -p out && python upx.py out e01 shrink=.05 tag=_h5",
+   "ht09x05": "mkdir -p out && python upx.py out t09 shrink=.005 tag=_h05",
+   "ht09x2": "mkdir -p out && python upx.py out t09 shrink=.02 tag=_h2",
+   "ht09x5": "mkdir -p out && python upx.py out t09 shrink=.05 tag=_h5",
+   "hr01x05": "mkdir -p out && python upx.py out r01 shrink=.005 tag=_h05",
+   "hr01x2": "mkdir -p out && python upx.py out r01 shrink=.02 tag=_h2",
+   "hr01x5": "mkdir -p out && python upx.py out r01 shrink=.05 tag=_h5",
+   "qs02": "mkdir -p out && python upx.py out s02 a=8,8,12 b=12,12,16 tag=_q",
+   "qw03": "mkdir -p out && python upx.py out w03 a=8,8,12 b=12,12,16 tag=_q",
+   "qt09": "mkdir -p out && python upx.py out t09 a=8,8,12 b=12,12,16 tag=_q"
+  },
+  "files": [
+   "ans.py",
+   "bi.py",
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "runbi.py",
+   "runbx.py",
+   "scenes.json",
+   "upper3.py",
+   "upx.py",
+   "wall3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f3ed8944215c345268a2126850ac4bf03772fb868c49b356a841a65f48f9da1b",
+   "seat_commit": "2d7ea240fc76fc93c8063e514441501d98250d92",
+   "committed": "2026-12-25T22:15:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
