@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-25T04:49:31+00:00, committed before the probe ran: diag probe s7film-11, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "z0": "python -B run.py out/z0.jsonl zoom 0 6",
+   "z1": "python -B run.py out/z1.jsonl zoom 1 6",
+   "z2": "python -B run.py out/z2.jsonl zoom 2 6",
+   "z3": "python -B run.py out/z3.jsonl zoom 3 6",
+   "z4": "python -B run.py out/z4.jsonl zoom 4 6",
+   "z5": "python -B run.py out/z5.jsonl zoom 5 6"
+  },
+  "files": [
+   "cases.py",
+   "cases25.py",
+   "filmlift.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "run.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ae41e31b4cb72ea78fea67d9ffea08caebbffa58a315e4c7a817951abad6e982",
+   "seat_commit": "e71b7d981731f0a8d89042539b1ca8d56ef9fb3c",
+   "committed": "2026-12-25T04:49:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
