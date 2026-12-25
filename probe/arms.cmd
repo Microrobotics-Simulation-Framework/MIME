@@ -1,0 +1,5 @@
+h1	python -W ignore run.py t01.json pose=t01 n=6 beta=2.5 cap=.5 lv=1:all:30/0.5:box0.8:59 "ar=30,59"
+h2	python -W ignore run.py t09.json pose=t09 n=6 beta=2.5 cap=.5 lv=1:all:30/0.5:box0.8:59 "ar=30,59"
+h3	python -W ignore run.py t15.json pose=t15 n=6 beta=2.5 cap=.5 lv=1:all:30/0.5:box0.8:59 "ar=30,59"
+h4	python -W ignore run.py t02.json pose=t02 n=6 beta=2.5 cap=.5 lv=1:all:30/0.5:box0.8:59 "ar=30,59"
+h5	python -W ignore run.py t01.json pose=t01 n=8 beta=2.5 cap=.5 lv=1:all:30/0.5:box0.8:59 "ar=30,59"
