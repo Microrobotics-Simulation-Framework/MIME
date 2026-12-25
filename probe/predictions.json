@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T02:11:05+00:00, committed before the probe ran: diag probe rowatt-2d, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "m2",
+  "arms": {
+   "r0": "mkdir -p out && python -W ignore run2.py rand 1000 1050 out/r0.json",
+   "r1": "mkdir -p out && python -W ignore run2.py rand 1050 1100 out/r1.json",
+   "r2": "mkdir -p out && python -W ignore run2.py rand 1100 1150 out/r2.json",
+   "r3": "mkdir -p out && python -W ignore run2.py rand 1150 1200 out/r3.json",
+   "sw": "mkdir -p out && python -W ignore run2.py sweep 1 0 out/sw.json",
+   "sw2": "mkdir -p out && python -W ignore run2.py sweep 2 0 out/sw2.json"
+  },
+  "files": [
+   "m2d.py",
+   "run2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b589d2f7c3b224a44ad94c91f6dd75097927edb7491008f198615b99397f3f85",
+   "seat_commit": "d1b9e78ccf66ecc5b3369588558aaef4dff71f7f",
+   "committed": "2026-12-25T02:10:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
