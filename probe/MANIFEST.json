@@ -1,0 +1,22 @@
+[
+ {
+  "path": "arm.py",
+  "sha256_local": "20ef78f2bf76aa9c71a5a6bf6a580769649e7ff8358198c83ff8679df1dddd29",
+  "sha256_copied": "20ef78f2bf76aa9c71a5a6bf6a580769649e7ff8358198c83ff8679df1dddd29"
+ },
+ {
+  "path": "birth.py",
+  "sha256_local": "24f698103b9148d62aa56edc8ab0949cadf5651afacd84860eaeb67e513b1f2a",
+  "sha256_copied": "24f698103b9148d62aa56edc8ab0949cadf5651afacd84860eaeb67e513b1f2a"
+ },
+ {
+  "path": "lev2.py",
+  "sha256_local": "66b278c687652d80018b0366fd27e43ddfa1fce9272cfd31451d06a2ea2d47d8",
+  "sha256_copied": "66b278c687652d80018b0366fd27e43ddfa1fce9272cfd31451d06a2ea2d47d8"
+ },
+ {
+  "path": "rep.py",
+  "sha256_local": "d9d576876ca6cc159e36b458d64938fe0f967a0417968592f37a8ce65dd4d23b",
+  "sha256_copied": "d9d576876ca6cc159e36b458d64938fe0f967a0417968592f37a8ce65dd4d23b"
+ }
+]
