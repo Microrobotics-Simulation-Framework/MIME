@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-25T08:04:14+00:00, committed before the probe ran: diag probe filmx-3, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "filmx",
+  "arms": {
+   "m2_0p1": "mkdir -p out && python run.py m2 0.1 1 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.1 2 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.1 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.1 8 1 Pp,Lg,Dp0,Dh0,Dh0*10,S",
+   "m2_0p03": "mkdir -p out && python run.py m2 0.03 1 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.03 2 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.03 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.03 8 1 Pp,Lg,Dp0,Dh0,Dh0*10,S",
+   "m2_0p01": "mkdir -p out && python run.py m2 0.01 1 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.01 2 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.01 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.01 8 1 Pp,Lg,Dp0,Dh0,Dh0*10,S",
+   "rnd0": "mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 0,1,2,3 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 0,1,2,3 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 0,1,2,3",
+   "rnd1": "mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 4,5,6,7 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 4,5,6,7 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 4,5,6,7",
+   "rnd2": "mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 8,9,10,11 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 8,9,10,11 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 8,9,10,11",
+   "rnd3": "mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 12,13,14,15 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 12,13,14,15 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 12,13,14,15",
+   "rnd4": "mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 16,17,18,19 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 16,17,18,19 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 16,17,18,19"
+  },
+  "files": [
+   "fmq.py",
+   "fx.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9061d7a760e4498032abc43250f30370105b5747af855fe2423c9b8e05884d38",
+   "seat_commit": "22f6af7c79dd4e36c891a83d8d6f7806be4b2d65",
+   "committed": "2026-12-25T08:00:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
