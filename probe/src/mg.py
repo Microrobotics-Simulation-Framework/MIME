@@ -1,0 +1,608 @@
+import numpy as np, scipy.sparse as sp, scipy.linalg as sla, time
+from numba import njit, prange
+from form import Mesh, interp
+from core import W0, W1, gauss
+NB = 1 << 20
+KCUT = 1e-10
+HITS = []
+PARTS = True
+KEEP = True
+
+def local(D, G, cols, rows, Q, tol, want_T, ndup=0):
+    n = len(cols)
+    lo = D.indptr[cols]
+    hi = D.indptr[cols + 1]
+    ii = np.concatenate([np.arange(a, b) for a, b in zip(lo, hi)])
+    jj = np.repeat(np.arange(n), hi - lo)
+    ru, rl = np.unique(D.indices[ii], return_inverse=True)
+    A = np.zeros((max(len(ru), n), n))
+    A[rl, jj] = D.data[ii]
+    dc = 1 / np.linalg.norm(A, axis=0)
+    Aq, A = np.linalg.qr(A * dc)
+    g = np.zeros((len(rows), n))
+    pos = {int(q): i for i, q in enumerate(rows)}
+    for j, c in enumerate(cols):
+        for q in range(G.indptr[c], G.indptr[c + 1]):
+            i = pos.get(int(G.indices[q]))
+            if i is not None:
+                g[i, j] = G.data[q]
+            elif G.data[q] != 0:
+                raise ValueError('a row outside the patch')
+    Ua, sa, Va = np.linalg.svd(A)
+    kp = sa > KCUT * sa[0] if KCUT >= 0 else np.arange(len(sa)) < n - ndup
+    HITS.append((int((sa < 1e-10 * sa[0]).sum()), ndup, float(sa[n - ndup - 1] / sa[0]), float(sa[n - ndup] / sa[0]) if ndup else 0.0))
+    F = Va[kp].T / sa[kp]
+    M = (g if Q is None else Q @ g) * dc @ F
+    rn = np.linalg.norm(M, axis=1)
+    sc = np.where(rn > 0, 1 / np.where(rn > 0, rn, 1), 0) if Q is None else np.ones(len(rn))
+    M = M * sc[:, None]
+    U, sv, Vt = np.linalg.svd(M, full_matrices=True)
+    rk = int((sv > tol * max(sv[0], 1e-300)).sum()) if len(sv) else 0
+    info = [float(sv[rk - 1] / sv[0]) if rk else 1.0, float(sv[rk] / sv[0]) if rk < len(sv) else 0.0, n, len(rows), rk, float(sa[kp].min() / sa[0]), int((~kp).sum()), float(sa[-1] / sa[0])]
+    Ek = Aq @ Ua[:, kp]
+    Y = F @ Vt[rk:].T
+    E = (Ek @ Vt[rk:].T)[:len(ru)]
+    T = TE = None
+    if want_T:
+        w = Vt[:rk].T @ (U[:, :rk].T * sc / sv[:rk, None])
+        w = w if Q is None else w @ Q
+        T = dc[:, None] * (F @ w)
+        TE = (Ek @ w)[:len(ru)]
+    return (dc[:, None] * Y, T, (ru, E, TE), info, sv / max(sv[0], 1e-300) if len(sv) else sv)
+
+def _sub(G, rows, cols):
+    return G[:, cols].tocsr()[rows].toarray()
+
+class Level:
+    pass
+
+class MG:
+
+    def __init__(s, S, Lf, tol=1e-10, depth=99, nmin=2, log=None, patch='star', every=False, null='keep'):
+        t0 = time.time()
+        s.S, s.Lf = (S, Lf)
+        s.patch = patch
+        s.every = every
+        s.null = null
+        s.lev = []
+        M = Lf.M
+        nl = M.nc
+        s.nmin = nmin
+        act = Lf.act
+        s.perm = np.arange(Lf.n)
+        Dk = Lf.Dk.tocsc()
+        B = Lf.B.tocsc()
+        s.box = True
+        vol = S.one[::4] ** 2
+        leaf_of = np.arange(nl)
+        rowc = np.arange(81 * nl)
+        rowb = np.arange(4 * nl)
+        s.rowb = rowb
+        s.rowd = rowc
+        l = Level()
+        l.M = M
+        l.act = act
+        l.D = Dk[rowc].tocsc()
+        l.drow = np.repeat(np.arange(nl), 81)
+        l.G = B[rowb].tocsc()
+        l.grow = np.repeat(np.arange(nl), 4)
+        l.gmean = np.tile([True, False, False, False], nl)
+        l.vol = np.repeat(vol[leaf_of], 4)
+        s.lev.append(l)
+        s.splits = []
+        l.adj = None
+        if PARTS:
+            l.edge = 4 * Lf.edge
+            s.graph(l)
+        if s.box:
+            l.sets = s.colsets(M, act)
+        del Dk, B, l
+        s.info = {}
+        while True:
+            l = s.lev[-1]
+            l.dup = l.dup if hasattr(l, 'dup') else np.zeros(l.M.nc, np.int64)
+            l.D.eliminate_zeros()
+            l.D.sort_indices()
+            l.G.eliminate_zeros()
+            l.n = l.D.shape[1]
+            K = l.M.K
+            c = l.D.tocoo()
+            Sp = sp.csc_matrix((np.ones(len(c.data)), (l.drow[c.row], c.col)), (l.M.nc, l.n))
+            Sp.sum_duplicates()
+            l.Sp = Sp
+            Sr = Sp.tocsr()
+            l.Sr = Sr
+            l.last = len(s.lev) > depth or K <= -20 or l.M.nc == 1 or (K <= 0 and 2 ** K * S.n[0] <= nmin)
+            l.byc = [np.flatnonzero(l.grow == e) for e in range(l.M.nc)]
+            if l.last:
+                s.last(l, tol)
+                break
+            s.stars(l, tol)
+            s.merge(l, tol)
+            if log:
+                log('level', K, 'cells', l.M.nc, 'unknowns', l.n, 'stars', len(l.pl), '%.0f s' % (time.time() - t0))
+        s.t = time.time() - t0
+
+    def colsets(s, M, act):
+        pos = np.full(3 * M.npt, -1, np.int64)
+        pos[act] = np.arange(len(act))
+        out = []
+        for e in range(M.nc):
+            c = M.cells[e]
+            if len(c.own) == 0:
+                continue
+            j = pos[(3 * M.own(e)[:, None] + np.arange(3)).ravel()]
+            assert (j >= 0).all()
+            out.append((e, c, j))
+        return out
+
+    def boxed(s, l, E, Mc, kids):
+        o = np.zeros(l.n, bool)
+        R, C, V = ([], [], [])
+        own = {}
+        for e, c, j in l.sets:
+            own[e] = (c, j)
+            A = np.kron(c.conv(), np.eye(3))
+            R.append(np.repeat(j, len(j)))
+            C.append(np.tile(j, len(j)))
+            V.append(A.ravel())
+            o[j] = True
+        q = np.flatnonzero(~o)
+        Q = sp.csr_matrix((np.concatenate(V + [np.ones(len(q))]), (np.concatenate(R + [q]), np.concatenate(C + [q]))), (l.n, l.n))
+        sets = s.colsets(Mc, np.arange(E.shape[1]))
+        at = {id(c): e for e, c, j in sets}
+        return recol((Q @ E).tocsr(), sets, lambda c: own.get(int(kids[at[id(c)]][0])) if len(kids[at[id(c)]]) == 1 else None)
+
+    def inside(s, l, cells):
+        w = np.zeros(l.M.nc)
+        w[cells] = 1
+        cand = np.unique(np.concatenate([l.Sr.indices[l.Sr.indptr[e]:l.Sr.indptr[e + 1]] for e in cells]))
+        cnt = np.array([w[l.Sp.indices[l.Sp.indptr[j]:l.Sp.indptr[j + 1]]].all() for j in cand])
+        return cand[cnt]
+
+    def stars(s, l, tol):
+        sets = {}
+        fine = l.M.k == l.M.K
+        for j in range(l.n):
+            t = tuple(l.Sp.indices[l.Sp.indptr[j]:l.Sp.indptr[j + 1]])
+            t = tuple(sorted(t))
+            sets[t] = 1
+        by = {}
+        ss = sorted(sets, key=len, reverse=True)
+        kept = []
+        where = [[] for _ in range(l.M.nc)]
+        for t in ss:
+            f = set(t)
+            if any((f <= kept[i][1] for i in where[t[0]])):
+                continue
+            for e in t:
+                where[e].append(len(kept))
+            kept.append((t, f))
+        l.pl = []
+        l.Y = []
+        l.E = []
+        inf = []
+        l.starcells = []
+        eps = []
+        l.nstar_all = len(kept)
+        for t, f in sorted(kept):
+            t = np.array(t)
+            if l.M.K > 0 and (not fine[t].any()) and (not s.every):
+                continue
+            if s.patch == 'star':
+                cols = s.inside(l, t)
+                rows = np.concatenate([l.byc[e] for e in t])
+            else:
+                cols = np.unique(np.concatenate([l.Sr.indices[l.Sr.indptr[e]:l.Sr.indptr[e + 1]] for e in t]))
+                rows = np.concatenate([l.byc[e] for e in np.unique(np.concatenate([l.Sp.indices[l.Sp.indptr[j]:l.Sp.indptr[j + 1]] for j in cols]))])
+            tq = s.means(l, rows)
+            Y, _, X, i, sv = local(l.D, l.G, cols, rows, np.linalg.svd(tq)[2][len(tq):] if s.null == 'drop' else None, tol, False, int(l.dup[t].sum()))
+            inf.append(i)
+            eps.append(float(np.linalg.norm(tq @ _sub(l.G, rows, cols) @ Y)) if s.null == 'drop' and Y.shape[1] else i[0])
+            if Y.shape[1]:
+                l.pl.append(cols)
+                l.Y.append(Y)
+                l.E.append(X if KEEP else (np.zeros(0, np.int64), np.zeros((0, Y.shape[1])), None))
+                l.starcells.append(t)
+        s.info['star%d' % l.M.K] = np.array(inf)
+        l.eps = np.array(eps)
+        l.npl = len(l.pl)
+        l.pack = pack(l.pl, l.Y, l.E)
+        if not KEEP:
+            l.Y = []
+
+    def graph(s, l):
+        l.adj = [[] for _ in range(l.G.shape[0])]
+        for i, j in l.edge:
+            l.adj[i].append(int(j))
+            l.adj[j].append(int(i))
+
+    def means(s, l, rows, glue=False):
+        w = np.where(l.gmean[rows], np.sqrt(l.vol[rows]), 0.0)
+        m = np.flatnonzero(l.gmean[rows])
+        if l.adj is None:
+            g = np.zeros(len(m), np.int64)
+        else:
+            at = {int(rows[i]): a for a, i in enumerate(m)}
+            g = np.full(len(m), -1)
+            n = 0
+            cell = l.grow[rows[m]]
+            for a in range(len(m)):
+                if g[a] >= 0:
+                    continue
+                g[a] = n
+                st = [a]
+                while st:
+                    b = st.pop()
+                    nb = [at[j] for j in l.adj[int(rows[m[b]])] if j in at] + (np.flatnonzero(cell == cell[b]).tolist() if glue else [])
+                    for c in nb:
+                        if g[c] < 0:
+                            g[c] = n
+                            st.append(c)
+                n += 1
+        t = np.zeros((g.max() + 1, len(rows)))
+        t[g, m] = w[m]
+        return t / np.linalg.norm(t, axis=1)[:, None]
+
+    def cons(s, l, cells):
+        rows = np.concatenate([l.byc[e] for e in cells])
+        t = s.means(l, rows)
+        return (rows, t, np.linalg.svd(t)[2][len(t):])
+
+    def merge(s, l, tol):
+        Mc = Mesh(s.S, l.M.K - 1)
+        E, par = interp(l.M, Mc)
+        E = sp.kron(E, sp.identity(3)).tocsr()[l.act]
+        kids = [np.flatnonzero(par == c) for c in range(Mc.nc)]
+        if s.box:
+            E = s.boxed(l, E, Mc, kids)
+        merged = np.array([not (len(k) == 1 and l.M.k[k[0]] == Mc.k[c]) for c, k in enumerate(kids)])
+        r, c, v = ([], [], [])
+        inf = []
+        l.badT = []
+        l.svT = []
+        l.Tcells = []
+        r2, c2, v2 = ([], [], [])
+        l.kids = kids
+        g_r, g_c, g_v = ([], [], [])
+        grow, gmean = ([], [])
+        ng = 0
+        vol = []
+        new = np.full(l.G.shape[0], -1)
+        ownc = np.zeros(Mc.nc, np.int64)
+        dup = np.zeros(Mc.nc, np.int64)
+        setsc = s.colsets(Mc, np.arange(3 * Mc.npt)) if s.box else []
+        for e, c_, j_ in setsc:
+            ownc[e] = len(j_)
+        for e in range(Mc.nc):
+            if not merged[e]:
+                dup[e] = l.dup[kids[e][0]]
+                rows = l.byc[kids[e][0]]
+                new[rows] = np.arange(ng, ng + len(rows))
+                vol += list(l.vol[rows])
+                g_r += list(range(ng, ng + len(rows)))
+                g_c += list(rows)
+                g_v += [1.0] * len(rows)
+                grow += [e] * len(rows)
+                gmean += list(l.gmean[rows])
+                ng += len(rows)
+                continue
+            rows, t, Q = s.cons(l, kids[e])
+            nt = len(t)
+            ij = np.argwhere(t)
+            g_r += list(ng + ij[:, 0])
+            g_c += list(rows[ij[:, 1]])
+            g_v += list(t[ij[:, 0], ij[:, 1]])
+            new[rows[ij[:, 1]]] = ng + ij[:, 0]
+            vol += [l.vol[rows[x > 0]].sum() for x in t]
+            grow += [e] * nt
+            gmean += [True] * nt
+            ng += nt
+            if nt > 1:
+                s.splits.append([int(l.M.K), nt - 1, len(s.means(l, rows, True)) - 1, len(kids[e])])
+            if ownc[e]:
+                dup[e] = max(0, ownc[e] - (len(s.inside(l, kids[e])) - int(l.dup[kids[e]].sum()) - len(rows) + nt))
+            if len(rows) == nt:
+                continue
+            cols = s.inside(l, kids[e])
+            if len(cols) == 0:
+                inf.append([0, 0, 0, len(rows), 0, 1, 0, 1])
+                l.badT.append((e, len(rows) - nt, 0))
+                continue
+            _, T, X, i, sv = local(l.D, l.G, cols, rows, Q, tol, True, int(l.dup[kids[e]].sum()))
+            inf.append(i)
+            l.svT.append(sv)
+            l.Tcells.append(e)
+            if i[4] < len(rows) - nt:
+                l.badT.append((e, len(rows) - nt, i[4]))
+            a, b = np.meshgrid(cols, rows, indexing='ij')
+            r.append(a.ravel().astype(np.int32))
+            c.append(b.ravel().astype(np.int32))
+            v.append(T.ravel())
+            a, b = np.meshgrid(X[0], rows, indexing='ij')
+            r2.append(a.ravel().astype(np.int32))
+            c2.append(b.ravel().astype(np.int32))
+            v2.append(X[2].ravel())
+        l.Tt = sp.csr_matrix((np.concatenate(v), (np.concatenate(r), np.concatenate(c))), (l.n, l.G.shape[0]))
+        l.TE = sp.csr_matrix((np.concatenate(v2), (np.concatenate(r2), np.concatenate(c2))), (l.D.shape[0], l.G.shape[0]))
+        del r, c, v, r2, c2, v2
+        l.R = sp.csr_matrix((g_v, (g_r, g_c)), (ng, l.G.shape[0]))
+        s.info['T%d' % l.M.K] = np.array(inf)
+        GE = l.G.tocsr() @ E
+        P = (E - l.Tt @ GE).tocsc()
+        Gc = (l.R @ (l.G @ P)).tocsc()
+        Dr = l.D.tocsr()                                                       # the product by groups of coarse cells, twice: its whole is several times the rest
+        rows_of = [np.flatnonzero(l.drow == e) for e in range(l.M.nc)]
+        big = np.zeros(E.shape[1])
+        lots = [np.arange(a, min(a + 100, Mc.nc)) for a in range(0, Mc.nc, 100)]
+        def product(q):
+            rr = [np.concatenate([rows_of[k] for k in kids[e]]) for e in q]
+            o = np.concatenate(rr)
+            return rr, (Dr[o] @ E - l.TE[o] @ GE).tocsr()
+        for q in lots:
+            big += np.asarray(abs(product(q)[1]).sum(0)).ravel()
+        z = np.flatnonzero(big > 0)
+        P = P[:, z]
+        Gc = Gc[:, z]
+        n = Level()
+        n.M = Mc
+        n.act = z
+        n.dup = dup
+        n.sets = s.colsets(Mc, z) if s.box else None
+        l.P = P.tocsr()
+        l.Pt = P.T.tocsr()
+        dr, dc, dv, drow = ([], [], [], [])
+        nr = 0
+        q_r, q_c, q_v = ([], [], [])
+        for e in range(Mc.nc):
+            if e % 100 == 0:
+                rs, DP = product(lots[e // 100])
+                DP = DP[:, z].tocsr()
+                at0 = np.cumsum([0] + [len(x) for x in rs])
+            rr = rs[e % 100]
+            X = DP[at0[e % 100]:at0[e % 100 + 1]]
+            q = np.unique(X.indices)
+            if len(q) == 0:
+                continue
+            X = X[:, q].toarray()
+            Qc, X = np.linalg.qr(X) if X.shape[0] > len(q) else (np.eye(X.shape[0]), X)
+            if KEEP:
+                a, b = np.nonzero(Qc)
+                q_r.append(rr[a])
+                q_c.append(nr + b)
+                q_v.append(Qc[a, b])
+            a, b = np.nonzero(X)
+            dr.append(nr + a)
+            dc.append(q[b])
+            dv.append(X[a, b])
+            drow.append(np.full(X.shape[0], e))
+            nr += X.shape[0]
+        n.D = sp.csc_matrix((np.concatenate(dv), (np.concatenate(dr), np.concatenate(dc))), (nr, len(z)))
+        l.C = sp.csr_matrix((np.concatenate(q_v), (np.concatenate(q_r), np.concatenate(q_c))), (l.D.shape[0], nr)) if KEEP else sp.csr_matrix((l.D.shape[0], nr))
+        l.Ct = l.C.T.tocsr()
+        n.drow = np.concatenate(drow)
+        n.G = Gc
+        n.grow = np.array(grow)
+        n.gmean = np.array(gmean)
+        n.vol = np.array(vol)
+        n.adj = None
+        s.lev.append(n)
+        if l.adj is not None:
+            q = new[l.edge]
+            assert (q >= 0).all()
+            q = np.unique(np.sort(q[q[:, 0] != q[:, 1]], 1), axis=0)
+            n.edge = q
+            s.graph(n)
+        l.TE = l.TE if KEEP else l.TE[:0]
+
+    def last(s, l, tol):
+        rows, t, Q = s.cons(l, np.arange(l.M.nc))
+        Y, T, X, i, sv = local(l.D, l.G, np.arange(l.n), rows, Q, tol, True, int(l.dup.sum()))
+        l.pl = [np.arange(l.n)]
+        l.Y = [Y]
+        l.T0 = T[:, np.argsort(rows)]
+        l.TE0 = np.zeros((l.D.shape[0], len(rows)))
+        l.TE0[X[0]] = X[2][:, np.argsort(rows)]
+        l.t0 = t
+        l.sv = sv
+        s.info['last%d' % l.M.K] = np.array([i])
+        l.E = [X if KEEP else (np.zeros(0, np.int64), np.zeros((0, Y.shape[1])), None)]
+        l.pack = pack(l.pl, l.Y, l.E)
+        s.nlast = len(t)
+        l.badT = [] if i[4] == len(rows) - len(t) else [(0, len(rows) - len(t), i[4])]
+        l.rows0 = rows
+
+    def out(s, x):
+        u = np.empty_like(x)
+        u[s.perm] = x
+        return u
+
+    def tree(s, g, skip=None, y=True):
+        r = np.asarray(g, float)[s.rowb]
+        w = []
+        for i, l in enumerate(s.lev[:-1]):
+            rr = r
+            if skip and skip[0] == i:
+                rr = r.copy()
+                rr[np.isin(l.grow, l.kids[l.Tcells[skip[1]]])] = 0
+            x = l.Tt @ rr
+            w.append((x, l.TE @ rr if y else 0.0))
+            r = l.R @ (r - l.G @ x)
+        x = s.lev[-1].T0 @ r
+        z = s.lev[-1].TE0 @ r if y else None
+        for l, (a, b) in zip(s.lev[:-1][::-1], w[::-1]):
+            x = l.P @ x + a
+            z = l.C @ z + b if y else None
+        return (s.out(x), s.outD(z) if y else None)
+
+    def outD(s, y):
+        z = np.empty_like(y)
+        z[s.rowd] = y
+        return z
+
+    def treeT(s, f):
+        x = np.asarray(f, float)[s.perm]
+        rs = []
+        for l in s.lev[:-1]:
+            rs.append(l.Tt.T @ x)
+            x = l.Pt @ x
+        p = s.lev[-1].T0.T @ x
+        for l, y in zip(s.lev[:-1][::-1], rs[::-1]):
+            p = l.R.T @ p
+            p = p - l.Tt.T @ (l.G.T @ p) + y
+        q = np.empty_like(p)
+        q[s.rowb] = p
+        return q
+
+    def cycle(s, b, coarse=True, want_x=True):
+        one = b.ndim == 1
+        x, y = s._c(np.ascontiguousarray((b[:, None] if one else b)[s.rowd], float), 0, coarse, want_x)
+        y = s.outD(y)
+        x = s.out(x) if want_x else x
+        return (x[:, 0] if want_x else None, y[:, 0]) if one else (x, y)
+
+    def _c(s, b, i, coarse, wx):
+        l = s.lev[i]
+        x = np.zeros((l.n if wx else 0, b.shape[1]))
+        y = np.zeros_like(b)
+        sweep(*l.pack, b, x, y, False, wx)
+        if i == len(s.lev) - 1:
+            return (x, y)
+        if coarse:
+            xc, yc = s._c(np.ascontiguousarray(l.Ct @ (b - y)), i + 1, True, wx)
+            y = np.ascontiguousarray(y + l.C @ yc)
+            if wx:
+                x = np.ascontiguousarray(x + l.P @ xc)
+        sweep(*l.pack, b, x, y, True, wx)
+        return (x, y)
+
+    def half(s, e, coarse=True):
+        l0 = s.lev
+        e = np.ascontiguousarray(e[s.rowd])
+        keep = []
+        for i, l in enumerate(l0 if coarse else l0[:1]):
+            y = np.zeros_like(e)
+            sweep(*l.pack, e, np.zeros((0, e.shape[1])), y, False, False)
+            e = e - y
+            if i < len(l0) - 1 and coarse:
+                c = np.ascontiguousarray(l.Ct @ e)
+                keep.append(e - l.C @ c)
+                e = c
+        for l, k in zip(l0[:-1][::-1], keep[::-1]):
+            e = k + l.C @ e
+        return s.outD(e)
+
+    def stored(s):
+        return dict(patch=int(sum((l.pack[3].size for l in s.lev))), rowblock=int(sum((sum((X[1].size for X in l.E)) for l in s.lev))), P=int(sum((l.P.nnz for l in s.lev[:-1]))), tree=int(sum((l.Tt.nnz for l in s.lev[:-1]))))
+
+def recol(P, sets, target):
+    o = np.zeros(P.shape[1], bool)
+    R, C, V, R2, C2, V2 = [], [], [], [], [], []
+    for x, c, j in sets:
+        o[j] = True
+        tg = target(c)
+        E = c.into(tg[0]) if tg else None
+        if E is None:
+            M = np.kron(c.nodal(), np.eye(3))
+            R.append(np.repeat(j, len(j)))
+            C.append(np.tile(j, len(j)))
+            V.append(M.ravel())
+        else:
+            M = np.kron(np.eye(len(c.own)) if tg[0] is c else E, np.eye(3))
+            R2.append(np.repeat(tg[1], len(j)))
+            C2.append(np.tile(j, len(tg[1])))
+            V2.append(M.ravel())
+    q = np.flatnonzero(~o)
+    Q = sp.csr_matrix((np.concatenate(V + [np.ones(len(q))]), (np.concatenate(R + [q]), np.concatenate(C + [q]))), (P.shape[1],) * 2)
+    out = (P @ Q).tocsr()
+    if V2:
+        out = out + sp.csr_matrix((np.concatenate(V2), (np.concatenate(R2), np.concatenate(C2))), P.shape)
+    out.eliminate_zeros()
+    return out.tocsr()
+
+def pack(pl, Ys, Es):
+    pp = np.cumsum([0] + [len(p) for p in pl]).astype(np.int64)
+    rp = np.cumsum([0] + [len(X[0]) for X in Es]).astype(np.int64)
+    q = np.array([Y.shape[1] for Y in Ys], np.int64)
+    cat = lambda L: np.concatenate([np.ascontiguousarray(a).ravel() for a in L])
+    return (pp, cat(pl).astype(np.int64), np.cumsum([0] + [Y.size for Y in Ys]).astype(np.int64), cat(Ys), rp, cat([X[0] for X in Es]).astype(np.int64), np.cumsum([0] + [X[1].size for X in Es]).astype(np.int64), cat([X[1] for X in Es]), q)
+
+@njit(cache=False, fastmath=True)
+def sweep(pp, pi, yp, yv, rp, ri, ep, ev, qq, b, x, y, rev, wx):
+    m = b.shape[1]
+    npat = len(qq)
+    for a in range(npat):
+        p = npat - 1 - a if rev else a
+        q = qq[p]
+        nr = rp[p + 1] - rp[p]
+        n = pp[p + 1] - pp[p]
+        E = ev[ep[p]:ep[p + 1]].reshape(nr, q)
+        d = np.empty((nr, m))
+        for i in range(nr):
+            j = ri[rp[p] + i]
+            for t in range(m):
+                d[i, t] = b[j, t] - y[j, t]
+        c = E.T @ d
+        d = E @ c
+        for i in range(nr):
+            j = ri[rp[p] + i]
+            for t in range(m):
+                y[j, t] += d[i, t]
+        if wx:
+            z = yv[yp[p]:yp[p + 1]].reshape(n, q) @ c
+            for i in range(n):
+                j = pi[pp[p] + i]
+                for t in range(m):
+                    x[j, t] += z[i, t]
+
+@njit(cache=False)
+def sweepc(ip, ix, dv, pp, pi, yp, yv, qq, b, x, y, rev):
+    m = b.shape[1]
+    npat = len(qq)
+    for a in range(npat):
+        p = npat - 1 - a if rev else a
+        q = qq[p]
+        n = pp[p + 1] - pp[p]
+        r = np.empty((n, m))
+        Y = yv[yp[p]:yp[p + 1]].reshape(n, q)
+        for i in range(n):
+            j = pi[pp[p] + i]
+            for t in range(m):
+                r[i, t] = b[j, t]
+            for k in range(ip[j], ip[j + 1]):
+                d = dv[k]
+                row = ix[k]
+                for t in range(m):
+                    r[i, t] -= d * y[row, t]
+        z = Y @ (Y.T @ r)
+        for i in range(n):
+            j = pi[pp[p] + i]
+            for t in range(m):
+                x[j, t] += z[i, t]
+            for k in range(ip[j], ip[j + 1]):
+                d = dv[k]
+                row = ix[k]
+                for t in range(m):
+                    y[row, t] += d * z[i, t]
+
+def _cc(M, b, i):
+    l = M.lev[i]
+    x = np.zeros_like(b)
+    y = np.zeros((l.D.shape[0], b.shape[1]))
+    k = l.pack
+    if not hasattr(l, 'ix'):
+        l.D.sort_indices()
+        l.ix = (l.D.indptr.astype(np.int64), l.D.indices.astype(np.int64), l.D.data)
+        l.Dt = l.D.T
+    sweepc(*l.ix, k[0], k[1], k[2], k[3], k[8], b, x, y, False)
+    if i == len(M.lev) - 1:
+        return x
+    x += l.P @ _cc(M, np.ascontiguousarray(l.Pt @ (b - l.Dt @ y)), i + 1)
+    y = np.ascontiguousarray(l.D @ x)
+    sweepc(*l.ix, k[0], k[1], k[2], k[3], k[8], b, x, y, True)
+    return x
+
+def cyclec(M, r):
+    one = r.ndim == 1
+    x = M.out(_cc(M, np.ascontiguousarray((r[:, None] if one else r)[M.perm], float), 0))
+    return x[:, 0] if one else x

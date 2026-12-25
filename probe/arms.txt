@@ -1,0 +1,11 @@
+bare1
+bare2b
+bare3
+bare3b
+bare4
+bareh
+half1
+half2
+f1010
+f1003
+f0303
