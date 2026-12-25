@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-25T13:49:11+00:00, committed before the probe ran: diag probe onef-g, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "onef",
+  "arms": {
+   "g-xsplit-a": "python run.py mo box rho=100 n=32,128 form=xsplit",
+   "g-xsplit-b": "python run.py mo box rho=100 n=512 form=xsplit",
+   "g-w": "python run.py mo wall rho=100 n=32,128,512 form=xsplit",
+   "g-p": "python run.py mo plate rho=100 n=32,128 form=xsplit",
+   "g-t": "python run.py mo spinner rho=100 n=32,128 free=1 w=5 form=xtrans",
+   "g-t2": "python run.py mo spinner rho=100 n=512 free=1 w=5 form=xtrans"
+  },
+  "files": [
+   "geo.py",
+   "lcore.py",
+   "one.py",
+   "pq.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "72ce5c54d11fa32168659c68000816f12c4c1bed398ed16520da8c47916757d1",
+   "seat_commit": "49b5d9925b06f281aa773a7c6483e85240a1e219",
+   "committed": "2026-12-25T13:49:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
