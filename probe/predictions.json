@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T09:40:22+00:00, committed before the probe ran: diag probe onescore-f, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "onescore",
+  "arms": {
+   "f_ell_100": "python acase.py f_ell_100 case=ell h=1 H=0.5 dt=0.02 mu=0.5 grow=3 Wx=0 Wy=0,case=ell h=1 H=0.5 dt=0.02 mu=0.05 grow=3 Wx=0 Wy=0,case=ell h=1 H=0.5 dt=0.02 mu=0.005 grow=3 Wx=0 Wy=0,case=ell h=1 H=0.5 dt=0.02 mu=0.0005 grow=3 Wx=0 Wy=0,case=ell h=1 H=0.5 dt=0.02 mu=0.5 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=1 H=0.5 dt=0.02 mu=0.05 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=1 H=0.5 dt=0.02 mu=0.005 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=1 H=0.5 dt=0.02 mu=0.0005 grow=3 Wx=-0.245451 Wy=-0.898062",
+   "f_ell_50": "python acase.py f_ell_50 case=ell h=0.5 H=0.25 dt=0.02 mu=0.5 grow=3 Wx=0 Wy=0,case=ell h=0.5 H=0.25 dt=0.02 mu=0.05 grow=3 Wx=0 Wy=0,case=ell h=0.5 H=0.25 dt=0.02 mu=0.005 grow=3 Wx=0 Wy=0,case=ell h=0.5 H=0.25 dt=0.02 mu=0.0005 grow=3 Wx=0 Wy=0,case=ell h=0.5 H=0.25 dt=0.02 mu=0.5 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=0.5 H=0.25 dt=0.02 mu=0.05 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=0.5 H=0.25 dt=0.02 mu=0.005 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=0.5 H=0.25 dt=0.02 mu=0.0005 grow=3 Wx=-0.245451 Wy=-0.898062",
+   "f_ell_dt": "python acase.py f_ell_dt case=ell h=0.5 H=0.25 dt=0.08 mu=0.05 grow=3 Wx=0 Wy=0,case=ell h=0.5 H=0.25 dt=0.04 mu=0.05 grow=3 Wx=0 Wy=0,case=ell h=0.5 H=0.25 dt=0.01 mu=0.05 grow=3 Wx=0 Wy=0,case=ell h=0.5 H=0.25 dt=0.08 mu=0.05 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=0.5 H=0.25 dt=0.04 mu=0.05 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=0.5 H=0.25 dt=0.01 mu=0.05 grow=3 Wx=-0.245451 Wy=-0.898062",
+   "f_ell_u": "python acase.py f_ell_u case=ell h=1 H=0.5 dt=0.08 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=ell h=1 H=0.5 dt=0.04 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=ell h=1 H=0.5 dt=0.02 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=ell h=1 H=0.5 dt=0.01 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=ell h=0.5 H=0.25 dt=0.04 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=ell h=0.5 H=0.25 dt=0.02 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0",
+   "f_ell_25_00": "python acase.py f_ell_25_00 case=ell h=0.25 H=0.125 dt=0.02 mu=0.5 grow=3 Wx=0 Wy=0,case=ell h=0.25 H=0.125 dt=0.02 mu=0.05 grow=3 Wx=0 Wy=0",
+   "f_ell_25_02": "python acase.py f_ell_25_02 case=ell h=0.25 H=0.125 dt=0.02 mu=0.005 grow=3 Wx=0 Wy=0,case=ell h=0.25 H=0.125 dt=0.02 mu=0.0005 grow=3 Wx=0 Wy=0",
+   "g_ell_0": "python rcase.py g_ell_0_0.json ell 0.15 0.3 0.02 0 0 3 0.5 && python rcase.py g_ell_0_1.json ell 0.15 0.3 0.02 0 0 3 0.05 && python rcase.py g_ell_0_2.json ell 0.1 0.2 0.02 0 0 3 0.05 && python rcase.py g_ell_0_3.json ell 0.1 0.15 0.02 0 0 3 0.005 && python rcase.py g_ell_0_4.json ell 0.07 0.1 0.01 0 0 3 0.005",
+   "f_ell_25_10": "python acase.py f_ell_25_10 case=ell h=0.25 H=0.125 dt=0.02 mu=0.5 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=0.25 H=0.125 dt=0.02 mu=0.05 grow=3 Wx=-0.245451 Wy=-0.898062",
+   "f_ell_25_12": "python acase.py f_ell_25_12 case=ell h=0.25 H=0.125 dt=0.02 mu=0.005 grow=3 Wx=-0.245451 Wy=-0.898062,case=ell h=0.25 H=0.125 dt=0.02 mu=0.0005 grow=3 Wx=-0.245451 Wy=-0.898062",
+   "g_ell_1": "python rcase.py g_ell_1_0.json ell 0.15 0.3 0.02 -0.245451 -0.898062 3 0.5 && python rcase.py g_ell_1_1.json ell 0.15 0.3 0.02 -0.245451 -0.898062 3 0.05 && python rcase.py g_ell_1_2.json ell 0.1 0.2 0.02 -0.245451 -0.898062 3 0.05 && python rcase.py g_ell_1_3.json ell 0.1 0.15 0.02 -0.245451 -0.898062 3 0.005 && python rcase.py g_ell_1_4.json ell 0.07 0.1 0.01 -0.245451 -0.898062 3 0.005",
+   "f_disc_100": "python acase.py f_disc_100 case=disc h=1 H=0.5 dt=0.02 mu=0.5 grow=3 Wx=0 Wy=0,case=disc h=1 H=0.5 dt=0.02 mu=0.05 grow=3 Wx=0 Wy=0,case=disc h=1 H=0.5 dt=0.02 mu=0.005 grow=3 Wx=0 Wy=0,case=disc h=1 H=0.5 dt=0.02 mu=0.0005 grow=3 Wx=0 Wy=0,case=disc h=1 H=0.5 dt=0.02 mu=0.5 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=1 H=0.5 dt=0.02 mu=0.05 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=1 H=0.5 dt=0.02 mu=0.005 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=1 H=0.5 dt=0.02 mu=0.0005 grow=3 Wx=-0.790894 Wy=-0.559864",
+   "f_disc_50": "python acase.py f_disc_50 case=disc h=0.5 H=0.25 dt=0.02 mu=0.5 grow=3 Wx=0 Wy=0,case=disc h=0.5 H=0.25 dt=0.02 mu=0.05 grow=3 Wx=0 Wy=0,case=disc h=0.5 H=0.25 dt=0.02 mu=0.005 grow=3 Wx=0 Wy=0,case=disc h=0.5 H=0.25 dt=0.02 mu=0.0005 grow=3 Wx=0 Wy=0,case=disc h=0.5 H=0.25 dt=0.02 mu=0.5 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=0.5 H=0.25 dt=0.02 mu=0.05 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=0.5 H=0.25 dt=0.02 mu=0.005 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=0.5 H=0.25 dt=0.02 mu=0.0005 grow=3 Wx=-0.790894 Wy=-0.559864",
+   "f_disc_dt": "python acase.py f_disc_dt case=disc h=0.5 H=0.25 dt=0.08 mu=0.05 grow=3 Wx=0 Wy=0,case=disc h=0.5 H=0.25 dt=0.04 mu=0.05 grow=3 Wx=0 Wy=0,case=disc h=0.5 H=0.25 dt=0.01 mu=0.05 grow=3 Wx=0 Wy=0,case=disc h=0.5 H=0.25 dt=0.08 mu=0.05 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=0.5 H=0.25 dt=0.04 mu=0.05 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=0.5 H=0.25 dt=0.01 mu=0.05 grow=3 Wx=-0.790894 Wy=-0.559864",
+   "f_disc_u": "python acase.py f_disc_u case=disc h=1 H=0.5 dt=0.08 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=disc h=1 H=0.5 dt=0.04 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=disc h=1 H=0.5 dt=0.02 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=disc h=1 H=0.5 dt=0.01 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=disc h=0.5 H=0.25 dt=0.04 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0,case=disc h=0.5 H=0.25 dt=0.02 mu=0.05 grow=3 Wx=0.7 Wy=0.4 vs=0",
+   "f_disc_25_00": "python acase.py f_disc_25_00 case=disc h=0.25 H=0.125 dt=0.02 mu=0.5 grow=3 Wx=0 Wy=0,case=disc h=0.25 H=0.125 dt=0.02 mu=0.05 grow=3 Wx=0 Wy=0",
+   "f_disc_25_02": "python acase.py f_disc_25_02 case=disc h=0.25 H=0.125 dt=0.02 mu=0.005 grow=3 Wx=0 Wy=0,case=disc h=0.25 H=0.125 dt=0.02 mu=0.0005 grow=3 Wx=0 Wy=0",
+   "g_disc_0": "python rcase.py g_disc_0_0.json disc 0.15 0.3 0.02 0 0 3 0.5 && python rcase.py g_disc_0_1.json disc 0.15 0.3 0.02 0 0 3 0.05 && python rcase.py g_disc_0_2.json disc 0.1 0.2 0.02 0 0 3 0.05 && python rcase.py g_disc_0_3.json disc 0.1 0.15 0.02 0 0 3 0.005 && python rcase.py g_disc_0_4.json disc 0.07 0.1 0.01 0 0 3 0.005",
+   "f_disc_25_10": "python acase.py f_disc_25_10 case=disc h=0.25 H=0.125 dt=0.02 mu=0.5 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=0.25 H=0.125 dt=0.02 mu=0.05 grow=3 Wx=-0.790894 Wy=-0.559864",
+   "f_disc_25_12": "python acase.py f_disc_25_12 case=disc h=0.25 H=0.125 dt=0.02 mu=0.005 grow=3 Wx=-0.790894 Wy=-0.559864,case=disc h=0.25 H=0.125 dt=0.02 mu=0.0005 grow=3 Wx=-0.790894 Wy=-0.559864",
+   "g_disc_1": "python rcase.py g_disc_1_0.json disc 0.15 0.3 0.02 -0.790894 -0.559864 3 0.5 && python rcase.py g_disc_1_1.json disc 0.15 0.3 0.02 -0.790894 -0.559864 3 0.05 && python rcase.py g_disc_1_2.json disc 0.1 0.2 0.02 -0.790894 -0.559864 3 0.05 && python rcase.py g_disc_1_3.json disc 0.1 0.15 0.02 -0.790894 -0.559864 3 0.005 && python rcase.py g_disc_1_4.json disc 0.07 0.1 0.01 -0.790894 -0.559864 3 0.005"
+  },
+  "files": [
+   "acase.py",
+   "cases.json",
+   "one2.py",
+   "one2b.py",
+   "rcase.py",
+   "ref.py",
+   "reg.py",
+   "shapes.py",
+   "solid.py",
+   "two.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4df0166a14b3205edf7e23fa13febd607db4258e6d3ed9859b493ba4a47e1e8f",
+   "seat_commit": "d4d9959e2a4c0f74d6af4c1b37e778b5a459f1ab",
+   "committed": "2026-12-25T09:38:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
