@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T00:10:27+00:00, committed before the probe ran: diag probe ftip-c1, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ftip",
+  "arms": {
+   "a": "python t3.py out.jsonl notch9 3 99 -7.0 -6.9 1",
+   "b": "python r3.py out.jsonl m6 pose,gap=.001,pose=s0,levels=3",
+   "c": "python r3.py out.jsonl m3 pose,gap=.1,pose=s0"
+  },
+  "files": [
+   "bench_cases.py",
+   "bound.py",
+   "bound3.py",
+   "boxq.py",
+   "bz.py",
+   "cases.py",
+   "drv.py",
+   "form.py",
+   "kern.py",
+   "own.py",
+   "phi.py",
+   "r3.py",
+   "rigsys.py",
+   "rule4.py",
+   "score.py",
+   "solve.py",
+   "t3.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "76921b4cdc0318b94b9f46ce745ec72d6c17480116727ed25562f1e9fc933c04",
+   "seat_commit": "1a1479b7b8754f6cdbc54b01a5f5817d439a5a19",
+   "committed": "2026-12-25T00:04:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
