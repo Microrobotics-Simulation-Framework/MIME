@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T02:00:54+00:00, committed before the probe ran: diag probe iclose-c3t, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "iclose",
+  "arms": {
+   "small": "python chk3.py 7 0.1 out_small.json 2 1 2"
+  },
+  "files": [
+   "c2.py",
+   "c3.py",
+   "chk3.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.csv"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c9d78e7f035c4aeb45a13de14aca95f7d2e3de4ad3da561b925d1fe075a93d35",
+   "seat_commit": "dc064c05c1a7c0dafd126cba7424bc8b8d567693",
+   "committed": "2026-12-25T02:00:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
