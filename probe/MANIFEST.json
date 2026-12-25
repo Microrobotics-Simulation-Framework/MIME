@@ -1,0 +1,102 @@
+[
+ {
+  "path": "acase.py",
+  "sha256_local": "1657b2b7120c0ee99a093fb5a1eeedfe4b016f9ba4ea692afeac38d229411177",
+  "sha256_copied": "1657b2b7120c0ee99a093fb5a1eeedfe4b016f9ba4ea692afeac38d229411177"
+ },
+ {
+  "path": "cases.json",
+  "sha256_local": "5f9c4d93501a3ac394847ffbad796845331e6de444e45ccbf4f32b06199f0d4c",
+  "sha256_copied": "5f9c4d93501a3ac394847ffbad796845331e6de444e45ccbf4f32b06199f0d4c"
+ },
+ {
+  "path": "fcase.py",
+  "sha256_local": "62a2858ab425353cdad7e6d90ba070b777e3f783bc14ed69591792f43be50e81",
+  "sha256_copied": "62a2858ab425353cdad7e6d90ba070b777e3f783bc14ed69591792f43be50e81"
+ },
+ {
+  "path": "flu.py",
+  "sha256_local": "4eeb2a9d7e45702c9a5164523de758956952d560bf13bab9bc9a2664a2efe9cf",
+  "sha256_copied": "4eeb2a9d7e45702c9a5164523de758956952d560bf13bab9bc9a2664a2efe9cf"
+ },
+ {
+  "path": "fref.py",
+  "sha256_local": "fe57320f9c9f454aa0b0d4930ec953dfd7b7358f7217915b0a6259977bd0d8d4",
+  "sha256_copied": "fe57320f9c9f454aa0b0d4930ec953dfd7b7358f7217915b0a6259977bd0d8d4"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "b26927932de99e4d845329a8b1de64f4e9ffe12024360939b275fb8bc6fcab14",
+  "sha256_copied": "b26927932de99e4d845329a8b1de64f4e9ffe12024360939b275fb8bc6fcab14"
+ },
+ {
+  "path": "law.py",
+  "sha256_local": "1c28a31eb0e4b0573af87e53ea7a53025e63aeba50481eb71581aa2edb79d4d9",
+  "sha256_copied": "1c28a31eb0e4b0573af87e53ea7a53025e63aeba50481eb71581aa2edb79d4d9"
+ },
+ {
+  "path": "odd.json",
+  "sha256_local": "5058d74bab133a3a27d4218202323859f505d28732f17fee1c73774365bb9196",
+  "sha256_copied": "5058d74bab133a3a27d4218202323859f505d28732f17fee1c73774365bb9196"
+ },
+ {
+  "path": "one2.py",
+  "sha256_local": "a0b7f39214b25abd079a2726753a207b765d9f579262f76cab93c0b2cbe1ad45",
+  "sha256_copied": "a0b7f39214b25abd079a2726753a207b765d9f579262f76cab93c0b2cbe1ad45"
+ },
+ {
+  "path": "one2b.py",
+  "sha256_local": "b2230c04e746f620c207662880290c9b7891ccfd2e1fa891b80d07c8b5e5c175",
+  "sha256_copied": "b2230c04e746f620c207662880290c9b7891ccfd2e1fa891b80d07c8b5e5c175"
+ },
+ {
+  "path": "rcase.py",
+  "sha256_local": "0d957d42d9b5a8f3ba8cc8a444b29923e598d74a421d5dced413ad4211243ed8",
+  "sha256_copied": "0d957d42d9b5a8f3ba8cc8a444b29923e598d74a421d5dced413ad4211243ed8"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "78c3ed7a8a2ca6daabee2717c182a939c81284869a4dcb3e9141445a0c083551",
+  "sha256_copied": "78c3ed7a8a2ca6daabee2717c182a939c81284869a4dcb3e9141445a0c083551"
+ },
+ {
+  "path": "reg.py",
+  "sha256_local": "43d88d4c672cc03d441b31f8b6c7145111045eabcc4b7eccca8b552b55ea5550",
+  "sha256_copied": "43d88d4c672cc03d441b31f8b6c7145111045eabcc4b7eccca8b552b55ea5550"
+ },
+ {
+  "path": "scase.py",
+  "sha256_local": "5ff7674dd8bb8f9c1b825f508abeaa8737c86df99656304584422044d4bdbbf5",
+  "sha256_copied": "5ff7674dd8bb8f9c1b825f508abeaa8737c86df99656304584422044d4bdbbf5"
+ },
+ {
+  "path": "sf.py",
+  "sha256_local": "142ed5a56d0f1bda7c70bba84cecf170dc35c11eea0c11a51ec8e55097783af1",
+  "sha256_copied": "142ed5a56d0f1bda7c70bba84cecf170dc35c11eea0c11a51ec8e55097783af1"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "3d8b0b69f07324a5238e439aaca1b0c3dc8287a06d5b41d092ebce5c4031ab36",
+  "sha256_copied": "3d8b0b69f07324a5238e439aaca1b0c3dc8287a06d5b41d092ebce5c4031ab36"
+ },
+ {
+  "path": "solid.py",
+  "sha256_local": "2f134cad1b0c930663c4fbaf4f55ba48e1da47b6e25d754e492d205cda4959ae",
+  "sha256_copied": "2f134cad1b0c930663c4fbaf4f55ba48e1da47b6e25d754e492d205cda4959ae"
+ },
+ {
+  "path": "sref.py",
+  "sha256_local": "31f76d59dd1e7068281421aa9d326b66b70aa48f56291fa12dd33c15c8418a7c",
+  "sha256_copied": "31f76d59dd1e7068281421aa9d326b66b70aa48f56291fa12dd33c15c8418a7c"
+ },
+ {
+  "path": "tor.json",
+  "sha256_local": "89486dfac1affd8b2f3271b0acfb5261845ddc9fa51d1c3b1bb8334c9a5c97e1",
+  "sha256_copied": "89486dfac1affd8b2f3271b0acfb5261845ddc9fa51d1c3b1bb8334c9a5c97e1"
+ },
+ {
+  "path": "two.py",
+  "sha256_local": "ff72128f16ddbfa50c0e37f46a0a3cefa5b1680d317226f9cdb22026ccda31f3",
+  "sha256_copied": "ff72128f16ddbfa50c0e37f46a0a3cefa5b1680d317226f9cdb22026ccda31f3"
+ }
+]
