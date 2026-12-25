@@ -1,0 +1,17 @@
+r4propl-p0	python fev.py 1 0.1 0 8
+r4propl-p1	python fev.py 1 0.1 1 8
+r4propl-p2	python fev.py 1 0.1 2 8
+r4propl-p3	python fev.py 1 0.1 3 8
+r4propl-p4	python fev.py 1 0.1 4 8
+r4propl-p5	python fev.py 1 0.1 5 8
+r4propl-p6	python fev.py 1 0.1 6 8
+r4propl-p7	python fev.py 1 0.1 7 8
+r4propl-p8	python fev.py 1 0.01 0 10
+r4propl-p9	python fev.py 1 0.01 2 10
+r4propl-p10	python fev.py 1 0.01 4 10
+r4propl-p11	python fev.py 1 0.01 6 10
+r4propl-p12	python fev.py 1 0.01 8 10
+r4propl-p13	python fev.py 2 0.1 0 12
+r4propl-p14	python fev.py 2 0.1 3 12
+r4propl-p15	python fev.py 2 0.1 6 12
+r4propl-p16	python fev.py 2 0.1 9 12
