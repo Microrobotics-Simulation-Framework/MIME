@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T05:55:04+00:00, committed before the probe ran: diag probe helix2-a, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g10_t10_L2_1": "python run3.py g10_t10_L2_1 rf=.9 tz=.1 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=1",
+   "g10_t10_L2_2": "python run3.py g10_t10_L2_2 rf=.9 tz=.1 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=2",
+   "g10_t10_L2_3": "python run3.py g10_t10_L2_3 rf=.9 tz=.1 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=3",
+   "g10_t03_rim3_1": "python run3.py g10_t03_rim3_1 rf=0.9 tz=0.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1",
+   "g10_t03_rim3_2": "python run3.py g10_t03_rim3_2 rf=0.9 tz=0.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=2",
+   "g10_t03_rim3_3": "python run3.py g10_t03_rim3_3 rf=0.9 tz=0.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=3",
+   "g03_t10_rim3_1": "python run3.py g03_t10_rim3_1 rf=0.97 tz=0.1 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1",
+   "g03_t10_rim3_2": "python run3.py g03_t10_rim3_2 rf=0.97 tz=0.1 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=2",
+   "g03_t10_rim3_3": "python run3.py g03_t10_rim3_3 rf=0.97 tz=0.1 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=3",
+   "g03_t03_rim3_1": "python run3.py g03_t03_rim3_1 rf=0.97 tz=0.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1",
+   "g03_t03_rim3_2": "python run3.py g03_t03_rim3_2 rf=0.97 tz=0.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=2",
+   "g03_t03_rim3_3": "python run3.py g03_t03_rim3_3 rf=0.97 tz=0.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=3",
+   "g10_t03_plain": "python run3.py g10_t03_plain rf=0.9 tz=0.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 lift=plain",
+   "g03_t03_plain": "python run3.py g03_t03_plain rf=0.97 tz=0.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 lift=plain",
+   "poly": "python run3.py poly rf=.97 tz=.1 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 ns=128 nr=5",
+   "pts": "python run3.py pts rf=.97 tz=.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 ng=6 nq=9",
+   "r0": "python run3.py r0_whole_2 kind=rod rod=0.35 rim=0.9 al=0.05 L=2 Lface=1 seed=1 lift=whole ; python run3.py r0_whole_3 kind=rod rod=0.35 rim=0.9 al=0.05 L=3 Lface=2 seed=1 lift=whole ; python run3.py r0_plain_2 kind=rod rod=0.35 rim=0.9 al=0.05 L=2 Lface=1 seed=1 lift=plain ; python run3.py r0_plain_3 kind=rod rod=0.35 rim=0.9 al=0.05 L=3 Lface=2 seed=1 lift=plain",
+   "r1": "python run3.py r1_whole_2 kind=rod rod=0.35 rim=0.9 al=0.02 L=2 Lface=1 seed=1 lift=whole ; python run3.py r1_whole_3 kind=rod rod=0.35 rim=0.9 al=0.02 L=3 Lface=2 seed=1 lift=whole ; python run3.py r1_plain_2 kind=rod rod=0.35 rim=0.9 al=0.02 L=2 Lface=1 seed=1 lift=plain ; python run3.py r1_plain_3 kind=rod rod=0.35 rim=0.9 al=0.02 L=3 Lface=2 seed=1 lift=plain",
+   "r2": "python run3.py r2_whole_2 kind=rod rod=0.35 rim=0.9 al=0.005 L=2 Lface=1 seed=1 lift=whole ; python run3.py r2_whole_3 kind=rod rod=0.35 rim=0.9 al=0.005 L=3 Lface=2 seed=1 lift=whole ; python run3.py r2_plain_2 kind=rod rod=0.35 rim=0.9 al=0.005 L=2 Lface=1 seed=1 lift=plain ; python run3.py r2_plain_3 kind=rod rod=0.35 rim=0.9 al=0.005 L=3 Lface=2 seed=1 lift=plain"
+  },
+  "files": [
+   "bx.py",
+   "cases.py",
+   "core.py",
+   "cut3.py",
+   "form.py",
+   "form3.py",
+   "gs.py",
+   "lat3.py",
+   "mg.py",
+   "run3.py",
+   "sec.py",
+   "solid.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5367b246c83c0cdb2097cb2aacf0e2ad65e049fa8401c3eb033bd1ea95cdfe9b",
+   "seat_commit": "b7ce7b7d10388beb20ffa7e3520835dd696ffadb",
+   "committed": "2026-12-25T05:38:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
