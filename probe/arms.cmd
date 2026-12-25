@@ -1,0 +1,14 @@
+pose8a	python -W ignore rw.py fun pose 8 0-20 P,M,U:0.01,U:0.1,U:1,V:0.1,G:0.1 0 out.json
+pose8b	python -W ignore rw.py fun pose 8 20-40 P,M,U:0.01,U:0.1,U:1,V:0.1,G:0.1 0 out.json
+pose16a	python -W ignore rw.py fun pose 16 0-10 P,M,U:0.01,U:0.1,U:1,V:0.1 0 out.json
+pose16b	python -W ignore rw.py fun pose 16 10-20 P,M,U:0.01,U:0.1,U:1,V:0.1 0 out.json
+pose16c	python -W ignore rw.py fun pose 16 20-30 P,M,U:0.01,U:0.1,U:1,V:0.1 0 out.json
+pose16d	python -W ignore rw.py fun pose 16 30-40 P,M,U:0.01,U:0.1,U:1,V:0.1 0 out.json
+pose32a	python -W ignore rw.py fun pose 32 0-5 P,U:0.1 0 out.json
+pose32b	python -W ignore rw.py fun pose 32 5-10 P,U:0.1 0 out.json
+pose32c	python -W ignore rw.py fun pose 32 10-15 P,U:0.1 0 out.json
+pose32d	python -W ignore rw.py fun pose 32 15-20 P,U:0.1 0 out.json
+pose32e	python -W ignore rw.py fun pose 32 20-25 P,U:0.1 0 out.json
+pose32f	python -W ignore rw.py fun pose 32 25-30 P,U:0.1 0 out.json
+pose32g	python -W ignore rw.py fun pose 32 30-35 P,U:0.1 0 out.json
+pose32h	python -W ignore rw.py fun pose 32 35-40 P,U:0.1 0 out.json

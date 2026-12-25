@@ -1,0 +1,14 @@
+pose8a
+pose8b
+pose16a
+pose16b
+pose16c
+pose16d
+pose32a
+pose32b
+pose32c
+pose32d
+pose32e
+pose32f
+pose32g
+pose32h
