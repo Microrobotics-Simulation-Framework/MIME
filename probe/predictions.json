@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-25T05:40:18+00:00, committed before the probe ran: diag probe asmb-l1, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "lay",
+  "arms": {
+   "l0": "mkdir -p out ; python join.py out s:flat:.1:1e-9:A:L2 --bytes --arms tree,both,all",
+   "l1": "mkdir -p out ; python join.py out s:flat:.1:1e-7:A:L2 --bytes --arms tree,both,all",
+   "l2": "mkdir -p out ; python join.py out s:flat:.1:1e-6:A:L2 --bytes --arms tree,both,all",
+   "l3": "mkdir -p out ; python join.py out s:flat:.1:1e-4:A:L2 --bytes --arms tree,both,all",
+   "l4": "mkdir -p out ; python join.py out s:flat:.1:1e-3:A:L2 --bytes --arms tree,both,all",
+   "l5": "mkdir -p out ; python join.py out s:flat:.1:1e-2:A:L2 --bytes --arms tree,both,all",
+   "l6": "mkdir -p out ; python join.py out s:tube:.1:1e-6:A:L2 --bytes --arms tree,both,all",
+   "l7": "mkdir -p out ; python join.py out s:tube:.1:1e-4:A:L2 --bytes --arms tree,both,all",
+   "l8": "mkdir -p out ; python join.py out s:flat:.03:1e-6:A:L2 --bytes --arms tree,both,all",
+   "l9": "mkdir -p out ; python join.py out s:flat:.1:-1e-3:A:L2 --bytes --arms tree,both,all"
+  },
+  "files": [
+   "cases.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "geom.py",
+   "gmap.py",
+   "graph.py",
+   "join.py",
+   "levels.py",
+   "loop.py",
+   "ref.py",
+   "rigs.py",
+   "slots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e8fdaae0eca437630c77891deb04beb9bede942aac48afa6324b1027c498991f",
+   "seat_commit": "f0552d579849ea29221acd8520fe375aec38a323",
+   "committed": "2026-12-25T05:40:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
