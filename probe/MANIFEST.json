@@ -1,0 +1,22 @@
+[
+ {
+  "path": "run_ml.py",
+  "sha256_local": "2522a5fec9e60e0d7d40454b066161b5155c1be13aa233e7357145cdda483e04",
+  "sha256_copied": "2522a5fec9e60e0d7d40454b066161b5155c1be13aa233e7357145cdda483e04"
+ },
+ {
+  "path": "sets_ml.py",
+  "sha256_local": "d883479a562514031ba80de42187ac8924eaed9fb96099d916ea6c6e328ed3c6",
+  "sha256_copied": "d883479a562514031ba80de42187ac8924eaed9fb96099d916ea6c6e328ed3c6"
+ },
+ {
+  "path": "sf.py",
+  "sha256_local": "db0767e919e323d67955af7b6e14cd4e8bb588c8fe41f1fa61ab418d931d8eb9",
+  "sha256_copied": "db0767e919e323d67955af7b6e14cd4e8bb588c8fe41f1fa61ab418d931d8eb9"
+ },
+ {
+  "path": "sfml.py",
+  "sha256_local": "0e0d4d5dc94e11da7687e8391f129a753e6e99b7eafb3e991ff14b7cd6430641",
+  "sha256_copied": "0e0d4d5dc94e11da7687e8391f129a753e6e99b7eafb3e991ff14b7cd6430641"
+ }
+]
