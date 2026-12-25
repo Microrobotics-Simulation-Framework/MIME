@@ -1,0 +1,12 @@
+[
+ {
+  "path": "chk.py",
+  "sha256_local": "0a50fac6e1c5ef821755d77e56ee765b1e04e5635c7238709b52a90e45dc0188",
+  "sha256_copied": "0a50fac6e1c5ef821755d77e56ee765b1e04e5635c7238709b52a90e45dc0188"
+ },
+ {
+  "path": "fs.py",
+  "sha256_local": "ebc883df1d5230165b9f73ffbc0189ce1358751a0377bc9781471c119e1113c2",
+  "sha256_copied": "ebc883df1d5230165b9f73ffbc0189ce1358751a0377bc9781471c119e1113c2"
+ }
+]
