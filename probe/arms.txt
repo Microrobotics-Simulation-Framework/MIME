@@ -1,0 +1,14 @@
+capdisc
+capdisc32
+capell
+capell32
+capbox
+capbox32
+ptdisc
+ptdisc32
+ptell
+ptell32
+flat
+flat32
+plate
+plate32
