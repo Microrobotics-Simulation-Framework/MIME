@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T07:36:37+00:00, committed before the probe ran: diag probe cv2att-c1, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "cv2att",
+  "arms": {
+   "one": "python run2.py E barrel 25 27"
+  },
+  "files": [
+   "bodies.py",
+   "qc2.py",
+   "run2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5531abae559d306ac9acd23af817a2a1a96a7d3194d08431526a420dbbf00ef3",
+   "seat_commit": "b164c84384146b3d7ab3459c35b74e97a3635ace",
+   "committed": "2026-12-25T07:36:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
