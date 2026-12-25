@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T18:26:17+00:00, committed before the probe ran: diag probe r4cell-one, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "one": "python run.py out/one.json count F 0.1 L15 4 2 0.3 && python run.py out/onep.json pts F 0.1 L30 4:2:0.3 5:1.5:0.1"
+  },
+  "files": [
+   "cell3.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c66e0222ed50df211fb9762dc746411d35d74680954003dfe829fff21702907f",
+   "seat_commit": "b159bb26b3b33fb4a96c008b5ceb2fe3fec3b3be",
+   "committed": "2026-12-25T18:26:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
