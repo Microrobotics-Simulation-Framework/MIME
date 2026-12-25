@@ -1,0 +1,12 @@
+k0l0	python sl.py 0.1 0 C,B,L out/r.jsonl xc=4.1
+k0l1	python sl.py 0.1 1 C,B out/r.jsonl xc=4.1
+k0l2	python sl.py 0.1 2 C,B out/r.jsonl xc=4.1
+k1l0	python sl.py 0.01 0 C,B,L out/r.jsonl xc=4.1
+k1l1	python sl.py 0.01 1 C,B out/r.jsonl xc=4.1
+k1l2	python sl.py 0.01 2 C,B out/r.jsonl xc=4.1
+k2l0	python sl.py 0.01 0 C,B,L out/r.jsonl xc=4.01
+k2l1	python sl.py 0.01 1 C,B out/r.jsonl xc=4.01
+k2l2	python sl.py 0.01 2 C,B out/r.jsonl xc=4.01
+k3l0	python sl.py 0.001 0 C,B,L out/r.jsonl xc=4.01
+k3l1	python sl.py 0.001 1 C,B out/r.jsonl xc=4.01
+k3l2	python sl.py 0.001 2 C,B out/r.jsonl xc=4.01
