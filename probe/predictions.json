@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T05:55:20+00:00, committed before the probe ran: diag probe mlev-m2, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d2",
+  "arms": {
+   "m4v1a": "mkdir -p out && for n in 20 40 80 160; do python -B motion2d.py 4 out/m4_1_$n.json 1 2 none 1 $n fixed,one,snap,fade,fadeK,smoothK; done",
+   "m4v1b": "mkdir -p out && python -B motion2d.py 4 out/m4_1_320.json 1 2 none 1 320 fixed,snap,fade,fadeK,smoothK",
+   "m4v001a": "mkdir -p out && for n in 20 40 80 160; do python -B motion2d.py 4 out/m4_001_$n.json 1 2 none 0.01 $n fixed,one,snap,fade,fadeK,smoothK; done",
+   "m4v001b": "mkdir -p out && python -B motion2d.py 4 out/m4_001_320.json 1 2 none 0.01 320 fixed,snap,fade,fadeK,smoothK"
+  },
+  "files": [
+   "bf.py",
+   "fade2d.py",
+   "jump2d.py",
+   "motion2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "48e74530a190e6cac170a8f0d5d2d9295354d68c62f3827b750927f7cb1232bb",
+   "seat_commit": "5325582329c2f2e0d0b68a93bb03cfbd700e47d7",
+   "committed": "2026-12-25T05:43:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
