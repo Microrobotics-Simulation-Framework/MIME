@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T14:42:36+00:00, committed before the probe ran: diag probe normat-2, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "normat",
+  "arms": {
+   "rl": "python run.py rest scene=side end=lead s0=0 m=6 kinds=PC",
+   "rt": "python run.py rest scene=side end=trail s0=0 m=6 kinds=PC",
+   "rd": "python run.py rest scene=disc end=lead s0=0 m=4 kinds=PC && python run.py rest scene=plate end=lead s0=0 m=4 kinds=PC",
+   "hl": "python run.py move scene=side end=lead s0=0 m=4 Re=10,100 dt=8,10,12 kinds=PC hh=.5",
+   "ht": "python run.py move scene=side end=trail s0=0 m=4 Re=10,100 dt=8,10,12 kinds=PC hh=.5",
+   "ql": "python run.py move scene=side end=lead s0=0 m=4 Re=10,100 dt=8,12 kinds=PC hh=.25",
+   "qt": "python run.py move scene=side end=trail s0=0 m=4 Re=10,100 dt=8,12 kinds=PC hh=.25"
+  },
+  "files": [
+   "geo.py",
+   "lat.py",
+   "nm.py",
+   "ref.py",
+   "run.py",
+   "scene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "542a7868d7efeab6f29a47715f2c79cfc1e097531476483f4af64ecf777a1307",
+   "seat_commit": "1074cb4bc0d92019b6525ba59d79e49d573d6610",
+   "committed": "2026-12-25T14:42:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
