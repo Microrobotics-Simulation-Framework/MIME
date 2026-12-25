@@ -1,0 +1,27 @@
+[
+ {
+  "path": "fa.py",
+  "sha256_local": "8afbc77088311cc5446d1f08b4ce4a8738918f45af8f4de273e3ef168a38e3c7",
+  "sha256_copied": "8afbc77088311cc5446d1f08b4ce4a8738918f45af8f4de273e3ef168a38e3c7"
+ },
+ {
+  "path": "march.py",
+  "sha256_local": "a92d46ca8717330d9d90530336131d59b8a68836ad3635ecbe13485cb9e72261",
+  "sha256_copied": "a92d46ca8717330d9d90530336131d59b8a68836ad3635ecbe13485cb9e72261"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "6f2e32afab59da9afc91b7226f2654cb4ae06833cbbccad829c0bc083d0ae7ec",
+  "sha256_copied": "6f2e32afab59da9afc91b7226f2654cb4ae06833cbbccad829c0bc083d0ae7ec"
+ },
+ {
+  "path": "sem.py",
+  "sha256_local": "dd4cf85a189bbf53ca8e846947af284c87c862ba334c3a0bb997cf7e05c57217",
+  "sha256_copied": "dd4cf85a189bbf53ca8e846947af284c87c862ba334c3a0bb997cf7e05c57217"
+ },
+ {
+  "path": "ten.py",
+  "sha256_local": "b512b9920caef84879c413c8f3b4412d1f1aeb834efd4aaa289370d78e6d0cf7",
+  "sha256_copied": "b512b9920caef84879c413c8f3b4412d1f1aeb834efd4aaa289370d78e6d0cf7"
+ }
+]
