@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T01:38:21+00:00, committed before the probe ran: diag probe fatt-tip, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fatt",
+  "arms": {
+   "t077": "python fs.py out.jsonl tip 50 corner 15 1 -8.5 -5.5 1 ; python fs.py out.jsonl tip 50 corner 15 2 -12.5 -3 1",
+   "t079": "python fs.py out.jsonl tip 50 corner 15 3 -8.5 -5.5 2 ; python fs.py out.jsonl tip 50 corner 15 4 -12.5 -3 2",
+   "t081": "python fs.py out.jsonl tip 50 corner 15 5 -8.5 -5.5 3 ; python fs.py out.jsonl tip 50 corner 15 6 -12.5 -3 3",
+   "t083": "python fs.py out.jsonl tip 50 corner 15 7 -8.5 -5.5 4 ; python fs.py out.jsonl tip 50 corner 15 8 -12.5 -3 4",
+   "t085": "python fs.py out.jsonl tip 50 notch27 15 9 -8.5 -5.5 1 ; python fs.py out.jsonl tip 50 notch27 15 10 -12.5 -3 1",
+   "t087": "python fs.py out.jsonl tip 50 notch27 15 11 -8.5 -5.5 2 ; python fs.py out.jsonl tip 50 notch27 15 12 -12.5 -3 2",
+   "t089": "python fs.py out.jsonl tip 50 notch27 15 13 -8.5 -5.5 3 ; python fs.py out.jsonl tip 50 notch27 15 14 -12.5 -3 3",
+   "t091": "python fs.py out.jsonl tip 50 notch27 15 15 -8.5 -5.5 4 ; python fs.py out.jsonl tip 50 notch27 15 16 -12.5 -3 4",
+   "t093": "python fs.py out.jsonl tip 50 notch9 15 17 -8.5 -5.5 1 ; python fs.py out.jsonl tip 50 notch9 15 18 -12.5 -3 1",
+   "t095": "python fs.py out.jsonl tip 50 notch9 15 19 -8.5 -5.5 2 ; python fs.py out.jsonl tip 50 notch9 15 20 -12.5 -3 2",
+   "t097": "python fs.py out.jsonl tip 50 notch9 15 21 -8.5 -5.5 3 ; python fs.py out.jsonl tip 50 notch9 15 22 -12.5 -3 3",
+   "t099": "python fs.py out.jsonl tip 50 notch9 15 23 -8.5 -5.5 4 ; python fs.py out.jsonl tip 50 notch9 15 24 -12.5 -3 4"
+  },
+  "files": [
+   "bench_cases.py",
+   "bound.py",
+   "bound3.py",
+   "bound4.py",
+   "boxq.py",
+   "bz.py",
+   "cases.py",
+   "drv.py",
+   "form.py",
+   "fs.py",
+   "kern.py",
+   "phi.py",
+   "rigsys.py",
+   "rule4.py",
+   "solve.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d9e7bf5de0b066ba3d5aea983b4eba89b8a4205d4b4d5f0d2b3ffe48ae3eeb72",
+   "seat_commit": "ea88a218f7c7e32b074cb17f30fcd87218cc74f4",
+   "committed": "2026-12-25T01:31:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
