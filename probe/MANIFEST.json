@@ -1,0 +1,17 @@
+[
+ {
+  "path": "arm.py",
+  "sha256_local": "1187155aa9917da2fba1de27a70def465773a98ab3142a4bbc4e5ea355d650b5",
+  "sha256_copied": "1187155aa9917da2fba1de27a70def465773a98ab3142a4bbc4e5ea355d650b5"
+ },
+ {
+  "path": "bytes3d.py",
+  "sha256_local": "4dcf65c80de854f04a99c78ead32662b2c204f0d7ffb4db6a1ded7b5895b1e2b",
+  "sha256_copied": "4dcf65c80de854f04a99c78ead32662b2c204f0d7ffb4db6a1ded7b5895b1e2b"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "b174cfadd5a26c26acd81794513332f487a002bb2d698bcc06ebbbf285e36e1d",
+  "sha256_copied": "b174cfadd5a26c26acd81794513332f487a002bb2d698bcc06ebbbf285e36e1d"
+ }
+]
