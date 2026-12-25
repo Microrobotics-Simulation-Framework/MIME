@@ -1,0 +1,12 @@
+r0	python run.py rest 0 5
+r5	python run.py rest 5 10
+r10	python run.py rest 10 15
+r15	python run.py rest 15 20
+r20	python run.py rest 20 25
+r25	python run.py rest 25 30
+r30	python run.py rest 30 35
+r35	python run.py rest 35 40
+r40	python run.py rest 40 45
+r45	python run.py rest 45 50
+r50	python run.py rest 50 55
+r55	python run.py rest 55 60
