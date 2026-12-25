@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-25T19:26:39+00:00, committed before the probe ran: diag probe r4pot-v1, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "v0": "python run1.py o.jsonl 'rest o-box0.01 2 S8 / rest o-box0.01 1 S8 / rest o-box0.01 .5 S8 / rest o-box0.01 1 S8 ridge=1e-12 / rest o-box0.01 1 S8 ridge=1e-13 / rest o-box0.01 .5 S8 ridge=1e-13 / rest o-box0.01 1 S8 ridge=1e-14 / rest o-box0.01 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-box0.01 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-box0.001 2 S8 / rest o-box0.001 1 S8 / rest o-box0.001 .5 S8 / rest o-box0.001 1 S8 ridge=1e-12 / rest o-box0.001 1 S8 ridge=1e-13 / rest o-box0.001 .5 S8 ridge=1e-13 / rest o-box0.001 1 S8 ridge=1e-14 / rest o-box0.001 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-box0.001 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v2": "python run1.py o.jsonl 'rest o-tilt 2 S8 / rest o-tilt 1 S8 / rest o-tilt .5 S8 / rest o-tilt 1 S8 ridge=1e-12 / rest o-tilt 1 S8 ridge=1e-13 / rest o-tilt .5 S8 ridge=1e-13 / rest o-tilt 1 S8 ridge=1e-14 / rest o-tilt 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-tilt 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-stack 2 S8 / rest o-stack 1 S8 / rest o-stack .5 S8 / rest o-stack 1 S8 ridge=1e-12 / rest o-stack 1 S8 ridge=1e-13 / rest o-stack .5 S8 ridge=1e-13 / rest o-stack 1 S8 ridge=1e-14 / rest o-stack 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-stack 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v4": "python run1.py o.jsonl 'rest o-comb0.01 2 S8 / rest o-comb0.01 1 S8 / rest o-comb0.01 .5 S8 / rest o-comb0.01 1 S8 ridge=1e-12 / rest o-comb0.01 1 S8 ridge=1e-13 / rest o-comb0.01 .5 S8 ridge=1e-13 / rest o-comb0.01 1 S8 ridge=1e-14 / rest o-comb0.01 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-comb0.01 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-comb0.001 2 S8 / rest o-comb0.001 1 S8 / rest o-comb0.001 .5 S8 / rest o-comb0.001 1 S8 ridge=1e-12 / rest o-comb0.001 1 S8 ridge=1e-13 / rest o-comb0.001 .5 S8 ridge=1e-13 / rest o-comb0.001 1 S8 ridge=1e-14 / rest o-comb0.001 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-comb0.001 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v6": "python run1.py o.jsonl 'rest o-mouth 2 S8 / rest o-mouth 1 S8 / rest o-mouth .5 S8 / rest o-mouth 1 S8 ridge=1e-12 / rest o-mouth 1 S8 ridge=1e-13 / rest o-mouth .5 S8 ridge=1e-13 / rest o-mouth 1 S8 ridge=1e-14 / rest o-mouth 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-mouth 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-wedge 2 S8 / rest o-wedge 1 S8 / rest o-wedge .5 S8 / rest o-wedge 1 S8 ridge=1e-12 / rest o-wedge 1 S8 ridge=1e-13 / rest o-wedge .5 S8 ridge=1e-13 / rest o-wedge 1 S8 ridge=1e-14 / rest o-wedge 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-wedge 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v8": "python run1.py o.jsonl 'rest o-plate 2 S8 / rest o-plate 1 S8 / rest o-plate .5 S8 / rest o-plate 1 S8 ridge=1e-12 / rest o-plate 1 S8 ridge=1e-13 / rest o-plate .5 S8 ridge=1e-13 / rest o-plate 1 S8 ridge=1e-14 / rest o-plate 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-plate 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-fence 2 S8 / rest o-fence 1 S8 / rest o-fence .5 S8 / rest o-fence 1 S8 ridge=1e-12 / rest o-fence 1 S8 ridge=1e-13 / rest o-fence .5 S8 ridge=1e-13 / rest o-fence 1 S8 ridge=1e-14 / rest o-fence 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-fence 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v10": "python run1.py o.jsonl 'rest o-close 2 S8 / rest o-close 1 S8 / rest o-close .5 S8 / rest o-close 1 S8 ridge=1e-12 / rest o-close 1 S8 ridge=1e-13 / rest o-close .5 S8 ridge=1e-13 / rest o-close 1 S8 ridge=1e-14 / rest o-close 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-close 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-birth 2 S8 / rest o-birth 1 S8 / rest o-birth .5 S8 / rest o-birth 1 S8 ridge=1e-12 / rest o-birth 1 S8 ridge=1e-13 / rest o-birth .5 S8 ridge=1e-13 / rest o-birth 1 S8 ridge=1e-14 / rest o-birth 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-birth 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v12": "python run1.py o.jsonl 'rest o-side 2 S8 / rest o-side 1 S8 / rest o-side .5 S8 / rest o-side 1 S8 ridge=1e-12 / rest o-side 1 S8 ridge=1e-13 / rest o-side .5 S8 ridge=1e-13 / rest o-side 1 S8 ridge=1e-14 / rest o-side 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-side 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-long 2 S8 / rest o-long 1 S8 / rest o-long .5 S8 / rest o-long 1 S8 ridge=1e-12 / rest o-long 1 S8 ridge=1e-13 / rest o-long .5 S8 ridge=1e-13 / rest o-long 1 S8 ridge=1e-14 / rest o-long 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-long 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v14": "python run1.py o.jsonl 'rest o-rotor 2 S8 / rest o-rotor 1 S8 / rest o-rotor .5 S8 / rest o-rotor 1 S8 ridge=1e-12 / rest o-rotor 1 S8 ridge=1e-13 / rest o-rotor .5 S8 ridge=1e-13 / rest o-rotor 1 S8 ridge=1e-14 / rest o-rotor 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-rotor 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-posts 2 S8 / rest o-posts 1 S8 / rest o-posts .5 S8 / rest o-posts 1 S8 ridge=1e-12 / rest o-posts 1 S8 ridge=1e-13 / rest o-posts .5 S8 ridge=1e-13 / rest o-posts 1 S8 ridge=1e-14 / rest o-posts 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-posts 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v16": "python run1.py o.jsonl 'rest o-ring 2 S8 / rest o-ring 1 S8 / rest o-ring .5 S8 / rest o-ring 1 S8 ridge=1e-12 / rest o-ring 1 S8 ridge=1e-13 / rest o-ring .5 S8 ridge=1e-13 / rest o-ring 1 S8 ridge=1e-14 / rest o-ring 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-ring 1 S8 ox=1 oy=2 ridge=1e-13 / rest o-open 2 S8 / rest o-open 1 S8 / rest o-open .5 S8 / rest o-open 1 S8 ridge=1e-12 / rest o-open 1 S8 ridge=1e-13 / rest o-open .5 S8 ridge=1e-13 / rest o-open 1 S8 ridge=1e-14 / rest o-open 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-open 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v18": "python run1.py o.jsonl 'rest o-free 2 S8 / rest o-free 1 S8 / rest o-free .5 S8 / rest o-free 1 S8 ridge=1e-12 / rest o-free 1 S8 ridge=1e-13 / rest o-free .5 S8 ridge=1e-13 / rest o-free 1 S8 ridge=1e-14 / rest o-free 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest o-free 1 S8 ox=1 oy=2 ridge=1e-13 / rest film-disc 2 S8 / rest film-disc 1 S8 / rest film-disc .5 S8 / rest film-disc 1 S8 ridge=1e-12 / rest film-disc 1 S8 ridge=1e-13 / rest film-disc .5 S8 ridge=1e-13 / rest film-disc 1 S8 ridge=1e-14 / rest film-disc 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest film-disc 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v20": "python run1.py o.jsonl 'rest film-box 2 S8 / rest film-box 1 S8 / rest film-box .5 S8 / rest film-box 1 S8 ridge=1e-12 / rest film-box 1 S8 ridge=1e-13 / rest film-box .5 S8 ridge=1e-13 / rest film-box 1 S8 ridge=1e-14 / rest film-box 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest film-box 1 S8 ox=1 oy=2 ridge=1e-13 / rest slot 2 S8 / rest slot 1 S8 / rest slot .5 S8 / rest slot 1 S8 ridge=1e-12 / rest slot 1 S8 ridge=1e-13 / rest slot .5 S8 ridge=1e-13 / rest slot 1 S8 ridge=1e-14 / rest slot 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest slot 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v22": "python run1.py o.jsonl 'rest edge 2 S8 / rest edge 1 S8 / rest edge .5 S8 / rest edge 1 S8 ridge=1e-12 / rest edge 1 S8 ridge=1e-13 / rest edge .5 S8 ridge=1e-13 / rest edge 1 S8 ridge=1e-14 / rest edge 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest edge 1 S8 ox=1 oy=2 ridge=1e-13 / rest fins 2 S8 / rest fins 1 S8 / rest fins .5 S8 / rest fins 1 S8 ridge=1e-12 / rest fins 1 S8 ridge=1e-13 / rest fins .5 S8 ridge=1e-13 / rest fins 1 S8 ridge=1e-14 / rest fins 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest fins 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v24": "python run1.py o.jsonl 'rest sealed 2 S8 / rest sealed 1 S8 / rest sealed .5 S8 / rest sealed 1 S8 ridge=1e-12 / rest sealed 1 S8 ridge=1e-13 / rest sealed .5 S8 ridge=1e-13 / rest sealed 1 S8 ridge=1e-14 / rest sealed 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest sealed 1 S8 ox=1 oy=2 ridge=1e-13 / rest closing 2 S8 / rest closing 1 S8 / rest closing .5 S8 / rest closing 1 S8 ridge=1e-12 / rest closing 1 S8 ridge=1e-13 / rest closing .5 S8 ridge=1e-13 / rest closing 1 S8 ridge=1e-14 / rest closing 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest closing 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v26": "python run1.py o.jsonl 'rest birth 2 S8 / rest birth 1 S8 / rest birth .5 S8 / rest birth 1 S8 ridge=1e-12 / rest birth 1 S8 ridge=1e-13 / rest birth .5 S8 ridge=1e-13 / rest birth 1 S8 ridge=1e-14 / rest birth 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest birth 1 S8 ox=1 oy=2 ridge=1e-13 / rest long 2 S8 / rest long 1 S8 / rest long .5 S8 / rest long 1 S8 ridge=1e-12 / rest long 1 S8 ridge=1e-13 / rest long .5 S8 ridge=1e-13 / rest long 1 S8 ridge=1e-14 / rest long 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest long 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v28": "python run1.py o.jsonl 'rest rotor 2 S8 / rest rotor 1 S8 / rest rotor .5 S8 / rest rotor 1 S8 ridge=1e-12 / rest rotor 1 S8 ridge=1e-13 / rest rotor .5 S8 ridge=1e-13 / rest rotor 1 S8 ridge=1e-14 / rest rotor 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest rotor 1 S8 ox=1 oy=2 ridge=1e-13 / rest posts 2 S8 / rest posts 1 S8 / rest posts .5 S8 / rest posts 1 S8 ridge=1e-12 / rest posts 1 S8 ridge=1e-13 / rest posts .5 S8 ridge=1e-13 / rest posts 1 S8 ridge=1e-14 / rest posts 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest posts 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v30": "python run1.py o.jsonl 'rest hole 2 S8 / rest hole 1 S8 / rest hole .5 S8 / rest hole 1 S8 ridge=1e-12 / rest hole 1 S8 ridge=1e-13 / rest hole .5 S8 ridge=1e-13 / rest hole 1 S8 ridge=1e-14 / rest hole 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest hole 1 S8 ox=1 oy=2 ridge=1e-13 / rest open 2 S8 / rest open 1 S8 / rest open .5 S8 / rest open 1 S8 ridge=1e-12 / rest open 1 S8 ridge=1e-13 / rest open .5 S8 ridge=1e-13 / rest open 1 S8 ridge=1e-14 / rest open 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest open 1 S8 ox=1 oy=2 ridge=1e-13'",
+   "v32": "python run1.py o.jsonl 'rest fall 2 S8 / rest fall 1 S8 / rest fall .5 S8 / rest fall 1 S8 ridge=1e-12 / rest fall 1 S8 ridge=1e-13 / rest fall .5 S8 ridge=1e-13 / rest fall 1 S8 ridge=1e-14 / rest fall 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest fall 1 S8 ox=1 oy=2 ridge=1e-13 / rest rotor-turned 2 S8 / rest rotor-turned 1 S8 / rest rotor-turned .5 S8 / rest rotor-turned 1 S8 ridge=1e-12 / rest rotor-turned 1 S8 ridge=1e-13 / rest rotor-turned .5 S8 ridge=1e-13 / rest rotor-turned 1 S8 ridge=1e-14 / rest rotor-turned 1 S8 ox=.31 oy=.17 ridge=1e-13 / rest rotor-turned 1 S8 ox=1 oy=2 ridge=1e-13'"
+  },
+  "files": [
+   "form.py",
+   "iface.py",
+   "kern.py",
+   "own.py",
+   "pot.py",
+   "run1.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3da0db14b2a47d25c651600b822ebdb92622ba4354c962a57727cb9c0d1f11c5",
+   "seat_commit": "1cb1b378ff6faeb7f0464d88394fb6a0dd0aaadc",
+   "committed": "2026-12-25T19:26:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
