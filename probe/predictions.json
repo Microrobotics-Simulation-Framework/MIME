@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-25T00:20:45+00:00, committed before the probe ran: diag probe a3b-f, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "a3b",
+  "arms": {
+   "f16a": "mkdir -p out ; python depth.py f1 6 3 out/f1_p6_L3.json ; python depth.py f1 6 4 out/f1_p6_L4.json ; python depth.py f1 6 5 out/f1_p6_L5.json",
+   "f16b": "mkdir -p out ; python depth.py f1 6 6 out/f1_p6_L6.json ; python depth.py f1 6 7 out/f1_p6_L7.json",
+   "f17a": "mkdir -p out ; python depth.py f1 7 3 out/f1_p7_L3.json ; python depth.py f1 7 4 out/f1_p7_L4.json ; python depth.py f1 7 5 out/f1_p7_L5.json",
+   "f17b": "mkdir -p out ; python depth.py f1 7 6 out/f1_p7_L6.json ; python depth.py f1 7 7 out/f1_p7_L7.json",
+   "f18a": "mkdir -p out ; python depth.py f1 8 3 out/f1_p8_L3.json ; python depth.py f1 8 4 out/f1_p8_L4.json ; python depth.py f1 8 5 out/f1_p8_L5.json",
+   "f18b": "mkdir -p out ; python depth.py f1 8 6 out/f1_p8_L6.json ; python depth.py f1 8 7 out/f1_p8_L7.json",
+   "f26a": "mkdir -p out ; python depth.py f2 6 3 out/f2_p6_L3.json ; python depth.py f2 6 4 out/f2_p6_L4.json ; python depth.py f2 6 5 out/f2_p6_L5.json",
+   "f26b": "mkdir -p out ; python depth.py f2 6 6 out/f2_p6_L6.json ; python depth.py f2 6 7 out/f2_p6_L7.json",
+   "f27a": "mkdir -p out ; python depth.py f2 7 3 out/f2_p7_L3.json ; python depth.py f2 7 4 out/f2_p7_L4.json ; python depth.py f2 7 5 out/f2_p7_L5.json",
+   "f27b": "mkdir -p out ; python depth.py f2 7 6 out/f2_p7_L6.json ; python depth.py f2 7 7 out/f2_p7_L7.json",
+   "f28a": "mkdir -p out ; python depth.py f2 8 3 out/f2_p8_L3.json ; python depth.py f2 8 4 out/f2_p8_L4.json ; python depth.py f2 8 5 out/f2_p8_L5.json",
+   "f28b": "mkdir -p out ; python depth.py f2 8 6 out/f2_p8_L6.json ; python depth.py f2 8 7 out/f2_p8_L7.json"
+  },
+  "files": [
+   "depth.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "rigs.py",
+   "run.py",
+   "steps.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fe996f5dcb1463c0a4eb47129f5896c04e03bf1eabc23161c7f4665dbe1cc525",
+   "seat_commit": "15fd9596c820a3f71961896a1e06080fca896a9a",
+   "committed": "2026-12-25T00:20:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
