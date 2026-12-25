@@ -1,0 +1,17 @@
+g03_t03_s1_L3_q
+g10_t03_rim3_q
+g10_t03_rim4_q
+g10_t10_s1_L2_q
+g10_t10_s1_L3_q
+g03_t10_rim3_q
+g03_t10_rim4_q
+g03_t10_rim3o2_q
+g03_t10_rim4o3_q
+g03_z3em3_L1_r
+g03_z3em3_L1_q
+g03_z3em4_L1_r
+g03_z3em4_L1_q
+g03_z3em6_L1_r
+g03_z3em6_L1_q
+g03_z3em6_L2_r
+g03_z3em6_L2_q
