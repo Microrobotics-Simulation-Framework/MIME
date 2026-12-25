@@ -1,0 +1,16 @@
+p03g03r2
+p06g03r2
+p07g03r2
+p12g03r2
+p00g01r2
+p03g01r2
+p14g01r2
+p00nofr2
+p03nofr2
+p06nofr2
+p07nofr2
+n8r2
+n11r2
+n17r2
+n19r2
+n21r2
