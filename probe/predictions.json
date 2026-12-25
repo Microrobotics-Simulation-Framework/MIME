@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-25T01:42:57+00:00, committed before the probe ran: diag probe zatta-mot, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatta",
+  "arms": {
+   "m8s4": "mkdir -p out && python mot.py --ninv 8 --sub 4 --cells 2 --out out/m8s4.jsonl",
+   "m8s8": "mkdir -p out && python mot.py --ninv 8 --sub 8 --cells 2 --out out/m8s8.jsonl",
+   "m8s16": "mkdir -p out && python mot.py --ninv 8 --sub 16 --cells 2 --out out/m8s16.jsonl",
+   "m8s32": "mkdir -p out && python mot.py --ninv 8 --sub 32 --cells 2 --out out/m8s32.jsonl",
+   "m8s64": "mkdir -p out && python mot.py --ninv 8 --sub 64 --cells 2 --out out/m8s64.jsonl",
+   "m8s128": "mkdir -p out && python mot.py --ninv 8 --sub 128 --cells 1 --out out/m8s128.jsonl",
+   "v8s8": "mkdir -p out && python mot.py --ninv 8 --sub 8 --cells 2 --nu 0.02 --out out/v8s8.jsonl",
+   "v8s32": "mkdir -p out && python mot.py --ninv 8 --sub 32 --cells 2 --nu 0.02 --out out/v8s32.jsonl",
+   "v8s128": "mkdir -p out && python mot.py --ninv 8 --sub 128 --cells 1 --nu 0.02 --out out/v8s128.jsonl",
+   "m16s8": "mkdir -p out && python mot.py --ninv 16 --sub 8 --cells 2 --out out/m16s8.jsonl",
+   "m16s32": "mkdir -p out && python mot.py --ninv 16 --sub 32 --cells 2 --out out/m16s32.jsonl",
+   "o8s16": "mkdir -p out && python mot.py --ninv 8 --sub 16 --cells 2 --x0 0.031 --y0 0.047 --out out/o8s16.jsonl",
+   "o8s64": "mkdir -p out && python mot.py --ninv 8 --sub 64 --cells 2 --x0 0.031 --y0 0.047 --out out/o8s64.jsonl",
+   "t8s8": "mkdir -p out && python mot.py --ninv 8 --sub 8 --cells 2 --thr 1e-4 --out out/t8s8.jsonl",
+   "t8s32": "mkdir -p out && python mot.py --ninv 8 --sub 32 --cells 2 --thr 1e-4 --out out/t8s32.jsonl",
+   "t8s128": "mkdir -p out && python mot.py --ninv 8 --sub 128 --cells 1 --thr 1e-4 --out out/t8s128.jsonl",
+   "z8s32": "mkdir -p out && python mot.py --ninv 8 --sub 32 --cells 2 --planted --out out/z8s32.jsonl"
+  },
+  "files": [
+   "mot.py",
+   "zc.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6a9b6dc0d646291c9e7606d30d5a1371aa7b06d9e48d70b760281ce9bd84339c",
+   "seat_commit": "47e4443250d03dd70c78a26cbe840dc52095ae41",
+   "committed": "2026-12-25T01:42:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
