@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T05:03:14+00:00, committed before the probe ran: diag probe mlev-a0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mlev",
+  "arms": {
+   "mini": "mkdir -p out && python -B t_dyn.py 8 0.01 1.5 out/dy.json 5,20 && python -B t_sliver.py out/sliv.json && python -B t_proj.py out/proj.json"
+  },
+  "files": [
+   "lev1d.py",
+   "t_dyn.py",
+   "t_proj.py",
+   "t_sliver.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "41546884a42da519396a40e247c6de6f0309f8ba63cd83c03f3f6f08ac4a3b9b",
+   "seat_commit": "7400eb0d5d8c14579b27186fb3f4dbeb27284ed0",
+   "committed": "2026-12-25T05:03:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
