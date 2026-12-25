@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-25T20:42:43+00:00, committed before the probe ran: diag probe r4psco-b, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "b0": "mkdir -p out && python -W ignore score.py out/b0.jsonl 41397623 1000,29,89 P5/nP5/nP5c cross",
+   "b1": "mkdir -p out && python -W ignore score.py out/b1.jsonl 41397623 1003,41,101 P5/nP5/nP5c cross",
+   "b2": "mkdir -p out && python -W ignore score.py out/b2.jsonl 41397623 1005,44,104 P5/nP5/nP5c cross",
+   "b3": "mkdir -p out && python -W ignore score.py out/b3.jsonl 41397623 11,56,131 P5/nP5/nP5c cross",
+   "b4": "mkdir -p out && python -W ignore score.py out/b4.jsonl 41397623 14,74,134 P5/nP5/nP5c cross",
+   "b5": "mkdir -p out && python -W ignore score.py out/b5.jsonl 41397623 26,86,146 P5/nP5/nP5c cross",
+   "g0": "mkdir -p out && python -W ignore score.py out/g0.jsonl 41397623 7 nP5/nP5c place=30",
+   "g1": "mkdir -p out && python -W ignore score.py out/g1.jsonl 41397623 88 nP5/nP5c place=30",
+   "g2": "mkdir -p out && python -W ignore score.py out/g2.jsonl 41397623 71 nP5/nP5c place=30",
+   "g3": "mkdir -p out && python -W ignore score.py out/g3.jsonl 41397623 98 nP5/nP5c place=30",
+   "g4": "mkdir -p out && python -W ignore score.py out/g4.jsonl 41397623 16 nP5/nP5c place=30",
+   "g5": "mkdir -p out && python -W ignore score.py out/g5.jsonl 41397623 85 nP5/nP5c place=30",
+   "g6": "mkdir -p out && python -W ignore score.py out/g6.jsonl 41397623 10 nP5/nP5c place=30",
+   "g7": "mkdir -p out && python -W ignore score.py out/g7.jsonl 41397623 127 nP5/nP5c place=30"
+  },
+  "files": [
+   "cases25.py",
+   "fe.py",
+   "fem.py",
+   "front.py",
+   "gen.py",
+   "geo.py",
+   "look.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "rule2.py",
+   "rule4.py",
+   "run2.py",
+   "scenes2.py",
+   "score.py",
+   "shape.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "netgen-mesher==6.2.2608",
+   "netgen_occt==7.8.1",
+   "ngsolve==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "77fabcdafe1a41023bcd174ecb28401516763cf4f87df3c9ac109cfa705c1f7c",
+   "seat_commit": "e64ea1cb00734db7c1448818dba4219e594da6a3",
+   "committed": "2026-12-25T20:42:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
