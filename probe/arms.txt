@@ -1,0 +1,12 @@
+birth
+corner
+birth4
+starS
+starB
+slot8
+mouth8
+film8
+film16
+pose8
+pose16a
+pose16b

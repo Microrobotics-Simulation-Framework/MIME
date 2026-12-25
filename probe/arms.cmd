@@ -1,0 +1,12 @@
+birth	python -W ignore rw6.py step birth 8 0-30 P,V:0.1,F:0.1,F:1 1e-6 out.json
+corner	python -W ignore rw6.py step corner 8 0-30 P,V:0.1,F:0.1,F:1 1e-6 out.json
+birth4	python -W ignore rw6.py step birth 8 0-10 V:0.1,F:0.1 1e-4 out.json
+starS	python -W ignore rw6.py star slab 8 0-1 P,F:0.1,F:1 0.5,1e-2,1e-3,1e-4,1e-5 out.json
+starB	python -W ignore rw6.py star box 8 0-1 P,F:0.1,F:1 0.5,1e-2,1e-3,1e-4,1e-5 out.json
+slot8	python -W ignore rw6.py num chan 8 0-1 P,V:0.1,F:0.1,F:1 1,0.6,0.3,0.1,0.03,0.01,0.001 out.json
+mouth8	python -W ignore rw6.py num slot2 8 0-1 P,V:0.1,F:0.1,F:1 1,0.3,0.1,0.03,0.01,0.001 out.json
+film8	python -W ignore rw6.py num film 8 0-1 P,V:0.1,F:0.1,F:1 0.5,0.2,0.1,0.03,0.01,0.003,0.001 out.json
+film16	python -W ignore rw6.py num film 16 0-1 P,V:0.1,F:0.1,F:1 1,0.4,0.2,0.1,0.02,0.01,0.001 out.json
+pose8	python -W ignore rw6.py num pose 8 0-40 F:0.1,F:1 0 out.json
+pose16a	python -W ignore rw6.py num pose 16 0-20 F:0.1,F:1 0 out.json
+pose16b	python -W ignore rw6.py num pose 16 20-40 F:0.1,F:1 0 out.json
