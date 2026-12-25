@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-25T07:29:15+00:00, committed before the probe ran: diag probe lay3-w, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "w1": "mkdir -p out && python spec2.py out/w1.json chainB,chainwB,chainvB,chainv/flat:4:1e-4:L1:p0 chainB,chainwB,chainvB,chainv/flat:4:1e-6:L1:p1",
+   "w0": "mkdir -p out && python spec2.py out/w0.json chain,chainv/flat:4:1e-4:p1 chain,chainv/box:4:1e-4:p1",
+   "w2": "mkdir -p out && python spec2.py out/w2.json chainB,chainwB,chainvB,chainv/flat:4:1e-4:L2:p1",
+   "w2e": "mkdir -p out && python spec2.py out/w2e.json chainB,chainwB,chainvB,chainv/flat:4:1e-6:L2:p1",
+   "wr": "mkdir -p out && python spec2.py out/wr.json chainB,chainwB,chainvB,chainv/flat:4:1e-4:L1:p1:r1.5,1.5",
+   "w6": "mkdir -p out && python spec2.py out/w6.json chainwB,chainvB/flat:6:1e-4:L1:p1",
+   "wb": "mkdir -p out && python spec2.py out/wb.json chainwB,chainvB/box:4:1e-4:L1:p0",
+   "sf4": "mkdir -p out && python lay.py out/sf4.json plain,chain,tubeS=flat:4:.5:p1 plain,chain,tubeS=flat:4:1e-1:p1 plain,chain,tubeS=flat:4:1e-2:p1 plain,chain,tubeS=flat:4:1e-4:p1 plain,chain,tubeS=flat:4:1e-6:p1",
+   "sb4": "mkdir -p out && python lay.py out/sb4.json plain,chain,tubeS=box:4:.5:p1 plain,chain,tubeS=box:4:1e-1:p1 plain,chain,tubeS=box:4:1e-2:p1 plain,chain,tubeS=box:4:1e-4:p1 plain,chain,tubeS=box:4:1e-6:p1",
+   "sfi": "mkdir -p out && python lay.py out/sfi.json plain,chain,tubeS=film:4:.5:p1:m1 plain,chain,tubeS=film:4:1e-1:p1:m1 plain,chain,tubeS=film:4:1e-2:p1:m1 plain,chain,tubeS=film:4:1e-4:p1:m1 plain,chain,tubeS=film:4:1e-6:p1:m1",
+   "sca": "mkdir -p out && python lay.py out/sca.json plain,chain,tubeS=cap:4:.5:p1:R300 plain,chain,tubeS=cap:4:1e-1:p1:R300 plain,chain,tubeS=cap:4:1e-2:p1:R300 plain,chain,tubeS=cap:4:1e-4:p1:R300 plain,chain,tubeS=cap:4:1e-6:p1:R300",
+   "sg": "mkdir -p out && python lay.py out/sg.json plain,chainB,chainvB,tubeS=flat:4:.5:L1:p1 plain,chainB,chainvB,tubeS=flat:4:1e-2:L1:p1 plain,chainB,chainvB,tubeS=flat:4:1e-4:L1:p1 plain,chainB,chainvB,tubeS=flat:4:1e-6:L1:p1",
+   "sg2": "mkdir -p out && python lay.py out/sg2.json plain,chainvB,tubeS=flat:4:.5:L2:p1 plain,chainvB,tubeS=flat:4:1e-4:L2:p1"
+  },
+  "files": [
+   "bx.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "gs.py",
+   "lay.py",
+   "lf.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "rigs.py",
+   "rooms.py",
+   "runs.py",
+   "solve.py",
+   "sp.py",
+   "spec.py",
+   "spec2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "57fd2dc5bec6a3c08fbcdb52995a25fbb16f3e6dc9d85bd30a1aa7bb44ab2795",
+   "seat_commit": "fe092ccfc2fdf9d65068230920853b1b86888081",
+   "committed": "2026-12-25T07:29:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
