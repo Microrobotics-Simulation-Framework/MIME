@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-25T00:15:12+00:00, committed before the probe ran: diag probe gsdef-a, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gsdef",
+  "arms": {
+   "size_a": "python run1.py a > out/size_a.txt",
+   "size_b": "python run1.py b > out/size_b.txt",
+   "size_c": "python run1.py c > out/size_c.txt",
+   "size_d": "python run1.py d > out/size_d.txt",
+   "rel1": "python run2.py 25122501 16 > out/rel1.txt",
+   "rel2": "python run2.py 25122502 16 > out/rel2.txt",
+   "nsweep": "python run3.py N > out/nsweep.txt"
+  },
+  "files": [
+   "gs2d.py",
+   "run1.py",
+   "run2.py",
+   "run3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a2f60947570e3dbb61aeb08c078b6c7ff45b443d82d981f599b69e36dee4de51",
+   "seat_commit": "9665e81deaa87e5dd7737647316207d99b74415f",
+   "committed": "2026-12-25T00:14:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
