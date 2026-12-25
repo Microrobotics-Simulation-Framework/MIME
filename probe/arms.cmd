@@ -1,0 +1,9 @@
+a0	python diag.py out.jsonl pair:0 cap:3
+a1	python diag.py out.jsonl cap:5 box:7
+a2	python diag.py out.jsonl pair:4 tface:1
+a3	python diag.py out.jsonl tface:2 room:1
+b0	python diag.py out.jsonl ball:4 ball:0
+b1	python diag.py out.jsonl box:3 cap:0
+b2	python diag.py out.jsonl box:2 cap:4
+b3	python diag.py out.jsonl tface:0 sliv:3
+b4	python diag.py out.jsonl room:3 sliv:7
