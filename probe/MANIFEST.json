@@ -1,0 +1,12 @@
+[
+ {
+  "path": "t0.py",
+  "sha256_local": "ffb6ad1e44b7b7e49993010d3c8605cd294f296514d2fed14b9f2310a620532f",
+  "sha256_copied": "ffb6ad1e44b7b7e49993010d3c8605cd294f296514d2fed14b9f2310a620532f"
+ },
+ {
+  "path": "zk.py",
+  "sha256_local": "3650c45b2e7bb4125d859bd911d912f19a5839d2e0a5ee5cc6885776578ac998",
+  "sha256_copied": "3650c45b2e7bb4125d859bd911d912f19a5839d2e0a5ee5cc6885776578ac998"
+ }
+]
