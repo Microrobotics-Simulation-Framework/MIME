@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-25T11:32:11+00:00, committed before the probe ran: diag probe gatt-g1, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "src",
+  "arms": {
+   "g00": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:216;off=[.31,.17,.23];order=None;tol=1e-6;L=1\"",
+   "g01": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:216;off=[.31,.17,.23];order=12;L=1\"",
+   "g02": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:216;off=[.31,.17,.23];L=1\"",
+   "g10": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:7;off=[-.12,.41,-.37];order=None;tol=1e-6;L=1\"",
+   "g11": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:7;off=[-.12,.41,-.37];order=12;L=1\"",
+   "g12": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:7;off=[-.12,.41,-.37];L=1\"",
+   "g20": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:27;off=[-.12,.41,-.37];order=None;tol=1e-6;L=1\"",
+   "g21": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:27;off=[-.12,.41,-.37];order=12;L=1\"",
+   "g22": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:27;off=[-.12,.41,-.37];L=1\"",
+   "g30": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:169;off=[-.12,.41,-.37];order=None;tol=1e-6;L=1\"",
+   "g31": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:169;off=[-.12,.41,-.37];order=12;L=1\"",
+   "g32": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:169;off=[-.12,.41,-.37];L=1\"",
+   "g40": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:196;off=[.31,.17,.23];order=None;tol=1e-6;L=1\"",
+   "g41": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:196;off=[.31,.17,.23];order=12;L=1\"",
+   "g42": "mkdir -p out ; ARMS=up LIMIT=60 MINUTES=20 python run.py out \"88101:196;off=[.31,.17,.23];L=1\""
+  },
+  "files": [
+   "block.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "geom.py",
+   "gmap.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "ref.py",
+   "run.py",
+   "scene.py",
+   "scenes.json",
+   "slots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5b34a1a80070b1ff4297ab9b0f6d9d0b188bdfcd5fcb215f0831f224c335b6f4",
+   "seat_commit": "626f4e1929aa4ab7a123b881d66251d7743114fb",
+   "committed": "2026-12-25T11:32:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
