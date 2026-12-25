@@ -1,0 +1,22 @@
+[
+ {
+  "path": "cond.py",
+  "sha256_local": "7917f4a83c06b43aef8ee579992aea60815fbba9f3c4e3a4041c4d305f8a78f4",
+  "sha256_copied": "7917f4a83c06b43aef8ee579992aea60815fbba9f3c4e3a4041c4d305f8a78f4"
+ },
+ {
+  "path": "jet.py",
+  "sha256_local": "223b8a98a1d06f2519a83f13b4388fcfcc92cfc446c423f19d663ff3db9a8c7b",
+  "sha256_copied": "223b8a98a1d06f2519a83f13b4388fcfcc92cfc446c423f19d663ff3db9a8c7b"
+ },
+ {
+  "path": "rim.py",
+  "sha256_local": "3bfea8d8412ba06468f7a2ad295949c2e755a6c852064225bd07eaf3c8ac41cc",
+  "sha256_copied": "3bfea8d8412ba06468f7a2ad295949c2e755a6c852064225bd07eaf3c8ac41cc"
+ },
+ {
+  "path": "scene.py",
+  "sha256_local": "f77d121e221a400b6377480a6bcc10790275b6ca9920d4d9d567e08b0ab363f1",
+  "sha256_copied": "f77d121e221a400b6377480a6bcc10790275b6ca9920d4d9d567e08b0ab363f1"
+ }
+]
