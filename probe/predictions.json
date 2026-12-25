@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-25T06:05:38+00:00, committed before the probe ran: diag probe spatt-a4, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "spatt",
+  "arms": {
+   "f-ee-nu0-r0": "mkdir -p out && python mac.py case=ell_held rule=0 spt=60 turns=100 nu=0  log=out/f-ee-nu0-r0.npy > out/f-ee-nu0-r0.json",
+   "f-ee-nu0-r1": "mkdir -p out && python mac.py case=ell_held rule=1 spt=60 turns=100 nu=0  log=out/f-ee-nu0-r1.npy > out/f-ee-nu0-r1.json",
+   "f-ee-num5-r0": "mkdir -p out && python mac.py case=ell_held rule=0 spt=60 turns=100 nu=1e-05  log=out/f-ee-num5-r0.npy > out/f-ee-num5-r0.json",
+   "f-ee-num5-r1": "mkdir -p out && python mac.py case=ell_held rule=1 spt=60 turns=100 nu=1e-05  log=out/f-ee-num5-r1.npy > out/f-ee-num5-r1.json",
+   "f-df-nu0-r0": "mkdir -p out && python mac.py case=disc_free rule=0 spt=60 turns=100 nu=0 x0=0.42 y0=0.55 log=out/f-df-nu0-r0.npy > out/f-df-nu0-r0.json",
+   "f-df-nu0-r1": "mkdir -p out && python mac.py case=disc_free rule=1 spt=60 turns=100 nu=0 x0=0.42 y0=0.55 log=out/f-df-nu0-r1.npy > out/f-df-nu0-r1.json",
+   "f-df-num5-r0": "mkdir -p out && python mac.py case=disc_free rule=0 spt=60 turns=100 nu=1e-05 x0=0.42 y0=0.55 log=out/f-df-num5-r0.npy > out/f-df-num5-r0.json",
+   "f-df-num5-r1": "mkdir -p out && python mac.py case=disc_free rule=1 spt=60 turns=100 nu=1e-05 x0=0.42 y0=0.55 log=out/f-df-num5-r1.npy > out/f-df-num5-r1.json",
+   "g-ef-rho0.02-r0": "mkdir -p out && python mac.py case=ell_free rule=0 spt=60 turns=10 rho=0.02 x0=0.42 y0=0.55 > out/g-ef-rho0.02-r0-nu.json && python mac.py case=ell_free rule=0 spt=60 turns=10 rho=0.02 nu=0 x0=0.42 y0=0.55 > out/g-ef-rho0.02-r0-nu0.json",
+   "g-ef-rho0.02-r1": "mkdir -p out && python mac.py case=ell_free rule=1 spt=60 turns=10 rho=0.02 x0=0.42 y0=0.55 > out/g-ef-rho0.02-r1-nu.json && python mac.py case=ell_free rule=1 spt=60 turns=10 rho=0.02 nu=0 x0=0.42 y0=0.55 > out/g-ef-rho0.02-r1-nu0.json",
+   "h-k0": "mkdir -p out && python mac.py case=disc_held rule=1 spt=60 turns=10 kstart=0 > out/h-k0-d.json && python mac.py case=ell_held rule=1 spt=60 turns=10 kstart=0 > out/h-k0-e.json",
+   "a-eh-r2": "mkdir -p out && python mac.py case=ell_held rule=2 spt=30 turns=10  > out/a-eh-r2-s30.json && python mac.py case=ell_held rule=2 spt=60 turns=10  > out/a-eh-r2-s60.json && python mac.py case=ell_held rule=2 spt=120 turns=10  > out/a-eh-r2-s120.json && python mac.py case=ell_held rule=2 spt=240 turns=10  > out/a-eh-r2-s240.json && python mac.py case=ell_held rule=2 spt=480 turns=10  > out/a-eh-r2-s480.json",
+   "f-ee-nu0-r2": "mkdir -p out && python mac.py case=ell_held rule=2 spt=60 turns=100 nu=0  log=out/f-ee-nu0-r2.npy > out/f-ee-nu0-r2.json",
+   "f-ee-num5-r2": "mkdir -p out && python mac.py case=ell_held rule=2 spt=60 turns=100 nu=1e-05  log=out/f-ee-num5-r2.npy > out/f-ee-num5-r2.json",
+   "a-eh-r3": "mkdir -p out && python mac.py case=ell_held rule=3 spt=30 turns=10  > out/a-eh-r3-s30.json && python mac.py case=ell_held rule=3 spt=60 turns=10  > out/a-eh-r3-s60.json && python mac.py case=ell_held rule=3 spt=120 turns=10  > out/a-eh-r3-s120.json && python mac.py case=ell_held rule=3 spt=240 turns=10  > out/a-eh-r3-s240.json && python mac.py case=ell_held rule=3 spt=480 turns=10  > out/a-eh-r3-s480.json",
+   "f-ee-nu0-r3": "mkdir -p out && python mac.py case=ell_held rule=3 spt=60 turns=100 nu=0  log=out/f-ee-nu0-r3.npy > out/f-ee-nu0-r3.json",
+   "f-ee-num5-r3": "mkdir -p out && python mac.py case=ell_held rule=3 spt=60 turns=100 nu=1e-05  log=out/f-ee-num5-r3.npy > out/f-ee-num5-r3.json",
+   "i-eh-r0o1": "mkdir -p out && python mac.py case=ell_held rule=0 spt=30 turns=10 order=1 > out/i-eh-r0o1-s30.json && python mac.py case=ell_held rule=0 spt=60 turns=10 order=1 > out/i-eh-r0o1-s60.json && python mac.py case=ell_held rule=0 spt=120 turns=10 order=1 > out/i-eh-r0o1-s120.json && python mac.py case=ell_held rule=0 spt=240 turns=10 order=1 > out/i-eh-r0o1-s240.json && python mac.py case=ell_held rule=0 spt=480 turns=10 order=1 > out/i-eh-r0o1-s480.json",
+   "i-eh-r1o1": "mkdir -p out && python mac.py case=ell_held rule=1 spt=30 turns=10 order=1 > out/i-eh-r1o1-s30.json && python mac.py case=ell_held rule=1 spt=60 turns=10 order=1 > out/i-eh-r1o1-s60.json && python mac.py case=ell_held rule=1 spt=120 turns=10 order=1 > out/i-eh-r1o1-s120.json && python mac.py case=ell_held rule=1 spt=240 turns=10 order=1 > out/i-eh-r1o1-s240.json && python mac.py case=ell_held rule=1 spt=480 turns=10 order=1 > out/i-eh-r1o1-s480.json",
+   "i-ef-r1o1": "mkdir -p out && python mac.py case=ell_free rule=1 spt=60 turns=2 x0=0.42 y0=0.55 order=1 > out/i-ef-r1o1-s60.json && python mac.py case=ell_free rule=1 spt=120 turns=2 x0=0.42 y0=0.55 order=1 > out/i-ef-r1o1-s120.json && python mac.py case=ell_free rule=1 spt=240 turns=2 x0=0.42 y0=0.55 order=1 > out/i-ef-r1o1-s240.json && python mac.py case=ell_free rule=1 spt=480 turns=2 x0=0.42 y0=0.55 order=1 > out/i-ef-r1o1-s480.json"
+  },
+  "files": [
+   "mac.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7f7099db41364b982b24500c0c78ab14b5ec89cb1b9d4ae9ca36bbbef73a99f1",
+   "seat_commit": "c70f66d29f89ad0f89334534968915c6fcae65a6",
+   "committed": "2026-12-25T05:40:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
