@@ -1,0 +1,1 @@
+t0	SEED=31634 timeout 1700 python -W ignore join.py O2; SEED=31634 timeout 900 python -W ignore join.py T1000L0F; timeout 900 python -W ignore join.py th:1e-10:h:f; SEED=31634 timeout 1500 python -W ignore join.py W3; true
