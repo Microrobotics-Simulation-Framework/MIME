@@ -1,0 +1,22 @@
+[
+ {
+  "path": "geom.py",
+  "sha256_local": "40d0a28682de7739a9be9b83c013ce4c9c3c84f938fc35a969da307108493ea7",
+  "sha256_copied": "40d0a28682de7739a9be9b83c013ce4c9c3c84f938fc35a969da307108493ea7"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "3280ae14bde6f72d57fd8a68c62a107fc50669872d6e40d11f074857abcb5a17",
+  "sha256_copied": "3280ae14bde6f72d57fd8a68c62a107fc50669872d6e40d11f074857abcb5a17"
+ },
+ {
+  "path": "runr.py",
+  "sha256_local": "d171903ee761978d5f0c120cc36a70b8f5056f223ea736511b48159f919ca691",
+  "sha256_copied": "d171903ee761978d5f0c120cc36a70b8f5056f223ea736511b48159f919ca691"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "2150716932054845da9ccab621b89505626adb9b534e22b9d20089bace0253fd",
+  "sha256_copied": "2150716932054845da9ccab621b89505626adb9b534e22b9d20089bace0253fd"
+ }
+]
