@@ -1,0 +1,12 @@
+[
+ {
+  "path": "e16.py",
+  "sha256_local": "39f748127acf3e198bd93660b0152f1047aeff90c5cf86ce41d42012af19bba9",
+  "sha256_copied": "39f748127acf3e198bd93660b0152f1047aeff90c5cf86ce41d42012af19bba9"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "ddaec6413e945ce82963ad06a8cb7ecb485fe14fa49f145696696e8b83ab1d8d",
+  "sha256_copied": "ddaec6413e945ce82963ad06a8cb7ecb485fe14fa49f145696696e8b83ab1d8d"
+ }
+]
