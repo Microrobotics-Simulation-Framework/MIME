@@ -1,0 +1,4 @@
+c3
+c1
+wall
+far

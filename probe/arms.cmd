@@ -1,0 +1,4 @@
+c3	mkdir -p out && python chk_two.py close 0.3 7 0 out/close_0.3_7_0.json && python chk_two.py close 0.3 7 1 out/close_0.3_7_1.json && python chk_two.py close 0.3 7 2 out/close_0.3_7_2.json && python chk_two.py close 0.3 7 3 out/close_0.3_7_3.json
+c1	mkdir -p out && python chk_two.py close 0.1 7 0 out/close_0.1_7_0.json && python chk_two.py close 0.1 7 1 out/close_0.1_7_1.json && python chk_two.py close 0.1 7 2 out/close_0.1_7_2.json && python chk_two.py close 0.1 7 3 out/close_0.1_7_3.json
+wall	mkdir -p out && python chk_two.py close 0.3 4.5 1 out/close_0.3_4.5_1.json && python chk_two.py close 0.3 5.5 1 out/close_0.3_5.5_1.json && python chk_two.py close 0.1 4.5 1 out/close_0.1_4.5_1.json && python chk_two.py close 0.1 5.5 1 out/close_0.1_5.5_1.json
+far	mkdir -p out && python chk_two.py far 2.0 out/far_2.0.json && python chk_two.py far 1.4 out/far_1.4.json && python chk_two.py far 1.0 out/far_1.0.json
