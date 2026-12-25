@@ -1,0 +1,13 @@
+m206l	mkdir -p out && python mot.py 206 l out/m206l.jsonl birth 2
+m207l	mkdir -p out && python mot.py 207 l out/m207l.jsonl birth 2
+m208l	mkdir -p out && python mot.py 208 l out/m208l.jsonl birth 2
+m209l	mkdir -p out && python mot.py 209 l out/m209l.jsonl birth 2
+m210l	mkdir -p out && python mot.py 210 l out/m210l.jsonl birth 2
+m201u	mkdir -p out && python mot.py 201 u out/m201u.jsonl birth 1
+m204u	mkdir -p out && python mot.py 204 u out/m204u.jsonl birth 1
+m206u	mkdir -p out && python mot.py 206 u out/m206u.jsonl birth 1
+m211x	mkdir -p out && python mot.py 211 l out/m211x.jsonl vertex,bits 2
+m212x	mkdir -p out && python mot.py 212 l out/m212x.jsonl vertex,bits 2
+m213x	mkdir -p out && python mot.py 213 l out/m213x.jsonl vertex,bits 2
+m202d	mkdir -p out && python mot.py 202 l out/m202d.jsonl death 2
+m203d	mkdir -p out && python mot.py 203 l out/m203d.jsonl death 2
