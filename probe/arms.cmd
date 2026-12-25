@@ -1,0 +1,1 @@
+r1one	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-15 more=0 pert=0 arms=cut small:0 && python -W ignore sep.py out/a.jsonl fix=diff more=0 pert=0 arms=cut small:0 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut small:0 && python -W ignore leaf.py small:0 0.0015
