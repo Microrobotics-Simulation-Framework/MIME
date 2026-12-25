@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T01:18:37+00:00, committed before the probe ran: diag probe zsimb-sq0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsimb",
+  "arms": {
+   "q0": "python sq.py 0.25 0.4 > sq.json"
+  },
+  "files": [
+   "model.py",
+   "sq.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "254b9b30804aa7182c016267ff99bca0fdba615d003532168146b211ff3d2155",
+   "seat_commit": "2b16e70da47af8ac304eb5cca02b0c57d959c019",
+   "committed": "2026-12-25T01:18:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
