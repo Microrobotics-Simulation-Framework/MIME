@@ -1,0 +1,62 @@
+[
+ {
+  "path": "disc.py",
+  "sha256_local": "1049d8af643e50655b90f1c9fc1557dc0b690e925ab1dae531bdce57f5cf246d",
+  "sha256_copied": "1049d8af643e50655b90f1c9fc1557dc0b690e925ab1dae531bdce57f5cf246d"
+ },
+ {
+  "path": "gcg.py",
+  "sha256_local": "947ff3c9340e4374d7a2111d60c36085e7e17222c5d2fa37b445aca3cb021525",
+  "sha256_copied": "947ff3c9340e4374d7a2111d60c36085e7e17222c5d2fa37b445aca3cb021525"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874",
+  "sha256_copied": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874"
+ },
+ {
+  "path": "graph.py",
+  "sha256_local": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc",
+  "sha256_copied": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "d1fab493c9e6e94f3318e37bbeac1ac5786c353cee004f33cb3a3bc0e40b1a24",
+  "sha256_copied": "d1fab493c9e6e94f3318e37bbeac1ac5786c353cee004f33cb3a3bc0e40b1a24"
+ },
+ {
+  "path": "loop.py",
+  "sha256_local": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9",
+  "sha256_copied": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9"
+ },
+ {
+  "path": "parts.py",
+  "sha256_local": "a306152d85719d83b0eb0c70c6c76b73d91a5cb8f83e8fcca3da1c578ddcfef4",
+  "sha256_copied": "a306152d85719d83b0eb0c70c6c76b73d91a5cb8f83e8fcca3da1c578ddcfef4"
+ },
+ {
+  "path": "pick3.py",
+  "sha256_local": "a01d2f82091c771ea39c8de9e8246baf419479756964d2e0b7a0b16f7dc9c1fa",
+  "sha256_copied": "a01d2f82091c771ea39c8de9e8246baf419479756964d2e0b7a0b16f7dc9c1fa"
+ },
+ {
+  "path": "refs.py",
+  "sha256_local": "aec23c6843138d5117c789c18895091105a7907ec7c9c47548ecf2a324f933ff",
+  "sha256_copied": "aec23c6843138d5117c789c18895091105a7907ec7c9c47548ecf2a324f933ff"
+ },
+ {
+  "path": "run3.py",
+  "sha256_local": "120633dd26a0f47ee1b41daa8e2ab86c03e2559f7229ffde5bc43e6c1a79ca3a",
+  "sha256_copied": "120633dd26a0f47ee1b41daa8e2ab86c03e2559f7229ffde5bc43e6c1a79ca3a"
+ },
+ {
+  "path": "scn.json",
+  "sha256_local": "d22613f950191c387db1960bf1b392731bd0b861da46b51b5d49d4e9bd6bc9ac",
+  "sha256_copied": "d22613f950191c387db1960bf1b392731bd0b861da46b51b5d49d4e9bd6bc9ac"
+ },
+ {
+  "path": "union.py",
+  "sha256_local": "572fe8b885fc59ea6bbc0337cf54ba123b2ff8d32393be71b76f683173442f95",
+  "sha256_copied": "572fe8b885fc59ea6bbc0337cf54ba123b2ff8d32393be71b76f683173442f95"
+ }
+]
