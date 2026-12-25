@@ -1,0 +1,12 @@
+[
+ {
+  "path": "film2d.py",
+  "sha256_local": "a5a270ae7d3a421bc01d9048e737ced72d39a9ae4aa9fd248b4ee651c76279bb",
+  "sha256_copied": "a5a270ae7d3a421bc01d9048e737ced72d39a9ae4aa9fd248b4ee651c76279bb"
+ },
+ {
+  "path": "sw3.py",
+  "sha256_local": "1d7ee6fa3f1ff9d61a703fde6245dd84b44a2810bbee928d66b8b004c6846e1c",
+  "sha256_copied": "1d7ee6fa3f1ff9d61a703fde6245dd84b44a2810bbee928d66b8b004c6846e1c"
+ }
+]
