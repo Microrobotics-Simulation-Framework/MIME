@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T03:49:37+00:00, committed before the probe ran: diag probe s3face-5, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3face",
+  "arms": {
+   "ro1": "python run.py ev seed=62 count=12 only=vertex faces=0,bw arc=1 es=1e-12,1e-10,1e-8,1e-6 name=ro",
+   "ro2": "python run.py ev seed=71 count=10 r=1 only=vertex faces=0,bw arc=1 es=1e-12,1e-10,1e-8,1e-6 name=ro"
+  },
+  "files": [
+   "g2.py",
+   "g2m.py",
+   "run.py",
+   "run0.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ea543c2369ea416f45aeac036f46cb93e812503a0107c8f36a1d7d82e0acc464",
+   "seat_commit": "c21248219185f2e9225bafdbd2ea44bb274e2b27",
+   "committed": "2026-12-25T03:49:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
