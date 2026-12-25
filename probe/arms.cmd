@@ -1,0 +1,10 @@
+f5	python run.py film3 5 6
+f11	python run.py film3 11 12
+f17	python run.py film3 17 18
+f23	python run.py film3 23 24
+f29	python run.py film3 29 30
+f35	python run.py film3 35 36
+f41	python run.py film3 41 42
+f47	python run.py film3 47 48
+f53	python run.py film3 53 54
+f59	python run.py film3 59 60
