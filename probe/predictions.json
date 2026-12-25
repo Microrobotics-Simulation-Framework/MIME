@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T12:26:56+00:00, committed before the probe ran: diag probe solf-4, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solf",
+  "arms": {
+   "b_tail_h": "python fcase.py b_tail_h case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.1 dt=0.08,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.1 dt=0.02",
+   "b_tail_q": "python fcase.py b_tail_q case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.1 dt=0.08,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.1 dt=0.02",
+   "b_tail_z": "python fcase.py b_tail_z case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.25 H=.1 dt=0.04",
+   "b_tail_r": "python fref.py b_tail_r.json case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 hf=0.13 amax=0.15 dt=0.02,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 hf=0.08 amax=0.1 dt=0.02",
+   "b_tail_vac": "python fcase.py b_tail_vac case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.16,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.08,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.04,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.02,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.01,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.16 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.08 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.04 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.02 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 vac=1 H=.2 dt=0.01 two=0 rg=0",
+   "e_softdisc_4": "python fcase.py e_softdisc_4 case=softdisc rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=3,case=softdisc rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=8,case=softdisc rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=3,case=softdisc rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=8,case=softdisc rhob=3 mu=0.0005 dt=0.04 T=.8 vs=3,case=softdisc rhob=3 mu=0.0005 dt=0.04 T=.8 vs=8,case=softdisc rhob=10 mu=0.5 dt=0.04 T=.8 vs=3,case=softdisc rhob=10 mu=0.5 dt=0.04 T=.8 vs=8",
+   "e_softdisc_1": "python fcase.py e_softdisc_1 case=softdisc rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=3,case=softdisc rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=8,case=softdisc rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=3,case=softdisc rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=8,case=softdisc rhob=3 mu=0.0005 dt=0.01 T=.8 vs=3,case=softdisc rhob=3 mu=0.0005 dt=0.01 T=.8 vs=8,case=softdisc rhob=10 mu=0.5 dt=0.01 T=.8 vs=3,case=softdisc rhob=10 mu=0.5 dt=0.01 T=.8 vs=8",
+   "v_softdisc": "python fcase.py v_softdisc case=softdisc vol=bar h=.5 H=.25 dt=.02,case=softdisc vol=bar rhob=0.1 mu=0.05 dt=.04 T=.8 vs=3,case=softdisc vol=bar rhob=10 mu=0.5 dt=.04 T=.8 vs=3",
+   "e_softell_4": "python fcase.py e_softell_4 case=softell rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=3,case=softell rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=8,case=softell rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=3,case=softell rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=8,case=softell rhob=3 mu=0.0005 dt=0.04 T=.8 vs=3,case=softell rhob=3 mu=0.0005 dt=0.04 T=.8 vs=8,case=softell rhob=10 mu=0.5 dt=0.04 T=.8 vs=3,case=softell rhob=10 mu=0.5 dt=0.04 T=.8 vs=8",
+   "e_softell_1": "python fcase.py e_softell_1 case=softell rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=3,case=softell rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=8,case=softell rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=3,case=softell rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=8,case=softell rhob=3 mu=0.0005 dt=0.01 T=.8 vs=3,case=softell rhob=3 mu=0.0005 dt=0.01 T=.8 vs=8,case=softell rhob=10 mu=0.5 dt=0.01 T=.8 vs=3,case=softell rhob=10 mu=0.5 dt=0.01 T=.8 vs=8",
+   "v_softell": "python fcase.py v_softell case=softell vol=bar h=.5 H=.25 dt=.02,case=softell vol=bar rhob=0.1 mu=0.05 dt=.04 T=.8 vs=3,case=softell vol=bar rhob=10 mu=0.5 dt=.04 T=.8 vs=3",
+   "e_core_4": "python fcase.py e_core_4 case=core rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=3 ex=1,case=core rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=8 ex=1,case=core rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=3 ex=1,case=core rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=8 ex=1,case=core rhob=3 mu=0.0005 dt=0.04 T=.8 vs=3 ex=1,case=core rhob=3 mu=0.0005 dt=0.04 T=.8 vs=8 ex=1,case=core rhob=10 mu=0.5 dt=0.04 T=.8 vs=3 ex=1,case=core rhob=10 mu=0.5 dt=0.04 T=.8 vs=8 ex=1",
+   "e_core_1": "python fcase.py e_core_1 case=core rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=3 ex=1,case=core rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=8 ex=1,case=core rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=3 ex=1,case=core rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=8 ex=1,case=core rhob=3 mu=0.0005 dt=0.01 T=.8 vs=3 ex=1,case=core rhob=3 mu=0.0005 dt=0.01 T=.8 vs=8 ex=1,case=core rhob=10 mu=0.5 dt=0.01 T=.8 vs=3 ex=1,case=core rhob=10 mu=0.5 dt=0.01 T=.8 vs=8 ex=1",
+   "v_core": "python fcase.py v_core case=core vol=bar h=.5 H=.25 dt=.02 ex=1,case=core vol=bar rhob=0.1 mu=0.05 dt=.04 T=.8 vs=3 ex=1,case=core vol=bar rhob=10 mu=0.5 dt=.04 T=.8 vs=3 ex=1",
+   "e_twosoft_4": "python fcase.py e_twosoft_4 case=twosoft rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=3,case=twosoft rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=8,case=twosoft rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=3,case=twosoft rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=8,case=twosoft rhob=3 mu=0.0005 dt=0.04 T=.8 vs=3,case=twosoft rhob=3 mu=0.0005 dt=0.04 T=.8 vs=8,case=twosoft rhob=10 mu=0.5 dt=0.04 T=.8 vs=3,case=twosoft rhob=10 mu=0.5 dt=0.04 T=.8 vs=8",
+   "e_twosoft_1": "python fcase.py e_twosoft_1 case=twosoft rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=3,case=twosoft rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=8,case=twosoft rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=3,case=twosoft rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=8,case=twosoft rhob=3 mu=0.0005 dt=0.01 T=.8 vs=3,case=twosoft rhob=3 mu=0.0005 dt=0.01 T=.8 vs=8,case=twosoft rhob=10 mu=0.5 dt=0.01 T=.8 vs=3,case=twosoft rhob=10 mu=0.5 dt=0.01 T=.8 vs=8",
+   "v_twosoft": "python fcase.py v_twosoft case=twosoft vol=bar h=.5 H=.25 dt=.02,case=twosoft vol=bar rhob=0.1 mu=0.05 dt=.04 T=.8 vs=3,case=twosoft vol=bar rhob=10 mu=0.5 dt=.04 T=.8 vs=3",
+   "e_softrod_4": "python fcase.py e_softrod_4 case=softrod rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=3,case=softrod rhob=0.1 mu=0.0005 dt=0.04 T=.8 vs=8,case=softrod rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=3,case=softrod rhob=0.1 mu=0.05 dt=0.04 T=.8 vs=8,case=softrod rhob=3 mu=0.0005 dt=0.04 T=.8 vs=3,case=softrod rhob=3 mu=0.0005 dt=0.04 T=.8 vs=8,case=softrod rhob=10 mu=0.5 dt=0.04 T=.8 vs=3,case=softrod rhob=10 mu=0.5 dt=0.04 T=.8 vs=8",
+   "e_softrod_1": "python fcase.py e_softrod_1 case=softrod rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=3,case=softrod rhob=0.1 mu=0.0005 dt=0.01 T=.8 vs=8,case=softrod rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=3,case=softrod rhob=0.1 mu=0.05 dt=0.01 T=.8 vs=8,case=softrod rhob=3 mu=0.0005 dt=0.01 T=.8 vs=3,case=softrod rhob=3 mu=0.0005 dt=0.01 T=.8 vs=8,case=softrod rhob=10 mu=0.5 dt=0.01 T=.8 vs=3,case=softrod rhob=10 mu=0.5 dt=0.01 T=.8 vs=8",
+   "v_softrod": "python fcase.py v_softrod case=softrod vol=bar h=.5 H=.25 dt=.02,case=softrod vol=bar rhob=0.1 mu=0.05 dt=.04 T=.8 vs=3,case=softrod vol=bar rhob=10 mu=0.5 dt=.04 T=.8 vs=3"
+  },
+  "files": [
+   "cases.json",
+   "cases2.json",
+   "fcase.py",
+   "flu.py",
+   "fref.py",
+   "geo.py",
+   "law.py",
+   "ref.py",
+   "sf.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e15e5e63be07a001e36fc1ba4920da4b5d235f21911592c2d77446b322417625",
+   "seat_commit": "108bd20993a0a641ed9478a1f284f1bc77caedde",
+   "committed": "2026-12-25T11:51:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
