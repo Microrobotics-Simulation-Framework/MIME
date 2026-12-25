@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T01:32:25+00:00, committed before the probe ran: diag probe bkick-q8, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "code",
+  "arms": {
+   "k3d0": "mkdir -p out && python many.py \"out/m_disc_k3_o0.json shape=disc k=3 origin=0 t0=2 n=1280 every=4\"",
+   "k3d1": "mkdir -p out && python many.py \"out/m_disc_k3_o1.json shape=disc k=3 origin=1 t0=2 n=1280 every=4\"",
+   "k3d2": "mkdir -p out && python many.py \"out/m_disc_k3_o2.json shape=disc k=3 origin=2 t0=2 n=1280 every=4\"",
+   "k3d3": "mkdir -p out && python many.py \"out/m_disc_k3_o3.json shape=disc k=3 origin=3 t0=2 n=1280 every=4\"",
+   "k3d4": "mkdir -p out && python many.py \"out/m_disc_k3_o4.json shape=disc k=3 origin=4 t0=2 n=1280 every=4\"",
+   "k3d5": "mkdir -p out && python many.py \"out/m_disc_k3_o5.json shape=disc k=3 origin=5 t0=2 n=1280 every=4\"",
+   "k3d6": "mkdir -p out && python many.py \"out/m_disc_k3_o6.json shape=disc k=3 origin=6 t0=2 n=1280 every=4\"",
+   "k3d7": "mkdir -p out && python many.py \"out/m_disc_k3_o7.json shape=disc k=3 origin=7 t0=2 n=1280 every=4\"",
+   "k3d8": "mkdir -p out && python many.py \"out/m_disc_k3_o8.json shape=disc k=3 origin=8 t0=2 n=1280 every=4\"",
+   "k3d9": "mkdir -p out && python many.py \"out/m_disc_k3_o9.json shape=disc k=3 origin=9 t0=2 n=1280 every=4\""
+  },
+  "files": [
+   "cutk.py",
+   "many.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3d4274287919546cde6d1af63d5f686f410c55270229015b6b5c6a87a3b78ef2",
+   "seat_commit": "1d13e4a5c4b228bec4d2dc6f7057e054cefe520b",
+   "committed": "2026-12-25T01:15:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
