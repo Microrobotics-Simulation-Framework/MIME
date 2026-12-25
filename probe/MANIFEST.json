@@ -1,0 +1,17 @@
+[
+ {
+  "path": "fa.py",
+  "sha256_local": "cb2b5e598b5462bfc8f7f7bbc5d5d90a840164e583cedbe41b202994c8579b19",
+  "sha256_copied": "cb2b5e598b5462bfc8f7f7bbc5d5d90a840164e583cedbe41b202994c8579b19"
+ },
+ {
+  "path": "hb.py",
+  "sha256_local": "bfb668b50c6331ba68a78a6023a0ada2e3a765ad5d8e3b9a7808bd903b9be09d",
+  "sha256_copied": "bfb668b50c6331ba68a78a6023a0ada2e3a765ad5d8e3b9a7808bd903b9be09d"
+ },
+ {
+  "path": "hev.py",
+  "sha256_local": "fb258830b0bbbf0a69a4ab6aff6bcbc7dec60d0a442f44a5cbc203db24aa6ca6",
+  "sha256_copied": "fb258830b0bbbf0a69a4ab6aff6bcbc7dec60d0a442f44a5cbc203db24aa6ca6"
+ }
+]
