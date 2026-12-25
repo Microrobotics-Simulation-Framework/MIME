@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T02:55:52+00:00, committed before the probe ran: diag probe ecut-one, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ecut",
+  "arms": {
+   "one": "python e2d.py one out/one.json"
+  },
+  "files": [
+   "e2d.py",
+   "m2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "15007ca66a65cecc6f7c61590d9ff0ad30bb0d7ab412403d2de66bf7cd6fc05f",
+   "seat_commit": "d5cb6940aacb8347c998e5e10bf590335314f3d1",
+   "committed": "2026-12-25T02:53:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
