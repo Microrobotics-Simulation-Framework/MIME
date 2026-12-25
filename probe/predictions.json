@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T00:30:05+00:00, committed before the probe ran: diag probe gsdef-f, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gsdef",
+  "arms": {
+   "hp": "python run7.py hp > out/throat_hp.txt",
+   "sliver": "python run7.py sliver > out/sliver.txt"
+  },
+  "files": [
+   "gs2d.py",
+   "run7.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "108744c43b6a5458ad946677d4704d70df1b816c4cf9a1b6192a19ed42b09e45",
+   "seat_commit": "1adac1c0651a7a95dd858fb5ac42de9eb2192540",
+   "committed": "2026-12-25T00:30:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
