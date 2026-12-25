@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-25T03:46:12+00:00, committed before the probe ran: diag probe refbi-h, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refbi",
+  "arms": {
+   "h1": "mkdir -p out && python run.py capsule_001_0 6:0.8/3:1 7:1/3:1 7:0.8/3:1 && python run.py capsule_001_1 6:0.8/3:1 7:1/3:1 7:0.8/3:1",
+   "h2": "mkdir -p out && python run.py two_001_0 8:1.2/3:1 7:0.8/3:1 8:0.8/3:1 && python run.py two_001_1 8:1.2/3:1 7:0.8/3:1 8:0.8/3:1",
+   "h3": "mkdir -p out && python run.py c_ball_001 6:1/3:1 7:1.2/3:1 && python run.py c_ball_0003 6:1/3:1 6:1.2/3:1",
+   "h4": "mkdir -p out && python run.py ellipsoid_001_0 6:0.8/3:1 7:1/3:1 && python run.py ellipsoid_001_1 6:0.8/3:1 7:1/3:1"
+  },
+  "files": [
+   "bi.py",
+   "run.py",
+   "scenes.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d88891c6762b9f617740d21da37561ce3a8f9c68bb857a2da601ccbc113878a8",
+   "seat_commit": "f0e2f8d1bc451531ae718297f8b46cf3f3848d0b",
+   "committed": "2026-12-25T03:45:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
