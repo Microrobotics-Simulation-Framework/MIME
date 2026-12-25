@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-25T12:01:46+00:00, committed before the probe ran: diag probe carry2-g, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "carry2",
+  "arms": {
+   "gd0_12": "python fp.py gd0_12 a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=30 close=1 , a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=60 close=1 , a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=120 close=1",
+   "gd0_24": "python fp.py gd0_24 a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=30 close=1 , a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 close=1 , a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=120 close=1",
+   "gd0_48": "python fp.py gd0_48 a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 close=1",
+   "gcd0": "python ctl.py gcd0 a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 rule=R0 , a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 rule=R0 , a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 rule=TPG , a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 rule=TPG",
+   "grd0": "python bref.py grd0.json a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 nt=64 nr=16 spt=120 r1=0.015 , a=.12 b=.12 rhob=5 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 nt=96 nr=20 spt=240 r1=0.01",
+   "gd1_12": "python fp.py gd1_12 a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=30 close=1 , a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=60 close=1 , a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=120 close=1",
+   "gd1_24": "python fp.py gd1_24 a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=30 close=1 , a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 close=1 , a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=120 close=1",
+   "gd1_48": "python fp.py gd1_48 a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 close=1",
+   "gcd1": "python ctl.py gcd1 a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 rule=R0 , a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 rule=R0 , a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 rule=TPG , a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 rule=TPG",
+   "grd1": "python bref.py grd1.json a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 nt=64 nr=16 spt=120 r1=0.015 , a=.12 b=.12 rhob=5 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 nt=96 nr=20 spt=240 r1=0.01",
+   "gl0_12": "python fp.py gl0_12 a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=30 close=1 , a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=60 close=1 , a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=120 close=1",
+   "gl0_24": "python fp.py gl0_24 a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=30 close=1 , a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 close=1 , a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=120 close=1",
+   "gl0_48": "python fp.py gl0_48 a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 close=1",
+   "gcl0": "python ctl.py gcl0 a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 rule=R0 , a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 rule=R0 , a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 rule=TPG , a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 rule=TPG",
+   "grl0": "python bref.py grl0.json a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 nt=64 nr=16 spt=120 r1=0.015 , a=.12 b=.12 rhob=.3 mu=.0007 pin=0 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 nt=96 nr=20 spt=240 r1=0.01",
+   "gl1_12": "python fp.py gl1_12 a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=30 close=1 , a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=60 close=1 , a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=12 spt=120 close=1",
+   "gl1_24": "python fp.py gl1_24 a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=30 close=1 , a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 close=1 , a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=120 close=1",
+   "gl1_48": "python fp.py gl1_48 a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 close=1",
+   "gcl1": "python ctl.py gcl1 a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 rule=R0 , a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 rule=R0 , a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=24 spt=60 rule=TPG , a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 n=48 spt=60 rule=TPG",
+   "grl1": "python bref.py grl1.json a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 nt=64 nr=16 spt=120 r1=0.015 , a=.12 b=.12 rhob=.3 mu=.0007 pin=1 V=.06 ang=1.5707963 x0=.145 y0=.35 turns=.8 nt=96 nr=20 spt=240 r1=0.01"
+  },
+  "files": [
+   "bref.py",
+   "brig.py",
+   "ctl.py",
+   "cut2d.py",
+   "fp.py",
+   "lm.py",
+   "ref.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bd3ac7e24db17783a093339c7126fa4c3a0ddcc43eab903a5b75dcbc2cf60e55",
+   "seat_commit": "ce88b8aed948453db9da8079d0ec3f59255aaf85",
+   "committed": "2026-12-25T12:01:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
