@@ -1,0 +1,1 @@
+z0	python fcase.py z0 case=rod dt=.04 T=.4,case=core ex=1 T=.4,case=twosoft T=.4,case=swim ex=1 T=.4,case=spin h=.05 H=.025 dt=.1 T=.4 && python fref.py z0r.json case=tail hf=.3 amax=.5 dt=.08 T=.8 && python acase.py z0k case=rod h=.5 H=.25 dt=.04 T=.2 && python joint.py z0j ratio=1e6 h=1 dt=.08 T=.4 && python bref.py z0b turns=.1 spt=30
