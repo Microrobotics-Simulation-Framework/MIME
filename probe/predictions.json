@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-25T03:50:55+00:00, committed before the probe ran: diag probe amass-b, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "amass",
+  "arms": {
+   "r00": "mkdir -p out && python arm.py out free x:n8 b:vo:1:1e-10",
+   "r01": "mkdir -p out && python arm.py out free x:n11 f:48",
+   "r02": "mkdir -p out && python arm.py out free x:n17 b:vo:3:1e-9",
+   "r03": "mkdir -p out && python arm.py out free x:n21 b:ed:2:1e-6",
+   "r04": "mkdir -p out && python arm.py out free x:p7_0.03 a:0",
+   "r05": "mkdir -p out && python arm.py out free x:xa_z a:1",
+   "r06": "mkdir -p out && python arm.py out free x:xe_m9 a:2",
+   "r07": "mkdir -p out && python arm.py out free m:c:1:4 a:3",
+   "r08": "mkdir -p out && python arm.py out free m:d1:5:5 a:4",
+   "r09": "mkdir -p out && python arm.py out free b:ed:0:1e-9 a:5",
+   "r10": "mkdir -p out && python arm.py out free b:vi:0:1e-9 m:f1:6:5",
+   "r11": "mkdir -p out && python arm.py out free b:vo:0:1e-9 m:f2:6:5",
+   "o00": "mkdir -p out && python arm.py out out a:0 a:5 x:n21 b:vo:2:1e-6",
+   "o01": "mkdir -p out && python arm.py out out a:3 x:n17 m:d1:5:5 m:f1:6:5"
+  },
+  "files": [
+   "arm.py",
+   "boxrig.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "gcases.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5def79075a3cff6bb3a1a090052f212b1e7d1cee537a401b84a66ecd252e8c55",
+   "seat_commit": "2b8d9785a2abdbb506b03f73c319588d2e8ee8e2",
+   "committed": "2026-12-25T03:28:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
