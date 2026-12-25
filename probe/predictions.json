@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-25T03:04:33+00:00, committed before the probe ran: diag probe d1geo-x2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d1geo",
+  "arms": {
+   "y0": "mkdir -p out && python runset.py 52 box:0.03:1+--arm+weak:4+--seeds+1 box:0.03:1+--arm+weak:10+--seeds+1 box:0.03:1+--arm+both:10:1e-8+--seeds+1 mixed:0.03:3+--arm+weak:3+--seeds+1 mixed:0.03:3+--arm+kcut:1e-8:all+--seeds+1",
+   "y1": "mkdir -p out && python runset.py 52 box:0.03:1+--arm+weak:5+--seeds+1 box:0.03:1+--arm+both:5:1e-8+--seeds+1 mixed:0.03:3+--arm+weak:1+--seeds+1 mixed:0.03:3+--arm+kcut:1e-8:patch+--seeds+1 mixed:0.03:3+--arm+strong:5+--seeds+1"
+  },
+  "files": [
+   "cases.py",
+   "d2.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "m3.py",
+   "parts.py",
+   "runset.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7c0c5c20cb5af853f26f393477d854927cfbec749911c0c4cd2499542f8798ca",
+   "seat_commit": "13f2e065271b43aea10148e4d3f3204650de651e",
+   "committed": "2026-12-25T03:04:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
