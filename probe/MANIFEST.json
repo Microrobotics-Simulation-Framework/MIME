@@ -1,0 +1,12 @@
+[
+ {
+  "path": "cvd.py",
+  "sha256_local": "e5b2b070e7cb6dd71e518e87cc0b20706b194daf29d855b0f6b4e1434ff379a7",
+  "sha256_copied": "e5b2b070e7cb6dd71e518e87cc0b20706b194daf29d855b0f6b4e1434ff379a7"
+ },
+ {
+  "path": "fan.py",
+  "sha256_local": "f62c99dac3392db0f6108cf5470164fd7ebe17f28459022305b14440635827fe",
+  "sha256_copied": "f62c99dac3392db0f6108cf5470164fd7ebe17f28459022305b14440635827fe"
+ }
+]
