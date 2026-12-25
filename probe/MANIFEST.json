@@ -1,0 +1,32 @@
+[
+ {
+  "path": "iface.py",
+  "sha256_local": "c04208ce7c8fd6d32b7e9cf597ea48c252e7f76d544571e72c3b1f27150de0a3",
+  "sha256_copied": "c04208ce7c8fd6d32b7e9cf597ea48c252e7f76d544571e72c3b1f27150de0a3"
+ },
+ {
+  "path": "moves.py",
+  "sha256_local": "452ac1ac74ee1f31caa60bf9b99eab3c96065a4e42e18c661857856c267610fd",
+  "sha256_copied": "452ac1ac74ee1f31caa60bf9b99eab3c96065a4e42e18c661857856c267610fd"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "0a8f2df984cc48cd4acfc44e78f23b9055ad9d1c26bdc4415851272621d20ddf",
+  "sha256_copied": "0a8f2df984cc48cd4acfc44e78f23b9055ad9d1c26bdc4415851272621d20ddf"
+ },
+ {
+  "path": "zpot.py",
+  "sha256_local": "7a013a7e24bc904539848e3d761a4e9973121e9940a7b15292425b99b9c66bef",
+  "sha256_copied": "7a013a7e24bc904539848e3d761a4e9973121e9940a7b15292425b99b9c66bef"
+ },
+ {
+  "path": "zpot_kern.py",
+  "sha256_local": "03b1db9764e2f0c93e1fc6699d84d3edadd3d1c2496099207f16b927e2d8d687",
+  "sha256_copied": "03b1db9764e2f0c93e1fc6699d84d3edadd3d1c2496099207f16b927e2d8d687"
+ },
+ {
+  "path": "zpot_space.py",
+  "sha256_local": "edf5798a076a4c45adf2980561f6b2a770f654a27371d922218fce9dcce61f54",
+  "sha256_copied": "edf5798a076a4c45adf2980561f6b2a770f654a27371d922218fce9dcce61f54"
+ }
+]
