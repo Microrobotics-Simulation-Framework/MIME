@@ -1,0 +1,12 @@
+[
+ {
+  "path": "go.py",
+  "sha256_local": "d82868344d84fe4b5c8c5a8fca06decd82779da38036e32c56062e3ea0ff49d8",
+  "sha256_copied": "d82868344d84fe4b5c8c5a8fca06decd82779da38036e32c56062e3ea0ff49d8"
+ },
+ {
+  "path": "own.py",
+  "sha256_local": "13575530c6394db3b3399764eb303cadb176ffcb85d2469bb69faf10ec8ad172",
+  "sha256_copied": "13575530c6394db3b3399764eb303cadb176ffcb85d2469bb69faf10ec8ad172"
+ }
+]
