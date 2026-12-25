@@ -1,0 +1,9 @@
+q0v6	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=6 loop=0 pert=0 f:0 && python -W ignore sep.py out/a.jsonl vq=6 tf=2 loop=0 pert=0 f:0
+q0v8	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=8 loop=0 pert=0 f:0 && python -W ignore sep.py out/a.jsonl vq=8 tf=2 loop=0 pert=0 f:0
+q1v6	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=6 loop=0 pert=0 f:21 && python -W ignore sep.py out/a.jsonl vq=6 tf=2 loop=0 pert=0 f:21
+q1v8	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=8 loop=0 pert=0 f:21 && python -W ignore sep.py out/a.jsonl vq=8 tf=2 loop=0 pert=0 f:21
+q2v6	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=6 loop=0 pert=0 m:b:0:3 && python -W ignore sep.py out/a.jsonl vq=6 tf=2 loop=0 pert=0 m:b:0:3
+q2v8	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=8 loop=0 pert=0 m:b:0:3 && python -W ignore sep.py out/a.jsonl vq=8 tf=2 loop=0 pert=0 m:b:0:3
+q3v6	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=6 loop=0 pert=0 x:p14_0.01 && python -W ignore sep.py out/a.jsonl vq=6 tf=2 loop=0 pert=0 x:p14_0.01
+q3v8	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=8 loop=0 pert=0 x:p14_0.01 && python -W ignore sep.py out/a.jsonl vq=8 tf=2 loop=0 pert=0 x:p14_0.01
+q0v12	mkdir -p out && python -W ignore sep.py out/a.jsonl vq=12 loop=0 pert=0 f:0 && python -W ignore sep.py out/a.jsonl vq=12 tf=2 loop=0 pert=0 f:0
