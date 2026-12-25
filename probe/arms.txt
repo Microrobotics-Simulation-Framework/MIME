@@ -1,0 +1,12 @@
+c_disc
+c_softell
+c_twosoft
+c_joint
+c_core
+e_softdisc
+e_softell
+e_softrod
+e_core
+e_twosoft
+e_joint
+s_60
