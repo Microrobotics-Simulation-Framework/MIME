@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T08:17:58+00:00, committed before the probe ran: diag probe count3-d, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "count3",
+  "arms": {
+   "a": "python cnt.py out.jsonl plain lam=0.25 arms=E,Ea,E0,1,1s,2s,3s,G,Gs,T && python cnt.py out.jsonl sheet:1e-1 lam=0.25 arms=E,Ea,E0,1,1s,2s,3s,G,Gs,T",
+   "b": "python cnt.py out.jsonl sheet:1e-2 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl sheet:1e-4 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "c": "python cnt.py out.jsonl sheet:1e-6 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl sheet:1e-8 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "d": "python cnt.py out.jsonl sheett:1e-2 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl sheett:1e-4 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "e": "python cnt.py out.jsonl sheett:1e-6 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl sheett:1e-8 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "f": "python cnt.py out.jsonl body lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl film:0.1 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "g": "python cnt.py out.jsonl film:0.01 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl film:1e-4 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "h": "python cnt.py out.jsonl film2:0.1 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl film2:0.001 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "i": "python cnt.py out.jsonl film2:1e-5 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl throat:0.3 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "j": "python cnt.py out.jsonl throat:0.03 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl throat:0.003 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "k": "python cnt.py out.jsonl throatt:0.03 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T && python cnt.py out.jsonl throatt:0.003 lam=0.25 arms=E,Ea,E0,1,1s,G,Gs,T",
+   "l": "python cnt.py out.jsonl sheet:1e-6 dep=2 arms=E,E0 && python cnt.py out.jsonl sheett:1e-6 dep=2 arms=E,E0 && python cnt.py out.jsonl film2:0.001 dep=2 arms=E,E0 && python cnt.py out.jsonl throatt:0.003 dep=2 arms=E,E0",
+   "m": "python cnt.py out.jsonl plain H=5 lam=0.25 arms=E,1s,G,T",
+   "n": "python cnt.py out.jsonl sheet:1e-4 H=5 lam=0.25 arms=E,E0,1s,G,Gs,T",
+   "o": "python cnt.py out.jsonl ball:0.1:1 H=5 lam=0.25 arms=E,E0,1s,G,Gs,T && python cnt.py out.jsonl ball:0.01:4 H=5 lam=0.25 arms=E,E0,1s,G,Gs,T",
+   "p": "python cnt.py out.jsonl ball:0.001:2 H=5 lam=0.25 arms=E,E0,1s,G,Gs,T && python cnt.py out.jsonl ball:1:3 H=5 lam=0.25 arms=E,E0,1s,G,Gs,T",
+   "q": "python cnt.py out.jsonl plain sheet:1e-4 tau=1.5 lam=0.4 arms=E,1s,2s,Gs",
+   "r": "python cnt.py out.jsonl plain sheet:1e-4 tau=3 lam=0.25 arms=E,1s,Gs && python cnt.py out.jsonl sheet:1e-4 lam=0.5 arms=1s,2s"
+  },
+  "files": [
+   "boxrig.py",
+   "cnt.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2f85e7e82c0e69ee9e1fd8607b369cd1657a8c732f6cecd702ef12d4a07971d8",
+   "seat_commit": "3f83d1e1d5722928ad6e254e2a9c9f26a846629e",
+   "committed": "2026-12-25T08:17:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
