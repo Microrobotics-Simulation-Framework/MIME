@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-25T05:54:39+00:00, committed before the probe ran: diag probe one2d-1, 27 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "one2d",
+  "arms": {
+   "a_gas_05": "python sweep.py a_gas_05.json \"nu=0 G=2 mu=.05 rho_s=.1 steps=300 budget=1000\" \"nu=0 G=2 mu=.05 rho_s=1 steps=300 budget=1000\" \"nu=0 G=2 mu=.05 rho_s=10 steps=300 budget=1000\"",
+   "a_gas_0005": "python sweep.py a_gas_0005.json \"nu=0 G=2 mu=.0005 rho_s=.1 steps=300 budget=1000\" \"nu=0 G=2 mu=.0005 rho_s=1 steps=300 budget=1000\" \"nu=0 G=2 mu=.0005 rho_s=10 steps=300 budget=1000\"",
+   "a_rub_05": "python sweep.py a_rub_05.json \"nu=.3 mu=.05 rho_s=.1 steps=300 budget=1000\" \"nu=.3 mu=.05 rho_s=1 steps=300 budget=1000\" \"nu=.3 mu=.05 rho_s=10 steps=300 budget=1000\"",
+   "a_rub_0005": "python sweep.py a_rub_0005.json \"nu=.3 mu=.0005 rho_s=.1 steps=300 budget=1000\" \"nu=.3 mu=.0005 rho_s=1 steps=300 budget=1000\" \"nu=.3 mu=.0005 rho_s=10 steps=300 budget=1000\"",
+   "a_inc_05": "python sweep.py a_inc_05.json \"nu=.4999 mu=.05 rho_s=.1 steps=300 budget=1000\" \"nu=.4999 mu=.05 rho_s=1 steps=300 budget=1000\" \"nu=.4999 mu=.05 rho_s=10 steps=300 budget=1000\"",
+   "a_inc_0005": "python sweep.py a_inc_0005.json \"nu=.4999 mu=.0005 rho_s=.1 steps=300 budget=1000\" \"nu=.4999 mu=.0005 rho_s=1 steps=300 budget=1000\" \"nu=.4999 mu=.0005 rho_s=10 steps=300 budget=1000\"",
+   "a_met_05": "python sweep.py a_met_05.json \"soft=1e-8 mu=.05 rho_s=.1 steps=300 budget=1000\" \"soft=1e-8 mu=.05 rho_s=1 steps=300 budget=1000\" \"soft=1e-8 mu=.05 rho_s=10 steps=300 budget=1000\"",
+   "a_met_0005": "python sweep.py a_met_0005.json \"soft=1e-8 mu=.0005 rho_s=.1 steps=300 budget=1000\" \"soft=1e-8 mu=.0005 rho_s=1 steps=300 budget=1000\" \"soft=1e-8 mu=.0005 rho_s=10 steps=300 budget=1000\"",
+   "a_rig_05": "python sweep.py a_rig_05.json \"soft=0 mu=.05 rho_s=.1 steps=300 budget=1000\" \"soft=0 mu=.05 rho_s=1 steps=300 budget=1000\" \"soft=0 mu=.05 rho_s=10 steps=300 budget=1000\"",
+   "a_rig_0005": "python sweep.py a_rig_0005.json \"soft=0 mu=.0005 rho_s=.1 steps=300 budget=1000\" \"soft=0 mu=.0005 rho_s=1 steps=300 budget=1000\" \"soft=0 mu=.0005 rho_s=10 steps=300 budget=1000\"",
+   "b_rub_1": "python sweep.py b_rub_1.json \"nu=.3 H=3 steps=300 budget=900\" \"nu=.3 H=2 steps=300 budget=900\" \"nu=.3 H=.5 steps=300 budget=900\"",
+   "b_rub_2": "python sweep.py b_rub_2.json \"nu=.3 H=.25 steps=300 budget=1500\"",
+   "b_rub_3": "python sweep.py b_rub_3.json \"nu=.3 h=.5 H=2 steps=300 budget=1600\" \"nu=.3 h=.5 H=.5 steps=300 budget=1600\"",
+   "b_inc_1": "python sweep.py b_inc_1.json \"nu=.4999 H=3 steps=300 budget=900\" \"nu=.4999 H=2 steps=300 budget=900\" \"nu=.4999 H=.5 steps=300 budget=900\"",
+   "b_inc_2": "python sweep.py b_inc_2.json \"nu=.4999 H=.25 steps=300 budget=1500\"",
+   "b_inc_3": "python sweep.py b_inc_3.json \"nu=.4999 h=.5 H=2 steps=300 budget=1600\" \"nu=.4999 h=.5 H=.5 steps=300 budget=1600\"",
+   "b_met_1": "python sweep.py b_met_1.json \"soft=1e-8 H=3 steps=300 budget=900\" \"soft=1e-8 H=2 steps=300 budget=900\" \"soft=1e-8 H=.5 steps=300 budget=900\"",
+   "b_met_2": "python sweep.py b_met_2.json \"soft=1e-8 H=.25 steps=300 budget=1500\"",
+   "b_met_3": "python sweep.py b_met_3.json \"soft=1e-8 h=.5 H=2 steps=300 budget=1600\" \"soft=1e-8 h=.5 H=.5 steps=300 budget=1600\"",
+   "c_rub_1": "python sweep.py c_rub_1.json \"nu=.3 dt=.16 T=4 budget=1500\" \"nu=.3 dt=.08 T=4 budget=1500\" \"nu=.3 dt=.04 T=4 budget=1500\" \"nu=.3 dt=.02 T=4 budget=1500\"",
+   "c_rub_2": "python sweep.py c_rub_2.json \"nu=.3 dt=.01 T=4 budget=3000\"",
+   "c_inc_1": "python sweep.py c_inc_1.json \"nu=.4999 dt=.16 T=4 budget=1500\" \"nu=.4999 dt=.08 T=4 budget=1500\" \"nu=.4999 dt=.04 T=4 budget=1500\" \"nu=.4999 dt=.02 T=4 budget=1500\"",
+   "c_inc_2": "python sweep.py c_inc_2.json \"nu=.4999 dt=.01 T=4 budget=3000\"",
+   "c_rig_1": "python sweep.py c_rig_1.json \"soft=0 dt=.16 T=4 budget=1500\" \"soft=0 dt=.08 T=4 budget=1500\" \"soft=0 dt=.04 T=4 budget=1500\" \"soft=0 dt=.02 T=4 budget=1500\"",
+   "c_rig_2": "python sweep.py c_rig_2.json \"soft=0 dt=.01 T=4 budget=3000\"",
+   "e_1": "python sweep.py e_1.json \"soft=0 steps=50\" \"soft=1e-12 steps=50\" \"soft=1e-11 steps=50\" \"soft=1e-10 steps=50\" \"soft=1e-9 steps=50\" \"soft=1e-8 steps=50\" \"soft=1e-7 steps=50\" \"soft=1e-6 steps=50\" \"soft=1e-5 steps=50\" \"soft=1e-4 steps=50\" \"soft=1e-3 steps=50\" \"soft=1e-2 steps=50\" \"soft=1e-1 steps=50\" \"soft=1 steps=50\"",
+   "f_1": "python sweep.py f_1.json \"factor=0 steps=50\" \"nu=.4999 factor=0 steps=50\" \"soft=0 factor=0 steps=50\" \"over=0 steps=50 mu=.0005\" \"nu=.4999 over=0 steps=50 mu=.0005\" \"soft=0 over=0 steps=50 mu=.0005\" \"law=nh both=1 steps=50\" \"law=nh both=1 steps=50 nu=.4999\" \"law=nh both=0 steps=50\" \"law=nh both=0 steps=50 nu=.4999\""
+  },
+  "files": [
+   "cases.py",
+   "one2.py",
+   "reg.py",
+   "solid.py",
+   "sweep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "87d23fac3278468a0c2a15e921e31976792c63e285ddb68237f8fe8f95641ec5",
+   "seat_commit": "a8c0f88b38071919d56309e8d5c9d164898fbce3",
+   "committed": "2026-12-25T05:53:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
