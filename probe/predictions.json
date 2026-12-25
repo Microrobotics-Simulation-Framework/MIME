@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-25T08:57:05+00:00, committed before the probe ran: diag probe rows2-ev, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rows2",
+  "arms": {
+   "capdisc": "python ev.py capdisc P 0 8 0 30  && python ev.py capdisc P 0 16 0 12  && python ev.py capdisc F 0.1 8 0 30  && python ev.py capdisc F 0.1 16 0 12  && python ev.py capdisc F 0.1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capdisc F 0.1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capdisc F 0.01 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capdisc F 0.01 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capdisc F 1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capdisc F 1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capdisc F 10 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capdisc F 10 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capdisc F 0.01 8 0 6 && python ev.py capdisc F 1 8 0 6 && python ev.py capdisc F 10 8 0 6",
+   "capdisc32": "python ev.py capdisc F .1 32 0 8  && python ev.py capdisc F .1 32 0 8 '{\"rep\":\"R3\"}'",
+   "capell": "python ev.py capell P 0 8 0 30  && python ev.py capell P 0 16 0 12  && python ev.py capell F 0.1 8 0 30  && python ev.py capell F 0.1 16 0 12  && python ev.py capell F 0.1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capell F 0.1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capell F 0.01 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capell F 0.01 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capell F 1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capell F 1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capell F 10 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capell F 10 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capell F 0.01 8 0 6 && python ev.py capell F 1 8 0 6 && python ev.py capell F 10 8 0 6",
+   "capell32": "python ev.py capell F .1 32 0 8  && python ev.py capell F .1 32 0 8 '{\"rep\":\"R3\"}'",
+   "capbox": "python ev.py capbox P 0 8 0 30  && python ev.py capbox P 0 16 0 12  && python ev.py capbox F 0.1 8 0 30  && python ev.py capbox F 0.1 16 0 12  && python ev.py capbox F 0.1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capbox F 0.1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capbox F 0.01 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capbox F 0.01 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capbox F 1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capbox F 1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capbox F 10 8 0 30 '{\"rep\":\"R3\"}' && python ev.py capbox F 10 16 0 12 '{\"rep\":\"R3\"}' && python ev.py capbox F 0.01 8 0 6 && python ev.py capbox F 1 8 0 6 && python ev.py capbox F 10 8 0 6",
+   "capbox32": "python ev.py capbox F .1 32 0 8  && python ev.py capbox F .1 32 0 8 '{\"rep\":\"R3\"}'",
+   "ptdisc": "python ev.py ptdisc P 0 8 0 30  && python ev.py ptdisc P 0 16 0 12  && python ev.py ptdisc F 0.1 8 0 30  && python ev.py ptdisc F 0.1 16 0 12  && python ev.py ptdisc F 0.1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py ptdisc F 0.1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py ptdisc F 0.01 8 0 30 '{\"rep\":\"R3\"}' && python ev.py ptdisc F 0.01 16 0 12 '{\"rep\":\"R3\"}' && python ev.py ptdisc F 1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py ptdisc F 1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py ptdisc F 10 8 0 30 '{\"rep\":\"R3\"}' && python ev.py ptdisc F 10 16 0 12 '{\"rep\":\"R3\"}' && python ev.py ptdisc F 0.01 8 0 6 && python ev.py ptdisc F 1 8 0 6 && python ev.py ptdisc F 10 8 0 6",
+   "ptdisc32": "python ev.py ptdisc F .1 32 0 8  && python ev.py ptdisc F .1 32 0 8 '{\"rep\":\"R3\"}'",
+   "ptell": "python ev.py ptell P 0 8 0 30  && python ev.py ptell P 0 16 0 12  && python ev.py ptell F 0.1 8 0 30  && python ev.py ptell F 0.1 16 0 12  && python ev.py ptell F 0.1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py ptell F 0.1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py ptell F 0.01 8 0 30 '{\"rep\":\"R3\"}' && python ev.py ptell F 0.01 16 0 12 '{\"rep\":\"R3\"}' && python ev.py ptell F 1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py ptell F 1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py ptell F 10 8 0 30 '{\"rep\":\"R3\"}' && python ev.py ptell F 10 16 0 12 '{\"rep\":\"R3\"}' && python ev.py ptell F 0.01 8 0 6 && python ev.py ptell F 1 8 0 6 && python ev.py ptell F 10 8 0 6",
+   "ptell32": "python ev.py ptell F .1 32 0 8  && python ev.py ptell F .1 32 0 8 '{\"rep\":\"R3\"}'",
+   "flat": "python ev.py flat P 0 8 0 30  && python ev.py flat P 0 16 0 12  && python ev.py flat F 0.1 8 0 30  && python ev.py flat F 0.1 16 0 12  && python ev.py flat F 0.1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py flat F 0.1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py flat F 0.01 8 0 30 '{\"rep\":\"R3\"}' && python ev.py flat F 0.01 16 0 12 '{\"rep\":\"R3\"}' && python ev.py flat F 1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py flat F 1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py flat F 10 8 0 30 '{\"rep\":\"R3\"}' && python ev.py flat F 10 16 0 12 '{\"rep\":\"R3\"}' && python ev.py flat F 0.01 8 0 6 && python ev.py flat F 1 8 0 6 && python ev.py flat F 10 8 0 6",
+   "flat32": "python ev.py flat F .1 32 0 8  && python ev.py flat F .1 32 0 8 '{\"rep\":\"R3\"}'",
+   "plate": "python ev.py plate P 0 8 0 30  && python ev.py plate P 0 16 0 12  && python ev.py plate F 0.1 8 0 30  && python ev.py plate F 0.1 16 0 12  && python ev.py plate F 0.1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py plate F 0.1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py plate F 0.01 8 0 30 '{\"rep\":\"R3\"}' && python ev.py plate F 0.01 16 0 12 '{\"rep\":\"R3\"}' && python ev.py plate F 1 8 0 30 '{\"rep\":\"R3\"}' && python ev.py plate F 1 16 0 12 '{\"rep\":\"R3\"}' && python ev.py plate F 10 8 0 30 '{\"rep\":\"R3\"}' && python ev.py plate F 10 16 0 12 '{\"rep\":\"R3\"}' && python ev.py plate F 0.01 8 0 6 && python ev.py plate F 1 8 0 6 && python ev.py plate F 10 8 0 6",
+   "plate32": "python ev.py plate F .1 32 0 8  && python ev.py plate F .1 32 0 8 '{\"rep\":\"R3\"}'"
+  },
+  "files": [
+   "ev.py",
+   "f2.py",
+   "rep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8d1bae6314624ec6b72d397b5c6ee7c06010c46de630488986323f54898e50a2",
+   "seat_commit": "02a14ed3fbc22fe9c6048e2c0070d9f0dc63e04e",
+   "committed": "2026-12-25T08:57:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
