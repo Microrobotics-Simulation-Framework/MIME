@@ -1,0 +1,54 @@
+{
+ "written": "2026-12-25T14:52:58+00:00, committed before the probe ran: diag probe zlab-q, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zlab",
+  "arms": {
+   "q0-V": "python quad.py box5:.1:1 V",
+   "q0-P": "python quad.py box5:.1:1 P",
+   "q1-V": "python quad.py box5:.001:1 V",
+   "q1-P": "python quad.py box5:.001:1 P",
+   "q2-V": "python quad.py chamber:.01:1 V",
+   "q2-P": "python quad.py chamber:.01:1 P",
+   "q3-V": "python quad.py plates:.01:1 V",
+   "q3-P": "python quad.py plates:.01:1 P",
+   "q4-V": "python quad.py edge:.01:1 V",
+   "q4-P": "python quad.py edge:.01:1 P",
+   "q5-V": "python quad.py comb:.03:1 V",
+   "q5-P": "python quad.py comb:.03:1 P",
+   "q6-V": "python quad.py far:24:1 V",
+   "q6-P": "python quad.py far:24:1 P",
+   "q7-V": "python quad.py box5:.01:.5 V",
+   "q7-P": "python quad.py box5:.01:.5 P"
+  },
+  "files": [
+   "err0.py",
+   "jet.py",
+   "quad.py",
+   "rim.py",
+   "scene.py",
+   "zl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e4836170440181efdf2185075be410a8eb96611ec773f7f583d32e98f4ba46a2",
+   "seat_commit": "a6b403d4479bfe683c3d1813757b529598768c1a",
+   "committed": "2026-12-25T14:52:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
