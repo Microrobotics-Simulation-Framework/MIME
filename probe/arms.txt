@@ -1,0 +1,14 @@
+seal0
+seal1
+seal2
+seal3
+shut-ox
+shut-ox2
+tri-own
+tri-spl
+tri-pres
+tri-fine
+box-pres
+fast-pres
+plate-fine
+gap-fine
