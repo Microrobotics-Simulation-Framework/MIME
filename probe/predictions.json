@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T06:33:06+00:00, committed before the probe ran: diag probe tip3-t, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tip3",
+  "arms": {
+   "slab": "mkdir -p out && python toy.py slab 20 > out/slab.jsonl",
+   "sq": "mkdir -p out && python toy.py sq 20 > out/sq.jsonl"
+  },
+  "files": [
+   "toy.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4f29ea24dc5e3158a2785527e696bb5ef9835b7d131578aeab533115a9035729",
+   "seat_commit": "e263e5ffecd2bc61237e58bc757c2b39fb52b449",
+   "committed": "2026-12-25T06:32:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
