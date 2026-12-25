@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-25T08:31:54+00:00, committed before the probe ran: diag probe bnvatt-p, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bnvatt",
+  "arms": {
+   "pl0": "python plat.py 0 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 1 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 0 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 1 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl2": "python plat.py 2 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 3 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 2 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 3 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl4": "python plat.py 4 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 5 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 4 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 5 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl6": "python plat.py 6 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 7 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 6 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 7 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl8": "python plat.py 8 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 9 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 8 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 9 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl10": "python plat.py 10 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 11 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 10 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 11 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl12": "python plat.py 12 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 13 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 12 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 13 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl14": "python plat.py 14 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 15 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 14 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 15 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl16": "python plat.py 16 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 17 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 16 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 17 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl18": "python plat.py 18 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 19 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 18 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 19 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl20": "python plat.py 20 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 21 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 20 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 21 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2",
+   "pl22": "python plat.py 22 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 23 none,two,twoL,twovk,twovkL 2e-4 .01 -.02,-.005,-.001,.001,.005,.02 aligned 1 && python plat.py 22 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2 && python plat.py 23 none,two,twoL,twovk 2e-4 .01 -.005,-.001,.001,.005 aligned 2"
+  },
+  "files": [
+   "bx.py",
+   "ev.py",
+   "mot.py",
+   "plat.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0f67ba3f357de71cd630fffe51d47ebc3db513de383517fc15f1f6738cde299e",
+   "seat_commit": "18c50dba6951a7a204e676e0fb5ffd64164510d8",
+   "committed": "2026-12-25T08:31:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
