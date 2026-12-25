@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-25T22:12:11+00:00, committed before the probe ran: diag probe r4score1-r1, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r",
+  "arms": {
+   "a00": "python run.py coder rest 1591673979 fir00,fir16,fir32,slr12,slr28,edr08,thr00,thr16,clr02,clr18,bir10,ror08,por06,mar04,mar20 .5,.4",
+   "a01": "python run.py coder rest 1591673979 fir01,fir17,fir33,slr13,slr29,edr09,thr01,thr17,clr03,clr19,bir11,ror09,por07,mar05,mar21 .5,.4",
+   "a02": "python run.py coder rest 1591673979 fir02,fir18,fir34,slr14,slr30,edr10,thr02,thr18,clr04,clr20,bir12,ror10,por08,mar06,mar22 .5,.4",
+   "a03": "python run.py coder rest 1591673979 fir03,fir19,fir35,slr15,slr31,edr11,thr03,thr19,clr05,clr21,bir13,ror11,por09,mar07,mar23 .5,.4",
+   "a04": "python run.py coder rest 1591673979 fir04,fir20,slr00,slr16,slr32,edr12,thr04,thr20,clr06,clr22,bir14,ror12,por10,mar08,mar24 .5,.4",
+   "a05": "python run.py coder rest 1591673979 fir05,fir21,slr01,slr17,slr33,edr13,thr05,thr21,clr07,clr23,bir15,ror13,por11,mar09,mar25 .5,.4",
+   "a06": "python run.py coder rest 1591673979 fir06,fir22,slr02,slr18,slr34,edr14,thr06,thr22,clr08,bir00,bir16,ror14,por12,mar10,mar26 .5,.4",
+   "a07": "python run.py coder rest 1591673979 fir07,fir23,slr03,slr19,slr35,edr15,thr07,thr23,clr09,bir01,bir17,ror15,por13,mar11,mar27 .5,.4",
+   "a08": "python run.py coder rest 1591673979 fir08,fir24,slr04,slr20,edr00,edr16,thr08,thr24,clr10,bir02,ror00,ror16,por14,mar12,mar28 .5,.4",
+   "a09": "python run.py coder rest 1591673979 fir09,fir25,slr05,slr21,edr01,edr17,thr09,thr25,clr11,bir03,ror01,ror17,por15,mar13,mar29 .5,.4",
+   "a10": "python run.py coder rest 1591673979 fir10,fir26,slr06,slr22,edr02,edr18,thr10,thr26,clr12,bir04,ror02,por00,por16,mar14 .5,.4",
+   "a11": "python run.py coder rest 1591673979 fir11,fir27,slr07,slr23,edr03,edr19,thr11,thr27,clr13,bir05,ror03,por01,por17,mar15 .5,.4",
+   "a12": "python run.py coder rest 1591673979 fir12,fir28,slr08,slr24,edr04,edr20,thr12,thr28,clr14,bir06,ror04,por02,mar00,mar16 .5,.4",
+   "a13": "python run.py coder rest 1591673979 fir13,fir29,slr09,slr25,edr05,edr21,thr13,thr29,clr15,bir07,ror05,por03,mar01,mar17 .5,.4",
+   "a14": "python run.py coder rest 1591673979 fir14,fir30,slr10,slr26,edr06,edr22,thr14,clr00,clr16,bir08,ror06,por04,mar02,mar18 .5,.4",
+   "a15": "python run.py coder rest 1591673979 fir15,fir31,slr11,slr27,edr07,edr23,thr15,clr01,clr17,bir09,ror07,por05,mar03,mar19 .5,.4"
+  },
+  "files": [
+   "codem.py",
+   "coder.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "mine.py",
+   "ref.py",
+   "run.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5c395f5e64762240395924639b34ee9ce22b17e00d0b717c86a71aaf8982617e",
+   "seat_commit": "8aa7acb6cea99abbb9cc17d217f9b557c33ccd5d",
+   "committed": "2026-12-25T22:11:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
