@@ -1,0 +1,91 @@
+{
+ "written": "2026-12-25T12:59:37+00:00, committed before the probe ran: diag probe d3s2-i2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "z0": "python itl.py out/z0.jsonl disc 3 0.1 1 ; python itl.py out/z0.jsonl disc 3 0.1 2 ; python itl.py out/z0.jsonl disc 3 0.1 1 keep",
+   "z1": "python itl.py out/z1.jsonl disc 3 0.03 1 ; python itl.py out/z1.jsonl disc 3 0.03 2 ; python itl.py out/z1.jsonl disc 3 0.03 1 keep",
+   "z2": "python itl.py out/z2.jsonl disc 3 0.01 1 ; python itl.py out/z2.jsonl disc 3 0.01 2 ; python itl.py out/z2.jsonl disc 3 0.01 1 noleaf ; python itl.py out/z2.jsonl disc 3 0.01 1 one ; python itl.py out/z2.jsonl disc 3 0.01 1 keep",
+   "z3": "python itl.py out/z3.jsonl disc 3 0.003 1 ; python itl.py out/z3.jsonl disc 3 0.003 2 ; python itl.py out/z3.jsonl disc 3 0.003 1 keep",
+   "z4": "python itl.py out/z4.jsonl disc 3 0.001 1 ; python itl.py out/z4.jsonl disc 3 0.001 2 ; python itl.py out/z4.jsonl disc 3 0.001 1 keep",
+   "z5": "python itl.py out/z5.jsonl flat 2 0.1 1 ; python itl.py out/z5.jsonl flat 2 0.1 2 ; python itl.py out/z5.jsonl flat 2 0.1 1 keep",
+   "z6": "python itl.py out/z6.jsonl flat 2 0.03 1 ; python itl.py out/z6.jsonl flat 2 0.03 2 ; python itl.py out/z6.jsonl flat 2 0.03 1 keep",
+   "z7": "python itl.py out/z7.jsonl flat 2 0.01 1 ; python itl.py out/z7.jsonl flat 2 0.01 2 ; python itl.py out/z7.jsonl flat 2 0.01 1 noleaf ; python itl.py out/z7.jsonl flat 2 0.01 1 one ; python itl.py out/z7.jsonl flat 2 0.01 1 keep",
+   "z8": "python itl.py out/z8.jsonl flat 2 0.003 1 ; python itl.py out/z8.jsonl flat 2 0.003 2 ; python itl.py out/z8.jsonl flat 2 0.003 1 keep",
+   "z9": "python itl.py out/z9.jsonl box 2 0.1 1 ; python itl.py out/z9.jsonl box 2 0.1 2 ; python itl.py out/z9.jsonl box 2 0.1 1 keep",
+   "z10": "python itl.py out/z10.jsonl box 2 0.03 1 ; python itl.py out/z10.jsonl box 2 0.03 2 ; python itl.py out/z10.jsonl box 2 0.03 1 keep",
+   "z11": "python itl.py out/z11.jsonl box 2 0.01 1 ; python itl.py out/z11.jsonl box 2 0.01 2 ; python itl.py out/z11.jsonl box 2 0.01 1 noleaf ; python itl.py out/z11.jsonl box 2 0.01 1 one ; python itl.py out/z11.jsonl box 2 0.01 1 keep",
+   "z12": "python itl.py out/z12.jsonl thread 0 0.1 1 ; python itl.py out/z12.jsonl thread 0 0.1 2 ; python itl.py out/z12.jsonl thread 0 0.1 1 keep",
+   "z13": "python itl.py out/z13.jsonl thread 0 0.01 1 ; python itl.py out/z13.jsonl thread 0 0.01 2 ; python itl.py out/z13.jsonl thread 0 0.01 1 noleaf ; python itl.py out/z13.jsonl thread 0 0.01 1 one ; python itl.py out/z13.jsonl thread 0 0.01 1 keep",
+   "z14": "python itl.py out/z14.jsonl thread 0 0.001 1 ; python itl.py out/z14.jsonl thread 0 0.001 2 ; python itl.py out/z14.jsonl thread 0 0.001 1 keep",
+   "z15": "python itl.py out/z15.jsonl disc 3 0.0001 1 ; python itl.py out/z15.jsonl disc 3 0.0001 2"
+  },
+  "files": [
+   "bie.py",
+   "bieq.py",
+   "bnd.py",
+   "bndf.py",
+   "cases25.py",
+   "conv.py",
+   "exact.py",
+   "film.py",
+   "fresh.py",
+   "front.py",
+   "geo.py",
+   "go.py",
+   "itl.py",
+   "jobs.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "pot2.py",
+   "pot3.py",
+   "refq.py",
+   "run.py",
+   "set4.py",
+   "sets3.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "49b0cceceae15c5668c3277d210e727255963788fa478809ffaebf08e78c622c",
+   "seat_commit": "eb47509df82f3ea4461f3a51c21cfd3f906f29c7",
+   "committed": "2026-12-25T12:59:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
