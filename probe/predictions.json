@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-25T19:43:04+00:00, committed before the probe ran: diag probe r4propt-4, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4propt",
+  "arms": {
+   "y-3.125e-5-1": "python gen.py film3 Pen 3.125e-5 1e6 10 1 64,96 > out.txt 2>&1",
+   "y-3.125e-5-10": "python gen.py film3 Pen 3.125e-5 1e6 10 10 64,96 > out.txt 2>&1",
+   "y-3.125e-5-0.1": "python gen.py film3 Pen 3.125e-5 1e6 10 0.1 64,96 > out.txt 2>&1",
+   "y-3.125e-4-1": "python gen.py film3 Pen 3.125e-4 1e6 10 1 64,96 > out.txt 2>&1",
+   "y-3.125e-4-10": "python gen.py film3 Pen 3.125e-4 1e6 10 10 64,96 > out.txt 2>&1",
+   "y-3.125e-4-0.1": "python gen.py film3 Pen 3.125e-4 1e6 10 0.1 64,96 > out.txt 2>&1",
+   "y-3.125e-3-1": "python gen.py film3 Pen 3.125e-3 1e6 10 1 64,96 > out.txt 2>&1",
+   "y-3.125e-3-10": "python gen.py film3 Pen 3.125e-3 1e6 10 10 64,96 > out.txt 2>&1",
+   "y-3.125e-3-0.1": "python gen.py film3 Pen 3.125e-3 1e6 10 0.1 64,96 > out.txt 2>&1",
+   "y-1.5625e-2-1": "python gen.py film3 Pen 1.5625e-2 1e6 10 1 64,96 > out.txt 2>&1",
+   "y-1.5625e-2-10": "python gen.py film3 Pen 1.5625e-2 1e6 10 10 64,96 > out.txt 2>&1",
+   "y-1.5625e-2-0.1": "python gen.py film3 Pen 1.5625e-2 1e6 10 0.1 64,96 > out.txt 2>&1",
+   "y-fs-16-16": "python gen.py fshift L 0 16 wide2 16 > out.txt 2>&1",
+   "y-fs-16-32": "python gen.py fshift L 0 16 wide2 32 > out.txt 2>&1",
+   "y-fs-24-16": "python gen.py fshift L 0 24 wide2 16 > out.txt 2>&1",
+   "y-fs-24-32": "python gen.py fshift L 0 24 wide2 32 > out.txt 2>&1"
+  },
+  "files": [
+   "av.py",
+   "gen.py",
+   "gf.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0bd4f39dc2b4a32fe701ade4cdb058144b4b7290c9963d1dec3fa81e11144ca8",
+   "seat_commit": "97c0e3df861e48f9dd9ded257f1722ff795cb5f9",
+   "committed": "2026-12-25T19:43:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
