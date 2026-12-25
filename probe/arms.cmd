@@ -1,0 +1,17 @@
+p1f50z31	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 31 60 1:3
+p1f59z31	python -W ignore run.py o.json plate 0.1 1 59 5:3:0.3 31 60 1:3
+p1f50z32	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 32 60 1:3
+p1f59z32	python -W ignore run.py o.json plate 0.1 1 59 5:3:0.3 32 60 1:3
+p1f50z33	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 33 60 1:3
+p1f59z33	python -W ignore run.py o.json plate 0.1 1 59 5:3:0.3 33 60 1:3
+p1n50z31	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 31 40 0
+p1n59z31	python -W ignore run.py o.json plate 0.1 1 59 5:3:0.3 31 40 0
+p1n59z32	python -W ignore run.py o.json plate 0.1 1 59 5:3:0.3 32 40 0
+p1n86z31	python -W ignore run.py o.json plate 0.1 1 86 5:3:0.3 31 40 0
+p1n53zz31	python -W ignore run.py o.json plate 0.1 1 53z 5:3:0.3 31 40 0
+p1n53tz31	python -W ignore run.py o.json plate 0.1 1 53t 5:3:0.3 31 40 0
+p2f50z31	python -W ignore run.py o.json plate 0.01 1 50 5:3:0.3 31 60 1:3
+p2f59z31	python -W ignore run.py o.json plate 0.01 1 59 5:3:0.3 31 60 1:3
+p2f59z32	python -W ignore run.py o.json plate 0.01 1 59 5:3:0.3 32 60 1:3
+bf50z31	python -W ignore run.py o.json ball 0.1 1 50 4:3:0.3 31 60 1:3
+bf59z31	python -W ignore run.py o.json ball 0.1 1 59 4:3:0.3 31 60 1:3
