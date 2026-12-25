@@ -1,0 +1,8 @@
+spin_h05_H025_d02_P
+spin_h05_H025_d02_V
+gasl_h05_H025_d02_P
+gasl_h05_H025_d02_V
+por2_h05_H025_d02_P
+por2_h05_H025_d02_V
+porh_h05_H025_d02_P
+porh_h05_H025_d02_V
