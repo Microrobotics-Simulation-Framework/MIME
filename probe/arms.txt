@@ -1,0 +1,12 @@
+nu3_p0_d04
+nu3_p0_d02
+nu4_p0_d04
+nu4_p0_d02
+nu5_p0_d04
+nu5_p0_d02
+nu3_p1_d04
+nu3_p1_d02
+nu4_p1_d04
+nu4_p1_d02
+nu5_p1_d04
+nu5_p1_d02

@@ -1,0 +1,12 @@
+nu3_p0_d04	python cases.py nu3_p0_d04.json S6d.soft0.4999 --pose 0 --set nu=.499,dt=.04,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu3_p0_d02	python cases.py nu3_p0_d02.json S6d.soft0.4999 --pose 0 --set nu=.499,dt=.02,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu4_p0_d04	python cases.py nu4_p0_d04.json S6d.soft0.4999 --pose 0 --set nu=.4999,dt=.04,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu4_p0_d02	python cases.py nu4_p0_d02.json S6d.soft0.4999 --pose 0 --set nu=.4999,dt=.02,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu5_p0_d04	python cases.py nu5_p0_d04.json S6d.soft0.4999 --pose 0 --set nu=.49999,dt=.04,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu5_p0_d02	python cases.py nu5_p0_d02.json S6d.soft0.4999 --pose 0 --set nu=.49999,dt=.02,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu3_p1_d04	python cases.py nu3_p1_d04.json S6d.soft0.4999 --pose 1 --set nu=.499,dt=.04,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu3_p1_d02	python cases.py nu3_p1_d02.json S6d.soft0.4999 --pose 1 --set nu=.499,dt=.02,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu4_p1_d04	python cases.py nu4_p1_d04.json S6d.soft0.4999 --pose 1 --set nu=.4999,dt=.04,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu4_p1_d02	python cases.py nu4_p1_d02.json S6d.soft0.4999 --pose 1 --set nu=.4999,dt=.02,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu5_p1_d04	python cases.py nu5_p1_d04.json S6d.soft0.4999 --pose 1 --set nu=.49999,dt=.04,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
+nu5_p1_d02	python cases.py nu5_p1_d02.json S6d.soft0.4999 --pose 1 --set nu=.49999,dt=.02,H=.5,patch=0,null=0,log=5,threads=1,budget=3000
