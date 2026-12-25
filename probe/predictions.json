@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-25T10:25:48+00:00, committed before the probe ran: diag probe fxatt-m, 26 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fxatt",
+  "arms": {
+   "m_osc_D_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py osc D 1 $n out/m_osc_D_1_$n.json; done",
+   "m_osc_D_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py osc D 0.5 $n out/m_osc_D_0.5_$n.json; done",
+   "m_osc_U_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py osc U 1 $n out/m_osc_U_1_$n.json; done",
+   "m_osc_U_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py osc U 0.5 $n out/m_osc_U_0.5_$n.json; done",
+   "m_osc_S_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py osc S 1 $n out/m_osc_S_1_$n.json; done",
+   "m_osc_S_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py osc S 0.5 $n out/m_osc_S_0.5_$n.json; done",
+   "m_lid_D_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py lid D 1 $n out/m_lid_D_1_$n.json; done",
+   "m_lid_D_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py lid D 0.5 $n out/m_lid_D_0.5_$n.json; done",
+   "m_lid_U_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py lid U 1 $n out/m_lid_U_1_$n.json; done",
+   "m_lid_U_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py lid U 0.5 $n out/m_lid_U_0.5_$n.json; done",
+   "m_lid_S_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py lid S 1 $n out/m_lid_S_1_$n.json; done",
+   "m_lid_S_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py lid S 0.5 $n out/m_lid_S_0.5_$n.json; done",
+   "m_tip_D_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py tip D 1 $n out/m_tip_D_1_$n.json; done",
+   "m_tip_D_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py tip D 0.5 $n out/m_tip_D_0.5_$n.json; done",
+   "m_tip_U_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py tip U 1 $n out/m_tip_U_1_$n.json; done",
+   "m_tip_S_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py tip S 1 $n out/m_tip_S_1_$n.json; done",
+   "m_pair_D_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py pair D 1 $n out/m_pair_D_1_$n.json; done",
+   "m_pair_D_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py pair D 0.5 $n out/m_pair_D_0.5_$n.json; done",
+   "m_pair_U_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py pair U 1 $n out/m_pair_U_1_$n.json; done",
+   "m_pair_U_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py pair U 0.5 $n out/m_pair_U_0.5_$n.json; done",
+   "m_pair_S_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py pair S 1 $n out/m_pair_S_1_$n.json; done",
+   "m_pair_S_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py pair S 0.5 $n out/m_pair_S_0.5_$n.json; done",
+   "m_slide_D_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py slide D 1 $n out/m_slide_D_1_$n.json; done",
+   "m_slide_D_0.5": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py slide D 0.5 $n out/m_slide_D_0.5_$n.json; done",
+   "m_slide_U_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py slide U 1 $n out/m_slide_U_1_$n.json; done",
+   "m_slide_S_1": "mkdir -p out && for n in 4 8 16 32 64 128 256; do python mo.py slide S 1 $n out/m_slide_S_1_$n.json; done"
+  },
+  "files": [
+   "cases.py",
+   "fo.py",
+   "ga.py",
+   "mo.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "efa1ba606acb6f653a17a0cc6cd2622541403e9c9db71ef4750d767cdb703453",
+   "seat_commit": "b1c9efc5aa272198b7437db92b85cdd4884c460e",
+   "committed": "2026-12-25T10:25:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
