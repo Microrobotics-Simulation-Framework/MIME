@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T12:27:13+00:00, committed before the probe ran: diag probe side-b, 36 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b",
+  "arms": {
+   "s10-r1-0": "mkdir -p out && python run.py win side 10 6 10 -P,P,Q 9 1",
+   "s10-r1-1": "mkdir -p out && python run.py win side 11 6 10 -P,P,Q 9 1",
+   "s10-r2-0": "mkdir -p out && python run.py win side 10 6 5 -P,P,Q 9 2",
+   "s10-r2-1": "mkdir -p out && python run.py win side 11 6 5 -P,P,Q 9 2",
+   "s10-r4-0": "mkdir -p out && python run.py win side 10 3 2.5 -P,P,Q 9 4",
+   "s10-r4-1": "mkdir -p out && python run.py win side 11 3 2.5 -P,P,Q 9 4",
+   "s10-r8-0": "mkdir -p out && python run.py win side 10 1 1.25 -P,P,Q 9 8",
+   "s10-r8-1": "mkdir -p out && python run.py win side 11 1 1.25 -P,P,Q 9 8",
+   "s10-r8-2": "mkdir -p out && python run.py win side 12 1 1.25 -P,P,Q 9 8",
+   "s100-r1-0": "mkdir -p out && python run.py win side 10 6 100 -P,P,Q 9 1",
+   "s100-r1-1": "mkdir -p out && python run.py win side 11 6 100 -P,P,Q 9 1",
+   "s100-r2-0": "mkdir -p out && python run.py win side 10 6 50 -P,P,Q 9 2",
+   "s100-r2-1": "mkdir -p out && python run.py win side 11 6 50 -P,P,Q 9 2",
+   "s100-r4-0": "mkdir -p out && python run.py win side 10 3 25 -P,P,Q 9 4",
+   "s100-r4-1": "mkdir -p out && python run.py win side 11 3 25 -P,P,Q 9 4",
+   "s100-r8-0": "mkdir -p out && python run.py win side 10 1 12.5 -P,P,Q 9 8",
+   "s100-r8-1": "mkdir -p out && python run.py win side 11 1 12.5 -P,P,Q 9 8",
+   "s100-r8-2": "mkdir -p out && python run.py win side 12 1 12.5 -P,P,Q 9 8",
+   "r10-r1-0": "mkdir -p out && python run.py win round 10 6 10 -P,P,Q 9 1",
+   "r10-r1-1": "mkdir -p out && python run.py win round 11 6 10 -P,P,Q 9 1",
+   "r10-r2-0": "mkdir -p out && python run.py win round 10 6 5 -P,P,Q 9 2",
+   "r10-r2-1": "mkdir -p out && python run.py win round 11 6 5 -P,P,Q 9 2",
+   "r10-r4-0": "mkdir -p out && python run.py win round 10 3 2.5 -P,P,Q 9 4",
+   "r10-r4-1": "mkdir -p out && python run.py win round 11 3 2.5 -P,P,Q 9 4",
+   "r10-r8-0": "mkdir -p out && python run.py win round 10 1 1.25 -P,P,Q 9 8",
+   "r10-r8-1": "mkdir -p out && python run.py win round 11 1 1.25 -P,P,Q 9 8",
+   "r10-r8-2": "mkdir -p out && python run.py win round 12 1 1.25 -P,P,Q 9 8",
+   "r100-r1-0": "mkdir -p out && python run.py win round 10 6 100 -P,P,Q 9 1",
+   "r100-r1-1": "mkdir -p out && python run.py win round 11 6 100 -P,P,Q 9 1",
+   "r100-r2-0": "mkdir -p out && python run.py win round 10 6 50 -P,P,Q 9 2",
+   "r100-r2-1": "mkdir -p out && python run.py win round 11 6 50 -P,P,Q 9 2",
+   "r100-r4-0": "mkdir -p out && python run.py win round 10 3 25 -P,P,Q 9 4",
+   "r100-r4-1": "mkdir -p out && python run.py win round 11 3 25 -P,P,Q 9 4",
+   "r100-r8-0": "mkdir -p out && python run.py win round 10 1 12.5 -P,P,Q 9 8",
+   "r100-r8-1": "mkdir -p out && python run.py win round 11 1 12.5 -P,P,Q 9 8",
+   "r100-r8-2": "mkdir -p out && python run.py win round 12 1 12.5 -P,P,Q 9 8"
+  },
+  "files": [
+   "bo.py",
+   "mo.py",
+   "run.py",
+   "sd.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d09d90b2436d96dbb4783a1cdc36cbe7dd7fc4d0afc61bacfc3590543c04ce66",
+   "seat_commit": "cfc8faa0dc70a00cbbe5dd07aec5e91412b5ee53",
+   "committed": "2026-12-25T12:27:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
