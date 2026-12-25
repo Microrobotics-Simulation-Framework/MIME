@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T06:57:34+00:00, committed before the probe ran: diag probe bn2-b7, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bn2",
+  "arms": {
+   "alhq42": "mkdir -p out && python -B alh.py 42 out/alh42.json 3",
+   "alhq43": "mkdir -p out && python -B alh.py 43 out/alh43.json 3",
+   "alhq44": "mkdir -p out && python -B alh.py 44 out/alh44.json 3",
+   "alhq45": "mkdir -p out && python -B alh.py 45 out/alh45.json 3",
+   "alhq46": "mkdir -p out && python -B alh.py 46 out/alh46.json 3",
+   "alhq47": "mkdir -p out && python -B alh.py 47 out/alh47.json 3",
+   "alhq48": "mkdir -p out && python -B alh.py 48 out/alh48.json 3",
+   "alhq49": "mkdir -p out && python -B alh.py 49 out/alh49.json 3",
+   "alhq50": "mkdir -p out && python -B alh.py 50 out/alh50.json 3",
+   "alhq51": "mkdir -p out && python -B alh.py 51 out/alh51.json 3",
+   "alhq52": "mkdir -p out && python -B alh.py 52 out/alh52.json 3",
+   "alhq53": "mkdir -p out && python -B alh.py 53 out/alh53.json 3"
+  },
+  "files": [
+   "alh.py",
+   "bf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8d85b9973a741f36b55bf5d92ae370a77b8c3a3b8e69f7007a271b5ff04f72c5",
+   "seat_commit": "27f3440ea54e76febee4fd53bb4a0a6803478323",
+   "committed": "2026-12-25T06:57:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
