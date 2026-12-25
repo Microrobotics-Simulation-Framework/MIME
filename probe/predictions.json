@@ -1,0 +1,86 @@
+{
+ "written": "2026-12-25T14:26:55+00:00, committed before the probe ran: diag probe place4-s1, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3",
+  "arms": {
+   "s00": "mkdir -p out && python -W ignore run4.py out/ball_wall_01.jsonl ball_wall_01 oP5/P5c/P5/fit 12000",
+   "s01": "mkdir -p out && python -W ignore run4.py out/ball_wall_1.jsonl ball_wall_1 oP5/P5c/P5/fit 12000",
+   "s02": "mkdir -p out && python -W ignore run4.py out/balls_01.jsonl balls_01 oP5/P5c/P5/fit 12000",
+   "s03": "mkdir -p out && python -W ignore run4.py out/strand_line.jsonl strand_line oP5/P5c/P5/fit 12000",
+   "s04": "mkdir -p out && python -W ignore run4.py out/strand.jsonl strand oP5/P5c/P5/fit 12000",
+   "s05": "mkdir -p out && python -W ignore run4.py out/cross_rods.jsonl cross_rods oP5/P5c/P5/fit 12000",
+   "s06": "mkdir -p out && python -W ignore run4.py out/rod_lying.jsonl rod_lying oP5/P5c/P5/fit 12000",
+   "s07": "mkdir -p out && python -W ignore run4.py out/box_ball.jsonl box_ball oP5/P5c/P5/fit 12000",
+   "s08": "mkdir -p out && python -W ignore run4.py out/slabs_1.jsonl slabs_1 oP5/P5c/P5/fit 12000",
+   "s09": "mkdir -p out && python -W ignore run4.py out/slabs_05.jsonl slabs_05 oP5/P5c/P5/fit 12000",
+   "s10": "mkdir -p out && python -W ignore run4.py out/slabs_lattice.jsonl slabs_lattice oP5/P5c/P5/fit 12000",
+   "s11": "mkdir -p out && python -W ignore run4.py out/slabs_tilted.jsonl slabs_tilted oP5/P5c/P5/fit 12000",
+   "s13": "mkdir -p out && python -W ignore run4.py out/plate_lattice.jsonl plate_lattice oP5/P5c/P5/fit 12000",
+   "s14": "mkdir -p out && python -W ignore run4.py out/plate.jsonl plate oP5/P5c/P5/fit 12000",
+   "s15": "mkdir -p out && python -W ignore run4.py out/hole_4.jsonl hole_4 oP5/P5c/P5/fit 12000",
+   "s16": "mkdir -p out && python -W ignore run4.py out/hole_2.jsonl hole_2 oP5/P5c/P5/fit 12000",
+   "s17": "mkdir -p out && python -W ignore run4.py out/hole_ball.jsonl hole_ball oP5/P5c/P5/fit 12000",
+   "s18": "mkdir -p out && python -W ignore run4.py out/fork_3.jsonl fork_3 oP5/P5c/P5/fit 12000",
+   "s19": "mkdir -p out && python -W ignore run4.py out/fork_15.jsonl fork_15 oP5/P5c/P5/fit 12000",
+   "s20": "mkdir -p out && python -W ignore run4.py out/p045.jsonl p045 oP5/P5c/P5/fit 12000",
+   "s21": "mkdir -p out && python -W ignore run4.py out/p090.jsonl p090 oP5/P5c/P5/fit 12000",
+   "s22": "mkdir -p out && python -W ignore run4.py out/p136.jsonl p136 oP5/P5c/P5/fit 12000",
+   "s23": "mkdir -p out && python -W ignore run4.py out/p179.jsonl p179 oP5/P5c/P5/fit 12000",
+   "s24": "mkdir -p out && python -W ignore run4.py out/p221.jsonl p221 oP5/P5c/P5/fit 12000",
+   "s25": "mkdir -p out && python -W ignore run4.py out/p264.jsonl p264 oP5/P5c/P5/fit 12000"
+  },
+  "files": [
+   "disc.py",
+   "gcg.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "rule3.py",
+   "run4.py",
+   "union.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f8efc0e564be65820573c2d9f4abb957c70eb993ec4da25e9aab319ea71e0a50",
+   "seat_commit": "ab6cf5f6751c282a345773e32f7bcb574f3257a9",
+   "committed": "2026-12-25T14:13:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
