@@ -1,0 +1,1 @@
+z0	python cs.py z0 case=joint b=0.05 G=400 L=6 rhob=2 g=0.35 T=.06 h=0.05 asp=2 ny=2 dt=0.02 , case=joint b=0.05 G=400 L=6 rhob=2 g=0.35 T=.06 h=0.05 asp=2 ny=4 dt=0.02 el=3 , case=blob0 h=.5 H=.5 dt=.04 T=.12 && python rf.py z0r.json case=joint b=0.05 G=400 L=6 rhob=2 g=0.35 T=.1 hf=.03 amax=.02 dt=.02
