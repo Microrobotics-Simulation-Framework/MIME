@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-25T19:04:37+00:00, committed before the probe ran: diag probe r4cell-l2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "lf1": "python -W ignore run.py out/l_F_0.1.json lists F 0.1 7 2 0.1",
+   "lf01": "python -W ignore run.py out/l_F_0.01.json lists F 0.01 7 2 0.1",
+   "lf21": "python -W ignore run.py out/l_F2_0.1.json lists F2 0.1 7 2 0.1",
+   "lf201": "python -W ignore run.py out/l_F2_0.01.json lists F2 0.01 7 2 0.1",
+   "le1": "python -W ignore run.py out/l_E_0.1.json lists E 0.1 7 2 0.1",
+   "le01": "python -W ignore run.py out/l_E_0.01.json lists E 0.01 7 2 0.1",
+   "le21": "python -W ignore run.py out/l_E2_0.1.json lists E2 0.1 7 2 0.1",
+   "le201": "python -W ignore run.py out/l_E2_0.01.json lists E2 0.01 7 2 0.1",
+   "lc1": "python -W ignore run.py out/l_C_0.1.json lists C 0.1 7 2 0.1",
+   "lc01": "python -W ignore run.py out/l_C_0.01.json lists C 0.01 7 2 0.1",
+   "lc21": "python -W ignore run.py out/l_C2_0.1.json lists C2 0.1 7 2 0.1",
+   "lc201": "python -W ignore run.py out/l_C2_0.01.json lists C2 0.01 7 2 0.1",
+   "lm1": "python -W ignore run.py out/l_M_0.1.json lists M 0.1 7 2 0.1",
+   "lm01": "python -W ignore run.py out/l_M_0.01.json lists M 0.01 7 2 0.1",
+   "lw1": "python -W ignore run.py out/l_W_0.1.json lists W 0.1 7 2 0.1",
+   "ln1": "python -W ignore run.py out/l_N_0.1.json lists N 0.1 7 2 0.1"
+  },
+  "files": [
+   "cell3.py",
+   "run.py",
+   "run3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "befdd8b87d6e0246f0bc21e83ea61ac8594287667980d960a31b71e92405d393",
+   "seat_commit": "1e05ffb2e0f64f53d346d0b4e164bdda90ed4cec",
+   "committed": "2026-12-25T19:04:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
