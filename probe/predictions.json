@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-25T09:51:44+00:00, committed before the probe ran: diag probe onescore-b2, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "onescore",
+  "arms": {
+   "b2_f48": "python brig.py b2_f48 a=.17 b=.14 mu=0.0003 rhob=3 rule=TPG spt=60 pin=1 V=0 turns=10 n=48",
+   "b2_e48": "python brig.py b2_e48 a=.22 b=.09 mu=0.00045 rhob=10 rule=TPG spt=60 pin=1 V=0 turns=10 n=48",
+   "b2_f48v": "python brig.py b2_f48v a=.17 b=.14 mu=0.0003 rhob=3 rule=TPG spt=60 pin=1 V=.03 turns=2 x0=.37 y0=.37 n=48",
+   "b2_12": "python brig.py b2_12 a=.17 b=.14 mu=0.0003 rhob=3 rule=TPG spt=60 pin=1 V=0 turns=10 n=12,a=.22 b=.09 mu=0.00045 rhob=10 rule=TPG spt=60 pin=1 V=0 turns=10 n=12",
+   "b2_rf": "python bref.py b2_rf.json a=.17 b=.14 mu=0.0003 rhob=3 turns=10 V=0 spt=240 nt=96 nr=24 r1=.02",
+   "b2_re": "python bref.py b2_re.json a=.22 b=.09 mu=0.00045 rhob=10 turns=10 V=0 spt=240 nt=96 nr=24 r1=.02",
+   "b2_rv": "python bref.py b2_rv.json a=.17 b=.14 mu=0.0003 rhob=3 turns=2 V=.03 spt=240 nt=96 nr=24 r1=.02 x0=.37 y0=.37",
+   "b2_z1": "python brig.py b2_z1 a=.17 b=.14 mu=0 rhob=3 rule=TPG spt=30 pin=0 V=.05 turns=3,a=.17 b=.14 mu=0 rhob=3 rule=U2G spt=30 pin=0 V=.05 turns=3,a=.22 b=.09 mu=0 rhob=1 rule=TPG spt=60 pin=0 V=.05 turns=2,a=.22 b=.09 mu=0 rhob=1 rule=U2G spt=60 pin=0 V=.05 turns=2",
+   "b2_z2": "python brig.py b2_z2 a=.17 b=.14 mu=0 rhob=.2 rule=TPG spt=30 pin=0 V=.05 turns=3,a=.17 b=.14 mu=0 rhob=.2 rule=U2G spt=30 pin=0 V=.05 turns=3,a=.17 b=.14 mu=0 rhob=.02 rule=TPG spt=60 pin=0 V=.05 turns=2,a=.22 b=.09 mu=0 rhob=3 rule=TPG spt=60 pin=1 V=.03 turns=2,a=.22 b=.09 mu=0 rhob=3 rule=R1 spt=60 pin=1 V=.03 turns=2"
+  },
+  "files": [
+   "bref.py",
+   "brig.py",
+   "cut2d.py",
+   "ref.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1e23640f4115ac7415bb44f4592a465e1c0b80d1c116c999fcedfa40f7a345cd",
+   "seat_commit": "6c19b678f7422ed12eb7ade6010e92f09c0ac3ce",
+   "committed": "2026-12-25T09:51:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
