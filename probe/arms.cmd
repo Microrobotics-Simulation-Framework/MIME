@@ -1,0 +1,2 @@
+t_r	python rcase.py t_r.json softdisc .25 .3 .04 0 0 0 .05 && python rcase.py t_r2.json ell .25 .4 .04 .2 .1 3 .05 && python bref.py t_b.json a=.15 b=.15 turns=1 spt=60 nt=48 nr=12,a=.2 b=.12 turns=1 spt=60 nt=48 nr=12 V=.03
+t_a	python acase.py t_a case=L mu=0 T=.2,case=two T=.2,case=softdisc T=.2 Wx=.3,case=disc T=.2 vs=0 Wx=.3 && python brig.py t_b a=.2 b=.12 pin=1 turns=1 rule=TPG V=0,a=.2 b=.12 pin=1 turns=1 rule=U2G V=.03 Wx=-.02
