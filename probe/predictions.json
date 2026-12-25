@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T02:14:35+00:00, committed before the probe ran: diag probe iclose-c3, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "iclose",
+  "arms": {
+   "s00_03": "python chk3.py 0 0.03 out_s00_03.json",
+   "s07_03": "python chk3.py 7 0.03 out_s07_03.json",
+   "s03_03": "python chk3.py 3 0.03 out_s03_03.json",
+   "s14_01": "python chk3.py 14 0.01 out_s14_01.json"
+  },
+  "files": [
+   "c2.py",
+   "c3.py",
+   "chk3.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.csv"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8c1a6b5d49fd32cfde538b998f36419c05f2cdebd6cee65f398ca49948b360a8",
+   "seat_commit": "71840c21e9d66baba6a9bcebab2b0098630e1781",
+   "committed": "2026-12-25T02:09:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
