@@ -1,0 +1,15 @@
+w00	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:0:3e-4 b:vi:1:3e-4 b:vi:2:3e-4 b:vi:3:3e-4 b:vi:4:3e-4
+w01	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:5:3e-4 b:vi:6:3e-4 b:vi:7:3e-4 b:vo:0:3e-4 b:vo:1:3e-4
+w02	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vo:2:3e-4 b:vo:3:3e-4 b:vo:4:3e-4 b:vo:5:3e-4 b:vo:6:3e-4
+w03	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vo:7:3e-4 b:vi:0:1e-4 b:vi:1:1e-4 b:vi:2:1e-4 b:vi:3:1e-4
+w04	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:4:1e-4 b:vi:5:1e-4 b:vi:6:1e-4 b:vi:7:1e-4 b:vo:0:1e-4
+w05	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vo:1:1e-4 b:vo:2:1e-4 b:vo:3:1e-4 b:vo:4:1e-4 b:vo:5:1e-4
+w06	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vo:6:1e-4 b:vo:7:1e-4
+w07	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut s:d5s1:3 b:vi:3:7e-4 b:vi:3:5e-4 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut s:d5s1:3 b:vi:3:7e-4 b:vi:3:5e-4
+w08	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:3:2e-4 b:vi:3:1.5e-4 b:vi:3:7e-5 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:3:2e-4 b:vi:3:1.5e-4 b:vi:3:7e-5
+w09	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:3:5e-5 b:vi:3:3e-5 b:vi:4:7e-4 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:3:5e-5 b:vi:3:3e-5 b:vi:4:7e-4
+w10	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:4:5e-4 b:vi:4:2e-4 b:vi:4:1.5e-4 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:4:5e-4 b:vi:4:2e-4 b:vi:4:1.5e-4
+w11	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:4:7e-5 b:vi:4:5e-5 b:vi:4:3e-5 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:4:7e-5 b:vi:4:5e-5 b:vi:4:3e-5
+w12	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:1:7e-4 b:vi:1:5e-4 b:vi:1:2e-4 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:1:7e-4 b:vi:1:5e-4 b:vi:1:2e-4
+w13	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:1:1.5e-4 b:vi:1:7e-5 b:vi:1:5e-5 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:1:1.5e-4 b:vi:1:7e-5 b:vi:1:5e-5
+w14	mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:1:3e-5 && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:1:3e-5
