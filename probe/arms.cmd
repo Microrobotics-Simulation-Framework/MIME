@@ -1,0 +1,8 @@
+r3along	python slref.py o.jsonl '.3 along 0.01 / .3 along -0.0137 / .3 along 0.0213'
+r3away	python slref.py o.jsonl '.3 away 0.01 / .3 away -0.0137 / .3 away 0.0213'
+r3angle	python slref.py o.jsonl '.3 angle 0.01 / .3 angle -0.0137 / .3 angle 0.0213'
+r3size	python slref.py o.jsonl '.3 size 0.01 / .3 size -0.0137 / .3 size 0.0213'
+r03along	python slref.py o.jsonl '.03 along 0.002 / .03 along -0.0031 / .03 along 0.0041'
+r03away	python slref.py o.jsonl '.03 away 0.002 / .03 away -0.0031 / .03 away 0.0041'
+r03angle	python slref.py o.jsonl '.03 angle 0.002 / .03 angle -0.0031 / .03 angle 0.0041'
+r03size	python slref.py o.jsonl '.03 size 0.002 / .03 size -0.0031 / .03 size 0.0041'

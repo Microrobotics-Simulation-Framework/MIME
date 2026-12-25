@@ -1,0 +1,8 @@
+r3along
+r3away
+r3angle
+r3size
+r03along
+r03away
+r03angle
+r03size
