@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T15:42:52+00:00, committed before the probe ran: diag probe zsolv-a3, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsolv",
+  "arms": {
+   "e00": "python solve.py o.json \"box 0.1 1 2100 0 3 2 1e-24 0/box 0.1 1 2100 0 3 2 1e-24 1e-12/box 0.1 1 2100 0 3 2 1e-24 1e-10/box 0.1 1 2100 0 3 2 1e-24 1e-8/box 0.1 1 2100 0 2 2 1e-24 1e-8/box 0.1 0.5 2100 0 3 2 1e-24 1e-8\"",
+   "e01": "python solve.py o.json \"box 0.1 1 2111 0 3 2 1e-24 0/box 0.1 1 2111 0 3 2 1e-24 1e-12/box 0.1 1 2111 0 3 2 1e-24 1e-10/box 0.1 1 2111 0 3 2 1e-24 1e-8/box 0.1 1 2111 0 2 2 1e-24 1e-8/box 0.1 0.5 2111 0 3 2 1e-24 1e-8\"",
+   "e02": "python solve.py o.json \"box 0.01 1 2100 1 3 2 1e-24 0/box 0.01 1 2100 1 3 2 1e-24 1e-12/box 0.01 1 2100 1 3 2 1e-24 1e-10/box 0.01 1 2100 1 3 2 1e-24 1e-8/box 0.01 1 2100 1 2 2 1e-24 1e-8/box 0.01 0.5 2100 1 3 2 1e-24 1e-8\"",
+   "e03": "python solve.py o.json \"box 0.01 1 2111 1 3 2 1e-24 0/box 0.01 1 2111 1 3 2 1e-24 1e-12/box 0.01 1 2111 1 3 2 1e-24 1e-10/box 0.01 1 2111 1 3 2 1e-24 1e-8/box 0.01 1 2111 1 2 2 1e-24 1e-8/box 0.01 0.5 2111 1 3 2 1e-24 1e-8\"",
+   "e04": "python solve.py o.json \"box 0.001 1 2100 0 3 2 1e-24 0/box 0.001 1 2100 0 3 2 1e-24 1e-12/box 0.001 1 2100 0 3 2 1e-24 1e-10/box 0.001 1 2100 0 3 2 1e-24 1e-8/box 0.001 1 2100 0 2 2 1e-24 1e-8/box 0.001 0.5 2100 0 3 2 1e-24 1e-8\"",
+   "e05": "python solve.py o.json \"box 0.001 1 2111 0 3 2 1e-24 0/box 0.001 1 2111 0 3 2 1e-24 1e-12/box 0.001 1 2111 0 3 2 1e-24 1e-10/box 0.001 1 2111 0 3 2 1e-24 1e-8/box 0.001 1 2111 0 2 2 1e-24 1e-8/box 0.001 0.5 2111 0 3 2 1e-24 1e-8\"",
+   "e06": "python solve.py o.json \"chamber 0.01 1 2100 1 3 2 1e-24 0/chamber 0.01 1 2100 1 3 2 1e-24 1e-12/chamber 0.01 1 2100 1 3 2 1e-24 1e-10/chamber 0.01 1 2100 1 3 2 1e-24 1e-8/chamber 0.01 1 2100 1 2 2 1e-24 1e-8/chamber 0.01 0.5 2100 1 3 2 1e-24 1e-8\"",
+   "e07": "python solve.py o.json \"chamber 0.01 1 2111 1 3 2 1e-24 0/chamber 0.01 1 2111 1 3 2 1e-24 1e-12/chamber 0.01 1 2111 1 3 2 1e-24 1e-10/chamber 0.01 1 2111 1 3 2 1e-24 1e-8/chamber 0.01 1 2111 1 2 2 1e-24 1e-8/chamber 0.01 0.5 2111 1 3 2 1e-24 1e-8\"",
+   "e08": "python solve.py o.json \"edge_0.05 0.003 1 2100 0 3 2 1e-24 0/edge_0.05 0.003 1 2100 0 3 2 1e-24 1e-12/edge_0.05 0.003 1 2100 0 3 2 1e-24 1e-10/edge_0.05 0.003 1 2100 0 3 2 1e-24 1e-8/edge_0.05 0.003 1 2100 0 2 2 1e-24 1e-8/edge_0.05 0.003 0.5 2100 0 3 2 1e-24 1e-8\"",
+   "e09": "python solve.py o.json \"edge_0.05 0.003 1 2111 0 3 2 1e-24 0/edge_0.05 0.003 1 2111 0 3 2 1e-24 1e-12/edge_0.05 0.003 1 2111 0 3 2 1e-24 1e-10/edge_0.05 0.003 1 2111 0 3 2 1e-24 1e-8/edge_0.05 0.003 1 2111 0 2 2 1e-24 1e-8/edge_0.05 0.003 0.5 2111 0 3 2 1e-24 1e-8\"",
+   "e10": "python solve.py o.json \"disc 0.001 1 2100 1 3 2 1e-24 0/disc 0.001 1 2100 1 3 2 1e-24 1e-12/disc 0.001 1 2100 1 3 2 1e-24 1e-10/disc 0.001 1 2100 1 3 2 1e-24 1e-8/disc 0.001 1 2100 1 2 2 1e-24 1e-8/disc 0.001 0.5 2100 1 3 2 1e-24 1e-8\"",
+   "e11": "python solve.py o.json \"disc 0.001 1 2111 1 3 2 1e-24 0/disc 0.001 1 2111 1 3 2 1e-24 1e-12/disc 0.001 1 2111 1 3 2 1e-24 1e-10/disc 0.001 1 2111 1 3 2 1e-24 1e-8/disc 0.001 1 2111 1 2 2 1e-24 1e-8/disc 0.001 0.5 2111 1 3 2 1e-24 1e-8\"",
+   "e12": "python solve.py o.json \"comb 0.01 1 2100 0 3 2 1e-24 0/comb 0.01 1 2100 0 3 2 1e-24 1e-12/comb 0.01 1 2100 0 3 2 1e-24 1e-10/comb 0.01 1 2100 0 3 2 1e-24 1e-8/comb 0.01 1 2100 0 2 2 1e-24 1e-8/comb 0.01 0.5 2100 0 3 2 1e-24 1e-8\"",
+   "e13": "python solve.py o.json \"comb 0.01 1 2111 0 3 2 1e-24 0/comb 0.01 1 2111 0 3 2 1e-24 1e-12/comb 0.01 1 2111 0 3 2 1e-24 1e-10/comb 0.01 1 2111 0 3 2 1e-24 1e-8/comb 0.01 1 2111 0 2 2 1e-24 1e-8/comb 0.01 0.5 2111 0 3 2 1e-24 1e-8\"",
+   "e14": "python solve.py o.json \"stack 0.01 1 2100 1 3 2 1e-24 0/stack 0.01 1 2100 1 3 2 1e-24 1e-12/stack 0.01 1 2100 1 3 2 1e-24 1e-10/stack 0.01 1 2100 1 3 2 1e-24 1e-8/stack 0.01 1 2100 1 2 2 1e-24 1e-8\"",
+   "e15": "python solve.py o.json \"stack 0.01 1 2111 1 3 2 1e-24 0/stack 0.01 1 2111 1 3 2 1e-24 1e-12/stack 0.01 1 2111 1 3 2 1e-24 1e-10/stack 0.01 1 2111 1 3 2 1e-24 1e-8/stack 0.01 1 2111 1 2 2 1e-24 1e-8\"",
+   "e16": "python solve.py o.json \"pair 0.003 1 2100 0 3 2 1e-24 0/pair 0.003 1 2100 0 3 2 1e-24 1e-12/pair 0.003 1 2100 0 3 2 1e-24 1e-10/pair 0.003 1 2100 0 3 2 1e-24 1e-8/pair 0.003 1 2100 0 2 2 1e-24 1e-8\"",
+   "e17": "python solve.py o.json \"pair 0.003 1 2111 0 3 2 1e-24 0/pair 0.003 1 2111 0 3 2 1e-24 1e-12/pair 0.003 1 2111 0 3 2 1e-24 1e-10/pair 0.003 1 2111 0 3 2 1e-24 1e-8/pair 0.003 1 2111 0 2 2 1e-24 1e-8\"",
+   "e18": "python solve.py o.json \"three 0.01 1 2100 1 3 2 1e-24 0/three 0.01 1 2100 1 3 2 1e-24 1e-12/three 0.01 1 2100 1 3 2 1e-24 1e-10/three 0.01 1 2100 1 3 2 1e-24 1e-8/three 0.01 1 2100 1 2 2 1e-24 1e-8\"",
+   "e19": "python solve.py o.json \"three 0.01 1 2111 1 3 2 1e-24 0/three 0.01 1 2111 1 3 2 1e-24 1e-12/three 0.01 1 2111 1 3 2 1e-24 1e-10/three 0.01 1 2111 1 3 2 1e-24 1e-8/three 0.01 1 2111 1 2 2 1e-24 1e-8\"",
+   "e20": "python solve.py o.json \"tilt_5 0.01 1 2100 0 3 2 1e-24 0/tilt_5 0.01 1 2100 0 3 2 1e-24 1e-12/tilt_5 0.01 1 2100 0 3 2 1e-24 1e-10/tilt_5 0.01 1 2100 0 3 2 1e-24 1e-8/tilt_5 0.01 1 2100 0 2 2 1e-24 1e-8/tilt_5 0.01 0.5 2100 0 3 2 1e-24 1e-8\"",
+   "e21": "python solve.py o.json \"tilt_5 0.01 1 2111 0 3 2 1e-24 0/tilt_5 0.01 1 2111 0 3 2 1e-24 1e-12/tilt_5 0.01 1 2111 0 3 2 1e-24 1e-10/tilt_5 0.01 1 2111 0 3 2 1e-24 1e-8/tilt_5 0.01 1 2111 0 2 2 1e-24 1e-8/tilt_5 0.01 0.5 2111 0 3 2 1e-24 1e-8\"",
+   "e22": "python solve.py o.json \"stack 0.001 1 2100 0 3 2 1e-24 0/stack 0.001 1 2100 0 3 2 1e-24 1e-12/stack 0.001 1 2100 0 3 2 1e-24 1e-10/stack 0.001 1 2100 0 3 2 1e-24 1e-8/stack 0.001 1 2100 0 2 2 1e-24 1e-8\"",
+   "e23": "python solve.py o.json \"stack 0.001 1 2111 0 3 2 1e-24 0/stack 0.001 1 2111 0 3 2 1e-24 1e-12/stack 0.001 1 2111 0 3 2 1e-24 1e-10/stack 0.001 1 2111 0 3 2 1e-24 1e-8/stack 0.001 1 2111 0 2 2 1e-24 1e-8\""
+  },
+  "files": [
+   "flat.py",
+   "form.py",
+   "geom.py",
+   "jets.py",
+   "scenes.py",
+   "solve.py",
+   "sq.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ca54882a177c8ea5ef9d3f9824739939df745a743eeaf81b4d85d6aa079c7e0d",
+   "seat_commit": "d78c8295f4a9bdc4b2a7fc55ca0a391c83fd6d1c",
+   "committed": "2026-12-25T15:42:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
