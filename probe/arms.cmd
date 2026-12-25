@@ -1,0 +1,9 @@
+L05	mkdir -p out && python lay.py out/L05.json plain,chain,chainV,tubeS=R/flat:.1:.5:A:L0
+L04	mkdir -p out && python lay.py out/L04.json plain,chain,chainV,tubeS=R/flat:.1:1e-4:A:L0
+L06	mkdir -p out && python lay.py out/L06.json plain,chain,chainV,tubeS=R/flat:.1:1e-6:A:L0
+L15	mkdir -p out && python lay.py out/L15.json plain,chain,chainV,tubeS=R/flat:.1:.5:A:L1
+L14	mkdir -p out && python lay.py out/L14.json plain,chain,chainV,tubeS=R/flat:.1:1e-4:A:L1
+L16	mkdir -p out && python lay.py out/L16.json plain,chain,chainV,tubeS=R/flat:.1:1e-6:A:L1
+L25	mkdir -p out && python lay.py out/L25.json plain,chain,chainV=R/flat:.1:.5:A:L2
+L24	mkdir -p out && python lay.py out/L24.json plain,chain,chainV=R/flat:.1:1e-4:A:L2
+L26	mkdir -p out && python lay.py out/L26.json plain,chain,chainV=R/flat:.1:1e-6:A:L2
