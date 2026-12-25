@@ -1,0 +1,12 @@
+q04h025	python sq.py 0.25 0.4 > sq.json
+q04h0125	python sq.py 0.125 0.4 > sq.json
+q04h00625	python sq.py 0.0625 0.4 > sq.json
+q04h003125	python sq.py 0.03125 0.4 > sq.json
+q02h025	python sq.py 0.25 0.2 > sq.json
+q02h0125	python sq.py 0.125 0.2 > sq.json
+q02h00625	python sq.py 0.0625 0.2 > sq.json
+q02h003125	python sq.py 0.03125 0.2 > sq.json
+q01h025	python sq.py 0.25 0.1 > sq.json
+q01h0125	python sq.py 0.125 0.1 > sq.json
+q01h00625	python sq.py 0.0625 0.1 > sq.json
+q01h003125	python sq.py 0.03125 0.1 > sq.json
