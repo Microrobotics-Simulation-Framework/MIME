@@ -1,0 +1,16 @@
+t-H0-10	python sol3.py o32b.json sweep 10 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H0-1	python sol3.py o32b.json sweep 1 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H0-1e-2	python sol3.py o32b.json sweep 1e-2 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H0-1e-4	python sol3.py o32b.json sweep 1e-4 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H0-1e-6	python sol3.py o32b.json sweep 1e-6 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H0-1e-9	python sol3.py o32b.json sweep 1e-9 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H0-1e-12	python sol3.py o32b.json sweep 1e-12 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H0-0	python sol3.py o32b.json sweep 0 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H1-10	python sol3.py o32b.json sweep 10 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H1-1	python sol3.py o32b.json sweep 1 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H1-1e-2	python sol3.py o32b.json sweep 1e-2 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H1-1e-4	python sol3.py o32b.json sweep 1e-4 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H1-1e-6	python sol3.py o32b.json sweep 1e-6 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H1-1e-9	python sol3.py o32b.json sweep 1e-9 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H1-1e-12	python sol3.py o32b.json sweep 1e-12 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
+t-H1-0	python sol3.py o32b.json sweep 0 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt
