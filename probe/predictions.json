@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-25T07:11:09+00:00, committed before the probe ran: diag probe lay3-v, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g1": "mkdir -p out && python spec2.py out/g1.json plain,chain,chainB/flat:4:1e-2:L1:p0 plain,chain,chainB/flat:4:1e-2:L1:p1 plain,chain,chainB/flat:4:1e-7:L1:p0 plain,chain,chainB/flat:4:1e-7:L1:p1 plain,chain,chainB/flat:4:.5:L1:p0 plain,chain,chainB/flat:4:.5:L1:p1",
+   "g1r": "mkdir -p out && python spec2.py out/g1r.json plain,chain,chainB/flat:4:1e-4:L1:p1:r1.5,1.5 plain,chain,chainB/flat:4:1e-4:L1:p0:r1.5,2.5 plain,chain,chainB/flat:4:-.3:L1:p1",
+   "g6a": "mkdir -p out && python spec2.py out/g6a.json plain,chain,chainB/flat:6:1e-4:L1:p1",
+   "g6b": "mkdir -p out && python spec2.py out/g6b.json plain,chain,chainB,tubeS/flat:6:1e-4:L1:p0",
+   "g2a": "mkdir -p out && python spec2.py out/g2a.json plain,chain,chainB/flat:4:1e-4:L2:p1",
+   "g2b": "mkdir -p out && python spec2.py out/g2b.json plain,chain,chainB/flat:4:1e-4:L2:p0",
+   "g2c": "mkdir -p out && python spec2.py out/g2c.json plain,chain,chainB,tubeS/flat:4:1e-6:L2:p1",
+   "g3": "mkdir -p out && python spec2.py out/g3.json plain,chain,chainB/flat:4:1e-4:L3:p1",
+   "n8a": "mkdir -p out && python spec2.py out/n8a.json chain,chainB/flat:8:1e-4:p1",
+   "n8b": "mkdir -p out && python spec2.py out/n8b.json chain,chainB/flat:8:1e-6:p0",
+   "b1": "mkdir -p out && python spec2.py out/b1.json plain,chain,chainB/box:4:1e-4:L1:p0",
+   "b2": "mkdir -p out && python spec2.py out/b2.json plain,chain,chainB/box:4:1e-4:L1:p1",
+   "c1R1e4": "mkdir -p out && python spec2.py out/c1R1e4.json plain,chain,chainB,tubeS/cap:4:1e-4:p1:L1:R1e4",
+   "c1R300": "mkdir -p out && python spec2.py out/c1R300.json plain,chain,chainB,tubeS/cap:4:1e-4:p1:L1:R300",
+   "c1R30": "mkdir -p out && python spec2.py out/c1R30.json plain,chain,chainB,tubeS/cap:4:1e-4:p1:L1:R30",
+   "fi1": "mkdir -p out && python spec2.py out/fi1.json plain,chain,chainB/film:4:1e-4:p1:m1:L1",
+   "fi2": "mkdir -p out && python spec2.py out/fi2.json plain,chain,chainB/film:4:1e-4:p0:m2:L1",
+   "rn": "mkdir -p out && python spec2.py out/rn.json plain,chainB/rand:4:1:L1 plain,chainB/rand:4:2:L1 plain,chainB/rand:4:3:L1 plain,chainB/rand:4:4:L1 plain,chainB/ball:4:1:L1 plain,chainB/ball:4:2:L1"
+  },
+  "files": [
+   "bx.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "mg.py",
+   "poses.py",
+   "refs.py",
+   "rooms.py",
+   "runs.py",
+   "solve.py",
+   "sp.py",
+   "spec.py",
+   "spec2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a2c04f54a747f0cf32c5643aaa46cfb3e450eb056c13bd7bc7305fd6db65e83a",
+   "seat_commit": "6b5495d8c95ecfc8af77413fd3cc126066d5712b",
+   "committed": "2026-12-25T07:11:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
