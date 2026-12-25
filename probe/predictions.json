@@ -1,0 +1,88 @@
+{
+ "written": "2026-12-25T19:56:46+00:00, committed before the probe ran: diag probe r4up-fa, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fresh",
+  "arms": {
+   "a0": "mkdir -p out && python d3.py f00 --fast --limit 80 && python d3.py f20 --fast --limit 80 && python d3.py f40 --fast --limit 80 && python d3.py f60 --fast --limit 80 && python d3.py f80 --fast --limit 80",
+   "a1": "mkdir -p out && python d3.py f01 --fast --limit 80 && python d3.py f21 --fast --limit 80 && python d3.py f41 --fast --limit 80 && python d3.py f61 --fast --limit 80 && python d3.py f81 --fast --limit 80",
+   "a2": "mkdir -p out && python d3.py f02 --fast --limit 80 && python d3.py f22 --fast --limit 80 && python d3.py f42 --fast --limit 80 && python d3.py f62 --fast --limit 80 && python d3.py f82 --fast --limit 80",
+   "a3": "mkdir -p out && python d3.py f03 --fast --limit 80 && python d3.py f23 --fast --limit 80 && python d3.py f43 --fast --limit 80 && python d3.py f63 --fast --limit 80 && python d3.py f83 --fast --limit 80",
+   "a4": "mkdir -p out && python d3.py f04 --fast --limit 80 && python d3.py f24 --fast --limit 80 && python d3.py f44 --fast --limit 80 && python d3.py f64 --fast --limit 80 && python d3.py f84 --fast --limit 80",
+   "a5": "mkdir -p out && python d3.py f05 --fast --limit 80 && python d3.py f25 --fast --limit 80 && python d3.py f45 --fast --limit 80 && python d3.py f65 --fast --limit 80 && python d3.py f85 --fast --limit 80",
+   "a6": "mkdir -p out && python d3.py f06 --fast --limit 80 && python d3.py f26 --fast --limit 80 && python d3.py f46 --fast --limit 80 && python d3.py f66 --fast --limit 80 && python d3.py f86 --fast --limit 80",
+   "a7": "mkdir -p out && python d3.py f07 --fast --limit 80 && python d3.py f27 --fast --limit 80 && python d3.py f47 --fast --limit 80 && python d3.py f67 --fast --limit 80 && python d3.py f87 --fast --limit 80",
+   "a8": "mkdir -p out && python d3.py f08 --fast --limit 80 && python d3.py f28 --fast --limit 80 && python d3.py f48 --fast --limit 80 && python d3.py f68 --fast --limit 80 && python d3.py f88 --fast --limit 80",
+   "a9": "mkdir -p out && python d3.py f09 --fast --limit 80 && python d3.py f29 --fast --limit 80 && python d3.py f49 --fast --limit 80 && python d3.py f69 --fast --limit 80 && python d3.py f89 --fast --limit 80",
+   "a10": "mkdir -p out && python d3.py f10 --fast --limit 80 && python d3.py f30 --fast --limit 80 && python d3.py f50 --fast --limit 80 && python d3.py f70 --fast --limit 80 && python d3.py f90 --fast --limit 80",
+   "a11": "mkdir -p out && python d3.py f11 --fast --limit 80 && python d3.py f31 --fast --limit 80 && python d3.py f51 --fast --limit 80 && python d3.py f71 --fast --limit 80 && python d3.py f91 --fast --limit 80",
+   "a12": "mkdir -p out && python d3.py f12 --fast --limit 80 && python d3.py f32 --fast --limit 80 && python d3.py f52 --fast --limit 80 && python d3.py f72 --fast --limit 80 && python d3.py f92 --fast --limit 80",
+   "a13": "mkdir -p out && python d3.py f13 --fast --limit 80 && python d3.py f33 --fast --limit 80 && python d3.py f53 --fast --limit 80 && python d3.py f73 --fast --limit 80 && python d3.py f93 --fast --limit 80",
+   "a14": "mkdir -p out && python d3.py f14 --fast --limit 80 && python d3.py f34 --fast --limit 80 && python d3.py f54 --fast --limit 80 && python d3.py f74 --fast --limit 80 && python d3.py f94 --fast --limit 80",
+   "a15": "mkdir -p out && python d3.py f15 --fast --limit 80 && python d3.py f35 --fast --limit 80 && python d3.py f55 --fast --limit 80 && python d3.py f75 --fast --limit 80 && python d3.py f95 --fast --limit 80",
+   "a16": "mkdir -p out && python d3.py f16 --fast --limit 80 && python d3.py f36 --fast --limit 80 && python d3.py f56 --fast --limit 80 && python d3.py f76 --fast --limit 80 && python d3.py f96 --fast --limit 80",
+   "a17": "mkdir -p out && python d3.py f17 --fast --limit 80 && python d3.py f37 --fast --limit 80 && python d3.py f57 --fast --limit 80 && python d3.py f77 --fast --limit 80 && python d3.py f97 --fast --limit 80",
+   "a18": "mkdir -p out && python d3.py f18 --fast --limit 80 && python d3.py f38 --fast --limit 80 && python d3.py f58 --fast --limit 80 && python d3.py f78 --fast --limit 80 && python d3.py f98 --fast --limit 80",
+   "a19": "mkdir -p out && python d3.py f19 --fast --limit 80 && python d3.py f39 --fast --limit 80 && python d3.py f59 --fast --limit 80 && python d3.py f79 --fast --limit 80 && python d3.py f99 --fast --limit 80",
+   "h0": "mkdir -p out && python d3.py f50 --fast --limit 80 --h 0.5 --tag half && python d3.py f55 --fast --limit 80 --h 0.5 --tag half && python d3.py f50 --fast --limit 80 --m 6 --tag wide && python d3.py f55 --fast --limit 80 --m 6 --tag wide",
+   "h1": "mkdir -p out && python d3.py f51 --fast --limit 80 --h 0.5 --tag half && python d3.py f56 --fast --limit 80 --h 0.5 --tag half && python d3.py f51 --fast --limit 80 --m 6 --tag wide && python d3.py f56 --fast --limit 80 --m 6 --tag wide",
+   "h2": "mkdir -p out && python d3.py f52 --fast --limit 80 --h 0.5 --tag half && python d3.py f57 --fast --limit 80 --h 0.5 --tag half && python d3.py f52 --fast --limit 80 --m 6 --tag wide && python d3.py f57 --fast --limit 80 --m 6 --tag wide",
+   "h3": "mkdir -p out && python d3.py f53 --fast --limit 80 --h 0.5 --tag half && python d3.py f58 --fast --limit 80 --h 0.5 --tag half && python d3.py f53 --fast --limit 80 --m 6 --tag wide && python d3.py f58 --fast --limit 80 --m 6 --tag wide",
+   "h4": "mkdir -p out && python d3.py f54 --fast --limit 80 --h 0.5 --tag half && python d3.py f59 --fast --limit 80 --h 0.5 --tag half && python d3.py f54 --fast --limit 80 --m 6 --tag wide && python d3.py f59 --fast --limit 80 --m 6 --tag wide"
+  },
+  "files": [
+   "bi.py",
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "runbi.py",
+   "scenes.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8f5e808f64af14712d27a09b7655e4fc54dd9d4e386771317f128a4efcb5e388",
+   "seat_commit": "cdfa16a2a9a414403d3b7a920ffad92fd15ad7bd",
+   "committed": "2026-12-25T19:56:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
