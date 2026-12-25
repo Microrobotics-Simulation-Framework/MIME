@@ -1,0 +1,12 @@
+pq0	python plat.py 0 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 1 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq2	python plat.py 2 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 3 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq4	python plat.py 4 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 5 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq6	python plat.py 6 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 7 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq8	python plat.py 8 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 9 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq10	python plat.py 10 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 11 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq12	python plat.py 12 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 13 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq14	python plat.py 14 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 15 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq16	python plat.py 16 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 17 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq18	python plat.py 18 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 19 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq20	python plat.py 20 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 21 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
+pq22	python plat.py 22 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1 && python plat.py 23 two,twoP,twoT,twoM,twoLP,twoPT,twoLPT,twovkLP 2e-4 .01 -.02,-.005,.005,.02 aligned 1
