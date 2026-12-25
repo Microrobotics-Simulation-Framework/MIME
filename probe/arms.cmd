@@ -1,0 +1,10 @@
+c00	timeout 1500 python -W ignore run1.py Z:1e-2:0:0 --arms K; timeout 1500 python -W ignore run1.py Z:1e-5:2:14 --arms K; timeout 1500 python -W ignore run1.py Z:3e-4:0,h:32 --arms K; true
+c01	timeout 1500 python -W ignore run1.py Z:1e-3:0:1 --arms K; timeout 1500 python -W ignore run1.py Z:1e-6:2:15 --arms K; timeout 1500 python -W ignore run1.py Z:1e-4:0,h:33 --arms K; true
+c02	timeout 1500 python -W ignore run1.py Z:3e-4:0:2 --arms K; timeout 1500 python -W ignore run1.py Z:1e-2:1:20 --arms K; timeout 1500 python -W ignore run1.py Z:1e-5:0,h:34 --arms K; true
+c03	timeout 1500 python -W ignore run1.py Z:1e-4:0:3 --arms K; timeout 1500 python -W ignore run1.py Z:1e-3:1:21 --arms K; timeout 1500 python -W ignore run1.py Z:1e-6:0,h:35 --arms K; true
+c04	timeout 1500 python -W ignore run1.py Z:1e-5:0:4 --arms K; timeout 1500 python -W ignore run1.py Z:3e-4:1:22 --arms K; timeout 1500 python -W ignore run1.py Z:1e-2:0,t:40 --arms K; true
+c05	timeout 1500 python -W ignore run1.py Z:1e-6:0:5 --arms K; timeout 1500 python -W ignore run1.py Z:1e-4:1:23 --arms K; timeout 1500 python -W ignore run1.py Z:1e-3:0,t:41 --arms K; true
+c06	timeout 1500 python -W ignore run1.py Z:1e-2:2:10 --arms K; timeout 1500 python -W ignore run1.py Z:1e-5:1:24 --arms K; timeout 1500 python -W ignore run1.py Z:3e-4:0,t:42 --arms K; true
+c07	timeout 1500 python -W ignore run1.py Z:1e-3:2:11 --arms K; timeout 1500 python -W ignore run1.py Z:1e-6:1:25 --arms K; timeout 1500 python -W ignore run1.py Z:1e-4:0,t:43 --arms K; true
+c08	timeout 1500 python -W ignore run1.py Z:3e-4:2:12 --arms K; timeout 1500 python -W ignore run1.py Z:1e-2:0,h:30 --arms K; timeout 1500 python -W ignore run1.py Z:1e-5:0,t:44 --arms K; true
+c09	timeout 1500 python -W ignore run1.py Z:1e-4:2:13 --arms K; timeout 1500 python -W ignore run1.py Z:1e-3:0,h:31 --arms K; timeout 1500 python -W ignore run1.py Z:1e-6:0,t:45 --arms K; true
