@@ -1,0 +1,91 @@
+{
+ "written": "2026-12-25T03:39:06+00:00, committed before the probe ran: diag probe asetup-2a, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "c0L3": "mkdir -p out && python -W ignore dset.py j0L3 --mode cmp --out out/cmp_j0L3.json; python -W ignore dset.py j1L3 --mode cmp --out out/cmp_j1L3.json",
+   "c2L3": "mkdir -p out && python -W ignore dset.py j2L3 --mode cmp --out out/cmp_j2L3.json; python -W ignore dset.py j3L3 --mode cmp --out out/cmp_j3L3.json",
+   "c4L3": "mkdir -p out && python -W ignore dset.py j4L3 --mode cmp --out out/cmp_j4L3.json; python -W ignore dset.py j5L3 --mode cmp --out out/cmp_j5L3.json",
+   "c6L3": "mkdir -p out && python -W ignore dset.py j6L3 --mode cmp --out out/cmp_j6L3.json; python -W ignore dset.py j7L3 --mode cmp --out out/cmp_j7L3.json",
+   "c8L3": "mkdir -p out && python -W ignore dset.py j8L3 --mode cmp --out out/cmp_j8L3.json; python -W ignore dset.py j9L3 --mode cmp --out out/cmp_j9L3.json",
+   "c10L3": "mkdir -p out && python -W ignore dset.py j10L3 --mode cmp --out out/cmp_j10L3.json; python -W ignore dset.py j11L3 --mode cmp --out out/cmp_j11L3.json",
+   "mh03": "mkdir -p out && python -W ignore dset.py h0L3 --mode mem --steps 12 --form old --out out/mem_h0L3_old.json && python -W ignore dset.py h0L3 --mode mem --steps 12 --form loc --out out/mem_h0L3_loc.json && python -W ignore dset.py h0L3 --mode mem --steps 12 --form new --out out/mem_h0L3_new.json; python -W ignore dset.py h0L5 --mode mem --steps 12 --form old --out out/mem_h0L5_old.json && python -W ignore dset.py h0L5 --mode mem --steps 12 --form loc --out out/mem_h0L5_loc.json && python -W ignore dset.py h0L5 --mode mem --steps 12 --form new --out out/mem_h0L5_new.json",
+   "mh53": "mkdir -p out && python -W ignore dset.py h5L3 --mode mem --steps 12 --form old --out out/mem_h5L3_old.json && python -W ignore dset.py h5L3 --mode mem --steps 12 --form loc --out out/mem_h5L3_loc.json && python -W ignore dset.py h5L3 --mode mem --steps 12 --form new --out out/mem_h5L3_new.json; python -W ignore dset.py h5L5 --mode mem --steps 12 --form old --out out/mem_h5L5_old.json && python -W ignore dset.py h5L5 --mode mem --steps 12 --form loc --out out/mem_h5L5_loc.json && python -W ignore dset.py h5L5 --mode mem --steps 12 --form new --out out/mem_h5L5_new.json",
+   "mj03": "mkdir -p out && python -W ignore dset.py j0L3 --mode mem --steps 12 --form old --out out/mem_j0L3_old.json && python -W ignore dset.py j0L3 --mode mem --steps 12 --form loc --out out/mem_j0L3_loc.json && python -W ignore dset.py j0L3 --mode mem --steps 12 --form new --out out/mem_j0L3_new.json; python -W ignore dset.py j0L5 --mode mem --steps 12 --form old --out out/mem_j0L5_old.json && python -W ignore dset.py j0L5 --mode mem --steps 12 --form loc --out out/mem_j0L5_loc.json && python -W ignore dset.py j0L5 --mode mem --steps 12 --form new --out out/mem_j0L5_new.json",
+   "mh07": "mkdir -p out && python -W ignore dset.py h0L7 --mode mem --steps 12 --form old --out out/mem_h0L7_old.json && python -W ignore dset.py h0L7 --mode mem --steps 12 --form loc --out out/mem_h0L7_loc.json && python -W ignore dset.py h0L7 --mode mem --steps 12 --form new --out out/mem_h0L7_new.json",
+   "mh57": "mkdir -p out && python -W ignore dset.py h5L7 --mode mem --steps 12 --form old --out out/mem_h5L7_old.json && python -W ignore dset.py h5L7 --mode mem --steps 12 --form loc --out out/mem_h5L7_loc.json && python -W ignore dset.py h5L7 --mode mem --steps 12 --form new --out out/mem_h5L7_new.json",
+   "mj07": "mkdir -p out && python -W ignore dset.py j0L7 --mode mem --steps 12 --form old --out out/mem_j0L7_old.json && python -W ignore dset.py j0L7 --mode mem --steps 12 --form loc --out out/mem_j0L7_loc.json && python -W ignore dset.py j0L7 --mode mem --steps 12 --form new --out out/mem_j0L7_new.json",
+   "t3": "mkdir -p out && python -W ignore dset.py h0L3 --mode mem --trace 1 --steps 12 --form old --out out/trace_h0L3_old.json && python -W ignore dset.py h0L3 --mode mem --trace 1 --steps 12 --form new --out out/trace_h0L3_new.json; python -W ignore dset.py h0L5 --mode mem --trace 1 --steps 12 --form old --out out/trace_h0L5_old.json && python -W ignore dset.py h0L5 --mode mem --trace 1 --steps 12 --form new --out out/trace_h0L5_new.json",
+   "w3": "mkdir -p out && python -W ignore dset.py h0L3 --mode mem --steps 12 --form new --walk \"roots,rows,merge 0,transfer 0,merged -1,in cycle,kept\" --out out/walk_h0L3_new.json && python -W ignore dset.py h0L3 --mode mem --steps 12 --form old --walk \"leaves,stars,merge,in cycle,kept\" --out out/walk_h0L3_old.json; python -W ignore dset.py h0L7 --mode mem --steps 12 --form new --walk \"roots,rows,merge 0,transfer 0,merged -1,in cycle,kept\" --out out/walk_h0L7_new.json && python -W ignore dset.py h0L7 --mode mem --steps 12 --form old --walk \"leaves,stars,merge,in cycle,kept\" --out out/walk_h0L7_old.json"
+  },
+  "files": [
+   "bx.py",
+   "cases3.py",
+   "casesl.py",
+   "core.py",
+   "cset.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "dset.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "gs.py",
+   "lf.py",
+   "light.py",
+   "loc.py",
+   "mem.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c3e1d8296a53c4f49c8fcf93e6b7123575ed281f942a1d65a64447e0a9b57ee6",
+   "seat_commit": "719e15df0e8e3589d5681b57809d2bdb383fa9fe",
+   "committed": "2026-12-25T03:15:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
