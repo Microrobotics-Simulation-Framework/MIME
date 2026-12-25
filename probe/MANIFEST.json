@@ -1,0 +1,12 @@
+[
+ {
+  "path": "cases.py",
+  "sha256_local": "b23c9cd165ee5c8077fb18a2848c07871bf426be4bfe0402ad60c9ca9b038f23",
+  "sha256_copied": "b23c9cd165ee5c8077fb18a2848c07871bf426be4bfe0402ad60c9ca9b038f23"
+ },
+ {
+  "path": "sol.py",
+  "sha256_local": "a2049fd9814d7aa11962c2cd14b21fab67c4025c9206c068024337e9b8542fb6",
+  "sha256_copied": "a2049fd9814d7aa11962c2cd14b21fab67c4025c9206c068024337e9b8542fb6"
+ }
+]
