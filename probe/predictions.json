@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T15:02:56+00:00, committed before the probe ran: diag probe slim-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "slim",
+  "arms": {
+   "one": "python -W ignore bend.py out_s01 T3,T7 1 1,2 .01,3 lam=1.5"
+  },
+  "files": [
+   "bend.py",
+   "el.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "542691572b2507b79594b881f3dae4dd0260ce55382e90d5e81bb39575a44588",
+   "seat_commit": "486ca11e8115a8dce26091d84b005393f708316b",
+   "committed": "2026-12-25T14:58:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
