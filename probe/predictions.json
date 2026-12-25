@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T16:00:39+00:00, committed before the probe ran: diag probe pl4att-c, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "c7": "mkdir -p out && CUT=1 python -W ignore go.py out/c7.jsonl 774411 7,18 P5/P5c/oP5/R",
+   "c9": "mkdir -p out && CUT=1 python -W ignore go.py out/c9.jsonl 774411 9,20 P5/P5c/oP5/R",
+   "c10": "mkdir -p out && CUT=1 python -W ignore go.py out/c10.jsonl 774411 10,21 P5/P5c/oP5/R",
+   "c29": "mkdir -p out && CUT=1 python -W ignore go.py out/c29.jsonl 774411 29,40 P5/P5c/oP5/R",
+   "c31": "mkdir -p out && CUT=1 python -W ignore go.py out/c31.jsonl 774411 31,42 P5/P5c/oP5/R",
+   "c32": "mkdir -p out && CUT=1 python -W ignore go.py out/c32.jsonl 774411 32,43 P5/P5c/oP5/R",
+   "c51": "mkdir -p out && CUT=1 python -W ignore go.py out/c51.jsonl 774411 51,62 P5/P5c/oP5/R",
+   "c53": "mkdir -p out && CUT=1 python -W ignore go.py out/c53.jsonl 774411 53,64 P5/P5c/oP5/R",
+   "c54": "mkdir -p out && CUT=1 python -W ignore go.py out/c54.jsonl 774411 54,65 P5/P5c/oP5/R"
+  },
+  "files": [
+   "cases25.py",
+   "fe.py",
+   "front.py",
+   "geo.py",
+   "go.py",
+   "hard.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "rule2.py",
+   "run2.py",
+   "scenes2.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4add9d28b6d8efbf85714e01b2e369db204ebba9de6ad92554052199dcf13de4",
+   "seat_commit": "5adae2c74ecf40f14fdf1f30ee82b9331f5d3e25",
+   "committed": "2026-12-25T15:58:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
