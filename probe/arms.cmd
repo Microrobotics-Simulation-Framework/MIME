@@ -1,0 +1,10 @@
+b10	python score.py bracket out/b10.jsonl 10 40
+b11	python score.py bracket out/b11.jsonl 11 40
+b12	python score.py bracket out/b12.jsonl 12 40
+b13	python score.py bracket out/b13.jsonl 13 40
+b14	python score.py bracket out/b14.jsonl 14 40
+b15	python score.py bracket out/b15.jsonl 15 40
+b16	python score.py bracket out/b16.jsonl 16 40
+b17	python score.py bracket out/b17.jsonl 17 40
+b18	python score.py bracket out/b18.jsonl 18 40
+b19	python score.py bracket out/b19.jsonl 19 40
