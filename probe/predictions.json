@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T02:51:47+00:00, committed before the probe ran: diag probe aloc2-l, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "aloc2",
+  "arms": {
+   "loss": "mkdir -p out ; python loss.py d3 111 7 out/loss_d3.json ; python loss.py d1 110 5 out/loss_d1.json ; python loss.py c 109 5 out/loss_c.json"
+  },
+  "files": [
+   "depth.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "loss.py",
+   "pair.py",
+   "poses.csv",
+   "rigs.py",
+   "run.py",
+   "slots.py",
+   "steps.py",
+   "xcases.json"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "78afacb81b583908cbf142f559211f6543ed244bb76f9ba7d7b3369e0c5586c0",
+   "seat_commit": "742d82f1bea0e3f79e71317f5384cdb2284099ab",
+   "committed": "2026-12-25T02:51:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
