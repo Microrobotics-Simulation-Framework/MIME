@@ -1,0 +1,30 @@
+"""scenes: a container polygon and solid polygons (counter-clockwise), flat faces and sharp edges"""
+import math
+import numpy as np
+
+
+def rect(x0, x1, y0, y1):
+    return np.array([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], float)
+
+
+def turn(P, a, c):
+    s, k = math.sin(a), math.cos(a); Q = P - c
+    return np.stack([k * Q[:, 0] - s * Q[:, 1], s * Q[:, 0] + k * Q[:, 1]], 1) + c
+
+
+def scene(kind, g):
+    """container, list of solids, indices of the solids that move"""
+    if kind == 'plates':                     # two plates, faces overlapping by 1.6
+        return rect(0, 7.2, 0, 5.4), [rect(1.6, 4.2, 1.8, 2.3), rect(2.6, 5.4, 2.3 + g, 2.8 + g)], [1]
+    if kind.startswith('box'):               # box over the floor, tilted by so many degrees about its lowest corner
+        a = math.radians(float(kind[3:] or 0)); P = rect(2.2, 4.8, g, g + 1.3)
+        return rect(0, 7.0, 0, 5.0), [turn(P, a, P[0])], [0]
+    if kind == 'edge':                       # thin plate on its edge
+        return rect(0, 6.0, 0, 5.0), [rect(2.92, 3.08, g, g + 2.0)], [0]
+    if kind == 'chamber':                    # box over a pit: closed by two edges against two edges, both gaps g
+        e = g / math.sqrt(2); C = np.array([[2, 0], [4.4, 0], [4.4, 1.5], [6.4, 1.5], [6.4, 5], [0, 5], [0, 1.5], [2, 1.5]], float)
+        return C, [rect(2 + e, 4.4 - e, 1.5 + e, 3.0 + e)], [0]
+    if kind == 'far':                        # ordinary pose: g is a seed
+        r = np.random.default_rng(int(g)); c = r.uniform([2.6, 2.6], [4.4, 3.4]); P = rect(c[0] - .8, c[0] + .8, c[1] - .5, c[1] + .5)
+        return rect(0, 7.0, 0, 6.0), [turn(P, r.uniform(0, math.pi), c)], [0]
+    raise ValueError(kind)
