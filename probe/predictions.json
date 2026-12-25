@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-25T00:55:43+00:00, committed before the probe ran: diag probe aloc1-p2, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "ph0L3": "mkdir -p out && python -W ignore prof.py h0L3 --mode new --steps 1 --out out/ph0L3.json"
+  },
+  "files": [
+   "bx.py",
+   "cases3.py",
+   "casesl.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "drv.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "light.py",
+   "loc.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "prof.py",
+   "refs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "775a38e3c0522f6cc4ce8048e427ed61b53b788b6b276018bc6f50cd84caa3b2",
+   "seat_commit": "b7abeac67b8a973e38b1e3eb57926d85a2c7c44e",
+   "committed": "2026-12-25T00:53:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
