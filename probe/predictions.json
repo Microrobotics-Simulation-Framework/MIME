@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T07:01:47+00:00, committed before the probe ran: diag probe layatt-t17, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "layatt",
+  "arms": {
+   "t17": "python t17.py"
+  },
+  "files": [
+   "lay.py",
+   "lay3.py",
+   "t12.py",
+   "t17.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ce97e14bef472dfc1bafa11a0b4683bf9b378c240ee38dec100b96b3769e194e",
+   "seat_commit": "1955427814cb38f63b6f5414aaea82e30432a1f0",
+   "committed": "2026-12-25T07:00:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
