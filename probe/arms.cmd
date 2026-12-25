@@ -1,0 +1,14 @@
+r0	python rescore.py out/r0.jsonl 0 28
+r1	python rescore.py out/r1.jsonl 1 28
+r2	python rescore.py out/r2.jsonl 2 28
+r3	python rescore.py out/r3.jsonl 3 28
+r4	python rescore.py out/r4.jsonl 4 28
+r5	python rescore.py out/r5.jsonl 5 28
+r6	python rescore.py out/r6.jsonl 6 28
+r7	python rescore.py out/r7.jsonl 7 28
+r8	python rescore.py out/r8.jsonl 8 28
+r9	python rescore.py out/r9.jsonl 9 28
+r10	python rescore.py out/r10.jsonl 10 28
+r11	python rescore.py out/r11.jsonl 11 28
+r12	python rescore.py out/r12.jsonl 12 28
+r13	python rescore.py out/r13.jsonl 13 28
