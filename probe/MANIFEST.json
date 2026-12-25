@@ -1,0 +1,12 @@
+[
+ {
+  "path": "acc.py",
+  "sha256_local": "ec539ae8f51c2cea1c556fa51ba76725df5c0e29be9a6e4521a5928104c24d28",
+  "sha256_copied": "ec539ae8f51c2cea1c556fa51ba76725df5c0e29be9a6e4521a5928104c24d28"
+ },
+ {
+  "path": "bf.py",
+  "sha256_local": "cf2a92427722dac07b3b18797c1c804a1af5527ac51edf975740a34fcfda5d5b",
+  "sha256_copied": "cf2a92427722dac07b3b18797c1c804a1af5527ac51edf975740a34fcfda5d5b"
+ }
+]

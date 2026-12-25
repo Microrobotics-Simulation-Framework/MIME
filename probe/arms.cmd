@@ -1,0 +1,14 @@
+ex0	python -B acc.py exact 1000 10 none,A,BS,B out/ex0.json
+ex1	python -B acc.py exact 1010 10 none,A,BS,B out/ex1.json
+ex2	python -B acc.py exact 1020 10 none,A,BS,B out/ex2.json
+ex3	python -B acc.py exact 1030 10 none,A,BS,B out/ex3.json
+dr0	python -B acc.py gon 2100 2 none,A,BS out/dr0.json
+dr1	python -B acc.py gon 2102 2 none,A,BS out/dr1.json
+dr2	python -B acc.py gon 2104 2 none,A,BS out/dr2.json
+dr3	python -B acc.py gon 2106 2 none,A,BS out/dr3.json
+dr4	python -B acc.py gon 2108 2 none,A,BS out/dr4.json
+dr5	python -B acc.py gon 2110 2 none,A,BS out/dr5.json
+dr6	python -B acc.py gon 2112 2 none,A,BS out/dr6.json
+dr7	python -B acc.py gon 2114 2 none,A,BS out/dr7.json
+dr8	python -B acc.py gon 2116 2 none,A,BS out/dr8.json
+dr9	python -B acc.py gon 2118 2 none,A,BS out/dr9.json
