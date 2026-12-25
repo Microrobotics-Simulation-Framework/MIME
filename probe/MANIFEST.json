@@ -1,0 +1,12 @@
+[
+ {
+  "path": "arm.py",
+  "sha256_local": "336617ead91dc9f4be2820fec888090a3d7c34befee9303a7b6eea443a44a225",
+  "sha256_copied": "336617ead91dc9f4be2820fec888090a3d7c34befee9303a7b6eea443a44a225"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "155cafd35ddb90902254d7a8b6e4620e23d6927da5fe89e0539c05a85484abce",
+  "sha256_copied": "155cafd35ddb90902254d7a8b6e4620e23d6927da5fe89e0539c05a85484abce"
+ }
+]

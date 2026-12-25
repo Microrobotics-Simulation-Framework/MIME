@@ -1,0 +1,4 @@
+k8	python arm.py 8 0.005 1e-14,-1e-14 kap=1e12 && python arm.py 8 0.005 1e-14,-1e-14 kap=1e8 && python arm.py 8 0.005 1e-14,-1e-14 kap=1e4 && python arm.py 8 0.005 1e-14,-1e-14 kap=1e2 && python arm.py 8 0.005 1e-14,-1e-14 kap=1 && python arm.py 16 0.005 1e-14 kap=1e12 && python arm.py 16 0.005 1e-14 kap=1e4 && python arm.py 16 0.005 1e-14 kap=1
+q8	python arm.py 8 0.02 1e-2,1e-6,1e-10,1e-14,-1e-14,-1e-2 stop=1+2+4 && python arm.py 8 0.005 1e-2,1e-6,1e-10,1e-14,-1e-14,-1e-2 stop=1+2+4 && python arm.py 8 1e-3 1e-14,-1e-14 stop=1+2+4 && python arm.py 8 1e-4 1e-14,-1e-14 stop=1+2+4
+q16	python arm.py 16 0.02 1e-2,1e-6,1e-10,1e-14,-1e-14,-1e-2 stop=1+2+4 && python arm.py 16 0.005 1e-2,1e-6,1e-10,1e-14,-1e-14,-1e-2 stop=1+2+4 && python arm.py 16 1e-3 1e-14,-1e-14 stop=1+2+4 && python arm.py 16 1e-4 1e-14,-1e-14 stop=1+2+4
+q32	python arm.py 32 0.02 1e-14,-1e-14 stop=2+4 lapack=0 && python arm.py 32 0.005 1e-14,-1e-14 stop=2+4 lapack=0
