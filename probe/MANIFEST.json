@@ -1,0 +1,62 @@
+[
+ {
+  "path": "bi.py",
+  "sha256_local": "ba64c3024ad6c2e7a4bc0a55fdf110311c7719a00b4387680342cbec2c5dd1b4",
+  "sha256_copied": "ba64c3024ad6c2e7a4bc0a55fdf110311c7719a00b4387680342cbec2c5dd1b4"
+ },
+ {
+  "path": "d2.py",
+  "sha256_local": "429de6fb3f291ba806aa3ed9bda80c7edb4df21df3536589266c0c105eff5533",
+  "sha256_copied": "429de6fb3f291ba806aa3ed9bda80c7edb4df21df3536589266c0c105eff5533"
+ },
+ {
+  "path": "d3.py",
+  "sha256_local": "17ba745ba68801db0ec4fd99fc324dc5a86c03bfdfebc294ac026461166ca4de",
+  "sha256_copied": "17ba745ba68801db0ec4fd99fc324dc5a86c03bfdfebc294ac026461166ca4de"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "1049d8af643e50655b90f1c9fc1557dc0b690e925ab1dae531bdce57f5cf246d",
+  "sha256_copied": "1049d8af643e50655b90f1c9fc1557dc0b690e925ab1dae531bdce57f5cf246d"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874",
+  "sha256_copied": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874"
+ },
+ {
+  "path": "graph.py",
+  "sha256_local": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc",
+  "sha256_copied": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "62240bbc62e3d0d3878e4dfc749161e5f08531ba53c42b26f5c13f04828acb88",
+  "sha256_copied": "62240bbc62e3d0d3878e4dfc749161e5f08531ba53c42b26f5c13f04828acb88"
+ },
+ {
+  "path": "loop.py",
+  "sha256_local": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9",
+  "sha256_copied": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9"
+ },
+ {
+  "path": "parts.py",
+  "sha256_local": "a306152d85719d83b0eb0c70c6c76b73d91a5cb8f83e8fcca3da1c578ddcfef4",
+  "sha256_copied": "a306152d85719d83b0eb0c70c6c76b73d91a5cb8f83e8fcca3da1c578ddcfef4"
+ },
+ {
+  "path": "poses.json",
+  "sha256_local": "d74034474f96b52cf35fdcb7659bd822af75f805baeca046711c2444f8711cc9",
+  "sha256_copied": "d74034474f96b52cf35fdcb7659bd822af75f805baeca046711c2444f8711cc9"
+ },
+ {
+  "path": "ref3.py",
+  "sha256_local": "3e25ff7c96664d39c60962bc316e176bb7a56f11f8a4f89e5d409436ab1d6d73",
+  "sha256_copied": "3e25ff7c96664d39c60962bc316e176bb7a56f11f8a4f89e5d409436ab1d6d73"
+ },
+ {
+  "path": "runset.py",
+  "sha256_local": "62de0d4fc08121d25ed86734344be7e982a5ce5305965bc62d8834b51111c0eb",
+  "sha256_copied": "62de0d4fc08121d25ed86734344be7e982a5ce5305965bc62d8834b51111c0eb"
+ }
+]
