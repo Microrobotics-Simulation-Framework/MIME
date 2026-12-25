@@ -1,0 +1,22 @@
+[
+ {
+  "path": "run_t7.py",
+  "sha256_local": "5b15e0760ccaca75b8ab6285957784a77bd1ec538b5bffad6f2b935a8ff74a2e",
+  "sha256_copied": "5b15e0760ccaca75b8ab6285957784a77bd1ec538b5bffad6f2b935a8ff74a2e"
+ },
+ {
+  "path": "sets_t7.py",
+  "sha256_local": "990b9f815dc8f4e488dc36f5f2f014aabb763429b05a059f85b9e8a0894c42b2",
+  "sha256_copied": "990b9f815dc8f4e488dc36f5f2f014aabb763429b05a059f85b9e8a0894c42b2"
+ },
+ {
+  "path": "sf.py",
+  "sha256_local": "4a74ebd1992769ff8004119af5050ab624d46a7178dc8066994f24b42559096c",
+  "sha256_copied": "4a74ebd1992769ff8004119af5050ab624d46a7178dc8066994f24b42559096c"
+ },
+ {
+  "path": "sfml.py",
+  "sha256_local": "56d419340733c1dc13cee87786105379a9d6fc24537bff9614152e4ed851f094",
+  "sha256_copied": "56d419340733c1dc13cee87786105379a9d6fc24537bff9614152e4ed851f094"
+ }
+]
