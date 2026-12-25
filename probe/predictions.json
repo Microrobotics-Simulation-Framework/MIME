@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T05:22:18+00:00, committed before the probe ran: diag probe hs2att-e, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "hs2att",
+  "arms": {
+   "k1": "python run.py out.json corner q=1 n=40,20,8,4,2,1,0.5",
+   "k10": "python run.py out.json corner q=10 n=40,20,8,4,2,1,0.5",
+   "k100": "python run.py out.json corner q=100 n=40,20,8,4,2,1,0.5",
+   "k100s": "python run.py out.json corner q=100 sfac=0.1 n=40,8,2,1,0.5",
+   "dy1": "python run.py out.json dyn q=100 n=1 var=plain,term dt=1,1e-3,1e-4 g0=4,100,1000 cap=0,2",
+   "dy8": "python run.py out.json dyn q=100 n=8 var=term dt=1,1e-3,1e-4 g0=4,100,1000 cap=0",
+   "all": "python run.py out.json cells q=10,100 n=1,0.5 off=0,0.125,0.25,0.5 var=all"
+  },
+  "files": [
+   "fe.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d7ab486d8ec7d594c805bae4b1c03a1738d9117fdb3b5673fde01cd0fa42a9ac",
+   "seat_commit": "b5eca55f38a4015259991ffed17214424dca77d9",
+   "committed": "2026-12-25T05:22:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
