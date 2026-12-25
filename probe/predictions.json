@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T05:40:41+00:00, committed before the probe ran: diag probe wscore-3c, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "one",
+  "arms": {
+   "reft0": "python rf.py reft0 thick '[0, 4, 8, 12, 16, 20, 24]' x",
+   "reft1": "python rf.py reft1 thick '[2, 6, 10, 14, 18, 22, 26]' x"
+  },
+  "files": [
+   "bx.py",
+   "cases.py",
+   "core.py",
+   "fe.py",
+   "form.py",
+   "gs.py",
+   "mg.py",
+   "rf.py",
+   "run.py",
+   "sec.py",
+   "ws.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "75a5b3ea7b37ba464424aed64544c46fa3279978524cdbf2831bd1bf72a2cd64",
+   "seat_commit": "23a6019d14f985879ca825bdc32b66c4697235de",
+   "committed": "2026-12-25T05:38:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
