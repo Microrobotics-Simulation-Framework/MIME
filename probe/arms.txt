@@ -1,0 +1,11 @@
+boxR
+discR
+beanR
+finR
+filmG
+boxV
+discV
+boxL
+tipsA
+tipsB
+plant
