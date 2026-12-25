@@ -1,0 +1,37 @@
+[
+ {
+  "path": "form.py",
+  "sha256_local": "a22a49d24e44cfd1037c293895f845a59273b0ef44e1477ddfea6bae6a5e72c9",
+  "sha256_copied": "a22a49d24e44cfd1037c293895f845a59273b0ef44e1477ddfea6bae6a5e72c9"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "242c7c50f70dc61168bc498865fcac93fb5d046ab2f8084fbdcc1654ddf501e6",
+  "sha256_copied": "242c7c50f70dc61168bc498865fcac93fb5d046ab2f8084fbdcc1654ddf501e6"
+ },
+ {
+  "path": "jets.py",
+  "sha256_local": "a1fb7eb7a0789256a656131e9f0d8e070e33daf7a4c2451760f13c8766f8ae62",
+  "sha256_copied": "a1fb7eb7a0789256a656131e9f0d8e070e33daf7a4c2451760f13c8766f8ae62"
+ },
+ {
+  "path": "motion.py",
+  "sha256_local": "75aa41f7cd90cd3a12a9b2bf78e8f15c9fdd698ca0640793dcffe283a2ea81be",
+  "sha256_copied": "75aa41f7cd90cd3a12a9b2bf78e8f15c9fdd698ca0640793dcffe283a2ea81be"
+ },
+ {
+  "path": "present.py",
+  "sha256_local": "e642e2d30b7796b6effd97c98aef9d0bec5e06bd65e7824d3e99a4a92f5aa004",
+  "sha256_copied": "e642e2d30b7796b6effd97c98aef9d0bec5e06bd65e7824d3e99a4a92f5aa004"
+ },
+ {
+  "path": "run1.py",
+  "sha256_local": "9e68a633ecc318d9bdd20a0d294aac33bf2ce3afdab6532e3297e2b216324ab5",
+  "sha256_copied": "9e68a633ecc318d9bdd20a0d294aac33bf2ce3afdab6532e3297e2b216324ab5"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "0667e4462513952af15d8d54bc64166560b9798c6e53766bed5a197640700428",
+  "sha256_copied": "0667e4462513952af15d8d54bc64166560b9798c6e53766bed5a197640700428"
+ }
+]
