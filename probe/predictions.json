@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T01:24:18+00:00, committed before the probe ran: diag probe b3face-e2b, 36 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "p421none6": "python -B path.py 421 square none 0.0005 out/p_421_square_none_0.0005.json",
+   "p421none8": "python -B path.py 421 square none 0.000125 out/p_421_square_none_0.000125.json",
+   "p421BS6": "python -B path.py 421 square BS 0.0005 out/p_421_square_BS_0.0005.json",
+   "p421BS8": "python -B path.py 421 square BS 0.000125 out/p_421_square_BS_0.000125.json",
+   "p421BW6": "python -B path.py 421 square BW 0.0005 out/p_421_square_BW_0.0005.json",
+   "p421BW8": "python -B path.py 421 square BW 0.000125 out/p_421_square_BW_0.000125.json",
+   "p422none6": "python -B path.py 422 square none 0.0005 out/p_422_square_none_0.0005.json",
+   "p422none8": "python -B path.py 422 square none 0.000125 out/p_422_square_none_0.000125.json",
+   "p422BS6": "python -B path.py 422 square BS 0.0005 out/p_422_square_BS_0.0005.json",
+   "p422BS8": "python -B path.py 422 square BS 0.000125 out/p_422_square_BS_0.000125.json",
+   "p422BW6": "python -B path.py 422 square BW 0.0005 out/p_422_square_BW_0.0005.json",
+   "p422BW8": "python -B path.py 422 square BW 0.000125 out/p_422_square_BW_0.000125.json",
+   "p423none6": "python -B path.py 423 square none 0.0005 out/p_423_square_none_0.0005.json",
+   "p423none8": "python -B path.py 423 square none 0.000125 out/p_423_square_none_0.000125.json",
+   "p423BS6": "python -B path.py 423 square BS 0.0005 out/p_423_square_BS_0.0005.json",
+   "p423BS8": "python -B path.py 423 square BS 0.000125 out/p_423_square_BS_0.000125.json",
+   "p423BW6": "python -B path.py 423 square BW 0.0005 out/p_423_square_BW_0.0005.json",
+   "p423BW8": "python -B path.py 423 square BW 0.000125 out/p_423_square_BW_0.000125.json",
+   "p424none6": "python -B path.py 424 tri none 0.0005 out/p_424_tri_none_0.0005.json",
+   "p424none8": "python -B path.py 424 tri none 0.000125 out/p_424_tri_none_0.000125.json",
+   "p424BS6": "python -B path.py 424 tri BS 0.0005 out/p_424_tri_BS_0.0005.json",
+   "p424BS8": "python -B path.py 424 tri BS 0.000125 out/p_424_tri_BS_0.000125.json",
+   "p424BW6": "python -B path.py 424 tri BW 0.0005 out/p_424_tri_BW_0.0005.json",
+   "p424BW8": "python -B path.py 424 tri BW 0.000125 out/p_424_tri_BW_0.000125.json",
+   "p425none6": "python -B path.py 425 square none 0.0005 out/p_425_square_none_0.0005.json",
+   "p425none8": "python -B path.py 425 square none 0.000125 out/p_425_square_none_0.000125.json",
+   "p425BS6": "python -B path.py 425 square BS 0.0005 out/p_425_square_BS_0.0005.json",
+   "p425BS8": "python -B path.py 425 square BS 0.000125 out/p_425_square_BS_0.000125.json",
+   "p425BW6": "python -B path.py 425 square BW 0.0005 out/p_425_square_BW_0.0005.json",
+   "p425BW8": "python -B path.py 425 square BW 0.000125 out/p_425_square_BW_0.000125.json",
+   "p426none6": "python -B path.py 426 tri none 0.0005 out/p_426_tri_none_0.0005.json",
+   "p426none8": "python -B path.py 426 tri none 0.000125 out/p_426_tri_none_0.000125.json",
+   "p426BS6": "python -B path.py 426 tri BS 0.0005 out/p_426_tri_BS_0.0005.json",
+   "p426BS8": "python -B path.py 426 tri BS 0.000125 out/p_426_tri_BS_0.000125.json",
+   "p426BW6": "python -B path.py 426 tri BW 0.0005 out/p_426_tri_BW_0.0005.json",
+   "p426BW8": "python -B path.py 426 tri BW 0.000125 out/p_426_tri_BW_0.000125.json"
+  },
+  "files": [
+   "audit.py",
+   "bf.py",
+   "mot.py",
+   "path.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2920f51e2f833c385d31d8db7054501d2280e338842220a8457c878ef711c45a",
+   "seat_commit": "578bc9193533276afca5fd301e8168bdc9805c97",
+   "committed": "2026-12-25T01:19:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
