@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T01:51:47+00:00, committed before the probe ran: diag probe b3face-g1, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "fnone9": "python -B path.py 402 square none 0.0000625 out/p_402_square_none_0.0000625.json L=0.3",
+   "fnone10": "python -B path.py 402 square none 0.00003125 out/p_402_square_none_0.00003125.json L=0.3",
+   "fBS9": "python -B path.py 402 square BS 0.0000625 out/p_402_square_BS_0.0000625.json L=0.3",
+   "fBS10": "python -B path.py 402 square BS 0.00003125 out/p_402_square_BS_0.00003125.json L=0.3",
+   "fBW9": "python -B path.py 402 square BW 0.0000625 out/p_402_square_BW_0.0000625.json L=0.3",
+   "fBW10": "python -B path.py 402 square BW 0.00003125 out/p_402_square_BW_0.00003125.json L=0.3",
+   "tip": "python -B rowval.py tip 0 0 none,BS,BW out/tip2.json"
+  },
+  "files": [
+   "audit.py",
+   "bf.py",
+   "mot.py",
+   "path.py",
+   "rowval.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d29bf358b213c21deb7773ff61655f1847b5cd0ceba4e0af03cf3d74b7edc27f",
+   "seat_commit": "8dd6587bcc91190a4878ef08961c35cc8182b455",
+   "committed": "2026-12-25T01:51:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
