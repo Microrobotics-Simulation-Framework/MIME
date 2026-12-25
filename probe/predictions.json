@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-25T13:59:22+00:00, committed before the probe ran: diag probe slowf-h, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r1_001": "DOWN=0 REACH=1 python -W ignore sf.py out y:0.001:2:0 --theta .3 --least 60 --limit 80",
+   "r15_003a": "DOWN=0 REACH=1.5 python -W ignore sf.py out y:0.003:2:0 --theta .3 --least 60 --limit 80",
+   "r15_001": "DOWN=0 REACH=1.5 python -W ignore sf.py out y:0.001:2:0 --theta .3 --least 60 --limit 80",
+   "r15_03": "DOWN=0 REACH=1.5 python -W ignore sf.py out y:0.03:1:0 --theta .3 --least 60 --limit 80",
+   "r15_003": "DOWN=0 REACH=1.5 python -W ignore sf.py out y:0.003:1:0 --theta .3 --least 60 --limit 80",
+   "r15t_03": "DOWN=0 REACH=1.5 python -W ignore sf.py out y:0.03:1:0 --theta .1 --least 60 --limit 80",
+   "r15t_003": "DOWN=0 REACH=1.5 python -W ignore sf.py out y:0.003:1:0 --theta .1 --least 60 --limit 80",
+   "r2t_003": "DOWN=0 REACH=2 python -W ignore sf.py out y:0.003:1:0 --theta .1 --least 60 --limit 80"
+  },
+  "files": [
+   "boxrig.py",
+   "cases.json",
+   "cases.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "facemap.py",
+   "film.py",
+   "flowf.py",
+   "geom.py",
+   "least.py",
+   "levels.py",
+   "loop.py",
+   "lu.py",
+   "pick.py",
+   "poses.csv",
+   "rigs.py",
+   "sf.py",
+   "slots.py",
+   "space.py",
+   "sq.py",
+   "tents.py",
+   "wdisc.py",
+   "wslots.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8bd7b8c0f8a80d7ddd987194f670482ed4e21553b5da7f59e30cf6dc9bcb61d9",
+   "seat_commit": "58d28851aabdf5ec414ed82d69a4c28f2f6e20d7",
+   "committed": "2026-12-25T13:59:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
