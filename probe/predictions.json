@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T05:22:51+00:00, committed before the probe ran: diag probe mlev-f2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d2",
+  "arms": {
+   "g1": "mkdir -p out && (python -B fade2d.py 1 out/g1_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 1 out/g1_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 1 out/g1_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 1 out/g1_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 1 out/g1_h_4.json 0.5 4 || echo STOPPED)",
+   "g2": "mkdir -p out && (python -B fade2d.py 2 out/g2_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 2 out/g2_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 2 out/g2_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 2 out/g2_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 2 out/g2_h_4.json 0.5 4 || echo STOPPED)",
+   "g3": "mkdir -p out && (python -B fade2d.py 3 out/g3_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 3 out/g3_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 3 out/g3_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 3 out/g3_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 3 out/g3_h_4.json 0.5 4 || echo STOPPED)",
+   "g4": "mkdir -p out && (python -B fade2d.py 4 out/g4_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 4 out/g4_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 4 out/g4_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 4 out/g4_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 4 out/g4_h_4.json 0.5 4 || echo STOPPED)",
+   "g5": "mkdir -p out && (python -B fade2d.py 5 out/g5_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 5 out/g5_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 5 out/g5_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 5 out/g5_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 5 out/g5_h_4.json 0.5 4 || echo STOPPED)",
+   "g6": "mkdir -p out && (python -B fade2d.py 6 out/g6_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 6 out/g6_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 6 out/g6_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 6 out/g6_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 6 out/g6_h_4.json 0.5 4 || echo STOPPED)",
+   "g7": "mkdir -p out && (python -B fade2d.py 7 out/g7_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 7 out/g7_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 7 out/g7_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 7 out/g7_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 7 out/g7_h_4.json 0.5 4 || echo STOPPED)",
+   "g8": "mkdir -p out && (python -B fade2d.py 8 out/g8_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 8 out/g8_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 8 out/g8_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 8 out/g8_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 8 out/g8_h_4.json 0.5 4 || echo STOPPED)",
+   "g9": "mkdir -p out && (python -B fade2d.py 9 out/g9_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 9 out/g9_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 9 out/g9_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 9 out/g9_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 9 out/g9_h_4.json 0.5 4 || echo STOPPED)",
+   "g10": "mkdir -p out && (python -B fade2d.py 10 out/g10_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 10 out/g10_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 10 out/g10_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 10 out/g10_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 10 out/g10_h_4.json 0.5 4 || echo STOPPED)",
+   "g11": "mkdir -p out && (python -B fade2d.py 11 out/g11_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 11 out/g11_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 11 out/g11_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 11 out/g11_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 11 out/g11_h_4.json 0.5 4 || echo STOPPED)",
+   "g12": "mkdir -p out && (python -B fade2d.py 12 out/g12_1_1.json 1 1 || echo STOPPED); (python -B fade2d.py 12 out/g12_1_2.json 1 2 || echo STOPPED); (python -B fade2d.py 12 out/g12_h_2.json 0.5 2 || echo STOPPED); (python -B fade2d.py 12 out/g12_h_3.json 0.5 3 || echo STOPPED); (python -B fade2d.py 12 out/g12_h_4.json 0.5 4 || echo STOPPED)"
+  },
+  "files": [
+   "bf.py",
+   "fade2d.py",
+   "jump2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dab634c6ffd058d53b65e5958cd3caff3aad6f7eb99da8b0fbd703a2577ccfdf",
+   "seat_commit": "ab0f4135db7a1257ce2708a19d94dff3e56832c1",
+   "committed": "2026-12-25T05:22:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
