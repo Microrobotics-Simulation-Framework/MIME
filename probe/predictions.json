@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T03:01:38+00:00, committed before the probe ran: diag probe eb2att-1, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "eb2att",
+  "arms": {
+   "a1": "python run.py filmfar film far && python run.py film1 film 0.1 && python run.py film2 film 0.01",
+   "a2": "python run.py film3 film 0.001 && python run.py film4 film 0.0001 && python run.py film5 film 0.00001",
+   "a3": "python run.py film3n4 film 0.001 32 4 4 && python run.py film4n4 film 0.0001 32 4 4 && python run.py film3f film 0.001 64 8 2",
+   "a4": "python run.py lightfar_d light far 2 0.001 && python run.py lightfar_l light far 0.002 0.001 && python run.py lightfar_l1 light far 0.002 0.1 && python run.py lightgap_d light 0.1 2 0.001 && python run.py lightgap_l light 0.1 0.002 0.001",
+   "a5": "python run.py gradfar graded far && python run.py gradgap graded 0.01",
+   "a6": "python run.py ord2 order 0.01 && python run.py ord3 order 0.001 && python run.py ordfar order far",
+   "a7": "python run.py law16 f32law far 16 2 && python run.py law32 f32law far 32 4 && python run.py law64 f32law far 64 8 && python run.py law128 f32law far 128 16 && python run.py law32g f32law 0.01 32 4 && python run.py law64g f32law 0.01 64 8 && python run.py law128g f32law 0.01 128 16",
+   "a8": "python run.py con2 contact 0.01 1e-2 && python run.py con4 contact 0.01 1e-4 && python run.py con6 contact 0.01 1e-6 && python run.py con8 contact 0.01 1e-8"
+  },
+  "files": [
+   "fs.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "26216dccbc7ca7cb14387f4d0c7fce1dd03b2a89061a2b23848db791dd88d118",
+   "seat_commit": "19f7d5b426ff062b8acea033b99bbb43fe096829",
+   "committed": "2026-12-25T02:52:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
