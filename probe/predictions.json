@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-25T22:46:53+00:00, committed before the probe ran: diag probe r4score2-2r, 29 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a00": "python run.py coder path 1591673979 mam03 0.5 2 ; python run.py coder path 1591673979 mam03 0.4 2",
+   "a01": "python run.py coder path 1591673979 lom01 0.5 2 ; python run.py coder path 1591673979 lom01 0.4 2",
+   "a02": "python run.py coder path 1591673979 rom01 0.5 2 ; python run.py coder path 1591673979 rom01 0.4 2",
+   "a03": "python run.py coder path 1591673979 bim03 0.5 2 ; python run.py coder path 1591673979 bim03 0.4 2",
+   "a04": "python run.py coder path 1591673979 clm00 0.5 2 ; python run.py coder path 1591673979 clm00 0.4 2",
+   "a05": "python run.py coder path 1591673979 edm02 0.5 2 ; python run.py coder path 1591673979 edm02 0.4 2",
+   "a06": "python run.py coder path 1591673979 clm02 0.5 2 ; python run.py coder path 1591673979 clm02 0.4 2",
+   "a07": "python run.py coder path 1591673979 rom00 0.5 2 ; python run.py coder path 1591673979 rom00 0.4 2",
+   "a08": "python run.py coder path 1591673979 mam02 0.5 2 off 2/2 ; python run.py coder path 1591673979 mam02 0.4 2 off 2/2",
+   "a09": "python run.py coder path 1591673979 mam02 0.5 2 off 1/2 ; python run.py coder path 1591673979 mam02 0.4 2 off 1/2",
+   "a10": "python run.py coder path 1591673979 mam01 0.5 2 off 2/2 ; python run.py coder path 1591673979 mam01 0.4 2 off 2/2",
+   "a11": "python run.py coder path 1591673979 mam01 0.5 2 off 1/2 ; python run.py coder path 1591673979 mam01 0.4 2 off 1/2",
+   "a12": "python run.py coder path 1591673979 slm01 0.5 2 ; python run.py coder path 1591673979 slm01 0.4 2",
+   "a13": "python run.py coder path 1591673979 bim02 0.5 2 ; python run.py coder path 1591673979 bim02 0.4 2",
+   "a14": "python run.py coder path 1591673979 edm01 0.5 2 ; python run.py coder path 1591673979 edm01 0.4 2",
+   "a15": "python run.py coder path 1591673979 pom01 0.5 2 ; python run.py coder path 1591673979 pom01 0.4 2",
+   "a16": "python run.py coder path 1591673979 mam00 0.5 2 off 2/2 ; python run.py coder path 1591673979 mam00 0.4 2 off 2/2",
+   "a17": "python run.py coder path 1591673979 mam00 0.5 2 off 1/2 ; python run.py coder path 1591673979 mam00 0.4 2 off 1/2",
+   "a18": "python run.py coder path 1591673979 fim01 0.5 2 ; python run.py coder path 1591673979 fim01 0.4 2",
+   "a19": "python run.py coder path 1591673979 fim00 0.5 2 ; python run.py coder path 1591673979 fim00 0.4 2",
+   "a20": "python run.py coder path 1591673979 edm00 0.5 2 ; python run.py coder path 1591673979 edm00 0.4 2",
+   "a21": "python run.py coder path 1591673979 bim00 0.5 2 ; python run.py coder path 1591673979 bim00 0.4 2",
+   "a22": "python run.py coder path 1591673979 pom00 0.5 2 ; python run.py coder path 1591673979 pom00 0.4 2",
+   "a23": "python run.py coder path 1591673979 clm01 0.5 2 ; python run.py coder path 1591673979 clm01 0.4 2 ; python run.py coder path 1591673979 rom02 0.5 2 off 2/2 ; python run.py coder path 1591673979 rom02 0.4 2 off 2/2",
+   "a24": "python run.py coder path 1591673979 lom00 0.5 2 off 2/2 ; python run.py coder path 1591673979 lom00 0.4 2 off 2/2 ; python run.py coder path 1591673979 thm01 0.5 2 ; python run.py coder path 1591673979 thm01 0.4 2",
+   "a25": "python run.py coder path 1591673979 lom00 0.5 2 off 1/2 ; python run.py coder path 1591673979 lom00 0.4 2 off 1/2 ; python run.py coder path 1591673979 thm00 0.5 2 ; python run.py coder path 1591673979 thm00 0.4 2",
+   "a26": "python run.py coder path 1591673979 bim01 0.5 2 ; python run.py coder path 1591673979 bim01 0.4 2 ; python run.py coder path 1591673979 slm00 0.5 2 ; python run.py coder path 1591673979 slm00 0.4 2",
+   "a27": "python run.py coder path 1591673979 thm02 0.5 2 ; python run.py coder path 1591673979 thm02 0.4 2 ; python run.py coder path 1591673979 pom02 0.5 2 off 2/2 ; python run.py coder path 1591673979 pom02 0.4 2 off 2/2",
+   "a28": "python run.py coder path 1591673979 pom02 0.5 2 off 1/2 ; python run.py coder path 1591673979 pom02 0.4 2 off 1/2 ; python run.py coder path 1591673979 rom02 0.5 2 off 1/2 ; python run.py coder path 1591673979 rom02 0.4 2 off 1/2"
+  },
+  "files": [
+   "coder.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "ref.py",
+   "run.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0522e1c78841074a74110b919fcd63eacdfd223d4a7b1733796506ee5843db51",
+   "seat_commit": "45ca0501183d29a379a514a2d7eae709c028ed9b",
+   "committed": "2026-12-25T22:12:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
