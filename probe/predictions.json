@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T12:35:11+00:00, committed before the probe ran: diag probe slowf-b, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a2": "python -W ignore sf.py out y:0.01:2:0 --least 120 --limit 150 && python -W ignore sf.py out y:0.003:2:0 --least 120 --limit 150 && python -W ignore sf.py out y:0.001:2:0 --least 120 --limit 150",
+   "b1": "python -W ignore sf.py out y:0.1:1:0 --least 120 --limit 150",
+   "b2": "python -W ignore sf.py out y:0.03:1:0 --least 120 --limit 150",
+   "b3": "python -W ignore sf.py out y:0.01:1:0 --least 120 --limit 150",
+   "b4": "python -W ignore sf.py out y:0.003:1:0 --least 120 --limit 150",
+   "c1": "python -W ignore sf.py out bx:0.1:1:2 --least 60 && python -W ignore sf.py out bx:0.003:1:2 --least 60 && python -W ignore sf.py out bx:0.003:1:4 --least 60",
+   "c2": "python -W ignore sf.py out fl:0.1:1:6 --least 60 && python -W ignore sf.py out fl:0.003:1:6 --least 60"
+  },
+  "files": [
+   "boxrig.py",
+   "cases.json",
+   "cases.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "facemap.py",
+   "film.py",
+   "flowf.py",
+   "geom.py",
+   "least.py",
+   "levels.py",
+   "loop.py",
+   "lu.py",
+   "poses.csv",
+   "rigs.py",
+   "sf.py",
+   "slots.py",
+   "space.py",
+   "wdisc.py",
+   "wslots.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7156e57a8e96619f30ec51d14640519b9928d545493a0ccb309fd437dd11c590",
+   "seat_commit": "0917b1f5bd95bc27bcb6643e91854038932d56c5",
+   "committed": "2026-12-25T12:28:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
