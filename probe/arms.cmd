@@ -1,0 +1,1 @@
+a	python t0.py && python run1.py out.json "disc .001 1 2 Z 0 1/spin_0.01 0 1 2 Z 0 1/spin_0.01 0 1 3 Z 0 1/edge_0.02 .1 1 2 Z3 0 1/edge_0.02 .1 1 2 Z3u 0 1/comb_0.1 .01 1 2 Z 0 1/free_0.3 0 1 3 Z 0 0 14/free_0.3 0 1 3 Z 0 0 20"
