@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-25T01:39:03+00:00, committed before the probe ran: diag probe d5cost-r1a, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d5cost",
+  "arms": {
+   "p00aL4": "mkdir -p out && python runr.py 0.42913153001786597 0.29760080828604274 0.8954924056445446 -0.5356133123181357 0.8250655819447289 0.1799587873870049 3.97 4 out/p00aL4.json 1e4 1e-2,1e-3",
+   "p00aL5": "mkdir -p out && python runr.py 0.42913153001786597 0.29760080828604274 0.8954924056445446 -0.5356133123181357 0.8250655819447289 0.1799587873870049 3.97 5 out/p00aL5.json 1e4 1e-2,1e-3",
+   "p03aL4": "mkdir -p out && python runr.py 0.6121668715780231 0.9085283558545341 0.21027857645219117 -0.8034323332733739 -0.5933012389369302 -0.04990115957375976 3.97 4 out/p03aL4.json 1e4 1e-2,1e-3",
+   "p03aL5": "mkdir -p out && python runr.py 0.6121668715780231 0.9085283558545341 0.21027857645219117 -0.8034323332733739 -0.5933012389369302 -0.04990115957375976 3.97 5 out/p03aL5.json 1e4 1e-2,1e-3",
+   "p07aL4": "mkdir -p out && python runr.py 0.23572318347971766 0.4465420885670045 0.9115005123427323 -0.1327370565049673 0.8672334947592268 0.47988221408809795 3.97 4 out/p07aL4.json 1e4 1e-2,1e-3",
+   "p07aL5": "mkdir -p out && python runr.py 0.23572318347971766 0.4465420885670045 0.9115005123427323 -0.1327370565049673 0.8672334947592268 0.47988221408809795 3.97 5 out/p07aL5.json 1e4 1e-2,1e-3",
+   "p03bL4": "mkdir -p out && python runr.py 0.6121668715780231 0.9085283558545341 0.21027857645219117 -0.8034323332733739 -0.5933012389369302 -0.04990115957375976 3.99 4 out/p03bL4.json 1e4 1e-2,1e-3",
+   "p03bL5": "mkdir -p out && python runr.py 0.6121668715780231 0.9085283558545341 0.21027857645219117 -0.8034323332733739 -0.5933012389369302 -0.04990115957375976 3.99 5 out/p03bL5.json 1e4 1e-2,1e-3",
+   "p07tL4": "mkdir -p out && python runr.py 0.23572318347971766 0.4465420885670045 0.9115005123427323 -0.1327370565049673 0.8672334947592268 0.47988221408809795 3.997 4 out/p07tL4.json 1e4 1e-2,1e-3",
+   "p07tL5": "mkdir -p out && python runr.py 0.23572318347971766 0.4465420885670045 0.9115005123427323 -0.1327370565049673 0.8672334947592268 0.47988221408809795 3.997 5 out/p07tL5.json 1e4 1e-2,1e-3",
+   "xaz": "mkdir -p out && python runr.py 0.03 0.07665562140332283 0.34735231519894805 1.0 0.0 0.0 3.97 3 out/xaz.json 1e4 1e-2,1e-3"
+  },
+  "files": [
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "others.py",
+   "poses.csv",
+   "runr.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dbc4ded237a4218fc42ca3864d037729a27d350db12b4e29e809c709b23c75c1",
+   "seat_commit": "ab26ebdb2442c76caeec771ec36c1016af46ecf1",
+   "committed": "2026-12-25T01:30:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
