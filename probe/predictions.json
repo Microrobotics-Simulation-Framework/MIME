@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T19:22:02+00:00, committed before the probe ran: diag probe r4propt-2b, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4propt",
+  "arms": {
+   "w-disc2-1e6-1-L": "python gen.py a1 disc2 1000000.0 1 L wide 16,24,32,48,64 > out.txt 2>&1",
+   "w-disc2-1e6-1-LnoB": "python gen.py a1 disc2 1000000.0 1 LnoB wide 16,24,32,48,64 > out.txt 2>&1",
+   "w-disc2-1e6-1-Lmg": "python gen.py a1 disc2 1000000.0 1 Lmg wide 16,24,32,48,64 > out.txt 2>&1",
+   "w-disc2-1e6-1-L96": "python gen.py a1 disc2 1000000.0 1 L wide 96 > out.txt 2>&1",
+   "w-disc2-1e6-1-V": "python gen.py a1 disc2 1000000.0 1 V 16,24,32,48,64,96 > out.txt 2>&1",
+   "w-disc2-1e6-1-M": "python gen.py a1 disc2 1000000.0 1 M 16,24,32,48,64,96 > out.txt 2>&1",
+   "w-disc2-1e6-1-T": "python gen.py a1 disc2 1000000.0 1 T 16,24,32,48,64,96 > out.txt 2>&1",
+   "w-disc2-1e6-1-V128": "python gen.py a1 disc2 1000000.0 1 V 128 > out.txt 2>&1"
+  },
+  "files": [
+   "av.py",
+   "gen.py",
+   "gf.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a1d9577bf5e1c3706a91537a6d66f2a8d998219731b579027ab67e6adf765832",
+   "seat_commit": "9497ea6dc8af50bdb333748e57b7e93562b934c0",
+   "committed": "2026-12-25T19:13:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
