@@ -1,0 +1,6 @@
+orotor_0	python rr.py mr.jsonl 'path o-rotor .5 4 .05 0.125 72'
+orotor_1	python rr.py mr.jsonl 'path o-rotor .5 4 .05 0.03125 288'
+olong_0	python rr.py mr.jsonl 'path o-long .5 4 .05 0.125 101'
+olong_1	python rr.py mr.jsonl 'path o-long .5 4 .05 0.03125 403'
+pgear_0	python rr.py mr.jsonl 'path p-gear .5 4 .05 0.125 50'
+pgear_1	python rr.py mr.jsonl 'path p-gear .5 4 .05 0.03125 202'
