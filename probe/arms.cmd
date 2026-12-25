@@ -1,0 +1,10 @@
+fbw8p0	python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=8 from=0 to=24 name=s
+fbw8p1	python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=8 from=24 to=49 name=s
+fbw16p0	python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=0 to=10 name=s
+fbw16p1	python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=10 to=20 name=s
+fbw16p2	python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=20 to=29 name=s
+fbw16p3	python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=29 to=39 name=s
+fbw16p4	python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=39 to=49 name=s
+f08p0	python run.py scan face=0 lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=8 from=0 to=49 name=s
+f016p0	python run.py scan face=0 lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=0 to=24 name=s
+f016p1	python run.py scan face=0 lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=24 to=49 name=s
