@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T13:41:03+00:00, committed before the probe ran: diag probe sols-h, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sols",
+  "arms": {
+   "g_H": "python scase.py g_H case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.01 T=8 ex=1 h=.5 H=.05",
+   "g_h": "python scase.py g_h case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.01 T=8 ex=1 h=.25 H=.1",
+   "g_hH": "python scase.py g_hH case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.01 T=8 ex=1 h=.25 H=.05",
+   "g_q": "python scase.py g_q case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.01 T=5 ex=1 h=.125 H=.1",
+   "g_r": "python scase.py g_r case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.01 T=5 ex=1 h=.5 H=.1 ring=.6",
+   "g_m": "python scase.py g_m case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.1 T=8 ex=1 h=.5 H=.1",
+   "g_mh": "python scase.py g_mh case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.1 T=8 ex=1 h=.25 H=.1",
+   "g_v": "python scase.py g_v case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.01 T=8 ex=1 h=.5 H=.1 vac=1",
+   "g_vH": "python scase.py g_vH case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.01 T=8 ex=1 h=.5 H=.05 vac=1",
+   "gb": "python scase.py gb case=tail a=2 b=.3 w=1 G=66 rhob=1.67 sw=.05 dt=.04 mu=.01 T=8 ex=1 h=.5 H=.1",
+   "gr": "python fref.py gr.json case=tail a=2 b=.1 w=1 G=600 rhob=5 sw=.05 dt=.04 mu=.1 T=8 ratio=1e4 hf=.06 amax=.1,case=tail a=2 b=.3 w=1 G=66 rhob=1.67 sw=.05 dt=.04 mu=.01 T=8 ratio=1e4 hf=.06 amax=.1"
+  },
+  "files": [
+   "cases.json",
+   "fcase.py",
+   "flu.py",
+   "fref.py",
+   "geo.py",
+   "law.py",
+   "ref.py",
+   "scase.py",
+   "sf.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3b306b0bacc0e8cebce1539f9e21e843b917620d4bf17376efecaaa3c11b183d",
+   "seat_commit": "6f5b75e1d93c04f430de310a644c254c3575efbb",
+   "committed": "2026-12-25T13:40:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
