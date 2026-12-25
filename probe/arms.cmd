@@ -1,0 +1,10 @@
+ks1	python -B kink.py 521 square out/ks1.json
+ks2	python -B kink.py 522 square out/ks2.json
+ks3	python -B kink.py 523 square out/ks3.json
+ks4	python -B kink.py 524 square out/ks4.json
+ks5	python -B kink.py 525 square out/ks5.json
+ks6	python -B kink.py 526 square out/ks6.json
+ktri1	python -B kink.py 621 tri out/ktri1.json
+ktri2	python -B kink.py 622 tri out/ktri2.json
+kplate1	python -B kink.py 621 plate out/kplate1.json
+kplate2	python -B kink.py 622 plate out/kplate2.json
