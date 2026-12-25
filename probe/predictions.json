@@ -1,0 +1,91 @@
+{
+ "written": "2026-12-25T02:44:35+00:00, committed before the probe ran: diag probe eold-rig, 29 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "boxline-0-r1": "python -B lm.py out/boxline-0-r1.json case=box.line dt=0.04 kmax=1 ox=0.4291 oy=0.2976 oa=1.4066 pc=1 secs=3000",
+   "boxline-0-r2": "python -B lm.py out/boxline-0-r2.json case=box.line dt=0.04 kmax=1 ox=0.4291 oy=0.2976 oa=1.4066 probe=20 secs=3000",
+   "ovalspin-1-r1": "python -B lm.py out/ovalspin-1-r1.json case=oval.spin dt=0.04 ox=0.4896 oy=0.3800 oa=1.1899 pc=1 secs=3000",
+   "ovalspin-1-r2": "python -B lm.py out/ovalspin-1-r2.json case=oval.spin dt=0.04 ox=0.4896 oy=0.3800 oa=1.1899 probe=20 secs=3000",
+   "discwall-2-r1": "python -B lm.py out/discwall-2-r1.json case=disc.wall dt=0.08 kmax=5 ox=0.0691 oy=0.2003 oa=0.4640 pc=1 secs=3000",
+   "discwall-2-r2": "python -B lm.py out/discwall-2-r2.json case=disc.wall dt=0.08 kmax=5 ox=0.0691 oy=0.2003 oa=0.4640 probe=20 secs=3000",
+   "free30h25-3-r1": "python -B lm.py out/free30h25-3-r1.json case=disc.free dt=0.04 h=0.25 ox=0.6122 oy=0.9085 oa=0.3303 pc=1 secs=3000",
+   "free30h25-3-r2": "python -B lm.py out/free30h25-3-r2.json case=disc.free dt=0.04 h=0.25 ox=0.6122 oy=0.9085 oa=0.3303 probe=20 secs=3000",
+   "fall30-4-r1": "python -B lm.py out/fall30-4-r1.json case=disc.fall dt=0.08 ox=0.7854 oy=0.1920 oa=0.4816 pc=1 secs=3000",
+   "fall30-4-r2": "python -B lm.py out/fall30-4-r2.json case=disc.fall dt=0.08 ox=0.7854 oy=0.1920 oa=0.4816 probe=20 secs=3000",
+   "discline5-5-r1": "python -B lm.py out/discline5-5-r1.json case=disc.line dt=0.04 h=0.5 ox=0.6001 oy=0.7596 oa=0.5418 pc=1 secs=3000",
+   "discline5-5-r2": "python -B lm.py out/discline5-5-r2.json case=disc.line dt=0.04 h=0.5 ox=0.6001 oy=0.7596 oa=0.5418 probe=20 secs=3000",
+   "ovalspin2-6-r1": "python -B lm.py out/ovalspin2-6-r1.json case=oval.spin dt=0.02 ox=0.3485 oy=0.7495 oa=0.9491 pc=1 secs=3000",
+   "ovalspin2-6-r2": "python -B lm.py out/ovalspin2-6-r2.json case=oval.spin dt=0.02 ox=0.3485 oy=0.7495 oa=0.9491 probe=20 secs=3000",
+   "boxline-7-r1": "python -B lm.py out/boxline-7-r1.json case=box.line dt=0.04 kmax=1 ox=0.2357 oy=0.4465 oa=1.4318 pc=1 secs=3000",
+   "boxline-7-r2": "python -B lm.py out/boxline-7-r2.json case=box.line dt=0.04 kmax=1 ox=0.2357 oy=0.4465 oa=1.4318 probe=20 secs=3000",
+   "ovalspin-8-r1": "python -B lm.py out/ovalspin-8-r1.json case=oval.spin dt=0.04 ox=0.6771 oy=0.6039 oa=1.1006 pc=1 secs=3000",
+   "ovalspin-8-r2": "python -B lm.py out/ovalspin-8-r2.json case=oval.spin dt=0.04 ox=0.6771 oy=0.6039 oa=1.1006 probe=20 secs=3000",
+   "discwall-9-r1": "python -B lm.py out/discwall-9-r1.json case=disc.wall dt=0.08 kmax=5 ox=0.8417 oy=0.0601 oa=0.3015 pc=1 secs=3000",
+   "free30h25-10-r1": "python -B lm.py out/free30h25-10-r1.json case=disc.free dt=0.04 h=0.25 ox=0.8734 oy=0.1402 oa=1.5133 pc=1 secs=3000",
+   "fall30-11-r1": "python -B lm.py out/fall30-11-r1.json case=disc.fall dt=0.08 ox=0.7042 oy=0.5673 oa=0.1360 pc=1 secs=3000",
+   "discline5-12-r1": "python -B lm.py out/discline5-12-r1.json case=disc.line dt=0.04 h=0.5 ox=0.0954 oy=0.9804 oa=0.3955 pc=1 secs=3000",
+   "ovalspin2-13-r1": "python -B lm.py out/ovalspin2-13-r1.json case=oval.spin dt=0.02 ox=0.7841 oy=0.2950 oa=1.3027 pc=1 secs=3000",
+   "boxline-14-r1": "python -B lm.py out/boxline-14-r1.json case=box.line dt=0.04 kmax=1 ox=0.8280 oy=0.6131 oa=0.0693 pc=1 secs=3000",
+   "ovalspin-15-r1": "python -B lm.py out/ovalspin-15-r1.json case=oval.spin dt=0.04 ox=0.5130 oy=0.2816 oa=1.3133 pc=1 secs=3000",
+   "discwall-16-r1": "python -B lm.py out/discwall-16-r1.json case=disc.wall dt=0.08 kmax=5 ox=0.5773 oy=0.4680 oa=1.4658 pc=1 secs=3000",
+   "free30h25-17-r1": "python -B lm.py out/free30h25-17-r1.json case=disc.free dt=0.04 h=0.25 ox=0.7016 oy=0.9142 oa=1.5351 pc=1 secs=3000",
+   "fall30-18-r1": "python -B lm.py out/fall30-18-r1.json case=disc.fall dt=0.08 ox=0.3016 oy=0.7055 oa=0.7941 pc=1 secs=3000",
+   "discline5-19-r1": "python -B lm.py out/discline5-19-r1.json case=disc.line dt=0.04 h=0.5 ox=0.9386 oy=0.9875 oa=1.3848 pc=1 secs=3000"
+  },
+  "files": [
+   "cases25.py",
+   "cs.py",
+   "front.py",
+   "geo.py",
+   "lm.py",
+   "model.py",
+   "motion.py",
+   "par.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "747176ff07a435bd39781f7bd22eb3247129b9c3b55d8a51f1a8f22a479c37b3",
+   "seat_commit": "95d5fc78a5650775a4d86a2876ff70263d94e5b5",
+   "committed": "2026-12-25T02:43:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
