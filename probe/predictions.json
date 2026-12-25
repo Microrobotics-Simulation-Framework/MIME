@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-25T02:47:58+00:00, committed before the probe ran: diag probe ewall-t, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ewall",
+  "arms": {
+   "t8_0": "python run.py t8_0 tip 8 0.3 0.37 2 0 6 P,r,f,H",
+   "t8_1": "python run.py t8_1 tip 8 0.3 0.37 2 1 6 P,r,f,H",
+   "t8_2": "python run.py t8_2 tip 8 0.3 0.37 2 2 6 P,r,f,H",
+   "t8_3": "python run.py t8_3 tip 8 0.3 0.37 2 3 6 P,r,f,H",
+   "t8_4": "python run.py t8_4 tip 8 0.3 0.37 2 4 6 P,r,f,H",
+   "t8_5": "python run.py t8_5 tip 8 0.3 0.37 2 5 6 P,r,f,H",
+   "t16_0": "python run.py t16_0 tip 16 0.3 0.37 2 0 8 P,H",
+   "t16_1": "python run.py t16_1 tip 16 0.3 0.37 2 1 8 P,H",
+   "t16_2": "python run.py t16_2 tip 16 0.3 0.37 2 2 8 P,H",
+   "t16_3": "python run.py t16_3 tip 16 0.3 0.37 2 3 8 P,H",
+   "t16_4": "python run.py t16_4 tip 16 0.3 0.37 2 4 8 P,H",
+   "t16_5": "python run.py t16_5 tip 16 0.3 0.37 2 5 8 P,H",
+   "t16_6": "python run.py t16_6 tip 16 0.3 0.37 2 6 8 P,H",
+   "t16_7": "python run.py t16_7 tip 16 0.3 0.37 2 7 8 P,H",
+   "t8thin_0": "python run.py t8thin_0 tip 8 1e-3 0.37 2 0 2 H",
+   "t8thin_1": "python run.py t8thin_1 tip 8 1e-3 0.37 2 1 2 H",
+   "tf_a": "python run.py tf_a tipfix 8 0.02 0.013 0.5,0.56,0.63 P,H",
+   "tf_b": "python run.py tf_b tipfix 16 0.02 0.013 0.5,0.56,0.63 P,H",
+   "tf_c": "python run.py tf_c tipfix 32 0.02 0.013 0.5,0.56,0.63 P,H"
+  },
+  "files": [
+   "ew.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "71e1f1cc7b4b5ad86fec4f9f49974fad3ff25f2da6417160169a3ec75e776430",
+   "seat_commit": "17baab113f8966749ac66712760d53ba96fd8e70",
+   "committed": "2026-12-25T02:23:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
