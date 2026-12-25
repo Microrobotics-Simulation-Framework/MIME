@@ -1,0 +1,1 @@
+one	timeout 1500 python -W ignore go.py out th:W:3 --modes wet,cell --limit 60; timeout 1500 python -W ignore go.py out th:P:4 --modes wet,cell --limit 60; timeout 1500 python -W ignore go.py out u:1 --modes wet --limit 60; true
