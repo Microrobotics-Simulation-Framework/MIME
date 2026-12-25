@@ -1,0 +1,10 @@
+x00	python -W ignore scl.py xd1p5_3 3 --jit 3
+x01	python -W ignore scl.py xd1p5_5 5 --jit 2
+x02	python -W ignore scl.py xd2p5_4 4 --jit 3
+x03	python -W ignore scl.py xd2p5_7 7 --jit 2
+x04	python -W ignore scl.py xcp1_4 4 --jit 3
+x05	python -W ignore scl.py xbp107_4 4 --jit 3
+x06	python -W ignore scl.py xbp107_7 7 --jit 2
+x07	python -W ignore scl.py xcp109_4 4 --jit 3
+x08	python -W ignore scl.py xcp109_5 5 --jit 2
+x09	python -W ignore scl.py xcp109_7 7 --jit 2
