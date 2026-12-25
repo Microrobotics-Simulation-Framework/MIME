@@ -1,0 +1,7 @@
+flag
+d1
+d2
+t0
+t0off
+t0k
+t3
