@@ -1,0 +1,12 @@
+a00	python runp.py path fim00 1
+a01	python runp.py path fim01 1
+a02	python runp.py path slm00 1
+a03	python runp.py path edm00 1
+a04	python runp.py path edm01 1
+a05	python runp.py path thm02 1
+a06	python runp.py path clm00 1
+a07	python runp.py path clm02 1
+a08	python runp.py path bim00 1
+a09	python runp.py path rom00 1
+a10	python runp.py path pom02 1
+a11	python runp.py path mam00 1
