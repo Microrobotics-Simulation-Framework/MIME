@@ -1,0 +1,22 @@
+[
+ {
+  "path": "core.py",
+  "sha256_local": "e0b102b0e49a4a9bbd64cc6aad46b2ce17966ef7a40157d6d0dc115ca041a5e5",
+  "sha256_copied": "e0b102b0e49a4a9bbd64cc6aad46b2ce17966ef7a40157d6d0dc115ca041a5e5"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "083c8e72d4c34afdca64970a03a031a5c89560dcb8446bb2ba38c1a7288d67c7",
+  "sha256_copied": "083c8e72d4c34afdca64970a03a031a5c89560dcb8446bb2ba38c1a7288d67c7"
+ },
+ {
+  "path": "motion.py",
+  "sha256_local": "ef321ae01a8f6ee77be4498ee294088e24b95b511d63670622462522832b56f9",
+  "sha256_copied": "ef321ae01a8f6ee77be4498ee294088e24b95b511d63670622462522832b56f9"
+ },
+ {
+  "path": "statics.py",
+  "sha256_local": "01c4027899bb9cf1fc20e48b84dcd6ffa1538901c46e7464457913a8abe1f6c5",
+  "sha256_copied": "01c4027899bb9cf1fc20e48b84dcd6ffa1538901c46e7464457913a8abe1f6c5"
+ }
+]
