@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T05:44:01+00:00, committed before the probe ran: diag probe etip-h, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "etip",
+  "arms": {
+   "Y": "python run.py l16H lat 16 0.3 H 6 7 && python run.py l16P lat 16 0.3 P 6 7 && python run.py l8H3 lat 8 1e-3 H 6 7"
+  },
+  "files": [
+   "et.py",
+   "geo.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bef1ba6ef3efae4753ff658307f70bea32df6523125d2c95af855c04f1bf4276",
+   "seat_commit": "577b6d2980fee706ffaa70bcf044be54cebae61a",
+   "committed": "2026-12-25T05:43:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
