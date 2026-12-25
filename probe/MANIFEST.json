@@ -1,0 +1,62 @@
+[
+ {
+  "path": "boxrig.py",
+  "sha256_local": "39df87763810755d7c063eb920ed4a4f423dd7d92e0d119defce931787a3aba2",
+  "sha256_copied": "39df87763810755d7c063eb920ed4a4f423dd7d92e0d119defce931787a3aba2"
+ },
+ {
+  "path": "dd.py",
+  "sha256_local": "403078756ed248e749f18976977cfb1bdb4787fdca429911c6934f6ed16a0f22",
+  "sha256_copied": "403078756ed248e749f18976977cfb1bdb4787fdca429911c6934f6ed16a0f22"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "11bb9e20ffd3767850fd4e26a6944c596c983c31ec72075d6d23ddbfccedb7d2",
+  "sha256_copied": "11bb9e20ffd3767850fd4e26a6944c596c983c31ec72075d6d23ddbfccedb7d2"
+ },
+ {
+  "path": "facemap.py",
+  "sha256_local": "b155aa4bc1ba390f5526ec9c1bcf4bd51a9a284498c3ae130bb2e695194e005f",
+  "sha256_copied": "b155aa4bc1ba390f5526ec9c1bcf4bd51a9a284498c3ae130bb2e695194e005f"
+ },
+ {
+  "path": "flowf.py",
+  "sha256_local": "f716fc1e64331985bc69bc514c4ab585b6b64e2437ccd63c54e0c45ce92d9611",
+  "sha256_copied": "f716fc1e64331985bc69bc514c4ab585b6b64e2437ccd63c54e0c45ce92d9611"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b",
+  "sha256_copied": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b"
+ },
+ {
+  "path": "lu.py",
+  "sha256_local": "104280bb831e516b85bc3dbf8a15f535554fa78298636a324a95eb7bb241abb9",
+  "sha256_copied": "104280bb831e516b85bc3dbf8a15f535554fa78298636a324a95eb7bb241abb9"
+ },
+ {
+  "path": "rigs.py",
+  "sha256_local": "7ffd7e10bdf635f337eed8339f392d100dc8653663899f93a6cf3a16f474c65a",
+  "sha256_copied": "7ffd7e10bdf635f337eed8339f392d100dc8653663899f93a6cf3a16f474c65a"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "ce4e40acae0765e7d65c6bf86aad6fe901afd811d147487a7ef71de170034216",
+  "sha256_copied": "ce4e40acae0765e7d65c6bf86aad6fe901afd811d147487a7ef71de170034216"
+ },
+ {
+  "path": "space.py",
+  "sha256_local": "c08dbf4833b33ec8f0c402cf1d25a798a1cd93305c5a3f7779d0d2771a131b90",
+  "sha256_copied": "c08dbf4833b33ec8f0c402cf1d25a798a1cd93305c5a3f7779d0d2771a131b90"
+ },
+ {
+  "path": "tc.py",
+  "sha256_local": "1dd4c255ca21dcbb79f235c0023bc31637d27f3b70f38fb63fdba75e2ec12f76",
+  "sha256_copied": "1dd4c255ca21dcbb79f235c0023bc31637d27f3b70f38fb63fdba75e2ec12f76"
+ },
+ {
+  "path": "wdisc.py",
+  "sha256_local": "f2035ec8633000e2cc3a8a223070e84f303d015cc9ab45d967a29987b2f1761c",
+  "sha256_copied": "f2035ec8633000e2cc3a8a223070e84f303d015cc9ab45d967a29987b2f1761c"
+ }
+]
