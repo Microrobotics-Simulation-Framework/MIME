@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T02:05:53+00:00, committed before the probe ran: diag probe s1helix-leak, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s1helix",
+  "arms": {
+   "leak_s0_f8": "mkdir -p out && python run.py out/leak_s0_f8.json rc=.35 rf=.9 nf=1 dl=.02 nz=2 L=3 sr=0.03125 sf=0.125 sc=.125 split=0 fix=2 cutjoin=1e-3",
+   "leak_s0_f16": "mkdir -p out && python run.py out/leak_s0_f16.json rc=.35 rf=.9 nf=1 dl=.02 nz=2 L=3 sr=0.03125 sf=0.0625 sc=.125 split=0 fix=2 cutjoin=1e-3",
+   "leak_s0_f32": "mkdir -p out && python run.py out/leak_s0_f32.json rc=.35 rf=.9 nf=1 dl=.02 nz=2 L=3 sr=0.03125 sf=0.03125 sc=.125 split=0 fix=2 cutjoin=1e-3",
+   "leak_s0_f64": "mkdir -p out && python run.py out/leak_s0_f64.json rc=.35 rf=.9 nf=1 dl=.02 nz=2 L=4 sr=0.015625 sf=0.015625 sc=.125 split=0 fix=2 cutjoin=1e-3",
+   "hel_s0_L1": "mkdir -p out && python run.py out/hel_s0_L1.json kind=hel rf=.9 tz=.03 L=1 sr=0.125 sf=0.25 sc=0.25 beta=1 split=0 fix=2 cutjoin=1e-3",
+   "hel_s0_L2": "mkdir -p out && python run.py out/hel_s0_L2.json kind=hel rf=.9 tz=.03 L=2 sr=0.0625 sf=0.125 sc=0.125 beta=1 split=0 fix=2 cutjoin=1e-3",
+   "hel_s0_L3": "mkdir -p out && python run.py out/hel_s0_L3.json kind=hel rf=.9 tz=.03 L=3 sr=0.03125 sf=0.0625 sc=0.0625 beta=1 split=0 fix=2 cutjoin=1e-3",
+   "leak_s1_f8": "mkdir -p out && python run.py out/leak_s1_f8.json rc=.35 rf=.9 nf=1 dl=.02 nz=2 L=3 sr=0.03125 sf=0.125 sc=.125 split=1 fix=2 cutjoin=1e-3",
+   "leak_s1_f16": "mkdir -p out && python run.py out/leak_s1_f16.json rc=.35 rf=.9 nf=1 dl=.02 nz=2 L=3 sr=0.03125 sf=0.0625 sc=.125 split=1 fix=2 cutjoin=1e-3",
+   "leak_s1_f32": "mkdir -p out && python run.py out/leak_s1_f32.json rc=.35 rf=.9 nf=1 dl=.02 nz=2 L=3 sr=0.03125 sf=0.03125 sc=.125 split=1 fix=2 cutjoin=1e-3",
+   "leak_s1_f64": "mkdir -p out && python run.py out/leak_s1_f64.json rc=.35 rf=.9 nf=1 dl=.02 nz=2 L=4 sr=0.015625 sf=0.015625 sc=.125 split=1 fix=2 cutjoin=1e-3",
+   "hel_s1_L1": "mkdir -p out && python run.py out/hel_s1_L1.json kind=hel rf=.9 tz=.03 L=1 sr=0.125 sf=0.25 sc=0.25 beta=1 split=1 fix=2 cutjoin=1e-3",
+   "hel_s1_L2": "mkdir -p out && python run.py out/hel_s1_L2.json kind=hel rf=.9 tz=.03 L=2 sr=0.0625 sf=0.125 sc=0.125 beta=1 split=1 fix=2 cutjoin=1e-3",
+   "hel_s1_L3": "mkdir -p out && python run.py out/hel_s1_L3.json kind=hel rf=.9 tz=.03 L=3 sr=0.03125 sf=0.0625 sc=0.0625 beta=1 split=1 fix=2 cutjoin=1e-3",
+   "ref_leak": "mkdir -p out && python ref2d.py out/ref_leak.json 0.35 0.9 1 0.02"
+  },
+  "files": [
+   "cellfn.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "mesh.py",
+   "ref2d.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7a9d922065f42d6afe0460fdb615366fbc794bec06c9317498116cd41558a990",
+   "seat_commit": "113ae6188bd77dce32e78f2bc29bd222c0420638",
+   "committed": "2026-12-25T02:05:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
