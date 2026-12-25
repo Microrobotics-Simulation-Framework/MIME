@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-25T05:00:53+00:00, committed before the probe ran: diag probe d1shape-e0, 26 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d1shape",
+  "arms": {
+   "e0": "mkdir -p out && python runset.py 48 d3.py p415+--cause p419+--cause p423+--cause p427+--cause p431+--cause p417_shift p421_shift p425_shift p429_shift",
+   "e1": "mkdir -p out && python runset.py 48 d3.py p416+--cause p420+--cause p424+--cause p428+--cause p432+--cause p418_shift p422_shift p426_shift p430_shift",
+   "e2": "mkdir -p out && python runset.py 48 d3.py p417+--cause p421+--cause p425+--cause p429+--cause p415_shift p419_shift p423_shift p427_shift p431_shift",
+   "e3": "mkdir -p out && python runset.py 48 d3.py p418+--cause p422+--cause p426+--cause p430+--cause p416_shift p420_shift p424_shift p428_shift p432_shift",
+   "s0": "mkdir -p out && python runset.py 50 ref3.py p001+rep+5:3+6:3+8:3 p055+rep+5:3+6:3+8:3 p114+rep+5:3+6:3+8:3 p157+rep+5:3+6:3+8:3 p202+rep+5:3+6:3+8:3 p269+rep+5:3+6:3+8:3 p322+rep+5:3+6:3+8:3 p366+rep+5:3+6:3+8:3 p056+rep+4:4+5:4 p416_shift+4:2+6:2",
+   "s1": "mkdir -p out && python runset.py 50 ref3.py p003+rep+5:3+6:3+8:3 p057+rep+5:3+6:3+8:3 p117+rep+5:3+6:3+8:3 p158+rep+5:3+6:3+8:3 p204+rep+5:3+6:3+8:3 p270+rep+5:3+6:3+8:3 p326+rep+5:3+6:3+8:3 p367+rep+5:3+6:3+8:3 p116+rep+4:4+5:4 p417_shift+4:2+6:2",
+   "s2": "mkdir -p out && python runset.py 50 ref3.py p005+rep+5:3+6:3+8:3 p058+rep+5:3+6:3+8:3 p118+rep+5:3+6:3+8:3 p159+rep+5:3+6:3+8:3 p205+rep+5:3+6:3+8:3 p273+rep+5:3+6:3+8:3 p327+rep+5:3+6:3+8:3 p370+rep+5:3+6:3+8:3 p266+rep+4:4+5:4 p418_shift+4:2+6:2",
+   "s3": "mkdir -p out && python runset.py 50 ref3.py p008+rep+5:3+6:3+8:3 p059+rep+5:3+6:3+8:3 p120+rep+5:3+6:3+8:3 p161+rep+5:3+6:3+8:3 p207+rep+5:3+6:3+8:3 p274+rep+5:3+6:3+8:3 p328+rep+5:3+6:3+8:3 p371+rep+5:3+6:3+8:3 p415+4:2+6:2 p419_shift+4:2+6:2",
+   "s4": "mkdir -p out && python runset.py 50 ref3.py p011+rep+5:3+6:3+8:3 p060+rep+5:3+6:3+8:3 p122+rep+5:3+6:3+8:3 p162+rep+5:3+6:3+8:3 p216+rep+5:3+6:3+8:3 p275+rep+5:3+6:3+8:3 p331+rep+5:3+6:3+8:3 p372+rep+5:3+6:3+8:3 p416+4:2+6:2 p420_shift+4:2+6:2",
+   "s5": "mkdir -p out && python runset.py 50 ref3.py p014+rep+5:3+6:3+8:3 p062+rep+5:3+6:3+8:3 p123+rep+5:3+6:3+8:3 p163+rep+5:3+6:3+8:3 p219+rep+5:3+6:3+8:3 p277+rep+5:3+6:3+8:3 p332+rep+5:3+6:3+8:3 p375+rep+5:3+6:3+8:3 p417+4:2+6:2 p421_shift+4:2+6:2",
+   "s6": "mkdir -p out && python runset.py 50 ref3.py p017+rep+5:3+6:3+8:3 p066+rep+5:3+6:3+8:3 p125+rep+5:3+6:3+8:3 p168+rep+5:3+6:3+8:3 p220+rep+5:3+6:3+8:3 p279+rep+5:3+6:3+8:3 p333+rep+5:3+6:3+8:3 p377+rep+5:3+6:3+8:3 p418+4:2+6:2 p422_shift+4:2+6:2",
+   "s7": "mkdir -p out && python runset.py 50 ref3.py p019+rep+5:3+6:3+8:3 p068+rep+5:3+6:3+8:3 p126+rep+5:3+6:3+8:3 p169+rep+5:3+6:3+8:3 p222+rep+5:3+6:3+8:3 p281+rep+5:3+6:3+8:3 p334+rep+5:3+6:3+8:3 p379+rep+5:3+6:3+8:3 p419+4:2+6:2 p423_shift+4:2+6:2",
+   "s8": "mkdir -p out && python runset.py 50 ref3.py p020+rep+5:3+6:3+8:3 p074+rep+5:3+6:3+8:3 p129+rep+5:3+6:3+8:3 p171+rep+5:3+6:3+8:3 p227+rep+5:3+6:3+8:3 p284+rep+5:3+6:3+8:3 p336+rep+5:3+6:3+8:3 p380+rep+5:3+6:3+8:3 p420+4:2+6:2 p424_shift+4:2+6:2",
+   "s9": "mkdir -p out && python runset.py 50 ref3.py p021+rep+5:3+6:3+8:3 p075+rep+5:3+6:3+8:3 p131+rep+5:3+6:3+8:3 p172+rep+5:3+6:3+8:3 p228+rep+5:3+6:3+8:3 p285+rep+5:3+6:3+8:3 p337+rep+5:3+6:3+8:3 p386+rep+5:3+6:3+8:3 p421+4:2+6:2 p425_shift+4:2+6:2",
+   "s10": "mkdir -p out && python runset.py 50 ref3.py p022+rep+5:3+6:3+8:3 p079+rep+5:3+6:3+8:3 p133+rep+5:3+6:3+8:3 p178+rep+5:3+6:3+8:3 p232+rep+5:3+6:3+8:3 p289+rep+5:3+6:3+8:3 p340+rep+5:3+6:3+8:3 p394+rep+5:3+6:3+8:3 p422+4:2+6:2 p426_shift+4:2+6:2",
+   "s11": "mkdir -p out && python runset.py 50 ref3.py p025+rep+5:3+6:3+8:3 p085+rep+5:3+6:3+8:3 p135+rep+5:3+6:3+8:3 p179+rep+5:3+6:3+8:3 p234+rep+5:3+6:3+8:3 p291+rep+5:3+6:3+8:3 p341+rep+5:3+6:3+8:3 p395+rep+5:3+6:3+8:3 p423+4:2+6:2 p427_shift+4:2+6:2",
+   "s12": "mkdir -p out && python runset.py 50 ref3.py p027+rep+5:3+6:3+8:3 p086+rep+5:3+6:3+8:3 p139+rep+5:3+6:3+8:3 p180+rep+5:3+6:3+8:3 p238+rep+5:3+6:3+8:3 p293+rep+5:3+6:3+8:3 p342+rep+5:3+6:3+8:3 p078+4:4+6:4 p424+4:2+6:2 p428_shift+4:2+6:2",
+   "s13": "mkdir -p out && python runset.py 50 ref3.py p032+rep+5:3+6:3+8:3 p088+rep+5:3+6:3+8:3 p140+rep+5:3+6:3+8:3 p181+rep+5:3+6:3+8:3 p240+rep+5:3+6:3+8:3 p294+rep+5:3+6:3+8:3 p345+rep+5:3+6:3+8:3 p092+4:4+6:4 p425+4:2+6:2 p429_shift+4:2+6:2",
+   "s14": "mkdir -p out && python runset.py 50 ref3.py p036+rep+5:3+6:3+8:3 p093+rep+5:3+6:3+8:3 p141+rep+5:3+6:3+8:3 p186+rep+5:3+6:3+8:3 p247+rep+5:3+6:3+8:3 p296+rep+5:3+6:3+8:3 p346+rep+5:3+6:3+8:3 p119+4:4+6:4 p426+4:2+6:2 p430_shift+4:2+6:2",
+   "s15": "mkdir -p out && python runset.py 50 ref3.py p037+rep+5:3+6:3+8:3 p094+rep+5:3+6:3+8:3 p142+rep+5:3+6:3+8:3 p189+rep+5:3+6:3+8:3 p248+rep+5:3+6:3+8:3 p297+rep+5:3+6:3+8:3 p347+rep+5:3+6:3+8:3 p197+4:4+6:4 p427+4:2+6:2 p431_shift+4:2+6:2",
+   "s16": "mkdir -p out && python runset.py 50 ref3.py p043+rep+5:3+6:3+8:3 p095+rep+5:3+6:3+8:3 p145+rep+5:3+6:3+8:3 p191+rep+5:3+6:3+8:3 p251+rep+5:3+6:3+8:3 p300+rep+5:3+6:3+8:3 p349+rep+5:3+6:3+8:3 p198+4:4+6:4 p428+4:2+6:2 p432_shift+4:2+6:2",
+   "s17": "mkdir -p out && python runset.py 50 ref3.py p044+rep+5:3+6:3+8:3 p097+rep+5:3+6:3+8:3 p148+rep+5:3+6:3+8:3 p193+rep+5:3+6:3+8:3 p254+rep+5:3+6:3+8:3 p304+rep+5:3+6:3+8:3 p350+rep+5:3+6:3+8:3 p246+4:4+6:4 p429+4:2+6:2",
+   "s18": "mkdir -p out && python runset.py 50 ref3.py p046+rep+5:3+6:3+8:3 p098+rep+5:3+6:3+8:3 p149+rep+5:3+6:3+8:3 p194+rep+5:3+6:3+8:3 p256+rep+5:3+6:3+8:3 p308+rep+5:3+6:3+8:3 p352+rep+5:3+6:3+8:3 p288+4:4+6:4 p430+4:2+6:2",
+   "s19": "mkdir -p out && python runset.py 50 ref3.py p047+rep+5:3+6:3+8:3 p102+rep+5:3+6:3+8:3 p152+rep+5:3+6:3+8:3 p195+rep+5:3+6:3+8:3 p258+rep+5:3+6:3+8:3 p311+rep+5:3+6:3+8:3 p355+rep+5:3+6:3+8:3 p078_thick+4:4+6:4 p431+4:2+6:2",
+   "s20": "mkdir -p out && python runset.py 50 ref3.py p049+rep+5:3+6:3+8:3 p104+rep+5:3+6:3+8:3 p153+rep+5:3+6:3+8:3 p196+rep+5:3+6:3+8:3 p259+rep+5:3+6:3+8:3 p314+rep+5:3+6:3+8:3 p356+rep+5:3+6:3+8:3 p198_thick+4:4+6:4 p432+4:2+6:2",
+   "s21": "mkdir -p out && python runset.py 50 ref3.py p052+rep+5:3+6:3+8:3 p105+rep+5:3+6:3+8:3 p154+rep+5:3+6:3+8:3 p200+rep+5:3+6:3+8:3 p268+rep+5:3+6:3+8:3 p321+rep+5:3+6:3+8:3 p362+rep+5:3+6:3+8:3 p288_thick+4:4+6:4 p415_shift+4:2+6:2"
+  },
+  "files": [
+   "bi.py",
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "poses_x.json",
+   "ref3.py",
+   "runset.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9df88491f1983210c2032cc01e89cde08d67c7f3b3a75d3de6feb4440a8a1aa6",
+   "seat_commit": "86810f66d65cdf5ba09933487c63c958e3f58cdf",
+   "committed": "2026-12-25T05:00:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
