@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T03:15:20+00:00, committed before the probe ran: diag probe ecrow-0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ecrow",
+  "arms": {
+   "a0": "python rows.py out.jsonl disc:0.1 r0",
+   "a1": "python rows.py out.jsonl disc:0.1 r0 lay=pair modes=E,none"
+  },
+  "files": [
+   "bench_cases.py",
+   "boxq.py",
+   "bz.py",
+   "drv.py",
+   "form.py",
+   "phi.py",
+   "rigsys.py",
+   "rows.py",
+   "rule4.py",
+   "solve.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "261d7196cd87076d6c74cceaf2ad7dd2214214900edf83d170594ab82bc0a294",
+   "seat_commit": "fd2b79868ec7f57ef1ad36483b5117cb0a92fb0a",
+   "committed": "2026-12-25T03:15:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
