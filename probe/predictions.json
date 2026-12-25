@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T05:59:40+00:00, committed before the probe ran: diag probe mfew-gp16, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mfew",
+  "arms": {
+   "s16gp": "python mf.py slab 16 0.001 0.3,0.03,1e-3,1e-8 star,diag,gpoly_3,gpoly_5 out.json",
+   "m16gp": "python mf.py boxmix 16 0.001 0.3,0.03,1e-3,1e-8 star,diag,gpoly_3,gpoly_5 out.json",
+   "m16gp2": "python mf.py boxmix 16 0.01 0.3,0.03,1e-3,1e-8 star,diag,gpoly_3,gpoly_5 out.json"
+  },
+  "files": [
+   "mf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a097dffd5c7de5c1f47df245578a6b915c7709284e67cb152e3303acd3611552",
+   "seat_commit": "8c233a049ac24f3749b25ff06134343fd46c86b9",
+   "committed": "2026-12-25T05:59:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
