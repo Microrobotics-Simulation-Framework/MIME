@@ -1,0 +1,12 @@
+[
+ {
+  "path": "av.py",
+  "sha256_local": "dd8d5da935ddf743de54b5fb8e8f1f8cc88a658dc814f5c6cb8d217ca89b2fc8",
+  "sha256_copied": "dd8d5da935ddf743de54b5fb8e8f1f8cc88a658dc814f5c6cb8d217ca89b2fc8"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "d2c1bc6774f03f1a77d7ae80bd182c221721588de3045f0d3b562ee3b38d77bb",
+  "sha256_copied": "d2c1bc6774f03f1a77d7ae80bd182c221721588de3045f0d3b562ee3b38d77bb"
+ }
+]
