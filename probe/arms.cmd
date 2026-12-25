@@ -1,0 +1,7 @@
+q0	python run1.py o.jsonl 'rest o-box0.01 1 Q25 / rest o-box0.01 1 Q28 / rest o-box0.01 1 Q31 / rest o-box0.01 1 Q36 / rest o-box0.01 1 V28 / rest o-box0.01 1 Q34 / rest o-box0.01 1 A22 chain=.04 / rest o-box0.01 .5 Q31'
+q1	python run1.py o.jsonl 'rest o-box0.001 1 Q25 / rest o-box0.001 1 Q28 / rest o-box0.001 1 Q31 / rest o-box0.001 1 Q36 / rest o-box0.001 1 V28 / rest o-box0.001 1 Q34 / rest o-box0.001 1 A22 chain=.04 / rest o-box0.001 .5 Q31'
+q2	python run1.py o.jsonl 'rest o-comb0.01 1 Q25 / rest o-comb0.01 1 Q28 / rest o-comb0.01 1 Q31 / rest o-comb0.01 1 Q36 / rest o-comb0.01 1 V28 / rest o-comb0.01 1 Q34 / rest o-comb0.01 1 A22 chain=.04 / rest o-comb0.01 .5 Q31'
+q3	python run1.py o.jsonl 'rest o-comb0.001 1 Q25 / rest o-comb0.001 1 Q28 / rest o-comb0.001 1 Q31 / rest o-comb0.001 1 Q36 / rest o-comb0.001 1 V28 / rest o-comb0.001 1 Q34 / rest o-comb0.001 1 A22 chain=.04 / rest o-comb0.001 .5 Q31'
+q4	python run1.py o.jsonl 'rest film-box 1 Q25 / rest film-box 1 Q28 / rest film-box 1 Q31 / rest film-box 1 Q36 / rest film-box 1 V28 / rest film-box 1 Q34 / rest film-box 1 A22 chain=.04 / rest film-box .5 Q31'
+q5	python run1.py o.jsonl 'rest fins 1 Q25 / rest fins 1 Q28 / rest fins 1 Q31 / rest fins 1 Q36 / rest fins 1 V28 / rest fins 1 Q34 / rest fins 1 A22 chain=.04 / rest fins .5 Q31'
+q6	python run1.py o.jsonl 'rest o-plate 1 Q25 / rest o-plate 1 Q28 / rest o-plate 1 Q31 / rest o-plate 1 Q36 / rest o-plate 1 V28 / rest o-plate 1 Q34 / rest o-plate 1 A22 chain=.04 / rest o-plate .5 Q31'
