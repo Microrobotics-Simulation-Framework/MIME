@@ -1,0 +1,7 @@
+x00	python solve.py o.json "box 0.0001 1 2100 1 2 3 1e-24 1e-8 gs/box 0.0001 0.5 2100 0 2 4 1e-24 1e-8 gs/box 0.0001 1 2111 0 2 3 1e-24 1e-8 gs"
+x01	python solve.py o.json "box 1e-05 1 2100 1 2 3 1e-24 1e-8 gs/box 1e-05 1 2100 0 2 3 1e-24 1e-8 gs"
+x02	python solve.py o.json "disc 1e-05 1 2100 0 2 3 1e-24 1e-8 gs/disc 1e-05 0.5 2111 1 2 4 1e-24 1e-8 gs"
+x03	python solve.py o.json "stack 0.0001 1 2100 1 2 3 1e-24 1e-8 gs/stack 0.0001 0.5 2100 1 2 4 1e-24 1e-8 gs"
+x04	python solve.py o.json "box 0.01 1 2100 1 2 3 1e-24 1e-8 gs/chamber 0.01 1 2100 0 2 3 1e-24 1e-8 gs/disc 0.001 1 2100 0 2 3 1e-24 1e-8 gs/box@1000 0.01 1 2100 1 2 3 1e-24 1e-8 gs"
+x05	python solve.py o.json "rand_10 0.1 1 2111 0 2 3 1e-24 1e-8 gs/rand_12 0.1 1 2100 0 2 3 1e-24 1e-8 gs"
+x06	python solve.py o.json "rand_10 0.1 1 2111 0 3 3 1e-24 1e-8 gs/pair 0.003 0.25 2100 0 2 5 1e-24 1e-8 gs"
