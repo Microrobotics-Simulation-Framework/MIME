@@ -1,0 +1,1 @@
+s0	python cases.py s0C.json T:wall=.6:V=1:W=-3:Om=0:E=0:T=1:nu=.4999 --set dt=.02,H=.5,budget=1700,threads=1,log=5,snap=.2,steps=20 && python cases.py s0P.json T:wall=.6:V=1:W=-3:Om=0:E=0:T=1:nu=.4999 --set dt=.02,H=.5,budget=1700,pt=1,threads=1,log=5,snap=.2,steps=20
