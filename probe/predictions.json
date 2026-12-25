@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T04:23:46+00:00, committed before the probe ran: diag probe pwise-4, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pwise",
+  "arms": {
+   "R2_0p1": "mkdir -p out && python pw.py out/R2_0p1.jsonl mot=sq,sl g=0.1 R=2 h=1 arm=P,P:2:1,LS,B,B2,XB,XB2,LA shift=3,4,5 eig=1 && python pw.py out/R2_0p1.jsonl mot=sq,sl g=0.1 R=2 h=8,16 arm=B,B2",
+   "R2_0p01": "mkdir -p out && python pw.py out/R2_0p01.jsonl mot=sq,sl g=0.01 R=2 h=1 arm=P,P:2:1,LS,B,B2,XB,XB2,LA shift=3,4,5 eig=1 && python pw.py out/R2_0p01.jsonl mot=sq,sl g=0.01 R=2 h=8,16 arm=B,B2",
+   "R20_0p1": "mkdir -p out && python pw.py out/R20_0p1.jsonl mot=sq,sl g=0.1 R=20 h=1 arm=P,P:2:1,LS,B,B2,XB,XB2,LA shift=3,4,5 eig=1 && python pw.py out/R20_0p1.jsonl mot=sq,sl g=0.1 R=20 h=8,16 arm=B,B2",
+   "R20_0p01": "mkdir -p out && python pw.py out/R20_0p01.jsonl mot=sq,sl g=0.01 R=20 h=1 arm=P,P:2:1,LS,B,B2,XB,XB2,LA shift=3,4,5 eig=1 && python pw.py out/R20_0p01.jsonl mot=sq,sl g=0.01 R=20 h=8,16 arm=B,B2"
+  },
+  "files": [
+   "pw.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "68626898597c3ec5515cebfe0f39b16d98928b4cd7ee9afb127a5c1d59b69a2b",
+   "seat_commit": "401d02725060bfe06a549e43de247f6e4f03d3a5",
+   "committed": "2026-12-25T04:23:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
