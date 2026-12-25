@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T00:17:11+00:00, committed before the probe ran: diag probe s6time-b1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s6time",
+  "arms": {
+   "p00": "mkdir -p out && python birth6.py births 0 > out/birth_000.txt",
+   "p45": "mkdir -p out && python birth6.py births 0.45 > out/birth_045.txt",
+   "p80": "mkdir -p out && python birth6.py births 0.8 > out/birth_080.txt",
+   "en": "mkdir -p out && python birth6.py energy > out/energy.txt",
+   "o1": "mkdir -p out && python birth6.py orders 0.01 > out/orders_mu0.01.txt",
+   "o2": "mkdir -p out && python birth6.py orders 10 > out/orders_mu10.txt"
+  },
+  "files": [
+   "birth6.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6ca69d68c0773b555883c64ee636fcd93b6631c4d2e6c0d153173942d472b3bd",
+   "seat_commit": "321d37b417c08523771eeabad1e83b9688a63427",
+   "committed": "2026-12-25T00:17:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
