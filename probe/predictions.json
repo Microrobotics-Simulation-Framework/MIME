@@ -1,0 +1,88 @@
+{
+ "written": "2026-12-25T10:54:29+00:00, committed before the probe ran: diag probe jscore-3q, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c3",
+  "arms": {
+   "q00": "timeout 1500 python -W ignore go.py out th:Q:0 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:12 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:24 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:6 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:18 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:9 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:3 --modes cell,wet --limit 60; true",
+   "q01": "timeout 1500 python -W ignore go.py out th:Q:1 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:13 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:25 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:7 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:19 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:10 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:4 --modes cell,wet --limit 60; true",
+   "q02": "timeout 1500 python -W ignore go.py out th:Q:2 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:14 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:26 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:8 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:20 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:11 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:5 --modes cell,wet --limit 60; true",
+   "q03": "timeout 1500 python -W ignore go.py out th:Q:3 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:15 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:27 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:9 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:0 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:12 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:6 --modes cell,wet --limit 60; true",
+   "q04": "timeout 1500 python -W ignore go.py out th:Q:4 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:16 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:28 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:10 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:1 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:13 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:7 --modes cell,wet --limit 60; true",
+   "q05": "timeout 1500 python -W ignore go.py out th:Q:5 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:17 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:29 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:11 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:2 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:14 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:8 --modes cell,wet --limit 60; true",
+   "q06": "timeout 1500 python -W ignore go.py out th:Q:6 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:18 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:0 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:12 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:3 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:15 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:9 --modes cell,wet --limit 60; true",
+   "q07": "timeout 1500 python -W ignore go.py out th:Q:7 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:19 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:1 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:13 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:4 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:16 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:10 --modes cell,wet --limit 60; true",
+   "q08": "timeout 1500 python -W ignore go.py out th:Q:8 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:20 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:2 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:14 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:5 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:17 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:11 --modes cell,wet --limit 60; true",
+   "q09": "timeout 1500 python -W ignore go.py out th:Q:9 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:21 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:3 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:15 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:6 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:0 --modes cell,wet --limit 60; true",
+   "q10": "timeout 1500 python -W ignore go.py out th:Q:10 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:22 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:4 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:16 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:7 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:1 --modes cell,wet --limit 60; true",
+   "q11": "timeout 1500 python -W ignore go.py out th:Q:11 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:Q:23 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:5 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:C:17 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:W:8 --modes cell,wet --limit 60; timeout 1500 python -W ignore go.py out th:P:2 --modes cell,wet --limit 60; true"
+  },
+  "files": [
+   "boxrig.py",
+   "cases.json",
+   "cases.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "gmap.py",
+   "go.py",
+   "graph.py",
+   "j2.py",
+   "join.py",
+   "levels.py",
+   "loop.py",
+   "lu.py",
+   "own.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "slots.py",
+   "space.py",
+   "wdisc.py",
+   "wslots.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bf5890f909490bd6c2f0d327c7344f16038698aa686003b8d386c21804434d0e",
+   "seat_commit": "f8afebffc59c6f72f85368a0b4479a6cd0172d94",
+   "committed": "2026-12-25T10:45:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
