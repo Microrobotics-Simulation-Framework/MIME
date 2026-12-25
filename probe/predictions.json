@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T00:00:00+00:00, committed before the probe ran: diag probe s3grad-0, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3grad",
+  "arms": {
+   "fd": "python run.py fd seed=0 count=1 name=fd0",
+   "ev": "python run.py ev seed=0 count=1 name=ev0",
+   "opt": "python run.py opt seed=0 count=2 name=opt0",
+   "bf": "python run.py bfgs seed=0 count=1 name=bf0",
+   "mot": "python run.py mot N=4 ck=2 name=mot0",
+   "scan": "python run.py scan N=6 lo=0.1 hi=0.14 M=3 name=sc0"
+  },
+  "files": [
+   "g2.py",
+   "g2m.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e0ff41f18b84aeb3b4ac5ddad8994643dd16dc5403697b6404a6bb1855760819",
+   "seat_commit": "94ca6ea272738f7a9a5d3b491c7d9d0870aa9bdb",
+   "committed": "2026-12-24T23:59:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
