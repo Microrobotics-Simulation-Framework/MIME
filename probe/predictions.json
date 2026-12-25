@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-25T20:40:13+00:00, committed before the probe ran: diag probe r4lead-r, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "rr": "python run.py coder rest 4242 fir00,slr00,edr00,thr01,clr02,bir00,ror00,por00,mar00,mar03 .5,.4",
+   "rclm00": "python run.py coder path 4242 clm00 .5 0 && python run.py coder path 4242 clm00 .4 0",
+   "rslm00": "python run.py coder path 4242 slm00 .5 0 && python run.py coder path 4242 slm00 .4 0",
+   "rfim00": "python run.py coder path 4242 fim00 .5 0 && python run.py coder path 4242 fim00 .4 0",
+   "rthm00": "python run.py coder path 4242 thm00 .5 0 && python run.py coder path 4242 thm00 .4 0",
+   "rbim00": "python run.py coder path 4242 bim00 .5 0 && python run.py coder path 4242 bim00 .4 0",
+   "rrom00": "python run.py coder path 4242 rom00 .5 0 && python run.py coder path 4242 rom00 .4 0",
+   "rpom00": "python run.py coder path 4242 pom00 .5 0 && python run.py coder path 4242 pom00 .4 0",
+   "rmam00": "python run.py coder path 4242 mam00 .5 0 && python run.py coder path 4242 mam00 .4 0",
+   "rmam03": "python run.py coder path 4242 mam03 .5 0 && python run.py coder path 4242 mam03 .4 0",
+   "redm00": "python run.py coder path 4242 edm00 .5 0 && python run.py coder path 4242 edm00 .4 0",
+   "rlom": "python run.py coder path 4242 lom00 .5 0 off 1/4 && python run.py coder path 4242 lom00 .4 0 off 1/4"
+  },
+  "files": [
+   "codep.py",
+   "coder.py",
+   "codez.py",
+   "feel.py",
+   "fem.py",
+   "flow.py",
+   "gen.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "run.py",
+   "score.py",
+   "shape.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "344373ef59466088fff663d99e7dee58655402d8561d0188a193f77cbf9e5b92",
+   "seat_commit": "e13971dd048fd02fdf430e67e198bbb5aee59347",
+   "committed": "2026-12-25T20:31:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
