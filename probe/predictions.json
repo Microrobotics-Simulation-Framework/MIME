@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T05:37:30+00:00, committed before the probe ran: diag probe place3-c, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "place3",
+  "arms": {
+   "h0": "mkdir -p out && python cost.py out/h0.jsonl c_ball_001 q=8,b=1 q=4,b=1",
+   "h1": "mkdir -p out && python cost.py out/h1.jsonl c_ball_0003 q=8,b=1 q=4,b=1",
+   "h2": "mkdir -p out && python cost.py out/h2.jsonl c_2ball_001 q=8,b=1 q=4,b=1",
+   "h3": "mkdir -p out && python cost.py out/h3.jsonl c_2ball_003 q=8,b=1 q=4,b=1",
+   "h4": "mkdir -p out && python cost.py out/h4.jsonl c_2cap_par_001 q=8,b=1 q=4,b=1",
+   "h5": "mkdir -p out && python cost.py out/h5.jsonl c_2cap_par_01 q=8,b=1 q=4,b=1",
+   "h6": "mkdir -p out && python cost.py out/h6.jsonl c_2cap_cross_001 q=8,b=1 q=4,b=1",
+   "h7": "mkdir -p out && python cost.py out/h7.jsonl capsule_001_0 q=8,b=1 q=4,b=1",
+   "h8": "mkdir -p out && python cost.py out/h8.jsonl capsule_003_1 q=8,b=1 q=4,b=1",
+   "h9": "mkdir -p out && python cost.py out/h9.jsonl plate_001_0 q=16,b=1 q=8,b=1",
+   "h10": "mkdir -p out && python cost.py out/h10.jsonl plate_003_0 q=16,b=1 q=8,b=1",
+   "h11": "mkdir -p out && python cost.py out/h11.jsonl plate_01_0 q=16,b=1 q=8,b=1",
+   "h12": "mkdir -p out && python cost.py out/h12.jsonl box_001_0 q=8,b=1 q=4,b=1",
+   "h13": "mkdir -p out && python cost.py out/h13.jsonl box_01_1 q=8,b=1 q=4,b=1",
+   "h14": "mkdir -p out && python cost.py out/h14.jsonl mixed_001_0 q=8,b=1 q=4,b=1",
+   "h15": "mkdir -p out && python cost.py out/h15.jsonl two_001_0 q=8,b=1 q=4,b=1",
+   "nr11": "mkdir -p out && python cntd.py out/nr11.json r11 8,1 4,1 2,1 2,.25 1,1 1,.125",
+   "nr13": "mkdir -p out && python cntd.py out/nr13.json r13 2,1 1,1 1,.125",
+   "nr16": "mkdir -p out && python cntd.py out/nr16.json r16 2,1 1,1",
+   "nr21": "mkdir -p out && python cntd.py out/nr21.json r21 1,1 1,.125",
+   "np1": "mkdir -p out && python cntd.py out/np1.json p1 2,1 2,.25 1,1",
+   "nf31": "mkdir -p out && python cntd.py out/nf31.json f31 1,1 1,.125"
+  },
+  "files": [
+   "cases.py",
+   "cntd.py",
+   "cost.py",
+   "disc.py",
+   "draft3.py",
+   "geom.py",
+   "graph.py",
+   "hard.json",
+   "levels.py",
+   "loop.py",
+   "more.py",
+   "parts.py",
+   "rule3.py",
+   "scenes.py",
+   "union.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8d84d68bd2e9cea7ea8e5486e10ed2437c4572187f77fe04016f0e36e2926889",
+   "seat_commit": "ac9cef5bed91ee613e60fe9aeb0a88b300ad616f",
+   "committed": "2026-12-25T05:36:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
