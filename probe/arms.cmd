@@ -1,0 +1,5 @@
+a	python rr.py mr.jsonl 'path p-star .3 5 .02 .0625 8'
+b	python rr.py mr.jsonl 'path p-star .3 5 .02 .015625 32'
+c	python rr.py mr.jsonl 'path p-star .3 5 .02 .00390625 128'
+d	python rr.py mr.jsonl 'path o-side .3 5 .02 .0078125 128'
+e	python rr.py mr.jsonl 'path birth .3 5 .02 .0078125 96'
