@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-25T04:19:52+00:00, committed before the probe ran: diag probe ascoreg-h2, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c3",
+  "arms": {
+   "i0": "timeout 1500 python sc3.py h16 --maps 0; timeout 1500 python sc3.py h24 --maps 0; timeout 1500 python sc3.py h32 --maps 0; timeout 1500 python sc3.py h40 --maps 0; timeout 1500 python sc3.py h48 --maps 0; timeout 1500 python sc3.py h56 --maps 0; timeout 1500 python sc3.py h64 --maps 0; timeout 1500 python sc3.py h72 --maps 0; true",
+   "i1": "timeout 1500 python sc3.py h17 --maps 0; timeout 1500 python sc3.py h25 --maps 0; timeout 1500 python sc3.py h33 --maps 0; timeout 1500 python sc3.py h41 --maps 0; timeout 1500 python sc3.py h49 --maps 0; timeout 1500 python sc3.py h57 --maps 0; timeout 1500 python sc3.py h65 --maps 0; timeout 1500 python sc3.py h73 --maps 0; true",
+   "i2": "timeout 1500 python sc3.py h18 --maps 0; timeout 1500 python sc3.py h26 --maps 0; timeout 1500 python sc3.py h34 --maps 0; timeout 1500 python sc3.py h42 --maps 0; timeout 1500 python sc3.py h50 --maps 0; timeout 1500 python sc3.py h58 --maps 0; timeout 1500 python sc3.py h66 --maps 0; timeout 1500 python sc3.py h74 --maps 0; true",
+   "i3": "timeout 1500 python sc3.py h19 --maps 0; timeout 1500 python sc3.py h27 --maps 0; timeout 1500 python sc3.py h35 --maps 0; timeout 1500 python sc3.py h43 --maps 0; timeout 1500 python sc3.py h51 --maps 0; timeout 1500 python sc3.py h59 --maps 0; timeout 1500 python sc3.py h67 --maps 0; timeout 1500 python sc3.py h75 --maps 0; true",
+   "i4": "timeout 1500 python sc3.py h20 --maps 0; timeout 1500 python sc3.py h28 --maps 0; timeout 1500 python sc3.py h36 --maps 0; timeout 1500 python sc3.py h44 --maps 0; timeout 1500 python sc3.py h52 --maps 0; timeout 1500 python sc3.py h60 --maps 0; timeout 1500 python sc3.py h68 --maps 0; timeout 1500 python sc3.py h76 --maps 0; true",
+   "i5": "timeout 1500 python sc3.py h21 --maps 0; timeout 1500 python sc3.py h29 --maps 0; timeout 1500 python sc3.py h37 --maps 0; timeout 1500 python sc3.py h45 --maps 0; timeout 1500 python sc3.py h53 --maps 0; timeout 1500 python sc3.py h61 --maps 0; timeout 1500 python sc3.py h69 --maps 0; timeout 1500 python sc3.py h77 --maps 0; true",
+   "i6": "timeout 1500 python sc3.py h22 --maps 0; timeout 1500 python sc3.py h30 --maps 0; timeout 1500 python sc3.py h38 --maps 0; timeout 1500 python sc3.py h46 --maps 0; timeout 1500 python sc3.py h54 --maps 0; timeout 1500 python sc3.py h62 --maps 0; timeout 1500 python sc3.py h70 --maps 0; timeout 1500 python sc3.py h78 --maps 0; true",
+   "i7": "timeout 1500 python sc3.py h23 --maps 0; timeout 1500 python sc3.py h31 --maps 0; timeout 1500 python sc3.py h39 --maps 0; timeout 1500 python sc3.py h47 --maps 0; timeout 1500 python sc3.py h55 --maps 0; timeout 1500 python sc3.py h63 --maps 0; timeout 1500 python sc3.py h71 --maps 0; timeout 1500 python sc3.py h79 --maps 0; true"
+  },
+  "files": [
+   "armsrc.py",
+   "base.py",
+   "cellfn.py",
+   "corr.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "mesh.py",
+   "more.py",
+   "sc3.py",
+   "tru.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "067191473a8a0582faec6ac824f0a4a8fac0d8f20ff12795128740228935bd9b",
+   "seat_commit": "f35a73f5edf5f1d0a7717748653f9621da753179",
+   "committed": "2026-12-25T04:12:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
