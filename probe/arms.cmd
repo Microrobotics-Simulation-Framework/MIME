@@ -1,0 +1,12 @@
+twp1	python run.py twp1 kind=wall split=0 't=0.0625;0.00625;0.000125;1.25e-05;1.25e-07' h0=0.5 L=2 Lall=2 lk=0.125 phi=r 'seed=1;2'
+twp2	python run.py twp2 kind=wall split=0 't=0.0625;0.00625;0.000125;1.25e-05;1.25e-07' h0=0.5 L=2 Lall=2 lk=0.125 phi=r 'seed=3;4'
+tpp	python run.py tpp kind=plate len=1 split=0 't=0.02;0.002;0.0002;2e-6' h0=0.25 L=1 Lall=1 phi=r 'seed=1;2;3;4'
+tws1	python run.py tws1 kind=wall split=1 't=0.0625;0.00625;0.000125;1.25e-05;1.25e-07' h0=0.5 L=2 Lall=2 lk=0.125 phi=r 'seed=1;2'
+tws2	python run.py tws2 kind=wall split=1 't=0.0625;0.00625;0.000125;1.25e-05;1.25e-07' h0=0.5 L=2 Lall=2 lk=0.125 phi=r 'seed=3;4'
+tps	python run.py tps kind=plate len=1 split=1 't=0.02;0.002;0.0002;2e-6' h0=0.25 L=1 Lall=1 phi=r 'seed=1;2;3;4'
+tqs	python run.py tqsa kind=wall split=1 't=0.0625;0.00625;0.000125;1.25e-05;1.25e-07' h0=0.5 L=2 Lall=2 lk=0.125 phi=r seed=1 ng=10 nq=16 ; python run.py tqsb kind=plate len=1 split=1 't=0.02;0.002;0.0002;2e-6' h0=0.25 L=1 Lall=1 phi=r seed=1 ng=10 nq=16
+tww1	python run.py tww1 kind=wall split=1 lift=whole 't=0.0625;0.00625;0.000125;1.25e-05;1.25e-07' h0=0.5 L=2 Lall=2 lk=0.125 phi=r 'seed=1;2'
+tww2	python run.py tww2 kind=wall split=1 lift=whole 't=0.0625;0.00625;0.000125;1.25e-05;1.25e-07' h0=0.5 L=2 Lall=2 lk=0.125 phi=r 'seed=3;4'
+tpw	python run.py tpw kind=plate len=1 split=1 lift=whole 't=0.02;0.002;0.0002;2e-6' h0=0.25 L=1 Lall=1 phi=r 'seed=1;2;3;4'
+tqw	python run.py tqwa kind=wall split=1 lift=whole 't=0.0625;0.00625;0.000125;1.25e-05;1.25e-07' h0=0.5 L=2 Lall=2 lk=0.125 phi=r seed=1 ng=10 nq=16 ; python run.py tqwb kind=plate len=1 split=1 lift=whole 't=0.02;0.002;0.0002;2e-6' h0=0.25 L=1 Lall=1 phi=r seed=1 ng=10 nq=16
+ref	python ref2.py reftp0 kind=plate len=1 t=0.02 'h=[[0.08,0.004],[0.04,0.001]]' ; python ref2.py reftp1 kind=plate len=1 t=0.002 'h=[[0.08,0.004],[0.04,0.001]]' ; python ref2.py reftp2 kind=plate len=1 t=0.0002 'h=[[0.08,0.004],[0.04,0.001]]' ; python ref2.py reftp3 kind=plate len=1 t=2e-6 'h=[[0.08,0.004],[0.04,0.001]]' ; python ref2.py reftw0 kind=wall t=0.0625 'h=[[0.08,0.01],[0.04,0.003]]' ; python ref2.py reftw1 kind=wall t=0.00625 'h=[[0.08,0.01],[0.04,0.003]]' ; python ref2.py reftw2 kind=wall t=0.000125 'h=[[0.08,0.01],[0.04,0.003]]' ; python ref2.py reftw3 kind=wall t=1.25e-05 'h=[[0.08,0.01],[0.04,0.003]]' ; python ref2.py reftw4 kind=wall t=1.25e-07 'h=[[0.08,0.01],[0.04,0.003]]'
