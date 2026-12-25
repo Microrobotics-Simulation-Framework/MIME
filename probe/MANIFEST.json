@@ -1,0 +1,57 @@
+[
+ {
+  "path": "cases25.py",
+  "sha256_local": "60d14acd0af6e196e4dfe63efa70bf2bb9241402bb69feadafb09d799b790619",
+  "sha256_copied": "60d14acd0af6e196e4dfe63efa70bf2bb9241402bb69feadafb09d799b790619"
+ },
+ {
+  "path": "cs.py",
+  "sha256_local": "2f5ad0c73f0447193f65e86cfadea37e80885af3f8ab831aed4d0f11c155ee23",
+  "sha256_copied": "2f5ad0c73f0447193f65e86cfadea37e80885af3f8ab831aed4d0f11c155ee23"
+ },
+ {
+  "path": "front.py",
+  "sha256_local": "7f3af08299c8c5b0cc815ebc2e45fd838280491968a893eaf412133753708602",
+  "sha256_copied": "7f3af08299c8c5b0cc815ebc2e45fd838280491968a893eaf412133753708602"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "348d8ba091eed566060a99aa7baa06cf0c7b0600d35f5efdbab213a5a18ca018",
+  "sha256_copied": "348d8ba091eed566060a99aa7baa06cf0c7b0600d35f5efdbab213a5a18ca018"
+ },
+ {
+  "path": "lm.py",
+  "sha256_local": "7aa1600cf02f6a3eaaa308f41cab104e9ca64e55663e346ceeb63e45981ca9b5",
+  "sha256_copied": "7aa1600cf02f6a3eaaa308f41cab104e9ca64e55663e346ceeb63e45981ca9b5"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "1026534cfcf579fbd981b0abddde82f38312bb88d202c5258f472ebaae53532f",
+  "sha256_copied": "1026534cfcf579fbd981b0abddde82f38312bb88d202c5258f472ebaae53532f"
+ },
+ {
+  "path": "motion.py",
+  "sha256_local": "0a845ce13265bc655fa19959d3027ac53644e6367950634d2e185bd5b0908097",
+  "sha256_copied": "0a845ce13265bc655fa19959d3027ac53644e6367950634d2e185bd5b0908097"
+ },
+ {
+  "path": "place.py",
+  "sha256_local": "352195a780d4815944a2c00fc5dac9f8a5f709cae8f98cc2d536e2e2f364ae04",
+  "sha256_copied": "352195a780d4815944a2c00fc5dac9f8a5f709cae8f98cc2d536e2e2f364ae04"
+ },
+ {
+  "path": "soft.py",
+  "sha256_local": "5e9d780543670c30493ba3cf39e402ef804378395eda361d42bf9295ff412c19",
+  "sha256_copied": "5e9d780543670c30493ba3cf39e402ef804378395eda361d42bf9295ff412c19"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "099c356ae87bd6b0f53f656be0d0b876b050e60803560d68d050191f66f1be0b",
+  "sha256_copied": "099c356ae87bd6b0f53f656be0d0b876b050e60803560d68d050191f66f1be0b"
+ },
+ {
+  "path": "space.py",
+  "sha256_local": "ac2ce1c2285d557788c125220a02df71e7ef32238a0387def5aedd0ec0c4b417",
+  "sha256_copied": "ac2ce1c2285d557788c125220a02df71e7ef32238a0387def5aedd0ec0c4b417"
+ }
+]
