@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-25T00:56:06+00:00, committed before the probe ran: diag probe b3face-k1, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "ks1": "python -B kink.py 521 square out/ks1.json",
+   "ks2": "python -B kink.py 522 square out/ks2.json",
+   "ks3": "python -B kink.py 523 square out/ks3.json",
+   "ks4": "python -B kink.py 524 square out/ks4.json",
+   "ks5": "python -B kink.py 525 square out/ks5.json",
+   "ks6": "python -B kink.py 526 square out/ks6.json",
+   "ktri1": "python -B kink.py 621 tri out/ktri1.json",
+   "ktri2": "python -B kink.py 622 tri out/ktri2.json",
+   "kplate1": "python -B kink.py 621 plate out/kplate1.json",
+   "kplate2": "python -B kink.py 622 plate out/kplate2.json"
+  },
+  "files": [
+   "audit.py",
+   "bf.py",
+   "kink.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "52f483e986bff8ccae5878551f327b5a5081308e578850709ddd3882d2b0d9de",
+   "seat_commit": "8b78eae242c10e09f63c71a272897a4735c13662",
+   "committed": "2026-12-25T00:49:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
