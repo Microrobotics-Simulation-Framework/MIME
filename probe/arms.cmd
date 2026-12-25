@@ -1,0 +1,8 @@
+m2_0p1	mkdir -p out && python run.py m2 0.1 1 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.1 2 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.1 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.1 8 1 Pp,Lg,Dp0,Dh0,Dh0*10,S
+m2_0p03	mkdir -p out && python run.py m2 0.03 1 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.03 2 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.03 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.03 8 1 Pp,Lg,Dp0,Dh0,Dh0*10,S
+m2_0p01	mkdir -p out && python run.py m2 0.01 1 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.01 2 3 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.01 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S && python run.py m2 0.01 8 1 Pp,Lg,Dp0,Dh0,Dh0*10,S
+rnd0	mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 0,1,2,3 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 0,1,2,3 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 0,1,2,3
+rnd1	mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 4,5,6,7 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 4,5,6,7 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 4,5,6,7
+rnd2	mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 8,9,10,11 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 8,9,10,11 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 8,9,10,11
+rnd3	mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 12,13,14,15 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 12,13,14,15 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 12,13,14,15
+rnd4	mkdir -p out && python run.py rnd 0 1 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 16,17,18,19 && python run.py rnd 0 2 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 16,17,18,19 && python run.py rnd 0 4 1 Pp,Lg,Dp0,Dh0,Dh0*10,S 16,17,18,19
