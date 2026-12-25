@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-25T19:05:24+00:00, committed before the probe ran: diag probe r4cell-s2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "sf1501": "python -W ignore solve3.py out/s_F_0.1_Q50_1.json F 0.1 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf01501": "python -W ignore solve3.py out/s_F_0.01_Q50_1.json F 0.01 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf21501": "python -W ignore solve3.py out/s_F2_0.1_Q50_1.json F2 0.1 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf21541": "python -W ignore solve3.py out/s_F2_0.1_Q54_1.json F2 0.1 Q54 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf201501": "python -W ignore solve3.py out/s_F2_0.01_Q50_1.json F2 0.01 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf201541": "python -W ignore solve3.py out/s_F2_0.01_Q54_1.json F2 0.01 Q54 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "se21501": "python -W ignore solve3.py out/s_E2_0.1_Q50_1.json E2 0.1 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "se201501": "python -W ignore solve3.py out/s_E2_0.01_Q50_1.json E2 0.01 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sc21501": "python -W ignore solve3.py out/s_C2_0.1_Q50_1.json C2 0.1 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sc201501": "python -W ignore solve3.py out/s_C2_0.01_Q50_1.json C2 0.01 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf1502": "python -W ignore solve3.py out/s_F_0.1_Q50_2.json F 0.1 Q50 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf01502": "python -W ignore solve3.py out/s_F_0.01_Q50_2.json F 0.01 Q50 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf21502": "python -W ignore solve3.py out/s_F2_0.1_Q50_2.json F2 0.1 Q50 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf21542": "python -W ignore solve3.py out/s_F2_0.1_Q54_2.json F2 0.1 Q54 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf201502": "python -W ignore solve3.py out/s_F2_0.01_Q50_2.json F2 0.01 Q50 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add",
+   "sf201542": "python -W ignore solve3.py out/s_F2_0.01_Q54_2.json F2 0.01 Q54 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add"
+  },
+  "files": [
+   "cell3.py",
+   "run3.py",
+   "solve3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "befdd8b87d6e0246f0bc21e83ea61ac8594287667980d960a31b71e92405d393",
+   "seat_commit": "1e05ffb2e0f64f53d346d0b4e164bdda90ed4cec",
+   "committed": "2026-12-25T19:04:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
