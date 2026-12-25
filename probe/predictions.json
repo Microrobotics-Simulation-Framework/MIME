@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-25T19:45:59+00:00, committed before the probe ran: diag probe r4atta-p, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "edm00_0": "python chp.py 7771 edm00 0 16",
+   "edm00_1": "python chp.py 7771 edm00 1 16",
+   "edm01_0": "python chp.py 7771 edm01 0 16",
+   "edm01_1": "python chp.py 7771 edm01 1 16",
+   "clm00_0": "python chp.py 7771 clm00 0 16",
+   "clm00_1": "python chp.py 7771 clm00 1 16",
+   "clm01_0": "python chp.py 7771 clm01 0 16",
+   "clm01_1": "python chp.py 7771 clm01 1 16",
+   "bim01_0": "python chp.py 7771 bim01 0 16",
+   "bim01_1": "python chp.py 7771 bim01 1 16",
+   "thm00_0": "python chp.py 7771 thm00 0 16",
+   "thm00_1": "python chp.py 7771 thm00 1 16",
+   "pom00_0": "python chp.py 7771 pom00 0 16",
+   "pom00_1": "python chp.py 7771 pom00 1 16",
+   "rom00_0": "python chp.py 7771 rom00 0 16",
+   "rom00_1": "python chp.py 7771 rom00 1 16",
+   "mam00_0": "python chp.py 7771 mam00 0 16",
+   "mam00_1": "python chp.py 7771 mam00 1 16",
+   "slm00_0": "python chp.py 7771 slm00 0 16",
+   "slm00_1": "python chp.py 7771 slm00 1 16"
+  },
+  "files": [
+   "chp.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "mine.py",
+   "ref.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2d1a55b04706c990da08cd9a5946241637780c483deca5f4a3f43768d4931d40",
+   "seat_commit": "90b6ff6226b16c791f9959ae7177f8aa634f1d3f",
+   "committed": "2026-12-25T19:45:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
