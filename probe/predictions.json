@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-25T21:38:22+00:00, committed before the probe ran: diag probe r4film-b, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a1": "timeout 3400 python -W ignore run.py out y:0.03:1:0 lean,.1,2,.25 lean,.2,2,.25 lean,.3,2,.25 lean,.1,2,.1; true",
+   "a2": "timeout 3400 python -W ignore run.py out y:0.03:1:0 lean,.1,3,.25 lean,.1,3,.1 lean,.2,3,.25; true",
+   "a3": "timeout 3400 python -W ignore run.py out y:0.03:1:0 lean,.3,3,.25 lean,.05,3,.1 lean,.2,2,.15; true",
+   "b1": "timeout 3400 python -W ignore run.py out y:0.003:1:0 lean,.1,2,.25 lean,.2,2,.25 lean,.3,2,.25 lean,.1,2,.1; true",
+   "b2": "timeout 3400 python -W ignore run.py out y:0.003:1:0 lean,.1,3,.25 lean,.1,3,.1 lean,.2,3,.25; true",
+   "b3": "timeout 3400 python -W ignore run.py out y:0.003:1:0 lean,.3,3,.25 lean,.05,3,.1 lean,.2,2,.15; true",
+   "c1": "timeout 3400 python -W ignore run.py out th:cap:0.01:3 none lean,.1,2,.25 lean,.2,2,.25 lean,.1,3,.25 lean,.1,2,.1; true",
+   "f1": "timeout 1700 python -W ignore run.py out th:fl:0.003:1:5 none lean,.3,2,.1; timeout 3000 python -W ignore run.py out th:cap:0.003:2 none lean,.1,2,.25 lean,.1,3,.25; true"
+  },
+  "files": [
+   "boxrig.py",
+   "capsule.py",
+   "carriers.py",
+   "cases.json",
+   "cases.py",
+   "core.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "geomp.py",
+   "gmap.py",
+   "gparts.py",
+   "graph.py",
+   "join.py",
+   "lean.py",
+   "levels.py",
+   "loop.py",
+   "lsoft.py",
+   "lu.py",
+   "mine.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "run.py",
+   "scenes4.py",
+   "slots.py",
+   "soft.py",
+   "space.py",
+   "store.py",
+   "wdisc.py",
+   "wslots.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7693e33f24b8386c574b3c9d80ddf4ded4ffd3a90d766af6037aaad6b7d1b1be",
+   "seat_commit": "edf6f23fd597f520ecfb12024777622129fe06aa",
+   "committed": "2026-12-25T21:37:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
