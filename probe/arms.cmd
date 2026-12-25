@@ -1,0 +1,12 @@
+l_h1_H05r025_d02_P	python cases.py l_h1_H05r025_d02_P.json S6d.soft0.3 --set dt=.02,H=.5,Hr=.25,pt=1,mu=.05,k0=0,threads=1,log=20,budget=3400
+l_h1_H05r0125_d02_P	python cases.py l_h1_H05r0125_d02_P.json S6d.soft0.3 --set dt=.02,H=.5,Hr=.125,pt=1,mu=.05,k0=0,threads=1,log=20,budget=3400
+l_h1_H05r0125_d01_P	python cases.py l_h1_H05r0125_d01_P.json S6d.soft0.3 --set dt=.01,H=.5,Hr=.125,pt=1,mu=.05,k0=0,threads=1,log=20,budget=3400
+l_h1_H1r025_d02_P	python cases.py l_h1_H1r025_d02_P.json S6d.soft0.3 --set dt=.02,H=1,Hr=.25,pt=1,mu=.05,k0=0,threads=1,log=20,budget=3400
+l5_h1_H05r0125_d02_P	python cases.py l5_h1_H05r0125_d02_P.json S6d.soft0.4999 --set dt=.02,H=.5,Hr=.125,pt=1,mu=.05,k0=0,threads=1,log=20,budget=3400
+l5_h1_H05_d02_P	python cases.py l5_h1_H05_d02_P.json S6d.soft0.4999 --set dt=.02,H=.5,pt=1,mu=.05,k0=0,threads=1,log=20,budget=3400
+l_h1_H05r025_d02_V	python cases.py l_h1_H05r025_d02_V.json S6d.soft0.3 --set dt=.02,H=.5,Hr=.25,pt=2,mu=.05,k0=0,threads=1,log=20,budget=3400
+l_h1_H05r0125_d02_V	python cases.py l_h1_H05r0125_d02_V.json S6d.soft0.3 --set dt=.02,H=.5,Hr=.125,pt=2,mu=.05,k0=0,threads=1,log=20,budget=3400
+l_h1_H05r0125_d01_V	python cases.py l_h1_H05r0125_d01_V.json S6d.soft0.3 --set dt=.01,H=.5,Hr=.125,pt=2,mu=.05,k0=0,threads=1,log=20,budget=3400
+l_h1_H1r025_d02_V	python cases.py l_h1_H1r025_d02_V.json S6d.soft0.3 --set dt=.02,H=1,Hr=.25,pt=2,mu=.05,k0=0,threads=1,log=20,budget=3400
+l5_h1_H05r0125_d02_V	python cases.py l5_h1_H05r0125_d02_V.json S6d.soft0.4999 --set dt=.02,H=.5,Hr=.125,pt=2,mu=.05,k0=0,threads=1,log=20,budget=3400
+l5_h1_H05_d02_V	python cases.py l5_h1_H05_d02_V.json S6d.soft0.4999 --set dt=.02,H=.5,pt=2,mu=.05,k0=0,threads=1,log=20,budget=3400
