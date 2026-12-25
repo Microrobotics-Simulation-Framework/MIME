@@ -1,0 +1,22 @@
+[
+ {
+  "path": "cases.py",
+  "sha256_local": "da103d371399deb02857a439b7a267223b8f76b2b00087ca3a20da1ed9ba9fff",
+  "sha256_copied": "da103d371399deb02857a439b7a267223b8f76b2b00087ca3a20da1ed9ba9fff"
+ },
+ {
+  "path": "chk_geom.py",
+  "sha256_local": "4e9d5895b2c7e76bcb92318ac91b9a03a2408c4ac2234fb165980aa0d9f1409b",
+  "sha256_copied": "4e9d5895b2c7e76bcb92318ac91b9a03a2408c4ac2234fb165980aa0d9f1409b"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874",
+  "sha256_copied": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874"
+ },
+ {
+  "path": "parts.py",
+  "sha256_local": "a306152d85719d83b0eb0c70c6c76b73d91a5cb8f83e8fcca3da1c578ddcfef4",
+  "sha256_copied": "a306152d85719d83b0eb0c70c6c76b73d91a5cb8f83e8fcca3da1c578ddcfef4"
+ }
+]
