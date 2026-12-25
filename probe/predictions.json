@@ -1,0 +1,86 @@
+{
+ "written": "2026-12-25T13:48:20+00:00, committed before the probe ran: diag probe place4-f3, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d2",
+  "arms": {
+   "f00": "mkdir -p out && python -W ignore run2.py out/f00.jsonl 251227 0,25,50,75 oP5/P5@4/P5/P2/P1/d/R",
+   "f01": "mkdir -p out && python -W ignore run2.py out/f01.jsonl 251227 1,26,51,76 oP5/P5@4/P5/P2/P1/d/R",
+   "f02": "mkdir -p out && python -W ignore run2.py out/f02.jsonl 251227 2,27,52,77 oP5/P5@4/P5/P2/P1/d/R",
+   "f03": "mkdir -p out && python -W ignore run2.py out/f03.jsonl 251227 3,28,53,78 oP5/P5@4/P5/P2/P1/d/R",
+   "f04": "mkdir -p out && python -W ignore run2.py out/f04.jsonl 251227 4,29,54,79 oP5/P5@4/P5/P2/P1/d/R",
+   "f05": "mkdir -p out && python -W ignore run2.py out/f05.jsonl 251227 5,30,55,80 oP5/P5@4/P5/P2/P1/d/R",
+   "f06": "mkdir -p out && python -W ignore run2.py out/f06.jsonl 251227 6,31,56,81 oP5/P5@4/P5/P2/P1/d/R",
+   "f07": "mkdir -p out && python -W ignore run2.py out/f07.jsonl 251227 7,32,57,82 oP5/P5@4/P5/P2/P1/d/R",
+   "f08": "mkdir -p out && python -W ignore run2.py out/f08.jsonl 251227 8,33,58,83 oP5/P5@4/P5/P2/P1/d/R",
+   "f09": "mkdir -p out && python -W ignore run2.py out/f09.jsonl 251227 9,34,59,84 oP5/P5@4/P5/P2/P1/d/R",
+   "f10": "mkdir -p out && python -W ignore run2.py out/f10.jsonl 251227 10,35,60,85 oP5/P5@4/P5/P2/P1/d/R",
+   "f11": "mkdir -p out && python -W ignore run2.py out/f11.jsonl 251227 11,36,61,86 oP5/P5@4/P5/P2/P1/d/R",
+   "f12": "mkdir -p out && python -W ignore run2.py out/f12.jsonl 251227 12,37,62,87 oP5/P5@4/P5/P2/P1/d/R",
+   "f13": "mkdir -p out && python -W ignore run2.py out/f13.jsonl 251227 13,38,63,88 oP5/P5@4/P5/P2/P1/d/R",
+   "f14": "mkdir -p out && python -W ignore run2.py out/f14.jsonl 251227 14,39,64,89 oP5/P5@4/P5/P2/P1/d/R",
+   "f15": "mkdir -p out && python -W ignore run2.py out/f15.jsonl 251227 15,40,65,90 oP5/P5@4/P5/P2/P1/d/R",
+   "f16": "mkdir -p out && python -W ignore run2.py out/f16.jsonl 251227 16,41,66,91 oP5/P5@4/P5/P2/P1/d/R",
+   "f17": "mkdir -p out && python -W ignore run2.py out/f17.jsonl 251227 17,42,67,92 oP5/P5@4/P5/P2/P1/d/R",
+   "f18": "mkdir -p out && python -W ignore run2.py out/f18.jsonl 251227 18,43,68,93 oP5/P5@4/P5/P2/P1/d/R",
+   "f19": "mkdir -p out && python -W ignore run2.py out/f19.jsonl 251227 19,44,69,94 oP5/P5@4/P5/P2/P1/d/R",
+   "f20": "mkdir -p out && python -W ignore run2.py out/f20.jsonl 251227 20,45,70,95 oP5/P5@4/P5/P2/P1/d/R",
+   "f21": "mkdir -p out && python -W ignore run2.py out/f21.jsonl 251227 21,46,71,96 oP5/P5@4/P5/P2/P1/d/R",
+   "f22": "mkdir -p out && python -W ignore run2.py out/f22.jsonl 251227 22,47,72,97 oP5/P5@4/P5/P2/P1/d/R",
+   "f23": "mkdir -p out && python -W ignore run2.py out/f23.jsonl 251227 23,48,73,98 oP5/P5@4/P5/P2/P1/d/R",
+   "f24": "mkdir -p out && python -W ignore run2.py out/f24.jsonl 251227 24,49,74,99 oP5/P5@4/P5/P2/P1/d/R"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "rule2.py",
+   "run2.py",
+   "scenes2.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e76a96a1f37bbef3b67cef79b2e973222e1a4c7883dd277be38fbf7c69153a95",
+   "seat_commit": "523824ce16f2e129f82cd16715fed95c521a6647",
+   "committed": "2026-12-25T13:48:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
