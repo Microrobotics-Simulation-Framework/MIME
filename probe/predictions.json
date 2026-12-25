@@ -1,0 +1,92 @@
+{
+ "written": "2026-12-25T03:17:54+00:00, committed before the probe ran: diag probe i3d-y, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "y1f_0": "mkdir -p out && python c1.py out/y1f_0.json flat:.01:-1e-1:A flat:.01:-1e-1:B flat:.01:-1e-1:X flat:.01:-1e-1:D flat:.01:-1e-6:A flat:.01:-1e-6:B flat:.01:-1e-6:X flat:.01:-1e-6:D flat:.01:1e-3:A flat:.01:1e-3:B flat:.01:1e-3:X flat:.01:1e-3:D flat:.01:-.761:A flat:.01:-.761:B flat:.01:-.761:X flat:.01:-.761:D",
+   "y1f_1": "mkdir -p out && python c1.py out/y1f_1.json flat:.01:-1e-2:A flat:.01:-1e-2:B flat:.01:-1e-2:X flat:.01:-1e-2:D flat:.01:0:A flat:.01:0:B flat:.01:0:X flat:.01:0:D flat:.01:1e-2:A flat:.01:1e-2:B flat:.01:1e-2:X flat:.01:1e-2:D",
+   "y1f_2": "mkdir -p out && python c1.py out/y1f_2.json flat:.01:-1e-3:A flat:.01:-1e-3:B flat:.01:-1e-3:X flat:.01:-1e-3:D flat:.01:1e-6:A flat:.01:1e-6:B flat:.01:1e-6:X flat:.01:1e-6:D flat:.01:1e-1:A flat:.01:1e-1:B flat:.01:1e-1:X flat:.01:1e-1:D",
+   "y1f_3": "mkdir -p out && python c1.py out/y1f_3.json flat:.01:-1e-4:A flat:.01:-1e-4:B flat:.01:-1e-4:X flat:.01:-1e-4:D flat:.01:1e-4:A flat:.01:1e-4:B flat:.01:1e-4:X flat:.01:1e-4:D flat:.01:-.283:A flat:.01:-.283:B flat:.01:-.283:X flat:.01:-.283:D",
+   "k1f": "mkdir -p out && python c1.py out/k1f.json flat:.01:-1e-2:B:L4 flat:.01:-1e-2:K:L4 flat:.01:-1e-2:W:L4 flat:.01:-1e-3:B:L4 flat:.01:-1e-3:K:L4 flat:.01:-1e-3:W:L4 flat:.01:-1e-6:B:L4 flat:.01:-1e-6:K:L4 flat:.01:-1e-6:W:L4 flat:.01:1e-6:B:L4 flat:.01:1e-6:K:L4 flat:.01:1e-6:W:L4",
+   "k2f": "mkdir -p out && python c2.py out/k2f.json flat:.01:-1e-2:B:L4 flat:.01:-1e-2:K:L4 flat:.01:-1e-2:W:L4 flat:.01:-1e-3:B:L4 flat:.01:-1e-3:K:L4 flat:.01:-1e-3:W:L4 flat:.01:-1e-6:B:L4 flat:.01:-1e-6:K:L4 flat:.01:-1e-6:W:L4 flat:.01:1e-6:B:L4 flat:.01:1e-6:K:L4 flat:.01:1e-6:W:L4",
+   "y1t_0": "mkdir -p out && python c1.py out/y1t_0.json tube:.01:-1e-1:A tube:.01:-1e-1:B tube:.01:-1e-1:X tube:.01:-1e-1:D tube:.01:-1e-6:A tube:.01:-1e-6:B tube:.01:-1e-6:X tube:.01:-1e-6:D tube:.01:1e-3:A tube:.01:1e-3:B tube:.01:1e-3:X tube:.01:1e-3:D tube:.01:-.761:A tube:.01:-.761:B tube:.01:-.761:X tube:.01:-.761:D",
+   "y1t_1": "mkdir -p out && python c1.py out/y1t_1.json tube:.01:-1e-2:A tube:.01:-1e-2:B tube:.01:-1e-2:X tube:.01:-1e-2:D tube:.01:0:A tube:.01:0:B tube:.01:0:X tube:.01:0:D tube:.01:1e-2:A tube:.01:1e-2:B tube:.01:1e-2:X tube:.01:1e-2:D",
+   "y1t_2": "mkdir -p out && python c1.py out/y1t_2.json tube:.01:-1e-3:A tube:.01:-1e-3:B tube:.01:-1e-3:X tube:.01:-1e-3:D tube:.01:1e-6:A tube:.01:1e-6:B tube:.01:1e-6:X tube:.01:1e-6:D tube:.01:1e-1:A tube:.01:1e-1:B tube:.01:1e-1:X tube:.01:1e-1:D",
+   "y1t_3": "mkdir -p out && python c1.py out/y1t_3.json tube:.01:-1e-4:A tube:.01:-1e-4:B tube:.01:-1e-4:X tube:.01:-1e-4:D tube:.01:1e-4:A tube:.01:1e-4:B tube:.01:1e-4:X tube:.01:1e-4:D tube:.01:-.283:A tube:.01:-.283:B tube:.01:-.283:X tube:.01:-.283:D",
+   "k1t": "mkdir -p out && python c1.py out/k1t.json tube:.01:-1e-2:B:L4 tube:.01:-1e-2:K:L4 tube:.01:-1e-2:W:L4 tube:.01:-1e-3:B:L4 tube:.01:-1e-3:K:L4 tube:.01:-1e-3:W:L4 tube:.01:-1e-6:B:L4 tube:.01:-1e-6:K:L4 tube:.01:-1e-6:W:L4 tube:.01:1e-6:B:L4 tube:.01:1e-6:K:L4 tube:.01:1e-6:W:L4",
+   "k2t": "mkdir -p out && python c2.py out/k2t.json tube:.01:-1e-2:B:L4 tube:.01:-1e-2:K:L4 tube:.01:-1e-2:W:L4 tube:.01:-1e-3:B:L4 tube:.01:-1e-3:K:L4 tube:.01:-1e-3:W:L4 tube:.01:-1e-6:B:L4 tube:.01:-1e-6:K:L4 tube:.01:-1e-6:W:L4 tube:.01:1e-6:B:L4 tube:.01:1e-6:K:L4 tube:.01:1e-6:W:L4"
+  },
+  "files": [
+   "bx.py",
+   "c1.py",
+   "c2.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "disc.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "geom.py",
+   "levels.py",
+   "lf.py",
+   "light.py",
+   "loop.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "rigs.py",
+   "run3.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "twist.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "78d5ba7873516e670790cf7711d813a9f461e9d2658f5a1fa7b7fbf914a2c304",
+   "seat_commit": "bd6f8dc03e80152ec9b4614aa69bdd141452007c",
+   "committed": "2026-12-25T03:16:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
