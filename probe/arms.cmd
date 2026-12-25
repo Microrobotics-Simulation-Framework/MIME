@@ -1,0 +1,1 @@
+dbg	python sol3.py o1.json sweep 1 V1 f64 gen 2>&1 | head -4 ; python sol3.py o2.json sweep 0 V1 f64 gen 2>&1 | head -3 ; python sol3.py o3.json sweep 1e-6 V0 f32 x 2>&1 | head -3 ; python sol3.py o4.json bend 0.3849 2>&1 | head -8 ; python ctl3.py o5.json spin 1e-2 2>&1 | head -2; python ctl3.py o6.json ref 2>&1 | head -2
