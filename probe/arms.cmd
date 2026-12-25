@@ -1,0 +1,13 @@
+p1s21	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 21 60 1:3 s
+p1d21	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 21 60 1:3 d
+p1s22	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 22 60 1:3 s
+p1d22	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 22 60 1:3 d
+p1s23	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 23 60 1:3 s
+p1d23	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 23 60 1:3 d
+p1dn21	python -W ignore run.py o.json plate 0.1 1 50 5:3:0.3 21 60 0 d
+p2s21	python -W ignore run.py o.json plate 0.01 1 50 5:3:0.3 21 60 1:3 s
+p2d21	python -W ignore run.py o.json plate 0.01 1 50 5:3:0.3 21 60 1:3 d
+p2d22	python -W ignore run.py o.json plate 0.01 1 50 5:3:0.3 22 60 1:3 d
+bs21	python -W ignore run.py o.json ball 0.1 1 50 5:3:0.3 21 60 1:3 s
+bd21	python -W ignore run.py o.json ball 0.1 1 50 5:3:0.3 21 60 1:3 d
+bd22	python -W ignore run.py o.json ball 0.1 1 50 5:3:0.3 22 60 1:3 d
