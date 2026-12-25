@@ -1,0 +1,12 @@
+sc_plain
+sc_lev
+sc_hard
+sc_fin
+fs1_lev
+fs1_hard
+fs2_lev
+fs2_hard
+fs3_lev
+fs3_hard
+fs1_ps
+line
