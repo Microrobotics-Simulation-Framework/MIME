@@ -1,0 +1,17 @@
+[
+ {
+  "path": "jet.py",
+  "sha256_local": "223b8a98a1d06f2519a83f13b4388fcfcc92cfc446c423f19d663ff3db9a8c7b",
+  "sha256_copied": "223b8a98a1d06f2519a83f13b4388fcfcc92cfc446c423f19d663ff3db9a8c7b"
+ },
+ {
+  "path": "rim.py",
+  "sha256_local": "408524bfb5303c8fd06e9dd8e95fa01a9f6784b2195b764a5a64bc538b26fdc8",
+  "sha256_copied": "408524bfb5303c8fd06e9dd8e95fa01a9f6784b2195b764a5a64bc538b26fdc8"
+ },
+ {
+  "path": "scene.py",
+  "sha256_local": "f77d121e221a400b6377480a6bcc10790275b6ca9920d4d9d567e08b0ab363f1",
+  "sha256_copied": "f77d121e221a400b6377480a6bcc10790275b6ca9920d4d9d567e08b0ab363f1"
+ }
+]

@@ -1,0 +1,14 @@
+box0
+box2
+box5
+box10
+plates
+edge
+chamber
+box45
+pair
+plug
+nook
+blade
+gate
+far
