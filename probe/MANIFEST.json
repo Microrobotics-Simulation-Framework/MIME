@@ -1,0 +1,12 @@
+[
+ {
+  "path": "k2.py",
+  "sha256_local": "ce94093e8b88f289981fe1b5b1ad1ddaa51c6975c5f9c49e8612b6aff8e0e035",
+  "sha256_copied": "ce94093e8b88f289981fe1b5b1ad1ddaa51c6975c5f9c49e8612b6aff8e0e035"
+ },
+ {
+  "path": "k2g.py",
+  "sha256_local": "d658e1e8b7d0bc8da893a9c2f6170973c7f86e382fcdb0bd0778d68cab4bb6c6",
+  "sha256_copied": "d658e1e8b7d0bc8da893a9c2f6170973c7f86e382fcdb0bd0778d68cab4bb6c6"
+ }
+]
