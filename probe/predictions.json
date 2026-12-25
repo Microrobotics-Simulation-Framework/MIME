@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T10:02:34+00:00, committed before the probe ran: diag probe fxatt-2, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fxatt",
+  "arms": {
+   "flat_0.3": "mkdir -p out && python run.py flat 0.3 out/flat_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py flat 0.03 out/flat_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py flat 0.003 out/flat_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "tilt1_0.3": "mkdir -p out && python run.py tilt1 0.3 out/tilt1_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py tilt1 0.03 out/tilt1_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py tilt1 0.003 out/tilt1_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "tilt5_0.3": "mkdir -p out && python run.py tilt5 0.3 out/tilt5_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py tilt5 0.03 out/tilt5_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py tilt5 0.003 out/tilt5_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "tip_0.3": "mkdir -p out && python run.py tip 0.3 out/tip_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py tip 0.03 out/tip_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py tip 0.003 out/tip_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "edge_0.3": "mkdir -p out && python run.py edge 0.3 out/edge_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py edge 0.03 out/edge_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py edge 0.003 out/edge_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "blade_0.3": "mkdir -p out && python run.py blade 0.3 out/blade_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py blade 0.03 out/blade_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py blade 0.003 out/blade_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "plate_0.3": "mkdir -p out && python run.py plate 0.3 out/plate_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py plate 0.03 out/plate_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py plate 0.003 out/plate_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "plate2_0.3": "mkdir -p out && python run.py plate2 0.3 out/plate2_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py plate2 0.03 out/plate2_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py plate2 0.003 out/plate2_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "step_0.3": "mkdir -p out && python run.py step 0.3 out/step_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py step 0.03 out/step_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py step 0.003 out/step_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "pist_0.3": "mkdir -p out && python run.py pist 0.3 out/pist_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py pist 0.03 out/pist_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py pist 0.003 out/pist_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "cav_0.3": "mkdir -p out && python run.py cav 0.3 out/cav_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py cav 0.03 out/cav_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py cav 0.003 out/cav_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "lid4_0.3": "mkdir -p out && python run.py lid4 0.3 out/lid4_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py lid4 0.03 out/lid4_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py lid4 0.003 out/lid4_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "gate_0.3": "mkdir -p out && python run.py gate 0.3 out/gate_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py gate 0.03 out/gate_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py gate 0.003 out/gate_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "r20_0.3": "mkdir -p out && python run.py r20 0.3 out/r20_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py r20 0.03 out/r20_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py r20 0.003 out/r20_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "four_0.3": "mkdir -p out && python run.py four 0.3 out/four_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py four 0.03 out/four_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py four 0.003 out/four_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "boxes_0.3": "mkdir -p out && python run.py boxes 0.3 out/boxes_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py boxes 0.03 out/boxes_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py boxes 0.003 out/boxes_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "c1_0.3": "mkdir -p out && python run.py c1 0.3 out/c1_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py c1 0.03 out/c1_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py c1 0.003 out/c1_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "c3_0.3": "mkdir -p out && python run.py c3 0.3 out/c3_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py c3 0.03 out/c3_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py c3 0.003 out/c3_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "u21_0.3": "mkdir -p out && python run.py u21 0.3 out/u21_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py u21 0.03 out/u21_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py u21 0.003 out/u21_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100",
+   "cor1_0.3": "mkdir -p out && python run.py cor1 0.3 out/cor1_0.3.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py cor1 0.03 out/cor1_0.03.json 1,.5,.25,.125 3 U,W,D,S,D10,D100 ; python run.py cor1 0.003 out/cor1_0.003.json 1,.5,.25,.125 3 U,W,D,S,D10,D100"
+  },
+  "files": [
+   "cases.py",
+   "fo.py",
+   "ga.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "22319f5bb7f080bee74ae9858d4616f23bd0de8980427a7d98e6576d198e4b45",
+   "seat_commit": "7f7ca9f9d5fc8a6f5264987f77dcdb37450c6481",
+   "committed": "2026-12-25T10:01:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
