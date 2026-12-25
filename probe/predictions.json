@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-25T09:08:24+00:00, committed before the probe ran: diag probe rows2-acc2, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rows2",
+  "arms": {
+   "tip0": "python acc.py tip 0 2 8,16,32 64",
+   "tip1": "python acc.py tip 2 4 8,16,32 64",
+   "tip2": "python acc.py tip 4 6 8,16,32 64",
+   "tip3": "python acc.py tip 6 8 8,16,32 64",
+   "tip4": "python acc.py tip 8 10 8,16,32 64",
+   "tip5": "python acc.py tip 10 12 8,16,32 64",
+   "pose0": "python acc.py pose1 50 53 8,16,32 64",
+   "pose1": "python acc.py pose1 53 56 8,16,32 64",
+   "pose2": "python acc.py pose1 56 59 8,16,32 64",
+   "pose3": "python acc.py pose1 59 62 8,16,32 64",
+   "seal0": "python acc.py seal1 0 3 8,16,32",
+   "seal1": "python acc.py seal1 3 6 8,16,32",
+   "seal2": "python acc.py seal1 6 9 8,16,32",
+   "mdisc0": "python mot.py disc B .01 R3 8 0.8 4,16,64,256 2",
+   "mdisc0b": "python mot.py disc B .01 R3 8 0.8 1024 2",
+   "mdisc8": "python mot.py disc B .01 R3 8 80 4,16,64,256 2",
+   "mdisc8b": "python mot.py disc B .01 R3 8 80 1024 2",
+   "mbox0": "python mot.py box B .01 R3 8 0.8 4,16,64,256 2",
+   "mbox0b": "python mot.py box B .01 R3 8 0.8 1024 2",
+   "mbox8": "python mot.py box B .01 R3 8 80 4,16,64,256 2",
+   "mbox8b": "python mot.py box B .01 R3 8 80 1024 2"
+  },
+  "files": [
+   "acc.py",
+   "ev.py",
+   "f2.py",
+   "f3.py",
+   "mot.py",
+   "rep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e120a34bd8bdb2d2c22b55024b81e70669fb06ab89e18a0604847bc065844374",
+   "seat_commit": "9b140d2e1aae64698aecb030cde5ced4522d9f51",
+   "committed": "2026-12-25T09:07:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
