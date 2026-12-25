@@ -1,0 +1,10 @@
+g10_t10_half_L2_r
+g10_t10_s0_L2_r
+g10_t10_s1_L3_r
+g03_t03_s1_L2_r
+g03_t03_half_L2_r
+g03_t10_half_L1_r
+g03_t10_s1o2_L2_r
+g03_t10_s0_L2_r
+g10_t03_s1_L1_r
+g10_t03_s1_L3_r
