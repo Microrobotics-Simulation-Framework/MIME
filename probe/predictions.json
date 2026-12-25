@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-25T23:40:22+00:00, committed before the probe ran: diag probe r4propl-h, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4propl-h0": "python hev.py H 1 0.1",
+   "r4propl-h1": "python hev.py H 1 0.01",
+   "r4propl-h2": "python hev.py H 2 0.1",
+   "r4propl-h3": "python hev.py H 2 0.01",
+   "r4propl-h4": "python hev.py H 3 0.1 4",
+   "r4propl-h5": "python hev.py Z 1 0.1",
+   "r4propl-h6": "python hev.py H2 1 0.1",
+   "r4propl-h7": "python hev.py H2 2 0.1",
+   "r4propl-h8": "python hev.py H3 2 0.1",
+   "r4propl-hr": "python hb.py rest Z,H,H2 0.1,0.01 1,2,3 4.05,4.3,4.55,4.8"
+  },
+  "files": [
+   "fa.py",
+   "hb.py",
+   "hev.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d576a6fe7161cc619a2b4008e67df1984ade3d2156b29c6c5d322f6b90beeb57",
+   "seat_commit": "fc71cdf1e674e3904d366433b0a6915b47748860",
+   "committed": "2026-12-25T23:31:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
