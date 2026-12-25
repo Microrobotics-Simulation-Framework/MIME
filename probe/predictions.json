@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T06:35:24+00:00, committed before the probe ran: diag probe carry-k1, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "k",
+  "arms": {
+   "lim-slide": "python -B k2.py limit:slide out/lim-slide.json",
+   "lim-chan": "python -B k2.py limit:chan out/lim-chan.json",
+   "lim-squeeze": "python -B k2.py limit:squeeze out/lim-squeeze.json",
+   "lim-pass": "python -B k2.py limit:pass out/lim-pass.json",
+   "lim-spin": "python -B k2.py limit:spin out/lim-spin.json",
+   "lim-corner": "python -B k2.py limit:corner out/lim-corner.json",
+   "check": "python -B k2.py check out/check.json",
+   "tri": "python -B k2.py tri out/tri.json"
+  },
+  "files": [
+   "k2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "269db035497c9fb4f3a2e440d7c4d35987b03ad3af6cc3d16d1f37a94510284e",
+   "seat_commit": "3270c9001a448e54a12cce105ce90355fbeb4c33",
+   "committed": "2026-12-25T06:28:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
