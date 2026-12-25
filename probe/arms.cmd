@@ -1,0 +1,12 @@
+t00	mkdir -p out && python -W ignore score3.py out/t00.jsonl 41397623 1000 xP5/P5/P5c 18000
+t01	mkdir -p out && python -W ignore score3.py out/t01.jsonl 41397623 1001 xP5/P5/P5c 18000
+t02	mkdir -p out && python -W ignore score3.py out/t02.jsonl 41397623 1002 xP5/P5/P5c 18000
+t03	mkdir -p out && python -W ignore score3.py out/t03.jsonl 41397623 1003 xP5/P5/P5c 18000
+t04	mkdir -p out && python -W ignore score3.py out/t04.jsonl 41397623 1004 xP5/P5/P5c 18000
+t05	mkdir -p out && python -W ignore score3.py out/t05.jsonl 41397623 1005 xP5/P5/P5c 18000
+t06	mkdir -p out && python -W ignore score3.py out/t06.jsonl 41397623 1006 xP5/P5/P5c 18000
+t07	mkdir -p out && python -W ignore score3.py out/t07.jsonl 41397623 1007 xP5/P5/P5c 18000
+t08	mkdir -p out && python -W ignore score3.py out/t08.jsonl 41397623 1008 xP5/P5/P5c 18000
+t09	mkdir -p out && python -W ignore score3.py out/t09.jsonl 41397623 1009 xP5/P5/P5c 18000
+t10	mkdir -p out && python -W ignore score3.py out/t10.jsonl 41397623 1010 xP5/P5/P5c 18000
+t11	mkdir -p out && python -W ignore score3.py out/t11.jsonl 41397623 1011 xP5/P5/P5c 18000
