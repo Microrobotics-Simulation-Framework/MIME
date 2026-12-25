@@ -1,0 +1,8 @@
+lim-slide
+lim-chan
+lim-squeeze
+lim-pass
+lim-spin
+lim-corner
+check
+tri
