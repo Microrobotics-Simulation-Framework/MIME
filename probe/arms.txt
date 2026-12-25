@@ -1,0 +1,6 @@
+sphere
+ellipsoid
+capsule
+fin
+ball12
+ball24
