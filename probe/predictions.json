@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T00:42:33+00:00, committed before the probe ran: diag probe zsimb-conv, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsimb",
+  "arms": {
+   "c16a": "python conv.py 0.0625 1.93 1.5 > conv.json",
+   "c16b": "python conv.py 0.0625 2.13 1.2 > conv.json",
+   "c32a": "python conv.py 0.03125 1.93 1.5 > conv.json",
+   "c32b": "python conv.py 0.03125 2.13 1.2 > conv.json"
+  },
+  "files": [
+   "conv.py",
+   "model.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3061e362c548f1b04a8707a434814c56d61f0532cd5d7fe22112c709452e2c2f",
+   "seat_commit": "0bfb73282494a2c935ad0ca933fb9949d3efc86b",
+   "committed": "2026-12-25T00:32:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
