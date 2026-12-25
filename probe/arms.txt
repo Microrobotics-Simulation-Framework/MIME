@@ -1,0 +1,11 @@
+r5a
+r5b
+r1a
+r1b
+k5a
+k5b
+k5n
+k1a
+k1n
+s16a
+s16b
