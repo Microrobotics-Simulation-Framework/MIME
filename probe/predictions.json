@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-25T20:33:25+00:00, committed before the probe ran: diag probe r4plate-r, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p1a": "python -W ignore ref.py r.json plate 0.1 6 2 8 3",
+   "p1b": "python -W ignore ref.py r.json plate 0.1 7 3 8 2",
+   "p1c": "python -W ignore ref.py r.json plate 0.1 9 2 8 3",
+   "p2a": "python -W ignore ref.py r.json plate 0.01 5 4 8 3",
+   "p2b": "python -W ignore ref.py r.json plate 0.01 6 3 8 4",
+   "p2c": "python -W ignore ref.py r.json plate 0.01 7 3 8 4",
+   "b1": "python -W ignore ref.py r.json ball 0.1 7 2 8 1.7; python -W ignore ref.py r2.json ball 0.1 8 2 8 1.7",
+   "b2": "python -W ignore ref.py r.json ball 0.1 7 2 100 1.7; python -W ignore ref.py r2.json ball 0.1 7 2 300 1.7"
+  },
+  "files": [
+   "bi.py",
+   "ref.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7fe30d49af0ecf875dcaa98b090d9bfdfafca7e7c293d70a9504aae53143fb79",
+   "seat_commit": "b9efb86904758b316584e1c0587cf4e42658aec9",
+   "committed": "2026-12-25T20:32:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
