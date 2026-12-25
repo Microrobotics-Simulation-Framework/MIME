@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-25T01:57:10+00:00, committed before the probe ran: diag probe d1map-x1, 26 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c2",
+  "arms": {
+   "x00": "python runset.py 48 L5_g003_02+--arm+chase:8+--seeds+2 g003_039+--plant+108:1e-7+--arm+share:5+--seeds+2 g03_062+--plant+106:1e-7+--arm+share:5+--seeds+2 g03_094+--plant+104:1e-7+--arm+share:5+--seeds+2 g3_013+--plant+101:1e-7+--arm+share:5+--seeds+2 g003_050+--arm+share:2+--seeds+2 g01_009+--arm+share:1+--seeds+2 g3_068+--arm+kcut:1e-7:all+--seeds+2 g003_043+--dissect+--noloop g01_035+--dissect+--noloop g03_059+--dissect+--noloop g1_064+--dissect+--noloop g3_075+--dissect+--noloop",
+   "x01": "python runset.py 48 L5_g003_02+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_039+--plant+108:1e-7+--arm+strong:5+--seeds+2 g03_062+--plant+106:1e-7+--arm+strong:5+--seeds+2 g03_094+--plant+104:1e-7+--arm+strong:5+--seeds+2 g3_013+--plant+101:1e-7+--arm+strong:5+--seeds+2 g003_050+--arm+share:5+--seeds+2 g01_009+--arm+share:2+--seeds+2 g3_068+--arm+share:1+--seeds+2 g003_044+--dissect+--noloop g01_036+--dissect+--noloop g03_060+--dissect+--noloop g1_069+--dissect+--noloop g3_076+--dissect+--noloop",
+   "x02": "python runset.py 48 L5_g003_10+--arm+chase:8+--seeds+2 g003_039+--plant+108:1e-7+--arm+weak:1+--seeds+2 g03_062+--plant+106:1e-7+--arm+weak:1+--seeds+2 g03_094+--plant+104:1e-7+--arm+weak:1+--seeds+2 g3_013+--plant+101:1e-7+--arm+weak:1+--seeds+2 g003_050+--arm+weak:5,kcut:1e-8:all+--seeds+2 g01_009+--arm+share:5+--seeds+2 g3_068+--arm+share:2+--seeds+2 g003_046+--dissect+--noloop g01_039+--dissect+--noloop g03_061+--dissect+--noloop g1_073+--dissect+--noloop g3_077+--dissect+--noloop",
+   "x03": "python runset.py 48 L5_g003_10+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_039+--plant+108:1e-7+--arm+weak:2+--seeds+2 g03_062+--plant+106:1e-7+--arm+weak:2+--seeds+2 g03_094+--plant+104:1e-7+--arm+weak:2+--seeds+2 g3_013+--plant+101:1e-7+--arm+weak:2+--seeds+2 g003_055+--arm+abs:1+--seeds+2 g01_009+--arm+weak:5,kcut:1e-8:all+--seeds+2 g3_068+--arm+share:5+--seeds+2 g003_047+--dissect+--noloop g01_046+--dissect+--noloop g03_065+--dissect+--noloop g1_075+--dissect+--noloop g3_078+--dissect+--noloop",
+   "x04": "python runset.py 48 L5_g03_03+--arm+chase:8+--seeds+2 g003_039+--plant+108:1e-7+--arm+weak:5+--seeds+2 g03_062+--plant+106:1e-7+--arm+weak:5+--seeds+2 g03_094+--plant+104:1e-7+--arm+weak:5+--seeds+2 g3_013+--plant+101:1e-7+--arm+weak:5+--seeds+2 g003_055+--arm+abs:2+--seeds+2 g01_075+--arm+abs:1+--seeds+2 g3_068+--arm+weak:5,kcut:1e-8:all+--seeds+2 g003_048+--dissect+--noloop g01_048+--dissect+--noloop g03_068+--dissect+--noloop g1_076+--dissect+--noloop g3_081+--dissect+--noloop",
+   "x05": "python runset.py 48 L5_g03_03+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_091+--plant+100:1e-7+--arm+abs:1+--seeds+2 g03_068+--plant+103:1e-7+--arm+abs:1+--seeds+2 g1_077+--plant+102:1e-7+--arm+abs:1+--seeds+2 L5_g003_02+--arm+abs:1+--seeds+2 a50_g1_10+--arm+abs:2+--seeds+2 g003_065+--arm+abs:1+--seeds+2 g01_075+--arm+weak:5,kcut:1e-8:all+--seeds+2 a15_g01_11+--dissect+--noloop g003_082+--dissect+--noloop g01_074+--dissect+--noloop g03_095+--dissect+--noloop g1_097+--dissect+--noloop",
+   "x06": "python runset.py 48 a50_g1_10+--arm+chase:8+--seeds+2 g003_091+--plant+100:1e-7+--arm+abs:2+--seeds+2 g03_068+--plant+103:1e-7+--arm+abs:2+--seeds+2 g1_077+--plant+102:1e-7+--arm+abs:2+--seeds+2 L5_g003_02+--arm+abs:2+--seeds+2 a50_g1_10+--arm+abs:5+--seeds+2 g003_065+--arm+abs:2+--seeds+2 g3_026+--arm+abs:1+--seeds+2 a15_g01_17+--dissect+--noloop g003_085+--dissect+--noloop g01_079+--dissect+--noloop g03_098+--dissect+--noloop g3_000+--dissect+--noloop",
+   "x07": "python runset.py 48 a50_g1_10+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_091+--plant+100:1e-7+--arm+abs:5+--seeds+2 g03_068+--plant+103:1e-7+--arm+abs:5+--seeds+2 g1_077+--plant+102:1e-7+--arm+abs:5+--seeds+2 L5_g003_02+--arm+abs:5+--seeds+2 a50_g1_10+--arm+abs:5,kcut:1e-8:all+--seeds+2 g003_065+--arm+abs:5+--seeds+2 g3_026+--arm+abs:2+--seeds+2 a15_g03_11+--dissect+--noloop g003_087+--dissect+--noloop g01_080+--dissect+--noloop g03_099+--dissect+--noloop g3_001+--dissect+--noloop",
+   "x08": "python runset.py 48 a50_g1_11+--arm+chase:8+--seeds+2 g003_091+--plant+100:1e-7+--arm+base+--seeds+2 g03_068+--plant+103:1e-7+--arm+base+--seeds+2 g1_077+--plant+102:1e-7+--arm+base+--seeds+2 L5_g003_02+--arm+abs:5,kcut:1e-8:all+--seeds+2 a50_g1_10+--arm+kcut:1e-6:all+--seeds+2 g003_065+--arm+abs:5,kcut:1e-8:all+--seeds+2 g3_026+--arm+abs:5+--seeds+2 a15_g03_16+--dissect+--noloop g003_089+--dissect+--noloop g01_089+--dissect+--noloop g1_000+--dissect+--noloop g3_004+--dissect+--noloop",
+   "x09": "python runset.py 48 a50_g1_11+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_091+--plant+100:1e-7+--arm+kcut:1e-8:all+--seeds+2 g03_068+--plant+103:1e-7+--arm+kcut:1e-8:all+--seeds+2 g1_077+--plant+102:1e-7+--arm+kcut:1e-8:all+--seeds+2 L5_g003_02+--arm+kcut:1e-6:all+--seeds+2 a50_g1_10+--arm+kcut:1e-7:all+--seeds+2 g003_065+--arm+kcut:1e-6:all+--seeds+2 g3_026+--arm+abs:5,kcut:1e-8:all+--seeds+2 a15_g1_19+--dissect+--noloop g003_090+--dissect+--noloop g01_092+--dissect+--noloop g1_004+--dissect+--noloop g3_009+--dissect+--noloop",
+   "x10": "python runset.py 48 g003_050+--arm+chase:8+--seeds+2 g003_091+--plant+100:1e-7+--arm+kcut:1e-8:patch+--seeds+2 g03_068+--plant+103:1e-7+--arm+kcut:1e-8:patch+--seeds+2 g1_077+--plant+102:1e-7+--arm+kcut:1e-8:patch+--seeds+2 L5_g003_02+--arm+kcut:1e-7:all+--seeds+2 a50_g1_10+--arm+share:1+--seeds+2 g003_065+--arm+kcut:1e-7:all+--seeds+2 g3_026+--arm+kcut:1e-6:all+--seeds+2 a50_g01_19+--dissect+--noloop g003_091+--dissect+--noloop g01_097+--dissect+--noloop g1_007+--dissect+--noloop g3_010+--dissect+--noloop",
+   "x11": "python runset.py 48 g003_050+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_091+--plant+100:1e-7+--arm+share:1+--seeds+2 g03_068+--plant+103:1e-7+--arm+share:1+--seeds+2 g1_077+--plant+102:1e-7+--arm+share:1+--seeds+2 L5_g003_02+--arm+share:1+--seeds+2 a50_g1_10+--arm+share:2+--seeds+2 g003_065+--arm+share:1+--seeds+2 g3_026+--arm+kcut:1e-7:all+--seeds+2 a50_g03_01+--dissect+--noloop g003_097+--dissect+--noloop g01_099+--dissect+--noloop g1_008+--dissect+--noloop g3_016+--dissect+--noloop",
+   "x12": "python runset.py 48 g003_055+--arm+chase:8+--seeds+2 g003_091+--plant+100:1e-7+--arm+share:2+--seeds+2 g03_068+--plant+103:1e-7+--arm+share:2+--seeds+2 g1_077+--plant+102:1e-7+--arm+share:2+--seeds+2 L5_g003_02+--arm+share:2+--seeds+2 a50_g1_10+--arm+share:5+--seeds+2 g003_065+--arm+share:2+--seeds+2 g3_026+--arm+share:1+--seeds+2 a50_g03_13+--dissect+--noloop g01_002+--dissect+--noloop g03_003+--dissect+--noloop g1_012+--dissect+--noloop g3_018+--dissect+--noloop",
+   "x13": "python runset.py 48 g003_055+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_091+--plant+100:1e-7+--arm+share:5+--seeds+2 g03_068+--plant+103:1e-7+--arm+share:5+--seeds+2 g1_077+--plant+102:1e-7+--arm+share:5+--seeds+2 L5_g003_02+--arm+share:5+--seeds+2 a50_g1_10+--arm+weak:5,kcut:1e-8:all+--seeds+2 g003_065+--arm+share:5+--seeds+2 g3_026+--arm+share:2+--seeds+2 a50_g1_01+--dissect+--noloop g01_004+--dissect+--noloop g03_007+--dissect+--noloop g1_021+--dissect+--noloop g3_019+--dissect+--noloop",
+   "x14": "python runset.py 48 g003_065+--arm+chase:8+--seeds+2 g003_091+--plant+100:1e-7+--arm+strong:5+--seeds+2 g03_068+--plant+103:1e-7+--arm+strong:5+--seeds+2 g1_077+--plant+102:1e-7+--arm+strong:5+--seeds+2 L5_g003_02+--arm+weak:5,kcut:1e-8:all+--seeds+2 a50_g1_11+--arm+abs:1+--seeds+2 g003_065+--arm+weak:5,kcut:1e-8:all+--seeds+2 g3_026+--arm+share:5+--seeds+2 a50_g1_04+--dissect+--noloop g01_005+--dissect+--noloop g03_009+--dissect+--noloop g1_022+--dissect+--noloop g3_022+--dissect+--noloop",
+   "x15": "python runset.py 48 g003_065+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_091+--plant+100:1e-7+--arm+weak:1+--seeds+2 g03_068+--plant+103:1e-7+--arm+weak:1+--seeds+2 g1_077+--plant+102:1e-7+--arm+weak:1+--seeds+2 L5_g003_10+--arm+abs:1+--seeds+2 a50_g1_11+--arm+abs:2+--seeds+2 g003_081+--arm+abs:1+--seeds+2 g3_026+--arm+weak:5,kcut:1e-8:all+--seeds+2 a50_g1_10+--dissect+--noloop g01_006+--dissect+--noloop g03_011+--dissect+--noloop g1_023+--dissect+--noloop g3_025+--dissect+--noloop",
+   "x16": "python runset.py 48 g003_081+--arm+chase:8+--seeds+2 g003_091+--plant+100:1e-7+--arm+weak:2+--seeds+2 g03_068+--plant+103:1e-7+--arm+weak:2+--seeds+2 g1_077+--plant+102:1e-7+--arm+weak:2+--seeds+2 L5_g003_10+--arm+abs:2+--seeds+2 a50_g1_11+--arm+abs:5+--seeds+2 g003_081+--arm+abs:2+--seeds+2 g3_064+--arm+abs:1+--seeds+2 a50_g1_11+--dissect+--noloop g01_008+--dissect+--noloop g03_014+--dissect+--noloop g1_024+--dissect+--noloop g3_026+--dissect+--noloop",
+   "x17": "python runset.py 48 g003_081+--arm+chase:8,kcut:1e-8:all+--seeds+2 g003_091+--plant+100:1e-7+--arm+weak:5+--seeds+2 g03_068+--plant+103:1e-7+--arm+weak:5+--seeds+2 g1_077+--plant+102:1e-7+--arm+weak:5+--seeds+2 L5_g003_10+--arm+abs:5+--seeds+2 a50_g1_11+--arm+abs:5,kcut:1e-8:all+--seeds+2 g003_081+--arm+abs:5+--seeds+2 g3_064+--arm+abs:2+--seeds+2 g003_000+--dissect+--noloop g01_009+--dissect+--noloop g03_023+--dissect+--noloop g1_026+--dissect+--noloop g3_030+--dissect+--noloop",
+   "x18": "python runset.py 48 g01_009+--arm+chase:8+--seeds+2 g03_049+--plant+107:1e-7+--arm+abs:1+--seeds+2 g03_074+--plant+109:1e-7+--arm+abs:1+--seeds+2 g3_009+--plant+105:1e-7+--arm+abs:1+--seeds+2 L5_g003_10+--arm+abs:5,kcut:1e-8:all+--seeds+2 a50_g1_11+--arm+kcut:1e-6:all+--seeds+2 g003_081+--arm+abs:5,kcut:1e-8:all+--seeds+2 g3_064+--arm+abs:5+--seeds+2 g003_002+--dissect+--noloop g01_010+--dissect+--noloop g03_027+--dissect+--noloop g1_028+--dissect+--noloop g3_035+--dissect+--noloop",
+   "x19": "python runset.py 48 g01_009+--arm+chase:8,kcut:1e-8:all+--seeds+2 g03_049+--plant+107:1e-7+--arm+abs:2+--seeds+2 g03_074+--plant+109:1e-7+--arm+abs:2+--seeds+2 g3_009+--plant+105:1e-7+--arm+abs:2+--seeds+2 L5_g003_10+--arm+kcut:1e-6:all+--seeds+2 a50_g1_11+--arm+kcut:1e-7:all+--seeds+2 g003_081+--arm+kcut:1e-6:all+--seeds+2 g3_064+--arm+abs:5,kcut:1e-8:all+--seeds+2 g003_003+--dissect+--noloop g01_011+--dissect+--noloop g03_028+--dissect+--noloop g1_029+--dissect+--noloop g3_043+--dissect+--noloop",
+   "x20": "python runset.py 48 g01_075+--arm+chase:8+--seeds+2 g03_049+--plant+107:1e-7+--arm+abs:5+--seeds+2 g03_074+--plant+109:1e-7+--arm+abs:5+--seeds+2 g3_009+--plant+105:1e-7+--arm+abs:5+--seeds+2 L5_g003_10+--arm+kcut:1e-7:all+--seeds+2 a50_g1_11+--arm+share:1+--seeds+2 g003_081+--arm+kcut:1e-7:all+--seeds+2 g3_064+--arm+kcut:1e-6:all+--seeds+2 g003_005+--dissect+--noloop g01_013+--dissect+--noloop g03_032+--dissect+--noloop g1_035+--dissect+--noloop g3_045+--dissect+--noloop",
+   "x21": "python runset.py 48 g01_075+--arm+chase:8,kcut:1e-8:all+--seeds+2 g03_049+--plant+107:1e-7+--arm+base+--seeds+2 g03_074+--plant+109:1e-7+--arm+base+--seeds+2 g3_009+--plant+105:1e-7+--arm+base+--seeds+2 L5_g003_10+--arm+share:1+--seeds+2 a50_g1_11+--arm+share:2+--seeds+2 g003_081+--arm+share:1+--seeds+2 g3_064+--arm+kcut:1e-7:all+--seeds+2 g003_017+--dissect+--noloop g01_015+--dissect+--noloop g03_036+--dissect+--noloop g1_044+--dissect+--noloop g3_052+--dissect+--noloop",
+   "x22": "python runset.py 48 g3_026+--arm+chase:8+--seeds+2 g03_049+--plant+107:1e-7+--arm+kcut:1e-8:all+--seeds+2 g03_074+--plant+109:1e-7+--arm+kcut:1e-8:all+--seeds+2 g3_009+--plant+105:1e-7+--arm+kcut:1e-8:all+--seeds+2 L5_g003_10+--arm+share:2+--seeds+2 a50_g1_11+--arm+share:5+--seeds+2 g003_081+--arm+share:2+--seeds+2 g3_064+--arm+share:1+--seeds+2 g003_021+--dissect+--noloop g01_016+--dissect+--noloop g03_038+--dissect+--noloop g1_045+--dissect+--noloop g3_057+--dissect+--noloop",
+   "x23": "python runset.py 48 g3_026+--arm+chase:8,kcut:1e-8:all+--seeds+2 g03_049+--plant+107:1e-7+--arm+kcut:1e-8:patch+--seeds+2 g03_074+--plant+109:1e-7+--arm+kcut:1e-8:patch+--seeds+2 g3_009+--plant+105:1e-7+--arm+kcut:1e-8:patch+--seeds+2 L5_g003_10+--arm+share:5+--seeds+2 a50_g1_11+--arm+weak:5,kcut:1e-8:all+--seeds+2 g003_081+--arm+share:5+--seeds+2 g3_064+--arm+share:2+--seeds+2 g003_025+--dissect+--noloop g01_017+--dissect+--noloop g03_040+--dissect+--noloop g1_047+--dissect+--noloop g3_059+--dissect+--noloop",
+   "x24": "python runset.py 48 g3_064+--arm+chase:8+--seeds+2 g03_049+--plant+107:1e-7+--arm+share:1+--seeds+2 g03_074+--plant+109:1e-7+--arm+share:1+--seeds+2 g3_009+--plant+105:1e-7+--arm+share:1+--seeds+2 L5_g003_10+--arm+weak:5,kcut:1e-8:all+--seeds+2 g003_050+--arm+abs:1+--seeds+2 g003_081+--arm+weak:5,kcut:1e-8:all+--seeds+2 g3_064+--arm+share:5+--seeds+2 g003_026+--dissect+--noloop g01_019+--dissect+--noloop g03_048+--dissect+--noloop g1_052+--dissect+--noloop g3_060+--dissect+--noloop",
+   "x25": "python runset.py 48 g3_064+--arm+chase:8,kcut:1e-8:all+--seeds+2 g03_049+--plant+107:1e-7+--arm+share:2+--seeds+2 g03_074+--plant+109:1e-7+--arm+share:2+--seeds+2 g3_009+--plant+105:1e-7+--arm+share:2+--seeds+2 L5_g03_03+--arm+abs:1+--seeds+2 g003_050+--arm+abs:2+--seeds+2 g01_009+--arm+abs:1+--seeds+2 g3_064+--arm+weak:5,kcut:1e-8:all+--seeds+2 g003_028+--dissect+--noloop g01_020+--dissect+--noloop g03_050+--dissect+--noloop g1_053+--dissect+--noloop g3_062+--dissect+--noloop"
+  },
+  "files": [
+   "cases.json",
+   "d2.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "m2.py",
+   "runset.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "671c052242e08b78768bc3837018fc4b7c49769051567f65098fdb86b21b7070",
+   "seat_commit": "b40b8b41163ae1f052ea97adbea223e008aa2a34",
+   "committed": "2026-12-25T01:57:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
