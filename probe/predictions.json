@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-25T18:51:05+00:00, committed before the probe ran: diag probe r4ref-b, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4ref",
+  "arms": {
+   "r1": "python t2.py film-disc,film-box,slot,edge,fins 1:2:.5,.5:5:.02,.4:7:.005",
+   "r2": "python t2.py sealed,closing,birth,long,rotor,posts 1:2:.5,.5:5:.02,.4:7:.005",
+   "r3": "python t2.py hole,open,fall,slot-turned,rotor-turned 1:2:.5,.5:5:.02,.4:7:.005",
+   "c1": "python ctl2.py",
+   "c2": "python ctl3.py",
+   "p1": "python t3.py film-box 32 16 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3",
+   "p2": "python t3.py closing 128 24 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3",
+   "p3": "python t3.py birth 32 24 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3",
+   "p4": "python t3.py rotor 32 24 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3",
+   "p5": "python t3.py posts 32 24 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3",
+   "p6": "python t3.py hole 32 16 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3",
+   "p7": "python t3.py open 32 16 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3",
+   "p8": "python t3.py fall 32 10 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3",
+   "p9": "python t3.py edge 512 24 .6:4:.1:8,.5:4:.05:4,.4:5:.03:3"
+  },
+  "files": [
+   "ctl2.py",
+   "ctl3.py",
+   "fem.py",
+   "iface.py",
+   "measure.py",
+   "ref.py",
+   "shape.py",
+   "t2.py",
+   "t3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "eb8d2be9b2451e988b756869abf18262c3cd02332a50ce25ba14af052b025312",
+   "seat_commit": "f8ea1927da4e7d5ceaa6c9f6bdda092004e2e211",
+   "committed": "2026-12-25T18:51:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
