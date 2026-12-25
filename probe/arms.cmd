@@ -1,0 +1,10 @@
+r00	SEED=31634 timeout 1700 python duel.py B2 --r 1e1,1e8 --out out/r.json --steps 1; true
+r01	SEED=31634 timeout 1700 python duel.py T3000L0N --r 1e1,1e8 --out out/r.json --steps 1; true
+r02	SEED=31634 timeout 1700 python duel.py F1 --r 1e1,1e8 --out out/r.json --steps 1; true
+r03	SEED=31634 timeout 1700 python duel.py F4 --r 1e1,1e8 --out out/r.json --steps 1; true
+r04	SEED=31634 timeout 1700 python duel.py n8 --r 1e1,1e8 --out out/r.json --steps 1; true
+r05	SEED=31634 timeout 1700 python duel.py r51 --r 1e1,1e8 --out out/r.json --steps 1; true
+r06	SEED=31634 timeout 1700 python duel.py O2 --r 1e1,1e8 --out out/r.json --steps 1; true
+r07	SEED=31634 timeout 1700 python duel.py O5 --r 1e1,1e8 --out out/r.json --steps 1; true
+r08	SEED=31634 timeout 1700 python duel.py M3 --r 1e1,1e8 --out out/r.json --steps 1; true
+r09	SEED=31634 timeout 1700 python duel.py M8 --r 1e1,1e8 --out out/r.json --steps 1; true
