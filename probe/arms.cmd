@@ -1,0 +1,13 @@
+s00	SEED=31634 timeout 1700 python duel.py B0; SEED=31634 timeout 1700 python duel.py F10; true
+s01	SEED=31634 timeout 1700 python duel.py B1; SEED=31634 timeout 1700 python duel.py F11; true
+s02	SEED=31634 timeout 1700 python duel.py B2; SEED=31634 timeout 1700 python duel.py F12; true
+s03	SEED=31634 timeout 1700 python duel.py B3; SEED=31634 timeout 1700 python duel.py F13; true
+s04	SEED=31634 timeout 1700 python duel.py B4; SEED=31634 timeout 1700 python duel.py F14; true
+s05	SEED=31634 timeout 1700 python duel.py B5; SEED=31634 timeout 1700 python duel.py n8; true
+s06	SEED=31634 timeout 1700 python duel.py B6; SEED=31634 timeout 1700 python duel.py n11; true
+s07	SEED=31634 timeout 1700 python duel.py B7; SEED=31634 timeout 1700 python duel.py n17; true
+s08	SEED=31634 timeout 1700 python duel.py B8; SEED=31634 timeout 1700 python duel.py n21; true
+s09	SEED=31634 timeout 1700 python duel.py B9; SEED=31634 timeout 1700 python duel.py o7; true
+s10	SEED=31634 timeout 1700 python duel.py B10; SEED=31634 timeout 1700 python duel.py r51; true
+s11	SEED=31634 timeout 1700 python duel.py B11; SEED=31634 timeout 1700 python duel.py r55; true
+s12	SEED=31634 timeout 1700 python duel.py B12; SEED=31634 timeout 1700 python duel.py r34; true
