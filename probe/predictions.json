@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T01:12:23+00:00, committed before the probe ran: diag probe gsatt-f, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gsatt",
+  "arms": {
+   "f-anchor": "python follow.py anchor",
+   "f-walls": "python follow.py walls",
+   "f-dbg": "python follow.py dbg"
+  },
+  "files": [
+   "att2d.py",
+   "cases.py",
+   "follow.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2bdb061bb6b10dbf9deae346b13e1c4037d0ac3533f00c91b01cb1d0cf3cc25d",
+   "seat_commit": "b191b71e2d6f0b0b659a3e91b7dcc867c8a747ac",
+   "committed": "2026-12-25T01:12:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
