@@ -1,0 +1,12 @@
+bf15	mkdir -p out && python -W ignore att3b.py f15 out/f15.json
+bf03	mkdir -p out && python -W ignore att3b.py f03 out/f03.json
+bf02	mkdir -p out && python -W ignore att3b.py f02 out/f02.json
+bf10	mkdir -p out && python -W ignore att3b.py f10 out/f10.json
+bxa_z	mkdir -p out && python -W ignore att3b.py xa_z out/xa_z.json
+bxa_p3	mkdir -p out && python -W ignore att3b.py xa_p3 out/xa_p3.json
+bn8	mkdir -p out && python -W ignore att3b.py n8 out/n8.json
+bp7_0d03	mkdir -p out && python -W ignore att3b.py p7_0.03 out/p7_0.03.json
+bn17	mkdir -p out && python -W ignore att3b.py n17 out/n17.json
+bf00	mkdir -p out && python -W ignore att3b.py f00 out/f00.json
+bf05	mkdir -p out && python -W ignore att3b.py f05 out/f05.json
+bp0_0d03	mkdir -p out && python -W ignore att3b.py p0_0.03 out/p0_0.03.json
