@@ -1,0 +1,1 @@
+s01	mkdir -p out ; python join.py out d:g003_055 ; python join.py out d:g003_057 ; python join.py out d:g003_065 ; python join.py out d:g003_071 ; python join.py out d:g003_087 ; python join.py out d:g003_089
