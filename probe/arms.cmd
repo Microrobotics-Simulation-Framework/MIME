@@ -1,0 +1,15 @@
+h0	python run.py out/h0.jsonl held 0 57
+h1	python run.py out/h1.jsonl held 1 57
+h2	python run.py out/h2.jsonl held 2 57
+h3	python run.py out/h3.jsonl held 3 57
+h4	python run.py out/h4.jsonl held 4 57
+h5	python run.py out/h5.jsonl held 5 57
+h6	python run.py out/h6.jsonl held 6 57
+h7	python run.py out/h7.jsonl held 7 57
+h8	python run.py out/h8.jsonl held 8 57
+h9	python run.py out/h9.jsonl held 9 57
+h10	python run.py out/h10.jsonl held 10 57
+h11	python run.py out/h11.jsonl held 11 57
+h12	python run.py out/h12.jsonl held 12 57
+h13	python run.py out/h13.jsonl held 13 57
+h14	python run.py out/h14.jsonl held 14 57
