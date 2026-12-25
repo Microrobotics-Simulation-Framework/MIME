@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T02:29:15+00:00, committed before the probe ran: diag probe ewall-m, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ewall",
+  "arms": {
+   "fin8": "python run.py fin8 fin 8 1.5,0.7,0.3,1e-2,1e-4,1e-6 0.37,0.05,0.81 P,H",
+   "fin16": "python run.py fin16 fin 16 1.5,0.7,0.3,1e-2,1e-4,1e-6 0.37,0.05,0.81 P,H",
+   "ff_a": "python run.py ff_a finfix 8 0.02 0.013 P,H",
+   "ff_b": "python run.py ff_b finfix 16 0.02 0.013 P,H",
+   "ff_c": "python run.py ff_c finfix 32 0.02 0.013 P,H",
+   "misc8": "python run.py misc8 misc 8 0.3,1e-3,1e-6 P,H,HC",
+   "misc16": "python run.py misc16 misc 16 0.3,1e-3,1e-6 P,H,HC",
+   "spd8": "python run.py spd8 spd 8 0.3,1e-3,1e-6 0.37,0.05,0.999 P,H"
+  },
+  "files": [
+   "ew.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "71e1f1cc7b4b5ad86fec4f9f49974fad3ff25f2da6417160169a3ec75e776430",
+   "seat_commit": "17baab113f8966749ac66712760d53ba96fd8e70",
+   "committed": "2026-12-25T02:23:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
