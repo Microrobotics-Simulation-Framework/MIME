@@ -1,0 +1,14 @@
+p0	mkdir -p out ; python join.py out s:flat:.1:1e-9:A:L2 --arms pair
+p1	mkdir -p out ; python join.py out s:flat:.1:1e-7:A:L2 --arms pair
+p2	mkdir -p out ; python join.py out s:flat:.1:1e-6:A:L2 --arms pair
+p3	mkdir -p out ; python join.py out s:flat:.1:1e-4:A:L2 --arms pair
+p4	mkdir -p out ; python join.py out s:flat:.1:1e-3:A:L2 --arms pair
+p5	mkdir -p out ; python join.py out s:flat:.1:1e-2:A:L2 --arms pair
+p6	mkdir -p out ; python join.py out s:tube:.1:1e-6:A:L2 --arms pair
+p7	mkdir -p out ; python join.py out s:tube:.1:1e-4:A:L2 --arms pair
+p8	mkdir -p out ; python join.py out s:flat:.03:1e-6:A:L2 --arms pair
+p9	mkdir -p out ; python join.py out s:flat:.1:-1e-3:A:L2 --arms pair
+p10	mkdir -p out ; python join.py out s:flat:.1:1e-9:B:L2 --arms both,pair
+p11	mkdir -p out ; python join.py out s:flat:.1:1e-6:B:L2 --arms both,pair
+p12	mkdir -p out ; python join.py out s:flat:.1:1e-4:B:L2 --arms both,pair
+p13	mkdir -p out ; python join.py out s:flat:.1:1e-2:B:L2 --arms both,pair
