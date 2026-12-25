@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T08:24:11+00:00, committed before the probe ran: diag probe bnvatt-c, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bnvatt",
+  "arms": {
+   "ac0": "python acc.py 0 2",
+   "ac2": "python acc.py 2 4",
+   "ac4": "python acc.py 4 6",
+   "ac6": "python acc.py 6 8",
+   "ac8": "python acc.py 8 10",
+   "ac10": "python acc.py 10 12",
+   "ac12": "python acc.py 12 14",
+   "ac14": "python acc.py 14 16",
+   "ac16": "python acc.py 16 18",
+   "ac18": "python acc.py 18 20",
+   "ac20": "python acc.py 20 22",
+   "ac22": "python acc.py 22 24"
+  },
+  "files": [
+   "acc.py",
+   "bx.py",
+   "ev.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "43f0c64d043ade01d17f29fd7d2498505bd19645bd63039b55a7ee0091dca07c",
+   "seat_commit": "ce1e7dc208d47bb3e8af690e23b97eb77179aa89",
+   "committed": "2026-12-25T08:22:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
