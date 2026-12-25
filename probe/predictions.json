@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T01:29:12+00:00, committed before the probe ran: diag probe bkick-q5, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "code",
+  "arms": {
+   "la5": "mkdir -p out && python many.py \"out/m_disc_k0_o5.json shape=disc k=0 origin=5 n=2560\" \"out/m_disc_k1_o5.json shape=disc k=1 origin=5 n=2560\" \"out/m_disc_k2_o5.json shape=disc k=2 origin=5 n=2560\" \"out/m_box_k0_o5.json shape=box k=0 origin=5 n=2560\" \"out/m_box_k1_o5.json shape=box k=1 origin=5 n=2560\" \"out/m_box_k2_o5.json shape=box k=2 origin=5 n=2560\"",
+   "lb5": "mkdir -p out && python many.py \"out/m_corner_k0_o5.json shape=corner k=0 origin=5 n=2560\" \"out/m_corner_k1_o5.json shape=corner k=1 origin=5 n=2560\" \"out/m_corner_k2_o5.json shape=corner k=2 origin=5 n=2560\"",
+   "la6": "mkdir -p out && python many.py \"out/m_disc_k0_o6.json shape=disc k=0 origin=6 n=2560\" \"out/m_disc_k1_o6.json shape=disc k=1 origin=6 n=2560\" \"out/m_disc_k2_o6.json shape=disc k=2 origin=6 n=2560\" \"out/m_box_k0_o6.json shape=box k=0 origin=6 n=2560\" \"out/m_box_k1_o6.json shape=box k=1 origin=6 n=2560\" \"out/m_box_k2_o6.json shape=box k=2 origin=6 n=2560\"",
+   "lb6": "mkdir -p out && python many.py \"out/m_corner_k0_o6.json shape=corner k=0 origin=6 n=2560\" \"out/m_corner_k1_o6.json shape=corner k=1 origin=6 n=2560\" \"out/m_corner_k2_o6.json shape=corner k=2 origin=6 n=2560\"",
+   "la7": "mkdir -p out && python many.py \"out/m_disc_k0_o7.json shape=disc k=0 origin=7 n=2560\" \"out/m_disc_k1_o7.json shape=disc k=1 origin=7 n=2560\" \"out/m_disc_k2_o7.json shape=disc k=2 origin=7 n=2560\" \"out/m_box_k0_o7.json shape=box k=0 origin=7 n=2560\" \"out/m_box_k1_o7.json shape=box k=1 origin=7 n=2560\" \"out/m_box_k2_o7.json shape=box k=2 origin=7 n=2560\"",
+   "lb7": "mkdir -p out && python many.py \"out/m_corner_k0_o7.json shape=corner k=0 origin=7 n=2560\" \"out/m_corner_k1_o7.json shape=corner k=1 origin=7 n=2560\" \"out/m_corner_k2_o7.json shape=corner k=2 origin=7 n=2560\"",
+   "la8": "mkdir -p out && python many.py \"out/m_disc_k0_o8.json shape=disc k=0 origin=8 n=2560\" \"out/m_disc_k1_o8.json shape=disc k=1 origin=8 n=2560\" \"out/m_disc_k2_o8.json shape=disc k=2 origin=8 n=2560\" \"out/m_box_k0_o8.json shape=box k=0 origin=8 n=2560\" \"out/m_box_k1_o8.json shape=box k=1 origin=8 n=2560\" \"out/m_box_k2_o8.json shape=box k=2 origin=8 n=2560\"",
+   "lb8": "mkdir -p out && python many.py \"out/m_corner_k0_o8.json shape=corner k=0 origin=8 n=2560\" \"out/m_corner_k1_o8.json shape=corner k=1 origin=8 n=2560\" \"out/m_corner_k2_o8.json shape=corner k=2 origin=8 n=2560\"",
+   "la9": "mkdir -p out && python many.py \"out/m_disc_k0_o9.json shape=disc k=0 origin=9 n=2560\" \"out/m_disc_k1_o9.json shape=disc k=1 origin=9 n=2560\" \"out/m_disc_k2_o9.json shape=disc k=2 origin=9 n=2560\" \"out/m_box_k0_o9.json shape=box k=0 origin=9 n=2560\" \"out/m_box_k1_o9.json shape=box k=1 origin=9 n=2560\" \"out/m_box_k2_o9.json shape=box k=2 origin=9 n=2560\"",
+   "lb9": "mkdir -p out && python many.py \"out/m_corner_k0_o9.json shape=corner k=0 origin=9 n=2560\" \"out/m_corner_k1_o9.json shape=corner k=1 origin=9 n=2560\" \"out/m_corner_k2_o9.json shape=corner k=2 origin=9 n=2560\""
+  },
+  "files": [
+   "cutk.py",
+   "many.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3d4274287919546cde6d1af63d5f686f410c55270229015b6b5c6a87a3b78ef2",
+   "seat_commit": "1d13e4a5c4b228bec4d2dc6f7057e054cefe520b",
+   "committed": "2026-12-25T01:15:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
