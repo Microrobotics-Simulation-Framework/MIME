@@ -1,0 +1,5 @@
+d21	DEEP=2 FDEEP=3 python sealed.py out "52903:21:corner;L=1"
+d24	DEEP=2 FDEEP=3 python sealed.py out "52903:24:corner;L=1"
+d20	DEEP=2 FDEEP=3 python sealed.py out "52903:20:corner;L=1"
+d37	DEEP=2 FDEEP=3 python sealed.py out "52903:37:corner;L=2"
+d34	DEEP=2 FDEEP=3 python sealed.py out "52903:34:corner;L=2"
