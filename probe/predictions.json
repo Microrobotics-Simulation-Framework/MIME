@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T15:18:32+00:00, committed before the probe ran: diag probe cn4att-2, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a": "python atk.py out.jsonl seed=610427 plain=1 joined=1 room:3 vert:1"
+  },
+  "files": [
+   "atk.py",
+   "boxrig.py",
+   "cases.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "jl.py",
+   "levels.py",
+   "own2.py",
+   "rigs.py",
+   "slots.py",
+   "space.py",
+   "tc.py",
+   "truth.py",
+   "two.py",
+   "wdisc.py",
+   "wslots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "021d11714fda6ea88eb22c74be55d28393ba607d79b2a8cee2ee8f77de02b41d",
+   "seat_commit": "055f49d333c679be193650cbb8492f29ceef8abf",
+   "committed": "2026-12-25T15:15:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
