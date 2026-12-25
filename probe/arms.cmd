@@ -1,0 +1,5 @@
+f1	python -W ignore run.py o.json lv=1:all:50/0.5:box0.8:59/0.25:edges0.3:59 n=5 beta=2.5 "ar=50,59,-;50,59,59;50,59,39;50,-,59"
+f2	python -W ignore run.py o.json lv=1:all:50/0.5:box0.8:59/0.25:faces0.3:59 n=5 beta=2.5 "ar=50,59,-;50,59,59;50,59,39"
+f3	python -W ignore run.py o.json lv=1:all:50/0.5:box0.8:59/0.25:box0.3:59 n=5 beta=2.5 "ar=50,59,-;50,59,59"
+f4	python -W ignore run.py o.json lv=1:all:30/0.5:box0.8:59/0.25:edges0.3:39/0.125:edges0.13:39 n=5 beta=2.5 "ar=30,59,-,-;30,59,39,-;30,59,39,39"
+f5	python -W ignore run.py o.json lv=1:far1.25:30/1:box1.25:M n=8 beta=2.5 "ar=30,50;30,59;30,86;30,59zG;30,59T;30,59TG;30,80;30,113;30,110;30,M"
