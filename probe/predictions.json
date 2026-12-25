@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-25T00:46:13+00:00, committed before the probe ran: diag probe d2unex-m0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mot",
+  "arms": {
+   "m0": "python -B isol.py m0.json r9 piece8 .02 3 && python -B isol.py m1.json r9 old .02 3"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "isol.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6af7a3c07196c7e10fe3bb38eb74985dcc927e02a5d62a027b1fa427e699416c",
+   "seat_commit": "6e4987ea7a8252c1f26d5b59d4fdda97e2ae9a78",
+   "committed": "2026-12-25T00:45:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
