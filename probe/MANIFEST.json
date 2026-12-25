@@ -1,0 +1,27 @@
+[
+ {
+  "path": "con.py",
+  "sha256_local": "654effb62548c73860745ad4e0e9cba490158ceb8b876b9cea2c59030a48db7e",
+  "sha256_copied": "654effb62548c73860745ad4e0e9cba490158ceb8b876b9cea2c59030a48db7e"
+ },
+ {
+  "path": "el.py",
+  "sha256_local": "5abb71e487b32a6bd027f5755f037af6e957f975dbb2f38fb76f15e5f01bfcd4",
+  "sha256_copied": "5abb71e487b32a6bd027f5755f037af6e957f975dbb2f38fb76f15e5f01bfcd4"
+ },
+ {
+  "path": "film1.py",
+  "sha256_local": "303a156050fe6e32df88271258070610d369d3c0ddef302b07379a0491bcf5bc",
+  "sha256_copied": "303a156050fe6e32df88271258070610d369d3c0ddef302b07379a0491bcf5bc"
+ },
+ {
+  "path": "law.py",
+  "sha256_local": "67b348dcec292be35043a4fa3ecd9590701fc68ef177e824e2e082757f5bb170",
+  "sha256_copied": "67b348dcec292be35043a4fa3ecd9590701fc68ef177e824e2e082757f5bb170"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "14449719a94494ff301072916c97bb70651732d46a15dfa0d26d6b0d3d078457",
+  "sha256_copied": "14449719a94494ff301072916c97bb70651732d46a15dfa0d26d6b0d3d078457"
+ }
+]
