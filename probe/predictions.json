@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T01:08:30+00:00, committed before the probe ran: diag probe s4mats-b, 36 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s4mats",
+  "arms": {
+   "dscp48-0": "python run.py dscp48 0 2",
+   "dscp48-1": "python run.py dscp48 1 2",
+   "dscr48-0": "python run.py dscr48 0 2",
+   "dscr48-1": "python run.py dscr48 1 2",
+   "dscl48-0": "python run.py dscl48 0 3",
+   "dscl48-1": "python run.py dscl48 1 3",
+   "dscl48-2": "python run.py dscl48 2 3",
+   "spin48-0": "python run.py spin48 0 2",
+   "spin48-1": "python run.py spin48 1 2",
+   "stir48-0": "python run.py stir48 0 2",
+   "stir48-1": "python run.py stir48 1 2",
+   "couup24-0": "python run.py couup24 0 2",
+   "couup24-1": "python run.py couup24 1 2",
+   "coulog24-0": "python run.py coulog24 0 2",
+   "coulog24-1": "python run.py coulog24 1 2",
+   "couup48-0": "python run.py couup48 0 3",
+   "couup48-1": "python run.py couup48 1 3",
+   "couup48-2": "python run.py couup48 2 3",
+   "coulog48-0": "python run.py coulog48 0 3",
+   "coulog48-1": "python run.py coulog48 1 3",
+   "coulog48-2": "python run.py coulog48 2 3",
+   "cavup24-0": "python run.py cavup24 0 2",
+   "cavup24-1": "python run.py cavup24 1 2",
+   "cavlog24-0": "python run.py cavlog24 0 2",
+   "cavlog24-1": "python run.py cavlog24 1 2",
+   "cavup48-0": "python run.py cavup48 0 4",
+   "cavup48-1": "python run.py cavup48 1 4",
+   "cavup48-2": "python run.py cavup48 2 4",
+   "cavup48-3": "python run.py cavup48 3 4",
+   "cavlog48-0": "python run.py cavlog48 0 4",
+   "cavlog48-1": "python run.py cavlog48 1 4",
+   "cavlog48-2": "python run.py cavlog48 2 4",
+   "cavlog48-3": "python run.py cavlog48 3 4",
+   "dst48-0": "python run.py dst48 0 3",
+   "dst48-1": "python run.py dst48 1 3",
+   "dst48-2": "python run.py dst48 2 3"
+  },
+  "files": [
+   "fem.py",
+   "laws.py",
+   "porous.py",
+   "run.py",
+   "shear.py",
+   "visco.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "db69719bf122bb9f9bb1786b68f3f5cffe3c9342312120d8b6a6ffaee589c120",
+   "seat_commit": "d47fed0b0d3ebe197cee1253434a3b7e1f6f8913",
+   "committed": "2026-12-25T01:04:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
