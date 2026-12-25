@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T08:06:15+00:00, committed before the probe ran: diag probe frame-s2, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "frame",
+  "arms": {
+   "ten": "python -W ignore runs.py ten",
+   "k1": "python -W ignore runs.py k 1",
+   "k100": "python -W ignore runs.py k 100",
+   "k10000": "python -W ignore runs.py k 10000"
+  },
+  "files": [
+   "exp.py",
+   "form.py",
+   "mesh.py",
+   "node.py",
+   "ref.py",
+   "runs.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "548d497c1c51a583ab3d00c8e71bb48dbdbff58b4eafcfe0156e249543f63e6e",
+   "seat_commit": "8352972e00599b04cf8a5a1c2f1d976bd3eac40c",
+   "committed": "2026-12-25T08:06:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
