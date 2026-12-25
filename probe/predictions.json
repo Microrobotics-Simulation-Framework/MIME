@@ -1,0 +1,54 @@
+{
+ "written": "2026-12-25T22:46:48+00:00, committed before the probe ran: diag probe r4score1-mr, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r",
+  "arms": {
+   "a0": "python run.py codem rest 1591673979 bir00,fir04,fir13,fir33,por01,slr09,slr23,bir11,edr20,por02 .5",
+   "a1": "python run.py codem rest 1591673979 edr00,fir05,fir15,mar01,ror01,slr11,slr26,bir16,edr21,por08 .5",
+   "a2": "python run.py codem rest 1591673979 edr03,fir08,fir17,mar02,slr01,slr14,slr29,clr05,fir21,ror06 .5",
+   "a3": "python run.py codem rest 1591673979 edr06,fir09,fir23,mar03,slr02,slr17,slr32,edr02,mar04,slr31 .5",
+   "a4": "python run.py codem rest 1591673979 fir00,fir10,fir25,mar07,slr05,slr20,slr35,edr13,mar13 .5",
+   "a5": "python run.py codem rest 1591673979 fir03,fir11,fir31,por00,slr08,slr21,thr18,edr16,mar23 .5"
+  },
+  "files": [
+   "codem.py",
+   "coder.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "mine.py",
+   "ref.py",
+   "run.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "20ac2a9b5a3126ad2caa2ad40056aa3f52c418e7122ffe7a3363b2e5e993741d",
+   "seat_commit": "6dbaceed241abaf07906777c31a7a99a1f9790d0",
+   "committed": "2026-12-25T22:45:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
