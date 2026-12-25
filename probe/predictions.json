@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-25T11:42:24+00:00, committed before the probe ran: diag probe born-f, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "born",
+  "arms": {
+   "slot-0": "mkdir -p out && python still.py slot 0 3 out/slot-0.json",
+   "slot-1": "mkdir -p out && python still.py slot 1 3 out/slot-1.json",
+   "slot-2": "mkdir -p out && python still.py slot 2 3 out/slot-2.json",
+   "slot-3": "mkdir -p out && python still.py slot 3 3 out/slot-3.json"
+  },
+  "files": [
+   "bo.py",
+   "ev.py",
+   "mot.py",
+   "still.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d10079fc7b0830ecfbdcf13d11cda12a358b8a494f419158f02483220a03ce57",
+   "seat_commit": "42a779e2e5f0e4c3063ce5db0752fa400b37f56a",
+   "committed": "2026-12-25T11:42:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
