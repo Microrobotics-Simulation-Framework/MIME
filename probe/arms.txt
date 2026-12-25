@@ -1,0 +1,6 @@
+p2none
+p2BW
+p3none
+p3BW
+p4none
+p4BW
