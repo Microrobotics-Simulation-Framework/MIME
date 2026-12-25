@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T03:04:08+00:00, committed before the probe ran: diag probe z3att-mb, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "z3att",
+  "arms": {
+   "r2b_n1_m0_L0": "python za.py gen '{\"n\": 1, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 0, \"L\": 0}' r2b_n1_m0_L0",
+   "r2b_n1_m0_L4": "python za.py gen '{\"n\": 1, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 0, \"L\": 4}' r2b_n1_m0_L4",
+   "r2b_n1_m1_L0": "python za.py gen '{\"n\": 1, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 1, \"L\": 0}' r2b_n1_m1_L0",
+   "r2b_n1_m1_L4": "python za.py gen '{\"n\": 1, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 1, \"L\": 4}' r2b_n1_m1_L4",
+   "r2b_n1p5_m0_L0": "python za.py gen '{\"n\": 1.5, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 0, \"L\": 0}' r2b_n1p5_m0_L0",
+   "r2b_n1p5_m0_L4": "python za.py gen '{\"n\": 1.5, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 0, \"L\": 4}' r2b_n1p5_m0_L4",
+   "r2b_n1p5_m1_L0": "python za.py gen '{\"n\": 1.5, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 1, \"L\": 0}' r2b_n1p5_m1_L0",
+   "r2b_n1p5_m1_L4": "python za.py gen '{\"n\": 1.5, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 1, \"L\": 4}' r2b_n1p5_m1_L4",
+   "r2b_n2_m0_L4": "python za.py gen '{\"n\": 2, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 0, \"L\": 4}' r2b_n2_m0_L4",
+   "r2b_n2_m1_L4": "python za.py gen '{\"n\": 2, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 1, \"L\": 4}' r2b_n2_m1_L4",
+   "rb01_n1_L0": "python za.py gen '{\"n\": 1, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, 3.9], \"r\": 3.0}], \"modes\": [2, 0], \"L\": 0}' rb01_n1_L0",
+   "rb01_n1_L4": "python za.py gen '{\"n\": 1, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, 3.9], \"r\": 3.0}], \"modes\": [2, 0], \"L\": 4}' rb01_n1_L4",
+   "rb01_n1p5_L0": "python za.py gen '{\"n\": 1.5, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, 3.9], \"r\": 3.0}], \"modes\": [2, 0], \"L\": 0}' rb01_n1p5_L0",
+   "rb01_n1p5_L4": "python za.py gen '{\"n\": 1.5, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, 3.9], \"r\": 3.0}], \"modes\": [2, 0], \"L\": 4}' rb01_n1p5_L4"
+  },
+  "files": [
+   "za.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "48ab1828a64db4d80d476468518f4dac965abd6df55882d2345c33104d2b0e97",
+   "seat_commit": "e153e1e0cd4992bc0874b2e60033ab013afbe398",
+   "committed": "2026-12-25T02:57:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
