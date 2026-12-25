@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-25T02:44:39+00:00, committed before the probe ran: diag probe z3att-q, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "z3att",
+  "arms": {
+   "q244": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"nnz\":1,\"sub\":2,\"q\":4,\"qz\":4}' q244",
+   "q255": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"sub\":2,\"q\":5,\"qz\":5}' q255",
+   "q344": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"sub\":3,\"q\":4,\"qz\":4}' q344",
+   "q166": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"sub\":1,\"q\":6,\"qz\":6}' q166",
+   "q446": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"sub\":4,\"q\":4,\"qz\":6}' q446",
+   "a244": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"sub\":2,\"q\":4,\"qz\":4,\"wt\":\"alg\"}' a244",
+   "a344": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"sub\":3,\"q\":4,\"qz\":4,\"wt\":\"alg\"}' a344",
+   "v244": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"sub\":2,\"q\":4,\"qz\":4,\"velw\":1}' v244",
+   "c3": "python za.py sph '{\"n\":3,\"gap\":1.0,\"sub\":2,\"q\":4,\"qz\":4,\"nnz\":1}' c3",
+   "c3a": "python za.py sph '{\"n\":3,\"gap\":1.0,\"sub\":1,\"q\":4,\"qz\":4}' c3a"
+  },
+  "files": [
+   "za.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d3f4bde4f843a2cf309aaab2817d4c4a099a3091500bdc3cd521a892e056814d",
+   "seat_commit": "e2ee6818a2c6e16d59f15696c3d056185029a236",
+   "committed": "2026-12-25T02:41:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
