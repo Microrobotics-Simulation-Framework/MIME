@@ -1,0 +1,12 @@
+kh17	timeout 3300 python sc3.py h17 --maps 0; true
+kh18	timeout 3300 python sc3.py h18 --maps 0; true
+kh24	timeout 3300 python sc3.py h24 --maps 0; true
+kh32	timeout 3300 python sc3.py h32 --maps 0; true
+kh41	timeout 3300 python sc3.py h41 --maps 0; true
+kh53	timeout 3300 python sc3.py h53 --maps 0; true
+kh73	timeout 3300 python sc3.py h73 --maps 0; true
+kh77	timeout 3300 python sc3.py h77 --maps 0; true
+kh49	timeout 3300 python sc3.py h49 --maps 0; true
+kh55	timeout 3300 python sc3.py h55 --maps 0; true
+kh72	timeout 3300 python sc3.py h72 --maps 0; true
+kh79	timeout 3300 python sc3.py h79 --maps 0; true
