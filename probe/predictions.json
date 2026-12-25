@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T03:25:17+00:00, committed before the probe ran: diag probe aug1-e, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t8": "mkdir -p out && python aug.py t8 --only new --rule max --r 1e4,1e5,1e6 --kc 0 --out out/t8_kc0.json && python aug.py t8 --only new --rule max --r 1e4,1e5,1e6 --kc 1e-13 --out out/t8_kc1e-13.json && python aug.py t8 --only new --rule max --r 1e4,1e5,1e6 --kc 1e-16 --out out/t8_kc1e-16.json",
+   "t9": "mkdir -p out && python aug.py t9 --only new --rule max --r 1e4,1e5,1e6 --kc 0 --out out/t9_kc0.json && python aug.py t9 --only new --rule max --r 1e4,1e5,1e6 --kc 1e-13 --out out/t9_kc1e-13.json && python aug.py t9 --only new --rule max --r 1e4,1e5,1e6 --kc 1e-16 --out out/t9_kc1e-16.json",
+   "t10": "mkdir -p out && python aug.py t10 --only new --rule max --r 1e4,1e5,1e6 --kc 0 --out out/t10_kc0.json && python aug.py t10 --only new --rule max --r 1e4,1e5,1e6 --kc 1e-13 --out out/t10_kc1e-13.json && python aug.py t10 --only new --rule max --r 1e4,1e5,1e6 --kc 1e-16 --out out/t10_kc1e-16.json",
+   "t12": "mkdir -p out && python aug.py t12 --only new --rule max --r 1e4,1e5,1e6 --kc 0 --out out/t12_kc0.json && python aug.py t12 --only new --rule max --r 1e4,1e5,1e6 --kc 1e-13 --out out/t12_kc1e-13.json && python aug.py t12 --only new --rule max --r 1e4,1e5,1e6 --kc 1e-16 --out out/t12_kc1e-16.json"
+  },
+  "files": [
+   "acases.py",
+   "aug.py",
+   "bx.py",
+   "cases2.py",
+   "cases3.py",
+   "casetab.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "light.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "use.py",
+   "whole.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6d3de0595cf931a30c3ff8ab96976b07557b9cdc87a3e57efbb15057709dc666",
+   "seat_commit": "c5e6c438c3931f90ccc28e378828e806d4c92407",
+   "committed": "2026-12-25T03:25:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
