@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-25T12:54:02+00:00, committed before the probe ran: diag probe d3s2-i, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "i0": "python itl.py out/i0.jsonl disc 3 0.1 1 ; python itl.py out/i0.jsonl disc 3 0.1 2",
+   "i1": "python itl.py out/i1.jsonl disc 3 0.03 1 ; python itl.py out/i1.jsonl disc 3 0.03 2",
+   "i2": "python itl.py out/i2.jsonl disc 3 0.01 1 ; python itl.py out/i2.jsonl disc 3 0.01 2 ; python itl.py out/i2.jsonl disc 3 0.01 1 noleaf ; python itl.py out/i2.jsonl disc 3 0.01 1 one",
+   "i3": "python itl.py out/i3.jsonl disc 3 0.003 1 ; python itl.py out/i3.jsonl disc 3 0.003 2",
+   "i4": "python itl.py out/i4.jsonl disc 3 0.001 1 ; python itl.py out/i4.jsonl disc 3 0.001 2",
+   "i5": "python itl.py out/i5.jsonl flat 2 0.1 1 ; python itl.py out/i5.jsonl flat 2 0.1 2",
+   "i6": "python itl.py out/i6.jsonl flat 2 0.03 1 ; python itl.py out/i6.jsonl flat 2 0.03 2",
+   "i7": "python itl.py out/i7.jsonl flat 2 0.01 1 ; python itl.py out/i7.jsonl flat 2 0.01 2 ; python itl.py out/i7.jsonl flat 2 0.01 1 noleaf ; python itl.py out/i7.jsonl flat 2 0.01 1 one",
+   "i8": "python itl.py out/i8.jsonl flat 2 0.003 1 ; python itl.py out/i8.jsonl flat 2 0.003 2",
+   "i9": "python itl.py out/i9.jsonl box 2 0.1 1 ; python itl.py out/i9.jsonl box 2 0.1 2",
+   "i10": "python itl.py out/i10.jsonl box 2 0.03 1 ; python itl.py out/i10.jsonl box 2 0.03 2",
+   "i11": "python itl.py out/i11.jsonl box 2 0.01 1 ; python itl.py out/i11.jsonl box 2 0.01 2 ; python itl.py out/i11.jsonl box 2 0.01 1 noleaf ; python itl.py out/i11.jsonl box 2 0.01 1 one",
+   "i12": "python itl.py out/i12.jsonl thread 0 0.1 1 ; python itl.py out/i12.jsonl thread 0 0.1 2",
+   "i13": "python itl.py out/i13.jsonl thread 0 0.01 1 ; python itl.py out/i13.jsonl thread 0 0.01 2 ; python itl.py out/i13.jsonl thread 0 0.01 1 noleaf ; python itl.py out/i13.jsonl thread 0 0.01 1 one",
+   "i14": "python itl.py out/i14.jsonl thread 0 0.001 1 ; python itl.py out/i14.jsonl thread 0 0.001 2"
+  },
+  "files": [
+   "bie.py",
+   "bieq.py",
+   "bnd.py",
+   "bndf.py",
+   "cases25.py",
+   "conv.py",
+   "exact.py",
+   "film.py",
+   "fresh.py",
+   "front.py",
+   "geo.py",
+   "go.py",
+   "itl.py",
+   "jobs.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "pot2.py",
+   "pot3.py",
+   "refq.py",
+   "run.py",
+   "set4.py",
+   "sets3.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "86e999370a06b9b01e4ca5266fb15b1cb5bac47d76cde08985a3c883e28b28ca",
+   "seat_commit": "8560dfd54fda3174f36805c89198ac12775d90a7",
+   "committed": "2026-12-25T12:53:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
