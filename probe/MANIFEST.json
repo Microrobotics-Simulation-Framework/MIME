@@ -1,0 +1,12 @@
+[
+ {
+  "path": "bo.py",
+  "sha256_local": "ad7a2ca3fb5bdea7c8d4437455876a851a32cbbd918770dafba4d85bfb60f87e",
+  "sha256_copied": "ad7a2ca3fb5bdea7c8d4437455876a851a32cbbd918770dafba4d85bfb60f87e"
+ },
+ {
+  "path": "ev.py",
+  "sha256_local": "fa61f57b4784f13983c49a6828a1e578573e3616ffc911595c13614e581d55d5",
+  "sha256_copied": "fa61f57b4784f13983c49a6828a1e578573e3616ffc911595c13614e581d55d5"
+ }
+]
