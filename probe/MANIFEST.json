@@ -1,0 +1,12 @@
+[
+ {
+  "path": "t3.py",
+  "sha256_local": "f6946ca387e443788e674146b4be93c7bc7e539b84857c352681be6b68bb193b",
+  "sha256_copied": "f6946ca387e443788e674146b4be93c7bc7e539b84857c352681be6b68bb193b"
+ },
+ {
+  "path": "toy.py",
+  "sha256_local": "b9f19877f3764cb8caa15ab5fcff6682a355ffa512f5aa5f85c3ee7701ad43f8",
+  "sha256_copied": "b9f19877f3764cb8caa15ab5fcff6682a355ffa512f5aa5f85c3ee7701ad43f8"
+ }
+]
