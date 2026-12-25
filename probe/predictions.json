@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T14:43:06+00:00, committed before the probe ran: diag probe place4-f7, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d2",
+  "arms": {
+   "f00": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f00.jsonl 251231 0,20,40,60,80 F5/G5/R",
+   "f01": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f01.jsonl 251231 1,21,41,61,81 F5/G5/R",
+   "f02": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f02.jsonl 251231 2,22,42,62,82 F5/G5/R",
+   "f03": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f03.jsonl 251231 3,23,43,63,83 F5/G5/R",
+   "f04": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f04.jsonl 251231 4,24,44,64,84 F5/G5/R",
+   "f05": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f05.jsonl 251231 5,25,45,65,85 F5/G5/R",
+   "f06": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f06.jsonl 251231 6,26,46,66,86 F5/G5/R",
+   "f07": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f07.jsonl 251231 7,27,47,67,87 F5/G5/R",
+   "f08": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f08.jsonl 251231 8,28,48,68,88 F5/G5/R",
+   "f09": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f09.jsonl 251231 9,29,49,69,89 F5/G5/R",
+   "f10": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f10.jsonl 251231 10,30,50,70,90 F5/G5/R",
+   "f11": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f11.jsonl 251231 11,31,51,71,91 F5/G5/R",
+   "f12": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f12.jsonl 251231 12,32,52,72,92 F5/G5/R",
+   "f13": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f13.jsonl 251231 13,33,53,73,93 F5/G5/R",
+   "f14": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f14.jsonl 251231 14,34,54,74,94 F5/G5/R",
+   "f15": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f15.jsonl 251231 15,35,55,75,95 F5/G5/R",
+   "f16": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f16.jsonl 251231 16,36,56,76,96 F5/G5/R",
+   "f17": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f17.jsonl 251231 17,37,57,77,97 F5/G5/R",
+   "f18": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f18.jsonl 251231 18,38,58,78,98 F5/G5/R",
+   "f19": "mkdir -p out && LOW=-4 python -W ignore run2.py out/f19.jsonl 251231 19,39,59,79,99 F5/G5/R"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "rule2.py",
+   "run2.py",
+   "scenes2.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7938bb6ea1c224b553722bec1adbe164014b18ce44209116f1106a774102372a",
+   "seat_commit": "c506813d0ce42c017a8afd06f819fa55f9b17361",
+   "committed": "2026-12-25T14:43:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
