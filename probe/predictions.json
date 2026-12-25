@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T13:16:16+00:00, committed before the probe ran: diag probe sols-d, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sols",
+  "arms": {
+   "p_0": "python scase.py p_0 case=plate0 file=plate.json h=1 H=0.5 dt=.02,case=plate0 file=plate.json h=0.5 H=0.25 dt=.02,case=plate0 file=plate.json h=0.25 H=0.125 dt=.02",
+   "pr_0": "python sref.py plate.json pr0_0.json plate0 .1 .1 .02 && python sref.py plate.json pr1_0.json plate0 .05 .05 .01",
+   "p_1": "python scase.py p_1 case=plate1 file=plate.json h=1 H=0.5 dt=.02,case=plate1 file=plate.json h=0.5 H=0.25 dt=.02,case=plate1 file=plate.json h=0.25 H=0.125 dt=.02",
+   "pr_1": "python sref.py plate.json pr0_1.json plate1 .1 .1 .02 && python sref.py plate.json pr1_1.json plate1 .05 .05 .01",
+   "p_2": "python scase.py p_2 case=plate2 file=plate.json h=1 H=0.5 dt=.02,case=plate2 file=plate.json h=0.5 H=0.25 dt=.02,case=plate2 file=plate.json h=0.25 H=0.125 dt=.02",
+   "pr_2": "python sref.py plate.json pr0_2.json plate2 .1 .1 .02 && python sref.py plate.json pr1_2.json plate2 .05 .05 .01",
+   "f_16": "python scase.py f_16 case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ex=1 h=.5 H=.1 dt=0.16,case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ex=1 h=.5 H=.1 dt=0.16 rg=1 damp=0",
+   "f_8": "python scase.py f_8 case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ex=1 h=.5 H=.1 dt=0.08,case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ex=1 h=.5 H=.1 dt=0.08 rg=1 damp=0",
+   "f_4": "python scase.py f_4 case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ex=1 h=.5 H=.1 dt=0.04,case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ex=1 h=.5 H=.1 dt=0.04 rg=1 damp=0",
+   "f_2": "python scase.py f_2 case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ex=1 h=.5 H=.1 dt=0.02,case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ex=1 h=.5 H=.1 dt=0.02 rg=1 damp=0",
+   "fr": "python fref.py fr.json case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ratio=1e4 hf=.08 amax=.12 dt=.04,case=tail a=2 b=.1 w=1 G=600 rhob=5 mu=.01 sw=.05 T=8 ratio=1e4 hf=.05 amax=.08 dt=.02",
+   "i_j2": "python mono.py i_j2.json case=joint ratio=100000 a=2.217 b=0.767 w=0.261 mu=0.07 rhob=2.17 G=1.672 T=1.6 g=0.209 H=.4",
+   "i_t2": "python mono.py i_t2.json case=tail ratio=10000 a=2.122 b=0.69 w=0.85 mu=0.092 rhob=2.686 G=10.472 T=3.2 sw=0.768 H=.4",
+   "i_near1": "python mono.py i_near1.json case=near1"
+  },
+  "files": [
+   "cases.json",
+   "fcase.py",
+   "flu.py",
+   "fref.py",
+   "geo.py",
+   "law.py",
+   "mono.py",
+   "plate.json",
+   "rcase.py",
+   "ref.py",
+   "scase.py",
+   "sf.py",
+   "shapes.py",
+   "sref.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "035513d05a26c5c2ae7553c3a551b63026488f8cd392e2bdd032c19925b76aa9",
+   "seat_commit": "13bd64dff4119f3b7252aea9ae4e03da452409a7",
+   "committed": "2026-12-25T13:16:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
