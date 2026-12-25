@@ -1,0 +1,54 @@
+{
+ "written": "2026-12-25T14:26:14+00:00, committed before the probe ran: diag probe zatt-r4, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatt",
+  "arms": {
+   "r00": "python runr.py out.json \"rand_0 0 4 0.02/rand_6 0 4 0.02/rand_12 0 4 0.02/rand_18 0 4 0.02/rand_24 0 4 0.02/rand_30 0 4 0.02/rand_36 0 4 0.02/edge_0.005 0.1 4 0.02\"",
+   "r01": "python runr.py out.json \"rand_0 0 5 0.01/rand_6 0 5 0.01/rand_12 0 5 0.01/rand_18 0 5 0.01/rand_24 0 5 0.01/rand_30 0 5 0.01/rand_36 0 5 0.01/edge_0.005 0.1 5 0.01\"",
+   "r02": "python runr.py out.json \"rand_1 0 4 0.02/rand_7 0 4 0.02/rand_13 0 4 0.02/rand_19 0 4 0.02/rand_25 0 4 0.02/rand_31 0 4 0.02/rand_37 0 4 0.02/edge_0.005 0.01 4 0.02\"",
+   "r03": "python runr.py out.json \"rand_1 0 5 0.01/rand_7 0 5 0.01/rand_13 0 5 0.01/rand_19 0 5 0.01/rand_25 0 5 0.01/rand_31 0 5 0.01/rand_37 0 5 0.01/edge_0.005 0.01 5 0.01\"",
+   "r04": "python runr.py out.json \"rand_2 0 4 0.02/rand_8 0 4 0.02/rand_14 0 4 0.02/rand_20 0 4 0.02/rand_26 0 4 0.02/rand_32 0 4 0.02/rand_38 0 4 0.02/free_0.005 0 4 0.02\"",
+   "r05": "python runr.py out.json \"rand_2 0 5 0.01/rand_8 0 5 0.01/rand_14 0 5 0.01/rand_20 0 5 0.01/rand_26 0 5 0.01/rand_32 0 5 0.01/rand_38 0 5 0.01/free_0.005 0 5 0.01\"",
+   "r06": "python runr.py out.json \"rand_3 0 4 0.02/rand_9 0 4 0.02/rand_15 0 4 0.02/rand_21 0 4 0.02/rand_27 0 4 0.02/rand_33 0 4 0.02/rand_39 0 4 0.02\"",
+   "r07": "python runr.py out.json \"rand_3 0 5 0.01/rand_9 0 5 0.01/rand_15 0 5 0.01/rand_21 0 5 0.01/rand_27 0 5 0.01/rand_33 0 5 0.01/rand_39 0 5 0.01\"",
+   "r08": "python runr.py out.json \"rand_4 0 4 0.02/rand_10 0 4 0.02/rand_16 0 4 0.02/rand_22 0 4 0.02/rand_28 0 4 0.02/rand_34 0 4 0.02/edge_0.02 0.3 4 0.02\"",
+   "r09": "python runr.py out.json \"rand_4 0 5 0.01/rand_10 0 5 0.01/rand_16 0 5 0.01/rand_22 0 5 0.01/rand_28 0 5 0.01/rand_34 0 5 0.01/edge_0.02 0.3 5 0.01\"",
+   "r10": "python runr.py out.json \"rand_5 0 4 0.02/rand_11 0 4 0.02/rand_17 0 4 0.02/rand_23 0 4 0.02/rand_29 0 4 0.02/rand_35 0 4 0.02/edge_0.005 0.3 4 0.02\"",
+   "r11": "python runr.py out.json \"rand_5 0 5 0.01/rand_11 0 5 0.01/rand_17 0 5 0.01/rand_23 0 5 0.01/rand_29 0 5 0.01/rand_35 0 5 0.01/edge_0.005 0.3 5 0.01\""
+  },
+  "files": [
+   "geom.py",
+   "ref.py",
+   "runr.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6a2bd741bfb151cb985b746f5196220febbfa88d7ac4a880ea36d5f332059e58",
+   "seat_commit": "3eaf82fe06c3b038fe45e95dedc1d8beaaff6502",
+   "committed": "2026-12-25T14:26:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
