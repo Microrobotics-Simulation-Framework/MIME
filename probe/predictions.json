@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T05:23:21+00:00, committed before the probe ran: diag probe zcorn-w1, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zcorn",
+  "arms": {
+   "wv6": "mkdir -p out && python run.py --case wavy:6:0.03 --n 4 8 16 32 64 --arm plain --out out/wv6.jsonl",
+   "wv13": "mkdir -p out && python run.py --case wavy:13:0.03 --n 4 8 16 32 64 --arm plain --out out/wv13.jsonl",
+   "wv25": "mkdir -p out && python run.py --case wavy:25:0.03 --n 4 8 16 32 64 --arm plain --out out/wv25.jsonl",
+   "wv50": "mkdir -p out && python run.py --case wavy:50:0.03 --n 4 8 16 32 64 --arm plain --out out/wv50.jsonl",
+   "wv100": "mkdir -p out && python run.py --case wavy:100:0.03 --n 4 8 16 32 64 --arm plain --out out/wv100.jsonl",
+   "rd97": "mkdir -p out && python run.py --case rd:0.97 --n 4 8 16 --arm plain --out out/rd97.jsonl",
+   "rd100": "mkdir -p out && python run.py --case rd:1.0 --n 4 8 16 --arm plain --out out/rd100.jsonl",
+   "rd103": "mkdir -p out && python run.py --case rd:1.03 --n 4 8 16 --arm plain --out out/rd103.jsonl"
+  },
+  "files": [
+   "run.py",
+   "zk.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4718db545e7bf27783925fc386ce632842f10ee24d7b4aa75d2bcffabe761c65",
+   "seat_commit": "b914821c2c938a27545e632eddb87319e718366b",
+   "committed": "2026-12-25T05:21:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
