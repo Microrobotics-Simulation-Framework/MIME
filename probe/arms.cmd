@@ -1,0 +1,1 @@
+a	python run1.py out.json "three .001 .5 2 Z 0 1/three .001 .5 1 P 0 1/three .1 1 2 Z 0 1/disc .1 1 2 Zw 0 1/three .01 1 2 Zw 0 1/three .01 1 2 Zw 1 1" && python motion.py mo.json "side P 1 .02 1 6 0 1/post P 1 .02 1 3 0 1" && python steps.py st.json "box .1 1 2 1 0/disc .01 1 1 1 0/box .1 .5 2 1 100"
