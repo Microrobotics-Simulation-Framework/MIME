@@ -1,0 +1,12 @@
+[
+ {
+  "path": "cut2.py",
+  "sha256_local": "cdbeeb1f99e5bd6f4c61023508fef76fa3115abece6b1a780bb56e582bb8fefc",
+  "sha256_copied": "cdbeeb1f99e5bd6f4c61023508fef76fa3115abece6b1a780bb56e582bb8fefc"
+ },
+ {
+  "path": "runs.py",
+  "sha256_local": "39cca8bb9286f82a5a00290475d2425d82f3a59bc4b2b44a110e2fd8c80a5bdc",
+  "sha256_copied": "39cca8bb9286f82a5a00290475d2425d82f3a59bc4b2b44a110e2fd8c80a5bdc"
+ }
+]
