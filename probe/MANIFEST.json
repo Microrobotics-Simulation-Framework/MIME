@@ -1,0 +1,17 @@
+[
+ {
+  "path": "run.py",
+  "sha256_local": "3b819b933369318accb3123163685ab3d75ff2bca9aad898ffd84148ad47e1ca",
+  "sha256_copied": "3b819b933369318accb3123163685ab3d75ff2bca9aad898ffd84148ad47e1ca"
+ },
+ {
+  "path": "tri.py",
+  "sha256_local": "b3dfec23a34584dddb64ef9b64635a359626a402c62193dd0e99574ef25766a6",
+  "sha256_copied": "b3dfec23a34584dddb64ef9b64635a359626a402c62193dd0e99574ef25766a6"
+ },
+ {
+  "path": "uni.py",
+  "sha256_local": "9fc641a0ad3e2e3f7033784a4b09479a3dd59a8c11fb32e5606520effe850718",
+  "sha256_copied": "9fc641a0ad3e2e3f7033784a4b09479a3dd59a8c11fb32e5606520effe850718"
+ }
+]
