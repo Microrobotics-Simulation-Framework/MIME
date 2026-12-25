@@ -1,0 +1,11 @@
+x-16-1	python -B -W ignore x3.py x,16,1,0.05,0.2,0.5 out/x-16-1.json
+x-16-2	python -B -W ignore x3.py x,16,2,0.05,0.2,0.5 out/x-16-2.json
+x-16-4	python -B -W ignore x3.py x,16,4,0.05,0.2,0.5 out/x-16-4.json
+x-32-1	python -B -W ignore x3.py x,32,1,0.05,0.2,0.5 out/x-32-1.json
+x-32-2	python -B -W ignore x3.py x,32,2,0.05,0.2,0.5 out/x-32-2.json
+b-10	python -B -W ignore x3.py b,16,10,0.05,0.2,0.5 out/b-10.json
+b-20	python -B -W ignore x3.py b,16,20,0.05,0.2,0.5 out/b-20.json
+j-10	python -B -W ignore x3.py j,16,10,0.05,0.2,0.5 out/j-10.json
+b2-10	python -B -W ignore x3.py b,16,10,1.0,2.0 out/b2-10.json
+j-20	python -B -W ignore x3.py j,16,20,0.05,0.2,0.5 out/j-20.json
+b2-20	python -B -W ignore x3.py b,16,20,1.0,2.0 out/b2-20.json
