@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-25T01:19:58+00:00, committed before the probe ran: diag probe filmatt-1, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "filmatt",
+  "arms": {
+   "sq_3": "mkdir -p out && python fa.py out/sq_3.jsonl mot=sq g=3 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_3.jsonl mot=sq g=3 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_3.jsonl mot=sq g=3 h=16,32 arm=P,LS,B",
+   "sq_1": "mkdir -p out && python fa.py out/sq_1.jsonl mot=sq g=1 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_1.jsonl mot=sq g=1 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_1.jsonl mot=sq g=1 h=16,32 arm=P,LS,B",
+   "sq_0p3": "mkdir -p out && python fa.py out/sq_0p3.jsonl mot=sq g=0.3 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_0p3.jsonl mot=sq g=0.3 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_0p3.jsonl mot=sq g=0.3 h=16,32 arm=P,LS,B",
+   "sq_0p1": "mkdir -p out && python fa.py out/sq_0p1.jsonl mot=sq g=0.1 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_0p1.jsonl mot=sq g=0.1 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_0p1.jsonl mot=sq g=0.1 h=16,32 arm=P,LS,B",
+   "sq_0p03": "mkdir -p out && python fa.py out/sq_0p03.jsonl mot=sq g=0.03 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_0p03.jsonl mot=sq g=0.03 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_0p03.jsonl mot=sq g=0.03 h=16,32 arm=P,LS,B",
+   "sq_0p01": "mkdir -p out && python fa.py out/sq_0p01.jsonl mot=sq g=0.01 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_0p01.jsonl mot=sq g=0.01 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_0p01.jsonl mot=sq g=0.01 h=16,32 arm=P,LS,B",
+   "sq_0p001": "mkdir -p out && python fa.py out/sq_0p001.jsonl mot=sq g=0.001 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_0p001.jsonl mot=sq g=0.001 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_0p001.jsonl mot=sq g=0.001 h=16,32 arm=P,LS,B",
+   "sq_1e-4": "mkdir -p out && python fa.py out/sq_1e-4.jsonl mot=sq g=1e-4 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_1e-4.jsonl mot=sq g=1e-4 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_1e-4.jsonl mot=sq g=1e-4 h=16,32 arm=P,LS,B",
+   "sq_1e-5": "mkdir -p out && python fa.py out/sq_1e-5.jsonl mot=sq g=1e-5 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sq_1e-5.jsonl mot=sq g=1e-5 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sq_1e-5.jsonl mot=sq g=1e-5 h=16,32 arm=P,LS,B",
+   "sl_3": "mkdir -p out && python fa.py out/sl_3.jsonl mot=sl g=3 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_3.jsonl mot=sl g=3 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_3.jsonl mot=sl g=3 h=16,32 arm=P,LS,B",
+   "sl_1": "mkdir -p out && python fa.py out/sl_1.jsonl mot=sl g=1 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_1.jsonl mot=sl g=1 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_1.jsonl mot=sl g=1 h=16,32 arm=P,LS,B",
+   "sl_0p3": "mkdir -p out && python fa.py out/sl_0p3.jsonl mot=sl g=0.3 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_0p3.jsonl mot=sl g=0.3 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_0p3.jsonl mot=sl g=0.3 h=16,32 arm=P,LS,B",
+   "sl_0p1": "mkdir -p out && python fa.py out/sl_0p1.jsonl mot=sl g=0.1 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_0p1.jsonl mot=sl g=0.1 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_0p1.jsonl mot=sl g=0.1 h=16,32 arm=P,LS,B",
+   "sl_0p03": "mkdir -p out && python fa.py out/sl_0p03.jsonl mot=sl g=0.03 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_0p03.jsonl mot=sl g=0.03 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_0p03.jsonl mot=sl g=0.03 h=16,32 arm=P,LS,B",
+   "sl_0p01": "mkdir -p out && python fa.py out/sl_0p01.jsonl mot=sl g=0.01 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_0p01.jsonl mot=sl g=0.01 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_0p01.jsonl mot=sl g=0.01 h=16,32 arm=P,LS,B",
+   "sl_0p001": "mkdir -p out && python fa.py out/sl_0p001.jsonl mot=sl g=0.001 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_0p001.jsonl mot=sl g=0.001 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_0p001.jsonl mot=sl g=0.001 h=16,32 arm=P,LS,B",
+   "sl_1e-4": "mkdir -p out && python fa.py out/sl_1e-4.jsonl mot=sl g=1e-4 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_1e-4.jsonl mot=sl g=1e-4 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_1e-4.jsonl mot=sl g=1e-4 h=16,32 arm=P,LS,B",
+   "sl_1e-5": "mkdir -p out && python fa.py out/sl_1e-5.jsonl mot=sl g=1e-5 h=1 arm=LA,P,L,LS,B,XA,XL,XS,XB shift=0,1,2 eig=1 && python fa.py out/sl_1e-5.jsonl mot=sl g=1e-5 h=2,4,8 arm=P,L,LS,B,XS,XB && python fa.py out/sl_1e-5.jsonl mot=sl g=1e-5 h=16,32 arm=P,LS,B"
+  },
+  "files": [
+   "fa.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "be1ee908cdd7f8ec94d3e8a8851f386f0a2835406a16e927e646e5c33fd673eb",
+   "seat_commit": "951e97e6504e5a0a1d44862e736db5c266bf330e",
+   "committed": "2026-12-25T01:18:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
