@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T04:18:23+00:00, committed before the probe ran: diag probe s3face-6, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3face",
+  "arms": {
+   "fbw8p0": "python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=8 from=0 to=24 name=s",
+   "fbw8p1": "python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=8 from=24 to=49 name=s",
+   "fbw16p0": "python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=0 to=10 name=s",
+   "fbw16p1": "python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=10 to=20 name=s",
+   "fbw16p2": "python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=20 to=29 name=s",
+   "fbw16p3": "python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=29 to=39 name=s",
+   "fbw16p4": "python run.py scan face=bw lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=39 to=49 name=s",
+   "f08p0": "python run.py scan face=0 lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=8 from=0 to=49 name=s",
+   "f016p0": "python run.py scan face=0 lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=0 to=24 name=s",
+   "f016p1": "python run.py scan face=0 lo=0.24 hi=0.36 M=49 goals=acc N=20 dt=0.02 n=16 from=24 to=49 name=s"
+  },
+  "files": [
+   "g2.py",
+   "g2m.py",
+   "run.py",
+   "run0.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3041440f22b9cc4f18bf6cf8eda08283e5c236c681c1507e06ce940febf82c91",
+   "seat_commit": "aced7bc57291b56300f1e5d43f84f4842b6ecb13",
+   "committed": "2026-12-25T04:10:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
