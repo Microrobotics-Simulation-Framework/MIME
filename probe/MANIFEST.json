@@ -1,0 +1,52 @@
+[
+ {
+  "path": "codem.py",
+  "sha256_local": "62d303ab34029e4a1b04b4e6b9fb7506422e27ad1fe3ef9bf6ae37b2819f6b8a",
+  "sha256_copied": "62d303ab34029e4a1b04b4e6b9fb7506422e27ad1fe3ef9bf6ae37b2819f6b8a"
+ },
+ {
+  "path": "coder.py",
+  "sha256_local": "cfacb806f2d3ec7573d85531a5a90d35c8235a590ea4ccb44d33111dce2b770e",
+  "sha256_copied": "cfacb806f2d3ec7573d85531a5a90d35c8235a590ea4ccb44d33111dce2b770e"
+ },
+ {
+  "path": "fem.py",
+  "sha256_local": "6a95503e68c6914feafe328dfc4f1012e3ec33284ec2d4c402997a291df1fc9f",
+  "sha256_copied": "6a95503e68c6914feafe328dfc4f1012e3ec33284ec2d4c402997a291df1fc9f"
+ },
+ {
+  "path": "gen.py",
+  "sha256_local": "e9d48ed55540ccbedc7f93180a86e5aa309ec9f2fad41419be13ae831c8df450",
+  "sha256_copied": "e9d48ed55540ccbedc7f93180a86e5aa309ec9f2fad41419be13ae831c8df450"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f",
+  "sha256_copied": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f"
+ },
+ {
+  "path": "measure.py",
+  "sha256_local": "7c947954f4c306387adf095ec596c5882f62ccb7426bd97571a7d78fd55c2607",
+  "sha256_copied": "7c947954f4c306387adf095ec596c5882f62ccb7426bd97571a7d78fd55c2607"
+ },
+ {
+  "path": "mine.py",
+  "sha256_local": "bbedcb35275d11e4b484a9b75e58cfeb687494df66a9782bd6bf44c7d5565bd7",
+  "sha256_copied": "bbedcb35275d11e4b484a9b75e58cfeb687494df66a9782bd6bf44c7d5565bd7"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "faf4a03718a1c4f5134de293c712cf3e159b39ff5c75f31b8e25916d3b5bba58",
+  "sha256_copied": "faf4a03718a1c4f5134de293c712cf3e159b39ff5c75f31b8e25916d3b5bba58"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "74ad973b9b7791e4edc9b6e94afc68fb70f7082064fbf13c5cd0ef92e64d4673",
+  "sha256_copied": "74ad973b9b7791e4edc9b6e94afc68fb70f7082064fbf13c5cd0ef92e64d4673"
+ },
+ {
+  "path": "shape.py",
+  "sha256_local": "3a7256e28127da3081b04fb2c91969b2ccd970822971a32662c39219df6c6f15",
+  "sha256_copied": "3a7256e28127da3081b04fb2c91969b2ccd970822971a32662c39219df6c6f15"
+ }
+]
