@@ -1,0 +1,8 @@
+sbw50p0
+sbw50p1
+sbw100p0
+sbw100p1
+sbw100p2
+sbw100p3
+scell50p0
+scell50p1
