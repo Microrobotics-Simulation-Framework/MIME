@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T01:14:56+00:00, committed before the probe ran: diag probe zsimb-lens2, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsimb",
+  "arms": {
+   "l1": "python e16.py 2.03 b",
+   "c1": "python e17.py",
+   "l2": "python e16.py 2.11 c"
+  },
+  "files": [
+   "e16.py",
+   "e17.py",
+   "model.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0402b8d7d2aa1db9c289e807bc76eca46c7e4cf1304c5248636919ddfe84457a",
+   "seat_commit": "5e6c1b099b31cc163b5e1e4689a5a90f8067218e",
+   "committed": "2026-12-25T01:14:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
