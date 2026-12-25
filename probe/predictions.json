@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-25T03:27:09+00:00, committed before the probe ran: diag probe ascoreg-mb, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c2",
+  "arms": {
+   "mb00": "timeout 1700 python sc2.py m0; timeout 1700 python sc2.py m8; timeout 1700 python sc2.py m16; timeout 1700 python sc2.py m24; timeout 1700 python sc2.py m32; true",
+   "mb01": "timeout 1700 python sc2.py m1; timeout 1700 python sc2.py m9; timeout 1700 python sc2.py m17; timeout 1700 python sc2.py m25; timeout 1700 python sc2.py m33; true",
+   "mb02": "timeout 1700 python sc2.py m2; timeout 1700 python sc2.py m10; timeout 1700 python sc2.py m18; timeout 1700 python sc2.py m26; timeout 1700 python sc2.py m34; true",
+   "mb03": "timeout 1700 python sc2.py m3; timeout 1700 python sc2.py m11; timeout 1700 python sc2.py m19; timeout 1700 python sc2.py m27; timeout 1700 python sc2.py m35; true",
+   "mb04": "timeout 1700 python sc2.py m4; timeout 1700 python sc2.py m12; timeout 1700 python sc2.py m20; timeout 1700 python sc2.py m28; timeout 1700 python sc2.py m36; true",
+   "mb05": "timeout 1700 python sc2.py m5; timeout 1700 python sc2.py m13; timeout 1700 python sc2.py m21; timeout 1700 python sc2.py m29; timeout 1700 python sc2.py m37; true",
+   "mb06": "timeout 1700 python sc2.py m6; timeout 1700 python sc2.py m14; timeout 1700 python sc2.py m22; timeout 1700 python sc2.py m30; timeout 1700 python sc2.py m38; true",
+   "mb07": "timeout 1700 python sc2.py m7; timeout 1700 python sc2.py m15; timeout 1700 python sc2.py m23; timeout 1700 python sc2.py m31; timeout 1700 python sc2.py m39; true"
+  },
+  "files": [
+   "arm.py",
+   "boxrig.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "gcases.py",
+   "geom.py",
+   "graph.py",
+   "hcase.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "sc2.py",
+   "tru.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ca18d2518329a30e6eb0af8e525f0589f059cf82ddd0c0b34ab98e48badf7509",
+   "seat_commit": "09b09c319792c77e39734801348da7219af3debf",
+   "committed": "2026-12-25T03:25:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
