@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T13:46:12+00:00, committed before the probe ran: diag probe zatt-r0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatt",
+  "arms": {
+   "a": "python runr.py out.json \"box .1 4 .02/three .01 4 .02/seal0 .3 4 .02/chamber .001 4 .02\""
+  },
+  "files": [
+   "geom.py",
+   "ref.py",
+   "runr.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9274f4ca928c9c98980f9ad0b7d53c93052dfefaf06e6daf5d30e8eff8d4ea6f",
+   "seat_commit": "9eae6b2b813e7a1a39059ddbcb4c2b92c63c132b",
+   "committed": "2026-12-25T13:44:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
