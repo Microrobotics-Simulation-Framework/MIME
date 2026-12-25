@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-25T06:58:33+00:00, committed before the probe ran: diag probe carry-d2, 43 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "k",
+  "arms": {
+   "d-N32-s24-rP": "python -B -W ignore d2.py N=32,steps=24,rule=P out/d-N32-s24-rP.json",
+   "d-N32-s48-rP": "python -B -W ignore d2.py N=32,steps=48,rule=P out/d-N32-s48-rP.json",
+   "d-N32-s96-rP": "python -B -W ignore d2.py N=32,steps=96,rule=P out/d-N32-s96-rP.json",
+   "d-N32-s192-rP": "python -B -W ignore d2.py N=32,steps=192,rule=P out/d-N32-s192-rP.json",
+   "d-N32-s384-rP": "python -B -W ignore d2.py N=32,steps=384,rule=P out/d-N32-s384-rP.json",
+   "d-N64-s24-rP": "python -B -W ignore d2.py N=64,steps=24,rule=P out/d-N64-s24-rP.json",
+   "d-N64-s48-rP": "python -B -W ignore d2.py N=64,steps=48,rule=P out/d-N64-s48-rP.json",
+   "d-N64-s96-rP": "python -B -W ignore d2.py N=64,steps=96,rule=P out/d-N64-s96-rP.json",
+   "d-N64-s192-rP": "python -B -W ignore d2.py N=64,steps=192,rule=P out/d-N64-s192-rP.json",
+   "d-N64-s384-rP": "python -B -W ignore d2.py N=64,steps=384,rule=P out/d-N64-s384-rP.json",
+   "d-N128-s24-rP": "python -B -W ignore d2.py N=128,steps=24,rule=P out/d-N128-s24-rP.json",
+   "d-N128-s48-rP": "python -B -W ignore d2.py N=128,steps=48,rule=P out/d-N128-s48-rP.json",
+   "d-N128-s96-rP": "python -B -W ignore d2.py N=128,steps=96,rule=P out/d-N128-s96-rP.json",
+   "d-N128-s192-rP": "python -B -W ignore d2.py N=128,steps=192,rule=P out/d-N128-s192-rP.json",
+   "d-N128-s384-rP": "python -B -W ignore d2.py N=128,steps=384,rule=P out/d-N128-s384-rP.json",
+   "d-N32-s24-rM-n10": "python -B -W ignore d2.py N=32,steps=24,rule=M,n=10 out/d-N32-s24-rM-n10.json",
+   "d-N32-s24-rM-n4": "python -B -W ignore d2.py N=32,steps=24,rule=M,n=4 out/d-N32-s24-rM-n4.json",
+   "d-N32-s48-rM-n10": "python -B -W ignore d2.py N=32,steps=48,rule=M,n=10 out/d-N32-s48-rM-n10.json",
+   "d-N32-s48-rM-n4": "python -B -W ignore d2.py N=32,steps=48,rule=M,n=4 out/d-N32-s48-rM-n4.json",
+   "d-N32-s48-rM-n10-b0p75": "python -B -W ignore d2.py N=32,steps=48,rule=M,n=10,band=0.75 out/d-N32-s48-rM-n10-b0p75.json",
+   "d-N32-s48-rM-n10-b3p0": "python -B -W ignore d2.py N=32,steps=48,rule=M,n=10,band=3.0 out/d-N32-s48-rM-n10-b3p0.json",
+   "d-N32-s96-rM-n10": "python -B -W ignore d2.py N=32,steps=96,rule=M,n=10 out/d-N32-s96-rM-n10.json",
+   "d-N32-s96-rM-n4": "python -B -W ignore d2.py N=32,steps=96,rule=M,n=4 out/d-N32-s96-rM-n4.json",
+   "d-N32-s96-rM-n10-b0p75": "python -B -W ignore d2.py N=32,steps=96,rule=M,n=10,band=0.75 out/d-N32-s96-rM-n10-b0p75.json",
+   "d-N32-s96-rM-n10-b3p0": "python -B -W ignore d2.py N=32,steps=96,rule=M,n=10,band=3.0 out/d-N32-s96-rM-n10-b3p0.json",
+   "d-N32-s192-rM-n10": "python -B -W ignore d2.py N=32,steps=192,rule=M,n=10 out/d-N32-s192-rM-n10.json",
+   "d-N32-s192-rM-n4": "python -B -W ignore d2.py N=32,steps=192,rule=M,n=4 out/d-N32-s192-rM-n4.json",
+   "d-N32-s192-rM-n10-b0p75": "python -B -W ignore d2.py N=32,steps=192,rule=M,n=10,band=0.75 out/d-N32-s192-rM-n10-b0p75.json",
+   "d-N32-s192-rM-n10-b3p0": "python -B -W ignore d2.py N=32,steps=192,rule=M,n=10,band=3.0 out/d-N32-s192-rM-n10-b3p0.json",
+   "d-N64-s48-rM-n10": "python -B -W ignore d2.py N=64,steps=48,rule=M,n=10 out/d-N64-s48-rM-n10.json",
+   "d-N64-s48-rM-n4": "python -B -W ignore d2.py N=64,steps=48,rule=M,n=4 out/d-N64-s48-rM-n4.json",
+   "d-N64-s96-rM-n10": "python -B -W ignore d2.py N=64,steps=96,rule=M,n=10 out/d-N64-s96-rM-n10.json",
+   "d-N64-s96-rM-n4": "python -B -W ignore d2.py N=64,steps=96,rule=M,n=4 out/d-N64-s96-rM-n4.json",
+   "d-N64-s192-rM-n10": "python -B -W ignore d2.py N=64,steps=192,rule=M,n=10 out/d-N64-s192-rM-n10.json",
+   "d-N64-s192-rM-n4": "python -B -W ignore d2.py N=64,steps=192,rule=M,n=4 out/d-N64-s192-rM-n4.json",
+   "d-N32-s96-rP-krough": "python -B -W ignore d2.py N=32,steps=96,rule=P,kind=rough out/d-N32-s96-rP-krough.json",
+   "d-N32-s24-rM-n4-krough": "python -B -W ignore d2.py N=32,steps=24,rule=M,n=4,kind=rough out/d-N32-s24-rM-n4-krough.json",
+   "d-N32-s24-rM-n10-krough": "python -B -W ignore d2.py N=32,steps=24,rule=M,n=10,kind=rough out/d-N32-s24-rM-n10-krough.json",
+   "d-N32-s96-rM-n4-krough": "python -B -W ignore d2.py N=32,steps=96,rule=M,n=4,kind=rough out/d-N32-s96-rM-n4-krough.json",
+   "d-N32-s96-rM-n10-krough": "python -B -W ignore d2.py N=32,steps=96,rule=M,n=10,kind=rough out/d-N32-s96-rM-n10-krough.json",
+   "d-N32-s384-rM-n4-krough": "python -B -W ignore d2.py N=32,steps=384,rule=M,n=4,kind=rough out/d-N32-s384-rM-n4-krough.json",
+   "d-N32-s384-rM-n10-krough": "python -B -W ignore d2.py N=32,steps=384,rule=M,n=10,kind=rough out/d-N32-s384-rM-n10-krough.json",
+   "d-N32-s96-rM-n10-s0p0": "python -B -W ignore d2.py N=32,steps=96,rule=M,n=10,speed=0.0 out/d-N32-s96-rM-n10-s0p0.json"
+  },
+  "files": [
+   "d2.py",
+   "k2.py",
+   "p2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2e5d61fe816b404abd0c280213ed72ceb9bffd0b86880800360d2a02b3d3cc3b",
+   "seat_commit": "44f452513712783401f320f2ad7dbfb1260cdfec",
+   "committed": "2026-12-25T06:57:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
