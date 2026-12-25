@@ -1,0 +1,10 @@
+r0s4x
+r1s4x
+r2s4x
+r2s5
+txp
+typ
+txs
+tys
+txw
+tyw
