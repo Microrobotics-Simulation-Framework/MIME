@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-25T02:46:14+00:00, committed before the probe ran: diag probe d1map-z, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c2",
+  "arms": {
+   "z00": "python runset.py 50 g1_062+--arm+swapstart:8+--seeds+2 g3_064+--arm+swapstart:8+--seeds+2 g003_071+--arm+swapstart:8+--seeds+2 L5_g03_14+--arm+swapstart:8+--seeds+2 a15_g03_11+--arm+swapstart:8+--seeds+2 g3_010+--arm+swapstart:8+--seeds+2 g01_011+--arm+swapstart:8+--seeds+2 g03_058+--arm+swapstart:8+--seeds+2",
+   "z01": "python runset.py 50 g1_062+--arm+swapcycle:8+--seeds+2 g3_064+--arm+swapcycle:8+--seeds+2 g003_071+--arm+swapcycle:8+--seeds+2 L5_g03_14+--arm+swapcycle:8+--seeds+2 a15_g03_11+--arm+swapcycle:8+--seeds+2 g3_010+--arm+swapcycle:8+--seeds+2 g01_011+--arm+swapcycle:8+--seeds+2 g03_058+--arm+swapcycle:8+--seeds+2",
+   "z02": "python runset.py 50 g01_032+--arm+swapstart:8+--seeds+2 g003_055+--arm+swapstart:8+--seeds+2 g03_014+--arm+swapstart:8+--seeds+2 g3_068+--arm+swapstart:8+--seeds+2 a50_g03_01+--arm+swapstart:8+--seeds+2 g3_004+--arm+swapstart:8+--seeds+2 g1_008+--arm+swapstart:8+--seeds+2 g1_060+--arm+swapstart:8+--seeds+2",
+   "z03": "python runset.py 50 g01_032+--arm+swapcycle:8+--seeds+2 g003_055+--arm+swapcycle:8+--seeds+2 g03_014+--arm+swapcycle:8+--seeds+2 g3_068+--arm+swapcycle:8+--seeds+2 a50_g03_01+--arm+swapcycle:8+--seeds+2 g3_004+--arm+swapcycle:8+--seeds+2 g1_008+--arm+swapcycle:8+--seeds+2 g1_060+--arm+swapcycle:8+--seeds+2"
+  },
+  "files": [
+   "cases.json",
+   "d2.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "m2.py",
+   "runset.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "822b6367be1468eaffda588c4913b4462dc9f2b2dfa68a6393489d748346e28d",
+   "seat_commit": "bcffa94a56f97b2424e57930016aa10f1faa6976",
+   "committed": "2026-12-25T02:46:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
