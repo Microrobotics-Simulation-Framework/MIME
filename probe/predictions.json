@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T06:58:16+00:00, committed before the probe ran: diag probe sol3d-tq, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sol3d",
+  "arms": {
+   "tq": "python sol3.py o.json tq > log.txt 2>&1 ; cat log.txt"
+  },
+  "files": [
+   "sol3.py",
+   "top.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "037584fcb1afb84391cc429600b1c49837c22762ef4af659bb9ca61018d902dd",
+   "seat_commit": "d664862bab5c1f1d42698b493fb55a1b2b0969e7",
+   "committed": "2026-12-25T06:57:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
