@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-25T01:49:33+00:00, committed before the probe ran: diag probe fatt-rd, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fatt",
+  "arms": {
+   "f001": "python fs.py out.jsonl run 45 pose,gap=.03,pose=s1,levels=1 pose,gap=.03,pose=s2,levels=1 pose,gap=.03,pose=s3,levels=2 pose,gap=.03,pose=s4,levels=2",
+   "f002": "python fs.py out.jsonl run 45 pose,gap=.03,pose=s5,levels=3 pose,gap=.03,pose=s6,levels=3",
+   "f003": "python fs.py out.jsonl run 45 pose,gap=.03,pose=s7,levels=4 pose,gap=.03,pose=s8,levels=4",
+   "f004": "python fs.py out.jsonl run 45 pose,gap=.03,pose=s9,levels=5",
+   "f006": "python fs.py out.jsonl run 45 pose,gap=.03,pose=s11,levels=6",
+   "f008": "python fs.py out.jsonl run 45 pose,gap=.01,pose=s13,levels=1 pose,gap=.01,pose=s14,levels=1 pose,gap=.01,pose=s15,levels=2 pose,gap=.01,pose=s16,levels=2",
+   "f009": "python fs.py out.jsonl run 45 pose,gap=.01,pose=s17,levels=3 pose,gap=.01,pose=s18,levels=3",
+   "f010": "python fs.py out.jsonl run 45 pose,gap=.01,pose=s19,levels=4 pose,gap=.01,pose=s20,levels=4",
+   "f011": "python fs.py out.jsonl run 45 pose,gap=.01,pose=s21,levels=5",
+   "f013": "python fs.py out.jsonl run 45 pose,gap=.01,pose=s23,levels=6",
+   "f015": "python fs.py out.jsonl run 45 pose,gap=.003,pose=s25,levels=1 pose,gap=.003,pose=s26,levels=1 pose,gap=.003,pose=s27,levels=2 pose,gap=.003,pose=s28,levels=2",
+   "f016": "python fs.py out.jsonl run 45 pose,gap=.003,pose=s29,levels=3 pose,gap=.003,pose=s30,levels=3",
+   "f017": "python fs.py out.jsonl run 45 pose,gap=.003,pose=s31,levels=4 pose,gap=.003,pose=s32,levels=4",
+   "f018": "python fs.py out.jsonl run 45 pose,gap=.003,pose=s33,levels=5",
+   "f020": "python fs.py out.jsonl run 45 pose,gap=.003,pose=s35,levels=6"
+  },
+  "files": [
+   "bench_cases.py",
+   "bound.py",
+   "bound3.py",
+   "bound4.py",
+   "boxq.py",
+   "bz.py",
+   "cases.py",
+   "drv.py",
+   "form.py",
+   "fs.py",
+   "kern.py",
+   "phi.py",
+   "rigsys.py",
+   "rule4.py",
+   "solve.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d9e7bf5de0b066ba3d5aea983b4eba89b8a4205d4b4d5f0d2b3ffe48ae3eeb72",
+   "seat_commit": "ea88a218f7c7e32b074cb17f30fcd87218cc74f4",
+   "committed": "2026-12-25T01:31:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
