@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-25T01:05:54+00:00, committed before the probe ran: diag probe zsimb-v, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsimb",
+  "arms": {
+   "s1": "python scan.py 1 10 0.25",
+   "s2": "python scan.py 2 10 0.25",
+   "s3": "python scan.py 3 10 0.25",
+   "s4": "python scan.py 4 10 0.25",
+   "vb": "python e13.py 0.25 b 31 2.75 2.25",
+   "va025": "python convv.py 0.25 1.93 1.5 > convv.json",
+   "vb025": "python convv.py 0.25 2.13 1.2 > convv.json",
+   "va0125": "python convv.py 0.125 1.93 1.5 > convv.json",
+   "vb0125": "python convv.py 0.125 2.13 1.2 > convv.json",
+   "va00625": "python convv.py 0.0625 1.93 1.5 > convv.json",
+   "vb00625": "python convv.py 0.0625 2.13 1.2 > convv.json",
+   "va003125": "python convv.py 0.03125 1.93 1.5 > convv.json",
+   "vb003125": "python convv.py 0.03125 2.13 1.2 > convv.json"
+  },
+  "files": [
+   "convv.py",
+   "e13.py",
+   "model.py",
+   "scan.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5b3269e8d4ca9f2364fc19d0e7591b542bd3a8230cd0c0546261fdbb7177cf43",
+   "seat_commit": "eb374351ea903e83b6c397451264c3d0e39d3fa2",
+   "committed": "2026-12-25T01:02:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
