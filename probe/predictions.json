@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T06:29:24+00:00, committed before the probe ran: diag probe carry-r0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "r-f01-h1-d04": "python -B lm.py out/r-f01-h1-d04.json case=disc.fall rhob=0.1 dt=0.04 mu=0.01 pc=1 n=90 secs=3000"
+  },
+  "files": [
+   "cases25.py",
+   "cs.py",
+   "front.py",
+   "geo.py",
+   "lm.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "269db035497c9fb4f3a2e440d7c4d35987b03ad3af6cc3d16d1f37a94510284e",
+   "seat_commit": "3270c9001a448e54a12cce105ce90355fbeb4c33",
+   "committed": "2026-12-25T06:28:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
