@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-25T01:30:43+00:00, committed before the probe ran: diag probe d5cost-c1, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "first",
+  "arms": {
+   "c00a_L4": "mkdir -p out && python cnt1.py 0 3.97 4 out/c00a_L4.json",
+   "c03a_L3": "mkdir -p out && python cnt1.py 3 3.97 3 out/c03a_L3.json",
+   "c03a_L4": "mkdir -p out && python cnt1.py 3 3.97 4 out/c03a_L4.json",
+   "c06a_L3": "mkdir -p out && python cnt1.py 6 3.97 3 out/c06a_L3.json",
+   "c06a_L4": "mkdir -p out && python cnt1.py 6 3.97 4 out/c06a_L4.json",
+   "c07a_L3": "mkdir -p out && python cnt1.py 7 3.97 3 out/c07a_L3.json",
+   "c07a_L4": "mkdir -p out && python cnt1.py 7 3.97 4 out/c07a_L4.json",
+   "c14a_L3": "mkdir -p out && python cnt1.py 14 3.97 3 out/c14a_L3.json",
+   "c14a_L4": "mkdir -p out && python cnt1.py 14 3.97 4 out/c14a_L4.json",
+   "c03b_L3": "mkdir -p out && python cnt1.py 3 3.99 3 out/c03b_L3.json",
+   "c03b_L4": "mkdir -p out && python cnt1.py 3 3.99 4 out/c03b_L4.json"
+  },
+  "files": [
+   "bx.py",
+   "cnt1.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "light.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "run3.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "twist.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dbc4ded237a4218fc42ca3864d037729a27d350db12b4e29e809c709b23c75c1",
+   "seat_commit": "ab26ebdb2442c76caeec771ec36c1016af46ecf1",
+   "committed": "2026-12-25T01:30:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
