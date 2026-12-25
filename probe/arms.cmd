@@ -1,0 +1,11 @@
+st00-now	python -W ignore run3.py out/a.jsonl rest= m:b:0:3 m:b:12:3 m:c:1:4
+st01-now	python -W ignore run3.py out/a.jsonl rest= m:d1:5:3 m:d1:5:5 s:d5s1:3
+st02-now	python -W ignore run3.py out/a.jsonl rest= x:n11 x:n17 x:n19
+st03-now	python -W ignore run3.py out/a.jsonl rest= x:n21 x:n8 x:p14_0.01
+st04-now	python -W ignore run3.py out/a.jsonl rest= x:p7_0.03 x:xe_m6 x:xe_m9
+st05-now	python -W ignore run3.py out/a.jsonl rest= f:48 f:52
+bi00-now	python -W ignore run3.py out/a.jsonl rest= b:ed:0:-1e-6 b:ed:0:1e-3 b:ed:0:1e-6 b:ed:0:1e-9
+bi01-now	python -W ignore run3.py out/a.jsonl rest= b:ed:1:1e-10 b:po:0:-1e-6 b:po:0:1e-3 b:po:0:1e-6
+bi02-now	python -W ignore run3.py out/a.jsonl rest= b:po:0:1e-9 b:po:1:1e-10 b:vi:0:-1e-6 b:vi:0:1e-3
+bi03-now	python -W ignore run3.py out/a.jsonl rest= b:vi:0:1e-6 b:vi:0:1e-9 b:vi:1:1e-10 b:vo:0:-1e-6
+bi04-now	python -W ignore run3.py out/a.jsonl rest= b:vo:0:1e-3 b:vo:0:1e-6 b:vo:0:1e-9 b:vo:1:1e-10
