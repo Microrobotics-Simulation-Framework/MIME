@@ -1,0 +1,17 @@
+q_rod_25
+q_L_25
+q_two_25
+q_ell_25
+q_twosoft
+q_twosoft_25
+q_softell
+q_softell_25
+q_disc
+q_disc_25
+q_softdisc
+q_softdisc_25
+q_thin
+q_soft
+q_big
+q_rspd0
+q_rspd3
