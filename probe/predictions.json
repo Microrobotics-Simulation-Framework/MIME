@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T07:15:55+00:00, committed before the probe ran: diag probe rows-a0, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rows",
+  "arms": {
+   "chanA": "python -W ignore rw.py num chan 8 0 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.01,V:0.1,G:0.01,G:0.1 1,0.6,0.3,0.1 out.json",
+   "chanB": "python -W ignore rw.py num chan 8 0 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.01,V:0.1,G:0.01,G:0.1 0.03,0.01,0.003,0.001 out.json",
+   "chanC": "python -W ignore rw.py num chan 8 0.62 P,M,U:0.01,U:0.1,U:1,V:0.1,G:0.1 0.3,0.1,0.03,0.01,0.003,0.001 out.json",
+   "slabA": "python -W ignore rw.py num slab 8 0 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.1,G:0.1 0.5,1e-1,1e-2,1e-3,1e-4 out.json",
+   "slabB": "python -W ignore rw.py num slab 8 0 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.1,G:0.1 1e-5,1e-6,1e-7,1e-8,1e-9 out.json",
+   "boxA": "python -W ignore rw.py num box 8 0 P,M,U:0.1,U:1,V:0.1 0.5,1e-2,1e-4,1e-6,1e-8 out.json",
+   "rndA": "python -W ignore rw.py num rnd 8 0 P,M,U:0.1,U:1 0,1,2,3,4,5 out.json",
+   "birthA": "python -W ignore rw.py step birth 8 0-10 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.1,G:0.1 1e-6 out.json",
+   "cornA": "python -W ignore rw.py step corner 8 0-15 P,M,U:0.1,U:1,T:0.1,V:0.1 1e-6 out.json",
+   "tipA": "python -W ignore rw.py step tip 8 0-10 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.1 1e-6 out.json"
+  },
+  "files": [
+   "mf.py",
+   "rw.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "15ae33e76495d2bdece2257ac720e023b1564fe9509e55fcddfb56f3c448f33f",
+   "seat_commit": "f0255a3e38534c2d90d19279947d9187ac28f02c",
+   "committed": "2026-12-25T07:09:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
