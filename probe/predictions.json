@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T03:19:48+00:00, committed before the probe ran: diag probe ascoreg-b2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c2",
+  "arms": {
+   "b13": "timeout 1500 python sc2.py p13; timeout 1500 python sc2.py p38; timeout 1500 python sc2.py w3; timeout 1500 python sc2.py s4; true",
+   "b14": "timeout 1500 python sc2.py p14; timeout 1500 python sc2.py p39; timeout 1500 python sc2.py w4; timeout 1500 python sc2.py s5; true",
+   "b15": "timeout 1500 python sc2.py p15; timeout 1500 python sc2.py p40; timeout 1500 python sc2.py w5; timeout 1500 python sc2.py s6; true",
+   "b16": "timeout 1500 python sc2.py p16; timeout 1500 python sc2.py p41; timeout 1500 python sc2.py w6; timeout 1500 python sc2.py s7; true",
+   "b17": "timeout 1500 python sc2.py p17; timeout 1500 python sc2.py p42; timeout 1500 python sc2.py w7; timeout 1500 python sc2.py Kx.n8; true",
+   "b18": "timeout 1500 python sc2.py p18; timeout 1500 python sc2.py p43; timeout 1500 python sc2.py w8; timeout 1500 python sc2.py Kx.n11; true",
+   "b19": "timeout 1500 python sc2.py p19; timeout 1500 python sc2.py p44; timeout 1500 python sc2.py w9; timeout 1500 python sc2.py Kx.p7_0.03; true",
+   "b20": "timeout 1500 python sc2.py p20; timeout 1500 python sc2.py p45; timeout 1500 python sc2.py w10; timeout 1500 python sc2.py Kx.xa_z; true",
+   "b21": "timeout 1500 python sc2.py p21; timeout 1500 python sc2.py p46; timeout 1500 python sc2.py w11; timeout 1500 python sc2.py Kx.xa_p3; true",
+   "b22": "timeout 1500 python sc2.py p22; timeout 1500 python sc2.py p47; timeout 1500 python sc2.py b0; timeout 1500 python sc2.py Kx.xe_m6; true",
+   "b23": "timeout 1500 python sc2.py p23; timeout 1500 python sc2.py p48; timeout 1500 python sc2.py b1; timeout 1500 python sc2.py Kx.xe_m9; true",
+   "b24": "timeout 1500 python sc2.py p24; timeout 1500 python sc2.py p49; timeout 1500 python sc2.py b2; timeout 1500 python sc2.py Kf.48; true"
+  },
+  "files": [
+   "arm.py",
+   "boxrig.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "gcases.py",
+   "geom.py",
+   "graph.py",
+   "hcase.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "sc2.py",
+   "tru.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0c83c1d90b05693c6fb44d47cf2ff6211f3b4393e35a7ee8115f84ab3f3fc588",
+   "seat_commit": "a105b0ac435e456b7c22ef5335d1f8b03413d379",
+   "committed": "2026-12-25T03:08:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
