@@ -1,0 +1,5 @@
+m00	SEED=361014 timeout 800 python -W ignore go.py R0 --arms old --ref 0 --mem th:0.3:u:m --out out/mem_R0_old.json; SEED=361014 timeout 800 python -W ignore go.py R32 --arms K --ref 0 --mem th:0.3:u:m --out out/mem_R32_K.json; true
+m01	SEED=361014 timeout 800 python -W ignore go.py R0 --arms K --ref 0 --mem th:0.3:u:m --out out/mem_R0_K.json; SEED=361014 timeout 800 python -W ignore go.py R47 --arms old --ref 0 --mem th:0.3:u:m --out out/mem_R47_old.json; true
+m02	SEED=361014 timeout 800 python -W ignore go.py R16 --arms old --ref 0 --mem th:0.3:u:m --out out/mem_R16_old.json; SEED=361014 timeout 800 python -W ignore go.py R47 --arms K --ref 0 --mem th:0.3:u:m --out out/mem_R47_K.json; true
+m03	SEED=361014 timeout 800 python -W ignore go.py R16 --arms K --ref 0 --mem th:0.3:u:m --out out/mem_R16_K.json; SEED=361014 timeout 800 python -W ignore go.py P1 --arms old --ref 0 --mem th:0.3:u:m --out out/mem_P1_old.json; true
+m04	SEED=361014 timeout 800 python -W ignore go.py R32 --arms old --ref 0 --mem th:0.3:u:m --out out/mem_R32_old.json; SEED=361014 timeout 800 python -W ignore go.py P1 --arms K --ref 0 --mem th:0.3:u:m --out out/mem_P1_K.json; true
