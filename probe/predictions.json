@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T03:40:29+00:00, committed before the probe ran: diag probe z3att-mf, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "z3att",
+  "arms": {
+   "rbo_n1_m0": "python za.py gen '{\"n\": 1, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 0, \"L\": 4, \"both\": 1, \"maxit\": 12000}' rbo_n1_m0",
+   "rbo_n1_m1": "python za.py gen '{\"n\": 1, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 1, \"L\": 4, \"both\": 1, \"maxit\": 12000}' rbo_n1_m1",
+   "rbo_n1p5_m0": "python za.py gen '{\"n\": 1.5, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 0, \"L\": 4, \"both\": 1, \"maxit\": 12000}' rbo_n1p5_m0",
+   "rbo_n1p5_m1": "python za.py gen '{\"n\": 1.5, \"R\": 7.0, \"bodies\": [{\"kind\": \"ball\", \"c\": [0, 0, -1.6500000000000001], \"r\": 1.6}, {\"kind\": \"ball\", \"c\": [0, 0, 1.6500000000000001], \"r\": 1.6}], \"modes\": [2, 0], \"norm\": 1, \"L\": 4, \"both\": 1, \"maxit\": 12000}' rbo_n1p5_m1",
+   "c2v": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1,\"velw\":1}' c2v",
+   "c2r": "python za.py sph '{\"n\":2,\"gap\":1.0,\"dense\":1}' c2r"
+  },
+  "files": [
+   "za.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "232808d82e70443a21ac8c7341cad06f846fff42ca8667f3390504ce02714c9c",
+   "seat_commit": "aa470efe322c3ca39c54740f78208cc239936660",
+   "committed": "2026-12-25T03:36:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
