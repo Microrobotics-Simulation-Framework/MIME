@@ -1,0 +1,22 @@
+[
+ {
+  "path": "lay.py",
+  "sha256_local": "50d01c376f15259f07f11c54b792c2a84fddfb4e0b276b010488b6c73f3823d5",
+  "sha256_copied": "50d01c376f15259f07f11c54b792c2a84fddfb4e0b276b010488b6c73f3823d5"
+ },
+ {
+  "path": "lay3.py",
+  "sha256_local": "15d4c3118fbeeeb1fece95433f0696798450b1147ac4517cdd2db2a31b85ce7f",
+  "sha256_copied": "15d4c3118fbeeeb1fece95433f0696798450b1147ac4517cdd2db2a31b85ce7f"
+ },
+ {
+  "path": "t12.py",
+  "sha256_local": "c91d33398090bf49d79117eebbceb3cb16ed805ece0d159118af7af5be2923de",
+  "sha256_copied": "c91d33398090bf49d79117eebbceb3cb16ed805ece0d159118af7af5be2923de"
+ },
+ {
+  "path": "t15.py",
+  "sha256_local": "9ed178ddc1b32cb0d26a4c38568d02f5399c5dbdb018d279aa5fa9ff0b5ace68",
+  "sha256_copied": "9ed178ddc1b32cb0d26a4c38568d02f5399c5dbdb018d279aa5fa9ff0b5ace68"
+ }
+]
