@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-25T23:49:46+00:00, committed before the probe ran: diag probe r4propl-l, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4propl-l0": "python lay.py 0 0.03125 0.02 1 k,ko,kr 8,16,24,32,48",
+   "r4propl-l1": "python lay.py 0 0.03125 1 1 k,ko,kr 8,16,24,32,48",
+   "r4propl-l2": "python lay.py 0 0.003125 0.02 1 k,ko,kr 8,16,24,32,48",
+   "r4propl-l3": "python lay.py 0 0.003125 1 1 k,ko,kr 8,16,24,32,48",
+   "r4propl-l4": "python lay.py 0 0.0003125 0.02 1 k,ko,kr 8,16,24,32,48",
+   "r4propl-l5": "python lay.py 0 0.0003125 1 1 k,ko,kr 8,16,24,32,48",
+   "r4propl-l6": "python lay.py 0.47 0.03125 0.02 1 k,ko,kr,ku,kud 8,16,24,32,48",
+   "r4propl-l7": "python lay.py 0.47 0.03125 1 1 k,ko,kr,ku,kud 8,16,24,32,48",
+   "r4propl-l8": "python lay.py 0.47 0.003125 0.02 1 k,ko,kr,ku,kud 8,16,24,32,48",
+   "r4propl-l9": "python lay.py 0.47 0.003125 1 1 k,ko,kr,ku,kud 8,16,24,32,48",
+   "r4propl-l10": "python lay.py 0.47 0.0003125 0.02 1 k,ko,kr,ku,kud 8,16,24,32,48",
+   "r4propl-l11": "python lay.py 0.47 0.0003125 1 1 k,ko,kr,ku,kud 8,16,24,32,48"
+  },
+  "files": [
+   "fa.py",
+   "lay.py",
+   "lf.py",
+   "sem.py",
+   "sq.py",
+   "ten.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "db4f54ca5bd94b7ed4120766d3f7210d638052a4ec30f2887e3c8c41ede52d07",
+   "seat_commit": "042c9907e526363cdec822908bea9b17403d31a3",
+   "committed": "2026-12-25T23:49:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
