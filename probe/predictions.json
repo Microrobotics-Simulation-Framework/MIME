@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T04:06:56+00:00, committed before the probe ran: diag probe pwise-3a, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pwise",
+  "arms": {
+   "r1_0p1": "mkdir -p out && python pw2.py out/r1_0p1.jsonl mot=sq,sl g=0.1 t=0.05,0.2,0.5 h=1 arm=P,L:3,LS,B,B2 shift=0,1,2 rest=1"
+  },
+  "files": [
+   "pw.py",
+   "pw2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "92864c4b8be568d71815768dbbd9dc91df3bd678c9b0701fe557f341d01501c5",
+   "seat_commit": "89f0217adccd5ac5e914be3aaeb132e79e0fa8bb",
+   "committed": "2026-12-25T04:06:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
