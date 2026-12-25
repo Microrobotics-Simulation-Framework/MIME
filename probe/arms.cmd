@@ -1,0 +1,22 @@
+a0	mkdir -p out && python d3.py s04 --fast --limit 80; python d3.py s01 --fast --limit 80; python d3.py t05 --fast --limit 80
+a1	mkdir -p out && python d3.py s05 --fast --limit 80; python d3.py s06 --fast --limit 80; python d3.py t06 --fast --limit 80
+a2	mkdir -p out && python d3.py s10 --fast --limit 80; python d3.py s07 --fast --limit 80; python d3.py t07 --fast --limit 80
+a3	mkdir -p out && python d3.py s11 --fast --limit 80; python d3.py w00 --fast --limit 80; python d3.py t08 --fast --limit 80
+a4	mkdir -p out && python d3.py w04 --fast --limit 80; python d3.py w01 --fast --limit 80; python d3.py t09 --fast --limit 80
+a5	mkdir -p out && python d3.py w05 --fast --limit 80; python d3.py e01 --fast --limit 80; python d3.py t10 --fast --limit 80
+a6	mkdir -p out && python d3.py e05 --fast --limit 80; python d3.py e03 --fast --limit 80; python d3.py r00 --fast --limit 80
+a7	mkdir -p out && python d3.py s03 --fast --limit 80; python d3.py e07 --fast --limit 80; python d3.py r02 --fast --limit 80
+a8	mkdir -p out && python d3.py s08 --fast --limit 80; python d3.py e10 --fast --limit 80; python d3.py r03 --fast --limit 80
+a9	mkdir -p out && python d3.py s09 --fast --limit 80; python d3.py t01 --fast --limit 80; python d3.py r04 --fast --limit 80
+a10	mkdir -p out && python d3.py w02 --fast --limit 80; python d3.py t04 --fast --limit 80; python d3.py r05 --fast --limit 80
+a11	mkdir -p out && python d3.py w03 --fast --limit 80; python d3.py t11 --fast --limit 80; python d3.py r06 --fast --limit 80
+a12	mkdir -p out && python d3.py e02 --fast --limit 80; python d3.py r12 --fast --limit 80; python d3.py r07 --fast --limit 80
+a13	mkdir -p out && python d3.py e04 --fast --limit 80; python d3.py l01 --fast --limit 80; python d3.py r08 --fast --limit 80
+a14	mkdir -p out && python d3.py e08 --fast --limit 80; python d3.py l04 --fast --limit 80; python d3.py r09 --fast --limit 80
+a15	mkdir -p out && python d3.py e11 --fast --limit 80; python d3.py l07 --fast --limit 80; python d3.py r10 --fast --limit 80
+a16	mkdir -p out && python d3.py t02 --fast --limit 80; python d3.py l10 --fast --limit 80; python d3.py r11 --fast --limit 80
+a17	mkdir -p out && python d3.py l00 --fast --limit 80; python d3.py e00 --fast --limit 80; python d3.py l02 --fast --limit 80
+a18	mkdir -p out && python d3.py l03 --fast --limit 80; python d3.py e06 --fast --limit 80; python d3.py l05 --fast --limit 80
+a19	mkdir -p out && python d3.py l06 --fast --limit 80; python d3.py e09 --fast --limit 80; python d3.py l08 --fast --limit 80
+a20	mkdir -p out && python d3.py l09 --fast --limit 80; python d3.py t00 --fast --limit 80; python d3.py l11 --fast --limit 80
+a21	mkdir -p out && python d3.py s00 --fast --limit 80; python d3.py t03 --fast --limit 80
