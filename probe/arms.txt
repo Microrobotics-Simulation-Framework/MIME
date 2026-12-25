@@ -1,0 +1,13 @@
+m5
+m20X
+m20Y
+m20a
+m20mu
+m20rho
+m20FX
+m20FT
+m50X
+m50Y
+m50a
+m50rho
+m20q
