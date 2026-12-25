@@ -1,0 +1,11 @@
+films
+slots
+edges
+closing
+births
+posts
+many
+thin
+rotor
+nan
+nanp
