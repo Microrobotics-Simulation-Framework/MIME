@@ -1,0 +1,19 @@
+low0	python run.py out/low0.jsonl lowres 0 6
+low1	python run.py out/low1.jsonl lowres 1 6
+low2	python run.py out/low2.jsonl lowres 2 6
+low3	python run.py out/low3.jsonl lowres 3 6
+low4	python run.py out/low4.jsonl lowres 4 6
+low5	python run.py out/low5.jsonl lowres 5 6
+des0	python run.py out/des0.jsonl design 0 20
+des1	python run.py out/des1.jsonl design 1 20
+des2	python run.py out/des2.jsonl design 2 20
+des6	python run.py out/des6.jsonl design 6 20
+des7	python run.py out/des7.jsonl design 7 20
+des8	python run.py out/des8.jsonl design 8 20
+des11	python run.py out/des11.jsonl design 11 20
+des12	python run.py out/des12.jsonl design 12 20
+des14	python run.py out/des14.jsonl design 14 20
+des16	python run.py out/des16.jsonl design 16 20
+des17	python run.py out/des17.jsonl design 17 20
+des19	python run.py out/des19.jsonl design 19 20
+prof	python prof.py
