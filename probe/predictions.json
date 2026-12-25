@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T18:40:57+00:00, committed before the probe ran: diag probe r4ref-a, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4ref",
+  "arms": {
+   "ctl": "python ctl.py && python t2.py film-disc,film-box .5:4:.05,.4:6:.01"
+  },
+  "files": [
+   "ctl.py",
+   "fem.py",
+   "iface.py",
+   "measure.py",
+   "ref.py",
+   "shape.py",
+   "t2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "52021505f97eab9199389d32dd0a514d75c056baeacad83c9b34f215cdac33be",
+   "seat_commit": "7625f58537f828addedbb70f82dda41147a5f8c1",
+   "committed": "2026-12-25T18:40:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
