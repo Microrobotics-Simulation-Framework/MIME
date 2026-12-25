@@ -1,0 +1,10 @@
+t0	python score4.py out.jsonl throat:0
+t1	python score4.py out.jsonl throat:1
+t2	python score4.py out.jsonl throat:2
+t3	python score4.py out.jsonl throat:3
+t4	python score4.py out.jsonl throat:4
+t5	python score4.py out.jsonl throat:5
+t6	python score4.py out.jsonl throat:6
+t7	python score4.py out.jsonl throat:7
+t8	python score4.py out.jsonl throat:8
+t9	python score4.py out.jsonl throat:9
