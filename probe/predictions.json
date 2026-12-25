@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-25T09:01:09+00:00, committed before the probe ran: diag probe platt-10, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3",
+  "arms": {
+   "k01": "mkdir -p out && python run3.py out/k01.jsonl dot .35 1 .8 1 4 G",
+   "k02": "mkdir -p out && python run3.py out/k02.jsonl dot .35 1 1.6 1 4 G",
+   "k03": "mkdir -p out && python run3.py out/k03.jsonl dot .35 1 .8 1 4 G --damp --len .35",
+   "k04": "mkdir -p out && python run3.py out/k04.jsonl dot .1 1 .8 1 4 G",
+   "k05": "mkdir -p out && python run3.py out/k05.jsonl dot .1 1 1.6 1 4 G",
+   "k06": "mkdir -p out && python run3.py out/k06.jsonl dot .1 1 .8 1 4 G --damp --len .1",
+   "k07": "mkdir -p out && python run3.py out/k07.jsonl dot .03 1 .8 1 4 G",
+   "k08": "mkdir -p out && python run3.py out/k08.jsonl dot .03 1 1.6 1 4 G",
+   "k09": "mkdir -p out && python run3.py out/k09.jsonl dot .03 1 .8 1 4 G --damp --len .03",
+   "k10": "mkdir -p out && python run3.py out/k10.jsonl dot .1 1 .8 1 4 G --h .5",
+   "k11": "mkdir -p out && python run3.py out/k11.jsonl dot .1 1 .8 1 4 G --beta .5"
+  },
+  "files": [
+   "disc.py",
+   "gcg.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "pick3.py",
+   "refs.py",
+   "run3.py",
+   "scn.json",
+   "union.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9f11d6701e47025654b4a521bfdd93a6006f5ca0e49947636e34207a239ec69f",
+   "seat_commit": "3e65112071a4f1def7bd9ab2181cdb701da9cb66",
+   "committed": "2026-12-25T09:01:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
