@@ -1,0 +1,15 @@
+pboxx0	python -B job.py out/pboxx0.jsonl p_box 0 3
+pboxx1	python -B job.py out/pboxx1.jsonl p_box 1 3
+pboxx2	python -B job.py out/pboxx2.jsonl p_box 2 3
+pfin1x0	python -B job.py out/pfin1x0.jsonl p_fin1 0 3
+pfin1x1	python -B job.py out/pfin1x1.jsonl p_fin1 1 3
+pfin1x2	python -B job.py out/pfin1x2.jsonl p_fin1 2 3
+pfin0p3x0	python -B job.py out/pfin0p3x0.jsonl p_fin0.3 0 3
+pfin0p3x1	python -B job.py out/pfin0p3x1.jsonl p_fin0.3 1 3
+pfin0p3x2	python -B job.py out/pfin0p3x2.jsonl p_fin0.3 2 3
+pfin0p1x0	python -B job.py out/pfin0p1x0.jsonl p_fin0.1 0 3
+pfin0p1x1	python -B job.py out/pfin0p1x1.jsonl p_fin0.1 1 3
+pfin0p1x2	python -B job.py out/pfin0p1x2.jsonl p_fin0.1 2 3
+smallx0	python -B job.py out/smallx0.jsonl small 0 3
+smallx1	python -B job.py out/smallx1.jsonl small 1 3
+smallx2	python -B job.py out/smallx2.jsonl small 2 3
