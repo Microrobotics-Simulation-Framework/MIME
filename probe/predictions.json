@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-25T00:23:27+00:00, committed before the probe ran: diag probe b3face-m1, 30 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "b401s0x": "python -B mall.py 401 square 0 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b401s0y": "python -B mall.py 401 square 0 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b401s1x": "python -B mall.py 401 square 1 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b401s1y": "python -B mall.py 401 square 1 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b402s0x": "python -B mall.py 402 square 0 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b402s0y": "python -B mall.py 402 square 0 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b403s0x": "python -B mall.py 403 square 0 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b403s0y": "python -B mall.py 403 square 0 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b403s1x": "python -B mall.py 403 square 1 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b403s1y": "python -B mall.py 403 square 1 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b409s0x": "python -B mall.py 409 square 0 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b409s0y": "python -B mall.py 409 square 0 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b401sh0x": "python -B mall.py 401 square h0 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b401sh0y": "python -B mall.py 401 square h0 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b401sh1x": "python -B mall.py 401 square h1 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b401sh1y": "python -B mall.py 401 square h1 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b401sh3x": "python -B mall.py 401 square h3 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b401sh3y": "python -B mall.py 401 square h3 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b402sh1x": "python -B mall.py 402 square h1 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b402sh1y": "python -B mall.py 402 square h1 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b402th0x": "python -B mall.py 402 tri h0 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b402th0y": "python -B mall.py 402 tri h0 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b407sh0x": "python -B mall.py 407 square h0 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b407sh0y": "python -B mall.py 407 square h0 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b408th1x": "python -B mall.py 408 tri h1 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b408th1y": "python -B mall.py 408 tri h1 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b409sh1x": "python -B mall.py 409 square h1 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b409sh1y": "python -B mall.py 409 square h1 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125",
+   "b411sh1x": "python -B mall.py 411 square h1 out none,A,BS 0.001,0.0005,0.00025,0.000125",
+   "b411sh1y": "python -B mall.py 411 square h1 out Acell,BScell,B 0.001,0.0005,0.00025,0.000125"
+  },
+  "files": [
+   "audit.py",
+   "bf.py",
+   "mall.py",
+   "mot.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bd130a8c8a577eab4b3a864cdeceed071d3ecf5d777abc8fa68b42079d9bae75",
+   "seat_commit": "34e264649f8f6482e2bc90f4db09ed1ae4fe010b",
+   "committed": "2026-12-25T00:22:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
