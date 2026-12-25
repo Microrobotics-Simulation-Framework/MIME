@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-25T23:25:14+00:00, committed before the probe ran: diag probe r4vsco-y1, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "z",
+  "arms": {
+   "a00": "python runz.py rest fir00x,fir08x,fir16x,slr04x,slr12x,slr20x,edr04x,thr04x,clr02x,bir00x,ror00x,por00x,mar00x,mar08x,tir04x,tir12x,tir20x 1,2",
+   "a01": "python runz.py rest fir01x,fir09x,fir17x,slr05x,slr13x,slr21x,edr05x,thr05x,clr03x,bir01x,ror01x,por01x,mar01x,mar09x,tir05x,tir13x,tir21x 1,2",
+   "a02": "python runz.py rest fir02x,fir10x,fir18x,slr06x,slr14x,slr22x,edr06x,thr06x,clr04x,bir02x,ror02x,por02x,mar02x,mar10x,tir06x,tir14x,tir22x 1,2",
+   "a03": "python runz.py rest fir03x,fir11x,fir19x,slr07x,slr15x,slr23x,edr07x,thr07x,clr05x,bir03x,ror03x,por03x,mar03x,mar11x,tir07x,tir15x,tir23x 1,2",
+   "a04": "python runz.py rest fir04x,fir12x,slr00x,slr08x,slr16x,edr00x,thr00x,thr08x,clr06x,bir04x,ror04x,por04x,mar04x,tir00x,tir08x,tir16x 1,2",
+   "a05": "python runz.py rest fir05x,fir13x,slr01x,slr09x,slr17x,edr01x,thr01x,thr09x,clr07x,bir05x,ror05x,por05x,mar05x,tir01x,tir09x,tir17x 1,2",
+   "a06": "python runz.py rest fir06x,fir14x,slr02x,slr10x,slr18x,edr02x,thr02x,clr00x,clr08x,bir06x,ror06x,por06x,mar06x,tir02x,tir10x,tir18x 1,2",
+   "a07": "python runz.py rest fir07x,fir15x,slr03x,slr11x,slr19x,edr03x,thr03x,clr01x,clr09x,bir07x,ror07x,por07x,mar07x,tir03x,tir11x,tir19x 1,2"
+  },
+  "files": [
+   "gen.py",
+   "iface.py",
+   "runz.py",
+   "scn.py",
+   "vwarn.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "95c278a9314ad1bf2000a17bdcba2daa5aaae1df28c666d01abfc22a0d7479dc",
+   "seat_commit": "a5344f00ca2a7355d1be5178564915e2bf9dadfc",
+   "committed": "2026-12-25T23:24:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
