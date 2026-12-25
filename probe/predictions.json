@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T00:41:24+00:00, committed before the probe ran: diag probe zsima-v2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsima",
+  "arms": {
+   "s1": "python run_set.py t1 t3ns",
+   "s2": "python run_set.py t2",
+   "s3": "python run_set.py t3top t3dsc t3flm",
+   "s4": "python run_set.py t4top t4dsc",
+   "s5": "python run_set.py t4flm t4non t4pl t4pn",
+   "s6": "python run_set.py t5"
+  },
+  "files": [
+   "run_set.py",
+   "sets.py",
+   "sf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "edaad4d2e6f569181069643e421ae7b50391a5f9ccc8b20016d9eab9d43b9b90",
+   "seat_commit": "1f9e2bd61dec2faeb9386d2661ab01c2d597cb67",
+   "committed": "2026-12-25T00:41:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
