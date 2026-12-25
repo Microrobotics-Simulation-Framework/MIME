@@ -1,0 +1,52 @@
+[
+ {
+  "path": "cases25.py",
+  "sha256_local": "7a04291a6cc0538f79cc2d6779284024e7e827fc1232a95186e9219471e2728e",
+  "sha256_copied": "7a04291a6cc0538f79cc2d6779284024e7e827fc1232a95186e9219471e2728e"
+ },
+ {
+  "path": "front.py",
+  "sha256_local": "7f3af08299c8c5b0cc815ebc2e45fd838280491968a893eaf412133753708602",
+  "sha256_copied": "7f3af08299c8c5b0cc815ebc2e45fd838280491968a893eaf412133753708602"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "348d8ba091eed566060a99aa7baa06cf0c7b0600d35f5efdbab213a5a18ca018",
+  "sha256_copied": "348d8ba091eed566060a99aa7baa06cf0c7b0600d35f5efdbab213a5a18ca018"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "1026534cfcf579fbd981b0abddde82f38312bb88d202c5258f472ebaae53532f",
+  "sha256_copied": "1026534cfcf579fbd981b0abddde82f38312bb88d202c5258f472ebaae53532f"
+ },
+ {
+  "path": "motion.py",
+  "sha256_local": "b1d87298cd84e69e47ddd7ee4eaa8fd72f2899cdbd1c89479e2d5a6f4e9f1be9",
+  "sha256_copied": "b1d87298cd84e69e47ddd7ee4eaa8fd72f2899cdbd1c89479e2d5a6f4e9f1be9"
+ },
+ {
+  "path": "mv.py",
+  "sha256_local": "ea938d42979b8db21e4542118e199963fbe3d3ffe36912ebd6b4acab5a2952d0",
+  "sha256_copied": "ea938d42979b8db21e4542118e199963fbe3d3ffe36912ebd6b4acab5a2952d0"
+ },
+ {
+  "path": "place.py",
+  "sha256_local": "352195a780d4815944a2c00fc5dac9f8a5f709cae8f98cc2d536e2e2f364ae04",
+  "sha256_copied": "352195a780d4815944a2c00fc5dac9f8a5f709cae8f98cc2d536e2e2f364ae04"
+ },
+ {
+  "path": "soft.py",
+  "sha256_local": "5e9d780543670c30493ba3cf39e402ef804378395eda361d42bf9295ff412c19",
+  "sha256_copied": "5e9d780543670c30493ba3cf39e402ef804378395eda361d42bf9295ff412c19"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "099c356ae87bd6b0f53f656be0d0b876b050e60803560d68d050191f66f1be0b",
+  "sha256_copied": "099c356ae87bd6b0f53f656be0d0b876b050e60803560d68d050191f66f1be0b"
+ },
+ {
+  "path": "space.py",
+  "sha256_local": "ac2ce1c2285d557788c125220a02df71e7ef32238a0387def5aedd0ec0c4b417",
+  "sha256_copied": "ac2ce1c2285d557788c125220a02df71e7ef32238a0387def5aedd0ec0c4b417"
+ }
+]
