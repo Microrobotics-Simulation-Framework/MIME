@@ -1,0 +1,13 @@
+i_sq_0p5	mkdir -p out && python pw.py out/i_sq_0p5.jsonl mot=sq g=0.5 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sq_0p2	mkdir -p out && python pw.py out/i_sq_0p2.jsonl mot=sq g=0.2 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sq_0p1	mkdir -p out && python pw.py out/i_sq_0p1.jsonl mot=sq g=0.1 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sq_0p05	mkdir -p out && python pw.py out/i_sq_0p05.jsonl mot=sq g=0.05 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sq_0p02	mkdir -p out && python pw.py out/i_sq_0p02.jsonl mot=sq g=0.02 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sq_0p01	mkdir -p out && python pw.py out/i_sq_0p01.jsonl mot=sq g=0.01 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sq_0p001	mkdir -p out && python pw.py out/i_sq_0p001.jsonl mot=sq g=0.001 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sl_0p5	mkdir -p out && python pw.py out/i_sl_0p5.jsonl mot=sl g=0.5 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sl_0p2	mkdir -p out && python pw.py out/i_sl_0p2.jsonl mot=sl g=0.2 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sl_0p1	mkdir -p out && python pw.py out/i_sl_0p1.jsonl mot=sl g=0.1 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sl_0p05	mkdir -p out && python pw.py out/i_sl_0p05.jsonl mot=sl g=0.05 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sl_0p02	mkdir -p out && python pw.py out/i_sl_0p02.jsonl mot=sl g=0.02 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1
+i_sl_0p01	mkdir -p out && python pw.py out/i_sl_0p01.jsonl mot=sl g=0.01 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1

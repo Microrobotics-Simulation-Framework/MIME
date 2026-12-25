@@ -1,0 +1,13 @@
+i_sq_0p5
+i_sq_0p2
+i_sq_0p1
+i_sq_0p05
+i_sq_0p02
+i_sq_0p01
+i_sq_0p001
+i_sl_0p5
+i_sl_0p2
+i_sl_0p1
+i_sl_0p05
+i_sl_0p02
+i_sl_0p01
