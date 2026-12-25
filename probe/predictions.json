@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-25T03:03:41+00:00, committed before the probe ran: diag probe s3face-2b, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3face",
+  "arms": {
+   "e00d4": "python run.py mev face=0 Y=0.21 N=15 dt=0.04 lo=0.02 hi=0.22 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "e00d2": "python run.py mev face=0 Y=0.21 N=20 dt=0.02 lo=0.02 hi=0.22 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "e00d1": "python run.py mev face=0 Y=0.21 N=30 dt=0.01 lo=0.02 hi=0.22 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "e01d4": "python run.py mev face=0 Y=0.37 N=15 dt=0.04 lo=0.13 hi=0.33 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "e01d2": "python run.py mev face=0 Y=0.37 N=20 dt=0.02 lo=0.13 hi=0.33 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "e01d1": "python run.py mev face=0 Y=0.37 N=30 dt=0.01 lo=0.13 hi=0.33 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "e02d4": "python run.py mev face=0 Y=0.05 N=15 dt=0.04 lo=0.24 hi=0.44 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "e02d2": "python run.py mev face=0 Y=0.05 N=20 dt=0.02 lo=0.24 hi=0.44 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "e02d1": "python run.py mev face=0 Y=0.05 N=30 dt=0.01 lo=0.24 hi=0.44 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "e03d4": "python run.py mev face=0 Y=-0.13 N=15 dt=0.04 lo=0.35 hi=0.55 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "e03d2": "python run.py mev face=0 Y=-0.13 N=20 dt=0.02 lo=0.35 hi=0.55 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "e03d1": "python run.py mev face=0 Y=-0.13 N=30 dt=0.01 lo=0.35 hi=0.55 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ecell0d4": "python run.py mev face=cell Y=0.21 N=15 dt=0.04 lo=0.02 hi=0.22 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "ecell0d2": "python run.py mev face=cell Y=0.21 N=20 dt=0.02 lo=0.02 hi=0.22 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ecell0d1": "python run.py mev face=cell Y=0.21 N=30 dt=0.01 lo=0.02 hi=0.22 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "rbw0": "python run.py mev face=bw r=1 Y=0.21 N=12 dt=0.02 lo=0.02 hi=0.32 M=6 es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "r00": "python run.py mev face=0 r=1 Y=0.21 N=12 dt=0.02 lo=0.02 hi=0.32 M=6 es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "rbw1": "python run.py mev face=bw r=1 Y=0.37 N=12 dt=0.02 lo=0.02 hi=0.32 M=6 es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "r01": "python run.py mev face=0 r=1 Y=0.37 N=12 dt=0.02 lo=0.02 hi=0.32 M=6 es=1e-6,1e-4,1e-3,1e-2 name=m"
+  },
+  "files": [
+   "g2.py",
+   "g2m.py",
+   "run.py",
+   "run0.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "89e307bc7984c50d020d8be0339b46d87869f0481c1b0094262979117de2884a",
+   "seat_commit": "468b83f2e294d755a772f9e90a9faa38bdf0cc4f",
+   "committed": "2026-12-25T02:53:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
