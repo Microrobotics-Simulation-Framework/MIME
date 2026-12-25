@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T09:55:14+00:00, committed before the probe ran: diag probe spint-0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "spint",
+  "arms": {
+   "E0": "mkdir -p out && python run.py E 0 out/E0.jsonl",
+   "B1": "mkdir -p out && python run.py B 1 out/B1.jsonl"
+  },
+  "files": [
+   "rig.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "627fc30cdff03c39c73de3ccc88300660a983dc991e748a684728d8f74b6b65d",
+   "seat_commit": "68470c33c74820f7591547b8fd6c22c20db4d9fe",
+   "committed": "2026-12-25T09:54:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
