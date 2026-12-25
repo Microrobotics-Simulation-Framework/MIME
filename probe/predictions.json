@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-25T07:40:30+00:00, committed before the probe ran: diag probe amove-g, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "gb1": "python film.py --name gb1 --body ball --rho 1 --travel 0.3 --into -0.2 --gap 0.15 --seed 11 --minutes 56",
+   "gb5": "python film.py --name gb5 --body ball --rho 5 --travel 0.3 --into -0.2 --gap 0.15 --seed 12 --minutes 56",
+   "gr1": "python film.py --name gr1 --body rod --rho 1 --travel 0.3 --into -0.2 --gap 0.15 --seed 13 --minutes 56",
+   "gr5": "python film.py --name gr5 --body rod --rho 5 --travel 0.3 --into -0.2 --gap 0.15 --seed 14 --minutes 56",
+   "gb5a": "python film.py --name gb5a --body ball --rho 5 --travel 10 --alpha 100 --into -0.2 --gap 0.15 --seed 15 --minutes 56",
+   "gr1a": "python film.py --name gr1a --body rod --rho 1 --travel 4 --alpha 100 --into -0.2 --gap 0.15 --seed 16 --minutes 56",
+   "gb1h": "python film.py --name gb1h --body ball --rho 1 --travel 0.3 --into -0.2 --gap 0.15 --seed 11 --minutes 56 --sub 2 --full 0",
+   "gb5h": "python film.py --name gb5h --body ball --rho 5 --travel 0.3 --into -0.2 --gap 0.15 --seed 12 --minutes 56 --sub 2 --full 0",
+   "gr1h": "python film.py --name gr1h --body rod --rho 1 --travel 0.3 --into -0.2 --gap 0.15 --seed 13 --minutes 56 --sub 2 --full 0",
+   "gr5h": "python film.py --name gr5h --body rod --rho 5 --travel 0.3 --into -0.2 --gap 0.15 --seed 14 --minutes 56 --sub 2 --full 0"
+  },
+  "files": [
+   "bx.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "film.py",
+   "gs.py",
+   "lf.py",
+   "light.py",
+   "mass.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "shape.py",
+   "solve.py",
+   "sp.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4d6550fdefaaa327433c62720a774585943001f9baaa00f1cf5f6ad486e6097e",
+   "seat_commit": "d4e45b2fe03a1fb6592dcb8352b7bf86d1099a9c",
+   "committed": "2026-12-25T07:40:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
