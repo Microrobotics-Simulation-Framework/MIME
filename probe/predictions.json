@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T07:54:46+00:00, committed before the probe ran: diag probe tip3-m, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tip3",
+  "arms": {
+   "isXk": "mkdir -p out && python infsup.py Xk > out/isXk.jsonl",
+   "isH": "mkdir -p out && python infsup.py H > out/isH.jsonl",
+   "isHs": "mkdir -p out && python infsup.py Hs > out/isHs.jsonl",
+   "isP": "mkdir -p out && python infsup.py P > out/isP.jsonl"
+  },
+  "files": [
+   "et3.py",
+   "et4.py",
+   "geo4.py",
+   "infsup.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2b278400861543e52ec5b2ba26e1d54452b6ecebea5a2e8768b3bc1d511dd91f",
+   "seat_commit": "f35f021abde35d098b12bdeb9e56e5fc12c14496",
+   "committed": "2026-12-25T07:54:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
