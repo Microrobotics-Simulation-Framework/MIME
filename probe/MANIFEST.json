@@ -1,0 +1,12 @@
+[
+ {
+  "path": "b3.py",
+  "sha256_local": "13bcd85d6a1b036c1f2cf3977393ebb7228d85ed69c597eb90dc8e8837d01b71",
+  "sha256_copied": "13bcd85d6a1b036c1f2cf3977393ebb7228d85ed69c597eb90dc8e8837d01b71"
+ },
+ {
+  "path": "rest.py",
+  "sha256_local": "0df11d1ed8aa7de0c516dd13309613d0204a0805615dcecdfd4fcb42610ebc91",
+  "sha256_copied": "0df11d1ed8aa7de0c516dd13309613d0204a0805615dcecdfd4fcb42610ebc91"
+ }
+]

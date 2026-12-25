@@ -1,0 +1,11 @@
+r106t	mkdir -p out && python rest.py 106 t out/r106t.jsonl 0.8 40
+r107l	mkdir -p out && python rest.py 107 l out/r107l.jsonl 0.8 40
+r107t	mkdir -p out && python rest.py 107 t out/r107t.jsonl 0.8 40
+r108l	mkdir -p out && python rest.py 108 l out/r108l.jsonl 0.8 40
+r108t	mkdir -p out && python rest.py 108 t out/r108t.jsonl 0.8 40
+r109l	mkdir -p out && python rest.py 109 l out/r109l.jsonl 0.8 40
+r109t	mkdir -p out && python rest.py 109 t out/r109t.jsonl 0.8 40
+r110l	mkdir -p out && python rest.py 110 l out/r110l.jsonl 0.8 40
+r110t	mkdir -p out && python rest.py 110 t out/r110t.jsonl 0.8 40
+r111l	mkdir -p out && python rest.py 111 l out/r111l.jsonl 0.8 40
+r112l	mkdir -p out && python rest.py 112 l out/r112l.jsonl 0.8 40
