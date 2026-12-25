@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T07:42:09+00:00, committed before the probe ran: diag probe layatt-t21, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "layatt",
+  "arms": {
+   "u": "python tilt3.py 4 oblique 0,1e-6 1e-2,1e-3 1e-4,1e-5 1e-4,1e-4",
+   "v": "python tilt3.py 4 oblique 1e-6,1e-7 1e-6,1e-6 1e-6,1e-5 1e-8,1e-8",
+   "a": "python tilt3.py 4 axis 1e-4,1e-5 1e-6,1e-7"
+  },
+  "files": [
+   "lay.py",
+   "lay3.py",
+   "t18.py",
+   "tilt3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c3c2ddb4c0381777f3cad03d2d0bb329918f99753aec2bf2f3c979bf6043340f",
+   "seat_commit": "7fb48666b6c204ab964c705ee9b143d2032e86c5",
+   "committed": "2026-12-25T07:41:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
