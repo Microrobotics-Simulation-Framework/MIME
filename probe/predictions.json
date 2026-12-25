@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-25T03:21:19+00:00, committed before the probe ran: diag probe s3face-4, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3face",
+  "arms": {
+   "l61a0n8": "python run.py ev seed=61 count=6 only=line lines=4 faces=0,bw arc=0 n=8 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l61a0n16": "python run.py ev seed=61 count=6 only=line lines=4 faces=0,bw arc=0 n=16 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l61a0n32": "python run.py ev seed=61 count=6 only=line lines=4 faces=0,bw arc=0 n=32 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l61a1n8": "python run.py ev seed=61 count=6 only=line lines=4 faces=0,bw arc=1 n=8 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l61a1n16": "python run.py ev seed=61 count=6 only=line lines=4 faces=0,bw arc=1 n=16 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l61a1n32": "python run.py ev seed=61 count=6 only=line lines=4 faces=0,bw arc=1 n=32 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l62a0n8": "python run.py ev seed=62 count=6 only=line lines=4 faces=0,bw arc=0 n=8 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l62a0n16": "python run.py ev seed=62 count=6 only=line lines=4 faces=0,bw arc=0 n=16 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l62a0n32": "python run.py ev seed=62 count=6 only=line lines=4 faces=0,bw arc=0 n=32 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l62a1n8": "python run.py ev seed=62 count=6 only=line lines=4 faces=0,bw arc=1 n=8 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l62a1n16": "python run.py ev seed=62 count=6 only=line lines=4 faces=0,bw arc=1 n=16 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "l62a1n32": "python run.py ev seed=62 count=6 only=line lines=4 faces=0,bw arc=1 n=32 es=1e-8,1e-7,1e-6,1e-5,1e-4,1e-3 name=l",
+   "ba": "python run.py ev seed=65 count=6 faces=0,bw arc=1 n=12 name=ba"
+  },
+  "files": [
+   "g2.py",
+   "g2m.py",
+   "run.py",
+   "run0.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2f45846afe863ee84b596052f920fa6d174d862d8174437d85e6eb052c06be6d",
+   "seat_commit": "2f456dbb0b7d3ebd63cee712ed61f3d7a9bd4495",
+   "committed": "2026-12-25T03:20:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
