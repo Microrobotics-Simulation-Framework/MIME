@@ -1,0 +1,15 @@
+disc0	python run.py ev disc 0 8
+disc8	python run.py ev disc 8 16
+disc16	python run.py ev disc 16 24
+disc24	python run.py ev disc 24 32
+disc32	python run.py ev disc 32 40
+box0	python run.py ev box 0 8
+box8	python run.py ev box 8 16
+box16	python run.py ev box 16 24
+box24	python run.py ev box 24 32
+box32	python run.py ev box 32 40
+plate0	python run.py ev plate 0 8
+plate8	python run.py ev plate 8 16
+plate16	python run.py ev plate 16 24
+plate24	python run.py ev plate 24 32
+plate32	python run.py ev plate 32 40

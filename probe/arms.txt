@@ -1,0 +1,15 @@
+disc0
+disc8
+disc16
+disc24
+disc32
+box0
+box8
+box16
+box24
+box32
+plate0
+plate8
+plate16
+plate24
+plate32
