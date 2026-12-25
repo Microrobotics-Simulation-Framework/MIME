@@ -1,0 +1,14 @@
+b0	mkdir -p out && python -W ignore score.py out/b0.jsonl 41397623 1000,29,89 P5/nP5/nP5c cross
+b1	mkdir -p out && python -W ignore score.py out/b1.jsonl 41397623 1003,41,101 P5/nP5/nP5c cross
+b2	mkdir -p out && python -W ignore score.py out/b2.jsonl 41397623 1005,44,104 P5/nP5/nP5c cross
+b3	mkdir -p out && python -W ignore score.py out/b3.jsonl 41397623 11,56,131 P5/nP5/nP5c cross
+b4	mkdir -p out && python -W ignore score.py out/b4.jsonl 41397623 14,74,134 P5/nP5/nP5c cross
+b5	mkdir -p out && python -W ignore score.py out/b5.jsonl 41397623 26,86,146 P5/nP5/nP5c cross
+g0	mkdir -p out && python -W ignore score.py out/g0.jsonl 41397623 7 nP5/nP5c place=30
+g1	mkdir -p out && python -W ignore score.py out/g1.jsonl 41397623 88 nP5/nP5c place=30
+g2	mkdir -p out && python -W ignore score.py out/g2.jsonl 41397623 71 nP5/nP5c place=30
+g3	mkdir -p out && python -W ignore score.py out/g3.jsonl 41397623 98 nP5/nP5c place=30
+g4	mkdir -p out && python -W ignore score.py out/g4.jsonl 41397623 16 nP5/nP5c place=30
+g5	mkdir -p out && python -W ignore score.py out/g5.jsonl 41397623 85 nP5/nP5c place=30
+g6	mkdir -p out && python -W ignore score.py out/g6.jsonl 41397623 10 nP5/nP5c place=30
+g7	mkdir -p out && python -W ignore score.py out/g7.jsonl 41397623 127 nP5/nP5c place=30
