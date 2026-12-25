@@ -1,0 +1,10 @@
+chanA
+chanB
+chanC
+slabA
+slabB
+boxA
+rndA
+birthA
+cornA
+tipA

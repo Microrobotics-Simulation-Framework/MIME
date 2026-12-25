@@ -1,0 +1,10 @@
+chanA	python -W ignore rw.py num chan 8 0 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.01,V:0.1,G:0.01,G:0.1 1,0.6,0.3,0.1 out.json
+chanB	python -W ignore rw.py num chan 8 0 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.01,V:0.1,G:0.01,G:0.1 0.03,0.01,0.003,0.001 out.json
+chanC	python -W ignore rw.py num chan 8 0.62 P,M,U:0.01,U:0.1,U:1,V:0.1,G:0.1 0.3,0.1,0.03,0.01,0.003,0.001 out.json
+slabA	python -W ignore rw.py num slab 8 0 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.1,G:0.1 0.5,1e-1,1e-2,1e-3,1e-4 out.json
+slabB	python -W ignore rw.py num slab 8 0 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.1,G:0.1 1e-5,1e-6,1e-7,1e-8,1e-9 out.json
+boxA	python -W ignore rw.py num box 8 0 P,M,U:0.1,U:1,V:0.1 0.5,1e-2,1e-4,1e-6,1e-8 out.json
+rndA	python -W ignore rw.py num rnd 8 0 P,M,U:0.1,U:1 0,1,2,3,4,5 out.json
+birthA	python -W ignore rw.py step birth 8 0-10 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.1,G:0.1 1e-6 out.json
+cornA	python -W ignore rw.py step corner 8 0-15 P,M,U:0.1,U:1,T:0.1,V:0.1 1e-6 out.json
+tipA	python -W ignore rw.py step tip 8 0-10 P,M,U:0.01,U:0.1,U:1,T:0.1,V:0.1 1e-6 out.json
