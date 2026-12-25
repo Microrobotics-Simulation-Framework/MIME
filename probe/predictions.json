@@ -1,0 +1,34 @@
+{
+ "written": "2026-12-25T03:44:29+00:00, committed before the probe ran: diag probe espin-s, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "espin",
+  "arms": {
+   "s1": "mkdir -p out && python cut2d.py out/s1.json rule=R2 n=12 spt=30 turns=1 body=disc drift=0.03 start=1 log=10"
+  },
+  "files": [
+   "cut2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1531afae7f98658c8688fc7c03b507320a694fc576b32aec7833e15908880627",
+   "seat_commit": "495a68b5355ea43375364d43b65d5eafecfb6907",
+   "committed": "2026-12-25T03:44:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
