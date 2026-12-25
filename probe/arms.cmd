@@ -1,0 +1,14 @@
+p00	python atk.py out.jsonl seed=835207 vert:5:1.00e-07 vert:5:2.51e-13
+p01	python atk.py out.jsonl seed=835207 vert:5:3.98e-08 vert:5:1.00e-13
+p02	python atk.py out.jsonl seed=835207 vert:5:1.58e-08 film:4:1.00e-03
+p03	python atk.py out.jsonl seed=835207 vert:5:6.31e-09 film:4:5.34e-04
+p04	python atk.py out.jsonl seed=835207 vert:5:2.51e-09 film:4:2.85e-04
+p05	python atk.py out.jsonl seed=835207 vert:5:1.00e-09 film:4:1.52e-04
+p06	python atk.py out.jsonl seed=835207 vert:5:3.98e-10 film:4:8.11e-05
+p07	python atk.py out.jsonl seed=835207 vert:5:1.58e-10 film:4:4.33e-05
+p08	python atk.py out.jsonl seed=835207 vert:5:6.31e-11 film:4:2.31e-05
+p09	python atk.py out.jsonl seed=835207 vert:5:2.51e-11 film:4:1.23e-05
+p10	python atk.py out.jsonl seed=835207 vert:5:1.00e-11 film:4:6.58e-06
+p11	python atk.py out.jsonl seed=835207 vert:5:3.98e-12 film:4:3.51e-06
+p12	python atk.py out.jsonl seed=835207 vert:5:1.58e-12 film:4:1.87e-06
+p13	python atk.py out.jsonl seed=835207 vert:5:6.31e-13 film:4:1.00e-06
