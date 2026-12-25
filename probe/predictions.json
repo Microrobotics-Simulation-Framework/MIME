@@ -1,0 +1,34 @@
+{
+ "written": "2026-12-25T06:30:54+00:00, committed before the probe ran: diag probe sol3d-conv, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sol3d",
+  "arms": {
+   "conv": "python conv.py | tee out_conv.txt"
+  },
+  "files": [
+   "conv.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "00825f468cc920dd4a1b60678f3e5348341d9abebd0c389739194f6a6430f1a7",
+   "seat_commit": "a51cb0c15419e3903637956c6b260485bab498b6",
+   "committed": "2026-12-25T06:19:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
