@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T03:17:17+00:00, committed before the probe ran: diag probe iform-t1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "t1",
+  "arms": {
+   "sa": "python runf.py sa sealed 8 0.3,0.03 0.37,0.05 P:none,HC:none,HC:bit,HC:face",
+   "sb": "python runf.py sb sealed 8 1e-3,1e-6 0.37,0.05 P:none,HC:none,HC:bit,HC:face",
+   "sc": "python runf.py sc sealed 16 0.3,1e-3 0.37 P:none,HC:none,HC:bit,HC:face",
+   "ta": "python runf.py ta tip 8 0.3 0.37 P:none,H:none,H:bit,H:face 0.623,0.624,0.624999,0.625001,0.626,0.627",
+   "tb": "python runf.py tb tip 8 0.3 0.05 P:none,H:none,H:bit,H:face 0.498,0.499,0.499999,0.500001,0.501,0.502",
+   "tc": "python runf.py tc tip 16 0.3 0.37 H:none,H:bit,H:face 0.623,0.624,0.624999,0.625001,0.626,0.627"
+  },
+  "files": [
+   "ewf.py",
+   "runf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "eaac6dbaca7cfadb22b609f1b07729433c6d05f20c670bbbacdab6f4b8d06c20",
+   "seat_commit": "1bbd3c3dab28f1e14e63e04151eeb29455f522b9",
+   "committed": "2026-12-25T03:14:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
