@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T01:50:03+00:00, committed before the probe ran: diag probe gbuild-3, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gbuild",
+  "arms": {
+   "v_vac_48": "python g1v.py vac 48 4,2,1,0.5 0.5,0.25,0.125",
+   "v_vac_96": "python g1v.py vac 96 4,2,1,0.5 0.5,0.25,0.125",
+   "v_bar-2_48": "python g1v.py bar-2 48 4,2,1,0.5 0.5,0.25,0.125",
+   "v_bar-2_96": "python g1v.py bar-2 96 4,2,1,0.5 0.5,0.25,0.125",
+   "v_bar-1000_48": "python g1v.py bar-1000 48 4,2,1,0.5 0.5,0.25,0.125",
+   "v_bar-1000_96": "python g1v.py bar-1000 96 4,2,1,0.5 0.5,0.25,0.125",
+   "v_gas-2_48": "python g1v.py gas-2 48 4,2,1,0.5 0.5,0.25,0.125",
+   "v_gas-2_96": "python g1v.py gas-2 96 4,2,1,0.5 0.5,0.25,0.125",
+   "v_porous-2_48": "python g1v.py porous-2 48 4,2,1,0.5 0.5,0.25,0.125",
+   "v_porous-2_96": "python g1v.py porous-2 96 4,2,1,0.5 0.5,0.25,0.125",
+   "v_wall-2_48": "python g1v.py wall-2 48 4,2,1,0.5 0.5,0.25,0.125",
+   "v_wall-2_96": "python g1v.py wall-2 96 4,2,1,0.5 0.5,0.25,0.125"
+  },
+  "files": [
+   "g1d.py",
+   "g1v.py",
+   "t1d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3f57f1f549a8ae4b5e5afaf439dc0498fdbcc64d821dc2f54161c72a684002b0",
+   "seat_commit": "3dbf1efd19f7c126da68e03a90699258f8fde1b4",
+   "committed": "2026-12-25T01:49:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
