@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-25T01:48:43+00:00, committed before the probe ran: diag probe s5f32-rep, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "rp7_0d03": "mkdir -p out && python -W ignore repair.py p7_0.03 out/p7_0.03.json",
+   "rp14_0d01": "mkdir -p out && python -W ignore repair.py p14_0.01 out/p14_0.01.json",
+   "rn8": "mkdir -p out && python -W ignore repair.py n8 out/n8.json",
+   "rn11": "mkdir -p out && python -W ignore repair.py n11 out/n11.json",
+   "rn17": "mkdir -p out && python -W ignore repair.py n17 out/n17.json",
+   "rn19": "mkdir -p out && python -W ignore repair.py n19 out/n19.json",
+   "rn21": "mkdir -p out && python -W ignore repair.py n21 out/n21.json",
+   "rn9": "mkdir -p out && python -W ignore repair.py n9 out/n9.json",
+   "rxe_z": "mkdir -p out && python -W ignore repair.py xe_z out/xe_z.json",
+   "rxe_m9": "mkdir -p out && python -W ignore repair.py xe_m9 out/xe_m9.json",
+   "rxe_m6": "mkdir -p out && python -W ignore repair.py xe_m6 out/xe_m6.json",
+   "rxe_m3": "mkdir -p out && python -W ignore repair.py xe_m3 out/xe_m3.json",
+   "rxa_z": "mkdir -p out && python -W ignore repair.py xa_z out/xa_z.json",
+   "rxa_p3": "mkdir -p out && python -W ignore repair.py xa_p3 out/xa_p3.json",
+   "rp0_0d03": "mkdir -p out && python -W ignore repair.py p0_0.03 out/p0_0.03.json",
+   "rp3_0d01": "mkdir -p out && python -W ignore repair.py p3_0.01 out/p3_0.01.json"
+  },
+  "files": [
+   "case.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "repair.py",
+   "single.py",
+   "stages.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fd534343903b3bb9bb566b8e2445b29276203468e57e600d11d2ff34630c60c9",
+   "seat_commit": "8b88cc0078552ed04e7a45dc4b4fb1fbfa2170b4",
+   "committed": "2026-12-25T01:46:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
