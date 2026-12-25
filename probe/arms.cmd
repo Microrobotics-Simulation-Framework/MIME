@@ -1,0 +1,10 @@
+k0	python -B form.py out/k0.jsonl k3 0 10
+k1	python -B form.py out/k1.jsonl k3 1 10
+k2	python -B form.py out/k2.jsonl k3 2 10
+k3	python -B form.py out/k3.jsonl k3 3 10
+k4	python -B form.py out/k4.jsonl k3 4 10
+k5	python -B form.py out/k5.jsonl k3 5 10
+k6	python -B form.py out/k6.jsonl k3 6 10
+k7	python -B form.py out/k7.jsonl k3 7 10
+k8	python -B form.py out/k8.jsonl k3 8 10
+k9	python -B form.py out/k9.jsonl k3 9 10
