@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-25T07:03:11+00:00, committed before the probe ran: diag probe tip3-h, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tip3",
+  "arms": {
+   "r881": "python run4.py r881 tipe 8 0.3 Xbr 10 81",
+   "r882": "python run4.py r882 tipe 8 0.3 Xbr 10 82",
+   "r8thin": "python run4.py r8thin tipe 8 0.001 Xbr 10 83",
+   "r1684": "python run4.py r1684 tipe 16 0.3 Xbr 5 84",
+   "r1685": "python run4.py r1685 tipe 16 0.3 Xbr 5 85",
+   "r8k": "python run4.py r8k tipe 8 0.3 Xbr0 10 81",
+   "rcv8": "python run4.py rcv8 conv 8 H,Xbr",
+   "rcv16": "python run4.py rcv16 conv 16 H,Xbr",
+   "rcv32": "NQ=7 python run4.py rcv32 conv 32 Xbr",
+   "rpa8": "python run4.py rpa8 path 8 0.3 Xbr 0.37",
+   "rpa16": "python run4.py rpa16 path 16 0.3 Xbr 0.37",
+   "rim8": "python run4.py rim8 imp 8 0.3 Xbr 2 61",
+   "rim16": "python run4.py rim16 imp 16 0.3 Xbr 1 63",
+   "rse8a": "python run4.py rse8a sealed 8 0.3 0.13,0.37,0.61 H,Hq,HqC",
+   "rse8b": "python run4.py rse8b sealed 8 0.001 0.13,0.37,0.61 H,Hq,HqC",
+   "rse16": "python run4.py rse16 sealed 16 0.3 0.13,0.37,0.61 H,Hq,HqC",
+   "rlaXbr": "python run4.py rlaXbr lat 8 0.3 Xbr 6 91",
+   "rlaH": "python run4.py rlaH lat 8 0.3 H 6 91",
+   "rlaXbr0": "python run4.py rlaXbr0 lat 8 0.3 Xbr0 6 91",
+   "rlaHr": "python run4.py rlaHr lat 8 0.3 Hr 6 91",
+   "rlaHv": "python run4.py rlaHv lat 8 0.3 Hv 6 91"
+  },
+  "files": [
+   "et3.py",
+   "geo3.py",
+   "run4.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6d0affd249adb919b9227c7a72b7331d96a61046f57f646e67b16dcb0ad7e5ad",
+   "seat_commit": "1b0ffa6e67488e00396a41e32923ffa8780e83cd",
+   "committed": "2026-12-25T07:01:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
