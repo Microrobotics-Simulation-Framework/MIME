@@ -1,0 +1,15 @@
+w00	SEED=31634 timeout 3400 python -W ignore join.py W0 --arms old,J,K,L,KL; true
+w01	SEED=31634 timeout 3400 python -W ignore join.py W1 --arms old,J,K,L,KL; true
+w02	SEED=31634 timeout 3400 python -W ignore join.py W2 --arms old,J,K,L,KL; true
+w03	SEED=31634 timeout 3400 python -W ignore join.py W3 --arms old,J,K,L,KL; true
+w04	SEED=31634 timeout 3400 python -W ignore join.py W4 --arms old,J,K,L,KL; true
+w05	SEED=31634 timeout 3400 python -W ignore join.py W5 --arms old,J,K,L,KL; true
+w06	SEED=31634 timeout 3400 python -W ignore join.py W6 --arms old,J,K,L,KL; true
+w07	SEED=31634 timeout 3400 python -W ignore join.py W7 --arms old,J,K,L,KL; true
+w08	SEED=31634 timeout 3400 python -W ignore join.py W8 --arms old,J,K,L,KL; true
+w09	SEED=31634 timeout 3400 python -W ignore join.py W9 --arms old,J,K,L,KL; true
+w10	SEED=31634 timeout 3400 python -W ignore join.py W10 --arms old,J,K,L,KL; true
+w11	SEED=31634 timeout 3400 python -W ignore join.py W11 --arms old,J,K,L,KL; true
+w12	SEED=31634 timeout 3400 python -W ignore join.py W12 --arms old,J,K,L,KL; true
+w13	SEED=31634 timeout 3400 python -W ignore join.py W13 --arms old,J,K,L,KL; true
+w14	SEED=31634 timeout 3400 python -W ignore join.py W14 --arms old,J,K,L,KL; true
