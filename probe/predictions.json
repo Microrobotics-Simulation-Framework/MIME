@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-25T03:18:42+00:00, committed before the probe ran: diag probe refbi-e, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refbi",
+  "arms": {
+   "cap0": "mkdir -p out && python run.py capsule_03_0 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py capsule_01_0 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py capsule_003_0 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py capsule_001_0 4:2:1 6:2:1 6:1.4:1 8:2:1",
+   "cap1": "mkdir -p out && python run.py capsule_03_1 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py capsule_01_1 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py capsule_003_1 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py capsule_001_1 4:2:1 6:2:1 6:1.4:1 8:2:1",
+   "ell0": "mkdir -p out && python run.py ellipsoid_03_0 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py ellipsoid_01_0 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py ellipsoid_003_0 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py ellipsoid_001_0 4:2:1 6:2:1 6:1.4:1 8:2:1",
+   "ell1": "mkdir -p out && python run.py ellipsoid_03_1 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py ellipsoid_01_1 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py ellipsoid_003_1 4:2:1 6:2:1 6:1.4:1 8:2:1 && python run.py ellipsoid_001_1 4:2:1 6:2:1 6:1.4:1 8:2:1",
+   "boxa0": "mkdir -p out && python run.py box_03_0 4:2:1 6:2:1 6:1.4:1 8:2:1 5:2:2 7:2:2 && python run.py box_01_0 4:2:1 6:2:1 6:1.4:1 8:2:1 5:2:2 7:2:2",
+   "boxb0": "mkdir -p out && python run.py box_003_0 4:2:1 6:2:1 6:1.4:1 8:2:1 5:2:2 7:2:2 && python run.py box_001_0 4:2:1 6:2:1 6:1.4:1 8:2:1 5:2:2 7:2:2",
+   "two0": "mkdir -p out && python run.py two_03_0 4:2:1 6:2:1 6:1.4:1 8:2:1 8:1.4:1 && python run.py two_01_0 4:2:1 6:2:1 6:1.4:1 8:2:1 8:1.4:1 && python run.py two_003_0 4:2:1 6:2:1 6:1.4:1 8:2:1 8:1.4:1 && python run.py two_001_0 4:2:1 6:2:1 6:1.4:1 8:2:1 8:1.4:1",
+   "boxa1": "mkdir -p out && python run.py box_03_1 4:2:1 6:2:1 6:1.4:1 8:2:1 5:2:2 7:2:2 && python run.py box_01_1 4:2:1 6:2:1 6:1.4:1 8:2:1 5:2:2 7:2:2",
+   "boxb1": "mkdir -p out && python run.py box_003_1 4:2:1 6:2:1 6:1.4:1 8:2:1 5:2:2 7:2:2 && python run.py box_001_1 4:2:1 6:2:1 6:1.4:1 8:2:1 5:2:2 7:2:2",
+   "ctl": "mkdir -p out && python run.py capsule_01_0 6:2:1:0.001 && python run.py two_01_0 6:2:1:0.001 && python run.py ellipsoid_01_0 6:2:1:0.001 && python run.py c_ball_01 8:2:1:0.001 && python run.py box_01_0 6:2:1:0.001 && python run.py rods_1_1_r016 6:3:1:0.001",
+   "r11": "mkdir -p out && python run.py rods_1_1_r016 4:2:1 6:2:1 5:1.4:1 6:3:1 8:3:1 && python run.py rods_2_1_r016 4:2:1 6:2:1 6:3:1 8:3:1 && python run.py rods_1_1_r008 4:2:1 6:2:1 6:3:1 8:3:1",
+   "tube": "mkdir -p out && python run.py tube 6:2:1 8:2:1 6:2:2 8:2:2 && python run.py tube,rc=.9 6:2:1 8:2:1"
+  },
+  "files": [
+   "bi.py",
+   "run.py",
+   "scenes.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "edd86f2dc4bc7a5eae4fa84bbae82f3d77b1849cff7f1ee5dc4b35c6b57a1b22",
+   "seat_commit": "f1a429db1f0cde25221af96398e3d1b67dca736d",
+   "committed": "2026-12-25T03:07:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
