@@ -1,0 +1,152 @@
+[
+ {
+  "path": "box.py",
+  "sha256_local": "874d55079f93a45051d9985824f1d2fec720991bf7a2d9da3634a79531c22dd2",
+  "sha256_copied": "874d55079f93a45051d9985824f1d2fec720991bf7a2d9da3634a79531c22dd2"
+ },
+ {
+  "path": "bx.py",
+  "sha256_local": "b8508d8df5048546ac8179d58d215ce7d0104767d0ad4e3a8c7a27f4f5296dbe",
+  "sha256_copied": "b8508d8df5048546ac8179d58d215ce7d0104767d0ad4e3a8c7a27f4f5296dbe"
+ },
+ {
+  "path": "cases3.py",
+  "sha256_local": "c73d8843fe32c041c8c468faff8f3d21e50e94eb053d343a34e497e593151e7b",
+  "sha256_copied": "c73d8843fe32c041c8c468faff8f3d21e50e94eb053d343a34e497e593151e7b"
+ },
+ {
+  "path": "casetab.py",
+  "sha256_local": "06e0c0ec15b54cc560457574a5fb7acba8e2b8a1cb74fc9afb9a761886ef059e",
+  "sha256_copied": "06e0c0ec15b54cc560457574a5fb7acba8e2b8a1cb74fc9afb9a761886ef059e"
+ },
+ {
+  "path": "core.py",
+  "sha256_local": "b5f3d724125e7455635eb687234da0c982cf689f9a715d2d2567c54ad082ccc5",
+  "sha256_copied": "b5f3d724125e7455635eb687234da0c982cf689f9a715d2d2567c54ad082ccc5"
+ },
+ {
+  "path": "dd.py",
+  "sha256_local": "403078756ed248e749f18976977cfb1bdb4787fdca429911c6934f6ed16a0f22",
+  "sha256_copied": "403078756ed248e749f18976977cfb1bdb4787fdca429911c6934f6ed16a0f22"
+ },
+ {
+  "path": "dev.py",
+  "sha256_local": "287addc6996a111d8369cf8f32a50cdd957cb3536ad7cdaae418fdf0a9ad192e",
+  "sha256_copied": "287addc6996a111d8369cf8f32a50cdd957cb3536ad7cdaae418fdf0a9ad192e"
+ },
+ {
+  "path": "dev2.py",
+  "sha256_local": "27f58126d89762f3784321046552e056060bca511b8a3b1c29953182d11378cf",
+  "sha256_copied": "27f58126d89762f3784321046552e056060bca511b8a3b1c29953182d11378cf"
+ },
+ {
+  "path": "dg.py",
+  "sha256_local": "ca067125875a3afefeee8304816588132ed8ad9c6a4e66eb893662707b2870e2",
+  "sha256_copied": "ca067125875a3afefeee8304816588132ed8ad9c6a4e66eb893662707b2870e2"
+ },
+ {
+  "path": "dv.py",
+  "sha256_local": "6c6ca6cbea4831ec10e7dadc874660691151a61ee006dfa9ad5dd3e74abf1d70",
+  "sha256_copied": "6c6ca6cbea4831ec10e7dadc874660691151a61ee006dfa9ad5dd3e74abf1d70"
+ },
+ {
+  "path": "f1.py",
+  "sha256_local": "1d6626245f7580b49b5410f22244084814cc0b7bb3cc1200f71baf3b98b40022",
+  "sha256_copied": "1d6626245f7580b49b5410f22244084814cc0b7bb3cc1200f71baf3b98b40022"
+ },
+ {
+  "path": "fc.py",
+  "sha256_local": "d615602e3e3a87865d7c672441780e10083a71ebe29fafc96126454ffaf31427",
+  "sha256_copied": "d615602e3e3a87865d7c672441780e10083a71ebe29fafc96126454ffaf31427"
+ },
+ {
+  "path": "fd.py",
+  "sha256_local": "80065d42308bfcf3cfd8d1599bfedd53e0ebadbb9ea6add254a4339be128cb8a",
+  "sha256_copied": "80065d42308bfcf3cfd8d1599bfedd53e0ebadbb9ea6add254a4339be128cb8a"
+ },
+ {
+  "path": "flow.py",
+  "sha256_local": "91a4767ec9001fca7dc815748b09642e7f432671e0ff110329ced09ad3face4c",
+  "sha256_copied": "91a4767ec9001fca7dc815748b09642e7f432671e0ff110329ced09ad3face4c"
+ },
+ {
+  "path": "gcase.py",
+  "sha256_local": "2e34ae98b632f1f77e6496cef8a0ea05c34c6681d6a11b45213b7ff3cad2ef10",
+  "sha256_copied": "2e34ae98b632f1f77e6496cef8a0ea05c34c6681d6a11b45213b7ff3cad2ef10"
+ },
+ {
+  "path": "gs.py",
+  "sha256_local": "a90bd4c2abfa5e7eb4e5c343b014f38a9a1e17acd8c904f2c3a19cc24ff31e1b",
+  "sha256_copied": "a90bd4c2abfa5e7eb4e5c343b014f38a9a1e17acd8c904f2c3a19cc24ff31e1b"
+ },
+ {
+  "path": "leafsys.py",
+  "sha256_local": "e4498877694373e197c672532739b34c71b933ff30f9a7ae76b4ec6f48ad9a89",
+  "sha256_copied": "e4498877694373e197c672532739b34c71b933ff30f9a7ae76b4ec6f48ad9a89"
+ },
+ {
+  "path": "lf.py",
+  "sha256_local": "a0e763297db286b94af78ee39a21b79883a5f6ff3ef67d12982e16b0ee361aaa",
+  "sha256_copied": "a0e763297db286b94af78ee39a21b79883a5f6ff3ef67d12982e16b0ee361aaa"
+ },
+ {
+  "path": "mg.py",
+  "sha256_local": "77214f2e1bf374de857273473e37402f23299f132003dd68e4737891f140c87f",
+  "sha256_copied": "77214f2e1bf374de857273473e37402f23299f132003dd68e4737891f140c87f"
+ },
+ {
+  "path": "mg2.py",
+  "sha256_local": "dea249daa527f2624e1af36f7e51a0a3d10bbec51c2706eeff3208b379b809b1",
+  "sha256_copied": "dea249daa527f2624e1af36f7e51a0a3d10bbec51c2706eeff3208b379b809b1"
+ },
+ {
+  "path": "mot.py",
+  "sha256_local": "14f665db3e7358ed609d69fc33680bf63a098b595e59d411b681a3f6015a1778",
+  "sha256_copied": "14f665db3e7358ed609d69fc33680bf63a098b595e59d411b681a3f6015a1778"
+ },
+ {
+  "path": "poses.py",
+  "sha256_local": "ac297dee225e2058ca03c36ed9428c18a5bd55fa725a45b7687d3caa09a981be",
+  "sha256_copied": "ac297dee225e2058ca03c36ed9428c18a5bd55fa725a45b7687d3caa09a981be"
+ },
+ {
+  "path": "refs.py",
+  "sha256_local": "c2e85629e4a3ac9464c41c87177a5104fde924b7fd6dcc90ba4fac3388ff5ac2",
+  "sha256_copied": "c2e85629e4a3ac9464c41c87177a5104fde924b7fd6dcc90ba4fac3388ff5ac2"
+ },
+ {
+  "path": "rigs3.json",
+  "sha256_local": "5cdf839b6489060db997e99f093be9bfe76d722f4b00a1c2748798b2fd80ac7e",
+  "sha256_copied": "5cdf839b6489060db997e99f093be9bfe76d722f4b00a1c2748798b2fd80ac7e"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "17213e3038fe5f342a777b83e47f9d6b0da5feccb81f1c243c57b34aa703ead0",
+  "sha256_copied": "17213e3038fe5f342a777b83e47f9d6b0da5feccb81f1c243c57b34aa703ead0"
+ },
+ {
+  "path": "run3.py",
+  "sha256_local": "990ef305b960af6c0deaab82ad1f8ccfb2add4a089765a723d65548029d4cd1a",
+  "sha256_copied": "990ef305b960af6c0deaab82ad1f8ccfb2add4a089765a723d65548029d4cd1a"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "ece5a5d7949645258209e511d41739e778389792a9ac1a3d48cd5b95fa59a8b3",
+  "sha256_copied": "ece5a5d7949645258209e511d41739e778389792a9ac1a3d48cd5b95fa59a8b3"
+ },
+ {
+  "path": "sp.py",
+  "sha256_local": "668deb318f6518f1d4920110f8de0410858111f9e26b5b482b6868725ab85f06",
+  "sha256_copied": "668deb318f6518f1d4920110f8de0410858111f9e26b5b482b6868725ab85f06"
+ },
+ {
+  "path": "space.py",
+  "sha256_local": "668b758e05b339351d3e0184e5ddcc5d64e6acf1979712cf785e7a9fc10da4d1",
+  "sha256_copied": "668b758e05b339351d3e0184e5ddcc5d64e6acf1979712cf785e7a9fc10da4d1"
+ },
+ {
+  "path": "truth.py",
+  "sha256_local": "7168a02c86645d8022f31b84a90cc779ed0f66259142a95aa55a65b0e70548ea",
+  "sha256_copied": "7168a02c86645d8022f31b84a90cc779ed0f66259142a95aa55a65b0e70548ea"
+ }
+]
