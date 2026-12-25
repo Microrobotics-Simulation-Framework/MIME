@@ -1,0 +1,91 @@
+{
+ "written": "2026-12-25T13:08:54+00:00, committed before the probe ran: diag probe jpeak-m, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r0": "python -W ignore lpeak.py out y:2 lean ; python -W ignore lpeak.py out y:2 old ; python -W ignore lpeak.py out y:2 wet ; python -W ignore lpeak.py out y:2 lean --tag _2 ; LEAN_TRIM=0 python -W ignore lpeak.py out y:2 lean --settle 0 --tag _plain ; python -W ignore lpeak.py out y:2 old --settle 0 --tag _plain",
+   "l0": "python -W ignore lpeak.py out y:2 old --traced ; python -W ignore lpeak.py out y:2 lean --traced",
+   "r1": "python -W ignore lpeak.py out d:g003_028 lean ; python -W ignore lpeak.py out d:g003_028 old ; python -W ignore lpeak.py out d:g003_028 wet ; python -W ignore lpeak.py out d:g003_028 lean --tag _2 ; LEAN_TRIM=0 python -W ignore lpeak.py out d:g003_028 lean --settle 0 --tag _plain ; python -W ignore lpeak.py out d:g003_028 old --settle 0 --tag _plain",
+   "l1": "python -W ignore lpeak.py out d:g003_028 old --traced ; python -W ignore lpeak.py out d:g003_028 lean --traced",
+   "r2": "python -W ignore lpeak.py out y:14 lean ; python -W ignore lpeak.py out y:14 old ; python -W ignore lpeak.py out y:14 wet ; python -W ignore lpeak.py out y:14 lean --tag _2 ; LEAN_TRIM=0 python -W ignore lpeak.py out y:14 lean --settle 0 --tag _plain ; python -W ignore lpeak.py out y:14 old --settle 0 --tag _plain",
+   "l2": "python -W ignore lpeak.py out y:14 old --traced ; python -W ignore lpeak.py out y:14 lean --traced",
+   "r3": "python -W ignore lpeak.py out y:20 lean ; python -W ignore lpeak.py out y:20 old ; python -W ignore lpeak.py out y:20 wet ; python -W ignore lpeak.py out y:20 lean --tag _2 ; LEAN_TRIM=0 python -W ignore lpeak.py out y:20 lean --settle 0 --tag _plain ; python -W ignore lpeak.py out y:20 old --settle 0 --tag _plain",
+   "l3": "python -W ignore lpeak.py out y:20 old --traced ; python -W ignore lpeak.py out y:20 lean --traced",
+   "r4": "python -W ignore lpeak.py out o:330:7 lean ; python -W ignore lpeak.py out o:330:7 old ; python -W ignore lpeak.py out o:330:7 wet ; python -W ignore lpeak.py out o:330:7 lean --tag _2 ; LEAN_TRIM=0 python -W ignore lpeak.py out o:330:7 lean --settle 0 --tag _plain ; python -W ignore lpeak.py out o:330:7 old --settle 0 --tag _plain",
+   "l4": "python -W ignore lpeak.py out o:330:7 old --traced ; python -W ignore lpeak.py out o:330:7 lean --traced",
+   "r5": "python -W ignore lpeak.py out o:331:7 lean ; python -W ignore lpeak.py out o:331:7 old ; python -W ignore lpeak.py out o:331:7 wet ; python -W ignore lpeak.py out o:331:7 lean --tag _2 ; LEAN_TRIM=0 python -W ignore lpeak.py out o:331:7 lean --settle 0 --tag _plain ; python -W ignore lpeak.py out o:331:7 old --settle 0 --tag _plain",
+   "l5": "python -W ignore lpeak.py out o:331:7 old --traced ; python -W ignore lpeak.py out o:331:7 lean --traced",
+   "h": "python -W ignore lpeak.py out y:2 lean --limit 2 --tag _h0 ; python -W ignore lpeak.py out y:2 lean --limit 2 --plant 1e8 --tag _h1 ; python -W ignore lpeak.py out y:2 lean --limit 2 --traced --tag _h0 ; python -W ignore lpeak.py out y:2 lean --limit 2 --traced --plant 1e8 --tag _h1"
+  },
+  "files": [
+   "boxrig.py",
+   "cases.json",
+   "cases.py",
+   "core.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "gmap.py",
+   "graph.py",
+   "join.py",
+   "lean.py",
+   "levels.py",
+   "loop.py",
+   "lpeak.py",
+   "lu.py",
+   "own.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "slots.py",
+   "space.py",
+   "store.py",
+   "wdisc.py",
+   "wslots.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dd942ab0c5b2318376659d7d395d86f6b79c7d8dfa5d3f2b65d7bb82f048d87f",
+   "seat_commit": "6339e14252d682f087dc18cd2826616900152876",
+   "committed": "2026-12-25T13:08:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
