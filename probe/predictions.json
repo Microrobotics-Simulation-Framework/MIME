@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T02:44:04+00:00, committed before the probe ran: diag probe b3att-r0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3att",
+  "arms": {
+   "r0": "mkdir -p out && python rest.py 101 l out/r0.jsonl 0.1 4"
+  },
+  "files": [
+   "b3.py",
+   "rest.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c335a3f93498b75fd9ae20f32b1d60f0077bde58be8aa4422ce7706ab4ed80b0",
+   "seat_commit": "746c2c428a44f90ef8ebbba8615f53d6d891061c",
+   "committed": "2026-12-25T02:44:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
