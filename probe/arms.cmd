@@ -1,0 +1,9 @@
+b15	SKIP=5 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out B:1 none lean,.1,2,.1; true
+b14	SKIP=4 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out B:1 none lean,.1,2,.1; true
+b13	SKIP=3 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out B:1 none lean,.1,2,.1; true
+b12	SKIP=2 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out B:1 none lean,.1,2,.1; true
+b26	SKIP=6 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out B:2 none lean,.1,2,.1; true
+b24	SKIP=4 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out B:2 none lean,.1,2,.1; true
+b22	SKIP=2 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out B:2 none lean,.1,2,.1; true
+f31	SKIP=1 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out F:3 none lean,.1,2,.1; true
+f30	SKIP=0 BOTH=0 LIMIT=120 timeout 2400 python -W ignore run.py out F:3 none lean,.1,2,.1; true
