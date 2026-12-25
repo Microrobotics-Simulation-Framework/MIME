@@ -1,0 +1,5 @@
+a00	python runp.py rest fir00,fir05,fir10,fir15,fir20,slr03,slr08,slr13,slr18,slr23,edr04,edr09,thr00,thr05,thr10,thr15,clr02,clr07,bir02,bir07,ror04,ror09,por04,mar01,mar06,mar11,mar16,tir01,tir06,tir11 2
+a01	python runp.py rest fir01,fir06,fir11,fir16,fir21,slr04,slr09,slr14,slr19,edr00,edr05,edr10,thr01,thr06,thr11,thr16,clr03,clr08,bir03,ror00,ror05,por00,por05,mar02,mar07,mar12,mar17,tir02,tir07,tir12 2
+a02	python runp.py rest fir02,fir07,fir12,fir17,slr00,slr05,slr10,slr15,slr20,edr01,edr06,edr11,thr02,thr07,thr12,thr17,clr04,clr09,bir04,ror01,ror06,por01,por06,mar03,mar08,mar13,mar18,tir03,tir08,tir13 2
+a03	python runp.py rest fir03,fir08,fir13,fir18,slr01,slr06,slr11,slr16,slr21,edr02,edr07,edr12,thr03,thr08,thr13,clr00,clr05,bir00,bir05,ror02,ror07,por02,por07,mar04,mar09,mar14,mar19,tir04,tir09,tir14 2
+a04	python runp.py rest fir04,fir09,fir14,fir19,slr02,slr07,slr12,slr17,slr22,edr03,edr08,edr13,thr04,thr09,thr14,clr01,clr06,bir01,bir06,ror03,ror08,por03,mar00,mar05,mar10,mar15,tir00,tir05,tir10,tir15 2
