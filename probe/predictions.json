@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-25T22:25:23+00:00, committed before the probe ran: diag probe r4upx-a, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a0": "mkdir -p out && python d3.py s04 --fast --limit 80; python d3.py s01 --fast --limit 80; python d3.py t05 --fast --limit 80",
+   "a1": "mkdir -p out && python d3.py s05 --fast --limit 80; python d3.py s06 --fast --limit 80; python d3.py t06 --fast --limit 80",
+   "a2": "mkdir -p out && python d3.py s10 --fast --limit 80; python d3.py s07 --fast --limit 80; python d3.py t07 --fast --limit 80",
+   "a3": "mkdir -p out && python d3.py s11 --fast --limit 80; python d3.py w00 --fast --limit 80; python d3.py t08 --fast --limit 80",
+   "a4": "mkdir -p out && python d3.py w04 --fast --limit 80; python d3.py w01 --fast --limit 80; python d3.py t09 --fast --limit 80",
+   "a5": "mkdir -p out && python d3.py w05 --fast --limit 80; python d3.py e01 --fast --limit 80; python d3.py t10 --fast --limit 80",
+   "a6": "mkdir -p out && python d3.py e05 --fast --limit 80; python d3.py e03 --fast --limit 80; python d3.py r00 --fast --limit 80",
+   "a7": "mkdir -p out && python d3.py s03 --fast --limit 80; python d3.py e07 --fast --limit 80; python d3.py r02 --fast --limit 80",
+   "a8": "mkdir -p out && python d3.py s08 --fast --limit 80; python d3.py e10 --fast --limit 80; python d3.py r03 --fast --limit 80",
+   "a9": "mkdir -p out && python d3.py s09 --fast --limit 80; python d3.py t01 --fast --limit 80; python d3.py r04 --fast --limit 80",
+   "a10": "mkdir -p out && python d3.py w02 --fast --limit 80; python d3.py t04 --fast --limit 80; python d3.py r05 --fast --limit 80",
+   "a11": "mkdir -p out && python d3.py w03 --fast --limit 80; python d3.py t11 --fast --limit 80; python d3.py r06 --fast --limit 80",
+   "a12": "mkdir -p out && python d3.py e02 --fast --limit 80; python d3.py r12 --fast --limit 80; python d3.py r07 --fast --limit 80",
+   "a13": "mkdir -p out && python d3.py e04 --fast --limit 80; python d3.py l01 --fast --limit 80; python d3.py r08 --fast --limit 80",
+   "a14": "mkdir -p out && python d3.py e08 --fast --limit 80; python d3.py l04 --fast --limit 80; python d3.py r09 --fast --limit 80",
+   "a15": "mkdir -p out && python d3.py e11 --fast --limit 80; python d3.py l07 --fast --limit 80; python d3.py r10 --fast --limit 80",
+   "a16": "mkdir -p out && python d3.py t02 --fast --limit 80; python d3.py l10 --fast --limit 80; python d3.py r11 --fast --limit 80",
+   "a17": "mkdir -p out && python d3.py l00 --fast --limit 80; python d3.py e00 --fast --limit 80; python d3.py l02 --fast --limit 80",
+   "a18": "mkdir -p out && python d3.py l03 --fast --limit 80; python d3.py e06 --fast --limit 80; python d3.py l05 --fast --limit 80",
+   "a19": "mkdir -p out && python d3.py l06 --fast --limit 80; python d3.py e09 --fast --limit 80; python d3.py l08 --fast --limit 80",
+   "a20": "mkdir -p out && python d3.py l09 --fast --limit 80; python d3.py t00 --fast --limit 80; python d3.py l11 --fast --limit 80",
+   "a21": "mkdir -p out && python d3.py s00 --fast --limit 80; python d3.py t03 --fast --limit 80"
+  },
+  "files": [
+   "ans.py",
+   "bi.py",
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "runbi.py",
+   "runbx.py",
+   "scenes.json",
+   "upper3.py",
+   "upx.py",
+   "wall3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f3ed8944215c345268a2126850ac4bf03772fb868c49b356a841a65f48f9da1b",
+   "seat_commit": "2d7ea240fc76fc93c8063e514441501d98250d92",
+   "committed": "2026-12-25T22:15:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
