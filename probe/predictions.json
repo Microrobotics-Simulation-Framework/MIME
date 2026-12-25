@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T10:17:17+00:00, committed before the probe ran: diag probe levatt-c, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "levatt",
+  "arms": {
+   "in1000": "python arm.py in1000.jsonl sweep 1000 side=in forms=snap,klin,kc1,kflat,blklin,blkc1,blkflat",
+   "out1000": "python arm.py out1000.jsonl sweep 1000 side=out forms=snap,klin,kc1,kflat,blklin,blkc1,blkflat",
+   "in100": "python arm.py in100.jsonl sweep 100 side=in forms=snap,klin,kc1,kflat,blklin,blkc1,blkflat",
+   "out100": "python arm.py out100.jsonl sweep 100 side=out forms=snap,klin,kc1,kflat,blklin,blkc1,blkflat",
+   "in1000x": "python arm.py in1000x.jsonl sweep 1000 side=in n=5120 forms=kc1,blkc1,blkflat",
+   "in1000y": "python arm.py in1000y.jsonl sweep 1000 side=in n=5120 forms=klin,blklin,kflat",
+   "out1000x": "python arm.py out1000x.jsonl sweep 1000 side=out n=5120 forms=kc1,blkc1,blkflat",
+   "out1000y": "python arm.py out1000y.jsonl sweep 1000 side=out n=5120 forms=klin,blklin,kflat",
+   "eb": "python arm.py eb.jsonl energy 1000 n=5,20,80,320 forms=blklin,blkc1,blkflat",
+   "w05b": "python arm.py w05b.jsonl sweep 1000 W=0.5 forms=snap,blkc1,blkflat"
+  },
+  "files": [
+   "arm.py",
+   "lev2.py",
+   "rep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d8964f1cd35204861166cf02a5ce2c8c63a21fe4bf641fcc1b27f894c06edd7b",
+   "seat_commit": "0d19a344afe38da0e25caa19f6e2f6e7e353fc0d",
+   "committed": "2026-12-25T10:17:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
