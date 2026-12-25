@@ -1,0 +1,7 @@
+boxR
+rodR
+sphR
+boxL
+boxE
+tips
+plant

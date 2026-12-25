@@ -1,0 +1,17 @@
+[
+ {
+  "path": "a3.py",
+  "sha256_local": "4e624be4ad8e00f2d13988a6fbe205f3927c578429785dd2d9f9c9473b5e2468",
+  "sha256_copied": "4e624be4ad8e00f2d13988a6fbe205f3927c578429785dd2d9f9c9473b5e2468"
+ },
+ {
+  "path": "at3.py",
+  "sha256_local": "2751d5d1685dbfe8bb9aca927f79a3eb79132ddb30620c833c524bdd05d7d8c4",
+  "sha256_copied": "2751d5d1685dbfe8bb9aca927f79a3eb79132ddb30620c833c524bdd05d7d8c4"
+ },
+ {
+  "path": "w3.py",
+  "sha256_local": "05e5ac3f28af0703b7538a5d408e39fdd9a751d8a105aa8700a0377993363d2f",
+  "sha256_copied": "05e5ac3f28af0703b7538a5d408e39fdd9a751d8a105aa8700a0377993363d2f"
+ }
+]
