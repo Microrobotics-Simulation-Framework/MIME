@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-25T00:26:57+00:00, committed before the probe ran: diag probe efilma-2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "efilma",
+  "arms": {
+   "k0l0": "python sl.py 0.1 0 C,B,L out/r.jsonl xc=4.1",
+   "k0l1": "python sl.py 0.1 1 C,B out/r.jsonl xc=4.1",
+   "k0l2": "python sl.py 0.1 2 C,B out/r.jsonl xc=4.1",
+   "k1l0": "python sl.py 0.01 0 C,B,L out/r.jsonl xc=4.1",
+   "k1l1": "python sl.py 0.01 1 C,B out/r.jsonl xc=4.1",
+   "k1l2": "python sl.py 0.01 2 C,B out/r.jsonl xc=4.1",
+   "k2l0": "python sl.py 0.01 0 C,B,L out/r.jsonl xc=4.01",
+   "k2l1": "python sl.py 0.01 1 C,B out/r.jsonl xc=4.01",
+   "k2l2": "python sl.py 0.01 2 C,B out/r.jsonl xc=4.01",
+   "k3l0": "python sl.py 0.001 0 C,B,L out/r.jsonl xc=4.01",
+   "k3l1": "python sl.py 0.001 1 C,B out/r.jsonl xc=4.01",
+   "k3l2": "python sl.py 0.001 2 C,B out/r.jsonl xc=4.01"
+  },
+  "files": [
+   "sl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f7296c1040b62a32e7b0137bac91ee44fe931fcfaed30d526eb747eb7339d37d",
+   "seat_commit": "96e096ee6fd528444d3fa11acbe29500b75310a2",
+   "committed": "2026-12-25T00:26:53+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
