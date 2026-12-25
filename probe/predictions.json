@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-25T22:05:42+00:00, committed before the probe ran: diag probe r4tile-f1, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a00": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 ball:0 cap:0",
+   "a01": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 box:0 pair:0",
+   "a02": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 ball:1 cap:1",
+   "a03": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 box:1 pair:1",
+   "a04": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 ball:2 cap:2",
+   "a05": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 box:2 pair:4",
+   "a06": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 ball:3 cap:3",
+   "a07": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 box:3 pair:5",
+   "a08": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 ball:4 cap:4",
+   "a09": "python run.py out.jsonl form=tc planes=rule ctl=1 seed=402613 box:4 pair:6",
+   "b00": "python run.py out.jsonl form=tc5 seed=402613 ball:0 cap:0",
+   "b01": "python run.py out.jsonl form=tc5 seed=402613 box:0 pair:0",
+   "b02": "python run.py out.jsonl form=tc5 seed=402613 ball:1 cap:1",
+   "b03": "python run.py out.jsonl form=tc5 seed=402613 box:1 pair:1",
+   "b04": "python run.py out.jsonl form=tc5 seed=402613 ball:2 cap:2",
+   "b05": "python run.py out.jsonl form=tc5 seed=402613 box:2 pair:4",
+   "b06": "python run.py out.jsonl form=tc5 seed=402613 ball:3 cap:3",
+   "b07": "python run.py out.jsonl form=tc5 seed=402613 box:3 pair:5",
+   "b08": "python run.py out.jsonl form=tc5 seed=402613 ball:4 cap:4",
+   "b09": "python run.py out.jsonl form=tc5 seed=402613 box:4 pair:6"
+  },
+  "files": [
+   "boxrig.py",
+   "cases_j.py",
+   "cases_s.py",
+   "cases_t.py",
+   "dd.py",
+   "diag.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "low.py",
+   "lu.py",
+   "plan.py",
+   "rigs.py",
+   "run.py",
+   "space.py",
+   "space0.py",
+   "sparsechol.py",
+   "tc.py",
+   "tc5.py",
+   "truth.py",
+   "two.py",
+   "wdisc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "80d7d6207d2eb07533bfa7b39cb726b1253a573d78c9a90440f87543f842f069",
+   "seat_commit": "52f707e79c9979bb66b134ae9f9898b63f4833a3",
+   "committed": "2026-12-25T22:04:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
