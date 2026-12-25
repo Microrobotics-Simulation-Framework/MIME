@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T05:34:10+00:00, committed before the probe ran: diag probe zcorn-w2, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zcorn",
+  "arms": {
+   "wv50f": "mkdir -p out && python run.py --case wavy:50:0.03 --n 128 --arm plain --out out/wv50f.jsonl",
+   "wv25f": "mkdir -p out && python run.py --case wavy:25:0.03 --n 128 --arm plain --out out/wv25f.jsonl",
+   "wv100f": "mkdir -p out && python run.py --case wavy:100:0.03 --n 128 --arm plain --out out/wv100f.jsonl",
+   "wv50g": "mkdir -p out && python run.py --case wavy:50:0.03 --n 192 --arm plain --out out/wv50g.jsonl"
+  },
+  "files": [
+   "run.py",
+   "zk.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1772fea3b4954658e4f2ac839ecff1b955b4649cadbe2ef964a1f321e6e9b136",
+   "seat_commit": "7e3b69d5aaced8e42f2c5c0c344ec7a1a1443f85",
+   "committed": "2026-12-25T05:34:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
