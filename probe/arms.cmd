@@ -1,0 +1,9 @@
+c0	python -B run.py out/c0.jsonl cyl 0 9
+c1	python -B run.py out/c1.jsonl cyl 1 9
+c2	python -B run.py out/c2.jsonl cyl 2 9
+c3	python -B run.py out/c3.jsonl cyl 3 9
+c4	python -B run.py out/c4.jsonl cyl 4 9
+c5	python -B run.py out/c5.jsonl cyl 5 9
+c6	python -B run.py out/c6.jsonl cyl 6 9
+c7	python -B run.py out/c7.jsonl cyl 7 9
+c8	python -B run.py out/c8.jsonl cyl 8 9
