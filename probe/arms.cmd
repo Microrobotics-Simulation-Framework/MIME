@@ -1,0 +1,16 @@
+sf1501	python -W ignore solve3.py out/s_F_0.1_Q50_1.json F 0.1 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf01501	python -W ignore solve3.py out/s_F_0.01_Q50_1.json F 0.01 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf21501	python -W ignore solve3.py out/s_F2_0.1_Q50_1.json F2 0.1 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf21541	python -W ignore solve3.py out/s_F2_0.1_Q54_1.json F2 0.1 Q54 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf201501	python -W ignore solve3.py out/s_F2_0.01_Q50_1.json F2 0.01 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf201541	python -W ignore solve3.py out/s_F2_0.01_Q54_1.json F2 0.01 Q54 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+se21501	python -W ignore solve3.py out/s_E2_0.1_Q50_1.json E2 0.1 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+se201501	python -W ignore solve3.py out/s_E2_0.01_Q50_1.json E2 0.01 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sc21501	python -W ignore solve3.py out/s_C2_0.1_Q50_1.json C2 0.1 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sc201501	python -W ignore solve3.py out/s_C2_0.01_Q50_1.json C2 0.01 Q50 1,1,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf1502	python -W ignore solve3.py out/s_F_0.1_Q50_2.json F 0.1 Q50 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf01502	python -W ignore solve3.py out/s_F_0.01_Q50_2.json F 0.01 Q50 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf21502	python -W ignore solve3.py out/s_F2_0.1_Q50_2.json F2 0.1 Q50 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf21542	python -W ignore solve3.py out/s_F2_0.1_Q54_2.json F2 0.1 Q54 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf201502	python -W ignore solve3.py out/s_F2_0.01_Q50_2.json F2 0.01 Q50 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
+sf201542	python -W ignore solve3.py out/s_F2_0.01_Q54_2.json F2 0.01 Q54 2,2,1 7:2:0.1 222/221/pair/one/222-f4/222-f2/222-r0.03/pair-f4/pair-f2/one-f2/add
