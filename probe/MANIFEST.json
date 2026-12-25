@@ -1,0 +1,17 @@
+[
+ {
+  "path": "f2.py",
+  "sha256_local": "fbe5946d94d1597bef6c417110d56c0e04344775d411d1c7768f738226b8280b",
+  "sha256_copied": "fbe5946d94d1597bef6c417110d56c0e04344775d411d1c7768f738226b8280b"
+ },
+ {
+  "path": "f2s.py",
+  "sha256_local": "f04dfc0b1e765e2af46748c22540bfc80ca449f09a2339ed24f632915366a692",
+  "sha256_copied": "f04dfc0b1e765e2af46748c22540bfc80ca449f09a2339ed24f632915366a692"
+ },
+ {
+  "path": "w2.py",
+  "sha256_local": "65de61389d1ed16df17cda6bb661196b8a5977c068ea2cd59be3e33e0e1b9f91",
+  "sha256_copied": "65de61389d1ed16df17cda6bb661196b8a5977c068ea2cd59be3e33e0e1b9f91"
+ }
+]
