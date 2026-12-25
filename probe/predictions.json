@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T08:05:44+00:00, committed before the probe ran: diag probe tip3-n, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tip3",
+  "arms": {
+   "b8Hs": "python run6.py b8Hs 8 Hs 5 151",
+   "b8H": "python run6.py b8H 8 H 5 151",
+   "b8Hcs": "python run6.py b8Hcs 8 Hcs 5 151",
+   "b16Hs": "python run6.py b16Hs 16 Hs 2 152",
+   "b16H": "python run6.py b16H 16 H 2 152",
+   "b16Hcs": "python run6.py b16Hcs 16 Hcs 2 152",
+   "wbo8l": "python run5.py wbo8l both 8 0.3 Xw 4",
+   "wbo8m": "python run5.py wbo8m both 8 0.3 Xw 5",
+   "wbo8c": "python run5.py wbo8c both 8 0.3 Xc 4,5",
+   "w8thin": "python run5.py w8thin tipe 8 0.001 Xw 8 113"
+  },
+  "files": [
+   "et3.py",
+   "et4.py",
+   "geo4.py",
+   "run5.py",
+   "run6.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a0e0662e75c3d78eec687e3b10c86c8ced6a74e43d598ebd9d5fc9dd35e2cc95",
+   "seat_commit": "4cf14c2fb361d9ac3f144a23b9f75b2121819bb0",
+   "committed": "2026-12-25T08:05:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
