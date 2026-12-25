@@ -1,0 +1,10 @@
+d6	python mot.py disc F .1 R3 8 80 256,1024 2 6
+d10	python mot.py disc F .1 R3 8 80 256,1024 2 10
+d14	python mot.py disc F .1 R3 8 80 256,1024 2 14
+d4k	python mot.py disc F .1 R3 8 80 4096 1 6
+b4k	python mot.py box F .1 R3 8 80 4096 1 6
+b1k	python mot.py box F .1 R3 8 80 1024 1 6
+d1k	python mot.py disc F .1 R3 8 80 1024 1 6
+n16a	python mot.py disc F .1 R3 16 80 64,256,1024 1.5 6
+n16p	python mot.py disc P 0 - 16 80 64,256,1024 1.5 6
+b1	python mot.py box F 1 R3 8 80 64,256,1024 2 6
