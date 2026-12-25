@@ -1,0 +1,17 @@
+d32
+d64
+d128
+e
+f16a
+f32a
+f64a
+f32b
+f32c
+sw16
+sw32
+sw64
+sw32f
+sp32
+sp32f
+c200
+c800
