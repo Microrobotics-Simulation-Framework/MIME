@@ -1,0 +1,17 @@
+[
+ {
+  "path": "fmq.py",
+  "sha256_local": "d0a85e22b4f2cfd5f6864666517485866766b970d7e303a23746a1861a07a2c6",
+  "sha256_copied": "d0a85e22b4f2cfd5f6864666517485866766b970d7e303a23746a1861a07a2c6"
+ },
+ {
+  "path": "fx.py",
+  "sha256_local": "04728956180bae3989e2924906da367aa1bbd3def3c3a67d9976b59ef7c345a2",
+  "sha256_copied": "04728956180bae3989e2924906da367aa1bbd3def3c3a67d9976b59ef7c345a2"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "01b33832031567b7a12e3f16d6ed2b2f19a3df862850ee780cd171aaa905f46b",
+  "sha256_copied": "01b33832031567b7a12e3f16d6ed2b2f19a3df862850ee780cd171aaa905f46b"
+ }
+]
