@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-25T09:56:14+00:00, committed before the probe ran: diag probe fxatt-s, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fxatt",
+  "arms": {
+   "s_co6_0.001_1": "mkdir -p out && python sens.py co6 0.001 1 out/s_co6_0.001_1.json",
+   "s_co6_0.001_0.5": "mkdir -p out && python sens.py co6 0.001 0.5 out/s_co6_0.001_0.5.json",
+   "s_u52_0.01_1": "mkdir -p out && python sens.py u52 0.01 1 out/s_u52_0.01_1.json",
+   "s_u52_0.01_0.5": "mkdir -p out && python sens.py u52 0.01 0.5 out/s_u52_0.01_0.5.json",
+   "s_c2_0.001_1": "mkdir -p out && python sens.py c2 0.001 1 out/s_c2_0.001_1.json",
+   "s_c2_0.001_0.5": "mkdir -p out && python sens.py c2 0.001 0.5 out/s_c2_0.001_0.5.json",
+   "s_c3_0.01_1": "mkdir -p out && python sens.py c3 0.01 1 out/s_c3_0.01_1.json",
+   "s_c3_0.01_0.5": "mkdir -p out && python sens.py c3 0.01 0.5 out/s_c3_0.01_0.5.json",
+   "s_lid4_0.01_1": "mkdir -p out && python sens.py lid4 0.01 1 out/s_lid4_0.01_1.json",
+   "s_lid4_0.01_0.5": "mkdir -p out && python sens.py lid4 0.01 0.5 out/s_lid4_0.01_0.5.json"
+  },
+  "files": [
+   "cases.py",
+   "fo.py",
+   "ga.py",
+   "run.py",
+   "sens.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "16fe787f16d2111e226052e6231e157d2146d65f7d8e4387b732bde327b4c2aa",
+   "seat_commit": "a9daf342266cafb11e363766ab2995428c5554e7",
+   "committed": "2026-12-25T09:55:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
