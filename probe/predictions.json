@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-25T10:26:03+00:00, committed before the probe ran: diag probe spint-2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "spint",
+  "arms": {
+   "G0": "mkdir -p out && python run.py G 0 out/G0.jsonl",
+   "G1": "mkdir -p out && python run.py G 1 out/G1.jsonl",
+   "G2": "mkdir -p out && python run.py G 2 out/G2.jsonl",
+   "H0": "mkdir -p out && python run.py H 0 out/H0.jsonl",
+   "H1": "mkdir -p out && python run.py H 1 out/H1.jsonl",
+   "H2": "mkdir -p out && python run.py H 2 out/H2.jsonl",
+   "I0": "mkdir -p out && python run.py I 0 out/I0.jsonl",
+   "I1": "mkdir -p out && python run.py I 1 out/I1.jsonl",
+   "I2": "mkdir -p out && python run.py I 2 out/I2.jsonl",
+   "I3": "mkdir -p out && python run.py I 3 out/I3.jsonl",
+   "I4": "mkdir -p out && python run.py I 4 out/I4.jsonl",
+   "I5": "mkdir -p out && python run.py I 5 out/I5.jsonl",
+   "I6": "mkdir -p out && python run.py I 6 out/I6.jsonl",
+   "I7": "mkdir -p out && python run.py I 7 out/I7.jsonl",
+   "J0": "mkdir -p out && python run.py J 0 out/J0.jsonl",
+   "J1": "mkdir -p out && python run.py J 1 out/J1.jsonl"
+  },
+  "files": [
+   "rig.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9c82d71b992582ba203834d4b9a889169bed89fefc571a5aa580fbd8c01acebc",
+   "seat_commit": "aeeb4f36438def172a3b2be24ad305de6f8d31ed",
+   "committed": "2026-12-25T10:25:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
