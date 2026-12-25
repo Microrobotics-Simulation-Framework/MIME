@@ -1,0 +1,13 @@
+discP
+discT
+ellipseP
+ellipseT
+boxP
+boxT
+finP
+finT
+wavyP
+wavyT
+plant1
+plant2
+roundfd
