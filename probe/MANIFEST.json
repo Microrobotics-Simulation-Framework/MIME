@@ -1,0 +1,27 @@
+[
+ {
+  "path": "cgtilt.py",
+  "sha256_local": "86c54352731436d0edb753bec8814b16a134a151098669b509c232fbd5602649",
+  "sha256_copied": "86c54352731436d0edb753bec8814b16a134a151098669b509c232fbd5602649"
+ },
+ {
+  "path": "lay.py",
+  "sha256_local": "50d01c376f15259f07f11c54b792c2a84fddfb4e0b276b010488b6c73f3823d5",
+  "sha256_copied": "50d01c376f15259f07f11c54b792c2a84fddfb4e0b276b010488b6c73f3823d5"
+ },
+ {
+  "path": "lay3.py",
+  "sha256_local": "15d4c3118fbeeeb1fece95433f0696798450b1147ac4517cdd2db2a31b85ce7f",
+  "sha256_copied": "15d4c3118fbeeeb1fece95433f0696798450b1147ac4517cdd2db2a31b85ce7f"
+ },
+ {
+  "path": "t18.py",
+  "sha256_local": "72e1841da6ed8a523624e6d706ab1db91a2545c250f68f6c368ee959c59f7280",
+  "sha256_copied": "72e1841da6ed8a523624e6d706ab1db91a2545c250f68f6c368ee959c59f7280"
+ },
+ {
+  "path": "tilt3.py",
+  "sha256_local": "e0c86f5357eed798c490a09ff184cbf69d61c1b453c1b1fc606e943abcf8693b",
+  "sha256_copied": "e0c86f5357eed798c490a09ff184cbf69d61c1b453c1b1fc606e943abcf8693b"
+ }
+]
