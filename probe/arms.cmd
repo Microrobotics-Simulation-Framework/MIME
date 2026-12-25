@@ -1,0 +1,10 @@
+j0	mkdir -p out && python -W ignore jump.py out/j0.jsonl 774411 rho:0,gamma:0,kappa:0 P5
+j1	mkdir -p out && python -W ignore jump.py out/j1.jsonl 774411 gamma:1,kappa:1,eps:1 P5
+j2	mkdir -p out && python -W ignore jump.py out/j2.jsonl 774411 kappa:2,eps:2,beta:2 P5
+j3	mkdir -p out && python -W ignore jump.py out/j3.jsonl 774411 eps:3,beta:3,rho:3 P5
+j4	mkdir -p out && python -W ignore jump.py out/j4.jsonl 774411 beta:4,rho:4,gamma:4 P5
+j5	mkdir -p out && python -W ignore jump.py out/j5.jsonl 774411 rho:5,gamma:5,kappa:5 P5
+j6	mkdir -p out && python -W ignore jump.py out/j6.jsonl 774411 gamma:6,kappa:6,eps:6 P5
+j7	mkdir -p out && python -W ignore jump.py out/j7.jsonl 774411 kappa:7,eps:7,beta:7 P5
+j8	mkdir -p out && python -W ignore jump.py out/j8.jsonl 774411 eps:8,beta:8,rho:8 P5
+j9	mkdir -p out && python -W ignore jump.py out/j9.jsonl 774411 beta:9,rho:9,gamma:9 P5
