@@ -1,0 +1,14 @@
+a00	python runz.py plain slr00x,slr14x,tir04x,tir18x .5
+a01	python runz.py plain slr01x,slr15x,tir05x,tir19x .5
+a02	python runz.py plain slr02x,slr16x,tir06x,tir20x .5
+a03	python runz.py plain slr03x,slr17x,tir07x,tir21x .5
+a04	python runz.py plain slr04x,slr18x,tir08x,tir22x .5
+a05	python runz.py plain slr05x,slr19x,tir09x,tir23x .5
+a06	python runz.py plain slr06x,slr20x,tir10x .5
+a07	python runz.py plain slr07x,slr21x,tir11x .5
+a08	python runz.py plain slr08x,slr22x,tir12x .5
+a09	python runz.py plain slr09x,slr23x,tir13x .5
+a10	python runz.py plain slr10x,tir00x,tir14x .5
+a11	python runz.py plain slr11x,tir01x,tir15x .5
+a12	python runz.py plain slr12x,tir02x,tir16x .5
+a13	python runz.py plain slr13x,tir03x,tir17x .5
