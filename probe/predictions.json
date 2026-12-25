@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-25T06:46:44+00:00, committed before the probe ran: diag probe helix2-d, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "bare1": "python run3.py bare1 fin=0 L=1 sc=.25 beta=1 seed=1 ng=6 nq=8 ; python run3.py bare1b fin=0 L=1 sc=.25 beta=1 seed=2 ng=6 nq=8 ; python run3.py bare2 fin=0 L=1 sc=.125 beta=1 seed=1 ng=6 nq=8",
+   "bare2b": "python run3.py bare2b fin=0 L=1 sc=.125 beta=1 seed=2 ng=6 nq=8 ; python run3.py bare2n fin=0 L=1 sc=.125 beta=1 seed=1 ng=6 nq=8 ns=128",
+   "bare3": "python run3.py bare3 fin=0 L=2 sc=.0625 beta=1 seed=1 ng=6 nq=8",
+   "bare3b": "python run3.py bare3b fin=0 L=2 sc=.0625 beta=1 seed=2 ng=6 nq=8",
+   "bare4": "python run3.py bare4 fin=0 L=3 sc=.03125 beta=2 seed=1 ng=6 nq=8",
+   "bareh": "python run3.py bareh fin=0 h0=.125 L=1 sc=.0625 beta=1 seed=1 ng=6 nq=8",
+   "half1": "python run3.py half1 rf=.9 tz=.1 h0=.125 L=1 sr=.0625 sf=.125 sc=.125 beta=1 seed=1 ng=6 nq=8",
+   "half2": "python run3.py half2 rf=.9 tz=.1 h0=.125 L=2 sr=.03125 sf=.0625 sc=.0625 beta=1 seed=1 ng=6 nq=8",
+   "f1010": "python run3.py f1010 rf=.9 tz=.1 L=3 sr=.03125 sf=.0625 sc=.0625 beta=1 seed=1 ng=6 nq=8",
+   "f1003": "python run3.py f1003 rf=.9 tz=.03 L=3 sr=.03125 sf=.0625 sc=.0625 beta=1 seed=1 ng=6 nq=8",
+   "f0303": "python run3.py f0303 rf=.97 tz=.03 L=3 sr=.03125 sf=.0625 sc=.0625 beta=1 seed=1 ng=6 nq=8"
+  },
+  "files": [
+   "bx.py",
+   "cases.py",
+   "core.py",
+   "cut3.py",
+   "form.py",
+   "form3.py",
+   "gs.py",
+   "lat3.py",
+   "mg.py",
+   "run3.py",
+   "sec.py",
+   "solid.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a1f23a444fde1fbea4713449b9bb9e282e814fc68132e5f7a6edecafac9b76cf",
+   "seat_commit": "b810d55cd25b74e3153607a5e4cb316ed15a0027",
+   "committed": "2026-12-25T06:46:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
