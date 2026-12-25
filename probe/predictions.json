@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-25T14:02:29+00:00, committed before the probe ran: diag probe zatt-r2, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatt",
+  "arms": {
+   "r00": "python runr.py out.json \"box@10 0.1 4 0.02/disc@1000 0.1 5 0.01/edge_0.16@10 0.1 4 0.02/spin_0.1@1000 0 5 0.01\"",
+   "r01": "python runr.py out.json \"box@10 0.1 5 0.01/disc@100000 0.1 4 0.02/edge_0.16@10 0.1 5 0.01/spin_0.1@100000 0 4 0.02\"",
+   "r02": "python runr.py out.json \"box@1000 0.1 4 0.02/disc@100000 0.1 5 0.01/edge_0.16@1000 0.1 4 0.02/spin_0.1@100000 0 5 0.01\"",
+   "r03": "python runr.py out.json \"box@1000 0.1 5 0.01/tilt_5@10 0.1 4 0.02/edge_0.16@1000 0.1 5 0.01/bit_0.1@10 0 4 0.02\"",
+   "r04": "python runr.py out.json \"box@100000 0.1 4 0.02/tilt_5@10 0.1 5 0.01/edge_0.16@100000 0.1 4 0.02/bit_0.1@10 0 5 0.01\"",
+   "r05": "python runr.py out.json \"box@100000 0.1 5 0.01/tilt_5@1000 0.1 4 0.02/edge_0.16@100000 0.1 5 0.01/bit_0.1@1000 0 4 0.02\"",
+   "r06": "python runr.py out.json \"disc@10 0.1 4 0.02/tilt_5@1000 0.1 5 0.01/spin_0.1@10 0 4 0.02/bit_0.1@1000 0 5 0.01\"",
+   "r07": "python runr.py out.json \"disc@10 0.1 5 0.01/tilt_5@100000 0.1 4 0.02/spin_0.1@10 0 5 0.01/bit_0.1@100000 0 4 0.02\"",
+   "r08": "python runr.py out.json \"disc@1000 0.1 4 0.02/tilt_5@100000 0.1 5 0.01/spin_0.1@1000 0 4 0.02/bit_0.1@100000 0 5 0.01\""
+  },
+  "files": [
+   "geom.py",
+   "ref.py",
+   "runr.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f8d558675519b7f4fcb6a7368ca3dadee1145a094487bee8d61b6a458178ae7e",
+   "seat_commit": "aa6d5701f7810ef92dec4291350bc4ef8c8b07d6",
+   "committed": "2026-12-25T14:01:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
