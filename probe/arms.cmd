@@ -1,0 +1,16 @@
+d00	python score.py out.jsonl second=0 planes=-3,1 tface:1
+d01	python score.py out.jsonl second=0 planes=-3,1 tface:2
+d02	python score.py out.jsonl second=0 planes=-3,1 pair:2
+d03	python score.py out.jsonl second=0 planes=-3,1 room:1
+d04	python score.py out.jsonl second=0 planes=-3,1 cap:3
+d05	python score.py out.jsonl second=0 planes=-3,1 cap:5
+d06	python score.py out.jsonl second=0 planes=-3,1 cap:8
+d07	python score.py out.jsonl second=0 planes=-3,1 box:7
+d08	python score.py out.jsonl second=0 planes=-3,1 pair:4
+d09	python score.py out.jsonl second=0 planes=-3,1 pair:0
+d10	python score.py out.jsonl second=0 planes=-3,1 pair:1
+d11	python score.py out.jsonl second=0 planes=-3,1 pair:3
+d12	python score.py out.jsonl second=0 planes=-3,1 box:2
+d13	python score.py out.jsonl second=0 planes=-3,1 room:3
+d14	python score.py out.jsonl second=0 planes=-3,1 room:4
+d15	python score.py out.jsonl second=0 planes=-3,1 sliv:2
