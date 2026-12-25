@@ -1,0 +1,9 @@
+r-LEV	mkdir -p out && python scen.py out/r.jsonl rest nu=0.45,ns=30,rule=LEV nu=0.45,ns=60,rule=LEV nu=0.45,ns=240,rule=LEV nu=4.5,ns=30,rule=LEV nu=4.5,ns=60,rule=LEV nu=4.5,ns=240,rule=LEV
+d-LEV-disc-0.15	mkdir -p out && python run.py out/r.jsonl mode=drv,shape=disc,V=0.15,turns=1,spt=60,rule=LEV mode=drv,shape=disc,V=0.15,turns=1,spt=120,rule=LEV mode=drv,shape=disc,V=0.15,turns=1,spt=240,rule=LEV
+d-LEV-disc-0.75	mkdir -p out && python run.py out/r.jsonl mode=drv,shape=disc,V=0.75,turns=1,spt=60,rule=LEV mode=drv,shape=disc,V=0.75,turns=1,spt=120,rule=LEV mode=drv,shape=disc,V=0.75,turns=1,spt=240,rule=LEV
+d-LEV-ell-0.15	mkdir -p out && python run.py out/r.jsonl mode=drv,shape=ell,V=0.15,turns=1,spt=60,rule=LEV mode=drv,shape=ell,V=0.15,turns=1,spt=120,rule=LEV mode=drv,shape=ell,V=0.15,turns=1,spt=240,rule=LEV
+d-LEV-ell-0.75	mkdir -p out && python run.py out/r.jsonl mode=drv,shape=ell,V=0.75,turns=1,spt=60,rule=LEV mode=drv,shape=ell,V=0.75,turns=1,spt=120,rule=LEV mode=drv,shape=ell,V=0.75,turns=1,spt=240,rule=LEV
+h-LEV	mkdir -p out && python run.py out/r.jsonl mode=held,shape=disc,turns=3,spt=30,rule=LEV mode=held,shape=disc,turns=3,spt=60,rule=LEV mode=held,shape=disc,turns=3,spt=120,rule=LEV mode=held,shape=ell,turns=3,spt=30,rule=LEV mode=held,shape=ell,turns=3,spt=60,rule=LEV mode=held,shape=ell,turns=3,spt=120,rule=LEV
+r-LATE	mkdir -p out && python scen.py out/r.jsonl rest nu=0.45,ns=30,rule=LATE nu=0.45,ns=60,rule=LATE nu=0.45,ns=240,rule=LATE nu=4.5,ns=30,rule=LATE nu=4.5,ns=60,rule=LATE nu=4.5,ns=240,rule=LATE
+h-lay	mkdir -p out && python run.py out/r.jsonl mode=held,shape=ell,D=.05,turns=1,rule=FP mode=held,shape=ell,D=.05,turns=1,rule=LEV
+r-n48	mkdir -p out && python scen.py out/r.jsonl rest nu=0.45,ns=60,n=48,rule=LEV nu=0.45,ns=60,n=48,rule=today nu=4.5,ns=60,n=48,rule=LEV nu=4.5,ns=60,n=48,rule=today
