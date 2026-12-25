@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-25T09:49:18+00:00, committed before the probe ran: diag probe solatt-s3, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solatt",
+  "arms": {
+   "cb": "python ex.py conv s=10 ref=0 K=1 t=20 n=50,100,400 amp=.3 forms=C2",
+   "cbI": "python ex.py conv s=10 ref=0 K=inf t=20 n=50,100,400 amp=.3 forms=C2",
+   "cv4": "python ex.py conv s=1 ref=0 K=1e4 t=20 n=100,200,400 amp=.6 forms=C2",
+   "cv6": "python ex.py conv s=1 ref=0 K=1e6 t=20 n=100,200,400 amp=.6 forms=C,H,Hm mixed=1",
+   "chain0s7": "python ex.py fresh lay=chain con=0 seed=7 ref=0 forms=C,C2,T",
+   "chain1e2s7": "python ex.py fresh lay=chain con=1e2 seed=7 ref=1 forms=C,C2,T",
+   "chain1e4s7": "python ex.py fresh lay=chain con=1e4 seed=7 ref=1 forms=C,C2,T",
+   "chainIs7": "python ex.py fresh lay=chain con=0 K=inf seed=7 forms=C,C2",
+   "plate7": "python ex.py fresh lay=plate seed=7 con=1 ref=1 t=6 n=30,60,120,240 forms=C,C2,T,H",
+   "core0s7": "python ex.py fresh lay=core con=0 seed=7 forms=C2,C n=10,20,40",
+   "core1e2s7": "python ex.py fresh lay=core con=1e2 ref=1 seed=7 forms=C2,C n=10,20,40",
+   "chain0s8": "python ex.py fresh lay=chain con=0 seed=8 ref=0 forms=C,C2,T",
+   "chain1e2s8": "python ex.py fresh lay=chain con=1e2 seed=8 ref=1 forms=C,C2,T",
+   "chain1e4s8": "python ex.py fresh lay=chain con=1e4 seed=8 ref=1 forms=C,C2,T",
+   "chainIs8": "python ex.py fresh lay=chain con=0 K=inf seed=8 forms=C,C2",
+   "plate8": "python ex.py fresh lay=plate seed=8 con=1 ref=1 t=6 n=30,60,120,240 forms=C,C2,T,H",
+   "core0s8": "python ex.py fresh lay=core con=0 seed=8 forms=C2,C n=10,20,40",
+   "core1e2s8": "python ex.py fresh lay=core con=1e2 ref=1 seed=8 forms=C2,C n=10,20,40"
+  },
+  "files": [
+   "ex.py",
+   "sa.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "88bbec91baaf47ae51c99777614a4e0c9db03c4b650eaa234439f51399663bdd",
+   "seat_commit": "0aa1a3e683a1792ffeacc4fb4bf2a06d0f034d26",
+   "committed": "2026-12-25T09:49:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
