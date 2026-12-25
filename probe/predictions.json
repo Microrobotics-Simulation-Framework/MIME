@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-25T06:56:20+00:00, committed before the probe ran: diag probe d1shape-k0, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d1shape",
+  "arms": {
+   "k0": "mkdir -p out && python runset.py 50 d3.py p059+--cause",
+   "k1": "mkdir -p out && python runset.py 50 d3.py p114+--cause",
+   "k2": "mkdir -p out && python runset.py 50 d3.py p195+--cause",
+   "k3": "mkdir -p out && python runset.py 50 d3.py p316+--cause",
+   "k4": "mkdir -p out && python runset.py 50 d3.py p302+--only+graph,tcg,weak:5,chase:8+--tag+rest",
+   "k5": "mkdir -p out && python runset.py 50 d3.py p302+--only+kcut,strong:5,rank:2:8+--tag+restb p302+--fast+--tag+half+--h+0.625",
+   "k6": "mkdir -p out && python runset.py 50 d3.py p019+--only+chase:8,kcut,strong:5,rank:2:8+--tag+rest",
+   "k7": "mkdir -p out && python runset.py 50 d3.py p288_thick p219+--fast+--tag+half+--h+0.625 p219+--fast+--tag+wide+--m+6 p409+--fast+--tag+half+--h+0.5",
+   "k8": "mkdir -p out && python runset.py 50 d3.py p252+--fast+--tag+half+--h+0.625 p252+--fast+--tag+wide+--m+6 p409+--fast+--tag+wide+--m+6 p412+--fast+--tag+half+--h+0.5",
+   "k9": "mkdir -p out && python runset.py 50 d3.py p326+--fast+--tag+half+--h+0.625 p326+--fast+--tag+wide+--m+6 p340+--fast+--tag+half+--h+0.5",
+   "k10": "mkdir -p out && python runset.py 50 d3.py p328+--fast+--tag+half+--h+0.5 p364+--fast+--tag+wide+--m+6 p364+--fast+--tag+half+--h+0.625",
+   "k14": "mkdir -p out && python runset.py 40 ref3.py p018_thick+6:3 p034_thick+6:3 p246_thick+6:3 p265_thick+6:3 p018_thick+8:3 p034_thick+8:3 p246_thick+8:3",
+   "k15": "mkdir -p out && python runset.py 50 ref3.py p022+rep+10:3 p334+rep+10:3 p346+rep+10:3",
+   "k16": "mkdir -p out && python runset.py 50 ref3.py p088+rep+10:3 p347+rep+10:3 p326+rep+10:3"
+  },
+  "files": [
+   "bi.py",
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "poses_x.json",
+   "ref3.py",
+   "runset.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "707f681756a3bae5ba941cce0462fef77bcbd43512cc7190d19809319240dabc",
+   "seat_commit": "06aacc9dae77e5c2cd11f93c3d032d3278464ef6",
+   "committed": "2026-12-25T06:56:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
