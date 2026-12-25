@@ -1,0 +1,2 @@
+y0	mkdir -p out && python runset.py 52 box:0.03:1+--arm+weak:4+--seeds+1 box:0.03:1+--arm+weak:10+--seeds+1 box:0.03:1+--arm+both:10:1e-8+--seeds+1 mixed:0.03:3+--arm+weak:3+--seeds+1 mixed:0.03:3+--arm+kcut:1e-8:all+--seeds+1
+y1	mkdir -p out && python runset.py 52 box:0.03:1+--arm+weak:5+--seeds+1 box:0.03:1+--arm+both:5:1e-8+--seeds+1 mixed:0.03:3+--arm+weak:1+--seeds+1 mixed:0.03:3+--arm+kcut:1e-8:patch+--seeds+1 mixed:0.03:3+--arm+strong:5+--seeds+1
