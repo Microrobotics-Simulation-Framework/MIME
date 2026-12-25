@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-25T08:13:54+00:00, committed before the probe ran: diag probe rows-e, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rows",
+  "arms": {
+   "plate8": "python -W ignore rw5.py plate 8 0-12 P,U:0.1,V:0.01,V:0.1,W:0.1,Y:0.01,Y:0.1 0 out.json",
+   "plate16": "python -W ignore rw5.py plate 16 0-12 P,U:0.1,V:0.01,V:0.1,W:0.1,Y:0.01,Y:0.1 0 out.json",
+   "plate32a": "python -W ignore rw5.py plate 32 0-4 P,V:0.1,Y:0.1 0 out.json",
+   "plate32b": "python -W ignore rw5.py plate 32 4-8 P,V:0.1,Y:0.1 0 out.json",
+   "plate32c": "python -W ignore rw5.py plate 32 8-12 P,V:0.1,Y:0.1 0 out.json"
+  },
+  "files": [
+   "mf.py",
+   "rw.py",
+   "rw2.py",
+   "rw3.py",
+   "rw4.py",
+   "rw5.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "132beeb8c12cd17fb47b670a42343baed119985136a77f35aa1526d4f68cc769",
+   "seat_commit": "5a7472c73d225b75493d3fd3a245920ebfc367af",
+   "committed": "2026-12-25T08:13:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
