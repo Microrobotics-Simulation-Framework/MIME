@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-25T10:44:48+00:00, committed before the probe ran: diag probe gatt-push, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "src",
+  "arms": {
+   "v00": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:7;off=[.31,.17,.23]\" \"88101:0;alpha=1e8\" \"88101:14;off=[.31,.17,.23]\" \"88101:232;alpha=1e8\"",
+   "v01": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:7;off=[-.12,.41,-.37]\" \"88101:0;alpha=1e12\" \"88101:14;off=[-.12,.41,-.37]\" \"88101:232;alpha=1e12\"",
+   "v02": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:7;L=8\" \"88101:0;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:14;L=7\" \"88101:232;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\"",
+   "v03": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:7;L=0\" \"88101:0;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:14;L=0\" \"88101:232;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\"",
+   "v04": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:7;alpha=1e8\" \"88101:295;off=[.31,.17,.23]\" \"88101:14;alpha=1e8\" \"88101:216;off=[.31,.17,.23]\"",
+   "v05": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:7;alpha=1e12\" \"88101:295;off=[-.12,.41,-.37]\" \"88101:14;alpha=1e12\" \"88101:216;off=[-.12,.41,-.37]\"",
+   "v06": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:7;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:295;L=7\" \"88101:14;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:216;L=5\"",
+   "v07": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:7;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:295;L=0\" \"88101:14;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:216;L=0\"",
+   "v08": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:169;off=[.31,.17,.23]\" \"88101:295;alpha=1e8\" \"88101:27;off=[.31,.17,.23]\" \"88101:216;alpha=1e8\"",
+   "v09": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:169;off=[-.12,.41,-.37]\" \"88101:295;alpha=1e12\" \"88101:27;off=[-.12,.41,-.37]\" \"88101:216;alpha=1e12\"",
+   "v10": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:169;L=8\" \"88101:295;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:27;L=6\" \"88101:216;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\"",
+   "v11": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:169;L=0\" \"88101:295;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:27;L=0\" \"88101:216;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\"",
+   "v12": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:169;alpha=1e8\" \"88101:207;off=[.31,.17,.23]\" \"88101:27;alpha=1e8\" \"88101:196;off=[.31,.17,.23]\"",
+   "v13": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:169;alpha=1e12\" \"88101:207;off=[-.12,.41,-.37]\" \"88101:27;alpha=1e12\" \"88101:196;off=[-.12,.41,-.37]\"",
+   "v14": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:169;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:207;L=7\" \"88101:27;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:196;L=6\"",
+   "v15": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:169;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:207;L=0\" \"88101:27;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:196;L=0\"",
+   "v16": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:0;off=[.31,.17,.23]\" \"88101:207;alpha=1e8\" \"88101:232;off=[.31,.17,.23]\" \"88101:196;alpha=1e8\"",
+   "v17": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:0;off=[-.12,.41,-.37]\" \"88101:207;alpha=1e12\" \"88101:232;off=[-.12,.41,-.37]\" \"88101:196;alpha=1e12\"",
+   "v18": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:0;L=7\" \"88101:207;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:232;L=4\" \"88101:196;mu={'ratio':1e6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\"",
+   "v19": "mkdir -p out ; MINUTES=30 ARMS=up LIMIT=90 python run.py out \"88101:0;L=0\" \"88101:207;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\" \"88101:232;L=0\" \"88101:196;mu={'ratio':1e-6,'n':[.6,.0,.8],'at':[0,0,0],'rho':1.}\""
+  },
+  "files": [
+   "block.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "geom.py",
+   "gmap.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "ref.py",
+   "run.py",
+   "scene.py",
+   "slots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c1167e2086eb47cf1caf1e11bef71da43665e775e0856dc31f4254104acf9ae9",
+   "seat_commit": "335485ead0a8421fdbaef1e0427de705869fbd17",
+   "committed": "2026-12-25T10:32:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
