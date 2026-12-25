@@ -1,0 +1,17 @@
+[
+ {
+  "path": "cases.py",
+  "sha256_local": "a709adfcf695c127fda82e11f40569bd2bc3c1e97d933073bf0d6963e87ae3ac",
+  "sha256_copied": "a709adfcf695c127fda82e11f40569bd2bc3c1e97d933073bf0d6963e87ae3ac"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "40d3a160af4f337bae4812f8383952d3bf6019742ee4ea50da4ec380881dc0e4",
+  "sha256_copied": "40d3a160af4f337bae4812f8383952d3bf6019742ee4ea50da4ec380881dc0e4"
+ },
+ {
+  "path": "sol.py",
+  "sha256_local": "dcc2b44212373b92ffebf10d4cf72ce3f5cac7716c3a12c25f9225866c4a8cb1",
+  "sha256_copied": "dcc2b44212373b92ffebf10d4cf72ce3f5cac7716c3a12c25f9225866c4a8cb1"
+ }
+]
