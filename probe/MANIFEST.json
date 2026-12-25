@@ -1,0 +1,22 @@
+[
+ {
+  "path": "audit.py",
+  "sha256_local": "b8c463811d84d25fe1f3102950431c0df49e8ae80457288bbafbac2d3a3f1449",
+  "sha256_copied": "b8c463811d84d25fe1f3102950431c0df49e8ae80457288bbafbac2d3a3f1449"
+ },
+ {
+  "path": "bf.py",
+  "sha256_local": "9a9213e8dab29ceac77699c2185203ad0bf6c7b64092ac8cb3dc6e6776b0ca28",
+  "sha256_copied": "9a9213e8dab29ceac77699c2185203ad0bf6c7b64092ac8cb3dc6e6776b0ca28"
+ },
+ {
+  "path": "flip.py",
+  "sha256_local": "6df04e72990675e29ed028bf1b25159df5ad362ef76471f798dc0775019a052a",
+  "sha256_copied": "6df04e72990675e29ed028bf1b25159df5ad362ef76471f798dc0775019a052a"
+ },
+ {
+  "path": "kink.py",
+  "sha256_local": "d959f4230f973cac4b3a71f0dc852148a1a9af75f29d25c7cd0e9c8d3a6e7ef2",
+  "sha256_copied": "d959f4230f973cac4b3a71f0dc852148a1a9af75f29d25c7cd0e9c8d3a6e7ef2"
+ }
+]
