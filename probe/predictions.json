@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T19:00:41+00:00, committed before the probe ran: diag probe r4vel-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "src",
+  "arms": {
+   "a": "python vel.py P:side:100-100:0.25,Z:side:100-100:0.5"
+  },
+  "files": [
+   "base.py",
+   "cut.py",
+   "jet.py",
+   "ref2.py",
+   "scenes.py",
+   "vel.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bd21905a600c7897c9c4d3c4f5c8551d64555b1424aa818e4155041852e710ac",
+   "seat_commit": "8dab47356e1927f63f072ae8b322125ff029b894",
+   "committed": "2026-12-25T19:00:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
