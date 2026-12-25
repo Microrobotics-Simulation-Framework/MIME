@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-25T14:31:14+00:00, committed before the probe ran: diag probe zatt-z6, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatt",
+  "arms": {
+   "z0": "python run1.py out.json \"spin_0.1@1000 0 1 2 Z 0 0/spin_0.1@1000 0 1 2 Z 0 1/spin_0.1@1000 0 1 2 Z 0 2/spin_0.1@1000 0 0.5 2 Z 0 0/spin_0.1@1000 0 0.5 2 Z 0 1/spin_0.1@1000 0 0.5 2 Z 0 2/spin_0.1@1000 0 0.25 2 Z 0 0/spin_0.1@1000 0 0.25 2 Z 0 1/spin_0.1@1000 0 0.25 2 Z 0 2/spin_0.1@1000 0 1 3 Z 0 0/spin_0.1@1000 0 1 3 Z 0 1/spin_0.1@1000 0 1 3 Z 0 2/spin_0.1@1000 0 1 1 P 0 0/spin_0.1@1000 0 1 1 P 0 1/spin_0.1@1000 0 1 1 P 0 2/spin_0.1@1000 0 0.25 1 P 0 0/spin_0.1@1000 0 0.25 1 P 0 1/spin_0.1@1000 0 0.25 1 P 0 2/bit_0.1@1000 0 1 2 Z 0 0/bit_0.1@1000 0 1 2 Z 0 1/bit_0.1@1000 0 1 2 Z 0 2/bit_0.1@1000 0 0.5 2 Z 0 0/bit_0.1@1000 0 0.5 2 Z 0 1/bit_0.1@1000 0 0.5 2 Z 0 2/bit_0.1@1000 0 0.25 2 Z 0 0/bit_0.1@1000 0 0.25 2 Z 0 1/bit_0.1@1000 0 0.25 2 Z 0 2/bit_0.1@1000 0 1 3 Z 0 0/bit_0.1@1000 0 1 3 Z 0 1/bit_0.1@1000 0 1 3 Z 0 2/bit_0.1@1000 0 1 1 P 0 0/bit_0.1@1000 0 1 1 P 0 1/bit_0.1@1000 0 1 1 P 0 2/bit_0.1@1000 0 0.25 1 P 0 0/bit_0.1@1000 0 0.25 1 P 0 1/bit_0.1@1000 0 0.25 1 P 0 2/free_0.3@1000 0 1 2 Z 0 0/free_0.3@1000 0 1 2 Z 0 1/free_0.3@1000 0 1 2 Z 0 2/free_0.3@1000 0 0.5 2 Z 0 0/free_0.3@1000 0 0.5 2 Z 0 1/free_0.3@1000 0 0.5 2 Z 0 2/free_0.3@1000 0 0.25 2 Z 0 0/free_0.3@1000 0 0.25 2 Z 0 1/free_0.3@1000 0 0.25 2 Z 0 2/free_0.3@1000 0 1 3 Z 0 0/free_0.3@1000 0 1 3 Z 0 1/free_0.3@1000 0 1 3 Z 0 2/free_0.3@1000 0 1 1 P 0 0/free_0.3@1000 0 1 1 P 0 1/free_0.3@1000 0 1 1 P 0 2/free_0.3@1000 0 0.25 1 P 0 0/free_0.3@1000 0 0.25 1 P 0 1/free_0.3@1000 0 0.25 1 P 0 2\"",
+   "z1": "python run1.py out.json \"spin_0.1@10000 0 1 2 Z 0 0/spin_0.1@10000 0 1 2 Z 0 1/spin_0.1@10000 0 1 2 Z 0 2/spin_0.1@10000 0 0.5 2 Z 0 0/spin_0.1@10000 0 0.5 2 Z 0 1/spin_0.1@10000 0 0.5 2 Z 0 2/spin_0.1@10000 0 0.25 2 Z 0 0/spin_0.1@10000 0 0.25 2 Z 0 1/spin_0.1@10000 0 0.25 2 Z 0 2/spin_0.1@10000 0 1 3 Z 0 0/spin_0.1@10000 0 1 3 Z 0 1/spin_0.1@10000 0 1 3 Z 0 2/spin_0.1@10000 0 1 1 P 0 0/spin_0.1@10000 0 1 1 P 0 1/spin_0.1@10000 0 1 1 P 0 2/spin_0.1@10000 0 0.25 1 P 0 0/spin_0.1@10000 0 0.25 1 P 0 1/spin_0.1@10000 0 0.25 1 P 0 2/bit_0.1@10000 0 1 2 Z 0 0/bit_0.1@10000 0 1 2 Z 0 1/bit_0.1@10000 0 1 2 Z 0 2/bit_0.1@10000 0 0.5 2 Z 0 0/bit_0.1@10000 0 0.5 2 Z 0 1/bit_0.1@10000 0 0.5 2 Z 0 2/bit_0.1@10000 0 0.25 2 Z 0 0/bit_0.1@10000 0 0.25 2 Z 0 1/bit_0.1@10000 0 0.25 2 Z 0 2/bit_0.1@10000 0 1 3 Z 0 0/bit_0.1@10000 0 1 3 Z 0 1/bit_0.1@10000 0 1 3 Z 0 2/bit_0.1@10000 0 1 1 P 0 0/bit_0.1@10000 0 1 1 P 0 1/bit_0.1@10000 0 1 1 P 0 2/bit_0.1@10000 0 0.25 1 P 0 0/bit_0.1@10000 0 0.25 1 P 0 1/bit_0.1@10000 0 0.25 1 P 0 2/free_0.3@10000 0 1 2 Z 0 0/free_0.3@10000 0 1 2 Z 0 1/free_0.3@10000 0 1 2 Z 0 2/free_0.3@10000 0 0.5 2 Z 0 0/free_0.3@10000 0 0.5 2 Z 0 1/free_0.3@10000 0 0.5 2 Z 0 2/free_0.3@10000 0 0.25 2 Z 0 0/free_0.3@10000 0 0.25 2 Z 0 1/free_0.3@10000 0 0.25 2 Z 0 2/free_0.3@10000 0 1 3 Z 0 0/free_0.3@10000 0 1 3 Z 0 1/free_0.3@10000 0 1 3 Z 0 2/free_0.3@10000 0 1 1 P 0 0/free_0.3@10000 0 1 1 P 0 1/free_0.3@10000 0 1 1 P 0 2/free_0.3@10000 0 0.25 1 P 0 0/free_0.3@10000 0 0.25 1 P 0 1/free_0.3@10000 0 0.25 1 P 0 2\"",
+   "z2": "python run1.py out.json \"spin_0.1@100000 0 1 2 Z 0 0/spin_0.1@100000 0 1 2 Z 0 1/spin_0.1@100000 0 1 2 Z 0 2/spin_0.1@100000 0 0.5 2 Z 0 0/spin_0.1@100000 0 0.5 2 Z 0 1/spin_0.1@100000 0 0.5 2 Z 0 2/spin_0.1@100000 0 0.25 2 Z 0 0/spin_0.1@100000 0 0.25 2 Z 0 1/spin_0.1@100000 0 0.25 2 Z 0 2/spin_0.1@100000 0 1 3 Z 0 0/spin_0.1@100000 0 1 3 Z 0 1/spin_0.1@100000 0 1 3 Z 0 2/spin_0.1@100000 0 1 1 P 0 0/spin_0.1@100000 0 1 1 P 0 1/spin_0.1@100000 0 1 1 P 0 2/spin_0.1@100000 0 0.25 1 P 0 0/spin_0.1@100000 0 0.25 1 P 0 1/spin_0.1@100000 0 0.25 1 P 0 2/bit_0.1@100000 0 1 2 Z 0 0/bit_0.1@100000 0 1 2 Z 0 1/bit_0.1@100000 0 1 2 Z 0 2/bit_0.1@100000 0 0.5 2 Z 0 0/bit_0.1@100000 0 0.5 2 Z 0 1/bit_0.1@100000 0 0.5 2 Z 0 2/bit_0.1@100000 0 0.25 2 Z 0 0/bit_0.1@100000 0 0.25 2 Z 0 1/bit_0.1@100000 0 0.25 2 Z 0 2/bit_0.1@100000 0 1 3 Z 0 0/bit_0.1@100000 0 1 3 Z 0 1/bit_0.1@100000 0 1 3 Z 0 2/bit_0.1@100000 0 1 1 P 0 0/bit_0.1@100000 0 1 1 P 0 1/bit_0.1@100000 0 1 1 P 0 2/bit_0.1@100000 0 0.25 1 P 0 0/bit_0.1@100000 0 0.25 1 P 0 1/bit_0.1@100000 0 0.25 1 P 0 2/free_0.3@100000 0 1 2 Z 0 0/free_0.3@100000 0 1 2 Z 0 1/free_0.3@100000 0 1 2 Z 0 2/free_0.3@100000 0 0.5 2 Z 0 0/free_0.3@100000 0 0.5 2 Z 0 1/free_0.3@100000 0 0.5 2 Z 0 2/free_0.3@100000 0 0.25 2 Z 0 0/free_0.3@100000 0 0.25 2 Z 0 1/free_0.3@100000 0 0.25 2 Z 0 2/free_0.3@100000 0 1 3 Z 0 0/free_0.3@100000 0 1 3 Z 0 1/free_0.3@100000 0 1 3 Z 0 2/free_0.3@100000 0 1 1 P 0 0/free_0.3@100000 0 1 1 P 0 1/free_0.3@100000 0 1 1 P 0 2/free_0.3@100000 0 0.25 1 P 0 0/free_0.3@100000 0 0.25 1 P 0 1/free_0.3@100000 0 0.25 1 P 0 2\""
+  },
+  "files": [
+   "form.py",
+   "geom.py",
+   "jets.py",
+   "present.py",
+   "run1.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bd883b547b27956066d5db94c775f48ef38bdab791d2b4e2d5f66d784e5162aa",
+   "seat_commit": "4b3261028dd311e2fa3adc5ddb769eafe763a12e",
+   "committed": "2026-12-25T14:30:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
