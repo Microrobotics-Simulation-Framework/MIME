@@ -1,0 +1,12 @@
+[
+ {
+  "path": "conv.py",
+  "sha256_local": "52d3c70c414746ebcd5d136591e1fd2c41f672ca82ea88ac5a6f5a804e0a1e7b",
+  "sha256_copied": "52d3c70c414746ebcd5d136591e1fd2c41f672ca82ea88ac5a6f5a804e0a1e7b"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "f4100b510085f44bdb5047ebca9b3fcd0af09b29182de9d5c3611bfa6eecb3a9",
+  "sha256_copied": "f4100b510085f44bdb5047ebca9b3fcd0af09b29182de9d5c3611bfa6eecb3a9"
+ }
+]
