@@ -1,0 +1,1 @@
+a00	SEED=361014 timeout 1200 python -W ignore go.py Q0 --arms old,G,J,K; SEED=361014 timeout 1200 python -W ignore go.py R0 --arms old,G,J,K; SEED=361014 timeout 1200 python -W ignore go.py P1 --arms old,G,J,K; true
