@@ -1,0 +1,22 @@
+[
+ {
+  "path": "fref.py",
+  "sha256_local": "e5e55a653707b23d681d7c432f984282c7e5f8f7011a94b89b72ced2ecc64544",
+  "sha256_copied": "e5e55a653707b23d681d7c432f984282c7e5f8f7011a94b89b72ced2ecc64544"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "884cda18fd182773af7f95d0fa587d1417562868fecd3c496f640597853a1f3d",
+  "sha256_copied": "884cda18fd182773af7f95d0fa587d1417562868fecd3c496f640597853a1f3d"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c04208ce7c8fd6d32b7e9cf597ea48c252e7f76d544571e72c3b1f27150de0a3",
+  "sha256_copied": "c04208ce7c8fd6d32b7e9cf597ea48c252e7f76d544571e72c3b1f27150de0a3"
+ },
+ {
+  "path": "x2.py",
+  "sha256_local": "e6ee8fd2116c349a20e62d68d99681053e8c7cfbf4c1803141cd12ae47437fbc",
+  "sha256_copied": "e6ee8fd2116c349a20e62d68d99681053e8c7cfbf4c1803141cd12ae47437fbc"
+ }
+]
