@@ -1,0 +1,86 @@
+{
+ "written": "2026-12-25T11:44:58+00:00, committed before the probe ran: diag probe hlat-l, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "hlat",
+  "arms": {
+   "Lsq2": "python lub3.py Lsq2.json bR=.2 sig=.1 Hs=5 tend=4 dt0=0.02 grow_t=1.4",
+   "Lsq1": "python lub3.py Lsq1.json bR=.2 sig=.1 Hs=5 tend=4 dt0=0.01 grow_t=1.2",
+   "Lsq0d5": "python lub3.py Lsq0d5.json bR=.2 sig=.1 Hs=5 tend=4 dt0=0.005 grow_t=1.1",
+   "Lsq0d25": "python lub3.py Lsq0d25.json bR=.2 sig=.1 Hs=5 tend=4 dt0=0.0025 grow_t=1.05",
+   "Lsq0d125": "python lub3.py Lsq0d125.json bR=.2 sig=.1 Hs=5 tend=4 dt0=0.00125 grow_t=1.025",
+   "Lsm": "python lub3.py Lsm.json bR=.2 sig=.1 Hs=2.5 tend=4 dt0=0.01 grow_t=1.2",
+   "Lsf": "python lub3.py Lsf.json bR=.2 sig=.1 Hs=1 Hbmax=.02 tend=4 dt0=0.01 grow_t=1.2",
+   "Lhq2": "python lub3.py Lhq2.json bR=.05 sig=.1 Hs=5 Kmax=12 tend=4 dt0=0.02 grow_t=1.4",
+   "Lhq1": "python lub3.py Lhq1.json bR=.05 sig=.1 Hs=5 Kmax=12 tend=4 dt0=0.01 grow_t=1.2",
+   "Lhq0d5": "python lub3.py Lhq0d5.json bR=.05 sig=.1 Hs=5 Kmax=12 tend=4 dt0=0.005 grow_t=1.1",
+   "Lhq0d25": "python lub3.py Lhq0d25.json bR=.05 sig=.1 Hs=5 Kmax=12 tend=4 dt0=0.0025 grow_t=1.05",
+   "Lhq0d125": "python lub3.py Lhq0d125.json bR=.05 sig=.1 Hs=5 Kmax=12 tend=4 dt0=0.00125 grow_t=1.025",
+   "Lhm": "python lub3.py Lhm.json bR=.05 sig=.1 Hs=2.5 Kmax=12 tend=4 dt0=0.01 grow_t=1.2",
+   "Lhf": "python lub3.py Lhf.json bR=.05 sig=.1 Hs=1 Hbmax=.02 Kmax=12 tend=4 dt0=0.01 grow_t=1.2",
+   "Lrel": "python lub3.py Lrel.json bR=.2 sig=.1 Hs=5 tend=14 dt0=0.01 grow_t=1.2 kap=8 release=4",
+   "Lrelh": "python lub3.py Lrelh.json bR=.05 sig=.1 Hs=5 Kmax=12 tend=14 dt0=0.01 grow_t=1.2 kap=8 release=4 rot=.384",
+   "Lslide": "python lub3.py Lslide.json bR=.2 sig=.1 Hs=5 tend=5.5 dt0=0.01 grow_t=1.2 kap=8 side=.01 sidet=4 dtev=.05",
+   "Lr2": "python lub3.py Lr2.json bR=.2 sig=.01 Hbmax=.03 Hs=5 g0d=.1 tend=40 dt0=0.01 grow_t=1.2 kap=8",
+   "Lr1": "python lub3.py Lr1.json bR=.1 sig=.01 Hbmax=.03 Hs=5 g0d=.1 tend=40 dt0=0.01 grow_t=1.2 kap=8 Kmax=12",
+   "Lr05": "python lub3.py Lr05.json bR=.05 sig=.01 Hbmax=.03 Hs=5 g0d=.1 tend=40 dt0=0.01 grow_t=1.2 kap=8 Kmax=13 rot=.384"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "law.py",
+   "lub.py",
+   "lub3.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b7598b35e0c77bfa999c7d794de94a0bafce8b77d058a220ce3a1a604d4174a3",
+   "seat_commit": "268b2bbf9377a6fca5a0dc28e13fdb16917ebf8f",
+   "committed": "2026-12-25T11:40:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
