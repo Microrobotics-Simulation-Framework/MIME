@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T09:41:13+00:00, committed before the probe ran: diag probe onescore-t, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "onescore",
+  "arms": {
+   "t_d700_h": "python brig.py t_d700_h a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=60 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=240 x0=0.5000 y0=0.5000",
+   "t_d700_d3": "python brig.py t_d700_d3 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=60 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=240 x0=0.3558 y0=0.3786",
+   "t_d700_s3": "python brig.py t_d700_s3 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=60 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=240 x0=0.5000 y0=0.5000",
+   "t_d700_w3": "python brig.py t_d700_w3 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=60 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=120 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=240 x0=0.3558 y0=0.3786",
+   "t_d700_mu": "python brig.py t_d700_mu a=.12 b=.12 rhob=5 mu=0.00084 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.00058333 pin=1 rule=TPG V=0 turns=2 spt=120 x0=.5 y0=.5",
+   "t_d175_h": "python brig.py t_d175_h a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=60 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=240 x0=0.5000 y0=0.5000",
+   "t_d175_d3": "python brig.py t_d175_d3 a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=60 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=240 x0=0.3558 y0=0.3786",
+   "t_d175_s3": "python brig.py t_d175_s3 a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=60 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=240 x0=0.5000 y0=0.5000",
+   "t_d175_w3": "python brig.py t_d175_w3 a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=60 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=120 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.000175 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=240 x0=0.3558 y0=0.3786",
+   "t_d175_mu": "python brig.py t_d175_mu a=.12 b=.12 rhob=5 mu=0.00021 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.00014583 pin=1 rule=TPG V=0 turns=2 spt=120 x0=.5 y0=.5",
+   "t_e450_h": "python brig.py t_e450_h a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=60 x0=0.5000 y0=0.5000,a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=240 x0=0.5000 y0=0.5000",
+   "t_e450_d3": "python brig.py t_e450_d3 a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=60 x0=0.3558 y0=0.3786,a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.3558 y0=0.3786,a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=240 x0=0.3558 y0=0.3786",
+   "t_e450_s3": "python brig.py t_e450_s3 a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=60 x0=0.5000 y0=0.5000,a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=240 x0=0.5000 y0=0.5000",
+   "t_e450_w3": "python brig.py t_e450_w3 a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=60 x0=0.3558 y0=0.3786,a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=120 x0=0.3558 y0=0.3786,a=.17 b=.12 rhob=10 mu=0.00045 pin=1 rule=TPG V=0 Wx=0.022945 Wy=0.019327 turns=2 spt=240 x0=0.3558 y0=0.3786",
+   "t_e450_mu": "python brig.py t_e450_mu a=.17 b=.12 rhob=10 mu=0.00054 pin=1 rule=TPG V=0 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.17 b=.12 rhob=10 mu=0.000375 pin=1 rule=TPG V=0 turns=2 spt=120 x0=.5 y0=.5",
+   "t_d700_d15": "python brig.py t_d700_d15 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.015 Wx=0.000000 Wy=0.000000 turns=2 spt=60 x0=0.4279 y0=0.4393,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.015 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.4279 y0=0.4393,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.015 Wx=0.000000 Wy=0.000000 turns=2 spt=240 x0=0.4279 y0=0.4393",
+   "t_d700_s15": "python brig.py t_d700_s15 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.015 Wx=-0.011473 Wy=-0.009663 turns=2 spt=60 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.015 Wx=-0.011473 Wy=-0.009663 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.015 Wx=-0.011473 Wy=-0.009663 turns=2 spt=240 x0=0.5000 y0=0.5000",
+   "t_d700_d6": "python brig.py t_d700_d6 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.06 Wx=0.000000 Wy=0.000000 turns=1 spt=60 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.06 Wx=0.000000 Wy=0.000000 turns=1 spt=120 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.06 Wx=0.000000 Wy=0.000000 turns=1 spt=240 x0=0.3558 y0=0.3786",
+   "t_d700_s6": "python brig.py t_d700_s6 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.06 Wx=-0.045891 Wy=-0.038653 turns=1 spt=60 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.06 Wx=-0.045891 Wy=-0.038653 turns=1 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=TPG V=0.06 Wx=-0.045891 Wy=-0.038653 turns=1 spt=240 x0=0.5000 y0=0.5000",
+   "t_d700_r3": "python brig.py t_d700_r3 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=R1 V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=60 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=R1 V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=120 x0=0.3558 y0=0.3786,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=R1 V=0.03 Wx=0.000000 Wy=0.000000 turns=2 spt=240 x0=0.3558 y0=0.3786",
+   "t_d700_rs3": "python brig.py t_d700_rs3 a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=R1 V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=60 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=R1 V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=120 x0=0.5000 y0=0.5000,a=.12 b=.12 rhob=5 mu=0.0007 pin=1 rule=R1 V=0.03 Wx=-0.022945 Wy=-0.019327 turns=2 spt=240 x0=0.5000 y0=0.5000"
+  },
+  "files": [
+   "brig.py",
+   "cut2d.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4df0166a14b3205edf7e23fa13febd607db4258e6d3ed9859b493ba4a47e1e8f",
+   "seat_commit": "d4d9959e2a4c0f74d6af4c1b37e778b5a459f1ab",
+   "committed": "2026-12-25T09:38:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
