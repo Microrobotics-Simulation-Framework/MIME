@@ -1,0 +1,8 @@
+chan16
+slab16
+birthB
+birthC
+birthS
+cornB
+tipB
+tipC
