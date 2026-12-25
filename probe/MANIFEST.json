@@ -1,0 +1,17 @@
+[
+ {
+  "path": "run_set3.py",
+  "sha256_local": "eabd0e9941c01bb5f6a095a461d8d32bbe507c4955638f67186f4095dcec95f5",
+  "sha256_copied": "eabd0e9941c01bb5f6a095a461d8d32bbe507c4955638f67186f4095dcec95f5"
+ },
+ {
+  "path": "sets3.py",
+  "sha256_local": "0aff1ebafaf1e7582e429dbf8367c949b291ef16106343295bd332ba4a8bb2c7",
+  "sha256_copied": "0aff1ebafaf1e7582e429dbf8367c949b291ef16106343295bd332ba4a8bb2c7"
+ },
+ {
+  "path": "vp3c.py",
+  "sha256_local": "b2c0054aeba821ad64d032ad8815384af9fe56cb54af1987ccb63585299df39d",
+  "sha256_copied": "b2c0054aeba821ad64d032ad8815384af9fe56cb54af1987ccb63585299df39d"
+ }
+]
