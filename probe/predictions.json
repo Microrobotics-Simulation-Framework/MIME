@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-25T19:14:51+00:00, committed before the probe ran: diag probe r4pot-s1, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "s0": "python run1.py o.jsonl 'rest o-box0.01 1 Q28 / rest o-box0.01 1 S1 / rest o-box0.01 1 S2 / rest o-box0.01 1 S3 / rest o-box0.01 1 S4 / rest o-box0.01 1 S5 / rest o-box0.01 1 S6 / rest o-box0.01 1 S7 / rest o-box0.01 1 S8 / rest o-box0.01 1 S3 nq=14 nqo=12 slope=0 count=0 / rest o-box0.01 2 S1 / rest o-box0.01 2 S5'",
+   "s1": "python run1.py o.jsonl 'rest o-box0.001 1 Q28 / rest o-box0.001 1 S1 / rest o-box0.001 1 S2 / rest o-box0.001 1 S3 / rest o-box0.001 1 S4 / rest o-box0.001 1 S5 / rest o-box0.001 1 S6 / rest o-box0.001 1 S7 / rest o-box0.001 1 S8 / rest o-box0.001 1 S3 nq=14 nqo=12 slope=0 count=0 / rest o-box0.001 2 S1 / rest o-box0.001 2 S5'",
+   "s2": "python run1.py o.jsonl 'rest o-comb0.01 1 Q28 / rest o-comb0.01 1 S1 / rest o-comb0.01 1 S2 / rest o-comb0.01 1 S3 / rest o-comb0.01 1 S4 / rest o-comb0.01 1 S5 / rest o-comb0.01 1 S6 / rest o-comb0.01 1 S7 / rest o-comb0.01 1 S8 / rest o-comb0.01 1 S3 nq=14 nqo=12 slope=0 count=0 / rest o-comb0.01 2 S1 / rest o-comb0.01 2 S5'",
+   "s3": "python run1.py o.jsonl 'rest o-comb0.001 1 Q28 / rest o-comb0.001 1 S1 / rest o-comb0.001 1 S2 / rest o-comb0.001 1 S3 / rest o-comb0.001 1 S4 / rest o-comb0.001 1 S5 / rest o-comb0.001 1 S6 / rest o-comb0.001 1 S7 / rest o-comb0.001 1 S8 / rest o-comb0.001 1 S3 nq=14 nqo=12 slope=0 count=0 / rest o-comb0.001 2 S1 / rest o-comb0.001 2 S5'",
+   "s4": "python run1.py o.jsonl 'rest film-box 1 Q28 / rest film-box 1 S1 / rest film-box 1 S2 / rest film-box 1 S3 / rest film-box 1 S4 / rest film-box 1 S5 / rest film-box 1 S6 / rest film-box 1 S7 / rest film-box 1 S8 / rest film-box 1 S3 nq=14 nqo=12 slope=0 count=0 / rest film-box 2 S1 / rest film-box 2 S5'",
+   "s5": "python run1.py o.jsonl 'rest o-plate 1 Q28 / rest o-plate 1 S1 / rest o-plate 1 S2 / rest o-plate 1 S3 / rest o-plate 1 S4 / rest o-plate 1 S5 / rest o-plate 1 S6 / rest o-plate 1 S7 / rest o-plate 1 S8 / rest o-plate 1 S3 nq=14 nqo=12 slope=0 count=0 / rest o-plate 2 S1 / rest o-plate 2 S5'",
+   "s6": "python run1.py o.jsonl 'rest o-open 1 Q28 / rest o-open 1 S1 / rest o-open 1 S2 / rest o-open 1 S3 / rest o-open 1 S4 / rest o-open 1 S5 / rest o-open 1 S6 / rest o-open 1 S7 / rest o-open 1 S8 / rest o-open 1 S3 nq=14 nqo=12 slope=0 count=0 / rest o-open 2 S1 / rest o-open 2 S5'",
+   "s7": "python run1.py o.jsonl 'rest posts 1 Q28 / rest posts 1 S1 / rest posts 1 S2 / rest posts 1 S3 / rest posts 1 S4 / rest posts 1 S5 / rest posts 1 S6 / rest posts 1 S7 / rest posts 1 S8 / rest posts 1 S3 nq=14 nqo=12 slope=0 count=0 / rest posts 2 S1 / rest posts 2 S5'",
+   "s8": "python run1.py o.jsonl 'rest o-rotor 1 Q28 / rest o-rotor 1 S1 / rest o-rotor 1 S2 / rest o-rotor 1 S3 / rest o-rotor 1 S4 / rest o-rotor 1 S5 / rest o-rotor 1 S6 / rest o-rotor 1 S7 / rest o-rotor 1 S8 / rest o-rotor 1 S3 nq=14 nqo=12 slope=0 count=0 / rest o-rotor 2 S1 / rest o-rotor 2 S5'"
+  },
+  "files": [
+   "form.py",
+   "iface.py",
+   "kern.py",
+   "own.py",
+   "pot.py",
+   "run1.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bacc4bc449af47d0643958136b907f2fcbbaff0911f870c8c51e4d08f127b391",
+   "seat_commit": "0b8ef28b174ce9c763be2d5013683031544522dd",
+   "committed": "2026-12-25T19:14:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
