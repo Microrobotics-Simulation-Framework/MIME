@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T02:00:18+00:00, committed before the probe ran: diag probe z3d-ml, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "z3d",
+  "arms": {
+   "M1": "python run_set3.py M1",
+   "M2": "python run_set3.py M2",
+   "M3": "python run_set3.py M3",
+   "M4": "python run_set3.py M4",
+   "M5": "python run_set3.py M5",
+   "M6": "python run_set3.py M6"
+  },
+  "files": [
+   "run_set3.py",
+   "sets3.py",
+   "vp3c.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "99a16059d8c5b1026474dc2dd7c88201e845fad2d84a5c2a1ef54d7c901ece98",
+   "seat_commit": "015ab6ff0050ded1d3ddb1c87f8dfbf072897374",
+   "committed": "2026-12-25T02:00:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
