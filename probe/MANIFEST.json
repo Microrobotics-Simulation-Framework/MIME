@@ -1,0 +1,12 @@
+[
+ {
+  "path": "c2.py",
+  "sha256_local": "6b5ca2979ab29519f915bc2a382ce5c76be3da41ff603b529818d676f75b78f3",
+  "sha256_copied": "6b5ca2979ab29519f915bc2a382ce5c76be3da41ff603b529818d676f75b78f3"
+ },
+ {
+  "path": "path2.py",
+  "sha256_local": "1445127ce4d3eea8ef669f72e867f00f90978a2d5eba8784cdd22bf364d7cc01",
+  "sha256_copied": "1445127ce4d3eea8ef669f72e867f00f90978a2d5eba8784cdd22bf364d7cc01"
+ }
+]

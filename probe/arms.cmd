@@ -1,0 +1,1 @@
+one0	python path2.py one 40 60 out_one0.json\none1: python path2.py one 41 60 out_one1.json\none2: python path2.py one 42 60 out_one2.json\none3: python path2.py one 43 60 out_one3.json\ntwo0: python path2.py two 40 60 out_two0.json\ntwo1: python path2.py two 41 60 out_two1.json\ntwo2: python path2.py two 42 60 out_two2.json\ntwo3: python path2.py two 43 60 out_two3.json\n
