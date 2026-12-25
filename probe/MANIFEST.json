@@ -1,0 +1,17 @@
+[
+ {
+  "path": "count3.py",
+  "sha256_local": "7e06d368582351cf4c1e5af582a129dabea4ad1e2d5ec385bb4fc6654000e974",
+  "sha256_copied": "7e06d368582351cf4c1e5af582a129dabea4ad1e2d5ec385bb4fc6654000e974"
+ },
+ {
+  "path": "poses.json",
+  "sha256_local": "49b12afba3dacb309672042c73bceb93ebc550b594c7c82dda7d2b43b2af8468",
+  "sha256_copied": "49b12afba3dacb309672042c73bceb93ebc550b594c7c82dda7d2b43b2af8468"
+ },
+ {
+  "path": "rule3.py",
+  "sha256_local": "2286451445f5256625dffa8c7664008d4ee8518c455173f2ff55ecdc186c20db",
+  "sha256_copied": "2286451445f5256625dffa8c7664008d4ee8518c455173f2ff55ecdc186c20db"
+ }
+]
