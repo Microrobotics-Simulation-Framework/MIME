@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-25T18:45:48+00:00, committed before the probe ran: diag probe r4pot-c1, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "c_pist": "python run1.py o.jsonl 'rest o-pist0.1 1 A22 chain=0 / rest o-pist0.1 1 A22 chain=.02 / rest o-pist0.1 1 A22 chain=.1 / rest o-pist0.1 1 A22 chain=0 patch=3 / rest o-pist0.01 1 A22 chain=0 / rest o-pist0.01 1 A22 chain=.02 / rest o-pist0.01 1 A22 chain=.1 / rest o-pist0.01 1 A22 chain=0 patch=3 / rest o-pist0.001 1 A22 chain=0 / rest o-pist0.001 1 A22 chain=.02 / rest o-pist0.001 1 A22 chain=.1 / rest o-pist0.001 1 A22 chain=0 patch=3 / rest o-pist0.0001 1 A22 chain=0 / rest o-pist0.0001 1 A22 chain=.02 / rest o-pist0.0001 1 A22 chain=.1 / rest o-pist0.0001 1 A22 chain=0 patch=3'",
+   "c_pile": "python run1.py o.jsonl 'rest o-pile0.1 1 A22 chain=0 / rest o-pile0.1 1 A22 chain=.02 / rest o-pile0.1 1 A22 chain=.1 / rest o-pile0.1 1 A22 chain=0 patch=3 / rest o-pile0.01 1 A22 chain=0 / rest o-pile0.01 1 A22 chain=.02 / rest o-pile0.01 1 A22 chain=.1 / rest o-pile0.01 1 A22 chain=0 patch=3 / rest o-pile0.001 1 A22 chain=0 / rest o-pile0.001 1 A22 chain=.02 / rest o-pile0.001 1 A22 chain=.1 / rest o-pile0.001 1 A22 chain=0 patch=3 / rest o-pile0.0001 1 A22 chain=0 / rest o-pile0.0001 1 A22 chain=.02 / rest o-pile0.0001 1 A22 chain=.1 / rest o-pile0.0001 1 A22 chain=0 patch=3'",
+   "c_fing": "python run1.py o.jsonl 'rest o-fing0.1 1 A22 chain=0 / rest o-fing0.1 1 A22 chain=.02 / rest o-fing0.1 1 A22 chain=.1 / rest o-fing0.1 1 A22 chain=0 patch=3 / rest o-fing0.01 1 A22 chain=0 / rest o-fing0.01 1 A22 chain=.02 / rest o-fing0.01 1 A22 chain=.1 / rest o-fing0.01 1 A22 chain=0 patch=3 / rest o-fing0.001 1 A22 chain=0 / rest o-fing0.001 1 A22 chain=.02 / rest o-fing0.001 1 A22 chain=.1 / rest o-fing0.001 1 A22 chain=0 patch=3 / rest o-fing0.0001 1 A22 chain=0 / rest o-fing0.0001 1 A22 chain=.02 / rest o-fing0.0001 1 A22 chain=.1 / rest o-fing0.0001 1 A22 chain=0 patch=3'",
+   "prof": "python prof.py"
+  },
+  "files": [
+   "form.py",
+   "iface.py",
+   "kern.py",
+   "own.py",
+   "pot.py",
+   "prof.py",
+   "run1.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "87e3e864982520825145e18b8c5b82acadbe30355ab2e531c6fbba9f8b862a3b",
+   "seat_commit": "e732c6db7b7a419d416f98db38ed59cc6a84616b",
+   "committed": "2026-12-25T18:45:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
