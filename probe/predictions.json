@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T03:42:25+00:00, committed before the probe ran: diag probe b3att-m1, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3att",
+  "arms": {
+   "m201l": "mkdir -p out && python mot.py 201 l out/m201l.jsonl birth 2",
+   "m202l": "mkdir -p out && python mot.py 202 l out/m202l.jsonl birth 2",
+   "m203l": "mkdir -p out && python mot.py 203 l out/m203l.jsonl birth 2",
+   "m204l": "mkdir -p out && python mot.py 204 l out/m204l.jsonl birth 2",
+   "m205l": "mkdir -p out && python mot.py 205 l out/m205l.jsonl birth 2"
+  },
+  "files": [
+   "b3.py",
+   "mot.py",
+   "path.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "24632d891babc9ee0fee9d34012fe16d2408eda924f88097e1241898ac2da53c",
+   "seat_commit": "65ad25c246fd277f6765e3f38862e65abb3061a8",
+   "committed": "2026-12-25T03:42:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
