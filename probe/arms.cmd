@@ -1,0 +1,14 @@
+q0	python rescore.py out/q0.jsonl 0 14
+q1	python rescore.py out/q1.jsonl 1 14
+q2	python rescore.py out/q2.jsonl 2 14
+q3	python rescore.py out/q3.jsonl 3 14
+q4	python rescore.py out/q4.jsonl 4 14
+q5	python rescore.py out/q5.jsonl 5 14
+q6	python rescore.py out/q6.jsonl 6 14
+q7	python rescore.py out/q7.jsonl 7 14
+q8	python rescore.py out/q8.jsonl 8 14
+q9	python rescore.py out/q9.jsonl 9 14
+q10	python rescore.py out/q10.jsonl 10 14
+q11	python rescore.py out/q11.jsonl 11 14
+q12	python rescore.py out/q12.jsonl 12 14
+q13	python rescore.py out/q13.jsonl 13 14
