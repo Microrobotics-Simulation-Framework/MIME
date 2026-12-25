@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-25T22:20:25+00:00, committed before the probe ran: diag probe r4cont-4, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4cont",
+  "arms": {
+   "two1": "python run.py two1.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 kind=two tend=2.1 dtmax=.15",
+   "two2": "python run.py two2.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 kind=two R2=9 G2=2 tend=2 dtmax=.15",
+   "two2s": "python run.py two2s.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 swap=1 kind=two R2=9 G2=2 tend=2 dtmax=.15",
+   "two2sl": "python run.py two2sl.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 kind=two R2=9 G2=2 side=.01 sidet=1.5 tend=2.5 dtmax=.15 dtev=.15",
+   "two2o": "python run.py two2o.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 kind=two R2=9 G2=2 release=1.5 dtmax=.15 dtev=.1 gopen=7",
+   "two1b": "python run.py two1b.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 kind=two tend=20 grow_t=2",
+   "thr2": "python run.py thr2.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 kind=two film=0 q=1 rho=1 vn=.05 dtabs=1 steps=130 guide=0",
+   "thr2r": "python run.py thr2r.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 kind=two R2=9 G2=2 film=0 q=1 rho=1 vn=.05 vt=.05 dtabs=1 steps=130 guide=0",
+   "two2f": "python run.py two2f.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.2 kind=two R2=9 G2=2 tend=2 dtmax=.1",
+   "two5": "python run.py two5.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 grow=.3 Hmax=.15 th=.5 kind=two tend=20 grow_t=2",
+   "spin2": "python run.py spin2.json dt0=.005 grow_t=1.2 budget=2900 log=1 th=0 bR=.2 side=.03 sidet=3 tend=5 dtmax=.2 dtev=.05 half_=3 grow=.15"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "con.py",
+   "el.py",
+   "film1.py",
+   "front.py",
+   "geo.py",
+   "lat.py",
+   "law.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "run.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6f18c44c8d88019b12f8657e64defdbe391baa53d84b87ce1541dbe9ab09797e",
+   "seat_commit": "90dcfbd2414dda3a07ad44ba03f0df8fe07a41a8",
+   "committed": "2026-12-25T22:20:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
