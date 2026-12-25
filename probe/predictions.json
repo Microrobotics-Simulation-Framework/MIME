@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T03:28:14+00:00, committed before the probe ran: diag probe cutatt-one, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "cutatt",
+  "arms": {
+   "tiny": "python run.py tiny tiny.json"
+  },
+  "files": [
+   "att.py",
+   "m2d.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "af978150d667ecd555bf29cd3878bba17fef87d2a4e76b80d6a762fa7ef8bab6",
+   "seat_commit": "2a73a32dc005f81341d4fbdc1f3315ea02ff6fc3",
+   "committed": "2026-12-25T03:28:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
