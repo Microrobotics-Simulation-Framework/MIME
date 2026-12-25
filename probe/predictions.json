@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T09:32:31+00:00, committed before the probe ran: diag probe rows2-mot4, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rows2",
+  "arms": {
+   "q6": "python mot.py disc F .1 R3 8 80 1024,4096 .15 6 .6 .05",
+   "q14": "python mot.py disc F .1 R3 8 80 1024,4096 .15 14 .6 .05",
+   "q20": "python mot.py disc F .1 R3 8 80 1024,4096 .15 20 .6 .05",
+   "n0": "python mot.py disc F 0.1 R3 8 80 16384 .14 10 .6 .05",
+   "n1": "python mot.py disc F 1 R3 8 80 16384 .14 10 .6 .05",
+   "n2": "python mot.py disc F 0.01 R3 8 80 16384 .14 10 .6 .05",
+   "n3": "python mot.py disc F 0.1 - 8 80 16384 .14 10 .6 .05",
+   "n4": "python mot.py disc P 0 - 8 80 16384 .14 10 .6 .05",
+   "v800": "python mot.py disc F .1 R3 8 800 1024,4096,16384 .14 10 .6 .05",
+   "N16": "python mot.py disc F .1 R3 16 80 1024,4096 .15 14 .33 .02",
+   "scanF": "python lay.py 8 F 0.1 M=1e3 scan && python lay.py 8 F 0.1 M=1e4 scan && python lay.py 8 F 0.1 M=1e5 scan && python lay.py 8 F 0.1 M=1e6 scan && python lay.py 8 F 0.1 M=1e7 scan && python lay.py 8 F 0.1 M=1e8 scan && python lay.py 8 F 0.1 M=1e10 scan && python lay.py 16 F 0.1 M=4e3 scan && python lay.py 16 F 0.1 M=4e5 scan && python lay.py 16 F 0.1 M=4e6 scan && python lay.py 16 F 0.1 M=4e7 scan",
+   "scanP": "python lay.py 8 P 0 M=1e3 scan && python lay.py 8 P 0 M=1e4 scan && python lay.py 8 P 0 M=1e5 scan && python lay.py 8 P 0 M=1e6 scan && python lay.py 8 P 0 M=1e7 scan && python lay.py 8 P 0 M=1e8 scan && python lay.py 8 P 0 M=1e10 scan && python lay.py 16 P 0 M=4e3 scan && python lay.py 16 P 0 M=4e5 scan && python lay.py 16 P 0 M=4e6 scan && python lay.py 16 P 0 M=4e7 scan"
+  },
+  "files": [
+   "ev.py",
+   "f2.py",
+   "f2l.py",
+   "f3.py",
+   "lay.py",
+   "mot.py",
+   "rep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "beee7f9b05bc4a2e7e351ae2ccc6b0d1fa4669f24cbab6be9d3146090610abd6",
+   "seat_commit": "e9b304c31c0a0fd2fd8fed06a6bc88ab2c247b6e",
+   "committed": "2026-12-25T09:32:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
