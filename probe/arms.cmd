@@ -1,0 +1,14 @@
+r3	mkdir -p out && RS=1 CG=0.35 python mfs.py 2 3 0.85 out/mfs_2_3_0.85_r1_c0.35.json
+r4	mkdir -p out && RS=1 CG=0.35 python mfs.py 2 1 0.8 out/mfs_2_1_0.8_r1_c0.35.json
+r7	mkdir -p out && RS=2 CG=0.35 python mfs.py 2 3 0.85 out/mfs_2_3_0.85_r2_c0.35.json
+r8	mkdir -p out && RS=2 CG=0.35 python mfs.py 2 1 0.8 out/mfs_2_1_0.8_r2_c0.35.json
+r10	mkdir -p out && RS=3 CG=0.35 python mfs.py 1 3 0.85 out/mfs_1_3_0.85_r3_c0.35.json
+r11	mkdir -p out && RS=3 CG=0.35 python mfs.py 2 3 0.85 out/mfs_2_3_0.85_r3_c0.35.json
+r12	mkdir -p out && RS=3 CG=0.35 python mfs.py 2 1 0.8 out/mfs_2_1_0.8_r3_c0.35.json
+r14	mkdir -p out && RS=1 CG=0.24 python mfs.py 1 3 1.0 out/mfs_1_3_1.0_r1_c0.24.json
+r15	mkdir -p out && RS=1 CG=0.35 python mfs.py 1 6 1.05 out/mfs_1_6_1.05_r1_c0.35.json
+r16	mkdir -p out && RS=1 CG=0.24 python mfs.py 2 3 1.0 out/mfs_2_3_1.0_r1_c0.24.json
+r17	mkdir -p out && RS=2 CG=0.22 python mfs.py 1 1 0.95 out/mfs_1_1_0.95_r2_c0.22.json
+r18	mkdir -p out && RS=2 CG=0.24 python mfs.py 1 3 1.0 out/mfs_1_3_1.0_r2_c0.24.json
+r19	mkdir -p out && RS=2 CG=0.35 python mfs.py 1 6 1.05 out/mfs_1_6_1.05_r2_c0.35.json
+r20	mkdir -p out && RS=2 CG=0.24 python mfs.py 2 3 1.0 out/mfs_2_3_1.0_r2_c0.24.json
