@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T01:51:54+00:00, committed before the probe ran: diag probe gbuild-2c, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gbuild",
+  "arms": {
+   "a_h05_H025_d04_C": "python cases.py a_h05_H025_d04_C.json S6d.soft0.3 --pose 0 --set dt=.04,H=.25,h=.5,budget=3300,threads=1,log=20",
+   "a_h05_H025_d04_P": "python cases.py a_h05_H025_d04_P.json S6d.soft0.3 --pose 0 --set dt=.04,H=.25,h=.5,budget=3300,pt=1,threads=1,log=20",
+   "a_h05_H025_d04_V": "python cases.py a_h05_H025_d04_V.json S6d.soft0.3 --pose 0 --set dt=.04,H=.25,h=.5,budget=3300,pt=2,threads=1,log=20",
+   "a_h05_H025_d02_C": "python cases.py a_h05_H025_d02_C.json S6d.soft0.3 --pose 0 --set dt=.02,H=.25,h=.5,budget=3400,threads=1,log=20",
+   "a_h05_H025_d02_P": "python cases.py a_h05_H025_d02_P.json S6d.soft0.3 --pose 0 --set dt=.02,H=.25,h=.5,budget=3400,pt=1,threads=1,log=20",
+   "a_h05_H025_d02_V": "python cases.py a_h05_H025_d02_V.json S6d.soft0.3 --pose 0 --set dt=.02,H=.25,h=.5,budget=3400,pt=2,threads=1,log=20",
+   "a_ref_d01_P": "python cases.py a_ref_d01_P.json S6d.soft0.3 --pose 0 --set dt=.01,H=.25,h=.5,steps=100,budget=3400,pt=1,threads=1,log=20",
+   "a_ref_d01_V": "python cases.py a_ref_d01_V.json S6d.soft0.3 --pose 0 --set dt=.01,H=.25,h=.5,steps=100,budget=3400,pt=2,threads=1,log=20",
+   "a_ref_d01_Q": "python cases.py a_ref_d01_Q.json S6d.soft0.3 --set dt=.01,H=.25,h=.5,steps=100,budget=3400,threads=1,log=20,ctl=sq",
+   "e_h05_H025_d04_C": "python cases.py e_h05_H025_d04_C.json S6d.soft0.4999 --pose 0 --set dt=.04,H=.25,h=.5,budget=3300,threads=1,log=20",
+   "e_h05_H025_d04_P": "python cases.py e_h05_H025_d04_P.json S6d.soft0.4999 --pose 0 --set dt=.04,H=.25,h=.5,budget=3300,pt=1,threads=1,log=20",
+   "e_h05_H025_d04_V": "python cases.py e_h05_H025_d04_V.json S6d.soft0.4999 --pose 0 --set dt=.04,H=.25,h=.5,budget=3300,pt=2,threads=1,log=20",
+   "e_h05_H025_d02_C": "python cases.py e_h05_H025_d02_C.json S6d.soft0.4999 --pose 0 --set dt=.02,H=.25,h=.5,budget=3400,threads=1,log=20",
+   "e_h05_H025_d02_P": "python cases.py e_h05_H025_d02_P.json S6d.soft0.4999 --pose 0 --set dt=.02,H=.25,h=.5,budget=3400,pt=1,threads=1,log=20",
+   "e_h05_H025_d02_V": "python cases.py e_h05_H025_d02_V.json S6d.soft0.4999 --pose 0 --set dt=.02,H=.25,h=.5,budget=3400,pt=2,threads=1,log=20",
+   "e_ref_d01_P": "python cases.py e_ref_d01_P.json S6d.soft0.4999 --pose 0 --set dt=.01,H=.25,h=.5,steps=100,budget=3400,pt=1,threads=1,log=20",
+   "e_ref_d01_V": "python cases.py e_ref_d01_V.json S6d.soft0.4999 --pose 0 --set dt=.01,H=.25,h=.5,steps=100,budget=3400,pt=2,threads=1,log=20",
+   "e_ref_d01_Q": "python cases.py e_ref_d01_Q.json S6d.soft0.4999 --set dt=.01,H=.25,h=.5,steps=100,budget=3400,threads=1,log=20,ctl=sq",
+   "w3_h05_H025_d02_": "python cases.py w3_h05_H025_d02_C.json T:wall=.6:V=1:W=-3:Om=0:E=0:T=1 --pose 0 --set dt=.02,H=.25,h=.5,budget=1100,threads=1,log=20,snap=.2 && python cases.py w3_h05_H025_d02_P.json T:wall=.6:V=1:W=-3:Om=0:E=0:T=1 --pose 0 --set dt=.02,H=.25,h=.5,budget=1100,pt=1,threads=1,log=20,snap=.2 && python cases.py w3_h05_H025_d02_V.json T:wall=.6:V=1:W=-3:Om=0:E=0:T=1 --pose 0 --set dt=.02,H=.25,h=.5,budget=1100,pt=2,threads=1,log=20,snap=.2",
+   "w5_h05_H025_d02_": "python cases.py w5_h05_H025_d02_C.json T:wall=.6:V=1:W=-3:Om=0:E=0:T=1:nu=.4999 --pose 0 --set dt=.02,H=.25,h=.5,budget=1100,threads=1,log=20,snap=.2 && python cases.py w5_h05_H025_d02_P.json T:wall=.6:V=1:W=-3:Om=0:E=0:T=1:nu=.4999 --pose 0 --set dt=.02,H=.25,h=.5,budget=1100,pt=1,threads=1,log=20,snap=.2 && python cases.py w5_h05_H025_d02_V.json T:wall=.6:V=1:W=-3:Om=0:E=0:T=1:nu=.4999 --pose 0 --set dt=.02,H=.25,h=.5,budget=1100,pt=2,threads=1,log=20,snap=.2"
+  },
+  "files": [
+   "carry.py",
+   "cases.py",
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3f57f1f549a8ae4b5e5afaf439dc0498fdbcc64d821dc2f54161c72a684002b0",
+   "seat_commit": "3dbf1efd19f7c126da68e03a90699258f8fde1b4",
+   "committed": "2026-12-25T01:49:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
