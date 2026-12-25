@@ -1,0 +1,16 @@
+w0	python -B form.py out/w0.jsonl z3 0 4
+w1	python -B form.py out/w1.jsonl z3 1 4
+w2	python -B form.py out/w2.jsonl z3 2 4
+w3	python -B form.py out/w3.jsonl z3 3 4
+c0	python -B form.py out/c0.jsonl z4 0 12
+c1	python -B form.py out/c1.jsonl z4 1 12
+c2	python -B form.py out/c2.jsonl z4 2 12
+c3	python -B form.py out/c3.jsonl z4 3 12
+c4	python -B form.py out/c4.jsonl z4 4 12
+c5	python -B form.py out/c5.jsonl z4 5 12
+c6	python -B form.py out/c6.jsonl z4 6 12
+c7	python -B form.py out/c7.jsonl z4 7 12
+c8	python -B form.py out/c8.jsonl z4 8 12
+c9	python -B form.py out/c9.jsonl z4 9 12
+c10	python -B form.py out/c10.jsonl z4 10 12
+c11	python -B form.py out/c11.jsonl z4 11 12
