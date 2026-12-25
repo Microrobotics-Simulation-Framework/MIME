@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-25T09:47:52+00:00, committed before the probe ran: diag probe born-a, 28 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "born",
+  "arms": {
+   "blunt-0": "mkdir -p out && python ev.py blunt 10 10 P,Pb,Po,B,Bo out/blunt-0.json",
+   "blunt-1": "mkdir -p out && python ev.py blunt 11 10 P,Pb,Po,B,Bo out/blunt-1.json",
+   "blunt-2": "mkdir -p out && python ev.py blunt 12 10 P,Pb,Po,B,Bo out/blunt-2.json",
+   "blunt-t0": "mkdir -p out && python ev.py blunt=0 20 10 P,Pb,Po,B,Bo out/blunt-t0.json",
+   "blunt-t0.001": "mkdir -p out && python ev.py blunt=0.001 20 10 P,Pb,Po,B,Bo out/blunt-t0.001.json",
+   "blunt-t0.01": "mkdir -p out && python ev.py blunt=0.01 20 10 P,Pb,Po,B,Bo out/blunt-t0.01.json",
+   "blunt-t0.1": "mkdir -p out && python ev.py blunt=0.1 20 10 P,Pb,Po,B,Bo out/blunt-t0.1.json",
+   "end-0": "mkdir -p out && python ev.py end 10 10 S,R0,R out/end-0.json",
+   "end-1": "mkdir -p out && python ev.py end 11 10 S,R0,R out/end-1.json",
+   "end-2": "mkdir -p out && python ev.py end 12 10 S,R0,R out/end-2.json",
+   "end-t0": "mkdir -p out && python ev.py end=0 20 10 S,R0,R out/end-t0.json",
+   "end-t0.001": "mkdir -p out && python ev.py end=0.001 20 10 S,R0,R out/end-t0.001.json",
+   "end-t0.01": "mkdir -p out && python ev.py end=0.01 20 10 S,R0,R out/end-t0.01.json",
+   "end-t0.1": "mkdir -p out && python ev.py end=0.1 20 10 S,R0,R out/end-t0.1.json",
+   "face-0": "mkdir -p out && python ev.py face 10 10 S,R0,R out/face-0.json",
+   "face-1": "mkdir -p out && python ev.py face 11 10 S,R0,R out/face-1.json",
+   "face-2": "mkdir -p out && python ev.py face 12 10 S,R0,R out/face-2.json",
+   "face-t0": "mkdir -p out && python ev.py face=0 20 10 S,R0,R out/face-t0.json",
+   "face-t0.001": "mkdir -p out && python ev.py face=0.001 20 10 S,R0,R out/face-t0.001.json",
+   "face-t0.01": "mkdir -p out && python ev.py face=0.01 20 10 S,R0,R out/face-t0.01.json",
+   "face-t0.1": "mkdir -p out && python ev.py face=0.1 20 10 S,R0,R out/face-t0.1.json",
+   "mplate-0": "mkdir -p out && python ev.py mplate 10 10 S,R0,R out/mplate-0.json",
+   "mplate-1": "mkdir -p out && python ev.py mplate 11 10 S,R0,R out/mplate-1.json",
+   "mplate-2": "mkdir -p out && python ev.py mplate 12 10 S,R0,R out/mplate-2.json",
+   "mplate-t0": "mkdir -p out && python ev.py mplate=0 20 10 S,R0,R out/mplate-t0.json",
+   "mplate-t0.001": "mkdir -p out && python ev.py mplate=0.001 20 10 S,R0,R out/mplate-t0.001.json",
+   "mplate-t0.01": "mkdir -p out && python ev.py mplate=0.01 20 10 S,R0,R out/mplate-t0.01.json",
+   "mplate-t0.1": "mkdir -p out && python ev.py mplate=0.1 20 10 S,R0,R out/mplate-t0.1.json"
+  },
+  "files": [
+   "bo.py",
+   "ev.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fbfc24cc13e3365b41027345abd82316624e62c54ffa989ff14dca126b41598b",
+   "seat_commit": "64cd9febebd48b724638ccac4c4d5f48dc2d65b7",
+   "committed": "2026-12-25T09:41:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
