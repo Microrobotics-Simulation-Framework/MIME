@@ -1,0 +1,32 @@
+[
+ {
+  "path": "gen.py",
+  "sha256_local": "e9d48ed55540ccbedc7f93180a86e5aa309ec9f2fad41419be13ae831c8df450",
+  "sha256_copied": "e9d48ed55540ccbedc7f93180a86e5aa309ec9f2fad41419be13ae831c8df450"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f",
+  "sha256_copied": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f"
+ },
+ {
+  "path": "measure.py",
+  "sha256_local": "7c947954f4c306387adf095ec596c5882f62ccb7426bd97571a7d78fd55c2607",
+  "sha256_copied": "7c947954f4c306387adf095ec596c5882f62ccb7426bd97571a7d78fd55c2607"
+ },
+ {
+  "path": "mine.py",
+  "sha256_local": "bbedcb35275d11e4b484a9b75e58cfeb687494df66a9782bd6bf44c7d5565bd7",
+  "sha256_copied": "bbedcb35275d11e4b484a9b75e58cfeb687494df66a9782bd6bf44c7d5565bd7"
+ },
+ {
+  "path": "mrun.py",
+  "sha256_local": "3fae64bc2f75b1d8a21796f7e53b14efed5871350eaa42a18c9df043e55e893d",
+  "sha256_copied": "3fae64bc2f75b1d8a21796f7e53b14efed5871350eaa42a18c9df043e55e893d"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "74ad973b9b7791e4edc9b6e94afc68fb70f7082064fbf13c5cd0ef92e64d4673",
+  "sha256_copied": "74ad973b9b7791e4edc9b6e94afc68fb70f7082064fbf13c5cd0ef92e64d4673"
+ }
+]
