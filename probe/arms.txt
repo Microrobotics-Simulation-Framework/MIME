@@ -1,0 +1,10 @@
+l2r0
+l2r1
+l4r0
+l4r1
+lh2r1
+lh4r1
+lh2r0
+lbig
+lop1
+lsl
