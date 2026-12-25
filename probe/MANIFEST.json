@@ -1,0 +1,12 @@
+[
+ {
+  "path": "ewf.py",
+  "sha256_local": "2eebc96680f0c6f1a5e8d2e190d35f853f43462f1af79b3790b1e936c9a36932",
+  "sha256_copied": "2eebc96680f0c6f1a5e8d2e190d35f853f43462f1af79b3790b1e936c9a36932"
+ },
+ {
+  "path": "runf.py",
+  "sha256_local": "1c2c2a77999ad113f7b4e7588963cafef3bb87f0b1685e449873b41099b582bc",
+  "sha256_copied": "1c2c2a77999ad113f7b4e7588963cafef3bb87f0b1685e449873b41099b582bc"
+ }
+]
