@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-25T02:48:06+00:00, committed before the probe ran: diag probe zvol-1, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zvol",
+  "arms": {
+   "sq16": "python run.py squeeze 16 > out.txt 2>&1",
+   "sq32": "python run.py squeeze 32 > out.txt 2>&1",
+   "sq64": "python run.py squeeze 64 > out.txt 2>&1",
+   "sq32s1000": "python run.py squeeze 32 1000 > out.txt 2>&1",
+   "st8": "python run.py settle 8 > out.txt 2>&1",
+   "st16": "python run.py settle 16 > out.txt 2>&1",
+   "st32": "python run.py settle 32 > out.txt 2>&1",
+   "st64": "python run.py settle 64 > out.txt 2>&1",
+   "st128": "python run.py settle 128 > out.txt 2>&1",
+   "st256": "python run.py settle 256 > out.txt 2>&1",
+   "births16": "python run.py births 16 > out.txt 2>&1",
+   "births32": "python run.py births 32 > out.txt 2>&1",
+   "march16": "python run.py march 16 > out.txt 2>&1",
+   "march32": "python run.py march 32 > out.txt 2>&1",
+   "drop16": "python run.py drop 16 > out.txt 2>&1",
+   "drop32": "python run.py drop 32 > out.txt 2>&1"
+  },
+  "files": [
+   "run.py",
+   "t0.py",
+   "vol2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e9ceeffb7424fc0a145d82161475742ba93351d4a1faf88e369e572c54fd2674",
+   "seat_commit": "da142473ec8e2be31c0e009a17e9c472dd58a934",
+   "committed": "2026-12-25T02:47:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
