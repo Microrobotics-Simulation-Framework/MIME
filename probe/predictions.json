@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T14:48:19+00:00, committed before the probe ran: diag probe zlab-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zlab",
+  "arms": {
+   "one": "SMALL=.01 python3 zl.py valve:.1:1:25:.37:.21 out.jsonl 'S/V13' && python3 ref.py valve:.1 ref.jsonl"
+  },
+  "files": [
+   "jet.py",
+   "ref.py",
+   "scene.py",
+   "zl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6bb7f2f4a3a689f2bf8c81673e9baba8ab4b8a80387c8ac4ada02a9aa8ef1606",
+   "seat_commit": "3e1fbdf2639fd5cdbfadccea352ab851b6a41d66",
+   "committed": "2026-12-25T14:48:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
