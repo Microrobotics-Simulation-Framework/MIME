@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T02:27:53+00:00, committed before the probe ran: diag probe augatt-b0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "augatt",
+  "arms": {
+   "b0": "mkdir -p out && python run.py out/b0.jsonl plainn 0 r=1e4 mass=0,1e2 N=6 ld=12 mixed=1 dual=1"
+  },
+  "files": [
+   "cases.py",
+   "m2.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5b2080e18f2c908bcc0c963512fb2179e72da8e21c7dad94d8f38786be868d11",
+   "seat_commit": "23384d5aed016db130d22d84f48fce5fda82cd41",
+   "committed": "2026-12-25T02:27:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
