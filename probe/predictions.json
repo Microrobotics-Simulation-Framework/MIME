@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-25T08:35:20+00:00, committed before the probe ran: diag probe film2d-8e, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "e0": "python -B form.py out/e0.jsonl z8 0 20",
+   "e1": "python -B form.py out/e1.jsonl z8 1 20",
+   "e2": "python -B form.py out/e2.jsonl z8 2 20",
+   "e3": "python -B form.py out/e3.jsonl z8 3 20",
+   "e4": "python -B form.py out/e4.jsonl z8 4 20",
+   "e5": "python -B form.py out/e5.jsonl z8 5 20",
+   "e6": "python -B form.py out/e6.jsonl z8 6 20",
+   "e7": "python -B form.py out/e7.jsonl z8 7 20",
+   "e8": "python -B form.py out/e8.jsonl z8 8 20",
+   "e9": "python -B form.py out/e9.jsonl z8 9 20",
+   "e10": "python -B form.py out/e10.jsonl z8 10 20",
+   "e11": "python -B form.py out/e11.jsonl z8 11 20",
+   "e12": "python -B form.py out/e12.jsonl z8 12 20",
+   "e13": "python -B form.py out/e13.jsonl z8 13 20",
+   "e14": "python -B form.py out/e14.jsonl z8 14 20",
+   "e15": "python -B form.py out/e15.jsonl z8 15 20",
+   "e16": "python -B form.py out/e16.jsonl z8 16 20",
+   "e17": "python -B form.py out/e17.jsonl z8 17 20",
+   "e18": "python -B form.py out/e18.jsonl z8 18 20",
+   "e19": "python -B form.py out/e19.jsonl z8 19 20"
+  },
+  "files": [
+   "cases.py",
+   "cases25.py",
+   "filmlift.py",
+   "filmx.py",
+   "form.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "164cd9387b7161dd4a29301b8a4b7a3e1a3495cf44e7346899e8cff414e7bedd",
+   "seat_commit": "95244c94c29f7078c0d4fe10ff82c65baa27d57e",
+   "committed": "2026-12-25T08:14:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
