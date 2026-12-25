@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-25T07:41:21+00:00, committed before the probe ran: diag probe carry-y, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "k",
+  "arms": {
+   "y-16-1-w0-t0.05_0.5": "python -B -W ignore y3.py 16,1,0.0,0.05,0.5 out/y-16-1-w0-t0.05_0.5.json",
+   "y-16-1-w0.5-t0.05_0.2_0.5": "python -B -W ignore y3.py 16,1,0.5,0.05,0.2,0.5 out/y-16-1-w0.5-t0.05_0.2_0.5.json",
+   "y-16-1-w0.5-t1.0_2.0": "python -B -W ignore y3.py 16,1,0.5,1.0,2.0 out/y-16-1-w0.5-t1.0_2.0.json",
+   "y-16-2-w0-t0.05_0.2_0.5": "python -B -W ignore y3.py 16,2,0.0,0.05,0.2,0.5 out/y-16-2-w0-t0.05_0.2_0.5.json",
+   "y-16-2-w0.5-t0.2_0.5": "python -B -W ignore y3.py 16,2,0.5,0.2,0.5 out/y-16-2-w0.5-t0.2_0.5.json",
+   "y-16-2-w0.5-t1.0_2.0": "python -B -W ignore y3.py 16,2,0.5,1.0,2.0 out/y-16-2-w0.5-t1.0_2.0.json",
+   "y-16-4-w0.5-t0.05": "python -B -W ignore y3.py 16,4,0.5,0.05 out/y-16-4-w0.5-t0.05.json",
+   "y-16-4-w0.5-t0.2": "python -B -W ignore y3.py 16,4,0.5,0.2 out/y-16-4-w0.5-t0.2.json",
+   "y-16-4-w0.5-t0.5": "python -B -W ignore y3.py 16,4,0.5,0.5 out/y-16-4-w0.5-t0.5.json",
+   "y-16-4-w0.5-t1.0": "python -B -W ignore y3.py 16,4,0.5,1.0 out/y-16-4-w0.5-t1.0.json",
+   "y-32-1-w0.5-t0.05_0.2": "python -B -W ignore y3.py 32,1,0.5,0.05,0.2 out/y-32-1-w0.5-t0.05_0.2.json",
+   "y-32-1-w0.5-t0.5": "python -B -W ignore y3.py 32,1,0.5,0.5 out/y-32-1-w0.5-t0.5.json",
+   "y-32-1-w0.5-t1.0_2.0": "python -B -W ignore y3.py 32,1,0.5,1.0,2.0 out/y-32-1-w0.5-t1.0_2.0.json",
+   "y-32-2-w0.5-t0.2": "python -B -W ignore y3.py 32,2,0.5,0.2 out/y-32-2-w0.5-t0.2.json"
+  },
+  "files": [
+   "k2.py",
+   "p2.py",
+   "x3.py",
+   "y3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "97931aeff9caa3ed2b4e6dd5f1d998b34571333d6fc304009f328c1c411c5bb2",
+   "seat_commit": "496381b0a64279c492cc25632e46ed66482d9b5e",
+   "committed": "2026-12-25T07:41:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
