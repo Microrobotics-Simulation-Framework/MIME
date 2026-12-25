@@ -1,0 +1,12 @@
+[
+ {
+  "path": "fe.py",
+  "sha256_local": "e797fb32d019220fc46be0c0c4e92e46b6e021cad95a68bcde74a2a37e4171a3",
+  "sha256_copied": "e797fb32d019220fc46be0c0c4e92e46b6e021cad95a68bcde74a2a37e4171a3"
+ },
+ {
+  "path": "t2.py",
+  "sha256_local": "97c7bbe1b433e8cb9854de07a88a595d0ade9b62d2e1fb2e67d5c87a7b9e4092",
+  "sha256_copied": "97c7bbe1b433e8cb9854de07a88a595d0ade9b62d2e1fb2e67d5c87a7b9e4092"
+ }
+]
