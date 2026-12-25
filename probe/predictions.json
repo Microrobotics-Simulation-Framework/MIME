@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-25T23:20:01+00:00, committed before the probe ran: diag probe r4score2-m0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a": "python mrun.py 1591673979 edm05 1 1/1 ; python mrun.py 1591673979 bim06 1 1/1 ; python mrun.py 1591673979 lom03 0 1/1 ; python mrun.py 1591673979 rom04 1 1/1"
+  },
+  "files": [
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "mine.py",
+   "mrun.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0522e1c78841074a74110b919fcd63eacdfd223d4a7b1733796506ee5843db51",
+   "seat_commit": "45ca0501183d29a379a514a2d7eae709c028ed9b",
+   "committed": "2026-12-25T22:12:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
