@@ -1,0 +1,12 @@
+[
+ {
+  "path": "ew.py",
+  "sha256_local": "3918b7f4bfac556586e84ff4e10c17e380937b8ed4c40b27c734079d0a47180f",
+  "sha256_copied": "3918b7f4bfac556586e84ff4e10c17e380937b8ed4c40b27c734079d0a47180f"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "657494af272a6c148a16beac64faaa83a1c5bb58a0671b5f4bfdc9ab9587b44f",
+  "sha256_copied": "657494af272a6c148a16beac64faaa83a1c5bb58a0671b5f4bfdc9ab9587b44f"
+ }
+]
