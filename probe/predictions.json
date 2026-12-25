@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-25T19:53:06+00:00, committed before the probe ran: diag probe r4pot-lr1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refrun",
+  "arms": {
+   "orotor_0": "python rr.py mr.jsonl 'path o-rotor .5 4 .05 0.125 72'",
+   "orotor_1": "python rr.py mr.jsonl 'path o-rotor .5 4 .05 0.03125 288'",
+   "olong_0": "python rr.py mr.jsonl 'path o-long .5 4 .05 0.125 101'",
+   "olong_1": "python rr.py mr.jsonl 'path o-long .5 4 .05 0.03125 403'",
+   "pgear_0": "python rr.py mr.jsonl 'path p-gear .5 4 .05 0.125 50'",
+   "pgear_1": "python rr.py mr.jsonl 'path p-gear .5 4 .05 0.03125 202'"
+  },
+  "files": [
+   "fem.py",
+   "iface.py",
+   "own.py",
+   "ref.py",
+   "rr.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2c9455d9c0d9e8462b013aa383e61cb1917986ce259124565de9960b9afe3a49",
+   "seat_commit": "daf61b5afbc8380144525b5a8b2b4e1d9cfc168d",
+   "committed": "2026-12-25T19:52:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
