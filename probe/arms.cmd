@@ -1,0 +1,16 @@
+rp7_0d03	mkdir -p out && python -W ignore repair.py p7_0.03 out/p7_0.03.json
+rp14_0d01	mkdir -p out && python -W ignore repair.py p14_0.01 out/p14_0.01.json
+rn8	mkdir -p out && python -W ignore repair.py n8 out/n8.json
+rn11	mkdir -p out && python -W ignore repair.py n11 out/n11.json
+rn17	mkdir -p out && python -W ignore repair.py n17 out/n17.json
+rn19	mkdir -p out && python -W ignore repair.py n19 out/n19.json
+rn21	mkdir -p out && python -W ignore repair.py n21 out/n21.json
+rn9	mkdir -p out && python -W ignore repair.py n9 out/n9.json
+rxe_z	mkdir -p out && python -W ignore repair.py xe_z out/xe_z.json
+rxe_m9	mkdir -p out && python -W ignore repair.py xe_m9 out/xe_m9.json
+rxe_m6	mkdir -p out && python -W ignore repair.py xe_m6 out/xe_m6.json
+rxe_m3	mkdir -p out && python -W ignore repair.py xe_m3 out/xe_m3.json
+rxa_z	mkdir -p out && python -W ignore repair.py xa_z out/xa_z.json
+rxa_p3	mkdir -p out && python -W ignore repair.py xa_p3 out/xa_p3.json
+rp0_0d03	mkdir -p out && python -W ignore repair.py p0_0.03 out/p0_0.03.json
+rp3_0d01	mkdir -p out && python -W ignore repair.py p3_0.01 out/p3_0.01.json
