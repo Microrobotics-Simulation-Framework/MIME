@@ -1,0 +1,5 @@
+t8	python arm.py 8 1e-2 1e-14,-1e-14 two=1 side=1 && python arm.py 8 1e-3 1e-14,-1e-14 two=1 side=1 && python arm.py 8 1e-4 1e-14,-1e-14 two=1 side=1 && python arm.py 8 1e-5 1e-14,-1e-14 two=1 side=1 && python arm.py 8 1e-6 1e-14,-1e-14 two=1 side=1 && python arm.py 8 1e-2 1e-14 two=1 && python arm.py 8 1e-4 1e-14 two=1
+g8	python arm.py 8 1e-3 1e-14,-1e-14 && python arm.py 8 1e-4 1e-14,-1e-14 && python arm.py 8 1e-5 1e-14,-1e-14 && python arm.py 8 1e-6 1e-14,-1e-14 && python arm.py 8 1e-8 1e-14,-1e-14
+t16	python arm.py 16 1e-2 1e-14,-1e-14 two=1 side=1 && python arm.py 16 1e-3 1e-14,-1e-14 two=1 side=1 && python arm.py 16 1e-4 1e-14,-1e-14 two=1 side=1 && python arm.py 16 1e-5 1e-14,-1e-14 two=1 side=1 && python arm.py 16 1e-6 1e-14,-1e-14 two=1 side=1 && python arm.py 16 1e-2 1e-14 two=1 && python arm.py 16 1e-4 1e-14 two=1
+g16	python arm.py 16 1e-3 1e-14,-1e-14 && python arm.py 16 1e-4 1e-14,-1e-14 && python arm.py 16 1e-5 1e-14,-1e-14 && python arm.py 16 1e-6 1e-14,-1e-14 && python arm.py 16 1e-8 1e-14,-1e-14
+dt	python diag.py 8 1e-14 1e-4 two && python diag.py 8 1e-14 1e-6 two && python diag.py 16 1e-14 1e-5 two && python diag.py 8 1e-14 1e-6
