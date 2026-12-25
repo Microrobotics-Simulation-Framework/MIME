@@ -1,0 +1,16 @@
+sq16
+sq32
+sq64
+sq32s1000
+st8
+st16
+st32
+st64
+st128
+st256
+births16
+births32
+march16
+march32
+drop16
+drop32
