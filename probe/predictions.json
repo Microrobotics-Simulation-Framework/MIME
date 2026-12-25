@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T21:24:43+00:00, committed before the probe ran: diag probe r4propx-5, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4propx",
+  "arms": {
+   "r4propx-e00": "python run.py dd 3 1 1 A:disc:E 16,32,64",
+   "r4propx-e01": "python run.py dd 0.1 1 1 A:disc:E 16,32,64",
+   "r4propx-e02": "python run.py dd 0.01 1 1 A:disc:E 16,32,64",
+   "r4propx-e03": "python run.py dd 0.001 1 1 A:disc:E 16,32,64",
+   "r4propx-e04": "python run.py dd 0.0001 1 1 A:disc:E 16,32,64",
+   "r4propx-e05": "python run.py dd 1e-05 1 1 A:disc:E 16,32,64",
+   "r4propx-e06": "python run.py bb 0.1 1 1 A:disc:E 16,32,64",
+   "r4propx-e07": "python run.py bb 0.1 100 1 A:disc:E 16,32,64",
+   "r4propx-e08": "python run.py bb 0.001 1 1 A:disc:E,A:disc:nk 16,32,64",
+   "r4propx-e09": "python run.py bb 0.001 100 1 A:disc:E,A:disc:nk 16,32,64",
+   "r4propx-e10": "python run.py disc - 1 1 A:gen:nq,A:gen:qq 64",
+   "r4propx-e11": "python run.py ell - 1 1 A:gen:nq,A:gen:qq 32"
+  },
+  "files": [
+   "fa.py",
+   "run.py",
+   "sem.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d6acd3d3dd111ba862099d0304916fa6f486382f57ecf20e475c9d6f9a818dda",
+   "seat_commit": "9e47153a89ea314f8e02d52b76688f7709e9ef14",
+   "committed": "2026-12-25T21:24:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
