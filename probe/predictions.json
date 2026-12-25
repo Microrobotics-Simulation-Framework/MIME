@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T08:23:01+00:00, committed before the probe ran: diag probe bnvatt-t, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bnvatt",
+  "arms": {
+   "th0": "python thr.py 0 6",
+   "th6": "python thr.py 6 12",
+   "th12": "python thr.py 12 18",
+   "th18": "python thr.py 18 24",
+   "th24": "python thr.py 24 30"
+  },
+  "files": [
+   "bx.py",
+   "thr.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "43f0c64d043ade01d17f29fd7d2498505bd19645bd63039b55a7ee0091dca07c",
+   "seat_commit": "ce1e7dc208d47bb3e8af690e23b97eb77179aa89",
+   "committed": "2026-12-25T08:22:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
