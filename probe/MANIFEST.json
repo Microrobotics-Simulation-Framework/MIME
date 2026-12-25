@@ -1,0 +1,12 @@
+[
+ {
+  "path": "e1.py",
+  "sha256_local": "6fa5bf3e1fbec1ced3c15f1616a8b88ead9b1736b9b6fc321de9cf934a333509",
+  "sha256_copied": "6fa5bf3e1fbec1ced3c15f1616a8b88ead9b1736b9b6fc321de9cf934a333509"
+ },
+ {
+  "path": "sweep.py",
+  "sha256_local": "51e8449d9698471a4e8ac252a2151ab81009cbdbc254527f172092d2714cc3b4",
+  "sha256_copied": "51e8449d9698471a4e8ac252a2151ab81009cbdbc254527f172092d2714cc3b4"
+ }
+]
