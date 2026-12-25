@@ -1,0 +1,17 @@
+[
+ {
+  "path": "cases.py",
+  "sha256_local": "0f00bde5078c3259258246c71a19d74b4fc2d2ce2317688e47243678e143030c",
+  "sha256_copied": "0f00bde5078c3259258246c71a19d74b4fc2d2ce2317688e47243678e143030c"
+ },
+ {
+  "path": "m2.py",
+  "sha256_local": "a52a465bcf83d3b37374dfe871d265e8ea113151291848b1b8f710443f7a6df1",
+  "sha256_copied": "a52a465bcf83d3b37374dfe871d265e8ea113151291848b1b8f710443f7a6df1"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "e9fb28ba739a820d742faf7eb58a2f0bb6bd11f80d87cf398521e612c9a1262a",
+  "sha256_copied": "e9fb28ba739a820d742faf7eb58a2f0bb6bd11f80d87cf398521e612c9a1262a"
+ }
+]
