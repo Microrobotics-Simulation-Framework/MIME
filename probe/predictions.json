@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T05:11:59+00:00, committed before the probe ran: diag probe zcorn-a2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zcorn",
+  "arms": {
+   "t3": "python t3.py",
+   "bx_l2": "mkdir -p out && python run.py --case box --n 1 2 4 8 --arm levels=30,r0=2,ng=12 --out out/bx_l2.jsonl",
+   "bx_l1": "mkdir -p out && python run.py --case box --n 1 2 4 8 --arm levels=30,r0=1,ng=12 levels=30,r0=0.5,ng=12 --out out/bx_l1.jsonl",
+   "bx_l4": "mkdir -p out && python run.py --case box --n 1 2 4 8 --arm levels=30,r0=4,ng=12 --out out/bx_l4.jsonl",
+   "bx_mu": "mkdir -p out && python run.py --case box --n 1 2 4 8 --arm levels=30,r0=2,mu=1,ng=12 levels=30,r0=2,lmin=3,ng=12 --out out/bx_mu.jsonl",
+   "bx_ls": "mkdir -p out && python run.py --case box --n 1 2 4 8 --arm levels=30,r0=2,sing=2,rho=2,cm=6,ng=12 --out out/bx_ls.jsonl",
+   "bx_s": "mkdir -p out && python run.py --case box --n 1 2 4 8 --arm sing=2,rho=2,cm=6,ng=12 sing=2,rho=2,cm=4,ng=12 sing=2,rho=1,cm=6,ng=12 sing=1,rho=2,cm=6,ng=12 plain,ng=12 --out out/bx_s.jsonl",
+   "bx_s16": "mkdir -p out && python run.py --case box --n 16 --arm sing=2,rho=2,cm=6,ng=8 --out out/bx_s16.jsonl",
+   "bx_chk": "mkdir -p out && python run.py --case box --n 2 4 --arm levels=30,r0=2,win=hard,ng=12 levels=30,r0=2,ng=12,eps=1e-10 levels=30,r0=2,ng=16 --out out/bx_chk.jsonl",
+   "nr_l": "mkdir -p out && python run.py --case near --n 1 2 4 8 --arm levels=30,r0=2,ng=12 levels=30,r0=1,ng=12 --out out/nr_l.jsonl",
+   "fn_l": "mkdir -p out && python run.py --case fin --n 1 2 4 8 --arm levels=30,r0=2,ng=12 levels=30,r0=1,ng=12 --out out/fn_l.jsonl",
+   "fn_16": "mkdir -p out && python run.py --case fin --n 16 --arm levels=30,r0=1,ng=10 --out out/fn_16.jsonl"
+  },
+  "files": [
+   "run.py",
+   "t3.py",
+   "zk.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "06489f627659fe9c6f2b3db1b56a5e97fc2ec24c715e29046ee292b022618afc",
+   "seat_commit": "d6df91322416aa844be48945da29b6cf6cea8e5f",
+   "committed": "2026-12-25T05:11:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
