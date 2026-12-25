@@ -1,0 +1,12 @@
+[
+ {
+  "path": "b3.py",
+  "sha256_local": "13bcd85d6a1b036c1f2cf3977393ebb7228d85ed69c597eb90dc8e8837d01b71",
+  "sha256_copied": "13bcd85d6a1b036c1f2cf3977393ebb7228d85ed69c597eb90dc8e8837d01b71"
+ },
+ {
+  "path": "film.py",
+  "sha256_local": "60f9a17f40fe1547ad982f015acd67343704791ae4312f6f9d0079ec5f6d455e",
+  "sha256_copied": "60f9a17f40fe1547ad982f015acd67343704791ae4312f6f9d0079ec5f6d455e"
+ }
+]
