@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-25T20:26:02+00:00, committed before the probe ran: diag probe r4up-fr2, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fresh",
+  "arms": {
+   "r92": "mkdir -p out && python runbi.py f92 3:2/3:1 4:2/3:1 5:2/3:1 6:2/3:1 7:2/3:1; mv out/f92.json out/f92_c.json; python runbi.py f92 3:f1/3:1 4:f1/3:1 5:f1/3:1; mv out/f92.json out/f92_f.json",
+   "r93": "mkdir -p out && python runbi.py f93 3:2/3:1 4:2/3:1 5:2/3:1 6:2/3:1 7:2/3:1; mv out/f93.json out/f93_c.json; python runbi.py f93 3:f1/3:1 4:f1/3:1 5:f1/3:1; mv out/f93.json out/f93_f.json",
+   "r94": "mkdir -p out && python runbi.py f94 3:2/3:1 4:2/3:1 5:2/3:1 6:2/3:1 7:2/3:1; mv out/f94.json out/f94_c.json; python runbi.py f94 3:f1/3:1 4:f1/3:1 5:f1/3:1; mv out/f94.json out/f94_f.json",
+   "r95": "mkdir -p out && python runbi.py f95 3:2/3:1 4:2/3:1 5:2/3:1 6:2/3:1 7:2/3:1; mv out/f95.json out/f95_c.json; python runbi.py f95 3:f1/3:1 4:f1/3:1 5:f1/3:1; mv out/f95.json out/f95_f.json",
+   "r48": "mkdir -p out && python runbi.py f48 3:2/3:1 4:2/3:1 5:2/3:1 6:2/3:1 7:2/3:1; mv out/f48.json out/f48_c.json; python runbi.py f48 3:f1/3:1 4:f1/3:1 5:f1/3:1; mv out/f48.json out/f48_f.json",
+   "r05": "mkdir -p out && python runbi.py f05 3:2/3:1 4:2/3:1 5:2/3:1 6:2/3:1 7:2/3:1; mv out/f05.json out/f05_c.json; python runbi.py f05 3:f1/3:1 4:f1/3:1 5:f1/3:1; mv out/f05.json out/f05_f.json",
+   "r06": "mkdir -p out && python runbi.py f06 3:2/3:1 4:2/3:1 5:2/3:1 6:2/3:1 7:2/3:1; mv out/f06.json out/f06_c.json; python runbi.py f06 3:f1/3:1 4:f1/3:1 5:f1/3:1; mv out/f06.json out/f06_f.json",
+   "r08": "mkdir -p out && python runbi.py f08 3:2/3:1 4:2/3:1 5:2/3:1 6:2/3:1 7:2/3:1; mv out/f08.json out/f08_c.json; python runbi.py f08 3:f1/3:1 4:f1/3:1 5:f1/3:1; mv out/f08.json out/f08_f.json"
+  },
+  "files": [
+   "bi.py",
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "runbi.py",
+   "scenes.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1eb48e1397b486547c0c8c2746ce0991331bfaab6dd1ffc891a259f273e2d92b",
+   "seat_commit": "6dc7da1f3d1d3c0043085a764d07424e4c6068b3",
+   "committed": "2026-12-25T20:25:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
