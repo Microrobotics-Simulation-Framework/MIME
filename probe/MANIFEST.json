@@ -1,0 +1,12 @@
+[
+ {
+  "path": "cut2d.py",
+  "sha256_local": "3c0b0f7872a54ac1365776d9fe5feddb902a91ea6ffb6df8beedbb7c7a2c1f40",
+  "sha256_copied": "3c0b0f7872a54ac1365776d9fe5feddb902a91ea6ffb6df8beedbb7c7a2c1f40"
+ },
+ {
+  "path": "rig.py",
+  "sha256_local": "b9ba8fba65bb703aa9bf8f683ee8898d219fbfc86f87027d6e12c4f5d6b9a752",
+  "sha256_copied": "b9ba8fba65bb703aa9bf8f683ee8898d219fbfc86f87027d6e12c4f5d6b9a752"
+ }
+]
