@@ -1,0 +1,6 @@
+spin
+bF1
+cT0
+dT2
+dM2
+limd
