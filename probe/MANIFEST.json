@@ -1,0 +1,17 @@
+[
+ {
+  "path": "grad3.py",
+  "sha256_local": "a212af9c098d9743267d4e980b17e42404259c4973a3bf49aa78b75b8250d52d",
+  "sha256_copied": "a212af9c098d9743267d4e980b17e42404259c4973a3bf49aa78b75b8250d52d"
+ },
+ {
+  "path": "lay.py",
+  "sha256_local": "50d01c376f15259f07f11c54b792c2a84fddfb4e0b276b010488b6c73f3823d5",
+  "sha256_copied": "50d01c376f15259f07f11c54b792c2a84fddfb4e0b276b010488b6c73f3823d5"
+ },
+ {
+  "path": "lay3.py",
+  "sha256_local": "15d4c3118fbeeeb1fece95433f0696798450b1147ac4517cdd2db2a31b85ce7f",
+  "sha256_copied": "15d4c3118fbeeeb1fece95433f0696798450b1147ac4517cdd2db2a31b85ce7f"
+ }
+]
