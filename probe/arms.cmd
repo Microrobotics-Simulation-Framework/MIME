@@ -1,0 +1,11 @@
+c00a_L4	mkdir -p out && python cnt1.py 0 3.97 4 out/c00a_L4.json
+c03a_L3	mkdir -p out && python cnt1.py 3 3.97 3 out/c03a_L3.json
+c03a_L4	mkdir -p out && python cnt1.py 3 3.97 4 out/c03a_L4.json
+c06a_L3	mkdir -p out && python cnt1.py 6 3.97 3 out/c06a_L3.json
+c06a_L4	mkdir -p out && python cnt1.py 6 3.97 4 out/c06a_L4.json
+c07a_L3	mkdir -p out && python cnt1.py 7 3.97 3 out/c07a_L3.json
+c07a_L4	mkdir -p out && python cnt1.py 7 3.97 4 out/c07a_L4.json
+c14a_L3	mkdir -p out && python cnt1.py 14 3.97 3 out/c14a_L3.json
+c14a_L4	mkdir -p out && python cnt1.py 14 3.97 4 out/c14a_L4.json
+c03b_L3	mkdir -p out && python cnt1.py 3 3.99 3 out/c03b_L3.json
+c03b_L4	mkdir -p out && python cnt1.py 3 3.99 4 out/c03b_L4.json
