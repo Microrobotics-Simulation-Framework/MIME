@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-25T03:59:15+00:00, committed before the probe ran: diag probe ascoreg-n, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c1",
+  "arms": {
+   "m33": "python sc.py m33"
+  },
+  "files": [
+   "ags.py",
+   "bx.py",
+   "cases3.py",
+   "casetab.py",
+   "core.py",
+   "corr.py",
+   "dd.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "disc.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "gcase.py",
+   "geom.py",
+   "gs.py",
+   "hcase.py",
+   "levels.py",
+   "lf.py",
+   "light.py",
+   "loop.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "ref.py",
+   "refs.py",
+   "run3.py",
+   "sc.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "thr.py",
+   "tru.py",
+   "twist.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8a86d18441414b90553442b2769871ac6fb8f82c8282bda9863f74d1c685100a",
+   "seat_commit": "6a40b884396905c34c1f914903e2255384b8895c",
+   "committed": "2026-12-25T03:59:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
