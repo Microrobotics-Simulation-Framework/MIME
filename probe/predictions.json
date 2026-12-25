@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-25T07:45:02+00:00, committed before the probe ran: diag probe rows-c, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rows",
+  "arms": {
+   "holeA": "python -W ignore rw3.py hole 8 0-10 P,V:0.1,X:0.1,O:0.1,W:0.1 0.5,0.1,0.01,0.0001,0.000001,0 out.json",
+   "holeB": "python -W ignore rw3.py hole 16 0-4 P,V:0.1,X:0.1,O:0.1,W:0.1 0.5,0.01,0.0001,0.000001,0 out.json",
+   "mass8": "python -W ignore rw3.py mass 8 0-20 P,V:0.1,S:0.1,S:1 1,100,10000,1000000 out.json",
+   "mass16": "python -W ignore rw3.py mass 16 0-20 P,V:0.1,S:0.1,S:1 1,100,10000,1000000 out.json",
+   "mass32a": "python -W ignore rw3.py mass 32 0-5 P 1,100,10000,1000000 out.json",
+   "mass32b": "python -W ignore rw3.py mass 32 5-10 P 1,100,10000,1000000 out.json",
+   "mbirth": "python -W ignore rw3.py mbirth 8 0-10 P,V:0.1,S:0.1 1,100,10000,1000000 out.json"
+  },
+  "files": [
+   "mf.py",
+   "rw.py",
+   "rw2.py",
+   "rw3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "840f3e5442355b573726782c0a365deb94e8b083683dac466ab441387d62dc19",
+   "seat_commit": "7bec1ee21488fa898594ee2969fdec4b353e6dcb",
+   "committed": "2026-12-25T07:44:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
