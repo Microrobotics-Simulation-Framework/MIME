@@ -1,0 +1,6 @@
+libcap2
+libgomp1
+libhwloc15
+libtbb12
+libtbbmalloc2
+libudev1
