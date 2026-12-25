@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-25T03:38:42+00:00, committed before the probe ran: diag probe split2-e, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r0s4x": "python run.py r0s4x kind=rod rod=0.35 rim=0.9 al=0.05 h0=0.25 phi=r 'probe=[[0.625,0.0512761],[0.625,-0.0512761]]' split=1 L=4 Lface=3 'seed=2;3' ; python run.py r0w4x kind=rod rod=0.35 rim=0.9 al=0.05 h0=0.25 phi=r 'probe=[[0.625,0.0512761],[0.625,-0.0512761]]' split=1 lift=whole L=4 Lface=3 'seed=1;2'",
+   "r1s4x": "python run.py r1s4x kind=rod rod=0.35 rim=0.9 al=0.02 h0=0.25 phi=r 'probe=[[0.625,0.0325017],[0.625,-0.0325017]]' split=1 L=4 Lface=3 'seed=2;3' ; python run.py r1w4x kind=rod rod=0.35 rim=0.9 al=0.02 h0=0.25 phi=r 'probe=[[0.625,0.0325017],[0.625,-0.0325017]]' split=1 lift=whole L=4 Lface=3 'seed=1;2'",
+   "r2s4x": "python run.py r2s4x kind=rod rod=0.35 rim=0.9 al=0.005 h0=0.25 phi=r 'probe=[[0.625,0.023125],[0.625,-0.023125]]' split=1 L=4 Lface=3 'seed=2;3' ; python run.py r2w4x kind=rod rod=0.35 rim=0.9 al=0.005 h0=0.25 phi=r 'probe=[[0.625,0.023125],[0.625,-0.023125]]' split=1 lift=whole L=4 Lface=3 'seed=1;2'",
+   "r2s5": "python run.py r2s5 kind=rod rod=0.35 rim=0.9 al=0.005 h0=0.25 phi=r 'probe=[[0.625,0.023125],[0.625,-0.023125]]' split=1 L=5 Lface=3 seed=1",
+   "txp": "python run.py txp kind=plate len=1 t=0.02 h0=0.25 split=0 L=1 Lall=1 seed=1 phi=0 'off=[0.115,0.0537];[0.124,0.0537];[0.124999,0.0537];[0.124999999,0.0537];[0.125000001,0.0537];[0.125001,0.0537];[0.126,0.0537];[0.135,0.0537];[0.1375,0.0537];[0.15,0.0537];[0.1625,0.0537];[0.175,0.0537];[0.1875,0.0537];[0.2,0.0537];[0.2125,0.0537];[0.225,0.0537];[0.2375,0.0537]'",
+   "typ": "python run.py typ kind=plate len=1 t=0.02 h0=0.25 split=0 L=1 Lall=1 seed=1 phi=0 'off=[0.0537,0.10500000000000001];[0.0537,0.114];[0.0537,0.114999];[0.0537,0.114999999];[0.0537,0.115000001];[0.0537,0.115001];[0.0537,0.116];[0.0537,0.125];[0.0537,0.125];[0.0537,0.134];[0.0537,0.134999];[0.0537,0.134999999];[0.0537,0.135000001];[0.0537,0.135001];[0.0537,0.136];[0.0537,0.14500000000000002]'",
+   "txs": "python run.py txs kind=plate len=1 t=0.02 h0=0.25 split=1 L=1 Lall=1 seed=1 phi=0 'off=[0.115,0.0537];[0.124,0.0537];[0.124999,0.0537];[0.124999999,0.0537];[0.125000001,0.0537];[0.125001,0.0537];[0.126,0.0537];[0.135,0.0537];[0.1375,0.0537];[0.15,0.0537];[0.1625,0.0537];[0.175,0.0537];[0.1875,0.0537];[0.2,0.0537];[0.2125,0.0537];[0.225,0.0537];[0.2375,0.0537]'",
+   "tys": "python run.py tys kind=plate len=1 t=0.02 h0=0.25 split=1 L=1 Lall=1 seed=1 phi=0 'off=[0.0537,0.10500000000000001];[0.0537,0.114];[0.0537,0.114999];[0.0537,0.114999999];[0.0537,0.115000001];[0.0537,0.115001];[0.0537,0.116];[0.0537,0.125];[0.0537,0.125];[0.0537,0.134];[0.0537,0.134999];[0.0537,0.134999999];[0.0537,0.135000001];[0.0537,0.135001];[0.0537,0.136];[0.0537,0.14500000000000002]'",
+   "txw": "python run.py txw kind=plate len=1 t=0.02 h0=0.25 split=1 lift=whole L=1 Lall=1 seed=1 phi=0 'off=[0.115,0.0537];[0.124,0.0537];[0.124999,0.0537];[0.124999999,0.0537];[0.125000001,0.0537];[0.125001,0.0537];[0.126,0.0537];[0.135,0.0537];[0.1375,0.0537];[0.15,0.0537];[0.1625,0.0537];[0.175,0.0537];[0.1875,0.0537];[0.2,0.0537];[0.2125,0.0537];[0.225,0.0537];[0.2375,0.0537]'",
+   "tyw": "python run.py tyw kind=plate len=1 t=0.02 h0=0.25 split=1 lift=whole L=1 Lall=1 seed=1 phi=0 'off=[0.0537,0.10500000000000001];[0.0537,0.114];[0.0537,0.114999];[0.0537,0.114999999];[0.0537,0.115000001];[0.0537,0.115001];[0.0537,0.116];[0.0537,0.125];[0.0537,0.125];[0.0537,0.134];[0.0537,0.134999];[0.0537,0.134999999];[0.0537,0.135000001];[0.0537,0.135001];[0.0537,0.136];[0.0537,0.14500000000000002]'"
+  },
+  "files": [
+   "bx.py",
+   "cases.py",
+   "core.py",
+   "form.py",
+   "gs.py",
+   "mg.py",
+   "run.py",
+   "sec.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8ce0ed7af532493147eda7ac0cd139cf3be2c7f3836e8d9012460bea64b1162a",
+   "seat_commit": "c88d817d0d3eb3beed4b7c6f60edd67456dc124e",
+   "committed": "2026-12-25T03:34:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
