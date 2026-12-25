@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T05:01:22+00:00, committed before the probe ran: diag probe iw2att-c2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "iw2att",
+  "arms": {
+   "h4": "python c3.py ball 3 24 1e-4",
+   "h5": "python c3.py ball 3 24 1e-5"
+  },
+  "files": [
+   "c3.py",
+   "w3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "589bc8ab992e900dc415c93877c7cafdb09703921f54d25006f88d66215f6311",
+   "seat_commit": "997072e4e2308fc19c9c1811ff7c2d4dd4e984d8",
+   "committed": "2026-12-25T05:01:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
