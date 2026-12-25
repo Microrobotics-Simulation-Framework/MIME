@@ -1,0 +1,91 @@
+{
+ "written": "2026-12-25T19:44:51+00:00, committed before the probe ran: diag probe r4pot-m3, 35 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "edge_0": "python run1.py m.jsonl 'path edge 1 S8 0.125 6 every=100000'",
+   "edge_1": "python run1.py m.jsonl 'path edge 1 S8 0.03125 24 every=100000'",
+   "edge_2": "python run1.py m.jsonl 'path edge 1 S8 0.0078125 96 every=100000'",
+   "edge_h": "python run1.py m.jsonl 'path edge .5 S8 0.03125 24 every=100000'",
+   "birth_0": "python run1.py m.jsonl 'path birth 1 S8 0.125 6 every=100000'",
+   "birth_1": "python run1.py m.jsonl 'path birth 1 S8 0.03125 24 every=100000'",
+   "birth_2": "python run1.py m.jsonl 'path birth 1 S8 0.0078125 96 every=100000'",
+   "birth_h": "python run1.py m.jsonl 'path birth .5 S8 0.03125 24 every=100000'",
+   "oside_0": "python run1.py m.jsonl 'path o-side 1 S8 0.125 8 every=100000'",
+   "oside_1": "python run1.py m.jsonl 'path o-side 1 S8 0.03125 32 every=100000'",
+   "oside_2": "python run1.py m.jsonl 'path o-side 1 S8 0.0078125 128 every=100000'",
+   "oside_h": "python run1.py m.jsonl 'path o-side .5 S8 0.03125 32 every=100000'",
+   "obirth_0": "python run1.py m.jsonl 'path o-birth 1 S8 0.125 8 every=100000'",
+   "obirth_1": "python run1.py m.jsonl 'path o-birth 1 S8 0.03125 32 every=100000'",
+   "obirth_2": "python run1.py m.jsonl 'path o-birth 1 S8 0.0078125 128 every=100000'",
+   "obirth_h": "python run1.py m.jsonl 'path o-birth .5 S8 0.03125 32 every=100000'",
+   "obox001_0": "python run1.py m.jsonl 'path o-box0.01 1 S8 0.125 8 every=100000'",
+   "obox001_1": "python run1.py m.jsonl 'path o-box0.01 1 S8 0.03125 32 every=100000'",
+   "obox001_2": "python run1.py m.jsonl 'path o-box0.01 1 S8 0.0078125 128 every=100000'",
+   "obox001_h": "python run1.py m.jsonl 'path o-box0.01 .5 S8 0.03125 32 every=100000'",
+   "owedge_0": "python run1.py m.jsonl 'path o-wedge 1 S8 0.125 6 every=100000'",
+   "owedge_1": "python run1.py m.jsonl 'path o-wedge 1 S8 0.03125 24 every=100000'",
+   "owedge_2": "python run1.py m.jsonl 'path o-wedge 1 S8 0.0078125 96 every=100000'",
+   "owedge_h": "python run1.py m.jsonl 'path o-wedge .5 S8 0.03125 24 every=100000'",
+   "olong_0": "python run1.py m.jsonl 'path o-long 1 S8 0.125 24 every=100000'",
+   "olong_1": "python run1.py m.jsonl 'path o-long 1 S8 0.03125 96 every=100000'",
+   "olong_2": "python run1.py m.jsonl 'path o-long 1 S8 0.0078125 384 every=100000'",
+   "olong_h": "python run1.py m.jsonl 'path o-long .5 S8 0.03125 96 every=100000'",
+   "ofence_0": "python run1.py m.jsonl 'path o-fence 1 S8 0.03125 8 every=100000'",
+   "ofence_1": "python run1.py m.jsonl 'path o-fence 1 S8 0.0078125 32 every=100000'",
+   "ofence_2": "python run1.py m.jsonl 'path o-fence 1 S8 0.001953125 128 every=100000'",
+   "ofence_h": "python run1.py m.jsonl 'path o-fence .5 S8 0.0078125 32 every=100000'",
+   "sealed": "python run1.py m.jsonl 'path sealed 1 S8 .125 4 every=2'",
+   "slotturned": "python run1.py m.jsonl 'path slot-turned 1 S8 .125 4 every=2'",
+   "films": "python run1.py o.jsonl 'rest sealed 1 S8 / rest o-mouth 1 S8 / rest film-disc .5 S8'"
+  },
+  "files": [
+   "form.py",
+   "iface.py",
+   "kern.py",
+   "own.py",
+   "pot.py",
+   "run1.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d83b39873d606450ee6130e6bd8f3c55facf8bc13dab47b8f1c41e9a4d574169",
+   "seat_commit": "155ded35ae8c557f79bbd07ab72f1fede1202aa4",
+   "committed": "2026-12-25T19:44:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
