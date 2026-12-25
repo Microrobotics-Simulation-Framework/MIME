@@ -1,0 +1,1 @@
+z	mkdir -p out && python run.py z_ell 4:2:1 6:2:1 8:2:1 6:1.4:1 8:1.4:1 && python run.py z_ell_film 4:2:1 6:2:1 8:2:1 6:1.4:1 && python run.py z_cap 4:2:1 6:2:1 8:2:1 6:1.4:1 && python run.py z_box 4:2:1 6:2:1 8:2:1 6:1.4:1 6:2:2 && python run.py z_two 4:2:1 6:2:1 8:2:1 6:1.4:1 8:1.4:1 && python run.py c_2cap_par_001 5:3:1 6:3:1
