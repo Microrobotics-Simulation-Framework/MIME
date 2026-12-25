@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-25T00:09:09+00:00, committed before the probe ran: diag probe d4mot-p2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a1": "python -B par.py 1 \"lm.py out/dl_h1.json case=disc.line n=20 T=8\" \"lm.py out/dl_h05.json case=disc.line n=12 h=0.5\" \"lm.py out/dl_h025.json case=disc.line n=6 h=0.25\"",
+   "a2": "python -B par.py 1 \"lm.py out/bl_k1.json case=box.line n=12 kmax=1\" \"lm.py out/bl_k2.json case=box.line n=8 kmax=2\" \"lm.py out/bl_k1h05.json case=box.line n=6 kmax=1 h=0.5\" \"lm.py out/bl_k1h025.json case=box.line n=3 kmax=1 h=0.25\"",
+   "a3": "python -B par.py 1 \"lm.py out/bs_k1.json case=box.spin n=12 kmax=1\" \"lm.py out/bs_k2.json case=box.spin n=8\" \"lm.py out/os.json case=oval.spin n=12\" \"lm.py out/os_h025.json case=oval.spin n=3 h=0.25\"",
+   "a4": "python -B par.py 1 \"lm.py out/dw_k3.json case=disc.wall n=8 kmax=3\" \"lm.py out/dw_k5.json case=disc.wall n=8 kmax=5\" \"lm.py out/dw_k5h05.json case=disc.wall n=5 kmax=5 h=0.5\" \"lm.py out/dw_k5h025.json case=disc.wall n=3 kmax=5 h=0.25\"",
+   "a5": "python -B par.py 1 \"lm.py out/fr_n8.json case=disc.free n=20\" \"lm.py out/fr_n12.json case=disc.free n=20 ng=12\" \"lm.py out/fr_n16.json case=disc.free n=20 ng=16\" \"lm.py out/fr_fc1.json case=disc.free n=20 fc=1\" \"lm.py out/fr_r03.json case=disc.free n=20 rhob=0.3\" \"lm.py out/fr_pl.json case=disc.free n=20 plant=5.9e-5\" \"lm.py out/fr_pl12.json case=disc.free n=20 plant=5.9e-5 ng=12\"",
+   "a6": "python -B par.py 1 \"lm.py out/none.json case=none n=40\" \"lm.py out/fall.json case=disc.fall n=60\" \"lm.py out/fb_k1.json case=box.free n=20 kmax=1\" \"lm.py out/fb_k2.json case=box.free n=12\" \"lm.py out/fb_k0.json case=box.free n=12 kmax=0\""
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "lm.py",
+   "model.py",
+   "motion.py",
+   "par.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "50a55d83dcb534f35ac9ef4558ced1b8621e17f505f5fb863a0d3fad4cb70ade",
+   "seat_commit": "3aa4f0e7659668a2f0c80dad79a766d5cef11dc7",
+   "committed": "2026-12-25T00:07:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
