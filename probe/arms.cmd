@@ -1,0 +1,10 @@
+g0	python score.py ref out/g0.jsonl 0 10
+g1	python score.py ref out/g1.jsonl 1 10
+g2	python score.py ref out/g2.jsonl 2 10
+g3	python score.py ref out/g3.jsonl 3 10
+g4	python score.py ref out/g4.jsonl 4 10
+g5	python score.py ref out/g5.jsonl 5 10
+g6	python score.py ref out/g6.jsonl 6 10
+g7	python score.py ref out/g7.jsonl 7 10
+g8	python score.py ref out/g8.jsonl 8 10
+g9	python score.py ref out/g9.jsonl 9 10
