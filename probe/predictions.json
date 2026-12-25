@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-25T03:38:53+00:00, committed before the probe ran: diag probe iwall-a, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "iwall",
+  "arms": {
+   "discP": "python run2.py disc P 4 path && python run2.py disc P 8 path && python run2.py disc P 16 path && python run2.py disc P 4 birth && python run2.py disc P 8 birth && python run2.py disc P 16 birth",
+   "discT": "python run2.py disc T 4 path && python run2.py disc T 8 path && python run2.py disc T 16 path && python run2.py disc T 4 birth && python run2.py disc T 8 birth && python run2.py disc T 16 birth",
+   "ellipseP": "python run2.py ellipse P 4 path && python run2.py ellipse P 8 path && python run2.py ellipse P 16 path && python run2.py ellipse P 4 birth && python run2.py ellipse P 8 birth && python run2.py ellipse P 16 birth",
+   "ellipseT": "python run2.py ellipse T 4 path && python run2.py ellipse T 8 path && python run2.py ellipse T 16 path && python run2.py ellipse T 4 birth && python run2.py ellipse T 8 birth && python run2.py ellipse T 16 birth",
+   "boxP": "python run2.py box P 4 path && python run2.py box P 8 path && python run2.py box P 16 path && python run2.py box P 4 birth && python run2.py box P 8 birth && python run2.py box P 16 birth",
+   "boxT": "python run2.py box T 4 path && python run2.py box T 8 path && python run2.py box T 16 path && python run2.py box T 4 birth && python run2.py box T 8 birth && python run2.py box T 16 birth",
+   "finP": "python run2.py fin P 4 path && python run2.py fin P 8 path && python run2.py fin P 16 path && python run2.py fin P 4 birth && python run2.py fin P 8 birth && python run2.py fin P 16 birth",
+   "finT": "python run2.py fin T 4 path && python run2.py fin T 8 path && python run2.py fin T 16 path && python run2.py fin T 4 birth && python run2.py fin T 8 birth && python run2.py fin T 16 birth",
+   "wavyP": "python run2.py wavy P 4 path && python run2.py wavy P 8 path && python run2.py wavy P 16 path && python run2.py wavy P 4 birth && python run2.py wavy P 8 birth && python run2.py wavy P 16 birth",
+   "wavyT": "python run2.py wavy T 4 path && python run2.py wavy T 8 path && python run2.py wavy T 16 path && python run2.py wavy T 4 birth && python run2.py wavy T 8 birth && python run2.py wavy T 16 birth",
+   "plant1": "python ctl2.py plant 1",
+   "plant2": "python ctl2.py plant 2",
+   "roundfd": "python ctl2.py round && python ctl2.py fd"
+  },
+  "files": [
+   "ctl2.py",
+   "run2.py",
+   "w2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0ce3cdc8daae48a0b1e88b136534014620233dcf251ca0b8c924f35e76239f21",
+   "seat_commit": "e287cb41ac8d8d3af1ab0c5ac5c9d4e367cdeed8",
+   "committed": "2026-12-25T03:23:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
