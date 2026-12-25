@@ -1,0 +1,11 @@
+sw15_r0
+sw15_r1
+s40l_r2
+s40l_r3
+s40l_r4
+s40m_r2
+s40m_r3
+s40m_r4
+s40h_r2
+s40h_r3
+s40h_r4

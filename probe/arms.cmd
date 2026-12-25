@@ -1,0 +1,11 @@
+sw15_r0	python rf.py sw15_r0.json case=swim b=.15 w=.4 ratio=1e4 G=30 rhob=1 tau=.05 per=1.6 Om=.2 hf=0.1 amax=0.15 dt=0.02
+sw15_r1	python rf.py sw15_r1.json case=swim b=.15 w=.4 ratio=1e4 G=30 rhob=1 tau=.05 per=1.6 Om=.2 hf=0.06 amax=0.08 dt=0.01
+s40l_r2	python rf.py s40l_r2.json case=joint b=0.05 G=400 L=6 rhob=0.3 g=2.5 T=0.8 Om=.2 wide=0.57 hf=0.03 amax=0.02 dt=0.005
+s40l_r3	python rf.py s40l_r3.json case=joint b=0.05 G=400 L=6 rhob=0.3 g=2.5 T=0.8 Om=.2 wide=0.57 hf=0.02 amax=0.01 dt=0.01
+s40l_r4	python rf.py s40l_r4.json case=joint b=0.05 G=400 L=6 rhob=0.3 g=2.5 T=0.8 Om=.2 wide=0.57 hf=0.02 amax=0.02 dt=0.005
+s40m_r2	python rf.py s40m_r2.json case=joint b=0.05 G=400 L=6 rhob=2 g=0.35 T=0.8 Om=.2 wide=0.57 hf=0.03 amax=0.02 dt=0.005
+s40m_r3	python rf.py s40m_r3.json case=joint b=0.05 G=400 L=6 rhob=2 g=0.35 T=0.8 Om=.2 wide=0.57 hf=0.02 amax=0.01 dt=0.01
+s40m_r4	python rf.py s40m_r4.json case=joint b=0.05 G=400 L=6 rhob=2 g=0.35 T=0.8 Om=.2 wide=0.57 hf=0.02 amax=0.02 dt=0.005
+s40h_r2	python rf.py s40h_r2.json case=joint b=0.05 G=400 L=6 rhob=8 g=0.09 T=0.8 Om=.2 wide=0.57 hf=0.03 amax=0.02 dt=0.005
+s40h_r3	python rf.py s40h_r3.json case=joint b=0.05 G=400 L=6 rhob=8 g=0.09 T=0.8 Om=.2 wide=0.57 hf=0.02 amax=0.01 dt=0.01
+s40h_r4	python rf.py s40h_r4.json case=joint b=0.05 G=400 L=6 rhob=8 g=0.09 T=0.8 Om=.2 wide=0.57 hf=0.02 amax=0.02 dt=0.005
