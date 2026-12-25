@@ -1,0 +1,17 @@
+q0	python refrun.py ref.jsonl big,fixed 0 9 hi
+q1	python refrun.py ref.jsonl big,fixed 1 9 hi
+q2	python refrun.py ref.jsonl big,fixed 2 9 hi
+q3	python refrun.py ref.jsonl big,fixed 3 9 hi
+q4	python refrun.py ref.jsonl big,fixed 4 9 hi
+q5	python refrun.py ref.jsonl big,fixed 5 9 hi
+q6	python refrun.py ref.jsonl big,fixed 6 9 hi
+q7	python refrun.py ref.jsonl big,fixed 7 9 hi
+q8	python refrun.py ref.jsonl big,fixed 8 9 hi
+qp0	python refrun.py ref.jsonl path 0 8 hi
+qp1	python refrun.py ref.jsonl path 1 8 hi
+qp2	python refrun.py ref.jsonl path 2 8 hi
+qp3	python refrun.py ref.jsonl path 3 8 hi
+qp4	python refrun.py ref.jsonl path 4 8 hi
+qp5	python refrun.py ref.jsonl path 5 8 hi
+qp6	python refrun.py ref.jsonl path 6 8 hi
+qp7	python refrun.py ref.jsonl path 7 8 hi
