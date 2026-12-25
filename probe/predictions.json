@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-25T16:01:11+00:00, committed before the probe ran: diag probe pl4att-j, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "j0": "mkdir -p out && python -W ignore jump.py out/j0.jsonl 774411 rho:0,gamma:0,kappa:0 P5",
+   "j1": "mkdir -p out && python -W ignore jump.py out/j1.jsonl 774411 gamma:1,kappa:1,eps:1 P5",
+   "j2": "mkdir -p out && python -W ignore jump.py out/j2.jsonl 774411 kappa:2,eps:2,beta:2 P5",
+   "j3": "mkdir -p out && python -W ignore jump.py out/j3.jsonl 774411 eps:3,beta:3,rho:3 P5",
+   "j4": "mkdir -p out && python -W ignore jump.py out/j4.jsonl 774411 beta:4,rho:4,gamma:4 P5",
+   "j5": "mkdir -p out && python -W ignore jump.py out/j5.jsonl 774411 rho:5,gamma:5,kappa:5 P5",
+   "j6": "mkdir -p out && python -W ignore jump.py out/j6.jsonl 774411 gamma:6,kappa:6,eps:6 P5",
+   "j7": "mkdir -p out && python -W ignore jump.py out/j7.jsonl 774411 kappa:7,eps:7,beta:7 P5",
+   "j8": "mkdir -p out && python -W ignore jump.py out/j8.jsonl 774411 eps:8,beta:8,rho:8 P5",
+   "j9": "mkdir -p out && python -W ignore jump.py out/j9.jsonl 774411 beta:9,rho:9,gamma:9 P5"
+  },
+  "files": [
+   "cases25.py",
+   "fe.py",
+   "front.py",
+   "geo.py",
+   "go.py",
+   "hard.py",
+   "jump.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "rule2.py",
+   "run2.py",
+   "scenes2.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4add9d28b6d8efbf85714e01b2e369db204ebba9de6ad92554052199dcf13de4",
+   "seat_commit": "5adae2c74ecf40f14fdf1f30ee82b9331f5d3e25",
+   "committed": "2026-12-25T15:58:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
