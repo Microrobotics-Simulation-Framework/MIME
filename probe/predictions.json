@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T04:22:38+00:00, committed before the probe ran: diag probe s1solve-f2, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s1solve",
+  "arms": {
+   "j0": "mkdir -p out && python jump.py g03_t03_half_L1 g10_t10_half_L2 g10_t10_s0_L1 > out/j0.txt",
+   "j1": "mkdir -p out && python jump.py g03_t03_s1_L3 g10_t10_s0_L2 g10_t10_s1o3_L2 > out/j1.txt",
+   "j2": "mkdir -p out && python jump.py g03_t03_s1o3_L2 g10_t10_s1_L3 g03_t03_rim3 > out/j2.txt",
+   "j3": "mkdir -p out && python jump.py g03_t10_half_L0 g03_t03_s1_L2 g03_t10_rim3 > out/j3.txt",
+   "j4": "mkdir -p out && python jump.py g03_t10_half_L2 g03_t03_half_L2 g03_t10_rim3o2 > out/j4.txt",
+   "j5": "mkdir -p out && python jump.py g03_t10_s1_L1 g03_t10_half_L1 g10_t03_rim3 > out/j5.txt",
+   "j6": "mkdir -p out && python jump.py g03_t10_s1_L2 g03_t10_s1o2_L2 g03_t03_rim4 > out/j6.txt",
+   "j7": "mkdir -p out && python jump.py g03_t10_s1_L3 g03_t10_s0_L2 g03_t10_rim4 > out/j7.txt",
+   "j8": "mkdir -p out && python jump.py g10_t03_half_L2 g10_t03_s1_L1 g03_t10_rim4o2 > out/j8.txt",
+   "j9": "mkdir -p out && python jump.py g10_t10_half_L0 g10_t03_s1_L3 g03_t10_rim4o3 > out/j9.txt",
+   "j10": "mkdir -p out && python jump.py g10_t10_half_L1 g10_t10_s1_L2 g10_t03_rim4 > out/j10.txt",
+   "j11": "mkdir -p out && python jump.py g03_t03_s1_L1@101 g03_t03_s1_L1@102 g03_t03_s1_L1@103 g03_t03_s1_L1@104 g03_t03_s1_L1@105 g03_t03_s1_L1@106 g03_t03_s1_L1@107 g03_t03_s1_L1@108 > out/j11.txt",
+   "j12": "mkdir -p out && python jump.py g03_t03_s1_L1@109 g03_t03_s1_L1@110 g03_t03_s1_L1@111 g03_t03_s1_L1@112 g03_t03_s1_L1@113 g03_t03_s1_L1@114 g03_t03_s1_L1@115 g03_t03_s1_L1@116 > out/j12.txt",
+   "j13": "mkdir -p out && python jump.py g10_t10_s1_L1@101 g10_t10_s1_L1@102 g10_t10_s1_L1@103 g10_t10_s1_L1@104 g10_t10_s1_L1@105 g10_t10_s1_L1@106 g10_t10_s1_L1@107 g10_t10_s1_L1@108 > out/j13.txt",
+   "j14": "mkdir -p out && python jump.py g10_t10_s1_L1@109 g10_t10_s1_L1@110 g10_t10_s1_L1@111 g10_t10_s1_L1@112 g10_t10_s1_L1@113 g10_t10_s1_L1@114 g10_t10_s1_L1@115 g10_t10_s1_L1@116 > out/j14.txt"
+  },
+  "files": [
+   "base.py",
+   "cases.txt",
+   "cellfn.py",
+   "geom.py",
+   "jump.py",
+   "levels.py",
+   "loop.py",
+   "mesh.py",
+   "mk.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "88eb1886b7dd10043c4b28580ac2ee0778b7b8a3cbcb95f7ea83cff85ea9a998",
+   "seat_commit": "8d8096a23a8ddcf0becdf943a1f1bf0329d411fb",
+   "committed": "2026-12-25T04:21:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
