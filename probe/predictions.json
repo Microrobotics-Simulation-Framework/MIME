@@ -1,0 +1,89 @@
+{
+ "written": "2026-12-25T07:12:21+00:00, committed before the probe ran: diag probe floor-g2, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "floor",
+  "arms": {
+   "g00": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:1:1e-3 b:vi:1:1e-6 b:vi:1:1e-9 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:1:1e-3 b:vi:1:1e-6 b:vi:1:1e-9",
+   "g01": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:vi:1:1e-12 b:vi:3:1e-3 b:vi:4:1e-3 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:1:1e-12 b:vi:3:1e-3 b:vi:4:1e-3",
+   "g02": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:ed:1:1e-3 b:ed:1:1e-6 b:ed:1:1e-9 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:ed:1:1e-3 b:ed:1:1e-6 b:ed:1:1e-9",
+   "g03": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:ed:1:1e-12 b:ed:2:1e-3 b:ed:6:1e-6 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:ed:1:1e-12 b:ed:2:1e-3 b:ed:6:1e-6",
+   "g04": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut b:ed:6:1e-9 b:ed:6:1e-12 f:44 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:ed:6:1e-9 b:ed:6:1e-12 f:44",
+   "g05": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:49 f:54 f:58 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:49 f:54 f:58",
+   "g06": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut m:f1:0:3 m:f1:6:3 m:f1:7:3 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut m:f1:0:3 m:f1:6:3 m:f1:7:3",
+   "g07": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut m:f1:8:3 m:f2:0:3 m:f2:3:3 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut m:f1:8:3 m:f2:0:3 m:f2:3:3",
+   "g08": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut m:f2:6:3 m:f2:8:3 m:c:14:4 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut m:f2:6:3 m:f2:8:3 m:c:14:4",
+   "g09": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut m:c:17:4 m:c:20:4 m:c:21:4 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut m:c:17:4 m:c:20:4 m:c:21:4",
+   "g10": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut m:c:14:5 m:c:20:5 f:0 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut m:c:14:5 m:c:20:5 f:0",
+   "g11": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:1 f:2 f:3 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:1 f:2 f:3",
+   "g12": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:4 f:5 f:6 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:4 f:5 f:6",
+   "g13": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:7 f:8 f:9 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:7 f:8 f:9",
+   "g14": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:10 f:11 f:12 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:10 f:11 f:12",
+   "g15": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:13 f:14 f:15 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:13 f:14 f:15",
+   "g16": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:16 f:17 f:18 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:16 f:17 f:18",
+   "g17": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:19 f:20 f:21 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:19 f:20 f:21",
+   "g18": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:22 f:23 f:24 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:22 f:23 f:24",
+   "g19": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:25 f:26 f:27 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:25 f:26 f:27",
+   "g20": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:28 f:29 f:30 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:28 f:29 f:30",
+   "g21": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:31 f:32 f:33 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:31 f:32 f:33",
+   "g22": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:34 f:35 f:36 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:34 f:35 f:36",
+   "g23": "mkdir -p out && python -W ignore sep.py out/a.jsonl mark=1e-15 more=0 pert=0 arms=cut f:37 f:38 f:39 && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:37 f:38 f:39"
+  },
+  "files": [
+   "boxrig.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "gcases.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "maps.py",
+   "parts.py",
+   "poses.csv",
+   "rigs.py",
+   "run3.py",
+   "sep.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0fc07b4c77a08b0c92194cd5efefc008ec55fcc13ed4059161904b821a07f7e5",
+   "seat_commit": "2f3bfd377d69fb870e65a9b99961b4a5548104c6",
+   "committed": "2026-12-25T07:06:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
