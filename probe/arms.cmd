@@ -1,0 +1,1 @@
+p1	BOTH=0 LIMIT=170 timeout 3000 python -W ignore run.py out r:783495:0.16075:0 lean,.1,2,.1; BOTH=0 LIMIT=170 timeout 3000 python -W ignore run.py out r:555393:0.00147:0 lean,.1,2,.1; BOTH=1 LIMIT=90 timeout 3000 python -W ignore run.py out N:8604040:3 lean,.1,2,.1; BOTH=1 LIMIT=90 timeout 3000 python -W ignore run.py out B:2 lean,.1,2,.1; true
