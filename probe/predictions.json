@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T00:43:01+00:00, committed before the probe ran: diag probe s4mats-t, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s4mats",
+  "arms": {
+   "t1": "python run.py rig12"
+  },
+  "files": [
+   "fem.py",
+   "laws.py",
+   "porous.py",
+   "run.py",
+   "shear.py",
+   "visco.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "586d35a1875483c6a07ec52916469447336b131fc3e4fcc7110d41b2ff5498b3",
+   "seat_commit": "d198210f7acde8973f5d731cec42e83639922766",
+   "committed": "2026-12-25T00:36:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
