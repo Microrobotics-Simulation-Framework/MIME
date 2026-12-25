@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-25T06:23:59+00:00, committed before the probe ran: diag probe d1shape-i0, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d1shape",
+  "arms": {
+   "i0": "mkdir -p out && python runset.py 50 ref3.py p011+rep+10:3 p123+rep+10:3 p232+rep+10:3 p371+rep+10:3 p085+rep+9:3 p349+rep+9:3 p104+rep+9:3 p277+rep+9:3",
+   "i1": "mkdir -p out && python runset.py 50 ref3.py p017+rep+10:3 p129+rep+10:3 p285+rep+10:3 p375+rep+10:3 p342+rep+9:3 p304+rep+9:3 p153+rep+9:3 p222+rep+9:3",
+   "i2": "mkdir -p out && python runset.py 50 ref3.py p037+rep+10:3 p131+rep+10:3 p296+rep+10:3 p003+rep+9:3 p140+rep+9:3 p098+rep+9:3 p356+rep+9:3 p380+rep+9:3",
+   "i3": "mkdir -p out && python runset.py 50 ref3.py p049+rep+10:3 p142+rep+10:3 p297+rep+10:3 p326+rep+9:3 p093+rep+9:3 p256+rep+9:3 p105+rep+9:3",
+   "i4": "mkdir -p out && python runset.py 50 ref3.py p079+rep+10:3 p169+rep+10:3 p334+rep+10:3 p022+rep+9:3 p141+rep+9:3 p352+rep+9:3 p161+rep+9:3",
+   "i5": "mkdir -p out && python runset.py 50 ref3.py p088+rep+10:3 p191+rep+10:3 p336+rep+10:3 p394+rep+9:3 p347+rep+9:3 p258+rep+9:3 p274+rep+9:3",
+   "i6": "mkdir -p out && python runset.py 50 ref3.py p114+rep+10:3 p204+rep+10:3 p346+rep+10:3 p025+rep+9:3 p095+rep+9:3 p273+rep+9:3 p162+rep+9:3",
+   "j0": "mkdir -p out && python runset.py 50 d3.py p424 p426 p428 p430 p432 p425_shift p427_shift p429_shift p431_shift",
+   "j1": "mkdir -p out && python runset.py 50 d3.py p425 p427 p429 p431 p424_shift p426_shift p428_shift p430_shift p432_shift"
+  },
+  "files": [
+   "bi.py",
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "poses_x.json",
+   "ref3.py",
+   "runset.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "32c6e147bcfe613ae04227c0c68e84f9739d8dbce9c8f135bda44fb7a01dfd92",
+   "seat_commit": "c667952fa7b3d5d623348bf1d73e7fa8b18ac501",
+   "committed": "2026-12-25T06:23:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
