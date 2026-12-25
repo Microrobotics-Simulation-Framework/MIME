@@ -1,0 +1,3 @@
+jc_r0	python rf.py jc_r0.json case=joint a=2.223 b=.712 w=.401 mu=.055 rhob=4.862 G=.708 g=.18 ratio=1e8 Om=.2 hf=0.1 amax=0.15 dt=0.02
+jc_r1	python rf.py jc_r1.json case=joint a=2.223 b=.712 w=.401 mu=.055 rhob=4.862 G=.708 g=.18 ratio=1e8 Om=.2 hf=0.06 amax=0.08 dt=0.01
+jc_c	python cs.py jc_c case=joint a=2.223 b=.712 w=.401 mu=.055 rhob=4.862 G=.708 g=.18 ratio=1e8 Om=.2 rg=3 h=.5 H=.712 dt=.02 , case=joint a=2.223 b=.712 w=.401 mu=.055 rhob=4.862 G=.708 g=.18 ratio=1e8 Om=.2 h=.5 H=.356 dt=.02 el=3 , case=joint a=2.223 b=.712 w=.401 mu=.055 rhob=4.862 G=.708 g=.18 ratio=1e8 Om=.2 rg=3 h=.5 H=.356 dt=.02 , case=joint a=2.223 b=.712 w=.401 mu=.055 rhob=4.862 G=.708 g=.18 ratio=1e8 Om=.2 rg=3 h=.25 H=.356 dt=.02
