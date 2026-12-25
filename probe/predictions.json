@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T10:49:51+00:00, committed before the probe ran: diag probe levatt-e, 27 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "levatt",
+  "arms": {
+   "si1000": "python arm.py si1000.jsonl sweep 1000 side=in forms=snap,klin,kc1,kflat beta=10000",
+   "sj1000": "python arm.py sj1000.jsonl sweep 1000 side=in forms=blklin,blkc1,blkflat beta=10000",
+   "so1000": "python arm.py so1000.jsonl sweep 1000 side=out forms=snap,klin,kc1,kflat,blkc1 beta=10000",
+   "sp1000": "python arm.py sp1000.jsonl sweep 1000 side=out forms=flxlin,flxc1,flxflat beta=10000",
+   "si100": "python arm.py si100.jsonl sweep 100 side=in forms=snap,klin,kc1,kflat beta=10000",
+   "sj100": "python arm.py sj100.jsonl sweep 100 side=in forms=blklin,blkc1,blkflat beta=10000",
+   "so100": "python arm.py so100.jsonl sweep 100 side=out forms=snap,klin,kc1,kflat,blkc1 beta=10000",
+   "sp100": "python arm.py sp100.jsonl sweep 100 side=out forms=flxlin,flxc1,flxflat beta=10000",
+   "sb10": "python arm.py sb10.jsonl sweep 10 forms=snap,fade,klin,kflat,flxc1,flxflat,still beta=10000",
+   "sb1": "python arm.py sb1.jsonl sweep 1 forms=snap,fade,klin,kflat,flxc1,flxflat,still beta=10000",
+   "sb0p1": "python arm.py sb0p1.jsonl sweep 0.1 forms=snap,fade,klin,kflat,flxc1,flxflat,still beta=10000",
+   "sx1": "python arm.py sx1.jsonl sweep 1000 side=in n=5120 forms=snap,blklin,blkc1 beta=10000",
+   "sx2": "python arm.py sx2.jsonl sweep 1000 side=in n=5120 forms=klin,kc1,blkflat beta=10000",
+   "sx3": "python arm.py sx3.jsonl sweep 1000 side=out n=5120 forms=snap,flxlin,flxc1 beta=10000",
+   "sx4": "python arm.py sx4.jsonl sweep 1000 side=out n=5120 forms=klin,kc1,flxflat beta=10000",
+   "sr26": "python arm.py sr26.jsonl sweep 1000 Rp=2.6 Nc=12 n=5,20,80,320 forms=snap,kflat,flxc1,flxflat,still beta=10000",
+   "sr36": "python arm.py sr36.jsonl sweep 1000 Rp=3.6 Nc=14 n=5,20,80,320 forms=snap,kflat,flxc1,flxflat,still beta=10000",
+   "sr50": "python arm.py sr50.jsonl sweep 1000 Rp=5.0 Nc=18 n=5,20,80,320 forms=snap,kflat,flxc1,flxflat,still beta=10000",
+   "sw05": "python arm.py sw05.jsonl sweep 1000 W=0.5 forms=kflat,flxc1,flxflat beta=10000",
+   "sw2": "python arm.py sw2.jsonl sweep 1000 W=2 Nc=14 forms=kflat,flxc1,flxflat beta=10000",
+   "sf1000": "python arm.py sf1000.jsonl fast 1000 n=5,20,80,320 forms=snap,kflat,flxflat beta=10000",
+   "sf10": "python arm.py sf10.jsonl fast 10 n=5,20,80,320 forms=snap,kflat,flxflat beta=10000",
+   "sf1000x": "python arm.py sf1000x.jsonl fast 1000 n=1280 forms=snap,flxflat beta=10000",
+   "sc1000": "python birth.py sc1000.jsonl 1000 5,20,80,320 10000",
+   "sc100": "python birth.py sc100.jsonl 100 5,20,80,320 10000",
+   "sc1": "python birth.py sc1.jsonl 1 5,20,80,320 10000",
+   "sc1000x": "python birth.py sc1000x.jsonl 1000 1280 10000"
+  },
+  "files": [
+   "arm.py",
+   "birth.py",
+   "lev2.py",
+   "rep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f431bb4bbddaa8df87549d152c46de6b6845adfbb1384b11766f28e361236305",
+   "seat_commit": "b71050fe46f2d1061788997aa321fe78b8d8160b",
+   "committed": "2026-12-25T10:49:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
