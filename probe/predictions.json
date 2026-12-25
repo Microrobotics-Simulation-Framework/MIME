@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-25T05:18:03+00:00, committed before the probe ran: diag probe bn2-a, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bn2",
+  "arms": {
+   "film0": "mkdir -p out && python -B film.py 0-4 out/film0.jsonl none,BW,bn",
+   "wall0": "mkdir -p out && python -B wall.py 0-6 out/wall0.jsonl none,BW,bn,none/s,BW1/s,bn1/s,BW/s,bn/s",
+   "ev0": "mkdir -p out && python -B ev.py 701 square 0.25 out/ev0.json none,BW,bn,none/s,bn/s",
+   "ev1": "mkdir -p out && python -B ev.py 702 wall 0.3 out/ev1.json none,BW,bn,none/s,bn/s",
+   "mot0": "mkdir -p out && python -B mot2.py 901 square 0-2 none,BW,bn,bn/s 2e-3,1.25e-4,7.8e-6 out/mot0.jsonl",
+   "thr0": "mkdir -p out && python -B thr/face.py out/thr0.jsonl fr:0,dd:vertex 1e-2,1e-10 bw,bn",
+   "acc0": "mkdir -p out && python -B t1.py && python -B acc.py drag 2 1 none,BW,bn out/acc0.json"
+  },
+  "files": [
+   "acc.py",
+   "audit.py",
+   "bf.py",
+   "ev.py",
+   "film.py",
+   "mot.py",
+   "mot2.py",
+   "t1.py",
+   "thr/bf.py",
+   "thr/face.py",
+   "thr/sv.py",
+   "thr/t2d.py",
+   "wall.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7e884e55efd05de23f2f74ced41a650147fe58bc608cb239e87e03d417acb696",
+   "seat_commit": "ac304ddac62ed933c03c2b23775d99b29432854e",
+   "committed": "2026-12-25T05:18:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
