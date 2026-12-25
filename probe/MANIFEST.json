@@ -1,0 +1,12 @@
+[
+ {
+  "path": "march.py",
+  "sha256_local": "87b2d7fb112d485be5fc7e35d67a6bd48af1d4eefa924c6b69f8bf7fde352bd2",
+  "sha256_copied": "87b2d7fb112d485be5fc7e35d67a6bd48af1d4eefa924c6b69f8bf7fde352bd2"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "5ffe6b369bdde41d769049afc9d8e6cd7ff92e6363bf0a88e787da96d3a95203",
+  "sha256_copied": "5ffe6b369bdde41d769049afc9d8e6cd7ff92e6363bf0a88e787da96d3a95203"
+ }
+]
