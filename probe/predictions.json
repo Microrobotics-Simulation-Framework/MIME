@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-25T02:58:51+00:00, committed before the probe ran: diag probe aug1-d, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q08_f8s3L8": "mkdir -p out && python aug.py q08 --rule each,max && python aug.py f8s3L8 --rule each,max",
+   "f6s4L8_w0": "mkdir -p out && python aug.py f6s4L8 --rule each,max && python aug.py w0 --rule each,max",
+   "xa_m9_w1": "mkdir -p out && python aug.py xa_m9 --rule each,max && python aug.py w1 --rule each,max",
+   "xa_z_w2": "mkdir -p out && python aug.py xa_z --rule each,max && python aug.py w2 --rule each,max",
+   "xa_p3_w3": "mkdir -p out && python aug.py xa_p3 --rule each,max && python aug.py w3 --rule each,max",
+   "xb_z_w4": "mkdir -p out && python aug.py xb_z --rule each,max && python aug.py w4 --rule each,max",
+   "f7s4L8_w5": "mkdir -p out && python aug.py f7s4L8 --rule each,max && python aug.py w5 --rule each,max",
+   "f8s4L8": "mkdir -p out && python aug.py f8s4L8 --rule each,max"
+  },
+  "files": [
+   "acases.py",
+   "aug.py",
+   "bx.py",
+   "cases2.py",
+   "cases3.py",
+   "casetab.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "light.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "use.py",
+   "whole.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c2ad819d8af098edf49bd043a0d495afb562eb29cc99b09a99bd7aefbb3c3e5d",
+   "seat_commit": "9c4b510b23321650c05821dc07b6ddc5147c072c",
+   "committed": "2026-12-25T02:58:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
