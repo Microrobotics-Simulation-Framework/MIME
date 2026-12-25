@@ -1,0 +1,10 @@
+a	python move.py out.jsonl box:3 0.01 0.1 0.3
+b	python move.py out.jsonl caps:2 0.01 0.1 0.3
+c	python move.py out.jsonl caps:7 0.01 0.1 0.3
+d	python move.py out.jsonl plate:1 0.01 0.1 0.3
+e	python move.py out.jsonl plate:4 0.01 0.1 0.3
+f	python move.py out.jsonl two:2 0.01 0.1 0.3
+g	python move.py out.jsonl two:5 0.01 0.1 0.3
+h	python move.py out.jsonl layer:1 0.01 0.1 0.3
+i	python move.py out.jsonl throat:2 0.01 0.1 0.3
+j	python move.py out.jsonl box:5 0.01 0.1 0.3
