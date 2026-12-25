@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-25T10:46:08+00:00, committed before the probe ran: diag probe jscore-3one, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c3",
+  "arms": {
+   "one": "timeout 1500 python -W ignore go.py out th:W:3 --modes wet,cell --limit 60; timeout 1500 python -W ignore go.py out th:P:4 --modes wet,cell --limit 60; timeout 1500 python -W ignore go.py out u:1 --modes wet --limit 60; true"
+  },
+  "files": [
+   "boxrig.py",
+   "cases.json",
+   "cases.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "gmap.py",
+   "go.py",
+   "graph.py",
+   "j2.py",
+   "join.py",
+   "levels.py",
+   "loop.py",
+   "lu.py",
+   "own.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "slots.py",
+   "space.py",
+   "wdisc.py",
+   "wslots.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bf5890f909490bd6c2f0d327c7344f16038698aa686003b8d386c21804434d0e",
+   "seat_commit": "f8afebffc59c6f72f85368a0b4479a6cd0172d94",
+   "committed": "2026-12-25T10:45:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
