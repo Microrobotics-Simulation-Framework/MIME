@@ -1,0 +1,7 @@
+t2
+wavy
+conv
+flat
+round
+sliver
+drop

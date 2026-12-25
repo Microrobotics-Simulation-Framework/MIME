@@ -1,0 +1,22 @@
+[
+ {
+  "path": "film1d.py",
+  "sha256_local": "5101cc9fc9bc02df224e38bd3b7271636c8baa37c9fcf18342a0af7ca4e94ed0",
+  "sha256_copied": "5101cc9fc9bc02df224e38bd3b7271636c8baa37c9fcf18342a0af7ca4e94ed0"
+ },
+ {
+  "path": "film2d.py",
+  "sha256_local": "f4f3bef2f3c72f5e504957291be86ab2f397bdc2402fd29f7b0d78e61895bd5d",
+  "sha256_copied": "f4f3bef2f3c72f5e504957291be86ab2f397bdc2402fd29f7b0d78e61895bd5d"
+ },
+ {
+  "path": "sw1.py",
+  "sha256_local": "f598625eb8c20746b8a2a195a2731e35a449e7cf4bfe093d8076542891dd1704",
+  "sha256_copied": "f598625eb8c20746b8a2a195a2731e35a449e7cf4bfe093d8076542891dd1704"
+ },
+ {
+  "path": "t2.py",
+  "sha256_local": "a3a5e4e0446750d8b3a81f246047d748eb8460f7a3d215a8276d11306104344e",
+  "sha256_copied": "a3a5e4e0446750d8b3a81f246047d748eb8460f7a3d215a8276d11306104344e"
+ }
+]
