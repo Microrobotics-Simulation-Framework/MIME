@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-25T18:36:59+00:00, committed before the probe ran: diag probe r4cell-p, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "pf1": "python -W ignore run.py out/p_F_0.1.json pts F 0.1 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qf1": "python -W ignore run.py out/q_F_0.1.json pts F 0.1 L30 8:1:0.03 10:1.5:0.03",
+   "pf01": "python -W ignore run.py out/p_F_0.01.json pts F 0.01 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qf01": "python -W ignore run.py out/q_F_0.01.json pts F 0.01 L30 8:1:0.03 10:1.5:0.03",
+   "pf21": "python -W ignore run.py out/p_F2_0.1.json pts F2 0.1 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qf21": "python -W ignore run.py out/q_F2_0.1.json pts F2 0.1 L30 8:1:0.03 10:1.5:0.03",
+   "pf201": "python -W ignore run.py out/p_F2_0.01.json pts F2 0.01 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qf201": "python -W ignore run.py out/q_F2_0.01.json pts F2 0.01 L30 8:1:0.03 10:1.5:0.03",
+   "pe1": "python -W ignore run.py out/p_E_0.1.json pts E 0.1 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qe1": "python -W ignore run.py out/q_E_0.1.json pts E 0.1 L30 8:1:0.03 10:1.5:0.03",
+   "pe01": "python -W ignore run.py out/p_E_0.01.json pts E 0.01 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qe01": "python -W ignore run.py out/q_E_0.01.json pts E 0.01 L30 8:1:0.03 10:1.5:0.03",
+   "pe21": "python -W ignore run.py out/p_E2_0.1.json pts E2 0.1 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qe21": "python -W ignore run.py out/q_E2_0.1.json pts E2 0.1 L30 8:1:0.03 10:1.5:0.03",
+   "pe201": "python -W ignore run.py out/p_E2_0.01.json pts E2 0.01 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qe201": "python -W ignore run.py out/q_E2_0.01.json pts E2 0.01 L30 8:1:0.03 10:1.5:0.03",
+   "pc21": "python -W ignore run.py out/p_C2_0.1.json pts C2 0.1 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qc21": "python -W ignore run.py out/q_C2_0.1.json pts C2 0.1 L30 8:1:0.03 10:1.5:0.03",
+   "pc201": "python -W ignore run.py out/p_C2_0.01.json pts C2 0.01 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qc201": "python -W ignore run.py out/q_C2_0.01.json pts C2 0.01 L30 8:1:0.03 10:1.5:0.03",
+   "pn1": "python -W ignore run.py out/p_N_0.1.json pts N 0.1 L30 4:2:0.3 5:2:0.3 6:2:0.3 8:2:0.3 6:2:0.1 8:2:0.1 6:1:0.1 6:3:0.3 8:3:0.3",
+   "qn1": "python -W ignore run.py out/q_N_0.1.json pts N 0.1 L30 8:1:0.03 10:1.5:0.03"
+  },
+  "files": [
+   "cell3.py",
+   "run.py",
+   "run3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c66e0222ed50df211fb9762dc746411d35d74680954003dfe829fff21702907f",
+   "seat_commit": "b159bb26b3b33fb4a96c008b5ceb2fe3fec3b3be",
+   "committed": "2026-12-25T18:26:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
