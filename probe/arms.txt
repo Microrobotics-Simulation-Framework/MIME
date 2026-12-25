@@ -1,0 +1,16 @@
+lf1
+lf01
+lf21
+lf201
+le1
+le01
+le21
+le201
+lc1
+lc01
+lc21
+lc201
+lm1
+lm01
+lw1
+ln1
