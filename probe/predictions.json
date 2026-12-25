@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-25T06:30:21+00:00, committed before the probe ran: diag probe film2d-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "s0": "python -B form.py out/s0.jsonl f0 0 1"
+  },
+  "files": [
+   "cases.py",
+   "cases25.py",
+   "filmlift.py",
+   "form.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "084fce760d631b977843551d441193bbe69d0ca5a13b6224ccb54875853c0fb8",
+   "seat_commit": "6f5eb8144f3b14bd7f380305f30357af3bd52a40",
+   "committed": "2026-12-25T06:21:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
