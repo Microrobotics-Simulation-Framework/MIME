@@ -1,0 +1,7 @@
+gZs0	python gr.py g.jsonl 'Z 1 0'
+gZs1	python gr.py g.jsonl 'Z 1 1'
+gZs2	python gr.py g.jsonl 'Z 1 2'
+gZs3	python gr.py g.jsonl 'Z 1 3'
+gZs4	python gr.py g.jsonl 'Z 1 4'
+gZs5	python gr.py g.jsonl 'Z 1 5'
+gZh	python gr.py g.jsonl 'Z .5 0'
