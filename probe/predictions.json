@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T00:32:50+00:00, committed before the probe ran: diag probe d2unex-s0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "soft",
+  "arms": {
+   "t0_d04": "python cases.py t0_d04.json S6d.soft0.4999 --pose 0 --set nu=.4999,dt=.04,H=.5,patch=0,null=0,log=5,threads=1,budget=60"
+  },
+  "files": [
+   "carry.py",
+   "cases.py",
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1132dfd812d0083699f0eaba8974b17ef05e5367b8e5e94f48311d078a97f048",
+   "seat_commit": "8de1da9231b805dfe71e5df64a462e74bdc4cf4e",
+   "committed": "2026-12-25T00:32:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
