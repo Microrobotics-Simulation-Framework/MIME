@@ -1,0 +1,16 @@
+f-r3-L0-d0.08	python -B lm.py out/f-r3-L0-d0.08.json case=disc.free V=1.5 rhob=3 dt=0.08 mu=0.01 pc=1 n=40 light=0 secs=3000
+f-r3-L0-d0.04	python -B lm.py out/f-r3-L0-d0.04.json case=disc.free V=1.5 rhob=3 dt=0.04 mu=0.01 pc=1 n=80 light=0 secs=3000
+f-r3-L2-d0.08	python -B lm.py out/f-r3-L2-d0.08.json case=disc.free V=1.5 rhob=3 dt=0.08 mu=0.01 pc=1 n=40 light=2 secs=3000
+f-r3-L2-d0.04	python -B lm.py out/f-r3-L2-d0.04.json case=disc.free V=1.5 rhob=3 dt=0.04 mu=0.01 pc=1 n=80 light=2 secs=3000
+f-r0.001-L0-d0.08	python -B lm.py out/f-r0.001-L0-d0.08.json case=disc.free V=1.5 rhob=0.001 dt=0.08 mu=0.01 pc=1 n=40 light=0 secs=3000
+f-r0.001-L0-d0.04	python -B lm.py out/f-r0.001-L0-d0.04.json case=disc.free V=1.5 rhob=0.001 dt=0.04 mu=0.01 pc=1 n=80 light=0 secs=3000
+f-r0.001-L2-d0.08	python -B lm.py out/f-r0.001-L2-d0.08.json case=disc.free V=1.5 rhob=0.001 dt=0.08 mu=0.01 pc=1 n=40 light=2 secs=3000
+f-r0.001-L2-d0.04	python -B lm.py out/f-r0.001-L2-d0.04.json case=disc.free V=1.5 rhob=0.001 dt=0.04 mu=0.01 pc=1 n=80 light=2 secs=3000
+f-r1-L1-d0.08	python -B lm.py out/f-r1-L1-d0.08.json case=disc.free V=1.5 rhob=1 dt=0.08 mu=0.01 pc=1 n=40 light=1 secs=3000
+f-r0.1-L1-d0.08	python -B lm.py out/f-r0.1-L1-d0.08.json case=disc.free V=1.5 rhob=0.1 dt=0.08 mu=0.01 pc=1 n=40 light=1 secs=3000
+r-r0.1-L0	python -B lm.py out/r-r0.1-L0.json case=disc.fall om0=0.8 rhob=0.1 dt=0.08 mu=0.01 pc=1 n=70 light=0 secs=3000
+r-r0.1-L2	python -B lm.py out/r-r0.1-L2.json case=disc.fall om0=0.8 rhob=0.1 dt=0.08 mu=0.01 pc=1 n=70 light=2 secs=3000
+r-r0.001-L0	python -B lm.py out/r-r0.001-L0.json case=disc.fall om0=0.8 rhob=0.001 dt=0.08 mu=0.01 pc=1 n=70 light=0 secs=3000
+r-r0.001-L2	python -B lm.py out/r-r0.001-L2.json case=disc.fall om0=0.8 rhob=0.001 dt=0.08 mu=0.01 pc=1 n=70 light=2 secs=3000
+r-r0-L0	python -B lm.py out/r-r0-L0.json case=disc.fall om0=0.8 rhob=0 dt=0.08 mu=0.01 pc=1 n=70 light=0 secs=3000
+r-r0-L2	python -B lm.py out/r-r0-L2.json case=disc.fall om0=0.8 rhob=0 dt=0.08 mu=0.01 pc=1 n=70 light=2 secs=3000
