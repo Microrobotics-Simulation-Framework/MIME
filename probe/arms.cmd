@@ -1,0 +1,9 @@
+w0	python run.py out/w0.jsonl last 0 9
+w1	python run.py out/w1.jsonl last 1 9
+w2	python run.py out/w2.jsonl last 2 9
+w3	python run.py out/w3.jsonl last 3 9
+w4	python run.py out/w4.jsonl last 4 9
+w5	python run.py out/w5.jsonl last 5 9
+w6	python run.py out/w6.jsonl last 6 9
+w7	python run.py out/w7.jsonl last 7 9
+w8	python run.py out/w8.jsonl last 8 9
