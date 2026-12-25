@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-25T13:34:04+00:00, committed before the probe ran: diag probe sols-g, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sols",
+  "arms": {
+   "thin_25_dt": "python scase.py thin_25_dt case=joint ratio=1 a=2 w=.5 rhob=2 mu=.1 b=.25 G=40 g=.15 H=.0625 h=.5 dt=.005",
+   "thin_25_sh": "python scase.py thin_25_sh case=joint ratio=1 a=2 w=.5 rhob=2 mu=.1 b=.25 G=40 g=.15 H=.0625 h=.5 dt=.02 rg=1 damp=0",
+   "thin_25_h": "python scase.py thin_25_h case=joint ratio=1 a=2 w=.5 rhob=2 mu=.1 b=.25 G=40 g=.15 H=.0625 h=.25 dt=.02",
+   "thin_15_dt": "python scase.py thin_15_dt case=joint ratio=1 a=2 w=.5 rhob=2 mu=.1 b=.15 G=100 g=.1 H=.0625 h=.5 dt=.005",
+   "thin_15_sh": "python scase.py thin_15_sh case=joint ratio=1 a=2 w=.5 rhob=2 mu=.1 b=.15 G=100 g=.1 H=.0625 h=.5 dt=.02 rg=1 damp=0",
+   "thin_15_h": "python scase.py thin_15_h case=joint ratio=1 a=2 w=.5 rhob=2 mu=.1 b=.15 G=100 g=.1 H=.0625 h=.25 dt=.02"
+  },
+  "files": [
+   "cases.json",
+   "fcase.py",
+   "flu.py",
+   "geo.py",
+   "law.py",
+   "scase.py",
+   "sf.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "95ba011113fde76191fdbf537797312fd2b556aec07d5612d51429ed86b7d6ad",
+   "seat_commit": "081188d8db6f07dba93f52243a2039a52bb06179",
+   "committed": "2026-12-25T13:34:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
