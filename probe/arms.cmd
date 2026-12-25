@@ -1,0 +1,14 @@
+ev0_c3	mkdir -p out && python ev.py c3 0.01 1 5.11 0 out/ev0.json
+ev1_c3	mkdir -p out && python ev.py c3 0.01 0.5 5.11 0 out/ev1.json
+ev2_c2	mkdir -p out && python ev.py c2 0.001 1 5.1 0 out/ev2.json
+ev3_c2	mkdir -p out && python ev.py c2 0.03 1 3.1 0 out/ev3.json
+ev4_c2	mkdir -p out && python ev.py c2 0.03 0.5 5.1 0 out/ev4.json
+ev5_cor4	mkdir -p out && python ev.py cor4 0.05 1 4.05 0 out/ev5.json
+ev6_c1	mkdir -p out && python ev.py c1 0.5 1 6.1 0 out/ev6.json
+ev7_flat	mkdir -p out && python ev.py flat 0.01 1 0.01 1 out/ev7.json
+ev8_flat	mkdir -p out && python ev.py flat 0.1 1 0.05 1 out/ev8.json
+ev9_flat	mkdir -p out && python ev.py flat 0.5 1 0.5 1 out/ev9.json
+ev10_flat	mkdir -p out && python ev.py flat 0.01 1 3.1 0 out/ev10.json
+ev11_lid4	mkdir -p out && python ev.py lid4 0.03 1 3.0 0 out/ev11.json
+ev12_tilt1	mkdir -p out && python ev.py tilt1 0.03 1 0.03 1 out/ev12.json
+ev13_boxes	mkdir -p out && python ev.py boxes 0.03 1 4.3 0 out/ev13.json
