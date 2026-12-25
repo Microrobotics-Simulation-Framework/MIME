@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T02:45:39+00:00, committed before the probe ran: diag probe augatt-c, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "augatt",
+  "arms": {
+   "weakt": "python weak.py throatl 0.3,0.1,5e-2,3e-2,1e-2,3e-3,1e-3 > weakt.txt && mkdir -p out && cp weakt.txt out/",
+   "weakc": "python weak.py causea 1e-2,1e-3,1e-4 > weakc.txt && python weak.py pistonc 0.1,3e-2,1e-2 >> weakc.txt && python weak.py plain 0 >> weakc.txt && mkdir -p out && cp weakc.txt out/",
+   "visc3": "mkdir -p out && python run.py out/visc3.jsonl plain 0 r=1e2,1e4 visc=1e3",
+   "visc6": "mkdir -p out && python run.py out/visc6.jsonl plain 0 r=1e2,1e4 visc=1e6",
+   "viscm6": "mkdir -p out && python run.py out/viscm6.jsonl plain 0 r=1e2,1e4 visc=1e-6"
+  },
+  "files": [
+   "cases.py",
+   "m2.py",
+   "run.py",
+   "weak.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5438e2a03e7f9f4195b5575f5f3701967b574eb4af82157035a53527257f08ed",
+   "seat_commit": "43ee75b3b9678b70d7b5ea517bf95ee5088e9bcf",
+   "committed": "2026-12-25T02:45:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
