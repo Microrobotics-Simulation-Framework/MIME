@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-25T01:25:40+00:00, committed before the probe ran: diag probe s5f32-all, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "cp5_0d03": "mkdir -p out && python -W ignore case.py p5_0.03 out/p5_0.03.json",
+   "cp10_0d03": "mkdir -p out && python -W ignore case.py p10_0.03 out/p10_0.03.json",
+   "cp12_0d03": "mkdir -p out && python -W ignore case.py p12_0.03 out/p12_0.03.json",
+   "cp13_0d03": "mkdir -p out && python -W ignore case.py p13_0.03 out/p13_0.03.json",
+   "cp1_0d01": "mkdir -p out && python -W ignore case.py p1_0.01 out/p1_0.01.json",
+   "cp3_0d01": "mkdir -p out && python -W ignore case.py p3_0.01 out/p3_0.01.json",
+   "cp5_0d01": "mkdir -p out && python -W ignore case.py p5_0.01 out/p5_0.01.json",
+   "cp6_0d01": "mkdir -p out && python -W ignore case.py p6_0.01 out/p6_0.01.json",
+   "cp0_2": "mkdir -p out && python -W ignore case.py p0_2 out/p0_2.json",
+   "cp4_2": "mkdir -p out && python -W ignore case.py p4_2 out/p4_2.json",
+   "cp9_2": "mkdir -p out && python -W ignore case.py p9_2 out/p9_2.json",
+   "cp7_0d03": "mkdir -p out && python -W ignore case.py p7_0.03 out/p7_0.03.json",
+   "cn8": "mkdir -p out && python -W ignore case.py n8 out/n8.json",
+   "cn17": "mkdir -p out && python -W ignore case.py n17 out/n17.json",
+   "cn19": "mkdir -p out && python -W ignore case.py n19 out/n19.json",
+   "cn11": "mkdir -p out && python -W ignore case.py n11 out/n11.json",
+   "cn21": "mkdir -p out && python -W ignore case.py n21 out/n21.json"
+  },
+  "files": [
+   "case.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "single.py",
+   "stages.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dcad0b20a1798129c8988f64e109d7b5184edf6577e1f6853a8e0085332a07ba",
+   "seat_commit": "920555814f83ad82bd53f1734a6b1fe78321014a",
+   "committed": "2026-12-25T01:25:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
