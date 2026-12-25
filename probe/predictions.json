@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-25T06:06:20+00:00, committed before the probe ran: diag probe cntatt-z, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "cntatt",
+  "arms": {
+   "z0": "python tile.py out.jsonl disc:0.1 1e-6@0 oy=2 dep=2 ; python tile.py out.jsonl disc:0.1 1e-3@0.01 dep=2 ; python tile.py out.jsonl two:1e-5:4 r2 dep=2 ; python tile.py out.jsonl thin:0.005:4:0.3 r0 dep=2 ; python tile.py out.jsonl disc:0.009297:4 0.2197:0.6696:0.0530 dep=2 ; python tile.py out.jsonl disc:0.1 1e-6@0 oy=2 dep=3 ; python tile.py out.jsonl disc:0.1 1e-3@0.01 dep=3 ; python tile.py out.jsonl two:1e-5:4 r2 dep=3 ; python tile.py out.jsonl thin:0.005:4:0.3 r0 dep=3 ; python tile.py out.jsonl disc:0.009297:4 0.2197:0.6696:0.0530 dep=3",
+   "z1": "python tile.py out.jsonl disc:0.1 1e-12@0 oy=2 dep=2 ; python tile.py out.jsonl disc:0.1 V6,6.1,1e-12,0.7 dep=2 ; python tile.py out.jsonl three:1e-4:3 r0 dep=2 ; python tile.py out.jsonl disc:1e-4 5e-05@0 dep=2 ; python tile.py out.jsonl disc:0.0359:5 0.8949:0.2582:0.0072 ox=3 oy=4 dep=2 ; python tile.py out.jsonl disc:0.1 1e-12@0 oy=2 dep=3 ; python tile.py out.jsonl disc:0.1 V6,6.1,1e-12,0.7 dep=3 ; python tile.py out.jsonl three:1e-4:3 r0 dep=3 ; python tile.py out.jsonl disc:1e-4 5e-05@0 dep=3 ; python tile.py out.jsonl disc:0.0359:5 0.8949:0.2582:0.0072 ox=3 oy=4 dep=3",
+   "z2": "python tile.py out.jsonl disc:0.1 1e-8@0 oy=1 dep=2 ; python tile.py out.jsonl disc:0.1 V0,0.1,1e-9,0.3 dep=2 ; python tile.py out.jsonl notch:0.02 r2 dep=2 ; python tile.py out.jsonl disc:0.01014:3 0.0493:0.1316:1.5582 ox=1 oy=2 dep=2 ; python tile.py out.jsonl disc:0.1 r1 dep=2 ; python tile.py out.jsonl disc:0.1 1e-8@0 oy=1 dep=3 ; python tile.py out.jsonl disc:0.1 V0,0.1,1e-9,0.3 dep=3 ; python tile.py out.jsonl notch:0.02 r2 dep=3 ; python tile.py out.jsonl disc:0.01014:3 0.0493:0.1316:1.5582 ox=1 oy=2 dep=3 ; python tile.py out.jsonl disc:0.1 r1 dep=3"
+  },
+  "files": [
+   "bench_cases.py",
+   "boxq.py",
+   "bz.py",
+   "drv.py",
+   "form.py",
+   "phi.py",
+   "rigsys.py",
+   "rule4.py",
+   "solve.py",
+   "tile.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c23d0bc24d7301e88d38b09aa19423a188320d19235e571ccd3d0e2d7e5f0d40",
+   "seat_commit": "fcedee1acc905c536a189407e549b037d67cb337",
+   "committed": "2026-12-25T06:05:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
