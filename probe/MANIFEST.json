@@ -1,0 +1,12 @@
+[
+ {
+  "path": "ck1d_b.py",
+  "sha256_local": "2b36da5567d4f71b15b4dc8fe9238357e57ee01d8447834d68d3a55c55af2048",
+  "sha256_copied": "2b36da5567d4f71b15b4dc8fe9238357e57ee01d8447834d68d3a55c55af2048"
+ },
+ {
+  "path": "ck1d_c.py",
+  "sha256_local": "65c1ad4b3118875bace0a1b7f474d80f9c5efb3c72d0b2584e008363a5ca903c",
+  "sha256_copied": "65c1ad4b3118875bace0a1b7f474d80f9c5efb3c72d0b2584e008363a5ca903c"
+ }
+]
