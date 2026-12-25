@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-25T15:12:28+00:00, committed before the probe ran: diag probe normat-6, 27 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "normat",
+  "arms": {
+   "ydcl": "python run.py disc a=1 kinds=PZY && python run.py disc a=0.3 kinds=PZY && python run.py disc a=0.2 kinds=PZY && python run.py disc a=0.1 kinds=PZY && python run.py disc a=0.05 kinds=PZY && python run.py disc a=0.02 kinds=PZY && python run.py disc a=0.005 kinds=PZY",
+   "yfar9": "python run.py still scene=far g=9 m=4 kinds=PZY && python run.py still scene=far g=10 m=4 kinds=PZY",
+   "yfar11": "python run.py still scene=far g=11 m=4 kinds=PZY && python run.py still scene=far g=12 m=4 kinds=PZY",
+   "yfar13": "python run.py still scene=far g=13 m=4 kinds=PZY && python run.py still scene=far g=14 m=4 kinds=PZY",
+   "yfar15": "python run.py still scene=far g=15 m=4 kinds=PZY && python run.py still scene=far g=16 m=4 kinds=PZY",
+   "yst_box0": "python run.py still scene=box0 g=1 m=3 kinds=Y && python run.py still scene=box0 g=0.1 m=3 kinds=Y && python run.py still scene=box0 g=0.01 m=3 kinds=Y && python run.py still scene=box0 g=0.001 m=3 kinds=Y",
+   "yst_box5": "python run.py still scene=box5 g=1 m=3 kinds=Y && python run.py still scene=box5 g=0.1 m=3 kinds=Y && python run.py still scene=box5 g=0.01 m=3 kinds=Y && python run.py still scene=box5 g=0.001 m=3 kinds=Y",
+   "yst_nook": "python run.py still scene=nook g=1 m=3 kinds=Y && python run.py still scene=nook g=0.1 m=3 kinds=Y && python run.py still scene=nook g=0.01 m=3 kinds=Y && python run.py still scene=nook g=0.001 m=3 kinds=Y",
+   "yst_pair": "python run.py still scene=pair g=1 m=3 kinds=Y && python run.py still scene=pair g=0.1 m=3 kinds=Y && python run.py still scene=pair g=0.01 m=3 kinds=Y && python run.py still scene=pair g=0.001 m=3 kinds=Y",
+   "yst_plates": "python run.py still scene=plates g=1 m=3 kinds=Y && python run.py still scene=plates g=0.1 m=3 kinds=Y && python run.py still scene=plates g=0.01 m=3 kinds=Y && python run.py still scene=plates g=0.001 m=3 kinds=Y",
+   "yst_edge": "python run.py still scene=edge g=1 m=3 kinds=Y && python run.py still scene=edge g=0.1 m=3 kinds=Y && python run.py still scene=edge g=0.01 m=3 kinds=Y && python run.py still scene=edge g=0.001 m=3 kinds=Y",
+   "yst_blade": "python run.py still scene=blade g=1 m=3 kinds=Y && python run.py still scene=blade g=0.1 m=3 kinds=Y",
+   "ysd_lead12": "python run.py move scene=side end=lead s0=12 m=3 Re=10,100 dt=8,10,12 kinds=PZY",
+   "ysd_lead15": "python run.py move scene=side end=lead s0=15 m=3 Re=10,100 dt=8,10,12 kinds=PZY",
+   "ysd_lead18": "python run.py move scene=side end=lead s0=18 m=3 Re=10,100 dt=8,10,12 kinds=PZY",
+   "ysd_lead21": "python run.py move scene=side end=lead s0=21 m=3 Re=10,100 dt=8,10,12 kinds=PZY",
+   "ysd_trail12": "python run.py move scene=side end=trail s0=12 m=3 Re=10,100 dt=8,10,12 kinds=PZY",
+   "ysd_trail15": "python run.py move scene=side end=trail s0=15 m=3 Re=10,100 dt=8,10,12 kinds=PZY",
+   "ysd_trail18": "python run.py move scene=side end=trail s0=18 m=3 Re=10,100 dt=8,10,12 kinds=PZY",
+   "ysd_trail21": "python run.py move scene=side end=trail s0=21 m=3 Re=10,100 dt=8,10,12 kinds=PZY",
+   "ydf0": "python run.py dfilm g=0.3 kap=0 kinds=Y && python run.py dfilm g=0.1 kap=0 kinds=Y && python run.py dfilm g=0.03 kap=0 kinds=Y && python run.py dfilm g=0.01 kap=0 kinds=Y && python run.py dfilm g=0.003 kap=0 kinds=Y && python run.py dfilm g=0.001 kap=0 kinds=Y",
+   "ydf4": "python run.py dfilm g=0.3 kap=4 kinds=Y && python run.py dfilm g=0.1 kap=4 kinds=Y && python run.py dfilm g=0.03 kap=4 kinds=Y && python run.py dfilm g=0.01 kap=4 kinds=Y && python run.py dfilm g=0.003 kap=4 kinds=Y && python run.py dfilm g=0.001 kap=4 kinds=Y",
+   "ycond": "python run.py cond kinds=Y && python run.py seal kinds=Y",
+   "yplate": "python run.py move scene=plate end=lead s0=0 m=3 Re=10,100 dt=8,10,12 kinds=Y && python run.py move scene=plate end=trail s0=0 m=3 Re=10,100 dt=8,10,12 kinds=Y",
+   "ydisc": "python run.py move scene=disc end=lead s0=0 m=3 Re=10,100 dt=8,10,12 kinds=Y && python run.py move scene=disc end=trail s0=0 m=3 Re=10,100 dt=8,10,12 kinds=Y",
+   "ycomb": "python run.py move scene=comb end=lead s0=0 m=3 Re=10,100 dt=8,10,12 kinds=Y && python run.py move scene=comb end=trail s0=0 m=3 Re=10,100 dt=8,10,12 kinds=Y",
+   "ztiny": "python run.py move scene=side end=lead s0=0 m=1 Re=100 dt=14 kinds=PZY && python run.py move scene=side end=lead s0=2 m=1 Re=100 dt=14 kinds=PZY && python run.py move scene=side end=lead s0=5 m=1 Re=100 dt=14 kinds=PZY"
+  },
+  "files": [
+   "geo.py",
+   "lat.py",
+   "nm.py",
+   "ref.py",
+   "run.py",
+   "scene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "24da2dcbce520e6bdc372a3d4ab7c5b177eae1945f0baf3d620926307f810925",
+   "seat_commit": "7d41ab69f8cfd0b7def2bc0fc2851742343893d8",
+   "committed": "2026-12-25T15:12:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
