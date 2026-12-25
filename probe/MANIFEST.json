@@ -1,0 +1,12 @@
+[
+ {
+  "path": "alh.py",
+  "sha256_local": "0dfc736599eab99542b002b62d8f6ce38f1cae506497c47a1e6150795d261488",
+  "sha256_copied": "0dfc736599eab99542b002b62d8f6ce38f1cae506497c47a1e6150795d261488"
+ },
+ {
+  "path": "bf.py",
+  "sha256_local": "1084108daa5d5ef00b6fbff0c4339cff73ef01b5c74d1eac8d8ec68366c9fc22",
+  "sha256_copied": "1084108daa5d5ef00b6fbff0c4339cff73ef01b5c74d1eac8d8ec68366c9fc22"
+ }
+]

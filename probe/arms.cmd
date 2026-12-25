@@ -1,0 +1,12 @@
+alhq42	mkdir -p out && python -B alh.py 42 out/alh42.json 3
+alhq43	mkdir -p out && python -B alh.py 43 out/alh43.json 3
+alhq44	mkdir -p out && python -B alh.py 44 out/alh44.json 3
+alhq45	mkdir -p out && python -B alh.py 45 out/alh45.json 3
+alhq46	mkdir -p out && python -B alh.py 46 out/alh46.json 3
+alhq47	mkdir -p out && python -B alh.py 47 out/alh47.json 3
+alhq48	mkdir -p out && python -B alh.py 48 out/alh48.json 3
+alhq49	mkdir -p out && python -B alh.py 49 out/alh49.json 3
+alhq50	mkdir -p out && python -B alh.py 50 out/alh50.json 3
+alhq51	mkdir -p out && python -B alh.py 51 out/alh51.json 3
+alhq52	mkdir -p out && python -B alh.py 52 out/alh52.json 3
+alhq53	mkdir -p out && python -B alh.py 53 out/alh53.json 3
