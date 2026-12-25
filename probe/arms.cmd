@@ -1,0 +1,1 @@
+e	mkdir -p out && python pw.py out/e.jsonl mot=sq,sl g=0.1 h=1 arm=P,P:2:2,P:3:3,L:3:3,LS,B,B2 shift=-1,1 ox=0.137 doy=1e-3 eig=1 && python pw.py out/e.jsonl mot=sq,sl g=0.1 h=1 arm=P,P:2:2,P:3:3,L:3:3,LS,B,B2 shift=-1,1 ox=0.137 doy=1e-5 eig=1 && python pw.py out/e.jsonl mot=sq,sl g=0.1 h=1 arm=P,P:2:2,P:3:3,L:3:3,LS,B,B2 shift=-1,1 ox=0.137 doy=1e-7 eig=1
