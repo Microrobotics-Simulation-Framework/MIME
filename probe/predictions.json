@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-25T06:44:05+00:00, committed before the probe ran: diag probe wscore-1f, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "one",
+  "arms": {
+   "n3": "python ws.py thinN3 suite=thin 'i=(3,)' 'lat=(3,)' forms=W",
+   "n5": "python ws.py thinN5 suite=thin 'i=(5,)' 'lat=(3,)' forms=W",
+   "n6": "python ws.py thinN6 suite=thin 'i=(6,)' 'lat=(3,)' forms=W",
+   "n15": "python ws.py thinN15 suite=thin 'i=(15,)' 'lat=(3,)' forms=W",
+   "n17": "python ws.py thinN17 suite=thin 'i=(17,)' 'lat=(3,)' forms=W",
+   "n26": "python ws.py thinN26 suite=thin 'i=(26,)' 'lat=(3,)' forms=W",
+   "n27": "python ws.py thinN27 suite=thin 'i=(27,)' 'lat=(3,)' forms=W",
+   "n38": "python ws.py thinN38 suite=thin 'i=(38,)' 'lat=(3,)' forms=W",
+   "n39": "python ws.py thinN39 suite=thin 'i=(39,)' 'lat=(3,)' forms=W"
+  },
+  "files": [
+   "bx.py",
+   "cases.py",
+   "core.py",
+   "form.py",
+   "gs.py",
+   "mg.py",
+   "run.py",
+   "sec.py",
+   "ws.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f078d5552fdfed53dd81f5a5b2e40ff0b0d899904a04ff581745ada10158d575",
+   "seat_commit": "fd6d2dcfd6d2e7859e7d2cdf0a39130a3b0a1754",
+   "committed": "2026-12-25T06:43:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
