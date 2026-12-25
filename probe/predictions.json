@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-25T11:52:44+00:00, committed before the probe ran: diag probe solf-3b, 23 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solf",
+  "arms": {
+   "b_joint_1": "python fcase.py b_joint_1 case=joint ratio=1 H=.2 dt=0.16,case=joint ratio=1 H=.2 dt=0.08,case=joint ratio=1 H=.2 dt=0.04,case=joint ratio=1 H=.2 dt=0.02,case=joint ratio=1 H=.2 dt=0.01",
+   "b_joint_2": "python fcase.py b_joint_2 case=joint ratio=1e2 H=.2 dt=0.16,case=joint ratio=1e2 H=.2 dt=0.08,case=joint ratio=1e2 H=.2 dt=0.04,case=joint ratio=1e2 H=.2 dt=0.02,case=joint ratio=1e2 H=.2 dt=0.01",
+   "b_joint_4": "python fcase.py b_joint_4 case=joint ratio=1e4 H=.2 dt=0.16,case=joint ratio=1e4 H=.2 dt=0.08,case=joint ratio=1e4 H=.2 dt=0.04,case=joint ratio=1e4 H=.2 dt=0.02,case=joint ratio=1e4 H=.2 dt=0.01",
+   "b_joint_6": "python fcase.py b_joint_6 case=joint ratio=1e6 H=.2 dt=0.16,case=joint ratio=1e6 H=.2 dt=0.08,case=joint ratio=1e6 H=.2 dt=0.04,case=joint ratio=1e6 H=.2 dt=0.02,case=joint ratio=1e6 H=.2 dt=0.01",
+   "b_joint_8": "python fcase.py b_joint_8 case=joint ratio=1e8 H=.2 dt=0.16,case=joint ratio=1e8 H=.2 dt=0.08,case=joint ratio=1e8 H=.2 dt=0.04,case=joint ratio=1e8 H=.2 dt=0.02,case=joint ratio=1e8 H=.2 dt=0.01",
+   "b_joint_x": "python fcase.py b_joint_x case=joint ex=1 H=.2 dt=0.16,case=joint ex=1 H=.2 dt=0.08,case=joint ex=1 H=.2 dt=0.04,case=joint ex=1 H=.2 dt=0.02,case=joint ex=1 H=.2 dt=0.01,case=joint ex=1 H=.2 dt=0.005,case=joint ex=1 H=.2 dt=0.0025",
+   "b_joint_h": "python fcase.py b_joint_h case=joint ex=1 h=0.5 H=.1 dt=0.04,case=joint ex=1 h=0.5 H=.1 dt=0.02,case=joint ex=1 h=0.5 H=.1 dt=0.01,case=joint ex=1 h=0.25 H=.1 dt=0.02",
+   "b_joint_r1": "python fref.py b_joint_r1.json case=joint ratio=1 hf=.13 amax=.15 dt=.02,case=joint ratio=100.0 hf=.13 amax=.15 dt=.02,case=joint ratio=10000.0 hf=.13 amax=.15 dt=.02",
+   "b_swim_1": "python fcase.py b_swim_1 case=swim ratio=1 H=.2 dt=0.16,case=swim ratio=1 H=.2 dt=0.08,case=swim ratio=1 H=.2 dt=0.04,case=swim ratio=1 H=.2 dt=0.02,case=swim ratio=1 H=.2 dt=0.01",
+   "b_swim_2": "python fcase.py b_swim_2 case=swim ratio=1e2 H=.2 dt=0.16,case=swim ratio=1e2 H=.2 dt=0.08,case=swim ratio=1e2 H=.2 dt=0.04,case=swim ratio=1e2 H=.2 dt=0.02,case=swim ratio=1e2 H=.2 dt=0.01",
+   "b_swim_4": "python fcase.py b_swim_4 case=swim ratio=1e4 H=.2 dt=0.16,case=swim ratio=1e4 H=.2 dt=0.08,case=swim ratio=1e4 H=.2 dt=0.04,case=swim ratio=1e4 H=.2 dt=0.02,case=swim ratio=1e4 H=.2 dt=0.01",
+   "b_swim_6": "python fcase.py b_swim_6 case=swim ratio=1e6 H=.2 dt=0.16,case=swim ratio=1e6 H=.2 dt=0.08,case=swim ratio=1e6 H=.2 dt=0.04,case=swim ratio=1e6 H=.2 dt=0.02,case=swim ratio=1e6 H=.2 dt=0.01",
+   "b_swim_8": "python fcase.py b_swim_8 case=swim ratio=1e8 H=.2 dt=0.16,case=swim ratio=1e8 H=.2 dt=0.08,case=swim ratio=1e8 H=.2 dt=0.04,case=swim ratio=1e8 H=.2 dt=0.02,case=swim ratio=1e8 H=.2 dt=0.01",
+   "b_swim_x": "python fcase.py b_swim_x case=swim ex=1 H=.2 dt=0.16,case=swim ex=1 H=.2 dt=0.08,case=swim ex=1 H=.2 dt=0.04,case=swim ex=1 H=.2 dt=0.02,case=swim ex=1 H=.2 dt=0.01,case=swim ex=1 H=.2 dt=0.005,case=swim ex=1 H=.2 dt=0.0025",
+   "b_swim_h": "python fcase.py b_swim_h case=swim ex=1 h=0.5 H=.1 dt=0.04,case=swim ex=1 h=0.5 H=.1 dt=0.02,case=swim ex=1 h=0.5 H=.1 dt=0.01,case=swim ex=1 h=0.25 H=.1 dt=0.02",
+   "b_swim_r1": "python fref.py b_swim_r1.json case=swim ratio=1 hf=.13 amax=.15 dt=.02,case=swim ratio=100.0 hf=.13 amax=.15 dt=.02,case=swim ratio=10000.0 hf=.13 amax=.15 dt=.02",
+   "b_tail_2": "python fcase.py b_tail_2 case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.16,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.08,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.04,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.02,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.01",
+   "b_tail_h2": "python fcase.py b_tail_h2 case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.16,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.08,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.04,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.02",
+   "b_tail_C": "python fcase.py b_tail_C case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.16 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.08 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.04 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.02 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.01 two=0 rg=0",
+   "b_tail_hC": "python fcase.py b_tail_hC case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.16 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.08 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.04 two=0 rg=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.02 two=0 rg=0",
+   "b_tail_0": "python fcase.py b_tail_0 case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.16 rg=1 damp=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.08 rg=1 damp=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.04 rg=1 damp=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.02 rg=1 damp=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=1 H=.2 dt=0.01 rg=1 damp=0",
+   "b_tail_h0": "python fcase.py b_tail_h0 case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.16 rg=1 damp=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.08 rg=1 damp=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.04 rg=1 damp=0,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 ex=1 h=.5 H=.2 dt=0.02 rg=1 damp=0",
+   "b_tail_r": "python fref.py b_tail_r.json case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 hf=0.2 amax=0.3 dt=0.04,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 hf=0.13 amax=0.15 dt=0.02,case=tail b=.8 G=10 rhob=5 mu=.05 T=5.6 hf=0.13 amax=0.15 dt=0.01"
+  },
+  "files": [
+   "cases.json",
+   "cases2.json",
+   "fcase.py",
+   "flu.py",
+   "fref.py",
+   "geo.py",
+   "law.py",
+   "ref.py",
+   "sf.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e15e5e63be07a001e36fc1ba4920da4b5d235f21911592c2d77446b322417625",
+   "seat_commit": "108bd20993a0a641ed9478a1f284f1bc77caedde",
+   "committed": "2026-12-25T11:51:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
