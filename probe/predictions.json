@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T05:18:16+00:00, committed before the probe ran: diag probe etip-e, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "etip",
+  "arms": {
+   "P": "python run.py t8X11 tip 8 0.3 X1 40 101 && python run.py t8H11 tip 8 0.3 H1 40 101 && python run.py s8h sealed 8 0.7,0.3,1e-2,1e-4,1e-6 0.37,0.05,0.81 H1,H1C && python run.py k8X11 kick 8 0.3 X1 301 && python run.py k8H11 kick 8 0.3 H1 301",
+   "Q": "python run.py t16X11 tip 16 0.3 X1 24 101 && python run.py s16h sealed 16 0.3,1e-2,1e-6 0.37,0.81 H1 && python run.py k16X11 kick 16 0.3 X1 301",
+   "R": "python run.py t8X13 tip 8 1e-3 X1 40 103 && python run.py t8X10 tip 8 1 X1 40 100 && python run.py t8X12 tip 8 1e-2 X1 40 102 && python run.py k8X13 kick 8 1e-3 X1 303",
+   "S": "python run.py q8X1 path 8 0.3 X1 0.37 && python run.py q16X1 path 16 0.3 X1 0.37 && python run.py e8X1 edge 8 0.3 X1 8 5 && python run.py e16X1 edge 16 0.3 X1 5 6 && python run.py q8H1 path 8 0.3 H1 0.37 && python run.py t16H11 tip 16 0.3 H1 12 101",
+   "T": "NQ=7 python run.py t32X11 tip 32 0.3 X1 5 101 && NQ=7 python run.py s32h sealed 32 0.3 0.37 H,H1 && python run.py t16X13 tip 16 1e-3 X1 12 103"
+  },
+  "files": [
+   "et.py",
+   "geo.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "33423c6a2becd5795e66581ca04609555957b2bd01ea87c5f00d7644d1201d57",
+   "seat_commit": "1f8804cb8b673fc64d4f9aa123f540429082eaf2",
+   "committed": "2026-12-25T05:15:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
