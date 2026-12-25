@@ -1,0 +1,16 @@
+c03sq	python swd.py 0.3 squeeze coarse
+f03sq	python swd.py 0.3 squeeze fine
+c03sl	python swd.py 0.3 slide coarse
+f03sl	python swd.py 0.3 slide fine
+c01sq	python swd.py 0.1 squeeze coarse
+f01sq	python swd.py 0.1 squeeze fine
+c01sl	python swd.py 0.1 slide coarse
+f01sl	python swd.py 0.1 slide fine
+c003sq	python swd.py 0.03 squeeze coarse
+f003sq	python swd.py 0.03 squeeze fine
+c003sl	python swd.py 0.03 slide coarse
+f003sl	python swd.py 0.03 slide fine
+c001sq	python swd.py 0.01 squeeze coarse
+f001sq	python swd.py 0.01 squeeze fine
+c001sl	python swd.py 0.01 slide coarse
+f001sl	python swd.py 0.01 slide fine

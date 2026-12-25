@@ -1,0 +1,17 @@
+[
+ {
+  "path": "brk.py",
+  "sha256_local": "a703446f3fb7ad3c2f50a6d9c59458ce7a02b2f8a9cced73dd843055ab33a748",
+  "sha256_copied": "a703446f3fb7ad3c2f50a6d9c59458ce7a02b2f8a9cced73dd843055ab33a748"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "de90d85b29cd3a8c7ecef09d72cb830041bbf7224c0c3ef181f8b64bdefb6c05",
+  "sha256_copied": "de90d85b29cd3a8c7ecef09d72cb830041bbf7224c0c3ef181f8b64bdefb6c05"
+ },
+ {
+  "path": "swd.py",
+  "sha256_local": "f0191f14d2da539194317fc0ee6f2065ca7e3d80a8ebe8d1d8cd849684c59d46",
+  "sha256_copied": "f0191f14d2da539194317fc0ee6f2065ca7e3d80a8ebe8d1d8cd849684c59d46"
+ }
+]
