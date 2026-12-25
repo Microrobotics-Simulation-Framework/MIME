@@ -1,0 +1,72 @@
+[
+ {
+  "path": "depth.py",
+  "sha256_local": "e6813ef51f25486df71804e3c924af8563c10e887e0dfc8d53fe7c2ebecccf6f",
+  "sha256_copied": "e6813ef51f25486df71804e3c924af8563c10e887e0dfc8d53fe7c2ebecccf6f"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12",
+  "sha256_copied": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b",
+  "sha256_copied": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e",
+  "sha256_copied": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e"
+ },
+ {
+  "path": "loop.py",
+  "sha256_local": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9",
+  "sha256_copied": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9"
+ },
+ {
+  "path": "pair.py",
+  "sha256_local": "59aca94f6e78ad1ab292bb706c1f51f453264bf0597ae062a67f909bfd9643b0",
+  "sha256_copied": "59aca94f6e78ad1ab292bb706c1f51f453264bf0597ae062a67f909bfd9643b0"
+ },
+ {
+  "path": "plant.py",
+  "sha256_local": "f972caeace23cdc6f7d6ee12f712d04a6358d5504722603f838440fbd9e2a760",
+  "sha256_copied": "f972caeace23cdc6f7d6ee12f712d04a6358d5504722603f838440fbd9e2a760"
+ },
+ {
+  "path": "poses.csv",
+  "sha256_local": "3bcad5a678d1bf0f2139d741a6e2ae75d9db2cf036b448b36c7fc12190e71d07",
+  "sha256_copied": "3bcad5a678d1bf0f2139d741a6e2ae75d9db2cf036b448b36c7fc12190e71d07"
+ },
+ {
+  "path": "rigs.py",
+  "sha256_local": "94d57bd4b7a9c283fba4c205a7e223e9c4f399c9716cf029608000bb3a4e6140",
+  "sha256_copied": "94d57bd4b7a9c283fba4c205a7e223e9c4f399c9716cf029608000bb3a4e6140"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "240a75ffe13b30f05b682aabafb9b9ddb073c4cdf72effd2132de42c6021fc81",
+  "sha256_copied": "240a75ffe13b30f05b682aabafb9b9ddb073c4cdf72effd2132de42c6021fc81"
+ },
+ {
+  "path": "setup.py",
+  "sha256_local": "f4f874711973c8581dba8e8ed61d8237266536f5a64606cdc5598f5b6f0bcd7f",
+  "sha256_copied": "f4f874711973c8581dba8e8ed61d8237266536f5a64606cdc5598f5b6f0bcd7f"
+ },
+ {
+  "path": "slots.py",
+  "sha256_local": "093fe73d7bb7f4f868aa0b1ca51946aa68a7f4d7f0ec715e19f2af8658fba55c",
+  "sha256_copied": "093fe73d7bb7f4f868aa0b1ca51946aa68a7f4d7f0ec715e19f2af8658fba55c"
+ },
+ {
+  "path": "steps.py",
+  "sha256_local": "3c1254f523df67726116d23c4cd6bb1390ea1095bbd77345d0da04e0b82bb568",
+  "sha256_copied": "3c1254f523df67726116d23c4cd6bb1390ea1095bbd77345d0da04e0b82bb568"
+ },
+ {
+  "path": "xcases.json",
+  "sha256_local": "4c26a70bb722a8858ac08d4e228c11444d0c47455164e12fde55fbae41f337bb",
+  "sha256_copied": "4c26a70bb722a8858ac08d4e228c11444d0c47455164e12fde55fbae41f337bb"
+ }
+]
