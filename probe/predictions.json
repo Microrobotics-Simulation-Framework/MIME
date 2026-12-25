@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T01:37:10+00:00, committed before the probe ran: diag probe filmatt-3, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "filmatt",
+  "arms": {
+   "t01": "mkdir -p out && python fa.py out/t01.jsonl mot=sl g=0.01 h=1 arm=LS,LN,L shift=0,1,2 eig=1 && python fa.py out/t01.jsonl mot=sl g=0.01 h=2,4,8,16,32 arm=LS,LN",
+   "t001": "mkdir -p out && python fa.py out/t001.jsonl mot=sl g=0.001 h=1 arm=LS,LN,L shift=0,1,2 eig=1 && python fa.py out/t001.jsonl mot=sl g=0.001 h=2,4,8,16,32 arm=LS,LN",
+   "t1e4": "mkdir -p out && python fa.py out/t1e4.jsonl mot=sl g=1e-4 h=1 arm=LS,LN,L shift=0,1,2 eig=1 && python fa.py out/t1e4.jsonl mot=sl g=1e-4 h=2,4,8,16,32 arm=LS,LN",
+   "t1e5": "mkdir -p out && python fa.py out/t1e5.jsonl mot=sl,sq g=1e-5,1e-6 h=1,2 arm=LS,LN,L,B shift=0,1,2 eig=1 && python fa.py out/t1e5.jsonl mot=sl g=1e-5 h=4,8,16,32 arm=LS,LN",
+   "wb": "mkdir -p out && python fa.py out/wb.jsonl mot=sq,sl g=0.001 eps=0.3 lam=0.125 h=1,2 arm=LA,P,L,LS,B,XS,XB shift=0,1 eig=1 && python fa.py out/wb.jsonl mot=sq,sl g=0.001 eps=0.3 lam=0.5 h=1,2 arm=LA,P,L,LS,B,XS,XB shift=0,1 eig=1",
+   "wc1": "mkdir -p out && for f in 1.05 1.2; do python fa.py out/wc.jsonl mot=sq,sl g=0.001,1e-4 h=1 arm=LS rowgapf=$f shift=0,1 eig=1 || exit 1; done",
+   "wc2": "mkdir -p out && for s in 0.01 0.05; do python fa.py out/wc.jsonl mot=sq,sl g=0.001,1e-4 h=1 arm=LS rowshift=$s shift=0,1 eig=1 || exit 1; done && python fa.py out/wc.jsonl mot=sq,sl g=0.001,1e-4 h=1 arm=L,LS,LA shift=0,1 eig=1"
+  },
+  "files": [
+   "fa.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "85cc9ebbe99bc18d2b0f25cc2bc3163e4bae38fb12f3905395f951df207f95c0",
+   "seat_commit": "6301f02f8b11c38f45bd6c1c1371bb1de35002df",
+   "committed": "2026-12-25T01:35:46+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
