@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-25T11:20:43+00:00, committed before the probe ran: diag probe carry2-d, 26 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "carry2",
+  "arms": {
+   "td0": "python lm.py td0 a=.12 b=.12 mu=.0007 rhob=5 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=30 , a=.12 b=.12 mu=.0007 rhob=5 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=60",
+   "td0x": "python lm.py td0x a=.12 b=.12 mu=.0007 rhob=5 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=120",
+   "td1": "python lm.py td1 a=.12 b=.12 mu=.0007 rhob=5 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=30 , a=.12 b=.12 mu=.0007 rhob=5 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=60",
+   "td1x": "python lm.py td1x a=.12 b=.12 mu=.0007 rhob=5 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=120",
+   "td2": "python lm.py td2 a=.12 b=.12 mu=.0007 rhob=5 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=30 , a=.12 b=.12 mu=.0007 rhob=5 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=60",
+   "td2x": "python lm.py td2x a=.12 b=.12 mu=.0007 rhob=5 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=120",
+   "te0": "python lm.py te0 a=.22 b=.09 mu=.00045 rhob=10 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=30 , a=.22 b=.09 mu=.00045 rhob=10 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=60",
+   "te0x": "python lm.py te0x a=.22 b=.09 mu=.00045 rhob=10 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=120",
+   "te1": "python lm.py te1 a=.22 b=.09 mu=.00045 rhob=10 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=30 , a=.22 b=.09 mu=.00045 rhob=10 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=60",
+   "te1x": "python lm.py te1x a=.22 b=.09 mu=.00045 rhob=10 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=120",
+   "te2": "python lm.py te2 a=.22 b=.09 mu=.00045 rhob=10 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=30 , a=.22 b=.09 mu=.00045 rhob=10 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=60",
+   "te2x": "python lm.py te2x a=.22 b=.09 mu=.00045 rhob=10 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=120",
+   "tf0": "python lm.py tf0 a=.17 b=.14 mu=.0003 rhob=3 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=30 , a=.17 b=.14 mu=.0003 rhob=3 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=60",
+   "tf0x": "python lm.py tf0x a=.17 b=.14 mu=.0003 rhob=3 V=0 turns=10 x0=.52 y0=.47 keep=1 uni=1 th=.8 spt=120",
+   "tf1": "python lm.py tf1 a=.17 b=.14 mu=.0003 rhob=3 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=30 , a=.17 b=.14 mu=.0003 rhob=3 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=60",
+   "tf1x": "python lm.py tf1x a=.17 b=.14 mu=.0003 rhob=3 V=.0075 turns=5 x0=.42 y0=.42 keep=1 uni=1 th=.8 spt=120",
+   "tf2": "python lm.py tf2 a=.17 b=.14 mu=.0003 rhob=3 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=30 , a=.17 b=.14 mu=.0003 rhob=3 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=60",
+   "tf2x": "python lm.py tf2x a=.17 b=.14 mu=.0003 rhob=3 V=.03 turns=2 x0=.37 y0=.37 keep=1 uni=1 th=.8 spt=120",
+   "z12": "python lm.py z12 a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=30 keep=1 uni=1 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=60 keep=1 uni=1 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=120 keep=1 uni=1",
+   "zc12": "python ctl.py zc12 a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=30 rule=R0 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=60 rule=R0 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=120 rule=R0 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=30 rule=TPG , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=60 rule=TPG , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=12 spt=120 rule=TPG",
+   "z24": "python lm.py z24 a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=30 keep=1 uni=1 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=60 keep=1 uni=1 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=120 keep=1 uni=1",
+   "zc24": "python ctl.py zc24 a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=30 rule=R0 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=60 rule=R0 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=120 rule=R0 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=30 rule=TPG , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=60 rule=TPG , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=24 spt=120 rule=TPG",
+   "zc48": "python ctl.py zc48 a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=48 spt=60 rule=R0 , a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=48 spt=60 rule=TPG",
+   "z48": "python lm.py z48 a=.04 b=.04 mu=0 rhob=1 V=0 turns=5 pin=0 x0=.503 y0=.491 vort=.35 n=48 spt=60 keep=1 uni=1",
+   "q0": "python ctl.py q0 rule=R0 a=.12 b=.12 mu=.0007 rhob=5 pin=1 V=0 turns=2 spt=60 x0=.37 y0=.37 , rule=R0 a=.22 b=.09 mu=.00045 rhob=10 pin=1 V=0 turns=2 spt=60 x0=.37 y0=.37 , rule=R0 a=.17 b=.14 mu=.0003 rhob=3 pin=1 V=0 turns=2 spt=60 x0=.37 y0=.37 , rule=TPG a=.12 b=.12 mu=.0007 rhob=5 pin=1 V=0 turns=2 spt=60 x0=.37 y0=.37 , rule=TPG a=.22 b=.09 mu=.00045 rhob=10 pin=1 V=0 turns=2 spt=60 x0=.37 y0=.37 , rule=TPG a=.17 b=.14 mu=.0003 rhob=3 pin=1 V=0 turns=2 spt=60 x0=.37 y0=.37",
+   "q0.03": "python ctl.py q0.03 rule=R0 a=.12 b=.12 mu=.0007 rhob=5 pin=1 V=0.03 turns=2 spt=60 x0=.37 y0=.37 , rule=R0 a=.22 b=.09 mu=.00045 rhob=10 pin=1 V=0.03 turns=2 spt=60 x0=.37 y0=.37 , rule=R0 a=.17 b=.14 mu=.0003 rhob=3 pin=1 V=0.03 turns=2 spt=60 x0=.37 y0=.37 , rule=TPG a=.12 b=.12 mu=.0007 rhob=5 pin=1 V=0.03 turns=2 spt=60 x0=.37 y0=.37 , rule=TPG a=.22 b=.09 mu=.00045 rhob=10 pin=1 V=0.03 turns=2 spt=60 x0=.37 y0=.37 , rule=TPG a=.17 b=.14 mu=.0003 rhob=3 pin=1 V=0.03 turns=2 spt=60 x0=.37 y0=.37"
+  },
+  "files": [
+   "brig.py",
+   "ctl.py",
+   "cut2d.py",
+   "lm.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "436805fa0505d19b82eb10b664a6c56d0a2db89c23a52f98007dc07747f7efe8",
+   "seat_commit": "34108e161da91ce21d2a34c215f8198f781e2573",
+   "committed": "2026-12-25T11:20:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
