@@ -1,0 +1,22 @@
+[
+ {
+  "path": "bend.py",
+  "sha256_local": "d080371903ef4ad3b7bafeb91dd516b927d142b33a64185aab1459acdea4dc4f",
+  "sha256_copied": "d080371903ef4ad3b7bafeb91dd516b927d142b33a64185aab1459acdea4dc4f"
+ },
+ {
+  "path": "dyn.py",
+  "sha256_local": "ea5f40cec4d164386d6f7fb6ade024656ce0af6899bdd91e70de0765db0ca095",
+  "sha256_copied": "ea5f40cec4d164386d6f7fb6ade024656ce0af6899bdd91e70de0765db0ca095"
+ },
+ {
+  "path": "el.py",
+  "sha256_local": "9810461a47758bccf1773b4a2ffe52f4a6696da976cdfd13080d6bb3faec0cda",
+  "sha256_copied": "9810461a47758bccf1773b4a2ffe52f4a6696da976cdfd13080d6bb3faec0cda"
+ },
+ {
+  "path": "lin.py",
+  "sha256_local": "39ab55aae9bc5923869c437ed2685ab34d262c03791ab8285048de7b8f2dc805",
+  "sha256_copied": "39ab55aae9bc5923869c437ed2685ab34d262c03791ab8285048de7b8f2dc805"
+ }
+]
