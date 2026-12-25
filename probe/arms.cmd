@@ -1,0 +1,10 @@
+g00	mkdir -p out && LOW=-5 python -W ignore run2.py out/g00.jsonl 251226 0,10,20 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g01	mkdir -p out && LOW=-5 python -W ignore run2.py out/g01.jsonl 251226 1,11,21 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g02	mkdir -p out && LOW=-5 python -W ignore run2.py out/g02.jsonl 251226 2,12,22 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g03	mkdir -p out && LOW=-5 python -W ignore run2.py out/g03.jsonl 251226 3,13,23 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g04	mkdir -p out && LOW=-5 python -W ignore run2.py out/g04.jsonl 251226 4,14,24 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g05	mkdir -p out && LOW=-5 python -W ignore run2.py out/g05.jsonl 251226 5,15,25 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g06	mkdir -p out && LOW=-5 python -W ignore run2.py out/g06.jsonl 251226 6,16,26 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g07	mkdir -p out && LOW=-5 python -W ignore run2.py out/g07.jsonl 251226 7,17,27 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g08	mkdir -p out && LOW=-5 python -W ignore run2.py out/g08.jsonl 251226 8,18,28 oP5/P5@3/P5@5/P5/P2/P1/d/R
+g09	mkdir -p out && LOW=-5 python -W ignore run2.py out/g09.jsonl 251226 9,19,29 oP5/P5@3/P5@5/P5/P2/P1/d/R
