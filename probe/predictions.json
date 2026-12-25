@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-25T21:36:19+00:00, committed before the probe ran: diag probe r4pass-3, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4pass",
+  "arms": {
+   "r4pass-g1": "python -W ignore pq3.py out_g1 ring T=1.5 v=2 dt=.1 nospin=1 pmax=200 / rule=R / rule=M",
+   "r4pass-g2": "python -W ignore pq3.py out_g2 ring T=1.5 v=4 dt=.1 nospin=1 pmax=200 / rule=R / rule=M",
+   "r4pass-g3": "python -W ignore pq3.py out_g3 ring T=1.5 v=4 dt=.05 nospin=1 pmax=200 / rule=R / rule=M",
+   "r4pass-g4": "python -W ignore pq3.py out_g4 fold T=1.5 v=4 dt=.1 nospin=1 pmax=200 / rule=R / rule=M",
+   "r4pass-g5": "python -W ignore pq3.py out_g5 fold T=1.5 v=4 dt=.05 nospin=1 pmax=200 / rule=R / rule=M",
+   "r4pass-g6": "python -W ignore pq3.py out_g6 crush T=1.5 v=3 dt=.1 nospin=1 pmax=200 / rule=R / rule=M",
+   "r4pass-g7": "python -W ignore pq3.py out_g7 crush T=1.5 v=5 dt=.1 lam=20 nospin=1 pmax=200 / rule=R / rule=M",
+   "r4pass-g8": "python -W ignore pq3.py out_g8 crush T=1.5 v=3 dt=.05 lam=20 nospin=1 pmax=200 / rule=R / rule=M",
+   "r4pass-g9": "python -W ignore pq3.py out_g9 bend T=2 v=3 dt=.1 nospin=1 pmax=200 / rule=R / rule=M"
+  },
+  "files": [
+   "dyn.py",
+   "el.py",
+   "lin.py",
+   "pq3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "70b7e54eb47d74a7562ecdaef037e6380cbbd8efb5014e7279cb9182b0bbdfd1",
+   "seat_commit": "04a5a9fbf57566ecf2b7a45069ed342e5c127c74",
+   "committed": "2026-12-25T21:36:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
