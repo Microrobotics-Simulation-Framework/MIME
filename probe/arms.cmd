@@ -1,0 +1,9 @@
+cf	python -W ignore run.py out/c_F_0.1_L30.json count F 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_F_0.01_L30.json count F 0.01 L30 6 1.5 0.1
+cf2	python -W ignore run.py out/c_F2_0.1_L30.json count F2 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_F2_0.01_L30.json count F2 0.01 L30 6 1.5 0.1 && python -W ignore run.py out/c_F2_0.1_L54.json count F2 0.1 L54 6 1.5 0.1 && python -W ignore run.py out/c_F2_0.01_L54.json count F2 0.01 L54 6 1.5 0.1
+ce	python -W ignore run.py out/c_E_0.1_L30.json count E 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_E_0.01_L30.json count E 0.01 L30 6 1.5 0.1
+ce2	python -W ignore run.py out/c_E2_0.1_L30.json count E2 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_E2_0.01_L30.json count E2 0.01 L30 6 1.5 0.1 && python -W ignore run.py out/c_E2_0.1_L54.json count E2 0.1 L54 6 1.5 0.1 && python -W ignore run.py out/c_E2_0.01_L54.json count E2 0.01 L54 6 1.5 0.1
+cc	python -W ignore run.py out/c_C_0.1_L30.json count C 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_C_0.01_L30.json count C 0.01 L30 6 1.5 0.1
+cc2	python -W ignore run.py out/c_C2_0.1_L30.json count C2 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_C2_0.01_L30.json count C2 0.01 L30 6 1.5 0.1
+cm	python -W ignore run.py out/c_M_0.1_L30.json count M 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_M_0.01_L30.json count M 0.01 L30 6 1.5 0.1
+cw	python -W ignore run.py out/c_W_0.1_L30.json count W 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_W_0.01_L30.json count W 0.01 L30 6 1.5 0.1 && python -W ignore run.py out/c_W_0.1_L54.json count W 0.1 L54 6 1.5 0.1 && python -W ignore run.py out/c_W_0.01_L54.json count W 0.01 L54 6 1.5 0.1
+cn	python -W ignore run.py out/c_N_0.1_L30.json count N 0.1 L30 6 1.5 0.1 && python -W ignore run.py out/c_N_0.01_L30.json count N 0.01 L30 6 1.5 0.1
