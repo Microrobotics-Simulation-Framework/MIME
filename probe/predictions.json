@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-25T14:59:36+00:00, committed before the probe ran: diag probe normat-5, 34 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "normat",
+  "arms": {
+   "zsd_lead0": "python run.py move scene=side end=lead s0=0 m=4 Re=1,10,100,1000 dt=4,6,8,10,12 kinds=Z",
+   "zsd_lead4": "python run.py move scene=side end=lead s0=4 m=4 Re=1,10,100,1000 dt=4,6,8,10,12 kinds=Z",
+   "zsd_lead8": "python run.py move scene=side end=lead s0=8 m=4 Re=1,10,100,1000 dt=4,6,8,10,12 kinds=Z",
+   "zsd_trail0": "python run.py move scene=side end=trail s0=0 m=4 Re=1,10,100,1000 dt=4,6,8,10,12 kinds=Z",
+   "zsd_trail4": "python run.py move scene=side end=trail s0=4 m=4 Re=1,10,100,1000 dt=4,6,8,10,12 kinds=Z",
+   "zsd_trail8": "python run.py move scene=side end=trail s0=8 m=4 Re=1,10,100,1000 dt=4,6,8,10,12 kinds=Z",
+   "ztilt001": "python run.py move scene=tilt end=lead s0=0 m=2 Re=10,100 dt=4,6,8,10,12 ang=.001 kinds=Z && python run.py move scene=tilt end=trail s0=0 m=2 Re=10,100 dt=4,6,8,10,12 ang=.001 kinds=Z",
+   "ztilt01": "python run.py move scene=tilt end=lead s0=0 m=2 Re=10,100 dt=4,6,8,10,12 ang=.01 kinds=Z && python run.py move scene=tilt end=trail s0=0 m=2 Re=10,100 dt=4,6,8,10,12 ang=.01 kinds=Z",
+   "zcomb": "python run.py move scene=comb end=lead s0=0 m=3 Re=10,100 dt=4,6,8,10,12  kinds=Z && python run.py move scene=comb end=trail s0=0 m=3 Re=10,100 dt=4,6,8,10,12  kinds=Z",
+   "zplate": "python run.py move scene=plate end=lead s0=0 m=3 Re=10,100 dt=4,6,8,10,12  kinds=Z && python run.py move scene=plate end=trail s0=0 m=3 Re=10,100 dt=4,6,8,10,12  kinds=Z",
+   "zdisc": "python run.py move scene=disc end=lead s0=0 m=3 Re=10,100 dt=4,6,8,10,12  kinds=Z && python run.py move scene=disc end=trail s0=0 m=3 Re=10,100 dt=4,6,8,10,12  kinds=Z",
+   "zhl": "python run.py move scene=side end=lead s0=0 m=4 Re=10,100 dt=8,12 hh=.5 kinds=Z",
+   "zht": "python run.py move scene=side end=trail s0=0 m=4 Re=10,100 dt=8,12 hh=.5 kinds=Z",
+   "zrn0": "python run.py move scene=side end=lead s0=0 m=3 Re=100 dt=8,12 round=.5 kinds=Z",
+   "zrn3": "python run.py move scene=side end=lead s0=3 m=3 Re=100 dt=8,12 round=.5 kinds=Z",
+   "zrn6": "python run.py move scene=side end=lead s0=6 m=3 Re=100 dt=8,12 round=.5 kinds=Z",
+   "zrn9": "python run.py move scene=side end=lead s0=9 m=3 Re=100 dt=8,12 round=.5 kinds=Z",
+   "zfar": "python run.py still scene=far g=1 m=4 kinds=Z && python run.py still scene=far g=2 m=4 kinds=Z && python run.py still scene=far g=3 m=4 kinds=Z && python run.py still scene=far g=4 m=4 kinds=Z",
+   "zfar5": "python run.py still scene=far g=5 m=4 kinds=Z && python run.py still scene=far g=6 m=4 kinds=Z && python run.py still scene=far g=7 m=4 kinds=Z && python run.py still scene=far g=8 m=4 kinds=Z",
+   "zst_box0": "python run.py still scene=box0 g=1 m=3 kinds=Z && python run.py still scene=box0 g=0.1 m=3 kinds=Z && python run.py still scene=box0 g=0.01 m=3 kinds=Z && python run.py still scene=box0 g=0.001 m=3 kinds=Z",
+   "zst_box5": "python run.py still scene=box5 g=1 m=3 kinds=Z && python run.py still scene=box5 g=0.1 m=3 kinds=Z && python run.py still scene=box5 g=0.01 m=3 kinds=Z && python run.py still scene=box5 g=0.001 m=3 kinds=Z",
+   "zst_nook": "python run.py still scene=nook g=1 m=3 kinds=Z && python run.py still scene=nook g=0.1 m=3 kinds=Z && python run.py still scene=nook g=0.01 m=3 kinds=Z && python run.py still scene=nook g=0.001 m=3 kinds=Z",
+   "zst_pair": "python run.py still scene=pair g=1 m=3 kinds=Z && python run.py still scene=pair g=0.1 m=3 kinds=Z && python run.py still scene=pair g=0.01 m=3 kinds=Z && python run.py still scene=pair g=0.001 m=3 kinds=Z",
+   "zst_plates": "python run.py still scene=plates g=1 m=3 kinds=Z && python run.py still scene=plates g=0.1 m=3 kinds=Z && python run.py still scene=plates g=0.01 m=3 kinds=Z && python run.py still scene=plates g=0.001 m=3 kinds=Z",
+   "zst_edge": "python run.py still scene=edge g=1 m=3 kinds=Z && python run.py still scene=edge g=0.1 m=3 kinds=Z && python run.py still scene=edge g=0.01 m=3 kinds=Z && python run.py still scene=edge g=0.001 m=3 kinds=Z",
+   "zst_blade": "python run.py still scene=blade g=1 m=3 kinds=Z && python run.py still scene=blade g=0.1 m=3 kinds=Z",
+   "zdf0": "python run.py dfilm g=0.3 kap=0 kinds=Z && python run.py dfilm g=0.1 kap=0 kinds=Z && python run.py dfilm g=0.03 kap=0 kinds=Z && python run.py dfilm g=0.01 kap=0 kinds=Z && python run.py dfilm g=0.003 kap=0 kinds=Z && python run.py dfilm g=0.001 kap=0 kinds=Z",
+   "zdf4": "python run.py dfilm g=0.3 kap=4 kinds=Z && python run.py dfilm g=0.1 kap=4 kinds=Z && python run.py dfilm g=0.03 kap=4 kinds=Z && python run.py dfilm g=0.01 kap=4 kinds=Z && python run.py dfilm g=0.003 kap=4 kinds=Z && python run.py dfilm g=0.001 kap=4 kinds=Z",
+   "zdf8": "python run.py dfilm g=0.3 kap=8 kinds=Z && python run.py dfilm g=0.1 kap=8 kinds=Z && python run.py dfilm g=0.03 kap=8 kinds=Z && python run.py dfilm g=0.01 kap=8 kinds=Z && python run.py dfilm g=0.003 kap=8 kinds=Z && python run.py dfilm g=0.001 kap=8 kinds=Z",
+   "zcond": "python run.py cond kinds=Z && python run.py seal kinds=Z",
+   "zdcl": "python run.py disc a=1 kinds=Z && python run.py disc a=0.3 kinds=Z && python run.py disc a=0.1 kinds=Z && python run.py disc a=0.03 kinds=Z && python run.py disc a=0.01 kinds=Z && python run.py disc a=0.003 kinds=Z",
+   "pcd": "python run.py disc a=.01 kinds=PC && python run.py disc a=.003 kinds=PC",
+   "zrest": "python run.py rest scene=side end=lead s0=0 m=6 h=1,.5 kinds=Z && python run.py rest scene=side end=trail s0=0 m=6 h=1,.5 kinds=Z",
+   "zng": "python run.py still scene=blade g=.1 m=2 ng=10 kinds=Z && python run.py still scene=box5 g=.001 m=2 ng=10 kinds=Z && python run.py dfilm g=.001 kap=8 ng=10 kinds=Z && python run.py move scene=side end=lead s0=0 m=3 Re=100 dt=10,12 ng=10 kinds=Z"
+  },
+  "files": [
+   "geo.py",
+   "lat.py",
+   "nm.py",
+   "ref.py",
+   "run.py",
+   "scene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "55094825bf23cf211d7bcc397d6d91c6e633d4060e8eee88a9e9db1930563547",
+   "seat_commit": "0935d106d3cbf4ba85ed07cd04ebb0866fcb467b",
+   "committed": "2026-12-25T14:59:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
