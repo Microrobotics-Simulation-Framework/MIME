@@ -1,0 +1,14 @@
+x0	mkdir -p out && python runbx.py s00 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py w02 7:1:4 8:1:4 9:1:4 9:1:5
+x1	mkdir -p out && python runbx.py s01 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py w03 7:1:4 8:1:4 9:1:4 9:1:5
+x2	mkdir -p out && python runbx.py s02 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py w04 7:1:4 8:1:4 9:1:4 9:1:5
+x3	mkdir -p out && python runbx.py s03 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py w05 7:1:4 8:1:4 9:1:4 9:1:5
+x4	mkdir -p out && python runbx.py s04 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py e03 7:1:4 8:1:4 9:1:4 9:1:5
+x5	mkdir -p out && python runbx.py s05 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py e04 7:1:4 8:1:4 9:1:4 9:1:5
+x6	mkdir -p out && python runbx.py s06 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py e05 7:1:4 8:1:4 9:1:4 9:1:5
+x7	mkdir -p out && python runbx.py s07 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py e09 7:1:4 8:1:4 9:1:4 9:1:5
+x8	mkdir -p out && python runbx.py s08 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py e10 7:1:4 8:1:4 9:1:4 9:1:5
+x9	mkdir -p out && python runbx.py s09 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py e11 7:1:4 8:1:4 9:1:4 9:1:5
+x10	mkdir -p out && python runbx.py s10 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py l00 7:1:4 8:1:4 9:1:4 9:1:5
+x11	mkdir -p out && python runbx.py s11 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py l03 7:1:4 8:1:4 9:1:4 9:1:5
+x12	mkdir -p out && python runbx.py w00 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py l06 7:1:4 8:1:4 9:1:4 9:1:5
+x13	mkdir -p out && python runbx.py w01 7:1:4 8:1:4 9:1:4 9:1:5; python runbx.py l09 7:1:4 8:1:4 9:1:4 9:1:5
