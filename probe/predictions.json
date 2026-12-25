@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-25T08:08:24+00:00, committed before the probe ran: diag probe film2d-7, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "q4": "python -B mot.py out/q4.json case=osc g0=1.01 T=2 dt=.5 n=4",
+   "q16": "python -B mot.py out/q16.json case=osc g0=1.01 T=2 dt=.125 n=16",
+   "q64": "python -B mot.py out/q64.json case=osc g0=1.01 T=2 dt=.03125 n=64",
+   "q128m": "python -B mot.py out/q128m.json case=osc g0=1.01 T=2 dt=.015625 n=128 only=m",
+   "q256m": "python -B mot.py out/q256m.json case=osc g0=1.01 T=2 dt=.0078125 n=256 only=m",
+   "q256h": "python -B mot.py out/q256h.json case=osc g0=1.01 T=2 dt=.0078125 n=256 only=h",
+   "qh32": "python -B mot.py out/qh32.json case=osc g0=1.01 T=2 dt=.0625 n=32 h=.5",
+   "q32": "python -B mot.py out/q32.json case=osc g0=1.01 T=2 dt=.0625 n=32",
+   "n1": "python -B mot.py out/n1.json case=close kind=pair g0=.101 V=.05 dt=.025 n=40",
+   "n2": "python -B mot.py out/n2.json case=close kind=pair g0=.101 V=.05 dt=.025 n=40 h=.5",
+   "fm": "python -B mot.py out/fm.json case=fall g0=2 dt=.05 n=100 only=m",
+   "fh": "python -B mot.py out/fh.json case=fall g0=2 dt=.05 n=100 only=h",
+   "v1": "python -B mot.py out/v1.json case=slide g0=.01 dt=.05 n=60",
+   "v2": "python -B mot.py out/v2.json case=slide g0=.01 dt=.05 n=60 h=.5"
+  },
+  "files": [
+   "cases.py",
+   "cases25.py",
+   "filmlift.py",
+   "filmx.py",
+   "form.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "mot.py",
+   "pbox.py",
+   "place.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "15214070b25a02ac8c879ae37ff036e595adeba9a96d5ad196c6be02b341b72a",
+   "seat_commit": "e936480fe2cd73165b6699a87ee55a1a3d894beb",
+   "committed": "2026-12-25T08:08:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
