@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T14:36:43+00:00, committed before the probe ran: diag probe hlat-o, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "hlat",
+  "arms": {
+   "n1b": "python rest.py n1b.json up=1 bR=.1 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=4 tend=60 kap=2 Kmax=12 xtol=3e-4 budget=280",
+   "n1tb": "python rest.py n1tb.json up=1 bR=.1 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=4 tend=60 kap=2 Kmax=12 rot=.384 xtol=3e-4 budget=280",
+   "n05b": "python rest.py n05b.json up=1 bR=.05 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=4 tend=60 kap=2 Kmax=13 xtol=3e-4 budget=280",
+   "n05tb": "python rest.py n05tb.json up=1 bR=.05 sig=.01 Hs=1000 Hbmax=.03 dt0=.05 grow_t=4 tend=60 kap=2 Kmax=13 rot=.7854 xtol=3e-4 budget=280"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "law.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "rest.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a40bcbecd72f61fceca3456847e1e46e652e8b4ac4a2dd8cb878d86d0a318a20",
+   "seat_commit": "8260fc38f5fb0674308577121c7ce7dbc99cac1e",
+   "committed": "2026-12-25T14:36:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
