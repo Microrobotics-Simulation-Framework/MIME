@@ -1,0 +1,17 @@
+cp5_0d03	mkdir -p out && python -W ignore case.py p5_0.03 out/p5_0.03.json
+cp10_0d03	mkdir -p out && python -W ignore case.py p10_0.03 out/p10_0.03.json
+cp12_0d03	mkdir -p out && python -W ignore case.py p12_0.03 out/p12_0.03.json
+cp13_0d03	mkdir -p out && python -W ignore case.py p13_0.03 out/p13_0.03.json
+cp1_0d01	mkdir -p out && python -W ignore case.py p1_0.01 out/p1_0.01.json
+cp3_0d01	mkdir -p out && python -W ignore case.py p3_0.01 out/p3_0.01.json
+cp5_0d01	mkdir -p out && python -W ignore case.py p5_0.01 out/p5_0.01.json
+cp6_0d01	mkdir -p out && python -W ignore case.py p6_0.01 out/p6_0.01.json
+cp0_2	mkdir -p out && python -W ignore case.py p0_2 out/p0_2.json
+cp4_2	mkdir -p out && python -W ignore case.py p4_2 out/p4_2.json
+cp9_2	mkdir -p out && python -W ignore case.py p9_2 out/p9_2.json
+cp7_0d03	mkdir -p out && python -W ignore case.py p7_0.03 out/p7_0.03.json
+cn8	mkdir -p out && python -W ignore case.py n8 out/n8.json
+cn17	mkdir -p out && python -W ignore case.py n17 out/n17.json
+cn19	mkdir -p out && python -W ignore case.py n19 out/n19.json
+cn11	mkdir -p out && python -W ignore case.py n11 out/n11.json
+cn21	mkdir -p out && python -W ignore case.py n21 out/n21.json
