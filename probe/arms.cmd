@@ -1,0 +1,10 @@
+yw00	mkdir -p out && TAG=2 python runbx.py w00 7:1:4 8:1:4 9:1:4
+yw01	mkdir -p out && TAG=2 python runbx.py w01 7:1:4 8:1:4 9:1:4
+yw02	mkdir -p out && TAG=2 python runbx.py w02 7:1:4 8:1:4 9:1:4
+yw03	mkdir -p out && TAG=2 python runbx.py w03 7:1:4 8:1:4 9:1:4
+yw05	mkdir -p out && TAG=2 python runbx.py w05 7:1:4 8:1:4 9:1:4
+ys06	mkdir -p out && TAG=2 python runbx.py s06 7:1:4 8:1:4 9:1:4
+ys08	mkdir -p out && TAG=2 python runbx.py s08 7:1:4 8:1:4 9:1:4
+ye03	mkdir -p out && TAG=2 python runbx.py e03 7:1:4 8:1:4 9:1:4
+ye04	mkdir -p out && TAG=2 python runbx.py e04 7:1:4 8:1:4 9:1:4
+ye05	mkdir -p out && TAG=2 python runbx.py e05 7:1:4 8:1:4 9:1:4
