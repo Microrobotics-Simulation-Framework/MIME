@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-25T19:33:16+00:00, committed before the probe ran: diag probe r4pot-mr2, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refrun",
+  "arms": {
+   "fall_0": "python rr.py mr.jsonl 'path fall .5 4 .05 0.05 8'",
+   "fall_1": "python rr.py mr.jsonl 'path fall .5 4 .05 0.0125 32'",
+   "fall_2": "python rr.py mr.jsonl 'path fall .5 4 .05 0.003125 128'",
+   "rotor_0": "python rr.py mr.jsonl 'path rotor .5 4 .05 0.125 12'",
+   "rotor_1": "python rr.py mr.jsonl 'path rotor .5 4 .05 0.03125 48'",
+   "rotor_2": "python rr.py mr.jsonl 'path rotor .5 4 .05 0.0078125 192'",
+   "hole_0": "python rr.py mr.jsonl 'path hole .5 4 .05 0.125 8'",
+   "hole_1": "python rr.py mr.jsonl 'path hole .5 4 .05 0.03125 32'",
+   "hole_2": "python rr.py mr.jsonl 'path hole .5 4 .05 0.0078125 128'",
+   "sealed_0": "python rr.py mr.jsonl 'path sealed .5 4 .05 0.125 6'",
+   "sealed_1": "python rr.py mr.jsonl 'path sealed .5 4 .05 0.03125 24'",
+   "sealed_2": "python rr.py mr.jsonl 'path sealed .5 4 .05 0.0078125 96'",
+   "slotturned_0": "python rr.py mr.jsonl 'path slot-turned .5 4 .05 0.125 8'",
+   "slotturned_1": "python rr.py mr.jsonl 'path slot-turned .5 4 .05 0.03125 32'",
+   "slotturned_2": "python rr.py mr.jsonl 'path slot-turned .5 4 .05 0.0078125 128'",
+   "long_0": "python rr.py mr.jsonl 'path long .5 4 .05 0.125 24'",
+   "long_1": "python rr.py mr.jsonl 'path long .5 4 .05 0.03125 96'",
+   "long_2": "python rr.py mr.jsonl 'path long .5 4 .05 0.0078125 384'"
+  },
+  "files": [
+   "fem.py",
+   "iface.py",
+   "own.py",
+   "ref.py",
+   "rr.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dfde23c5fd5f0b09af7cbbcfdd35b47009886f9cf1605541dd2a9b73f386675b",
+   "seat_commit": "9f08f8166213a3c1148b3722375c5a0bd0575ea2",
+   "committed": "2026-12-25T19:32:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
