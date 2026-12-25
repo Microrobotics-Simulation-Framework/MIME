@@ -1,0 +1,16 @@
+a00	timeout 1500 python sc.py p0; timeout 1500 python sc.py p26; timeout 1500 python sc.py p52; timeout 1500 python sc.py b6; true
+a01	timeout 1500 python sc.py p1; timeout 1500 python sc.py p27; timeout 1500 python sc.py p53; timeout 1500 python sc.py b7; true
+a02	timeout 1500 python sc.py p2; timeout 1500 python sc.py p28; timeout 1500 python sc.py p54; timeout 1500 python sc.py b8; true
+a03	timeout 1500 python sc.py p3; timeout 1500 python sc.py p29; timeout 1500 python sc.py p55; timeout 1500 python sc.py b9; true
+a04	timeout 1500 python sc.py p4; timeout 1500 python sc.py p30; timeout 1500 python sc.py p56; timeout 1500 python sc.py b10; true
+a05	timeout 1500 python sc.py p5; timeout 1500 python sc.py p31; timeout 1500 python sc.py p57; timeout 1500 python sc.py b11; true
+a06	timeout 1500 python sc.py p6; timeout 1500 python sc.py p32; timeout 1500 python sc.py p58; timeout 1500 python sc.py s0; true
+a07	timeout 1500 python sc.py p7; timeout 1500 python sc.py p33; timeout 1500 python sc.py p59; timeout 1500 python sc.py s1; true
+a08	timeout 1500 python sc.py p8; timeout 1500 python sc.py p34; timeout 1500 python sc.py w0; timeout 1500 python sc.py s2; true
+a09	timeout 1500 python sc.py p9; timeout 1500 python sc.py p35; timeout 1500 python sc.py w1; timeout 1500 python sc.py s3; true
+a10	timeout 1500 python sc.py p10; timeout 1500 python sc.py p36; timeout 1500 python sc.py w2; timeout 1500 python sc.py s4; true
+a11	timeout 1500 python sc.py p11; timeout 1500 python sc.py p37; timeout 1500 python sc.py w3; timeout 1500 python sc.py s5; true
+a12	timeout 1500 python sc.py p12; timeout 1500 python sc.py p38; timeout 1500 python sc.py w4; timeout 1500 python sc.py s6; true
+a13	timeout 1500 python sc.py p13; timeout 1500 python sc.py p39; timeout 1500 python sc.py w5; timeout 1500 python sc.py s7; true
+a14	timeout 1500 python sc.py p14; timeout 1500 python sc.py p40; timeout 1500 python sc.py w6; timeout 1500 python sc.py Kn8; true
+a15	timeout 1500 python sc.py p15; timeout 1500 python sc.py p41; timeout 1500 python sc.py w7; timeout 1500 python sc.py Kn11; true
