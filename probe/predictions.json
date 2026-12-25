@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T03:47:34+00:00, committed before the probe ran: diag probe b3att-acc, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3att",
+  "arms": {
+   "a4": "mkdir -p out && python acc.py 4 out/acc_4.jsonl f1:0.6:0:0:-1:0 f2:0.3:0:0:-1:0 f3:0.15:0:0:-1:0 f4:0.08:0:0:-1:0 f5:0.3:7:0:-1:0.11 f6:0.15:7:0:-1:0.11 f7:0.3:0:1:0:0.11 f8:0.15:0:0:-1:0.13 f9:0.3:0:0:-1:0.13 a1:0.3:0:0:-1:0 a2:0.3:7:1:0:0.11",
+   "a8": "mkdir -p out && python acc.py 8 out/acc_8.jsonl f1:0.6:0:0:-1:0 f2:0.3:0:0:-1:0 f3:0.15:0:0:-1:0 f4:0.08:0:0:-1:0 f5:0.3:7:0:-1:0.11 f6:0.15:7:0:-1:0.11 f7:0.3:0:1:0:0.11 f8:0.15:0:0:-1:0.13 f9:0.3:0:0:-1:0.13 a1:0.3:0:0:-1:0 a2:0.3:7:1:0:0.11",
+   "a16": "mkdir -p out && python acc.py 16 out/acc_16.jsonl f1:0.6:0:0:-1:0 f2:0.3:0:0:-1:0 f3:0.15:0:0:-1:0 f4:0.08:0:0:-1:0 f5:0.3:7:0:-1:0.11 f6:0.15:7:0:-1:0.11 f7:0.3:0:1:0:0.11 f8:0.15:0:0:-1:0.13 f9:0.3:0:0:-1:0.13 a1:0.3:0:0:-1:0 a2:0.3:7:1:0:0.11",
+   "a32": "mkdir -p out && python acc.py 32 out/acc_32.jsonl f1:0.6:0:0:-1:0 f2:0.3:0:0:-1:0 f3:0.15:0:0:-1:0 f4:0.08:0:0:-1:0 f5:0.3:7:0:-1:0.11 f6:0.15:7:0:-1:0.11 f7:0.3:0:1:0:0.11 f8:0.15:0:0:-1:0.13 f9:0.3:0:0:-1:0.13 a1:0.3:0:0:-1:0 a2:0.3:7:1:0:0.11"
+  },
+  "files": [
+   "acc.py",
+   "b3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ae14b92984aa469b80e56bb7e06727cb6855f4b201d92fa5b8f607ac7d21bdef",
+   "seat_commit": "9af92157c3896fceb301e52537829b0ea98100b1",
+   "committed": "2026-12-25T03:45:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
