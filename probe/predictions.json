@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-25T20:33:52+00:00, committed before the probe ran: diag probe r4psco-s0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run3",
+  "arms": {
+   "z1": "mkdir -p out && python -W ignore score3.py out/z1.jsonl 99 8 xP5/P5/P5c 18000"
+  },
+  "files": [
+   "disc.py",
+   "fem3.py",
+   "gcg.py",
+   "gen3.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "look3.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "rule3.py",
+   "run4.py",
+   "score3.py",
+   "union.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "netgen-mesher==6.2.2608",
+   "netgen_occt==7.8.1",
+   "ngsolve==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d2ab87bcacd42a179f2eedf1c98d9d2b4ab26e30977458118efdf910fdc85686",
+   "seat_commit": "7a42d5529f530676c515f071de2bfc4191936100",
+   "committed": "2026-12-25T20:33:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
