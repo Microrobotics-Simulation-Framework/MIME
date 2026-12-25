@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-25T03:03:58+00:00, committed before the probe ran: diag probe ewall-bb, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ewall",
+  "arms": {
+   "bt16_0": "python run.py bt16_0 tip 16 0.3 0.37 2 0 8 B",
+   "bt16_1": "python run.py bt16_1 tip 16 0.3 0.37 2 1 8 B",
+   "bt16_2": "python run.py bt16_2 tip 16 0.3 0.37 2 2 8 B",
+   "bt16_3": "python run.py bt16_3 tip 16 0.3 0.37 2 3 8 B",
+   "bt16_4": "python run.py bt16_4 tip 16 0.3 0.37 2 4 8 B",
+   "bt16_5": "python run.py bt16_5 tip 16 0.3 0.37 2 5 8 B",
+   "bt16_6": "python run.py bt16_6 tip 16 0.3 0.37 2 6 8 B",
+   "bt16_7": "python run.py bt16_7 tip 16 0.3 0.37 2 7 8 B",
+   "bt8thin_0": "python run.py bt8thin_0 tip 8 1e-3 0.37 2 0 3 B",
+   "bt8thin_1": "python run.py bt8thin_1 tip 8 1e-3 0.37 2 1 3 B",
+   "bt8thin_2": "python run.py bt8thin_2 tip 8 1e-3 0.37 2 2 3 B",
+   "btf_a": "python run.py btf_a tipfix 8 0.02 0.013 0.5,0.56,0.63 B",
+   "btf_b": "python run.py btf_b tipfix 16 0.02 0.013 0.5,0.56,0.63 B",
+   "btf_c": "python run.py btf_c tipfix 32 0.02 0.013 0.5,0.56,0.63 B"
+  },
+  "files": [
+   "ew.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3bfd440f6d00c08a25c0b3caec40f7a08557ed27726c48e7ccdb8a054e592dba",
+   "seat_commit": "72b907494f2d6658ba76706e834b34c647d76ede",
+   "committed": "2026-12-25T02:58:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
