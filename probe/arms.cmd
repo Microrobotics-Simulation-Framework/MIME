@@ -1,0 +1,9 @@
+f0	mkdir -p out; SPLIT=0 timeout 1700 python run.py f:1 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py f:1 --maps face --modes wet; mv out o1; true
+f1	mkdir -p out; SPLIT=0 timeout 1700 python run.py f:16 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py f:16 --maps face --modes wet; mv out o1; true
+f2	mkdir -p out; SPLIT=0 timeout 1700 python run.py f:20 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py f:20 --maps face --modes wet; mv out o1; true
+f3	mkdir -p out; SPLIT=0 timeout 1700 python run.py f:29 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py f:29 --maps face --modes wet; mv out o1; true
+f4	mkdir -p out; SPLIT=0 timeout 1700 python run.py f:30 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py f:30 --maps face --modes wet; mv out o1; true
+f5	mkdir -p out; SPLIT=0 timeout 1700 python run.py f:31 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py f:31 --maps face --modes wet; mv out o1; true
+f6	mkdir -p out; SPLIT=0 timeout 1700 python run.py m:b:12:3 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py m:b:12:3 --maps face --modes wet; mv out o1; true
+f7	mkdir -p out; SPLIT=0 timeout 1700 python run.py f:18 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py f:18 --maps face --modes wet; mv out o1; true
+f8	mkdir -p out; SPLIT=0 timeout 1700 python run.py f:0 --maps face --modes wet; mv out o0; mkdir -p out; SPLIT=1 timeout 1700 python run.py f:0 --maps face --modes wet; mv out o1; true
