@@ -1,0 +1,24 @@
+"""python run3.py OUT.jsonl CASE GAP DIR RHO GAMMA KAPPA MODE [--count]: one body in a ball cavity in space, cells by pick3.py; full 6 x 6 resistance.
+ball: radius 3 in 7, gap along direction DIR (0: the lattice axis, 1.. : random).  nest: ball radius 1 in a cavity 1 + 2 GAP.  rod: capsule radius GAP, length 1, near the middle of a cavity of 6, axis DIR"""
+import sys, json, time, resource, numpy as np
+from parts import Ellipsoid, Capsule, Body
+from union import URig, UDisc
+import pick3, refs
+def go(case, g, dr, rho, gam, kap, mode, count=False):
+    t0 = time.time(); rng = np.random.default_rng([97, dr]); u = rng.standard_normal(3); u = u / np.linalg.norm(u) if dr else np.array([0., 0., 1.]); off = rng.random(3) if dr else np.array([.37, .21, 0.])
+    if case == 'ball': RC, c = 7., off + (4. - g) * u; b = Body([Ellipsoid(c, 3.)], length=3.); sh = [pick3.ball(c, 3.), pick3.ball(off, RC, -1)]
+    elif case == 'nest': RC, c = 1 + 2 * g, off + g * u; b = Body([Ellipsoid(c, 1.)], length=1.); sh = [pick3.ball(c, 1.), pick3.ball(off, RC, -1)]
+    elif case == 'rod': RC, c = 6., off; s = .5 - g; b = Body([Capsule(c - s * u, c + s * u, g)], length=.5); sh = [pick3.capsule(c - s * u, c + s * u, g), pick3.ball(off, RC, -1)]
+    P = pick3.Pick3(sh, [-8.] * 3, 1., 16, rho, gam, kap, mode=mode); S = P.sets(); rec = dict(case=case, g=g, dir=dr, u=u.tolist(), rho=rho, gamma=gam, kappa=kap, mode=mode, levels=len(S), counted=int(sum(map(len, P.leaves()))), mark=P.mark(), capped=P.capped, work=P.work, t_pick=round(time.time() - t0, 1))
+    if count: return rec
+    rig = URig([b], Ellipsoid(off, RC), S, 1., 8.); dc = UDisc(rig); rec['leaves'] = len(dc.leaves); print(rec, flush=True); dc.assemble()
+    from levels import Solver
+    from loop import Sys, block_cg
+    rec.update(unknowns=dc.n, closure=float(dc.closure)); rig.faces.clear(); sv = Solver(dc, log=lambda *x: None); dc.B = None; dc.cf.clear(); dc.boxes.clear(); Sy = Sys(sv); U, p, H = block_cg(Sy, dc.F, dc.G, limit=80, keep=False)
+    DU, x = Sy.l.Dx(U), dc.F.T @ U; R = dc.D0 - x - x.T + DU.T @ DU; R2 = dc.D0 - x - dc.G.T @ p
+    n = np.linalg.norm; T = np.kron(np.eye(2), 1.) if 0 else None
+    rec.update(R=R.tolist(), whole=float(H[-1]['whole']), rows=float(H[-1]['rows']), steps=len(H), reaction=float(n(R2 - R) / n(R)), along=float(u @ R[:3, :3] @ u), across=float((np.trace(R[:3, :3]) - u @ R[:3, :3] @ u) / 2), spin=float(u @ R[3:, 3:] @ u), tumble=float((np.trace(R[3:, 3:]) - u @ R[3:, 3:] @ u) / 2))
+    if case in ('ball', 'nest'): a_ = 3 if case == 'ball' else 1; rec['exact'] = refs.f_exact(round(RC - a_ - g, 12), a_, repr(round(RC, 12))) if g > 2e-6 else None
+    rec.update(seconds=round(time.time() - t0, 1), peak=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1e6, 2)); return rec
+if __name__ == '__main__':
+    a = sys.argv; r = go(a[2], float(a[3]), int(a[4]), float(a[5]), float(a[6]), float(a[7]), a[8], '--count' in a); open(a[1], 'a').write(json.dumps(r) + '\n'); print({k: v for k, v in r.items() if k != 'R'}, flush=True)
