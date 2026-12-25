@@ -1,0 +1,11 @@
+s-N32-s24	python -B -W ignore d2.py N=32,steps=24,rule=S,n=10 out/s-N32-s24.json
+s-N32-s48	python -B -W ignore d2.py N=32,steps=48,rule=S,n=10 out/s-N32-s48.json
+s-N32-s96	python -B -W ignore d2.py N=32,steps=96,rule=S,n=10 out/s-N32-s96.json
+s-N32-s192	python -B -W ignore d2.py N=32,steps=192,rule=S,n=10 out/s-N32-s192.json
+s-N64-s48	python -B -W ignore d2.py N=64,steps=48,rule=S,n=10 out/s-N64-s48.json
+s-N64-s96	python -B -W ignore d2.py N=64,steps=96,rule=S,n=10 out/s-N64-s96.json
+s-N64-s192	python -B -W ignore d2.py N=64,steps=192,rule=S,n=10 out/s-N64-s192.json
+s-N32-s48-b075	python -B -W ignore d2.py N=32,steps=48,rule=S,n=10,band=0.75 out/s-N32-s48-b075.json
+s-N32-s96-b075	python -B -W ignore d2.py N=32,steps=96,rule=S,n=10,band=0.75 out/s-N32-s96-b075.json
+s-N32-s192-b075	python -B -W ignore d2.py N=32,steps=192,rule=S,n=10,band=0.75 out/s-N32-s192-b075.json
+s-rest	python -B -W ignore d2.py N=32,steps=96,rule=S,n=10,speed=0.0 out/s-rest.json
