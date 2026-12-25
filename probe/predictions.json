@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T01:07:29+00:00, committed before the probe ran: diag probe b3face-w1, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "w402": "python -B dbg5.py 402 square 0.0527 0.0545 37",
+   "w409": "python -B dbg5.py 409 tri 0.0500 0.0520 41",
+   "w408": "python -B dbg5.py 408 tri 0.0425 0.0440 31",
+   "w401": "python -B dbg5.py 401 square 0.0932 0.0944 25"
+  },
+  "files": [
+   "audit.py",
+   "bf.py",
+   "dbg5.py",
+   "mot.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8c9ede0f7f71619700730f09b274b55eaae55cd6a22d8180d2451392fa762b7a",
+   "seat_commit": "a3254383c5b821b222ab528310b2390a500126e5",
+   "committed": "2026-12-25T01:07:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
