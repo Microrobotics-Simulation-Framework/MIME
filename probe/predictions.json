@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T07:28:00+00:00, committed before the probe ran: diag probe sol3d-dr, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sol3d",
+  "arms": {
+   "sh-H0-1": "python sol3r.py o.json shake H0 1 0.05 > log.txt 2>&1 ; cat log.txt",
+   "sh-H0-1e4": "python sol3r.py o.json shake H0 1e4 0.05 > log.txt 2>&1 ; cat log.txt",
+   "sh-H0-inf": "python sol3r.py o.json shake H0 inf 0.05 > log.txt 2>&1 ; cat log.txt",
+   "sp-H0": "python sol3r.py o.json spin H0 1,1e4,inf > log.txt 2>&1 ; cat log.txt",
+   "sh-H1-1": "python sol3r.py o.json shake H1 1 0.05 > log.txt 2>&1 ; cat log.txt",
+   "sh-H1-1e4": "python sol3r.py o.json shake H1 1e4 0.05 > log.txt 2>&1 ; cat log.txt",
+   "sh-H1-inf": "python sol3r.py o.json shake H1 inf 0.05 > log.txt 2>&1 ; cat log.txt",
+   "sp-H1": "python sol3r.py o.json spin H1 1,1e4,inf > log.txt 2>&1 ; cat log.txt"
+  },
+  "files": [
+   "sol3r.py",
+   "top.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "94b5b0da28e41dd1832e90fc0e8ce7b5ab22bab2398dc602aa4fb5eeebdfd7a5",
+   "seat_commit": "e7605498c54fb21499135694a395faaf48328260",
+   "committed": "2026-12-25T07:27:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
