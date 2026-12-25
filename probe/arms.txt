@@ -1,0 +1,13 @@
+b5
+r1
+r5
+b1s2
+r5s2
+b5s3
+r1s3
+b5a
+r1a
+b1h
+b5h
+r1h
+r5h
