@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T01:11:04+00:00, committed before the probe ran: diag probe gatt-c, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gatt",
+  "arms": {
+   "g": "python t_g.py"
+  },
+  "files": [
+   "att1d.py",
+   "t_g.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "405670647b26632ee2f85e9978aa11bb1e3f998af198e68762b6fd4f6cc544a6",
+   "seat_commit": "3fd90916467085e5833b45381720249d7c002336",
+   "committed": "2026-12-25T01:11:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
