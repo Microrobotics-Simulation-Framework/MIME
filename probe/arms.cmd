@@ -1,0 +1,6 @@
+orotor_0	python run1.py m.jsonl 'path o-rotor 1 S8 0.125 72 every=100000'
+orotor_1	python run1.py m.jsonl 'path o-rotor 1 S8 0.03125 288 every=100000'
+olong_0	python run1.py m.jsonl 'path o-long 1 S8 0.125 101 every=100000'
+olong_1	python run1.py m.jsonl 'path o-long 1 S8 0.03125 403 every=100000'
+pgear_0	python run1.py m.jsonl 'path p-gear 1 S8 0.125 50 every=100000'
+pgear_1	python run1.py m.jsonl 'path p-gear 1 S8 0.03125 202 every=100000'
