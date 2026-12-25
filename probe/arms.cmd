@@ -1,0 +1,10 @@
+a00	python runz.py plain fir19,slr16,tir06 .5
+a01	python runz.py plain slr00,slr18,tir09 .5
+a02	python runz.py plain slr01,slr19,tir10 .5
+a03	python runz.py plain slr03,slr21,tir11 .5
+a04	python runz.py plain slr05,tir00,tir12 .5
+a05	python runz.py plain slr06,tir01,tir13 .5
+a06	python runz.py plain slr08,tir02,tir14 .5
+a07	python runz.py plain slr09,tir03,tir15 .5
+a08	python runz.py plain slr10,tir04 .5
+a09	python runz.py plain slr12,tir05 .5
