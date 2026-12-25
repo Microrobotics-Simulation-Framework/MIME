@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T09:09:28+00:00, committed before the probe ran: diag probe solatt-a0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solatt",
+  "arms": {
+   "try": "python ex.py conv n=40 forms=C"
+  },
+  "files": [
+   "ex.py",
+   "sa.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "42e0136ff4c0f0a3f5fd134058b38d34eb5f6902b6e5653c10477165f44b5afe",
+   "seat_commit": "0749deb2eeb59040cec0e8de98929dc3650df031",
+   "committed": "2026-12-25T09:08:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
