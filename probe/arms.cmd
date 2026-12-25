@@ -1,0 +1,15 @@
+r0	python run.py out/r0.jsonl rest 0 15
+r1	python run.py out/r1.jsonl rest 1 15
+r2	python run.py out/r2.jsonl rest 2 15
+r3	python run.py out/r3.jsonl rest 3 15
+r4	python run.py out/r4.jsonl rest 4 15
+r5	python run.py out/r5.jsonl rest 5 15
+r6	python run.py out/r6.jsonl rest 6 15
+r7	python run.py out/r7.jsonl rest 7 15
+r8	python run.py out/r8.jsonl rest 8 15
+r9	python run.py out/r9.jsonl rest 9 15
+r10	python run.py out/r10.jsonl rest 10 15
+r11	python run.py out/r11.jsonl rest 11 15
+r12	python run.py out/r12.jsonl rest 12 15
+r13	python run.py out/r13.jsonl rest 13 15
+r14	python run.py out/r14.jsonl rest 14 15
