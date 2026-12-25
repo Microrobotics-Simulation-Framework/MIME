@@ -1,0 +1,9 @@
+p1069	python run3.py p1069 rf=.9 tz=.1 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=1 ng=6 nq=9
+p10810	python run3.py p10810 rf=.9 tz=.1 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=1 ng=8 nq=10
+p10410	python run3.py p10410 rf=.9 tz=.1 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=1 ng=4 nq=10
+p101012	python run3.py p101012 rf=.9 tz=.1 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=1 ng=10 nq=12
+p33810	python run3.py p33810 rf=.97 tz=.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 ng=8 nq=10
+p3386	python run3.py p3386 rf=.97 tz=.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 ng=8 nq=6
+p3t69	python run3.py p3t69 rf=.97 tz=.1 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 ng=6 nq=9
+p3t810	python run3.py p3t810 rf=.97 tz=.1 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 ng=8 nq=10
+p13810	python run3.py p13810 rf=.9 tz=.03 L=3 sr=.03125 sf=.125 sc=.25 beta=2 seed=1 ng=8 nq=10
