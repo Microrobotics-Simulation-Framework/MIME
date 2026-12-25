@@ -1,0 +1,34 @@
+{
+ "written": "2026-12-25T05:32:46+00:00, committed before the probe ran: diag probe film3-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "film3",
+  "arms": {
+   "a0": "python film3.py out/a0.jsonl bb 0.01 1,0.5,0.25 0,1 P,LWf"
+  },
+  "files": [
+   "film3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e85d34d7e07eaa9cb58a492f943d792eee8c90198d09deaa909d9fe1940c4394",
+   "seat_commit": "6c2ab2769a80314c399a4739a70738b834c6248c",
+   "committed": "2026-12-25T05:32:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
