@@ -1,0 +1,12 @@
+[
+ {
+  "path": "pw.py",
+  "sha256_local": "464d630fcf1ed1c68499dbf649948e76926424c2809f42d67275912663bb98f8",
+  "sha256_copied": "464d630fcf1ed1c68499dbf649948e76926424c2809f42d67275912663bb98f8"
+ },
+ {
+  "path": "pw2.py",
+  "sha256_local": "3323c46971100be0072efa395d6aec13cbae7d720006944efdfa3495c6bf41cc",
+  "sha256_copied": "3323c46971100be0072efa395d6aec13cbae7d720006944efdfa3495c6bf41cc"
+ }
+]
