@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-25T23:52:49+00:00, committed before the probe ran: diag probe r4score2-sr, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a": "python pstat.py coder 1591673979 edm05 1 1 51 ; python pstat.py coder 1591673979 bim00 1 1 35 ; python pstat.py coder 1591673979 fim02 1 1 35 ; python pstat.py coder 1591673979 lom03 0 30 60"
+  },
+  "files": [
+   "coder.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "pstat.py",
+   "ref.py",
+   "run.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "388ee3ad78846705d13ef7071568f2f067cfc10592fbaed6707063b41c6c698f",
+   "seat_commit": "01fc44b26650c7c30491beaa0e8544b08354e160",
+   "committed": "2026-12-25T23:52:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
