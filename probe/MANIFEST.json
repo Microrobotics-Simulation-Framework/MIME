@@ -1,0 +1,22 @@
+[
+ {
+  "path": "cell3.py",
+  "sha256_local": "21abe456bf96ace9f1047c30d358d4d0de7e0441a2bab75587c10d692e478e1e",
+  "sha256_copied": "21abe456bf96ace9f1047c30d358d4d0de7e0441a2bab75587c10d692e478e1e"
+ },
+ {
+  "path": "price.py",
+  "sha256_local": "0be93dd5f4bd3d30251464f47a27a351c922c0f44578cf20ca5444f2a6b27edc",
+  "sha256_copied": "0be93dd5f4bd3d30251464f47a27a351c922c0f44578cf20ca5444f2a6b27edc"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "6234cf4d2fb98b5c27165649c57da2e4ec06083311af119eaaab914472824105",
+  "sha256_copied": "6234cf4d2fb98b5c27165649c57da2e4ec06083311af119eaaab914472824105"
+ },
+ {
+  "path": "run3.py",
+  "sha256_local": "0eb7f68ea9a1e0cff828869ef6da68795c741c81a363eb021e45c22a1a1ce97d",
+  "sha256_copied": "0eb7f68ea9a1e0cff828869ef6da68795c741c81a363eb021e45c22a1a1ce97d"
+ }
+]
