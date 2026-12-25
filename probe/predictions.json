@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T05:20:06+00:00, committed before the probe ran: diag probe cntatt-v, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "cntatt",
+  "arms": {
+   "v00": "python tile.py out.jsonl disc:0.1 r0 mass=1e-2 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 mass=1 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 mass=1e2 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 tau=1.5 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 tau=4 oy=2 ; python tile.py out.jsonl notch:0.1 r0 tau=8 oy=2 ; python tile.py out.jsonl disc:0.1 r0 pb=T oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 dep=2 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 H=4 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 H=8 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 cut=0 oy=2",
+   "v01": "python tile.py out.jsonl disc:0.1 1e-4@0 mass=1e-2 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 mass=1 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 mass=1e2 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 tau=1.5 oy=2 ; python tile.py out.jsonl notch:0.1 r0 tau=4 oy=2 ; python tile.py out.jsonl disc:0.1 r0 wt=0.9 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 pb=T oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 dep=2 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 H=4 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 H=8 oy=2 ; python tile.py out.jsonl notch:0.1 r0 cut=0 oy=2",
+   "v02": "python tile.py out.jsonl disc:0.1 1e-10@0 mass=1e-2 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 mass=1 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 mass=1e2 oy=2 ; python tile.py out.jsonl notch:0.1 r0 tau=1.5 oy=2 ; python tile.py out.jsonl disc:0.1 r0 tau=8 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 wt=0.9 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 pb=T oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 dep=2 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 H=4 oy=2 ; python tile.py out.jsonl notch:0.1 r0 H=8 oy=2",
+   "v03": "python tile.py out.jsonl two:1e-3:4 r2 mass=1e-2 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 mass=1 oy=2 ; python tile.py out.jsonl notch:0.1 r0 mass=1e2 oy=2 ; python tile.py out.jsonl disc:0.1 r0 tau=4 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 tau=8 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 wt=0.9 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 pb=T oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 dep=2 oy=2 ; python tile.py out.jsonl notch:0.1 r0 H=4 oy=2 ; python tile.py out.jsonl disc:0.1 r0 cut=0 oy=2",
+   "v04": "python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 mass=1e-2 oy=2 ; python tile.py out.jsonl notch:0.1 r0 mass=1 oy=2 ; python tile.py out.jsonl disc:0.1 r0 tau=1.5 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 tau=4 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 tau=8 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 wt=0.9 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 pb=T oy=2 ; python tile.py out.jsonl notch:0.1 r0 dep=2 oy=2 ; python tile.py out.jsonl disc:0.1 r0 H=8 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 cut=0 oy=2",
+   "v05": "python tile.py out.jsonl notch:0.1 r0 mass=1e-2 oy=2 ; python tile.py out.jsonl disc:0.1 r0 mass=1e2 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 tau=1.5 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 tau=4 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 tau=8 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 wt=0.9 oy=2 ; python tile.py out.jsonl notch:0.1 r0 pb=T oy=2 ; python tile.py out.jsonl disc:0.1 r0 H=4 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 H=8 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 cut=0 oy=2",
+   "v06": "python tile.py out.jsonl disc:0.1 r0 mass=1 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 mass=1e2 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 tau=1.5 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 tau=4 oy=2 ; python tile.py out.jsonl two:1e-3:4 0.5:0.5:0 tau=8 oy=2 ; python tile.py out.jsonl notch:0.1 r0 wt=0.9 oy=2 ; python tile.py out.jsonl disc:0.1 r0 dep=2 oy=2 ; python tile.py out.jsonl disc:0.1 1e-4@0 H=4 oy=2 ; python tile.py out.jsonl disc:0.1 1e-10@0 H=8 oy=2 ; python tile.py out.jsonl two:1e-3:4 r2 cut=0 oy=2"
+  },
+  "files": [
+   "bench_cases.py",
+   "boxq.py",
+   "bz.py",
+   "drv.py",
+   "form.py",
+   "phi.py",
+   "rigsys.py",
+   "rule4.py",
+   "solve.py",
+   "tile.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5056e03456e77a9675f69a5097a5df0385e1e2faed4d9527d429c3d496cb65c8",
+   "seat_commit": "8aa27ca1b62cf6c81f2550cc7baa4ab807fa5bad",
+   "committed": "2026-12-25T05:12:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
