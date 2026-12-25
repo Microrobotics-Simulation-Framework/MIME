@@ -1,0 +1,14 @@
+R1
+R2
+R3
+A_cyl
+A_capsA
+A_brev
+A_torusA
+A_barrel
+A_box
+A_ribbon
+A_ball320
+A_torusf
+A_cylf
+O
