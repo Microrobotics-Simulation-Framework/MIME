@@ -1,0 +1,12 @@
+[
+ {
+  "path": "corner.py",
+  "sha256_local": "6e59e4fc72eabb43647b29c286a7ab1cca67c5a4e77ca102f2e223ef95ea885e",
+  "sha256_copied": "6e59e4fc72eabb43647b29c286a7ab1cca67c5a4e77ca102f2e223ef95ea885e"
+ },
+ {
+  "path": "law.py",
+  "sha256_local": "037bd676b089ca9d7c858ebc390766ef90bafb4608d83558394df8ce8509034c",
+  "sha256_copied": "037bd676b089ca9d7c858ebc390766ef90bafb4608d83558394df8ce8509034c"
+ }
+]
