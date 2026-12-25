@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-25T09:34:28+00:00, committed before the probe ran: diag probe count3-l, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "count3",
+  "arms": {
+   "a": "python cnt.py out.jsonl ball:0.3:11 ball:0.1:1 H=5 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "b": "python cnt.py out.jsonl ball:3:16 ball:0.001:2 H=5 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "c": "python cnt.py out.jsonl ball:0.02:13 ball:0.4:31 H=5 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "d": "python cnt.py out.jsonl ball:0.07:32 ball:1.5:33 H=5 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "e": "python cnt.py out.jsonl ball:0.004:34 ball:0.2:35 H=5 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "f": "python cnt.py out.jsonl ball:2.5:36 ball:0.6:37 H=5 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "g": "python cnt.py out.jsonl plain sheet:1e-3 body tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "h": "python cnt.py out.jsonl sheet:1e-5 sheet:0.1 sheett:1e-2 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "i": "python cnt.py out.jsonl sheett:1e-4 film:0.05 film:0.001 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "j": "python cnt.py out.jsonl film2:0.02 film2:0.002 throat:0.01 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "k": "python cnt.py out.jsonl throatt:0.01 throatt:0.001 cube:3e-3 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "l": "python cnt.py out.jsonl sheet:3e-4 H=5 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "m": "python cnt.py out.jsonl film:0.02 throat:0.05 H=5 tau=1.5 lam=0.4 arms=E,1s,Gs,T",
+   "n": "python cnt.py out.jsonl plain sheet:1e-3 tau=1.5 lam=0.4 arms=1s,2s,3s seed=5 && python cnt.py out.jsonl cube cube:1e-3 H=2 tau=1.5 lam=0.4 arms=E,1s,Gs,T && python cnt.py out.jsonl cube:1e-3 H=3 tau=1.5 lam=0.4 arms=E,1s,Gs,T"
+  },
+  "files": [
+   "boxrig.py",
+   "cnt.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f79bacc9a6d422ab111ea7ef2d73009a50d0b8ad84db06634bac55518d923090",
+   "seat_commit": "c7223e49a9f668326af1732759d2aae154ce89f4",
+   "committed": "2026-12-25T09:34:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
