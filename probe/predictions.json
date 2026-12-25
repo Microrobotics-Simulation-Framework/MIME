@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-25T10:39:00+00:00, committed before the probe ran: diag probe levatt-d, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "levatt",
+  "arms": {
+   "fo1000": "python arm.py fo1000.jsonl sweep 1000 side=out forms=flxlin,flxc1,flxflat",
+   "fo1000x": "python arm.py fo1000x.jsonl sweep 1000 side=out n=5120 forms=flxlin,flxc1,flxflat",
+   "fo100": "python arm.py fo100.jsonl sweep 100 side=out forms=flxlin,flxc1,flxflat",
+   "fb1000": "python arm.py fb1000.jsonl sweep 1000 forms=flxlin,flxc1,flxflat",
+   "fb1000r": "python arm.py fb1000r.jsonl sweep 1000 Rp=3.6 Nc=14 forms=flxc1,flxflat",
+   "fb1": "python arm.py fb1.jsonl sweep 1 forms=flxlin,flxc1,flxflat",
+   "fe1000": "python arm.py fe1000.jsonl energy 1000 n=5,20,80,320 forms=flxlin,flxc1,flxflat",
+   "fe1e5": "python arm.py fe1e5.jsonl energy 100000 n=5,20,80,320 forms=flxlin,flxc1,flxflat",
+   "ff1000": "python arm.py ff1000.jsonl fast 1000 n=20,80,320,1280 forms=snap,flxc1,flxflat"
+  },
+  "files": [
+   "arm.py",
+   "lev2.py",
+   "rep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c7e3ca5137a80d5ff719baa6f9c6167042f604be69b6cc9927007efff045a7af",
+   "seat_commit": "857a6ee15bb0c7210e5c2d00e780ef0653e52237",
+   "committed": "2026-12-25T10:38:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
