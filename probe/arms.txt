@@ -1,0 +1,12 @@
+thin1
+thin2
+shift
+thick1
+thick2
+thick3
+thick4
+quad
+tri
+leak
+dual
+unst
