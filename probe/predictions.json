@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-25T14:54:24+00:00, committed before the probe ran: diag probe onea-q, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "onea",
+  "arms": {
+   "seal0": "python -W ignore seal.py 0 4",
+   "seal1": "python -W ignore seal.py 1 5",
+   "seal2": "python -W ignore seal.py 2 6",
+   "seal3": "python -W ignore seal.py 3 7",
+   "shut-ox": "python -W ignore mot.py shut 32,128,512 form=all ox=0.15 L=.35",
+   "shut-ox2": "python -W ignore mot.py shut 32,128,512 form=all ox=0.08 L=.35",
+   "tri-own": "python -W ignore mot.py tri 32,128,512 form=xown",
+   "tri-spl": "python -W ignore mot.py tri 32,128 form=xsplit",
+   "tri-pres": "python -W ignore mot.py tri 512 form=pres",
+   "tri-fine": "python -W ignore mot.py tri 128 form=all fine=.5",
+   "box-pres": "python -W ignore mot.py box 512 form=pres",
+   "fast-pres": "python -W ignore mot.py fast 512 form=pres",
+   "plate-fine": "python -W ignore mot.py plate 32,128 form=all,xtie,pres fine=.5 L=.5",
+   "gap-fine": "python -W ignore mot.py gap 32 form=all,xtie,pres fine=.5"
+  },
+  "files": [
+   "fref.py",
+   "geo.py",
+   "lcore.py",
+   "mot.py",
+   "one.py",
+   "pq.py",
+   "scn.py",
+   "seal.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5cb3a83834e857d38426387eeacc9c64c7b0b5e1a145531920955f49f3bfbe17",
+   "seat_commit": "23bf2505967470dc47314986cfbfdd6e82297d72",
+   "committed": "2026-12-25T14:54:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
