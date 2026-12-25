@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-25T00:43:08+00:00, committed before the probe ran: diag probe zsimb-march, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsimb",
+  "arms": {
+   "base": "python march.py base",
+   "w1em4": "python march.py run 1e-4 6.7e-13 1.2e-4",
+   "w3em5": "python march.py run 3e-5 6.7e-13 1.2e-4",
+   "w1em5": "python march.py run 1e-5 6.7e-13 1.2e-4",
+   "w3em6": "python march.py run 3e-6 6.7e-13 1.2e-4",
+   "w1em6": "python march.py run 1e-6 6.7e-13 1.2e-4",
+   "w3em7": "python march.py run 3e-7 6.7e-13 1.2e-4",
+   "x1em4": "python march.py run 1e-4 6.7e-11 6e-4",
+   "x3em5": "python march.py run 3e-5 6.7e-11 6e-4",
+   "x1em5": "python march.py run 1e-5 6.7e-11 6e-4",
+   "x3em6": "python march.py run 3e-6 6.7e-11 6e-4"
+  },
+  "files": [
+   "march.py",
+   "model.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3061e362c548f1b04a8707a434814c56d61f0532cd5d7fe22112c709452e2c2f",
+   "seat_commit": "0bfb73282494a2c935ad0ca933fb9949d3efc86b",
+   "committed": "2026-12-25T00:32:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
