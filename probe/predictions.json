@@ -1,0 +1,34 @@
+{
+ "written": "2026-12-25T00:04:33+00:00, committed before the probe ran: diag probe efilma-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "efilma",
+  "arms": {
+   "one": "python sl.py 0.01 0 C,L,B,B0,BQ,T out/r.jsonl"
+  },
+  "files": [
+   "sl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7251758251f3289babb37b33dd3a7918fa99a56c3e929bb66559f2f137d79440",
+   "seat_commit": "3608345658180ed3295b6b17ab978869c87f98b6",
+   "committed": "2026-12-25T00:04:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
