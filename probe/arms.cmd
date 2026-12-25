@@ -1,0 +1,16 @@
+s-r-q3-1	mkdir -p out && python att.py rows_too q3 out/rows_too_q3_h2_1.json 2 2 1500 1
+s-r-q3-2	mkdir -p out && python att.py rows_too q3 out/rows_too_q3_h2_2.json 2 2 1500 2
+s-e-q3-1	mkdir -p out && python att.py energy q3 out/energy_q3_h2_1.json 2 2 1500 1
+s-e-q3-2	mkdir -p out && python att.py energy q3 out/energy_q3_h2_2.json 2 2 1500 2
+s-r-g1-1	mkdir -p out && python att.py rows_too g1 out/rows_too_g1_h2_1.json 2 2 1500 1
+s-r-g1-2	mkdir -p out && python att.py rows_too g1 out/rows_too_g1_h2_2.json 2 2 1500 2
+s-e-g1-1	mkdir -p out && python att.py energy g1 out/energy_g1_h2_1.json 2 2 1500 1
+s-e-g1-2	mkdir -p out && python att.py energy g1 out/energy_g1_h2_2.json 2 2 1500 2
+s-r-p6003-1	mkdir -p out && python att.py rows_too p6_0.03 out/rows_too_p6_0.03_h2_1.json 2 2 1500 1
+s-r-p6003-2	mkdir -p out && python att.py rows_too p6_0.03 out/rows_too_p6_0.03_h2_2.json 2 2 1500 2
+s-e-p6003-1	mkdir -p out && python att.py energy p6_0.03 out/energy_p6_0.03_h2_1.json 2 2 1500 1
+s-e-p6003-2	mkdir -p out && python att.py energy p6_0.03 out/energy_p6_0.03_h2_2.json 2 2 1500 2
+s-r-xem9-1	mkdir -p out && python att.py rows_too xe_m9 out/rows_too_xe_m9_h2_1.json 2 2 1500 1
+s-r-xem9-2	mkdir -p out && python att.py rows_too xe_m9 out/rows_too_xe_m9_h2_2.json 2 2 1500 2
+s-e-xem9-1	mkdir -p out && python att.py energy xe_m9 out/energy_xe_m9_h2_1.json 2 2 1500 1
+s-e-xem9-2	mkdir -p out && python att.py energy xe_m9 out/energy_xe_m9_h2_2.json 2 2 1500 2
