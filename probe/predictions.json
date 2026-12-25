@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T05:55:42+00:00, committed before the probe ran: diag probe ascoreg-k, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c4",
+  "arms": {
+   "kh17": "timeout 3300 python sc3.py h17 --maps 0; true",
+   "kh18": "timeout 3300 python sc3.py h18 --maps 0; true",
+   "kh24": "timeout 3300 python sc3.py h24 --maps 0; true",
+   "kh32": "timeout 3300 python sc3.py h32 --maps 0; true",
+   "kh41": "timeout 3300 python sc3.py h41 --maps 0; true",
+   "kh53": "timeout 3300 python sc3.py h53 --maps 0; true",
+   "kh73": "timeout 3300 python sc3.py h73 --maps 0; true",
+   "kh77": "timeout 3300 python sc3.py h77 --maps 0; true",
+   "kh49": "timeout 3300 python sc3.py h49 --maps 0; true",
+   "kh55": "timeout 3300 python sc3.py h55 --maps 0; true",
+   "kh72": "timeout 3300 python sc3.py h72 --maps 0; true",
+   "kh79": "timeout 3300 python sc3.py h79 --maps 0; true"
+  },
+  "files": [
+   "armsrc.py",
+   "base.py",
+   "cellfn.py",
+   "corr.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "mesh.py",
+   "more.py",
+   "sc3.py",
+   "tru.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "337210e81a1ef3a7c48e5cd3659ec5758d8dd1bf209305e8608f00bcdf72bf92",
+   "seat_commit": "2dac8d8f022c324b753be528b6865b475448e758",
+   "committed": "2026-12-25T05:43:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
