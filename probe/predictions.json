@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-25T07:23:11+00:00, committed before the probe ran: diag probe platt-1, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "platt",
+  "arms": {
+   "dw1": "mkdir -p out && python lad.py out/dw1.jsonl dw 1 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "dw2": "mkdir -p out && python lad.py out/dw2.jsonl dw 2 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "dw3": "mkdir -p out && python lad.py out/dw3.jsonl dw 3 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "dw4": "mkdir -p out && python lad.py out/dw4.jsonl dw 4 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "dw5": "mkdir -p out && python lad.py out/dw5.jsonl dw 5 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "dd1": "mkdir -p out && python lad.py out/dd1.jsonl dd 1 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "dd2": "mkdir -p out && python lad.py out/dd2.jsonl dd 2 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "dd3": "mkdir -p out && python lad.py out/dd3.jsonl dd 3 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "dd4": "mkdir -p out && python lad.py out/dd4.jsonl dd 4 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "dd5": "mkdir -p out && python lad.py out/dd5.jsonl dd 5 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "cw1": "mkdir -p out && python lad.py out/cw1.jsonl cw 1 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "cw2": "mkdir -p out && python lad.py out/cw2.jsonl cw 2 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "cw3": "mkdir -p out && python lad.py out/cw3.jsonl cw 3 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "cw4": "mkdir -p out && python lad.py out/cw4.jsonl cw 4 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "cw5": "mkdir -p out && python lad.py out/cw5.jsonl cw 5 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "pw1": "mkdir -p out && python lad.py out/pw1.jsonl pw 1 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "pw2": "mkdir -p out && python lad.py out/pw2.jsonl pw 2 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "pw3": "mkdir -p out && python lad.py out/pw3.jsonl pw 3 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "pw4": "mkdir -p out && python lad.py out/pw4.jsonl pw 4 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "pw5": "mkdir -p out && python lad.py out/pw5.jsonl pw 5 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 1",
+   "fw1": "mkdir -p out && python lad.py out/fw1.jsonl fw 1 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "fw2": "mkdir -p out && python lad.py out/fw2.jsonl fw 2 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "fw3": "mkdir -p out && python lad.py out/fw3.jsonl fw 3 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "fw4": "mkdir -p out && python lad.py out/fw4.jsonl fw 4 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0",
+   "fw5": "mkdir -p out && python lad.py out/fw5.jsonl fw 5 M1,M2,M3,M4,M5,k8,k16,k32,r4,c1,c2,M6 0,1,2,3 0"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "lad.py",
+   "model.py",
+   "pbox.py",
+   "pick.py",
+   "place.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "87f15f7a7e736c4d5f8c5bd252c6f1c4a72918bad5793ba54fab7e8a517bc252",
+   "seat_commit": "ca5f4858a9ce25554fa7892e91a93fb8f6e35847",
+   "committed": "2026-12-25T07:19:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
