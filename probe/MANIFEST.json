@@ -1,0 +1,12 @@
+[
+ {
+  "path": "inv.py",
+  "sha256_local": "0f642c21ae1f305e575a89dcbbae2286a2b5087a26b126bd52857679eaaf375b",
+  "sha256_copied": "0f642c21ae1f305e575a89dcbbae2286a2b5087a26b126bd52857679eaaf375b"
+ },
+ {
+  "path": "sol.py",
+  "sha256_local": "dcc2b44212373b92ffebf10d4cf72ce3f5cac7716c3a12c25f9225866c4a8cb1",
+  "sha256_copied": "dcc2b44212373b92ffebf10d4cf72ce3f5cac7716c3a12c25f9225866c4a8cb1"
+ }
+]
