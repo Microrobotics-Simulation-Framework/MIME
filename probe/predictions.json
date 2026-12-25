@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-25T02:17:25+00:00, committed before the probe ran: diag probe aloc1-e, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "k0": "mkdir -p out && python -W ignore drv.py k0L3 --turn ext --out out/k0L3.json && python -W ignore drv.py k0L5 --turn ext --out out/k0L5.json",
+   "k1": "mkdir -p out && python -W ignore drv.py k1L3 --turn ext --out out/k1L3.json && python -W ignore drv.py k1L5 --turn ext --out out/k1L5.json",
+   "k2": "mkdir -p out && python -W ignore drv.py k2L3 --turn ext --out out/k2L3.json && python -W ignore drv.py k2L5 --turn ext --out out/k2L5.json",
+   "k3": "mkdir -p out && python -W ignore drv.py k3L3 --turn ext --out out/k3L3.json && python -W ignore drv.py k3L5 --turn ext --out out/k3L5.json",
+   "k4": "mkdir -p out && python -W ignore drv.py k4L3 --turn ext --out out/k4L3.json && python -W ignore drv.py k4L5 --turn ext --out out/k4L5.json",
+   "k5": "mkdir -p out && python -W ignore drv.py k5L3 --turn ext --out out/k5L3.json && python -W ignore drv.py k5L5 --turn ext --out out/k5L5.json",
+   "k6": "mkdir -p out && python -W ignore drv.py k6L3 --turn ext --out out/k6L3.json && python -W ignore drv.py k6L5 --turn ext --out out/k6L5.json",
+   "k7": "mkdir -p out && python -W ignore drv.py k7L3 --turn ext --out out/k7L3.json && python -W ignore drv.py k7L5 --turn ext --out out/k7L5.json",
+   "k8": "mkdir -p out && python -W ignore drv.py k8L3 --turn ext --out out/k8L3.json && python -W ignore drv.py k8L5 --turn ext --out out/k8L5.json",
+   "k9": "mkdir -p out && python -W ignore drv.py k9L3 --turn ext --out out/k9L3.json && python -W ignore drv.py k9L5 --turn ext --out out/k9L5.json",
+   "k10": "mkdir -p out && python -W ignore drv.py k10L3 --turn ext --out out/k10L3.json && python -W ignore drv.py k10L5 --turn ext --out out/k10L5.json",
+   "k11": "mkdir -p out && python -W ignore drv.py k11L3 --turn ext --out out/k11L3.json && python -W ignore drv.py k11L5 --turn ext --out out/k11L5.json",
+   "ds": "mkdir -p out && python -W ignore drv.py d3s1L3 --turn ext --out out/d3s1L3.json && python -W ignore drv.py d5s1L3 --turn ext --out out/d5s1L3.json && python -W ignore drv.py d5s3L3 --turn ext --out out/d5s3L3.json"
+  },
+  "files": [
+   "bx.py",
+   "cases3.py",
+   "casesl.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "drv.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "light.py",
+   "loc.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "60a4fd9456776a2a9e3169fb4ac90e6bf87b51f16a80355ddeed8f5a90666ce1",
+   "seat_commit": "130d77327e81707366a59a92073164040e3b6153",
+   "committed": "2026-12-25T01:53:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
