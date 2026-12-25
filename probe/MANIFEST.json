@@ -1,0 +1,52 @@
+[
+ {
+  "path": "cas.py",
+  "sha256_local": "9cfcbdabee5a9d45f9542b864fff2a5a65adeec3edf7c4457a58a66b01b729aa",
+  "sha256_copied": "9cfcbdabee5a9d45f9542b864fff2a5a65adeec3edf7c4457a58a66b01b729aa"
+ },
+ {
+  "path": "cells.py",
+  "sha256_local": "ca8fb334489aa596dbd803c12fee8cc55ce4b284499e3735eb4baf5465b4e63a",
+  "sha256_copied": "ca8fb334489aa596dbd803c12fee8cc55ce4b284499e3735eb4baf5465b4e63a"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12",
+  "sha256_copied": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12"
+ },
+ {
+  "path": "drive.py",
+  "sha256_local": "71fc55d0d2e81bcdd1c9c84240a0cf4ef1c3343c3521233691e6babc53632127",
+  "sha256_copied": "71fc55d0d2e81bcdd1c9c84240a0cf4ef1c3343c3521233691e6babc53632127"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b",
+  "sha256_copied": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b"
+ },
+ {
+  "path": "graph.py",
+  "sha256_local": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc",
+  "sha256_copied": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e",
+  "sha256_copied": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e"
+ },
+ {
+  "path": "lp.py",
+  "sha256_local": "5948fb37f5ec66b7b9b4c6bc741cbc03ed552ae38b0868235e78f549d585f76e",
+  "sha256_copied": "5948fb37f5ec66b7b9b4c6bc741cbc03ed552ae38b0868235e78f549d585f76e"
+ },
+ {
+  "path": "old.py",
+  "sha256_local": "0fc6e267b2a8067ddbbf99f9cff98578ae311579c325aca0e7e926c0611fc032",
+  "sha256_copied": "0fc6e267b2a8067ddbbf99f9cff98578ae311579c325aca0e7e926c0611fc032"
+ },
+ {
+  "path": "slots.py",
+  "sha256_local": "09228e7fda22eb8c1e0822d097f22f2ba573c312bbf159d059402d45e1b11630",
+  "sha256_copied": "09228e7fda22eb8c1e0822d097f22f2ba573c312bbf159d059402d45e1b11630"
+ }
+]

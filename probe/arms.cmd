@@ -1,0 +1,1 @@
+f0	python -W ignore drive.py twin f0 3 --same 1 --ctl 2 ; OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 python -W ignore drive.py scatter f0 3 --form old ; python -W ignore drive.py resident f0 3 ; python -W ignore drive.py resident f0 3 --form old
