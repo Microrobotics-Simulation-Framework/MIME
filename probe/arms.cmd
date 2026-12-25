@@ -1,0 +1,11 @@
+u0	mkdir -p out && python -W ignore run4.py out/slabs_05.jsonl slabs_05 F5/G5/fit 12000
+u1	mkdir -p out && python -W ignore run4.py out/slabs_1.jsonl slabs_1 F5/G5/fit 12000
+u2	mkdir -p out && python -W ignore run4.py out/slabs_lattice.jsonl slabs_lattice F5/G5/fit 12000
+u3	mkdir -p out && python -W ignore run4.py out/slabs_tilted.jsonl slabs_tilted F5/G5/fit 12000
+u4	mkdir -p out && python -W ignore run4.py out/box_ball.jsonl box_ball F5/G5/fit 12000
+u5	mkdir -p out && python -W ignore run4.py out/hole_4.jsonl hole_4 F5/G5/fit 12000
+u6	mkdir -p out && python -W ignore run4.py out/fork_15.jsonl fork_15 F5/G5/fit 12000
+u7	mkdir -p out && python -W ignore run4.py out/plate.jsonl plate F5/G5/fit 12000
+w0	mkdir -p out && python -W ignore run4.py out/p080.jsonl p080 F5 17000
+w1	mkdir -p out && python -W ignore run4.py out/p056.jsonl p056 F5 17000
+w2	mkdir -p out && python -W ignore run4.py out/p092.jsonl p092 F5 17000
