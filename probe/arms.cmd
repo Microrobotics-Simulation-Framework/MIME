@@ -1,0 +1,16 @@
+q0-V	python quad.py box5:.1:1 V
+q0-P	python quad.py box5:.1:1 P
+q1-V	python quad.py box5:.001:1 V
+q1-P	python quad.py box5:.001:1 P
+q2-V	python quad.py chamber:.01:1 V
+q2-P	python quad.py chamber:.01:1 P
+q3-V	python quad.py plates:.01:1 V
+q3-P	python quad.py plates:.01:1 P
+q4-V	python quad.py edge:.01:1 V
+q4-P	python quad.py edge:.01:1 P
+q5-V	python quad.py comb:.03:1 V
+q5-P	python quad.py comb:.03:1 P
+q6-V	python quad.py far:24:1 V
+q6-P	python quad.py far:24:1 P
+q7-V	python quad.py box5:.01:.5 V
+q7-P	python quad.py box5:.01:.5 P

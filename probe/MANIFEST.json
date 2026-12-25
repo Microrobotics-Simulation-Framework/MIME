@@ -1,0 +1,32 @@
+[
+ {
+  "path": "err0.py",
+  "sha256_local": "3f9f1809a3e0b9cc18b04a5e4f20bf943e752e8fdf0c6bf4d67afde3fa5bf8f8",
+  "sha256_copied": "3f9f1809a3e0b9cc18b04a5e4f20bf943e752e8fdf0c6bf4d67afde3fa5bf8f8"
+ },
+ {
+  "path": "jet.py",
+  "sha256_local": "223b8a98a1d06f2519a83f13b4388fcfcc92cfc446c423f19d663ff3db9a8c7b",
+  "sha256_copied": "223b8a98a1d06f2519a83f13b4388fcfcc92cfc446c423f19d663ff3db9a8c7b"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "75307cc32a89e364fe62c67f4067d2553cecbc3cb62762432ba8126fc793a8da",
+  "sha256_copied": "75307cc32a89e364fe62c67f4067d2553cecbc3cb62762432ba8126fc793a8da"
+ },
+ {
+  "path": "rim.py",
+  "sha256_local": "3bfea8d8412ba06468f7a2ad295949c2e755a6c852064225bd07eaf3c8ac41cc",
+  "sha256_copied": "3bfea8d8412ba06468f7a2ad295949c2e755a6c852064225bd07eaf3c8ac41cc"
+ },
+ {
+  "path": "scene.py",
+  "sha256_local": "0442d2cd2866494a2db181731b294ec872a09c9ce766ef9ddcad46950131e81c",
+  "sha256_copied": "0442d2cd2866494a2db181731b294ec872a09c9ce766ef9ddcad46950131e81c"
+ },
+ {
+  "path": "zl.py",
+  "sha256_local": "9028bd1533b33805d6835250597e4a7e9bc22b1095a635380f6597d77c1b6fb1",
+  "sha256_copied": "9028bd1533b33805d6835250597e4a7e9bc22b1095a635380f6597d77c1b6fb1"
+ }
+]
