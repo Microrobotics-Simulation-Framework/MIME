@@ -1,0 +1,88 @@
+{
+ "written": "2026-12-25T07:51:46+00:00, committed before the probe ran: diag probe lay3-y, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "y0": "mkdir -p out && python spec2.py out/y0.json chainE,chainX,chainV/flat:4:1e-4:p1 chainE,chainX,chainV/box:4:1e-4:p1 chainE,chainX,chainV/cap:4:1e-4:p1:R300 chainE,chainX,chainV/film:4:1e-4:p1:m1",
+   "y1": "mkdir -p out && python spec2.py out/y1.json chainE,chainX,chainV/flat:4:1e-4:L1:p0 chainE,chainX,chainV/flat:4:1e-6:L1:p1 chainE,chainX,chainV/flat:4:1e-2:L1:p1",
+   "y2": "mkdir -p out && python spec2.py out/y2.json chainE,chainX,chainV/flat:4:1e-4:L2:p1",
+   "y2e": "mkdir -p out && python spec2.py out/y2e.json chainE,chainX,chainV/flat:4:1e-6:L2:p1",
+   "yr": "mkdir -p out && python spec2.py out/yr.json chainE,chainX,chainV/flat:4:1e-4:L1:p1:r1.5,1.5",
+   "y6": "mkdir -p out && python spec2.py out/y6.json chainX,chainV/flat:6:1e-4:L1:p1",
+   "y3": "mkdir -p out && python spec2.py out/y3.json chainX,chainV/flat:4:1e-4:L3:p1",
+   "yb": "mkdir -p out && python spec2.py out/yb.json chainX,chainV/box:4:1e-4:L1:p1",
+   "yc": "mkdir -p out && python spec2.py out/yc.json chainX,chainV/cap:4:1e-4:p1:L1:R300 chainX,chainV/film:4:1e-4:p1:m1:L1",
+   "yn": "mkdir -p out && python spec2.py out/yn.json plain,chainV/rand:4:1:L1 plain,chainV/rand:4:2:L1 plain,chainV/rand:4:4:L1 plain,chainV/ball:4:1:L1",
+   "zg": "mkdir -p out && python lay.py out/zg.json plain,chainE,chainX,chainV=flat:4:.5:L1:p1 plain,chainE,chainX,chainV=flat:4:1e-2:L1:p1 plain,chainE,chainX,chainV=flat:4:1e-4:L1:p1 plain,chainE,chainX,chainV=flat:4:1e-6:L1:p1 plain,chainE,chainX,chainV=flat:4:.5:L2:p1 plain,chainE,chainX,chainV=flat:4:1e-4:L2:p1 plain,chainE,chainX,chainV=flat:4:1e-6:L2:p1",
+   "zr5": "mkdir -p out && python lay.py out/zr5.json chainE,chainX,chainV=R/flat:.1:.5:A",
+   "zr4": "mkdir -p out && python lay.py out/zr4.json chainE,chainX,chainV=R/flat:.1:1e-4:A",
+   "zr6": "mkdir -p out && python lay.py out/zr6.json chainE,chainX,chainV=R/flat:.1:1e-6:A"
+  },
+  "files": [
+   "bx.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "gs.py",
+   "lay.py",
+   "lf.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "rigs.py",
+   "rooms.py",
+   "runs.py",
+   "solve.py",
+   "sp.py",
+   "spec.py",
+   "spec2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "03ba983d15fa857041f8ee422e24c953afbb50d2b81b32a2291412419156218a",
+   "seat_commit": "c57a48f9f339e2f9267b24e272744f876c86d28b",
+   "committed": "2026-12-25T07:51:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
