@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-25T04:54:18+00:00, committed before the probe ran: diag probe bfatt-n1, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bfatt",
+  "arms": {
+   "n00": "mkdir -p out && python net.py out/n00.jsonl 1 16",
+   "n01": "mkdir -p out && python net.py out/n01.jsonl 16 31",
+   "n02": "mkdir -p out && python net.py out/n02.jsonl 31 46",
+   "n03": "mkdir -p out && python net.py out/n03.jsonl 46 61",
+   "n04": "mkdir -p out && python net.py out/n04.jsonl 61 76",
+   "n05": "mkdir -p out && python net.py out/n05.jsonl 76 91",
+   "n06": "mkdir -p out && python net.py out/n06.jsonl 91 106",
+   "n07": "mkdir -p out && python net.py out/n07.jsonl 106 121",
+   "n08": "mkdir -p out && python net.py out/n08.jsonl 121 136",
+   "n09": "mkdir -p out && python net.py out/n09.jsonl 136 151",
+   "n10": "mkdir -p out && python net.py out/n10.jsonl 151 166",
+   "n11": "mkdir -p out && python net.py out/n11.jsonl 166 181",
+   "n12": "mkdir -p out && python net.py out/n12.jsonl 181 196",
+   "n13": "mkdir -p out && python net.py out/n13.jsonl 196 211",
+   "n14": "mkdir -p out && python net.py out/n14.jsonl 211 226",
+   "n15": "mkdir -p out && python net.py out/n15.jsonl 226 241",
+   "n16": "mkdir -p out && python net.py out/n16.jsonl 241 256",
+   "n17": "mkdir -p out && python net.py out/n17.jsonl 256 271",
+   "n18": "mkdir -p out && python net.py out/n18.jsonl 271 286",
+   "n19": "mkdir -p out && python net.py out/n19.jsonl 286 301",
+   "ring": "mkdir -p out && python net.py out/ring.jsonl ring",
+   "fill": "mkdir -p out && python net.py out/fill.jsonl fill"
+  },
+  "files": [
+   "net.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0e70153c0e7f8f3fc6006e288fb4d7037f9a142512a577df41b3e4233f4542e7",
+   "seat_commit": "7daa0cb37cc2cd0df6506b6911a0452ed1b92d49",
+   "committed": "2026-12-25T04:50:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
