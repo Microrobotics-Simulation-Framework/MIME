@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T20:57:56+00:00, committed before the probe ran: diag probe r4propx-2, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4propx",
+  "arms": {
+   "r4propx-k16": "python march.py kick 16 0",
+   "r4propx-c16": "python march.py kick 16 0.2",
+   "r4propx-j16": "python march.py kick 16 0 kink",
+   "r4propx-m0": "python march.py march 16 20",
+   "r4propx-b0": "python run.py bb .1 100 1 A:disc,A:disc:nk 8,16",
+   "r4propx-b1": "python run.py rsq - 1 1 A:gen:bad,A:gen:noslope,A:gen 16",
+   "r4propx-b2": "python run.py dd 1e-6 1 1 A:disc,A:disc:nk 16",
+   "r4propx-b3": "python run.py bd 1e-3 1 1 A:gen:nk 16",
+   "r4propx-b4": "python ten.py Y 0.43 1e6,1e6,1,1 16",
+   "r4propx-b5": "python run.py ell - 1 10 V:gen,A:gen:m 16"
+  },
+  "files": [
+   "fa.py",
+   "march.py",
+   "run.py",
+   "sem.py",
+   "ten.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c6b48e5f28d1981d7d79f1399972d820f6abe748f784c04de6f73d1826e7b413",
+   "seat_commit": "73244f10b55b8637cb8310f0c34469c4edf9b002",
+   "committed": "2026-12-25T20:57:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
