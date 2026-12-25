@@ -1,0 +1,17 @@
+[
+ {
+  "path": "cases.py",
+  "sha256_local": "b23c9cd165ee5c8077fb18a2848c07871bf426be4bfe0402ad60c9ca9b038f23",
+  "sha256_copied": "b23c9cd165ee5c8077fb18a2848c07871bf426be4bfe0402ad60c9ca9b038f23"
+ },
+ {
+  "path": "limit.py",
+  "sha256_local": "1c7c64ed969f5cc8baf568efb13d6e3901b970d2e9e162f068c9fc7b8814eb83",
+  "sha256_copied": "1c7c64ed969f5cc8baf568efb13d6e3901b970d2e9e162f068c9fc7b8814eb83"
+ },
+ {
+  "path": "sol.py",
+  "sha256_local": "a2049fd9814d7aa11962c2cd14b21fab67c4025c9206c068024337e9b8542fb6",
+  "sha256_copied": "a2049fd9814d7aa11962c2cd14b21fab67c4025c9206c068024337e9b8542fb6"
+ }
+]
