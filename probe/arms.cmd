@@ -1,0 +1,10 @@
+e0	python go.py v out/e0.jsonl 1 0 10 20 30 40 50 60 70
+e1	python go.py v out/e1.jsonl 1 1 11 21 31 41 51 61 71
+e2	python go.py v out/e2.jsonl 1 2 12 22 32 42 52 62 72
+e3	python go.py v out/e3.jsonl 1 3 13 23 33 43 53 63 73
+e4	python go.py v out/e4.jsonl 1 4 14 24 34 44 54 64 74
+e5	python go.py v out/e5.jsonl 1 5 15 25 35 45 55 65 75
+e6	python go.py v out/e6.jsonl 1 6 16 26 36 46 56 66 76
+e7	python go.py v out/e7.jsonl 1 7 17 27 37 47 57 67 77
+e8	python go.py v out/e8.jsonl 1 8 18 28 38 48 58 68 78
+e9	python go.py v out/e9.jsonl 1 9 19 29 39 49 59 69 79
