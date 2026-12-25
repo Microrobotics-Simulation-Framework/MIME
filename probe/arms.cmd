@@ -1,0 +1,14 @@
+y-16-1-w0-t0.05_0.5	python -B -W ignore y3.py 16,1,0.0,0.05,0.5 out/y-16-1-w0-t0.05_0.5.json
+y-16-1-w0.5-t0.05_0.2_0.5	python -B -W ignore y3.py 16,1,0.5,0.05,0.2,0.5 out/y-16-1-w0.5-t0.05_0.2_0.5.json
+y-16-1-w0.5-t1.0_2.0	python -B -W ignore y3.py 16,1,0.5,1.0,2.0 out/y-16-1-w0.5-t1.0_2.0.json
+y-16-2-w0-t0.05_0.2_0.5	python -B -W ignore y3.py 16,2,0.0,0.05,0.2,0.5 out/y-16-2-w0-t0.05_0.2_0.5.json
+y-16-2-w0.5-t0.2_0.5	python -B -W ignore y3.py 16,2,0.5,0.2,0.5 out/y-16-2-w0.5-t0.2_0.5.json
+y-16-2-w0.5-t1.0_2.0	python -B -W ignore y3.py 16,2,0.5,1.0,2.0 out/y-16-2-w0.5-t1.0_2.0.json
+y-16-4-w0.5-t0.05	python -B -W ignore y3.py 16,4,0.5,0.05 out/y-16-4-w0.5-t0.05.json
+y-16-4-w0.5-t0.2	python -B -W ignore y3.py 16,4,0.5,0.2 out/y-16-4-w0.5-t0.2.json
+y-16-4-w0.5-t0.5	python -B -W ignore y3.py 16,4,0.5,0.5 out/y-16-4-w0.5-t0.5.json
+y-16-4-w0.5-t1.0	python -B -W ignore y3.py 16,4,0.5,1.0 out/y-16-4-w0.5-t1.0.json
+y-32-1-w0.5-t0.05_0.2	python -B -W ignore y3.py 32,1,0.5,0.05,0.2 out/y-32-1-w0.5-t0.05_0.2.json
+y-32-1-w0.5-t0.5	python -B -W ignore y3.py 32,1,0.5,0.5 out/y-32-1-w0.5-t0.5.json
+y-32-1-w0.5-t1.0_2.0	python -B -W ignore y3.py 32,1,0.5,1.0,2.0 out/y-32-1-w0.5-t1.0_2.0.json
+y-32-2-w0.5-t0.2	python -B -W ignore y3.py 32,2,0.5,0.2 out/y-32-2-w0.5-t0.2.json
