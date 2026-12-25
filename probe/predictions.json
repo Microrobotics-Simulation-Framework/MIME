@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-25T07:09:09+00:00, committed before the probe ran: diag probe helix2-f, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g03_t10_r4_1": "python run3.py g03_t10_r4_1 rf=0.97 tz=0.1 L=4 sr=.015625 sf=.125 sc=.25 beta=2 ng=6 nq=8 seed=1",
+   "g03_t10_r4_2": "python run3.py g03_t10_r4_2 rf=0.97 tz=0.1 L=4 sr=.015625 sf=.125 sc=.25 beta=2 ng=6 nq=8 seed=2",
+   "g03_t10_r4_3": "python run3.py g03_t10_r4_3 rf=0.97 tz=0.1 L=4 sr=.015625 sf=.125 sc=.25 beta=2 ng=6 nq=8 seed=3",
+   "g03_t03_r4_1": "python run3.py g03_t03_r4_1 rf=0.97 tz=0.03 L=4 sr=.015625 sf=.125 sc=.25 beta=2 ng=6 nq=8 seed=1",
+   "g03_t03_r4_2": "python run3.py g03_t03_r4_2 rf=0.97 tz=0.03 L=4 sr=.015625 sf=.125 sc=.25 beta=2 ng=6 nq=8 seed=2",
+   "g03_t03_r4_3": "python run3.py g03_t03_r4_3 rf=0.97 tz=0.03 L=4 sr=.015625 sf=.125 sc=.25 beta=2 ng=6 nq=8 seed=3",
+   "g10_t03_r4_2": "python run3.py g10_t03_r4_2 rf=0.9 tz=0.03 L=4 sr=.015625 sf=.125 sc=.25 beta=2 ng=6 nq=8 seed=2",
+   "g10_t10_r3_2": "python run3.py g10_t10_r3_2 rf=.9 tz=.1 L=3 sr=.03125 sf=.0625 sc=.0625 beta=1 seed=2 ng=6 nq=8",
+   "z3em3_L1": "python run3.py z3em3_L1_n4 rf=.97 tz=0.003 L=1 sr=.125 sf=.25 sc=.25 beta=1 seed=1 ng=4 nq=8 lifts=whole+plain ; python run3.py z3em3_L1_n8 rf=.97 tz=0.003 L=1 sr=.125 sf=.25 sc=.25 beta=1 seed=1 ng=8 nq=8 lifts=whole+plain",
+   "z3em3_L2": "python run3.py z3em3_L2_n6 rf=.97 tz=0.003 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=1 ng=6 nq=8 lifts=whole+plain",
+   "z3em4_L1": "python run3.py z3em4_L1_n4 rf=.97 tz=0.0003 L=1 sr=.125 sf=.25 sc=.25 beta=1 seed=1 ng=4 nq=8 lifts=whole+plain ; python run3.py z3em4_L1_n8 rf=.97 tz=0.0003 L=1 sr=.125 sf=.25 sc=.25 beta=1 seed=1 ng=8 nq=8 lifts=whole+plain",
+   "z3em4_L2": "python run3.py z3em4_L2_n6 rf=.97 tz=0.0003 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=1 ng=6 nq=8 lifts=whole+plain",
+   "z3em6_L1": "python run3.py z3em6_L1_n4 rf=.97 tz=3e-06 L=1 sr=.125 sf=.25 sc=.25 beta=1 seed=1 ng=4 nq=8 lifts=whole+plain ; python run3.py z3em6_L1_n8 rf=.97 tz=3e-06 L=1 sr=.125 sf=.25 sc=.25 beta=1 seed=1 ng=8 nq=8 lifts=whole+plain",
+   "z3em6_L2": "python run3.py z3em6_L2_n6 rf=.97 tz=3e-06 L=2 sr=.0625 sf=.125 sc=.125 beta=1 seed=1 ng=6 nq=8 lifts=whole+plain"
+  },
+  "files": [
+   "bx.py",
+   "cases.py",
+   "core.py",
+   "cut3.py",
+   "form.py",
+   "form3.py",
+   "gs.py",
+   "lat3.py",
+   "mg.py",
+   "run3.py",
+   "sec.py",
+   "solid.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d26cc61a1965bb30d165165c9ac9932d5cf7922d5fc8070a4c2b1977b2bf6ea6",
+   "seat_commit": "b0953454838641ba2880f2b8b8a8010be89b5b95",
+   "committed": "2026-12-25T07:08:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
