@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T22:59:04+00:00, committed before the probe ran: diag probe r4vsco-rp, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r",
+  "arms": {
+   "fim00_5": "python runr.py path fim00 .5",
+   "fim00_4": "python runr.py path fim00 .4",
+   "fim01_5": "python runr.py path fim01 .5",
+   "fim01_4": "python runr.py path fim01 .4",
+   "slm00_5": "python runr.py path slm00 .5",
+   "slm00_4": "python runr.py path slm00 .4",
+   "edm00_5": "python runr.py path edm00 .5",
+   "edm00_4": "python runr.py path edm00 .4",
+   "edm01_5": "python runr.py path edm01 .5",
+   "edm01_4": "python runr.py path edm01 .4",
+   "thm02_5": "python runr.py path thm02 .5",
+   "thm02_4": "python runr.py path thm02 .4",
+   "clm00_5": "python runr.py path clm00 .5",
+   "clm00_4": "python runr.py path clm00 .4",
+   "clm02_5": "python runr.py path clm02 .5",
+   "clm02_4": "python runr.py path clm02 .4",
+   "bim00_5": "python runr.py path bim00 .5",
+   "bim00_4": "python runr.py path bim00 .4",
+   "rom00_5": "python runr.py path rom00 .5",
+   "rom00_4": "python runr.py path rom00 .4",
+   "pom02_5": "python runr.py path pom02 .5",
+   "pom02_4": "python runr.py path pom02 .4",
+   "mam00_5": "python runr.py path mam00 .5",
+   "mam00_4": "python runr.py path mam00 .4"
+  },
+  "files": [
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "ref.py",
+   "runr.py",
+   "scn.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8a17499973ad11d7ddcf6ec9d37e4e8b3516511a39b90a399791bff05476a47c",
+   "seat_commit": "6458e39f584dc70f86cb9185b61057cd465d64d3",
+   "committed": "2026-12-25T22:52:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
