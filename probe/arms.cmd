@@ -1,0 +1,14 @@
+f00	python fe.py ring 0 0.6 0.2 0.5
+f01	python fe.py ring 0 0.4 0.12 0.5
+f02	python fe.py pipe 0 0.6 0.2 0.5
+f03	python fe.py pipe 0 0.4 0.12 0.5
+f04	python fe.py two 0 0.6 0.2 0.5
+f05	python fe.py two 0 0.4 0.12 0.5
+f06	python fe.py jet 0 0.6 0.2 0.5
+f07	python fe.py jet 0 0.4 0.12 0.5
+f08	python fe.py ulid 0.2 0.6 0.2 0.5
+f09	python fe.py ulid 0.2 0.4 0.12 0.5
+f10	python fe.py ulid 0.05 0.6 0.2 0.5
+f11	python fe.py ulid 0.05 0.4 0.12 0.5
+f12	python fe.py ulid 0.01 0.6 0.2 0.5
+f13	python fe.py ulid 0.01 0.4 0.12 0.5
