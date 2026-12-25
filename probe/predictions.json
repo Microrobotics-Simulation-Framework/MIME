@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T00:51:50+00:00, committed before the probe ran: diag probe zsimb-rev1, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsimb",
+  "arms": {
+   "r3em5": "python march.py rev 3e-5 6.7e-13 1.2e-4"
+  },
+  "files": [
+   "march.py",
+   "model.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "da1d3cdf51db875fb8037cbe35cd4779346d4517299d8bae17288977f23cb8a4",
+   "seat_commit": "01c39cd38457162d06aa0db52fc2b46074c5d62f",
+   "committed": "2026-12-25T00:51:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
