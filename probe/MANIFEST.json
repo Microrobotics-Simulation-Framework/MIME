@@ -1,0 +1,12 @@
+[
+ {
+  "path": "ex.py",
+  "sha256_local": "05ed8055268d1137d11677ae56b265db53395db3e6b7484842ab7100ed50af32",
+  "sha256_copied": "05ed8055268d1137d11677ae56b265db53395db3e6b7484842ab7100ed50af32"
+ },
+ {
+  "path": "sa.py",
+  "sha256_local": "0cca61d2b0a32ecf31a6f32c83fa8df5923785c9f4a8503b7923597d8a1378a7",
+  "sha256_copied": "0cca61d2b0a32ecf31a6f32c83fa8df5923785c9f4a8503b7923597d8a1378a7"
+ }
+]
