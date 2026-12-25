@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-25T01:22:34+00:00, committed before the probe ran: diag probe fatt-s0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fatt",
+  "arms": {
+   "a": "python fs.py out.jsonl run 20 pose,gap=.03,pose=s990,levels=1 && python fs.py out.jsonl tip 20 notch9 2 990 -8.5 -5.5 1 && python fs.py out.jsonl cnt 20 strip,s=1e-05"
+  },
+  "files": [
+   "bench_cases.py",
+   "bound.py",
+   "bound3.py",
+   "bound4.py",
+   "boxq.py",
+   "bz.py",
+   "cases.py",
+   "drv.py",
+   "form.py",
+   "fs.py",
+   "kern.py",
+   "phi.py",
+   "rigsys.py",
+   "rule4.py",
+   "solve.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b5c5b2ad146b26e4f34818d3ca2ae859bd05fb881e3b41d9c9a3b6ac2a6ecc6a",
+   "seat_commit": "90936dfd64f9d98fe09020cc552595c0a2fd8121",
+   "committed": "2026-12-25T01:22:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
