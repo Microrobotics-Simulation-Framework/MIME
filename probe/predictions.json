@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T01:59:25+00:00, committed before the probe ran: diag probe zatta-m2, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatta",
+  "arms": {
+   "f8s16": "mkdir -p out && python mot.py --ninv 8 --sub 16 --cells 2 --cy -0.54 --out out/f8s16.jsonl",
+   "f8s64": "mkdir -p out && python mot.py --ninv 8 --sub 64 --cells 2 --cy -0.54 --out out/f8s64.jsonl",
+   "g8s16": "mkdir -p out && python mot.py --ninv 8 --sub 16 --cells 2 --cy -0.54 --x0 0.031 --y0 0.047 --out out/g8s16.jsonl",
+   "g8s64": "mkdir -p out && python mot.py --ninv 8 --sub 64 --cells 2 --cy -0.54 --x0 0.031 --y0 0.047 --out out/g8s64.jsonl",
+   "f4s64": "mkdir -p out && python mot.py --ninv 4 --sub 32 --cells 1 --cy -0.54 --out out/f4s64.jsonl",
+   "h8s64": "mkdir -p out && python mot.py --ninv 8 --sub 64 --cells 2 --cy -0.549 --out out/h8s64.jsonl",
+   "k8s64": "mkdir -p out && python mot.py --ninv 8 --sub 64 --cells 2 --cy -0.549 --x0 0.031 --y0 0.047 --out out/k8s64.jsonl",
+   "touch": "mkdir -p out && python cases.py --case two --g 1e-3 1e-5 1e-7 1e-9 0 --ninv 4 8 --full --out out/touch.jsonl"
+  },
+  "files": [
+   "cases.py",
+   "mot.py",
+   "ref.py",
+   "zc.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6dd838cb75c7a64d7fefa12aeb410fbf12fac1ed7db4f395d2c7c80fe45921d3",
+   "seat_commit": "1438c15ee20057a87c267035e6fffc81ff478d74",
+   "committed": "2026-12-25T01:55:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
