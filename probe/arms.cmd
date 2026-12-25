@@ -1,0 +1,11 @@
+cut0	python run.py out/cut0.jsonl cut 0 3
+cut1	python run.py out/cut1.jsonl cut 1 3
+cut2	python run.py out/cut2.jsonl cut 2 3
+des3	python run.py out/des3.jsonl design 3 20
+des4	python run.py out/des4.jsonl design 4 20
+des5	python run.py out/des5.jsonl design 5 20
+des9	python run.py out/des9.jsonl design 9 20
+des10	python run.py out/des10.jsonl design 10 20
+des13	python run.py out/des13.jsonl design 13 20
+des15	python run.py out/des15.jsonl design 15 20
+des18	python run.py out/des18.jsonl design 18 20
