@@ -1,0 +1,12 @@
+v0	python run.py out/v0.jsonl dev 0 12
+v1	python run.py out/v1.jsonl dev 1 12
+v2	python run.py out/v2.jsonl dev 2 12
+v3	python run.py out/v3.jsonl dev 3 12
+v4	python run.py out/v4.jsonl dev 4 12
+v5	python run.py out/v5.jsonl dev 5 12
+v6	python run.py out/v6.jsonl dev 6 12
+v7	python run.py out/v7.jsonl dev 7 12
+v8	python run.py out/v8.jsonl dev 8 12
+v9	python run.py out/v9.jsonl dev 9 12
+v10	python run.py out/v10.jsonl dev 10 12
+v11	python run.py out/v11.jsonl dev 11 12
