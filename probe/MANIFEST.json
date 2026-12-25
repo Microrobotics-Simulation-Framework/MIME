@@ -1,0 +1,17 @@
+[
+ {
+  "path": "bodies.py",
+  "sha256_local": "6741e135007ae55194fb322d46df8af5a7b238eebd5ba236088c944c3f43a158",
+  "sha256_copied": "6741e135007ae55194fb322d46df8af5a7b238eebd5ba236088c944c3f43a158"
+ },
+ {
+  "path": "qc.py",
+  "sha256_local": "662e7ca30120b1ba9d89e0331bf495de538d347b9297b6e256e0ebb07178c88d",
+  "sha256_copied": "662e7ca30120b1ba9d89e0331bf495de538d347b9297b6e256e0ebb07178c88d"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "73ea6604e92f901cd99992334d17fd3517f7733e99eea4b8311d72fbacd9b58c",
+  "sha256_copied": "73ea6604e92f901cd99992334d17fd3517f7733e99eea4b8311d72fbacd9b58c"
+ }
+]
