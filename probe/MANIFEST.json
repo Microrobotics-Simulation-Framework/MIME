@@ -1,0 +1,52 @@
+[
+ {
+  "path": "cases.json",
+  "sha256_local": "5f9c4d93501a3ac394847ffbad796845331e6de444e45ccbf4f32b06199f0d4c",
+  "sha256_copied": "5f9c4d93501a3ac394847ffbad796845331e6de444e45ccbf4f32b06199f0d4c"
+ },
+ {
+  "path": "cs.py",
+  "sha256_local": "8ecd950eb778cbbb994cbd6309d1c681223533a4ff7dd82c1c01f436279b3301",
+  "sha256_copied": "8ecd950eb778cbbb994cbd6309d1c681223533a4ff7dd82c1c01f436279b3301"
+ },
+ {
+  "path": "flu.py",
+  "sha256_local": "4eeb2a9d7e45702c9a5164523de758956952d560bf13bab9bc9a2664a2efe9cf",
+  "sha256_copied": "4eeb2a9d7e45702c9a5164523de758956952d560bf13bab9bc9a2664a2efe9cf"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "b26927932de99e4d845329a8b1de64f4e9ffe12024360939b275fb8bc6fcab14",
+  "sha256_copied": "b26927932de99e4d845329a8b1de64f4e9ffe12024360939b275fb8bc6fcab14"
+ },
+ {
+  "path": "geo3.py",
+  "sha256_local": "f4a948c16782a8aeaf35a5ba0184e84f04672749bf6d76b2c1fe276790109211",
+  "sha256_copied": "f4a948c16782a8aeaf35a5ba0184e84f04672749bf6d76b2c1fe276790109211"
+ },
+ {
+  "path": "law.py",
+  "sha256_local": "1c28a31eb0e4b0573af87e53ea7a53025e63aeba50481eb71581aa2edb79d4d9",
+  "sha256_copied": "1c28a31eb0e4b0573af87e53ea7a53025e63aeba50481eb71581aa2edb79d4d9"
+ },
+ {
+  "path": "law7.py",
+  "sha256_local": "f745e7a613d0aa5f5c802748a748878699cc3e504638fb69a8ee33c833e50b47",
+  "sha256_copied": "f745e7a613d0aa5f5c802748a748878699cc3e504638fb69a8ee33c833e50b47"
+ },
+ {
+  "path": "sf.py",
+  "sha256_local": "142ed5a56d0f1bda7c70bba84cecf170dc35c11eea0c11a51ec8e55097783af1",
+  "sha256_copied": "142ed5a56d0f1bda7c70bba84cecf170dc35c11eea0c11a51ec8e55097783af1"
+ },
+ {
+  "path": "sf3.py",
+  "sha256_local": "8c6ca94e44bdca41259f830779ba5789959bd2616e24aed520dd5fc545ad30bc",
+  "sha256_copied": "8c6ca94e44bdca41259f830779ba5789959bd2616e24aed520dd5fc545ad30bc"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "3d8b0b69f07324a5238e439aaca1b0c3dc8287a06d5b41d092ebce5c4031ab36",
+  "sha256_copied": "3d8b0b69f07324a5238e439aaca1b0c3dc8287a06d5b41d092ebce5c4031ab36"
+ }
+]
