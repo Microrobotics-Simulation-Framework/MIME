@@ -1,0 +1,12 @@
+[
+ {
+  "path": "model.py",
+  "sha256_local": "9842e61d38ad3e468b624d959a3f2e7a686c9e79d560e56e250cde1f3c0945a0",
+  "sha256_copied": "9842e61d38ad3e468b624d959a3f2e7a686c9e79d560e56e250cde1f3c0945a0"
+ },
+ {
+  "path": "sq.py",
+  "sha256_local": "4a070c4c92e6f87a56a67a2fddba49f1a6cf8802908b78d7a7a1f30f2f70908f",
+  "sha256_copied": "4a070c4c92e6f87a56a67a2fddba49f1a6cf8802908b78d7a7a1f30f2f70908f"
+ }
+]
