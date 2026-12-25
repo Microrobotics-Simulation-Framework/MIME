@@ -1,0 +1,27 @@
+t0	python go.py mrhzt out/t0.jsonl 1 0 10 20
+t1	python go.py mrhzt out/t1.jsonl 1 1 11 21
+t2	python go.py mrhzt out/t2.jsonl 1 2 12 22
+t3	python go.py mrhzt out/t3.jsonl 1 3 13 23
+t4	python go.py mrhzt out/t4.jsonl 1 4 14 24
+t5	python go.py mrhzt out/t5.jsonl 1 5 15 25
+t6	python go.py mrhzt out/t6.jsonl 1 6 16 26
+t7	python go.py mrhzt out/t7.jsonl 1 7 17 27
+t8	python go.py mrhzt out/t8.jsonl 1 8 18 28
+t9	python go.py mrhzt out/t9.jsonl 1 9 19 29
+r0	python go.py mrht out/r0.jsonl 1 30 37 44
+r1	python go.py mrht out/r1.jsonl 1 31 38 45
+r2	python go.py mrht out/r2.jsonl 1 32 39 46
+r3	python go.py mrht out/r3.jsonl 1 33 40 47
+r4	python go.py mrht out/r4.jsonl 1 34 41 48
+r5	python go.py mrht out/r5.jsonl 1 35 42 49
+r6	python go.py mrht out/r6.jsonl 1 36 43
+f0	python go.py mrht out/f0.jsonl 1 50 60 70
+f1	python go.py mrht out/f1.jsonl 1 51 61 71
+f2	python go.py mrht out/f2.jsonl 1 52 62 72
+f3	python go.py mrht out/f3.jsonl 1 53 63 73
+f4	python go.py mrht out/f4.jsonl 1 54 64 74
+f5	python go.py mrht out/f5.jsonl 1 55 65 75
+f6	python go.py mrht out/f6.jsonl 1 56 66 76
+f7	python go.py mrht out/f7.jsonl 1 57 67 77
+f8	python go.py mrht out/f8.jsonl 1 58 68 78
+f9	python go.py mrht out/f9.jsonl 1 59 69 79
