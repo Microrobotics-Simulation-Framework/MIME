@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T04:36:29+00:00, committed before the probe ran: diag probe b3att-acc2, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3att",
+  "arms": {
+   "c4": "mkdir -p out && python acc2.py 4 out/acc2_4.jsonl 0.3:0:0:-1 0.3:0:1:0 0.3:10:0:-1 0.45:0:0:-1",
+   "c8": "mkdir -p out && python acc2.py 8 out/acc2_8.jsonl 0.3:0:0:-1 0.3:0:1:0 0.3:10:0:-1 0.45:0:0:-1",
+   "c16": "mkdir -p out && python acc2.py 16 out/acc2_16.jsonl 0.3:0:0:-1 0.3:0:1:0 0.3:10:0:-1 0.45:0:0:-1",
+   "c32a": "mkdir -p out && python acc2.py 32 out/acc2_32a.jsonl 0.3:0:0:-1 0.3:0:1:0",
+   "c32b": "mkdir -p out && python acc2.py 32 out/acc2_32b.jsonl 0.3:10:0:-1 0.45:0:0:-1"
+  },
+  "files": [
+   "acc2.py",
+   "b3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b87ea9e05640bf040a93b46da122c7567118d801d33e92bba954790e11a08bf2",
+   "seat_commit": "18035741f301d8edf1a459a359ab67310691801d",
+   "committed": "2026-12-25T04:36:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
