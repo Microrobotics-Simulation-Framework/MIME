@@ -1,0 +1,91 @@
+{
+ "written": "2026-12-25T12:47:31+00:00, committed before the probe ran: diag probe carry2-i, 37 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "carry2",
+  "arms": {
+   "nd1_30": "python fp.py nd1_30 a=.12 b=.12 mu=.0007 rhob=5 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=30 th=.9 close=1",
+   "nd1_60": "python fp.py nd1_60 a=.12 b=.12 mu=.0007 rhob=5 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=60 th=.9 close=1",
+   "nd1_120": "python fp.py nd1_120 a=.12 b=.12 mu=.0007 rhob=5 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=120 th=.9 close=1",
+   "nd2_15": "python fp.py nd2_15 a=.12 b=.12 mu=.0007 rhob=5 V=0.03 turns=2 x0=0.37 y0=0.37 spt=15 th=.9 close=1",
+   "nd2_30": "python fp.py nd2_30 a=.12 b=.12 mu=.0007 rhob=5 V=0.03 turns=2 x0=0.37 y0=0.37 spt=30 th=.9 close=1",
+   "nd2_60": "python fp.py nd2_60 a=.12 b=.12 mu=.0007 rhob=5 V=0.03 turns=2 x0=0.37 y0=0.37 spt=60 th=.9 close=1",
+   "nd2_120": "python fp.py nd2_120 a=.12 b=.12 mu=.0007 rhob=5 V=0.03 turns=2 x0=0.37 y0=0.37 spt=120 th=.9 close=1",
+   "nd2_240": "python fp.py nd2_240 a=.12 b=.12 mu=.0007 rhob=5 V=0.03 turns=2 x0=0.37 y0=0.37 spt=240 th=.9 close=1",
+   "nd2_h": "python fp.py nd2_h a=.12 b=.12 mu=.0007 rhob=5 V=.03 turns=2 x0=.37 y0=.37 spt=60 th=.9 close=1 n=48",
+   "nd2_c": "python fp.py nd2_c a=.12 b=.12 mu=.0007 rhob=5 V=.03 turns=2 x0=.37 y0=.37 spt=60 th=.9 close=1 n=12",
+   "ne1_30": "python fp.py ne1_30 a=.22 b=.09 mu=.00045 rhob=10 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=30 th=.9 close=1",
+   "ne1_60": "python fp.py ne1_60 a=.22 b=.09 mu=.00045 rhob=10 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=60 th=.9 close=1",
+   "ne1_120": "python fp.py ne1_120 a=.22 b=.09 mu=.00045 rhob=10 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=120 th=.9 close=1",
+   "ne2_15": "python fp.py ne2_15 a=.22 b=.09 mu=.00045 rhob=10 V=0.03 turns=2 x0=0.37 y0=0.37 spt=15 th=.9 close=1",
+   "ne2_30": "python fp.py ne2_30 a=.22 b=.09 mu=.00045 rhob=10 V=0.03 turns=2 x0=0.37 y0=0.37 spt=30 th=.9 close=1",
+   "ne2_60": "python fp.py ne2_60 a=.22 b=.09 mu=.00045 rhob=10 V=0.03 turns=2 x0=0.37 y0=0.37 spt=60 th=.9 close=1",
+   "ne2_120": "python fp.py ne2_120 a=.22 b=.09 mu=.00045 rhob=10 V=0.03 turns=2 x0=0.37 y0=0.37 spt=120 th=.9 close=1",
+   "ne2_240": "python fp.py ne2_240 a=.22 b=.09 mu=.00045 rhob=10 V=0.03 turns=2 x0=0.37 y0=0.37 spt=240 th=.9 close=1",
+   "ne2_h": "python fp.py ne2_h a=.22 b=.09 mu=.00045 rhob=10 V=.03 turns=2 x0=.37 y0=.37 spt=60 th=.9 close=1 n=48",
+   "ne2_c": "python fp.py ne2_c a=.22 b=.09 mu=.00045 rhob=10 V=.03 turns=2 x0=.37 y0=.37 spt=60 th=.9 close=1 n=12",
+   "nf1_30": "python fp.py nf1_30 a=.17 b=.14 mu=.0003 rhob=3 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=30 th=.9 close=1",
+   "nf1_60": "python fp.py nf1_60 a=.17 b=.14 mu=.0003 rhob=3 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=60 th=.9 close=1",
+   "nf1_120": "python fp.py nf1_120 a=.17 b=.14 mu=.0003 rhob=3 V=0.0075 turns=5 x0=0.42 y0=0.42 spt=120 th=.9 close=1",
+   "nf2_15": "python fp.py nf2_15 a=.17 b=.14 mu=.0003 rhob=3 V=0.03 turns=2 x0=0.37 y0=0.37 spt=15 th=.9 close=1",
+   "nf2_30": "python fp.py nf2_30 a=.17 b=.14 mu=.0003 rhob=3 V=0.03 turns=2 x0=0.37 y0=0.37 spt=30 th=.9 close=1",
+   "nf2_60": "python fp.py nf2_60 a=.17 b=.14 mu=.0003 rhob=3 V=0.03 turns=2 x0=0.37 y0=0.37 spt=60 th=.9 close=1",
+   "nf2_120": "python fp.py nf2_120 a=.17 b=.14 mu=.0003 rhob=3 V=0.03 turns=2 x0=0.37 y0=0.37 spt=120 th=.9 close=1",
+   "nf2_240": "python fp.py nf2_240 a=.17 b=.14 mu=.0003 rhob=3 V=0.03 turns=2 x0=0.37 y0=0.37 spt=240 th=.9 close=1",
+   "nf2_h": "python fp.py nf2_h a=.17 b=.14 mu=.0003 rhob=3 V=.03 turns=2 x0=.37 y0=.37 spt=60 th=.9 close=1 n=48",
+   "nf2_c": "python fp.py nf2_c a=.17 b=.14 mu=.0003 rhob=3 V=.03 turns=2 x0=.37 y0=.37 spt=60 th=.9 close=1 n=12",
+   "v00": "python fp.py v00 a=.12 b=.12 pin=0 V=0.06 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=60 spt=60 th=.9 close=1 , a=.22 b=.09 pin=0 V=0.06 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=60 spt=60 th=.9 close=1",
+   "v10": "python fp.py v10 a=.12 b=.12 pin=1 V=0.06 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=60 spt=60 th=.9 close=1 , a=.22 b=.09 pin=1 V=0.06 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=60 spt=60 th=.9 close=1",
+   "v01": "python fp.py v01 a=.12 b=.12 pin=0 V=0.12 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=30 spt=60 th=.9 close=1 , a=.22 b=.09 pin=0 V=0.12 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=30 spt=60 th=.9 close=1",
+   "v11": "python fp.py v11 a=.12 b=.12 pin=1 V=0.12 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=30 spt=60 th=.9 close=1 , a=.22 b=.09 pin=1 V=0.12 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=30 spt=60 th=.9 close=1",
+   "v02": "python fp.py v02 a=.12 b=.12 pin=0 V=0.3 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=60 spt=300 th=.9 close=1 , a=.22 b=.09 pin=0 V=0.3 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=60 spt=300 th=.9 close=1",
+   "v12": "python fp.py v12 a=.12 b=.12 pin=1 V=0.3 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=60 spt=300 th=.9 close=1 , a=.22 b=.09 pin=1 V=0.3 ang=.7854 x0=.3 y0=.3 rhob=5 mu=7e-4 steps=60 spt=300 th=.9 close=1",
+   "mom": "python fp.py mom a=0.12 b=0.12 rhob=0.1 mu=0.0007 pin=0 V=.06 x0=.5 y0=.5 steps=10 spt=60 wall=0 th=.9 close=1 , a=0.12 b=0.12 rhob=0.1 mu=7e-06 pin=0 V=.06 x0=.5 y0=.5 steps=10 spt=60 wall=0 th=.9 close=1 , a=0.12 b=0.12 rhob=5 mu=0.0007 pin=0 V=.06 x0=.5 y0=.5 steps=10 spt=60 wall=0 th=.9 close=1 , a=0.12 b=0.12 rhob=5 mu=7e-06 pin=0 V=.06 x0=.5 y0=.5 steps=10 spt=60 wall=0 th=.9 close=1 , a=0.22 b=0.09 rhob=0.1 mu=0.0007 pin=0 V=.06 x0=.5 y0=.5 steps=10 spt=60 wall=0 th=.9 close=1 , a=0.22 b=0.09 rhob=0.1 mu=7e-06 pin=0 V=.06 x0=.5 y0=.5 steps=10 spt=60 wall=0 th=.9 close=1 , a=0.22 b=0.09 rhob=5 mu=0.0007 pin=0 V=.06 x0=.5 y0=.5 steps=10 spt=60 wall=0 th=.9 close=1 , a=0.22 b=0.09 rhob=5 mu=7e-06 pin=0 V=.06 x0=.5 y0=.5 steps=10 spt=60 wall=0 th=.9 close=1"
+  },
+  "files": [
+   "cut2d.py",
+   "fp.py",
+   "lm.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "096a4c2569b723834cf5563ef417ced745d71c9cb742dfbcd57960f8b62f5c7b",
+   "seat_commit": "1116cb54fdbcccff7d94dbc751c149f3c4f0c963",
+   "committed": "2026-12-25T12:47:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
