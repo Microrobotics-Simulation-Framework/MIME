@@ -1,0 +1,11 @@
+v-N32-s24-S-n20	python -B -W ignore d2.py N=32,steps=24,rule=S,n=20,it=6 out/v-N32-s24-S-n20.json
+v-N32-s48-S-n20	python -B -W ignore d2.py N=32,steps=48,rule=S,n=20,it=6 out/v-N32-s48-S-n20.json
+v-N32-s96-S-n20	python -B -W ignore d2.py N=32,steps=96,rule=S,n=20,it=6 out/v-N32-s96-S-n20.json
+v-N32-s48-S-n30	python -B -W ignore d2.py N=32,steps=48,rule=S,n=30,it=6 out/v-N32-s48-S-n30.json
+v-N32-s96-S-n30	python -B -W ignore d2.py N=32,steps=96,rule=S,n=30,it=6 out/v-N32-s96-S-n30.json
+v-N32-s48-M-n20	python -B -W ignore d2.py N=32,steps=48,rule=M,n=20,it=6 out/v-N32-s48-M-n20.json
+v-N32-s96-M-n20	python -B -W ignore d2.py N=32,steps=96,rule=M,n=20,it=6 out/v-N32-s96-M-n20.json
+v-N64-s24-S-n20	python -B -W ignore d2.py N=64,steps=24,rule=S,n=20,it=6 out/v-N64-s24-S-n20.json
+v-N64-s48-S-n20	python -B -W ignore d2.py N=64,steps=48,rule=S,n=20,it=6 out/v-N64-s48-S-n20.json
+v-N64-s48-M-n20	python -B -W ignore d2.py N=64,steps=48,rule=M,n=20,it=6 out/v-N64-s48-M-n20.json
+v-N64-s96-S-n16	python -B -W ignore d2.py N=64,steps=96,rule=S,n=16,it=6 out/v-N64-s96-S-n16.json
