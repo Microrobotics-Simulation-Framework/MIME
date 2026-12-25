@@ -1,0 +1,8 @@
+w_spd_h
+w_spd_d
+w_spd_s
+w_spd_w
+w_spe_h
+w_spe_d
+w_spe_s
+w_spe_w
