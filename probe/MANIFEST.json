@@ -1,0 +1,52 @@
+[
+ {
+  "path": "boxrig.py",
+  "sha256_local": "39df87763810755d7c063eb920ed4a4f423dd7d92e0d119defce931787a3aba2",
+  "sha256_copied": "39df87763810755d7c063eb920ed4a4f423dd7d92e0d119defce931787a3aba2"
+ },
+ {
+  "path": "chain.py",
+  "sha256_local": "a22807d6c913e2e4221d27ad019c9ca01a121d730aab55f1356d21c45c5042c9",
+  "sha256_copied": "a22807d6c913e2e4221d27ad019c9ca01a121d730aab55f1356d21c45c5042c9"
+ },
+ {
+  "path": "cnt.py",
+  "sha256_local": "0aa91cf7a9ceb7f6f47836d3a0bb3652c5a816e6b6e1d6e846f7d71b208d434d",
+  "sha256_copied": "0aa91cf7a9ceb7f6f47836d3a0bb3652c5a816e6b6e1d6e846f7d71b208d434d"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "11bb9e20ffd3767850fd4e26a6944c596c983c31ec72075d6d23ddbfccedb7d2",
+  "sha256_copied": "11bb9e20ffd3767850fd4e26a6944c596c983c31ec72075d6d23ddbfccedb7d2"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b",
+  "sha256_copied": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b"
+ },
+ {
+  "path": "graph.py",
+  "sha256_local": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc",
+  "sha256_copied": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e",
+  "sha256_copied": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e"
+ },
+ {
+  "path": "move.py",
+  "sha256_local": "274ec8c54fc6600b2385aca77fdf328c2b2bffeb85a51f60d0ddc80316e41c11",
+  "sha256_copied": "274ec8c54fc6600b2385aca77fdf328c2b2bffeb85a51f60d0ddc80316e41c11"
+ },
+ {
+  "path": "rigs.py",
+  "sha256_local": "257d86d0caa08cb0095a31569e86f305d29989d4370569e5459d6ad4389e7522",
+  "sha256_copied": "257d86d0caa08cb0095a31569e86f305d29989d4370569e5459d6ad4389e7522"
+ },
+ {
+  "path": "score.py",
+  "sha256_local": "26edccf8d87db58c7dd98ad8fdb72d46aee748a8a34a536ef36ab65bf96c3ea3",
+  "sha256_copied": "26edccf8d87db58c7dd98ad8fdb72d46aee748a8a34a536ef36ab65bf96c3ea3"
+ }
+]
