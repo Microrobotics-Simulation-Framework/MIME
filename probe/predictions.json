@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T10:55:43+00:00, committed before the probe ran: diag probe carry2-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "carry2",
+  "arms": {
+   "s0": "python lm.py s0 a=.12 b=.12 V=.03 x0=.37 y0=.37 turns=2 spt=60 close=1 , a=.12 b=.12 V=.03 x0=.37 y0=.37 turns=2 spt=60 keep=1 , a=.12 b=.12 V=.03 x0=.37 y0=.37 turns=2 spt=60"
+  },
+  "files": [
+   "cut2d.py",
+   "lm.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ade1026b241f24aa2a36e3c432f1111aa94aba71b345caa4226ef636b7668201",
+   "seat_commit": "f96d3e7c7974b762f21d1d06966728172a260a6a",
+   "committed": "2026-12-25T10:55:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
