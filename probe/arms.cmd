@@ -1,0 +1,3 @@
+tsp0a	python fe.py ./ soft_box_.1_10_10 && python go.py o.jsonl ./ 'P soft_box_.1_10_10 2 0 4 / P soft_box_.1_10_10 1 0 4 / P soft_box_.1_10_10 1 0.23 4 / P soft_box_.1_10_10 1 0.41 4 / P soft_box_.1_10_10 1 0 4 bad'
+trz3	python fe.py ./ thin_.3_.4_50 && python go.py o.jsonl ./ 'Z thin_.3_.4_50 2 0 1 / Z thin_.3_.4_50 1 0 1 / Z thin_.3_.4_50 1 0.23 1 / Z thin_.3_.4_50 1 0.41 1 / Z thin_.3_.4_50 0.5 0 1 / Z thin_.3_.4_50 0.5 0.23 1 / Z thin_.3_.4_50 .5 0 1 bad / Z thin_.3_.4_50 .35 0 1'
+tlz3away	python slope.py o.jsonl 'Z .3 away 1 0.01 / Z .3 away 1 -0.0137 / Z .3 away 1 0.0213 / Z .3 away .5 0.01 / Z .3 away 1 0.01 14'
