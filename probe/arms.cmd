@@ -1,0 +1,8 @@
+uPs0	python gr.py g.jsonl 'P 1 0'
+uPe0	python gr.py g.jsonl 'P 1 0 ev'
+uPs1	python gr.py g.jsonl 'P 1 1'
+uPe1	python gr.py g.jsonl 'P 1 1 ev'
+uZs0	python gr.py g.jsonl 'Z 1 0'
+uZe0	python gr.py g.jsonl 'Z 1 0 ev'
+uZs1	python gr.py g.jsonl 'Z 1 1'
+uZe1	python gr.py g.jsonl 'Z 1 1 ev'
