@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T01:34:20+00:00, committed before the probe ran: diag probe bkick-q11, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "code",
+  "arms": {
+   "dtc": "mkdir -p out && python many.py \"out/dt_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=960 dt=0.003125\" \"out/dt_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=960 dt=0.003125\" \"out/dt_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=960 dt=0.003125\" \"out/dt_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=960 dt=0.003125\" \"out/dt_corner_k3_o0.json shape=corner k=3 origin=0 t0=4 n=960 dt=0.003125\" \"out/dt_corner_k3_o1.json shape=corner k=3 origin=1 t0=4 n=960 dt=0.003125\"",
+   "dqc": "mkdir -p out && python many.py \"out/dq_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=1920 dt=0.0015625\" \"out/dq_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=1920 dt=0.0015625\" \"out/dq_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=1920 dt=0.0015625\" \"out/dq_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=1920 dt=0.0015625\"",
+   "muc": "mkdir -p out && python many.py \"out/mu_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=480 mu=1.0\" \"out/mu_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=480 mu=1.0\" \"out/mu_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=480 mu=1.0\" \"out/mu_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=480 mu=1.0\" \"out/mu_corner_k3_o0.json shape=corner k=3 origin=0 t0=4 n=480 mu=1.0\" \"out/mu_corner_k3_o1.json shape=corner k=3 origin=1 t0=4 n=480 mu=1.0\"",
+   "plc": "mkdir -p out && python many.py \"out/pl_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=480 plant=0.001 check=4\" \"out/pl_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=480 plant=0.001 check=4\" \"out/pl_corner_k1_o2.json shape=corner k=1 origin=2 t0=4 n=480 plant=0.001 check=4\" \"out/pl_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=480 plant=0.001 check=4\" \"out/pl_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=480 plant=0.001 check=4\" \"out/pl_corner_k2_o2.json shape=corner k=2 origin=2 t0=4 n=480 plant=0.001 check=4\"",
+   "pmc": "mkdir -p out && python many.py \"out/pm_corner_k3_o0.json shape=corner k=3 origin=0 t0=4 n=480 plant=0.001 check=4 every=2\" \"out/pm_corner_k3_o1.json shape=corner k=3 origin=1 t0=4 n=480 plant=0.001 check=4 every=2\" \"out/pm_corner_k3_o2.json shape=corner k=3 origin=2 t0=4 n=480 plant=0.001 check=4 every=2\"",
+   "ngc": "mkdir -p out && python many.py \"out/ng_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=480 ng=11\" \"out/ng_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=480 ng=11\" \"out/ng_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=480 ng=11\" \"out/ng_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=480 ng=11\" \"out/ng_corner_k3_o0.json shape=corner k=3 origin=0 t0=4 n=480 ng=11\" \"out/ng_corner_k3_o1.json shape=corner k=3 origin=1 t0=4 n=480 ng=11\"",
+   "stc": "mkdir -p out && python many.py \"out/st_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=480 stepped=1\" \"out/st_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=480 stepped=1\" \"out/st_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=480 stepped=1\" \"out/st_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=480 stepped=1\" \"out/st_corner_k3_o0.json shape=corner k=3 origin=0 t0=4 n=480 stepped=1\" \"out/st_corner_k3_o1.json shape=corner k=3 origin=1 t0=4 n=480 stepped=1\"",
+   "dec": "mkdir -p out && python many.py \"out/de_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=480 deaths=1\" \"out/de_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=480 deaths=1\" \"out/de_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=480 deaths=1\" \"out/de_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=480 deaths=1\"",
+   "dfc": "mkdir -p out && python many.py \"out/df_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=960 deaths=1 dt=0.003125\" \"out/df_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=960 deaths=1 dt=0.003125\" \"out/df_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=960 deaths=1 dt=0.003125\" \"out/df_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=960 deaths=1 dt=0.003125\"",
+   "dlc": "mkdir -p out && python many.py \"out/dl_corner_k1_o0.json shape=corner k=1 origin=0 t0=4 n=480 delta=0.0003\" \"out/dl_corner_k1_o1.json shape=corner k=1 origin=1 t0=4 n=480 delta=0.0003\" \"out/dl_corner_k2_o0.json shape=corner k=2 origin=0 t0=4 n=480 delta=0.0003\" \"out/dl_corner_k2_o1.json shape=corner k=2 origin=1 t0=4 n=480 delta=0.0003\" \"out/dl_corner_k3_o0.json shape=corner k=3 origin=0 t0=4 n=480 delta=0.0003\" \"out/dl_corner_k3_o1.json shape=corner k=3 origin=1 t0=4 n=480 delta=0.0003\""
+  },
+  "files": [
+   "cutk.py",
+   "many.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3d4274287919546cde6d1af63d5f686f410c55270229015b6b5c6a87a3b78ef2",
+   "seat_commit": "1d13e4a5c4b228bec4d2dc6f7057e054cefe520b",
+   "committed": "2026-12-25T01:15:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
