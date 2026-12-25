@@ -1,0 +1,91 @@
+{
+ "written": "2026-12-25T00:01:48+00:00, committed before the probe ran: diag probe iboth-m1, 31 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mot",
+  "arms": {
+   "m-slide_on_1.0_0.001": "python -B mv.py out/slide_on_w1.0_d0.001.json case=slide rule=on w=1.0 off=0.00513 dt=0.001 g=0.01 V=1.0 rho=0.01",
+   "m-slide_on_-1.0_0.001": "python -B mv.py out/slide_on_w-1.0_d0.001.json case=slide rule=on w=-1.0 off=-0.01513 dt=0.001 g=0.01 V=1.0 rho=0.01",
+   "m-slide_off_1.0_0.001": "python -B mv.py out/slide_off_w1.0_d0.001.json case=slide rule=off w=1.0 off=0.00513 dt=0.001 g=0.01 V=1.0 rho=0.01",
+   "m-slide_off_-1.0_0.001": "python -B mv.py out/slide_off_w-1.0_d0.001.json case=slide rule=off w=-1.0 off=-0.01513 dt=0.001 g=0.01 V=1.0 rho=0.01",
+   "m-slide_on_0.0_0.001": "python -B mv.py out/slide_on_w0.0_d0.001.json case=slide rule=on w=0.0 off=0.37 dt=0.001 g=0.01 V=1.0 rho=0.01",
+   "m-slide_on_1.0_0.0005": "python -B mv.py out/slide_on_w1.0_d0.0005.json case=slide rule=on w=1.0 off=0.00513 dt=0.0005 g=0.01 V=1.0 rho=0.01",
+   "m-slide_on_-1.0_0.0005": "python -B mv.py out/slide_on_w-1.0_d0.0005.json case=slide rule=on w=-1.0 off=-0.01513 dt=0.0005 g=0.01 V=1.0 rho=0.01",
+   "m-slide_off_1.0_0.0005": "python -B mv.py out/slide_off_w1.0_d0.0005.json case=slide rule=off w=1.0 off=0.00513 dt=0.0005 g=0.01 V=1.0 rho=0.01",
+   "m-slide_off_-1.0_0.0005": "python -B mv.py out/slide_off_w-1.0_d0.0005.json case=slide rule=off w=-1.0 off=-0.01513 dt=0.0005 g=0.01 V=1.0 rho=0.01",
+   "m-slide_on_0.0_0.0005": "python -B mv.py out/slide_on_w0.0_d0.0005.json case=slide rule=on w=0.0 off=0.37 dt=0.0005 g=0.01 V=1.0 rho=0.01",
+   "m-slide_on_1.0_0.00025": "python -B mv.py out/slide_on_w1.0_d0.00025.json case=slide rule=on w=1.0 off=0.00513 dt=0.00025 g=0.01 V=1.0 rho=0.01",
+   "m-slide_on_-1.0_0.00025": "python -B mv.py out/slide_on_w-1.0_d0.00025.json case=slide rule=on w=-1.0 off=-0.01513 dt=0.00025 g=0.01 V=1.0 rho=0.01",
+   "m-slide_off_1.0_0.00025": "python -B mv.py out/slide_off_w1.0_d0.00025.json case=slide rule=off w=1.0 off=0.00513 dt=0.00025 g=0.01 V=1.0 rho=0.01",
+   "m-slide_off_-1.0_0.00025": "python -B mv.py out/slide_off_w-1.0_d0.00025.json case=slide rule=off w=-1.0 off=-0.01513 dt=0.00025 g=0.01 V=1.0 rho=0.01",
+   "m-slide_on_0.0_0.00025": "python -B mv.py out/slide_on_w0.0_d0.00025.json case=slide rule=on w=0.0 off=0.37 dt=0.00025 g=0.01 V=1.0 rho=0.01",
+   "m-press_on_1.0_0.001": "python -B mv.py out/press_on_w1.0_d0.001.json case=press rule=on w=1.0 off=0.00513 dt=0.001 g=0.015 V=0.5 rho=1.0",
+   "m-press_on_-1.0_0.001": "python -B mv.py out/press_on_w-1.0_d0.001.json case=press rule=on w=-1.0 off=-0.01513 dt=0.001 g=0.015 V=0.5 rho=1.0",
+   "m-press_off_1.0_0.001": "python -B mv.py out/press_off_w1.0_d0.001.json case=press rule=off w=1.0 off=0.00513 dt=0.001 g=0.015 V=0.5 rho=1.0",
+   "m-press_off_-1.0_0.001": "python -B mv.py out/press_off_w-1.0_d0.001.json case=press rule=off w=-1.0 off=-0.01513 dt=0.001 g=0.015 V=0.5 rho=1.0",
+   "m-press_on_0.0_0.001": "python -B mv.py out/press_on_w0.0_d0.001.json case=press rule=on w=0.0 off=0.37 dt=0.001 g=0.015 V=0.5 rho=1.0",
+   "m-press_on_1.0_0.0005": "python -B mv.py out/press_on_w1.0_d0.0005.json case=press rule=on w=1.0 off=0.00513 dt=0.0005 g=0.015 V=0.5 rho=1.0",
+   "m-press_on_-1.0_0.0005": "python -B mv.py out/press_on_w-1.0_d0.0005.json case=press rule=on w=-1.0 off=-0.01513 dt=0.0005 g=0.015 V=0.5 rho=1.0",
+   "m-press_off_1.0_0.0005": "python -B mv.py out/press_off_w1.0_d0.0005.json case=press rule=off w=1.0 off=0.00513 dt=0.0005 g=0.015 V=0.5 rho=1.0",
+   "m-press_off_-1.0_0.0005": "python -B mv.py out/press_off_w-1.0_d0.0005.json case=press rule=off w=-1.0 off=-0.01513 dt=0.0005 g=0.015 V=0.5 rho=1.0",
+   "m-press_on_0.0_0.0005": "python -B mv.py out/press_on_w0.0_d0.0005.json case=press rule=on w=0.0 off=0.37 dt=0.0005 g=0.015 V=0.5 rho=1.0",
+   "m-press_on_1.0_0.00025": "python -B mv.py out/press_on_w1.0_d0.00025.json case=press rule=on w=1.0 off=0.00513 dt=0.00025 g=0.015 V=0.5 rho=1.0",
+   "m-press_on_-1.0_0.00025": "python -B mv.py out/press_on_w-1.0_d0.00025.json case=press rule=on w=-1.0 off=-0.01513 dt=0.00025 g=0.015 V=0.5 rho=1.0",
+   "m-press_off_1.0_0.00025": "python -B mv.py out/press_off_w1.0_d0.00025.json case=press rule=off w=1.0 off=0.00513 dt=0.00025 g=0.015 V=0.5 rho=1.0",
+   "m-press_off_-1.0_0.00025": "python -B mv.py out/press_off_w-1.0_d0.00025.json case=press rule=off w=-1.0 off=-0.01513 dt=0.00025 g=0.015 V=0.5 rho=1.0",
+   "m-press_on_0.0_0.00025": "python -B mv.py out/press_on_w0.0_d0.00025.json case=press rule=on w=0.0 off=0.37 dt=0.00025 g=0.015 V=0.5 rho=1.0",
+   "zero-on": "python -B mv.py out/zero_on.json case=press rule=on w=-1 off=-.002 dt=.001 g=.015 V=.5 n=4"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "motion.py",
+   "mv.py",
+   "place.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "04b2557206ef27d14dc865d060aeeb642cbc96c78fff01e0485ef62c1242f1e5",
+   "seat_commit": "fd92789566ce0d5df41bdd4a9fc470a77be348c6",
+   "committed": "2026-12-25T00:01:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
