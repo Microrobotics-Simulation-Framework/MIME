@@ -1,0 +1,12 @@
+h0p7w0p1	python -W ignore fld2.py out/h0p7w0p1.json hole 0.7 1,0.3,0.1 0,2,4,6
+h0p7w0p01	python -W ignore fld2.py out/h0p7w0p01.json hole 0.7 0.03,0.01 0,2,4,6
+h0p7w0p0001	python -W ignore fld2.py out/h0p7w0p0001.json hole 0.7 0.001,0.0001 0,2,4,6
+h1p0w0p1	python -W ignore fld2.py out/h1p0w0p1.json hole 1.0 1,0.3,0.1 0,2,4,6
+h1p0w0p01	python -W ignore fld2.py out/h1p0w0p01.json hole 1.0 0.03,0.01 0,2,4,6
+h1p0w0p0001	python -W ignore fld2.py out/h1p0w0p0001.json hole 1.0 0.001,0.0001 0,2,4,6
+s0p7w0p1	python -W ignore fld2.py out/s0p7w0p1.json slit 0.7 1,0.3,0.1 0,2
+s0p7w0p01	python -W ignore fld2.py out/s0p7w0p01.json slit 0.7 0.03,0.01 0,2
+s0p7w0p0001	python -W ignore fld2.py out/s0p7w0p0001.json slit 0.7 0.001,0.0001 0,2
+s1p0w0p1	python -W ignore fld2.py out/s1p0w0p1.json slit 1.0 1,0.3,0.1 0,2
+s1p0w0p01	python -W ignore fld2.py out/s1p0w0p01.json slit 1.0 0.03,0.01 0,2
+s1p0w0p0001	python -W ignore fld2.py out/s1p0w0p0001.json slit 1.0 0.001,0.0001 0,2
