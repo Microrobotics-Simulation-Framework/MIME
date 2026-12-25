@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-25T14:30:51+00:00, committed before the probe ran: diag probe zatt-r6, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatt",
+  "arms": {
+   "r0": "python runr.py out.json \"spin_0.1@1000 0 4 .02/spin_0.1@1000 0 5 .01\"",
+   "r1": "python runr.py out.json \"spin_0.1@10000 0 4 .02/spin_0.1@10000 0 5 .01\"",
+   "r2": "python runr.py out.json \"spin_0.1@100000 0 4 .02/spin_0.1@100000 0 5 .01\"",
+   "r3": "python runr.py out.json \"bit_0.1@1000 0 4 .02/bit_0.1@1000 0 5 .01\"",
+   "r4": "python runr.py out.json \"bit_0.1@10000 0 4 .02/bit_0.1@10000 0 5 .01\"",
+   "r5": "python runr.py out.json \"bit_0.1@100000 0 4 .02/bit_0.1@100000 0 5 .01\"",
+   "r6": "python runr.py out.json \"free_0.3@1000 0 4 .02/free_0.3@1000 0 5 .01\"",
+   "r7": "python runr.py out.json \"free_0.3@10000 0 4 .02/free_0.3@10000 0 5 .01\"",
+   "r8": "python runr.py out.json \"free_0.3@100000 0 4 .02/free_0.3@100000 0 5 .01\""
+  },
+  "files": [
+   "geom.py",
+   "ref.py",
+   "runr.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bd883b547b27956066d5db94c775f48ef38bdab791d2b4e2d5f66d784e5162aa",
+   "seat_commit": "4b3261028dd311e2fa3adc5ddb769eafe763a12e",
+   "committed": "2026-12-25T14:30:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
