@@ -1,0 +1,12 @@
+body0	python run2.py body 30 500 out_body0.json
+body1	python run2.py body 31 500 out_body1.json
+small0	python run2.py small 30 500 out_small0.json
+small1	python run2.py small 31 500 out_small1.json
+film0	python run2.py film 30 500 out_film0.json
+film1	python run2.py film 31 500 out_film1.json
+tipc0	python run2.py tipc 30 500 out_tipc0.json
+tipc1	python run2.py tipc 31 500 out_tipc1.json
+tipb0	python run2.py tipb 30 500 out_tipb0.json
+tipb1	python run2.py tipb 31 500 out_tipb1.json
+tipfar0	python run2.py tipfar 30 500 out_tipfar0.json
+tipfar1	python run2.py tipfar 31 500 out_tipfar1.json
