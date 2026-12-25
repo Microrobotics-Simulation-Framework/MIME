@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-25T16:17:02+00:00, committed before the probe ran: diag probe zsatt-m1, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "m00": "python move.py out.json \"side_0 2100 F 0.5 0.02 100 12 0/side_0 2100 F 0.5 0.02 100 12 0.37\"",
+   "m01": "python move.py out.json \"side_0 2100 F 0.5 0.02 1000 12 0/side_0 2100 F 0.5 0.02 1000 12 0.37\"",
+   "m02": "python move.py out.json \"side_0 2100 F 0.5 0.005 100 12 0/side_0 2100 F 0.5 0.005 100 12 0.37\"",
+   "m03": "python move.py out.json \"side_0 2100 F 0.5 0.005 1000 12 0/side_0 2100 F 0.5 0.005 1000 12 0.37\"",
+   "m04": "python move.py out.json \"side_0 2100 F 0.5 0.00125 100 12 0/side_0 2100 F 0.5 0.00125 100 12 0.37\"",
+   "m05": "python move.py out.json \"side_0 2100 F 0.5 0.00125 1000 12 0/side_0 2100 F 0.5 0.00125 1000 12 0.37\"",
+   "m06": "python move.py out.json \"side_0 2100 F 0.5 0.0003125 100 12 0/side_0 2100 F 0.5 0.0003125 100 12 0.37\"",
+   "m07": "python move.py out.json \"side_0 2100 F 0.5 0.0003125 1000 12 0/side_0 2100 F 0.5 0.0003125 1000 12 0.37\"",
+   "m08": "python move.py out.json \"side_0 2100 F 0.5 7.8125e-05 100 12 0/side_0 2100 F 0.5 7.8125e-05 100 12 0.37\"",
+   "m09": "python move.py out.json \"side_0 2100 F 0.5 7.8125e-05 1000 12 0/side_0 2100 F 0.5 7.8125e-05 1000 12 0.37\"",
+   "m10": "python move.py out.json \"slide_0 2111 F 1 0.02 1000 12 0/slide_0 2111 F 1 0.005 1000 12 0/slide_0 2111 F 1 0.00125 1000 12 0/slide_0 2111 F 1 0.0003125 1000 12 0/slide_0 2111 F 1 7.8125e-05 1000 12 0\"",
+   "m11": "python move.py out.json \"tip_0 2100 F 1 0.02 1000 12 0/tip_0 2100 F 1 0.005 1000 12 0/tip_0 2100 F 1 0.00125 1000 12 0/tip_0 2100 F 1 0.0003125 1000 12 0/tip_0 2100 F 1 7.8125e-05 1000 12 0\""
+  },
+  "files": [
+   "fl.py",
+   "form.py",
+   "geom.py",
+   "jets.py",
+   "kick.py",
+   "move.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1d842543ab7b1901cd583d845be33e598b60646d43f01ce3dc2e1f7224d9574e",
+   "seat_commit": "3af133f809514ea298af16f1f90baf1823100118",
+   "committed": "2026-12-25T16:16:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
