@@ -1,0 +1,10 @@
+r4propx-k16	python march.py kick 16 0
+r4propx-c16	python march.py kick 16 0.2
+r4propx-k32	python march.py kick 32 0
+r4propx-c32	python march.py kick 32 0.2
+r4propx-m16a	python march.py march 16 20
+r4propx-m16b	python march.py march 16 40
+r4propx-m16c	python march.py march 16 80
+r4propx-m24a	python march.py march 24 20
+r4propx-m24b	python march.py march 24 40
+r4propx-m32a	python march.py march 32 20

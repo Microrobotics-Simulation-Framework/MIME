@@ -1,0 +1,10 @@
+r4propx-k16
+r4propx-c16
+r4propx-k32
+r4propx-c32
+r4propx-m16a
+r4propx-m16b
+r4propx-m16c
+r4propx-m24a
+r4propx-m24b
+r4propx-m32a
