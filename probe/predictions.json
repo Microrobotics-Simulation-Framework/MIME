@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T12:11:01+00:00, committed before the probe ran: diag probe side-a0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "side",
+  "arms": {
+   "one": "mkdir -p out && python run.py win comb 0 1 1000 P,Q,Qo 7 1 && python run.py stat disc 0 1 P,Q 1,2"
+  },
+  "files": [
+   "bo.py",
+   "mo.py",
+   "run.py",
+   "sd.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1a4791d5892e62bc5bcb591a1fa35f8c4f15ce20480ad9bfec9fd611027e69cd",
+   "seat_commit": "81f54beff0ef07539c77391eadc66340d45d5954",
+   "committed": "2026-12-25T12:10:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
