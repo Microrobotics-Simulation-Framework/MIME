@@ -1,0 +1,12 @@
+r4propx-e00	python run.py dd 3 1 1 A:disc:E 16,32,64
+r4propx-e01	python run.py dd 0.1 1 1 A:disc:E 16,32,64
+r4propx-e02	python run.py dd 0.01 1 1 A:disc:E 16,32,64
+r4propx-e03	python run.py dd 0.001 1 1 A:disc:E 16,32,64
+r4propx-e04	python run.py dd 0.0001 1 1 A:disc:E 16,32,64
+r4propx-e05	python run.py dd 1e-05 1 1 A:disc:E 16,32,64
+r4propx-e06	python run.py bb 0.1 1 1 A:disc:E 16,32,64
+r4propx-e07	python run.py bb 0.1 100 1 A:disc:E 16,32,64
+r4propx-e08	python run.py bb 0.001 1 1 A:disc:E,A:disc:nk 16,32,64
+r4propx-e09	python run.py bb 0.001 100 1 A:disc:E,A:disc:nk 16,32,64
+r4propx-e10	python run.py disc - 1 1 A:gen:nq,A:gen:qq 64
+r4propx-e11	python run.py ell - 1 1 A:gen:nq,A:gen:qq 32
