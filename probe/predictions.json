@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T03:09:06+00:00, committed before the probe ran: diag probe s7film-5, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "c0": "python -B run.py out/c0.jsonl cyl2 0 9",
+   "c1": "python -B run.py out/c1.jsonl cyl2 1 9",
+   "c2": "python -B run.py out/c2.jsonl cyl2 2 9",
+   "c3": "python -B run.py out/c3.jsonl cyl2 3 9",
+   "c4": "python -B run.py out/c4.jsonl cyl2 4 9",
+   "c5": "python -B run.py out/c5.jsonl cyl2 5 9",
+   "c6": "python -B run.py out/c6.jsonl cyl2 6 9",
+   "c7": "python -B run.py out/c7.jsonl cyl2 7 9",
+   "c8": "python -B run.py out/c8.jsonl cyl2 8 9",
+   "sweep0": "python -B run.py out/sweep0.jsonl sweep 0 4",
+   "sweep1": "python -B run.py out/sweep1.jsonl sweep 1 4",
+   "sweep2": "python -B run.py out/sweep2.jsonl sweep 2 4",
+   "sweep3": "python -B run.py out/sweep3.jsonl sweep 3 4",
+   "event0": "python -B run.py out/event0.jsonl event 0 2",
+   "event1": "python -B run.py out/event1.jsonl event 1 2",
+   "path0": "python -B run.py out/path0.jsonl path 0 3",
+   "path1": "python -B run.py out/path1.jsonl path 1 3",
+   "path2": "python -B run.py out/path2.jsonl path 2 3"
+  },
+  "files": [
+   "cases.py",
+   "cases25.py",
+   "filmlift.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "run.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "cebbea0e41a328daeb731a2eacb59d78b303814dd4173cdd7a17fa0a10c25190",
+   "seat_commit": "6bad6fca8687dbbe207bebc026b0fd81c5d57602",
+   "committed": "2026-12-25T03:08:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
