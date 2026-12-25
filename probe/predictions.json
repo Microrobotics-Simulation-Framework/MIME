@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-25T21:12:45+00:00, committed before the probe ran: diag probe r4plate-k, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5a": "python -W ignore ref.py r4.json H0.5 0.1 4 1 8 3; python -W ignore ref.py r5.json H0.5 0.1 5 1 8 3",
+   "r5b": "python -W ignore ref.py r4.json H0.5 0.1 4 2 8 2",
+   "r1a": "python -W ignore ref.py r4.json H0.1 0.1 4 1 8 3; python -W ignore ref.py r5.json H0.1 0.1 5 1 8 3",
+   "r1b": "python -W ignore ref.py r4.json H0.1 0.1 4 2 8 2",
+   "k5a": "python -W ignore run.py o.json H0.5 0.1 1 59 5:3:0.3 41 45 1:3",
+   "k5b": "python -W ignore run.py o.json H0.5 0.1 1 59 5:3:0.3 42 45 1:3",
+   "k5n": "python -W ignore run.py o.json H0.5 0.1 1 110 5:3:0.3 41 45 1:3",
+   "k1a": "python -W ignore run.py o.json H0.1 0.1 1 59 5:3:0.3 41 45 1:3",
+   "k1n": "python -W ignore run.py o.json H0.1 0.1 1 110 5:3:0.3 41 45 1:3",
+   "s16a": "python -W ignore run.py o.json plate 0.1 1 59 5:3:0.3 31 60 1:3 s 16",
+   "s16b": "python -W ignore run.py o.json plate 0.01 1 59 5:3:0.3 31 60 1:3 s 16"
+  },
+  "files": [
+   "bi.py",
+   "cell3.py",
+   "form.py",
+   "ref.py",
+   "run.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "004d85e3d57d6477da86380102f6af5dc6962a5458654d400b3bf7aab7ef273b",
+   "seat_commit": "10b7117ca3b6ba7d9b703d80cb314c22e1f7596c",
+   "committed": "2026-12-25T21:12:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
