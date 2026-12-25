@@ -1,0 +1,8 @@
+r8a
+r8b
+r8n
+r8neg
+r16a
+r16b
+rbox
+rch
