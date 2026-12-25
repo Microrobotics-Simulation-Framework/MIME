@@ -1,0 +1,89 @@
+{
+ "written": "2026-12-25T15:28:20+00:00, committed before the probe ran: diag probe carry3-c, 34 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g-LEV-disc": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=disc,V=0,rule=LEV mode=G,shape=disc,V=0.15,rule=LEV mode=G,shape=disc,V=0.45,rule=LEV mode=G,shape=disc,V=0.75,rule=LEV",
+   "g-LEV-ell": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=ell,V=0,rule=LEV mode=G,shape=ell,V=0.15,rule=LEV mode=G,shape=ell,V=0.45,rule=LEV mode=G,shape=ell,V=0.75,rule=LEV",
+   "t-LEV": "mkdir -p out && python scen.py out/r.jsonl tg nu=1e-4,V=0.15,ns=10,rule=LEV nu=1e-4,V=0.15,ns=20,rule=LEV nu=1e-4,V=0.15,ns=40,rule=LEV nu=1e-4,V=0.15,ns=80,rule=LEV nu=1e-4,V=1.0,ns=10,rule=LEV nu=1e-4,V=1.0,ns=20,rule=LEV nu=1e-4,V=1.0,ns=40,rule=LEV nu=1e-4,V=1.0,ns=80,rule=LEV",
+   "r-LEV": "mkdir -p out && python scen.py out/r.jsonl rest nu=0.45,ns=30,rule=LEV nu=0.45,ns=60,rule=LEV nu=0.45,ns=240,rule=LEV nu=4.5,ns=30,rule=LEV nu=4.5,ns=60,rule=LEV nu=4.5,ns=240,rule=LEV",
+   "d-LEV-disc-0.15": "mkdir -p out && python run.py out/r.jsonl mode=drv,shape=disc,V=0.15,turns=1,spt=60,rule=LEV mode=drv,shape=disc,V=0.15,turns=1,spt=120,rule=LEV mode=drv,shape=disc,V=0.15,turns=1,spt=240,rule=LEV",
+   "d-LEV-disc-0.75": "mkdir -p out && python run.py out/r.jsonl mode=drv,shape=disc,V=0.75,turns=1,spt=60,rule=LEV mode=drv,shape=disc,V=0.75,turns=1,spt=120,rule=LEV mode=drv,shape=disc,V=0.75,turns=1,spt=240,rule=LEV",
+   "f-LEV-disc": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=disc,V=1.5,rule=LEV mode=G,shape=disc,V=0,rule=LEV,turns=1,n=48 mode=G,shape=disc,V=0.75,rule=LEV,turns=1,n=48",
+   "n5-LEV-disc": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=disc,V=0,rule=LEV,nu=1e-5,turns=1 mode=G,shape=disc,V=0.15,rule=LEV,nu=1e-5,turns=1 mode=G,shape=disc,V=0.75,rule=LEV,nu=1e-5,turns=1",
+   "n6-LEV-disc": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=disc,V=0,rule=LEV,nu=1e-6,turns=1 mode=G,shape=disc,V=0.15,rule=LEV,nu=1e-6,turns=1 mode=G,shape=disc,V=0.75,rule=LEV,nu=1e-6,turns=1",
+   "d-LEV-ell-0.15": "mkdir -p out && python run.py out/r.jsonl mode=drv,shape=ell,V=0.15,turns=1,spt=60,rule=LEV mode=drv,shape=ell,V=0.15,turns=1,spt=120,rule=LEV mode=drv,shape=ell,V=0.15,turns=1,spt=240,rule=LEV",
+   "d-LEV-ell-0.75": "mkdir -p out && python run.py out/r.jsonl mode=drv,shape=ell,V=0.75,turns=1,spt=60,rule=LEV mode=drv,shape=ell,V=0.75,turns=1,spt=120,rule=LEV mode=drv,shape=ell,V=0.75,turns=1,spt=240,rule=LEV",
+   "f-LEV-ell": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=ell,V=1.5,rule=LEV mode=G,shape=ell,V=0,rule=LEV,turns=1,n=48 mode=G,shape=ell,V=0.75,rule=LEV,turns=1,n=48",
+   "n5-LEV-ell": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=ell,V=0,rule=LEV,nu=1e-5,turns=1 mode=G,shape=ell,V=0.15,rule=LEV,nu=1e-5,turns=1 mode=G,shape=ell,V=0.75,rule=LEV,nu=1e-5,turns=1",
+   "n6-LEV-ell": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=ell,V=0,rule=LEV,nu=1e-6,turns=1 mode=G,shape=ell,V=0.15,rule=LEV,nu=1e-6,turns=1 mode=G,shape=ell,V=0.75,rule=LEV,nu=1e-6,turns=1",
+   "h-LEV": "mkdir -p out && python run.py out/r.jsonl mode=held,shape=disc,turns=3,spt=30,rule=LEV mode=held,shape=disc,turns=3,spt=60,rule=LEV mode=held,shape=disc,turns=3,spt=120,rule=LEV mode=held,shape=ell,turns=3,spt=30,rule=LEV mode=held,shape=ell,turns=3,spt=60,rule=LEV mode=held,shape=ell,turns=3,spt=120,rule=LEV",
+   "k-LEV": "mkdir -p out && python scen.py out/r.jsonl kol n=12,co=0.5,b=0.03,ns=40,rule=LEV n=12,co=0.5,b=0.007,ns=40,rule=LEV n=12,co=0.5,b=0.0002,ns=40,rule=LEV n=12,co=2,b=0.03,ns=40,rule=LEV n=12,co=2,b=0.007,ns=40,rule=LEV n=12,co=2,b=0.0002,ns=40,rule=LEV n=12,co=4,b=0.03,ns=40,rule=LEV n=12,co=4,b=0.007,ns=40,rule=LEV n=12,co=4,b=0.0002,ns=40,rule=LEV",
+   "t0-LEV": "mkdir -p out && python scen.py out/r.jsonl tg nu=1e-4,V=1.,ns=20,rule=LEV,n=48 nu=1e-4,V=1.,ns=40,rule=LEV,n=48 nu=1e-4,V=1.,ns=80,rule=LEV,n=48",
+   "h-lay": "mkdir -p out && python run.py out/r.jsonl mode=held,shape=ell,D=.05,turns=1,rule=FP mode=held,shape=ell,D=.05,turns=1,rule=LEV",
+   "r-n48": "mkdir -p out && python scen.py out/r.jsonl rest nu=0.45,ns=60,n=48,rule=LEV nu=0.45,ns=60,n=48,rule=today nu=4.5,ns=60,n=48,rule=LEV nu=4.5,ns=60,n=48,rule=today",
+   "u-LEV-0": "mkdir -p out && python uni.py out/r.jsonl c=0.25,b=0.025,n=12,ang=0,rule=LEV,steps=60 c=0.25,b=2.5e-05,n=12,ang=0,rule=LEV,steps=60 c=0.5,b=0.0016666667,n=12,ang=0,rule=LEV,steps=48 c=1,b=0.033333333,n=12,ang=0,rule=LEV,steps=24 c=1,b=1e-05,n=12,ang=0,rule=LEV,steps=24 c=2,b=0.002,n=12,ang=0,rule=LEV,steps=16 c=4,b=0.04,n=12,ang=0,rule=LEV,steps=16 c=0.25,b=0.025,n=12,ang=0.35,rule=LEV,steps=60 c=0.25,b=2.5e-05,n=12,ang=0.35,rule=LEV,steps=60 c=0.5,b=0.0016666667,n=12,ang=0.35,rule=LEV,steps=48 c=1,b=0.033333333,n=12,ang=0.35,rule=LEV,steps=24 c=1,b=1e-05,n=12,ang=0.35,rule=LEV,steps=24 c=2,b=0.002,n=12,ang=0.35,rule=LEV,steps=16 c=4,b=0.04,n=12,ang=0.35,rule=LEV,steps=16",
+   "u-LEV-1": "mkdir -p out && python uni.py out/r.jsonl c=0.25,b=0.0083333333,n=12,ang=0,rule=LEV,steps=60 c=0.25,b=2.5e-06,n=12,ang=0,rule=LEV,steps=60 c=0.5,b=0.0005,n=12,ang=0,rule=LEV,steps=48 c=1,b=0.01,n=12,ang=0,rule=LEV,steps=24 c=2,b=0.2,n=12,ang=0,rule=LEV,steps=16 c=2,b=0.0002,n=12,ang=0,rule=LEV,steps=16 c=4,b=0.013333333,n=12,ang=0,rule=LEV,steps=16 c=0.25,b=0.0083333333,n=12,ang=0.35,rule=LEV,steps=60 c=0.25,b=2.5e-06,n=12,ang=0.35,rule=LEV,steps=60 c=0.5,b=0.0005,n=12,ang=0.35,rule=LEV,steps=48 c=1,b=0.01,n=12,ang=0.35,rule=LEV,steps=24 c=2,b=0.2,n=12,ang=0.35,rule=LEV,steps=16 c=2,b=0.0002,n=12,ang=0.35,rule=LEV,steps=16 c=4,b=0.013333333,n=12,ang=0.35,rule=LEV,steps=16",
+   "u-LEV-2": "mkdir -p out && python uni.py out/r.jsonl c=0.25,b=0.0025,n=12,ang=0,rule=LEV,steps=60 c=0.5,b=0.05,n=12,ang=0,rule=LEV,steps=48 c=0.5,b=5e-05,n=12,ang=0,rule=LEV,steps=48 c=1,b=0.0033333333,n=12,ang=0,rule=LEV,steps=24 c=2,b=0.066666667,n=12,ang=0,rule=LEV,steps=16 c=2,b=2e-05,n=12,ang=0,rule=LEV,steps=16 c=4,b=0.004,n=12,ang=0,rule=LEV,steps=16 c=0.25,b=0.0025,n=12,ang=0.35,rule=LEV,steps=60 c=0.5,b=0.05,n=12,ang=0.35,rule=LEV,steps=48 c=0.5,b=5e-05,n=12,ang=0.35,rule=LEV,steps=48 c=1,b=0.0033333333,n=12,ang=0.35,rule=LEV,steps=24 c=2,b=0.066666667,n=12,ang=0.35,rule=LEV,steps=16 c=2,b=2e-05,n=12,ang=0.35,rule=LEV,steps=16 c=4,b=0.004,n=12,ang=0.35,rule=LEV,steps=16",
+   "u-LEV-3": "mkdir -p out && python uni.py out/r.jsonl c=0.25,b=0.00083333333,n=12,ang=0,rule=LEV,steps=60 c=0.5,b=0.016666667,n=12,ang=0,rule=LEV,steps=48 c=0.5,b=5e-06,n=12,ang=0,rule=LEV,steps=48 c=1,b=0.001,n=12,ang=0,rule=LEV,steps=24 c=2,b=0.02,n=12,ang=0,rule=LEV,steps=16 c=4,b=0.4,n=12,ang=0,rule=LEV,steps=16 c=4,b=0.0004,n=12,ang=0,rule=LEV,steps=16 c=0.25,b=0.00083333333,n=12,ang=0.35,rule=LEV,steps=60 c=0.5,b=0.016666667,n=12,ang=0.35,rule=LEV,steps=48 c=0.5,b=5e-06,n=12,ang=0.35,rule=LEV,steps=48 c=1,b=0.001,n=12,ang=0.35,rule=LEV,steps=24 c=2,b=0.02,n=12,ang=0.35,rule=LEV,steps=16 c=4,b=0.4,n=12,ang=0.35,rule=LEV,steps=16 c=4,b=0.0004,n=12,ang=0.35,rule=LEV,steps=16",
+   "u-LEV-4": "mkdir -p out && python uni.py out/r.jsonl c=0.25,b=0.00025,n=12,ang=0,rule=LEV,steps=60 c=0.5,b=0.005,n=12,ang=0,rule=LEV,steps=48 c=1,b=0.1,n=12,ang=0,rule=LEV,steps=24 c=1,b=0.0001,n=12,ang=0,rule=LEV,steps=24 c=2,b=0.0066666667,n=12,ang=0,rule=LEV,steps=16 c=4,b=0.13333333,n=12,ang=0,rule=LEV,steps=16 c=4,b=4e-05,n=12,ang=0,rule=LEV,steps=16 c=0.25,b=0.00025,n=12,ang=0.35,rule=LEV,steps=60 c=0.5,b=0.005,n=12,ang=0.35,rule=LEV,steps=48 c=1,b=0.1,n=12,ang=0.35,rule=LEV,steps=24 c=1,b=0.0001,n=12,ang=0.35,rule=LEV,steps=24 c=2,b=0.0066666667,n=12,ang=0.35,rule=LEV,steps=16 c=4,b=0.13333333,n=12,ang=0.35,rule=LEV,steps=16 c=4,b=4e-05,n=12,ang=0.35,rule=LEV,steps=16",
+   "q-LEV-disc": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=disc,V=0,rule=LEV,turns=1,spt=15 mode=G,shape=disc,V=0.75,rule=LEV,turns=1,spt=15 mode=G,shape=disc,V=0,rule=LEV,turns=1,spt=30 mode=G,shape=disc,V=0.75,rule=LEV,turns=1,spt=30 mode=G,shape=disc,V=0,rule=LEV,turns=1,spt=120 mode=G,shape=disc,V=0.75,rule=LEV,turns=1,spt=120",
+   "v-disc": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=disc,V=0,rule=FP,turns=.5,nu=.045 mode=G,shape=disc,V=0.75,rule=FP,turns=.5,nu=.045 mode=G,shape=disc,V=0,rule=LEV,turns=.5,nu=.045 mode=G,shape=disc,V=0.75,rule=LEV,turns=.5,nu=.045",
+   "w-disc": "mkdir -p out && python run.py out/r.jsonl mode=drv,shape=disc,V=1.5,turns=1,spt=60,rule=LEV mode=drv,shape=disc,V=1.5,turns=1,spt=240,rule=LEV mode=drv,shape=disc,V=.75,turns=1,spt=60,n=48,rule=LEV",
+   "z-disc": "mkdir -p out && python run.py out/r.jsonl mode=held,shape=disc,turns=1,nu=1e-5,rule=FP mode=held,shape=disc,turns=1,nu=1e-5,rule=LEV mode=held,shape=disc,turns=1,nu=0,rule=FP mode=held,shape=disc,turns=1,nu=0,rule=LEV",
+   "q-LEV-ell": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=ell,V=0,rule=LEV,turns=1,spt=15 mode=G,shape=ell,V=0.75,rule=LEV,turns=1,spt=15 mode=G,shape=ell,V=0,rule=LEV,turns=1,spt=30 mode=G,shape=ell,V=0.75,rule=LEV,turns=1,spt=30 mode=G,shape=ell,V=0,rule=LEV,turns=1,spt=120 mode=G,shape=ell,V=0.75,rule=LEV,turns=1,spt=120",
+   "v-ell": "mkdir -p out && python run.py out/r.jsonl mode=G,shape=ell,V=0,rule=FP,turns=.5,nu=.045 mode=G,shape=ell,V=0.75,rule=FP,turns=.5,nu=.045 mode=G,shape=ell,V=0,rule=LEV,turns=.5,nu=.045 mode=G,shape=ell,V=0.75,rule=LEV,turns=.5,nu=.045",
+   "w-ell": "mkdir -p out && python run.py out/r.jsonl mode=drv,shape=ell,V=1.5,turns=1,spt=60,rule=LEV mode=drv,shape=ell,V=1.5,turns=1,spt=240,rule=LEV mode=drv,shape=ell,V=.75,turns=1,spt=60,n=48,rule=LEV",
+   "z-ell": "mkdir -p out && python run.py out/r.jsonl mode=held,shape=ell,turns=1,nu=1e-5,rule=FP mode=held,shape=ell,turns=1,nu=1e-5,rule=LEV mode=held,shape=ell,turns=1,nu=0,rule=FP mode=held,shape=ell,turns=1,nu=0,rule=LEV",
+   "a-LEV": "mkdir -p out && python scen.py out/r.jsonl ang V=0,ns=20,rule=FP,n=12,A=.2,B=.12 V=0,ns=20,rule=FP,n=24,A=.2,B=.12 V=0,ns=20,rule=LEV,n=12,A=.2,B=.12 V=0,ns=20,rule=LEV,n=24,A=.2,B=.12 V=0.15,ns=20,rule=FP,n=12,A=.2,B=.12 V=0.15,ns=20,rule=FP,n=24,A=.2,B=.12 V=0.15,ns=20,rule=LEV,n=12,A=.2,B=.12 V=0.15,ns=20,rule=LEV,n=24,A=.2,B=.12",
+   "s-LEV": "mkdir -p out && python scen.py out/r.jsonl stop spt=30,rule=FP spt=60,rule=FP spt=120,rule=FP spt=30,rule=LEV spt=60,rule=LEV spt=120,rule=LEV"
+  },
+  "files": [
+   "lev.py",
+   "run.py",
+   "scen.py",
+   "tri.py",
+   "uni.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c64b8f98de7067f318bc001559248954a170bc8a01945f55f8d2606df504cc92",
+   "seat_commit": "7864377468679fcfe66f7a0ea1d74cee3a4b71e1",
+   "committed": "2026-12-25T15:28:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
