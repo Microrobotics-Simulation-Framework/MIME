@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-25T07:29:29+00:00, committed before the probe ran: diag probe kick-m1, 29 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mlevx",
+  "arms": {
+   "s1m3alo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 1 out/s1m3alo_$n.json 1 2 none 0.001 $n fixed,snap,k0.5_lin,k1_lin; done",
+   "s1m3ami": "mkdir -p out && for n in 320; do python -B motion_r.py 1 out/s1m3ami_$n.json 1 2 none 0.001 $n fixed,snap,k0.5_lin,k1_lin; done",
+   "s1m3ahi": "mkdir -p out && for n in 640; do python -B motion_r.py 1 out/s1m3ahi_$n.json 1 2 none 0.001 $n fixed,snap,k0.5_lin,k1_lin; done",
+   "s1m3blo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 1 out/s1m3blo_$n.json 1 2 none 0.001 $n fixed,k2_lin,k3_lin,true_lin; done",
+   "s1m3bmi": "mkdir -p out && for n in 320; do python -B motion_r.py 1 out/s1m3bmi_$n.json 1 2 none 0.001 $n fixed,k2_lin,k3_lin,true_lin; done",
+   "s1m3bhi": "mkdir -p out && for n in 640; do python -B motion_r.py 1 out/s1m3bhi_$n.json 1 2 none 0.001 $n fixed,k2_lin,k3_lin,true_lin; done",
+   "s1m3clo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 1 out/s1m3clo_$n.json 1 2 none 0.001 $n fixed,k1_flat,true_flat,fade_flat; done",
+   "s1m3cmi": "mkdir -p out && for n in 320; do python -B motion_r.py 1 out/s1m3cmi_$n.json 1 2 none 0.001 $n fixed,k1_flat,true_flat,fade_flat; done",
+   "s1m3chi": "mkdir -p out && for n in 640; do python -B motion_r.py 1 out/s1m3chi_$n.json 1 2 none 0.001 $n fixed,k1_flat,true_flat,fade_flat; done",
+   "s1m2alo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 1 out/s1m2alo_$n.json 1 2 none 0.01 $n fixed,snap,k0.5_lin,k1_lin; done",
+   "s1m2ami": "mkdir -p out && for n in 320; do python -B motion_r.py 1 out/s1m2ami_$n.json 1 2 none 0.01 $n fixed,snap,k0.5_lin,k1_lin; done",
+   "s1m2ahi": "mkdir -p out && for n in 640; do python -B motion_r.py 1 out/s1m2ahi_$n.json 1 2 none 0.01 $n fixed,snap,k0.5_lin,k1_lin; done",
+   "s1m2blo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 1 out/s1m2blo_$n.json 1 2 none 0.01 $n fixed,k2_lin,k3_lin,true_lin; done",
+   "s1m2bmi": "mkdir -p out && for n in 320; do python -B motion_r.py 1 out/s1m2bmi_$n.json 1 2 none 0.01 $n fixed,k2_lin,k3_lin,true_lin; done",
+   "s1m2bhi": "mkdir -p out && for n in 640; do python -B motion_r.py 1 out/s1m2bhi_$n.json 1 2 none 0.01 $n fixed,k2_lin,k3_lin,true_lin; done",
+   "s1m2clo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 1 out/s1m2clo_$n.json 1 2 none 0.01 $n fixed,k1_flat,true_flat,fade_flat; done",
+   "s1m2cmi": "mkdir -p out && for n in 320; do python -B motion_r.py 1 out/s1m2cmi_$n.json 1 2 none 0.01 $n fixed,k1_flat,true_flat,fade_flat; done",
+   "s1m2chi": "mkdir -p out && for n in 640; do python -B motion_r.py 1 out/s1m2chi_$n.json 1 2 none 0.01 $n fixed,k1_flat,true_flat,fade_flat; done",
+   "s4m3alo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 4 out/s4m3alo_$n.json 1 2 none 0.001 $n fixed,snap,k0.5_lin,k1_lin; done",
+   "s4m3ami": "mkdir -p out && for n in 320; do python -B motion_r.py 4 out/s4m3ami_$n.json 1 2 none 0.001 $n fixed,snap,k0.5_lin,k1_lin; done",
+   "s4m3blo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 4 out/s4m3blo_$n.json 1 2 none 0.001 $n fixed,k2_lin,k3_lin,true_lin; done",
+   "s4m3bmi": "mkdir -p out && for n in 320; do python -B motion_r.py 4 out/s4m3bmi_$n.json 1 2 none 0.001 $n fixed,k2_lin,k3_lin,true_lin; done",
+   "s4m3clo": "mkdir -p out && for n in 20 40 80 160; do python -B motion_r.py 4 out/s4m3clo_$n.json 1 2 none 0.001 $n fixed,k1_flat,true_flat,fade_flat; done",
+   "s4m3cmi": "mkdir -p out && for n in 320; do python -B motion_r.py 4 out/s4m3cmi_$n.json 1 2 none 0.001 $n fixed,k1_flat,true_flat,fade_flat; done",
+   "s1m3xk1lin": "mkdir -p out && for n in 1280; do python -B motion_r.py 1 out/s1m3xk1lin_$n.json 1 2 none 0.001 $n fixed,k1_lin; done",
+   "s1m3xk2lin": "mkdir -p out && for n in 1280; do python -B motion_r.py 1 out/s1m3xk2lin_$n.json 1 2 none 0.001 $n fixed,k2_lin; done",
+   "s1m3xk3lin": "mkdir -p out && for n in 1280; do python -B motion_r.py 1 out/s1m3xk3lin_$n.json 1 2 none 0.001 $n fixed,k3_lin; done",
+   "s1m3xtruelin": "mkdir -p out && for n in 1280; do python -B motion_r.py 1 out/s1m3xtruelin_$n.json 1 2 none 0.001 $n fixed,true_lin; done",
+   "s1m3xk1flat": "mkdir -p out && for n in 1280; do python -B motion_r.py 1 out/s1m3xk1flat_$n.json 1 2 none 0.001 $n fixed,k1_flat; done"
+  },
+  "files": [
+   "bf.py",
+   "fade2d.py",
+   "jump2d.py",
+   "motion2d.py",
+   "motion_r.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "97874806332f8db9f4d967232472bc7fcb6631b9de079a4f6fb3a9cef1b3b160",
+   "seat_commit": "ceb6b146fc510c45397f55cda7b433be13e873e8",
+   "committed": "2026-12-25T07:28:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
