@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T05:41:35+00:00, committed before the probe ran: diag probe mfew-two, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mfew",
+  "arms": {
+   "two": "python mf.py slab 8 0.1 0.3,1e-3 star,diag,poly_5 out.json",
+   "twop": "python mf.py slab 8 0 0.3,1e-2,1e-4 star,diag,star32 out.json"
+  },
+  "files": [
+   "mf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d475fdac294abd2a024f80f016c98761ca04d22d08d0cedf7492e948ee2103b4",
+   "seat_commit": "5a71945d3b11eb8964757307459f66700d29aa43",
+   "committed": "2026-12-25T05:39:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
