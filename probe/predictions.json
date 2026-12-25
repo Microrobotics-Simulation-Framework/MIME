@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-25T23:17:47+00:00, committed before the probe ran: diag probe r4plx-t, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t1": "python -W ignore run.py o.json lv=1:far1.25:59/1:box1.25:110 \"ar=59,50;59,59;59,110;50,50\" n=6",
+   "t2": "python -W ignore run.py o5.json lv=1:all:59 n=5; python -W ignore run.py o8.json lv=1:all:59 n=8 beta=2.5",
+   "t3": "python -W ignore bi3.py o.json 4 4 1.5 f1; python -W ignore bi3.py o2.json 4 3 1 f1",
+   "t4": "python -W ignore run.py o4.json pose=t02 lv=1:all:59 n=4 cap=.7; python -W ignore run.py o5.json pose=t02 lv=1:all:59 n=5 cap=.6"
+  },
+  "files": [
+   "bi.py",
+   "bi3.py",
+   "jets.py",
+   "pf.py",
+   "poses.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "19adfc9e024d9001f56e43b8e8c63343ec04699c30a09a9c9a1914f091c0878c",
+   "seat_commit": "f29b3ce9701c591ed1eb49f0c2b792662ea7d6a3",
+   "committed": "2026-12-25T23:17:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
