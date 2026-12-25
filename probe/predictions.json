@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T03:56:13+00:00, committed before the probe ran: diag probe espin-a, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "espin",
+  "arms": {
+   "da": "mkdir -p out && python cut2d.py out/d-r0-n24-s30.json rule=R0 n=24 spt=30 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r1-n24-s30.json rule=R1 n=24 spt=30 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r2-n24-s30.json rule=R2 n=24 spt=30 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r0-n24-s60.json rule=R0 n=24 spt=60 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r1-n24-s60.json rule=R1 n=24 spt=60 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r2-n24-s60.json rule=R2 n=24 spt=60 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r2n-n24-s60-p.json rule=R2n n=24 spt=60 turns=10 body=disc drift=0.03 start=0 log=200 && python cut2d.py out/d-r1-n24-s60-p.json rule=R1 n=24 spt=60 turns=10 body=disc drift=0.03 start=0 log=200 && python cut2d.py out/d-r2-n24-s60-p.json rule=R2 n=24 spt=60 turns=10 body=disc drift=0.03 start=0 log=200 && python cut2d.py out/d-r0-n12-s60.json rule=R0 n=12 spt=60 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r1-n12-s60.json rule=R1 n=12 spt=60 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r2-n12-s60.json rule=R2 n=12 spt=60 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r0-n12-s120.json rule=R0 n=12 spt=120 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r1-n12-s120.json rule=R1 n=12 spt=120 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r2-n12-s120.json rule=R2 n=12 spt=120 turns=10 body=disc drift=0.03 start=1 log=200",
+   "db": "mkdir -p out && python cut2d.py out/d-r0-n24-s120.json rule=R0 n=24 spt=120 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r1-n24-s120.json rule=R1 n=24 spt=120 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r2-n24-s120.json rule=R2 n=24 spt=120 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r2n-n24-s120-p.json rule=R2n n=24 spt=120 turns=10 body=disc drift=0.03 start=0 log=200",
+   "dc": "mkdir -p out && python cut2d.py out/d-r0-n24-s240.json rule=R0 n=24 spt=240 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r1-n24-s240.json rule=R1 n=24 spt=240 turns=10 body=disc drift=0.03 start=1 log=200",
+   "dd": "mkdir -p out && python cut2d.py out/d-r2-n24-s240.json rule=R2 n=24 spt=240 turns=10 body=disc drift=0.03 start=1 log=200 && python cut2d.py out/d-r0-n48-s60.json rule=R0 n=48 spt=60 turns=10 body=disc drift=0.03 start=1 log=200",
+   "de": "mkdir -p out && python cut2d.py out/d-r2-n24-s480.json rule=R2 n=24 spt=480 turns=10 body=disc drift=0.03 start=1 log=200",
+   "df": "mkdir -p out && python cut2d.py out/d-r2-n48-s60.json rule=R2 n=48 spt=60 turns=10 body=disc drift=0.03 start=1 log=200",
+   "dg": "mkdir -p out && python cut2d.py out/d-r2-n48-s120.json rule=R2 n=48 spt=120 turns=10 body=disc drift=0.03 start=1 log=200",
+   "ea": "mkdir -p out && python cut2d.py out/e-r0-n24-s30.json rule=R0 n=24 spt=30 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r1-n24-s30.json rule=R1 n=24 spt=30 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r2-n24-s30.json rule=R2 n=24 spt=30 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r0-n24-s60.json rule=R0 n=24 spt=60 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r1-n24-s60.json rule=R1 n=24 spt=60 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r2-n24-s60.json rule=R2 n=24 spt=60 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r2n-n24-s60-p.json rule=R2n n=24 spt=60 turns=10 body=ell drift=0.03 start=0 log=200 && python cut2d.py out/e-r1-n24-s60-p.json rule=R1 n=24 spt=60 turns=10 body=ell drift=0.03 start=0 log=200 && python cut2d.py out/e-r2-n24-s60-p.json rule=R2 n=24 spt=60 turns=10 body=ell drift=0.03 start=0 log=200 && python cut2d.py out/e-r0-n12-s60.json rule=R0 n=12 spt=60 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r1-n12-s60.json rule=R1 n=12 spt=60 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r2-n12-s60.json rule=R2 n=12 spt=60 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r0-n12-s120.json rule=R0 n=12 spt=120 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r1-n12-s120.json rule=R1 n=12 spt=120 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r2-n12-s120.json rule=R2 n=12 spt=120 turns=10 body=ell drift=0.03 start=1 log=200",
+   "eb": "mkdir -p out && python cut2d.py out/e-r0-n24-s120.json rule=R0 n=24 spt=120 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r1-n24-s120.json rule=R1 n=24 spt=120 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r2-n24-s120.json rule=R2 n=24 spt=120 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r2n-n24-s120-p.json rule=R2n n=24 spt=120 turns=10 body=ell drift=0.03 start=0 log=200",
+   "ec": "mkdir -p out && python cut2d.py out/e-r0-n24-s240.json rule=R0 n=24 spt=240 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r1-n24-s240.json rule=R1 n=24 spt=240 turns=10 body=ell drift=0.03 start=1 log=200",
+   "ed": "mkdir -p out && python cut2d.py out/e-r2-n24-s240.json rule=R2 n=24 spt=240 turns=10 body=ell drift=0.03 start=1 log=200 && python cut2d.py out/e-r0-n48-s60.json rule=R0 n=48 spt=60 turns=10 body=ell drift=0.03 start=1 log=200",
+   "ee": "mkdir -p out && python cut2d.py out/e-r2-n24-s480.json rule=R2 n=24 spt=480 turns=10 body=ell drift=0.03 start=1 log=200",
+   "ef": "mkdir -p out && python cut2d.py out/e-r2-n48-s60.json rule=R2 n=48 spt=60 turns=10 body=ell drift=0.03 start=1 log=200",
+   "eg": "mkdir -p out && python cut2d.py out/e-r2-n48-s120.json rule=R2 n=48 spt=120 turns=10 body=ell drift=0.03 start=1 log=200"
+  },
+  "files": [
+   "cut2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1531afae7f98658c8688fc7c03b507320a694fc576b32aec7833e15908880627",
+   "seat_commit": "495a68b5355ea43375364d43b65d5eafecfb6907",
+   "committed": "2026-12-25T03:44:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
