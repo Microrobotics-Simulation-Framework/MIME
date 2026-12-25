@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T14:57:08+00:00, committed before the probe ran: diag probe place4-s4, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3",
+  "arms": {
+   "v0": "mkdir -p out && python -W ignore run4.py out/slabs_05.jsonl slabs_05 oP5/F5/P5c/P5/fit 21000",
+   "v1": "mkdir -p out && python -W ignore run4.py out/slabs_1.jsonl slabs_1 oP5/F5/P5c/P5/fit 21000",
+   "v2": "mkdir -p out && python -W ignore run4.py out/slabs_lattice.jsonl slabs_lattice oP5/F5/P5c/P5/fit 21000",
+   "v3": "mkdir -p out && python -W ignore run4.py out/plate.jsonl plate oP5/F5/P5c/P5/fit 21000",
+   "v4": "mkdir -p out && python -W ignore run4.py out/plate_lattice.jsonl plate_lattice oP5/F5/P5c/P5/fit 21000",
+   "v5": "mkdir -p out && python -W ignore run4.py out/hole_4.jsonl hole_4 oP5/F5/P5c/P5/fit 21000",
+   "v6": "mkdir -p out && python -W ignore run4.py out/hole_2.jsonl hole_2 oP5/F5/P5c/P5/fit 21000",
+   "v7": "mkdir -p out && python -W ignore run4.py out/hole_ball.jsonl hole_ball oP5/F5/P5c/P5/fit 21000",
+   "v8": "mkdir -p out && python -W ignore run4.py out/fork_15.jsonl fork_15 oP5/F5/P5c/P5/fit 21000",
+   "v9": "mkdir -p out && python -W ignore run4.py out/strand_line.jsonl strand_line oP5/F5/P5c/P5/fit 21000",
+   "v10": "mkdir -p out && python -W ignore run4.py out/p264.jsonl p264 oP5/F5/P5c/P5/fit 21000"
+  },
+  "files": [
+   "disc.py",
+   "gcg.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json",
+   "rule3.py",
+   "run4.py",
+   "union.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b4b67bd2926494b1f4fe78e743208fdd79ab70e61fe078956e0633372d74a192",
+   "seat_commit": "e10d24cec831825d56c9384da4776e49bbf2cb87",
+   "committed": "2026-12-25T14:56:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
