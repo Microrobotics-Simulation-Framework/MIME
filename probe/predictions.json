@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T00:43:48+00:00, committed before the probe ran: diag probe b3face-c1, 32 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3face",
+  "arms": {
+   "rv0": "python -B rowval.py birth 700 3 none,A,BS,Acell,BScell out/rv0.json",
+   "rv1": "python -B rowval.py birth 703 3 none,A,BS,Acell,BScell out/rv1.json",
+   "rv2": "python -B rowval.py birth 706 3 none,A,BS,Acell,BScell out/rv2.json",
+   "rv3": "python -B rowval.py birth 709 3 none,A,BS,Acell,BScell out/rv3.json",
+   "rv4": "python -B rowval.py birth 712 3 none,A,BS,Acell,BScell out/rv4.json",
+   "rv5": "python -B rowval.py birth 715 3 none,A,BS,Acell,BScell out/rv5.json",
+   "rv6": "python -B rowval.py birth 718 3 none,A,BS,Acell,BScell out/rv6.json",
+   "rv7": "python -B rowval.py birth 721 3 none,A,BS,Acell,BScell out/rv7.json",
+   "ex0": "python -B acc.py exact 1000 10 none,A,BS,B out/ex0.json",
+   "ex1": "python -B acc.py exact 1010 10 none,A,BS,B out/ex1.json",
+   "ex2": "python -B acc.py exact 1020 10 none,A,BS,B out/ex2.json",
+   "ex3": "python -B acc.py exact 1030 10 none,A,BS,B out/ex3.json",
+   "dr0": "python -B acc.py drag 2000 2 none,A,BS out/dr0.json",
+   "dr1": "python -B acc.py drag 2002 2 none,A,BS out/dr1.json",
+   "dr2": "python -B acc.py drag 2004 2 none,A,BS out/dr2.json",
+   "dr3": "python -B acc.py drag 2006 2 none,A,BS out/dr3.json",
+   "dr4": "python -B acc.py drag 2008 2 none,A,BS out/dr4.json",
+   "dr5": "python -B acc.py drag 2010 2 none,A,BS out/dr5.json",
+   "dr6": "python -B acc.py drag 2012 2 none,A,BS out/dr6.json",
+   "dr7": "python -B acc.py drag 2014 2 none,A,BS out/dr7.json",
+   "dr8": "python -B acc.py drag 2016 2 none,A,BS out/dr8.json",
+   "dr9": "python -B acc.py drag 2018 2 none,A,BS out/dr9.json",
+   "dr10": "python -B acc.py drag 2020 2 none,A,BS out/dr10.json",
+   "dr11": "python -B acc.py drag 2022 2 none,A,BS out/dr11.json",
+   "dr12": "python -B acc.py drag 2024 2 none,A,BS out/dr12.json",
+   "dr13": "python -B acc.py drag 2026 2 none,A,BS out/dr13.json",
+   "dr14": "python -B acc.py drag 2028 2 none,A,BS out/dr14.json",
+   "dr15": "python -B acc.py drag 2030 2 none,A,BS out/dr15.json",
+   "dr16": "python -B acc.py drag 2032 2 none,A,BS out/dr16.json",
+   "dr17": "python -B acc.py drag 2034 2 none,A,BS out/dr17.json",
+   "dr18": "python -B acc.py drag 2036 2 none,A,BS out/dr18.json",
+   "dr19": "python -B acc.py drag 2038 2 none,A,BS out/dr19.json"
+  },
+  "files": [
+   "acc.py",
+   "audit.py",
+   "bf.py",
+   "mot.py",
+   "rowval.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6e67f452d85f9dec5a8e2cebbad3ffee2e1c63b5295b8d05edc81d2f37178fd2",
+   "seat_commit": "45ddef4f4c1774a16e6229e2e80f9937d83308f9",
+   "committed": "2026-12-25T00:35:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
