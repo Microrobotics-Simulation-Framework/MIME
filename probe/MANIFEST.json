@@ -1,0 +1,22 @@
+[
+ {
+  "path": "cv.py",
+  "sha256_local": "e2512668fbd0be92a4d36949f6dcbb4b86ad2fa3a245d6a4c048e5b4f4f17eee",
+  "sha256_copied": "e2512668fbd0be92a4d36949f6dcbb4b86ad2fa3a245d6a4c048e5b4f4f17eee"
+ },
+ {
+  "path": "cvb.py",
+  "sha256_local": "d804d2714ccfda0e4d224be250f98f751bcff4418612bd4e33f2e09ea732aafe",
+  "sha256_copied": "d804d2714ccfda0e4d224be250f98f751bcff4418612bd4e33f2e09ea732aafe"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "acd9801ab62f7bee56f4309d6d37ecbe92a184e77c08cfb8d78cb2f519d55c94",
+  "sha256_copied": "acd9801ab62f7bee56f4309d6d37ecbe92a184e77c08cfb8d78cb2f519d55c94"
+ },
+ {
+  "path": "run2.py",
+  "sha256_local": "7340a6ede30657b02e93524bd2ac0c4c5ed130e18f0d31d5091b00de654a70c1",
+  "sha256_copied": "7340a6ede30657b02e93524bd2ac0c4c5ed130e18f0d31d5091b00de654a70c1"
+ }
+]
