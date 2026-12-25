@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-25T07:35:46+00:00, committed before the probe ran: diag probe aset2-m, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f1_new": "python -W ignore drive.py resident f1 3 --form new ; python -W ignore drive.py resident f1 5 --form new ; python -W ignore drive.py resident f1 7 --form new ; python -W ignore drive.py traced f1 3 --form new ; python -W ignore drive.py traced f1 5 --form new ; python -W ignore drive.py traced f1 7 --form new",
+   "f1_old": "python -W ignore drive.py resident f1 3 --form old ; python -W ignore drive.py resident f1 5 --form old ; python -W ignore drive.py resident f1 7 --form old ; python -W ignore drive.py traced f1 3 --form old ; python -W ignore drive.py traced f1 5 --form old ; python -W ignore drive.py traced f1 7 --form old",
+   "f2_new": "python -W ignore drive.py resident f2 3 --form new ; python -W ignore drive.py resident f2 5 --form new ; python -W ignore drive.py resident f2 7 --form new ; python -W ignore drive.py traced f2 3 --form new ; python -W ignore drive.py traced f2 5 --form new ; python -W ignore drive.py traced f2 7 --form new",
+   "f2_old": "python -W ignore drive.py resident f2 3 --form old ; python -W ignore drive.py resident f2 5 --form old ; python -W ignore drive.py resident f2 7 --form old ; python -W ignore drive.py traced f2 3 --form old ; python -W ignore drive.py traced f2 5 --form old ; python -W ignore drive.py traced f2 7 --form old",
+   "f3_new": "python -W ignore drive.py resident f3 3 --form new ; python -W ignore drive.py resident f3 5 --form new ; python -W ignore drive.py resident f3 7 --form new ; python -W ignore drive.py traced f3 3 --form new ; python -W ignore drive.py traced f3 5 --form new ; python -W ignore drive.py traced f3 7 --form new",
+   "f3_old": "python -W ignore drive.py resident f3 3 --form old ; python -W ignore drive.py resident f3 5 --form old ; python -W ignore drive.py resident f3 7 --form old ; python -W ignore drive.py traced f3 3 --form old ; python -W ignore drive.py traced f3 5 --form old ; python -W ignore drive.py traced f3 7 --form old",
+   "g0_new": "python -W ignore drive.py resident g0 3 --form new ; python -W ignore drive.py resident g0 5 --form new ; python -W ignore drive.py resident g0 7 --form new ; python -W ignore drive.py traced g0 3 --form new ; python -W ignore drive.py traced g0 5 --form new ; python -W ignore drive.py traced g0 7 --form new",
+   "g0_old": "python -W ignore drive.py resident g0 3 --form old ; python -W ignore drive.py resident g0 5 --form old ; python -W ignore drive.py resident g0 7 --form old ; python -W ignore drive.py traced g0 3 --form old ; python -W ignore drive.py traced g0 5 --form old ; python -W ignore drive.py traced g0 7 --form old",
+   "g1_new": "python -W ignore drive.py resident g1 3 --form new ; python -W ignore drive.py resident g1 5 --form new ; python -W ignore drive.py resident g1 7 --form new ; python -W ignore drive.py traced g1 3 --form new ; python -W ignore drive.py traced g1 5 --form new ; python -W ignore drive.py traced g1 7 --form new",
+   "g1_old": "python -W ignore drive.py resident g1 3 --form old ; python -W ignore drive.py resident g1 5 --form old ; python -W ignore drive.py resident g1 7 --form old ; python -W ignore drive.py traced g1 3 --form old ; python -W ignore drive.py traced g1 5 --form old ; python -W ignore drive.py traced g1 7 --form old",
+   "v2x6_new": "python -W ignore drive.py resident v2_6 3 --form new ; python -W ignore drive.py resident v2_6 5 --form new ; python -W ignore drive.py resident v2_6 7 --form new ; python -W ignore drive.py traced v2_6 3 --form new ; python -W ignore drive.py traced v2_6 5 --form new ; python -W ignore drive.py traced v2_6 7 --form new",
+   "v2x6_old": "python -W ignore drive.py resident v2_6 3 --form old ; python -W ignore drive.py resident v2_6 5 --form old ; python -W ignore drive.py resident v2_6 7 --form old ; python -W ignore drive.py traced v2_6 3 --form old ; python -W ignore drive.py traced v2_6 5 --form old ; python -W ignore drive.py traced v2_6 7 --form old",
+   "ctl": "python -W ignore drive.py resident f1 3 --plant 1e8 --tag p ; python -W ignore drive.py traced f1 3 --plant 1e8 --tag p ; python -W ignore drive.py resident f1 3 --settle 0 --tag s --form new ; python -W ignore drive.py resident f1 3 --settle 0 --tag s --form old ; python -W ignore drive.py traced f1 3 --form slots ; python -W ignore drive.py resident f1 3 --form slots ; python -W ignore drive.py traced f1 7 --form slots"
+  },
+  "files": [
+   "cas.py",
+   "cells.py",
+   "disc.py",
+   "drive.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "lp.py",
+   "old.py",
+   "slots.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3148592d9143c71dfe120cee7e64c7b7796a9f19e51bc0c4ad323be12ec73831",
+   "seat_commit": "98191083fea34dbbc9557897107dc65aad1523e4",
+   "committed": "2026-12-25T07:34:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
