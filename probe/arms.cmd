@@ -1,0 +1,14 @@
+lf1	python -W ignore run.py out/l_F_0.1.json lists F 0.1 7 1.5 0.1
+lf01	python -W ignore run.py out/l_F_0.01.json lists F 0.01 7 1.5 0.1
+lf21	python -W ignore run.py out/l_F2_0.1.json lists F2 0.1 7 1.5 0.1
+lf201	python -W ignore run.py out/l_F2_0.01.json lists F2 0.01 7 1.5 0.1
+le1	python -W ignore run.py out/l_E_0.1.json lists E 0.1 7 1.5 0.1
+le01	python -W ignore run.py out/l_E_0.01.json lists E 0.01 7 1.5 0.1
+le21	python -W ignore run.py out/l_E2_0.1.json lists E2 0.1 7 1.5 0.1
+le201	python -W ignore run.py out/l_E2_0.01.json lists E2 0.01 7 1.5 0.1
+lc1	python -W ignore run.py out/l_C_0.1.json lists C 0.1 7 1.5 0.1
+lc01	python -W ignore run.py out/l_C_0.01.json lists C 0.01 7 1.5 0.1
+lm1	python -W ignore run.py out/l_M_0.1.json lists M 0.1 7 1.5 0.1
+lm01	python -W ignore run.py out/l_M_0.01.json lists M 0.01 7 1.5 0.1
+lw1	python -W ignore run.py out/l_W_0.1.json lists W 0.1 7 1.5 0.1
+ln1	python -W ignore run.py out/l_N_0.1.json lists N 0.1 7 1.5 0.1
