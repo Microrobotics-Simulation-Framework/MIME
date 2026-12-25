@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T03:26:13+00:00, committed before the probe ran: diag probe eb2att-2, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "eb2att",
+  "arms": {
+   "h1": "python run2.py hingefar hinge far",
+   "f1": "python run2.py fr_far fresh far 2 0.1 0 && python run2.py fr_3 fresh 0.003 2 0.1 0 && python run2.py fr_4 fresh 0.0002 2 0.1 0",
+   "f2": "python run2.py fr_far_dt fresh far 2 0.001 0 && python run2.py fr_lgf fresh 0.003 0.002 0.001 6 && python run2.py fr_lg fresh far 0.002 0.001 6",
+   "c1": "python run2.py con4 contact2 0.01 1e-4 && python run2.py con8 contact2 0.01 1e-8 && python run2.py con0 contact2 0.01 0"
+  },
+  "files": [
+   "fs2.py",
+   "run2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7df59cf90f3114b75d2a8bb04ffc22c715bc2151f86405d5534cd7839afbbf31",
+   "seat_commit": "321ea416e3114f3484b98d39523f49db246dc945",
+   "committed": "2026-12-25T03:26:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
