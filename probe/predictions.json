@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-25T23:16:06+00:00, committed before the probe ran: diag probe r4spin-g, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "u-0-0.25": "mkdir -p out && python go.py uni out/r.jsonl c=0.25,b=0.1,ang=0,rule=SPIN c=0.25,b=0.007,ang=0,rule=SPIN c=0.25,b=1e-05,ang=0,rule=SPIN",
+   "u-0-1": "mkdir -p out && python go.py uni out/r.jsonl c=1,b=0.1,ang=0,rule=SPIN c=1,b=0.007,ang=0,rule=SPIN c=1,b=1e-05,ang=0,rule=SPIN",
+   "u-0-2": "mkdir -p out && python go.py uni out/r.jsonl c=2,b=0.1,ang=0,rule=SPIN c=2,b=0.007,ang=0,rule=SPIN c=2,b=1e-05,ang=0,rule=SPIN",
+   "u-0-4": "mkdir -p out && python go.py uni out/r.jsonl c=4,b=0.1,ang=0,rule=SPIN c=4,b=0.007,ang=0,rule=SPIN c=4,b=1e-05,ang=0,rule=SPIN",
+   "u-0.35-0.25": "mkdir -p out && python go.py uni out/r.jsonl c=0.25,b=0.1,ang=0.35,rule=SPIN c=0.25,b=0.007,ang=0.35,rule=SPIN c=0.25,b=1e-05,ang=0.35,rule=SPIN",
+   "u-0.35-1": "mkdir -p out && python go.py uni out/r.jsonl c=1,b=0.1,ang=0.35,rule=SPIN c=1,b=0.007,ang=0.35,rule=SPIN c=1,b=1e-05,ang=0.35,rule=SPIN",
+   "u-0.35-2": "mkdir -p out && python go.py uni out/r.jsonl c=2,b=0.1,ang=0.35,rule=SPIN c=2,b=0.007,ang=0.35,rule=SPIN c=2,b=1e-05,ang=0.35,rule=SPIN",
+   "u-0.35-4": "mkdir -p out && python go.py uni out/r.jsonl c=4,b=0.1,ang=0.35,rule=SPIN c=4,b=0.007,ang=0.35,rule=SPIN c=4,b=1e-05,ang=0.35,rule=SPIN",
+   "k-0.5": "mkdir -p out && python go.py scen out/r.jsonl kol n=12,co=0.5,b=.007,ns=40,rule=SPIN n=12,co=0.5,b=.0002,ns=40,rule=SPIN",
+   "k-2": "mkdir -p out && python go.py scen out/r.jsonl kol n=12,co=2,b=.007,ns=40,rule=SPIN n=12,co=2,b=.0002,ns=40,rule=SPIN",
+   "k-4": "mkdir -p out && python go.py scen out/r.jsonl kol n=12,co=4,b=.007,ns=40,rule=SPIN n=12,co=4,b=.0002,ns=40,rule=SPIN",
+   "d-disc-0.15-60": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=disc,V=0.15,turns=1,spt=60,rule=SPIN",
+   "d-disc-0.15-120": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=disc,V=0.15,turns=1,spt=120,rule=SPIN",
+   "d-disc-0.15-240": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=disc,V=0.15,turns=1,spt=240,rule=SPIN",
+   "d-disc-0.75-60": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=disc,V=0.75,turns=1,spt=60,rule=SPIN",
+   "d-disc-0.75-120": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=disc,V=0.75,turns=1,spt=120,rule=SPIN",
+   "d-disc-0.75-240": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=disc,V=0.75,turns=1,spt=240,rule=SPIN",
+   "d-ell-0.15-60": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=ell,V=0.15,turns=1,spt=60,rule=SPIN",
+   "d-ell-0.15-120": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=ell,V=0.15,turns=1,spt=120,rule=SPIN",
+   "d-ell-0.15-240": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=ell,V=0.15,turns=1,spt=240,rule=SPIN",
+   "d-ell-0.75-60": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=ell,V=0.75,turns=1,spt=60,rule=SPIN",
+   "d-ell-0.75-120": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=ell,V=0.75,turns=1,spt=120,rule=SPIN",
+   "d-ell-0.75-240": "mkdir -p out && python go.py old out/r.jsonl mode=drv,shape=ell,V=0.75,turns=1,spt=240,rule=SPIN",
+   "r-0.45": "mkdir -p out && python go.py scen out/r.jsonl rest nu=0.45,ns=30,rule=SPIN nu=0.45,ns=60,rule=SPIN nu=0.45,ns=120,rule=SPIN nu=0.45,ns=240,rule=SPIN",
+   "r-4.5": "mkdir -p out && python go.py scen out/r.jsonl rest nu=4.5,ns=30,rule=SPIN nu=4.5,ns=60,rule=SPIN nu=4.5,ns=120,rule=SPIN nu=4.5,ns=240,rule=SPIN"
+  },
+  "files": [
+   "go.py",
+   "lev.py",
+   "old.py",
+   "scen.py",
+   "spin.py",
+   "tri.py",
+   "uni.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e2099a186dbf872b0470018caa7670ef4b07f065c9398eb5f4b7791db7d7d3cd",
+   "seat_commit": "b35b829f747a3315b0cb69707a587753ad22c976",
+   "committed": "2026-12-25T23:13:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
