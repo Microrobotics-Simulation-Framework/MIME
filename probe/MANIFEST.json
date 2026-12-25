@@ -1,0 +1,12 @@
+[
+ {
+  "path": "mot.py",
+  "sha256_local": "fd2d7eb0f8f160a5ee57cf4e9f83f0b4bec5116221e37a18b283748f2308a062",
+  "sha256_copied": "fd2d7eb0f8f160a5ee57cf4e9f83f0b4bec5116221e37a18b283748f2308a062"
+ },
+ {
+  "path": "zc.py",
+  "sha256_local": "9331172937df811c4c456e3f0e3886e9b0a56a763eba527e72688315f9509c02",
+  "sha256_copied": "9331172937df811c4c456e3f0e3886e9b0a56a763eba527e72688315f9509c02"
+ }
+]
