@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-25T03:40:01+00:00, committed before the probe ran: diag probe split2-f, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "cs0a": "python run.py cs0a kind=plate len=1 t=0.0002 h0=0.25 split=1 L=1 Lall=1 ng=10 nq=16 phi=r 'seed=1;2'",
+   "cs0b": "python run.py cs0b kind=plate len=1 t=0.0002 h0=0.25 split=1 L=2 Lall=2 ng=10 nq=16 phi=r 'seed=1;2'",
+   "cs0c": "python run.py cs0c kind=plate len=1 t=0.0002 h0=0.25 split=1 L=3 Lface=2 ng=10 nq=16 phi=r 'seed=1;2'",
+   "cw0a": "python run.py cw0a kind=plate len=1 t=0.0002 h0=0.25 split=1 lift=whole L=1 Lall=1 ng=10 nq=16 phi=r 'seed=1;2'",
+   "cw0b": "python run.py cw0b kind=plate len=1 t=0.0002 h0=0.25 split=1 lift=whole L=2 Lall=2 ng=10 nq=16 phi=r 'seed=1;2'",
+   "cw0c": "python run.py cw0c kind=plate len=1 t=0.0002 h0=0.25 split=1 lift=whole L=3 Lface=2 ng=10 nq=16 phi=r 'seed=1;2'",
+   "cw1a": "python run.py cw1a kind=plate len=1 t=2e-06 h0=0.25 split=1 lift=whole L=1 Lall=1 ng=10 nq=16 phi=r 'seed=1;2'",
+   "cw1b": "python run.py cw1b kind=plate len=1 t=2e-06 h0=0.25 split=1 lift=whole L=2 Lall=2 ng=10 nq=16 phi=r 'seed=1;2'",
+   "cw1c": "python run.py cw1c kind=plate len=1 t=2e-06 h0=0.25 split=1 lift=whole L=3 Lface=2 ng=10 nq=16 phi=r 'seed=1;2'"
+  },
+  "files": [
+   "bx.py",
+   "cases.py",
+   "core.py",
+   "form.py",
+   "gs.py",
+   "mg.py",
+   "run.py",
+   "sec.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6b42f220eb8026ef7f91531198bfd5bdc6ce9f06c781ea57ca8b5fde8960248d",
+   "seat_commit": "382a33dbd9ada9bd1d5be27b7e0643c6e37fdd67",
+   "committed": "2026-12-25T03:39:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
