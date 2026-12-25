@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-25T14:40:28+00:00, committed before the probe ran: diag probe onea-a, 35 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "onea",
+  "arms": {
+   "ends0": "python -W ignore att.py ends .05",
+   "ends1": "python -W ignore att.py ends .15",
+   "ends2": "python -W ignore att.py ends .3",
+   "ends3": "python -W ignore att.py ends .45",
+   "ends4": "python -W ignore att.py ends .7",
+   "near0": "python -W ignore att.py near .1",
+   "near1": "python -W ignore att.py near .03",
+   "near2": "python -W ignore att.py near .01",
+   "near3": "python -W ignore att.py near .003",
+   "cont-room-25": "python -W ignore att.py contact room:.25",
+   "cont-room-03": "python -W ignore att.py contact room:.03",
+   "cont-tee-25": "python -W ignore att.py contact tee:.25",
+   "cont-tee-03": "python -W ignore att.py contact tee:.03",
+   "many-two": "python -W ignore att.py many two",
+   "many-comb": "python -W ignore att.py many comb",
+   "many-vee": "python -W ignore att.py many vee",
+   "pts0": "python -W ignore att.py pts 0",
+   "pts1": "python -W ignore att.py pts 1",
+   "pts2": "python -W ignore att.py pts 2",
+   "pts3": "python -W ignore att.py pts 3",
+   "pts4": "python -W ignore att.py pts 4",
+   "pts5": "python -W ignore att.py pts 5",
+   "pts6": "python -W ignore att.py pts 6",
+   "pts7": "python -W ignore att.py pts 7",
+   "pts8": "python -W ignore att.py pts 8",
+   "pts9": "python -W ignore att.py pts 9",
+   "pts10": "python -W ignore att.py pts 10",
+   "pts11": "python -W ignore att.py pts 11",
+   "pts12": "python -W ignore att.py pts 12",
+   "pts13": "python -W ignore att.py pts 13",
+   "pts14": "python -W ignore att.py pts 14",
+   "pts15": "python -W ignore att.py pts 15",
+   "pts20": "python -W ignore att.py pts 20",
+   "pts28": "python -W ignore att.py pts 28",
+   "pts36": "python -W ignore att.py pts 36"
+  },
+  "files": [
+   "att.py",
+   "fref.py",
+   "geo.py",
+   "lcore.py",
+   "one.py",
+   "pq.py",
+   "scn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d37e64ce82a325b9b706cc2543d010d3438cc14cbf0eaaab687f49905b201b85",
+   "seat_commit": "e0f6c7bf22edfea088304a06988c04056bf46c6a",
+   "committed": "2026-12-25T14:35:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
