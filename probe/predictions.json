@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T07:18:31+00:00, committed before the probe ran: diag probe carry-d3, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "k",
+  "arms": {
+   "s-N32-s24": "python -B -W ignore d2.py N=32,steps=24,rule=S,n=10 out/s-N32-s24.json",
+   "s-N32-s48": "python -B -W ignore d2.py N=32,steps=48,rule=S,n=10 out/s-N32-s48.json",
+   "s-N32-s96": "python -B -W ignore d2.py N=32,steps=96,rule=S,n=10 out/s-N32-s96.json",
+   "s-N32-s192": "python -B -W ignore d2.py N=32,steps=192,rule=S,n=10 out/s-N32-s192.json",
+   "s-N64-s48": "python -B -W ignore d2.py N=64,steps=48,rule=S,n=10 out/s-N64-s48.json",
+   "s-N64-s96": "python -B -W ignore d2.py N=64,steps=96,rule=S,n=10 out/s-N64-s96.json",
+   "s-N64-s192": "python -B -W ignore d2.py N=64,steps=192,rule=S,n=10 out/s-N64-s192.json",
+   "s-N32-s48-b075": "python -B -W ignore d2.py N=32,steps=48,rule=S,n=10,band=0.75 out/s-N32-s48-b075.json",
+   "s-N32-s96-b075": "python -B -W ignore d2.py N=32,steps=96,rule=S,n=10,band=0.75 out/s-N32-s96-b075.json",
+   "s-N32-s192-b075": "python -B -W ignore d2.py N=32,steps=192,rule=S,n=10,band=0.75 out/s-N32-s192-b075.json",
+   "s-rest": "python -B -W ignore d2.py N=32,steps=96,rule=S,n=10,speed=0.0 out/s-rest.json"
+  },
+  "files": [
+   "d2.py",
+   "k2.py",
+   "p2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a0fe1ae47c3d6fd69a5bd87a1a4f994bac64af4239340040c9bca1c78aded1b0",
+   "seat_commit": "6f00d27b4f131591789cb532af839d9155fbe13b",
+   "committed": "2026-12-25T07:13:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
