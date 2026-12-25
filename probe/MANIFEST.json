@@ -1,0 +1,22 @@
+[
+ {
+  "path": "cases.json",
+  "sha256_local": "f7b75925a16348949cb14f186b4d15727749e97b70de11652a02e0b92e368a35",
+  "sha256_copied": "f7b75925a16348949cb14f186b4d15727749e97b70de11652a02e0b92e368a35"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "7ea35da8adaf57211e7c3b6ff59a6b31741f6f3e1ef00adf2ca41b869b93d9d6",
+  "sha256_copied": "7ea35da8adaf57211e7c3b6ff59a6b31741f6f3e1ef00adf2ca41b869b93d9d6"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "23f09a5cbe788ea16c20a94e4c407a321d262b8a371c2de676b8f563779a1e26",
+  "sha256_copied": "23f09a5cbe788ea16c20a94e4c407a321d262b8a371c2de676b8f563779a1e26"
+ },
+ {
+  "path": "thin.py",
+  "sha256_local": "f4dfb2fd53290d35f588a82ab3fcf93208a7b6b6eb4ee9a66ecf8d9c6e1ca088",
+  "sha256_copied": "f4dfb2fd53290d35f588a82ab3fcf93208a7b6b6eb4ee9a66ecf8d9c6e1ca088"
+ }
+]
