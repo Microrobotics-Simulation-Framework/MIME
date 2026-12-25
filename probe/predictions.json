@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-25T16:43:47+00:00, committed before the probe ran: diag probe cn5s-3, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "d00": "python score.py out.jsonl second=0 planes=-3,1 tface:1",
+   "d01": "python score.py out.jsonl second=0 planes=-3,1 tface:2",
+   "d02": "python score.py out.jsonl second=0 planes=-3,1 pair:2",
+   "d03": "python score.py out.jsonl second=0 planes=-3,1 room:1",
+   "d04": "python score.py out.jsonl second=0 planes=-3,1 cap:3",
+   "d05": "python score.py out.jsonl second=0 planes=-3,1 cap:5",
+   "d06": "python score.py out.jsonl second=0 planes=-3,1 cap:8",
+   "d07": "python score.py out.jsonl second=0 planes=-3,1 box:7",
+   "d08": "python score.py out.jsonl second=0 planes=-3,1 pair:4",
+   "d09": "python score.py out.jsonl second=0 planes=-3,1 pair:0",
+   "d10": "python score.py out.jsonl second=0 planes=-3,1 pair:1",
+   "d11": "python score.py out.jsonl second=0 planes=-3,1 pair:3",
+   "d12": "python score.py out.jsonl second=0 planes=-3,1 box:2",
+   "d13": "python score.py out.jsonl second=0 planes=-3,1 room:3",
+   "d14": "python score.py out.jsonl second=0 planes=-3,1 room:4",
+   "d15": "python score.py out.jsonl second=0 planes=-3,1 sliv:2"
+  },
+  "files": [
+   "boxrig.py",
+   "cases.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "rigs.py",
+   "score.py",
+   "space.py",
+   "tc.py",
+   "tc0.py",
+   "truth.py",
+   "two.py",
+   "wdisc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6be422d3278d587b188cce34e737712a8d3c5144b44136a2dea78391450d8a38",
+   "seat_commit": "919fe35b093d1166086fb20aa31397540c2511cb",
+   "committed": "2026-12-25T16:43:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
