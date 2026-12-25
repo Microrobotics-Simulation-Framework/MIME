@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-25T02:09:28+00:00, committed before the probe ran: diag probe aug1-k, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "d5s1L3_n11_3": "mkdir -p out && python aug.py d5s1L3 && python aug.py n11 && python aug.py xa_m9",
+   "d5s3L3_n17_3": "mkdir -p out && python aug.py d5s3L3 && python aug.py n17 && python aug.py xa_z",
+   "d3s1L5_n21_3": "mkdir -p out && python aug.py d3s1L5 && python aug.py n21 && python aug.py xa_p3",
+   "d5s1L5_n19_3": "mkdir -p out && python aug.py d5s1L5 && python aug.py n19 && python aug.py xe_m6",
+   "d3s1L7_o7_3": "mkdir -p out && python aug.py d3s1L7 && python aug.py o7 && python aug.py xe_m9",
+   "d5s1L7_o14g_3": "mkdir -p out && python aug.py d5s1L7 && python aug.py o14g && python aug.py f6s4L8",
+   "n8_b12L3_3": "mkdir -p out && python aug.py n8 && python aug.py b12L3 && python aug.py u_f4"
+  },
+  "files": [
+   "acases.py",
+   "aug.py",
+   "bx.py",
+   "cases2.py",
+   "cases3.py",
+   "casetab.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "direct.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "lf.py",
+   "light.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "use.py",
+   "whole.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "35b7f38ba8199c4382c2600200d96a2f89d33736fed9ff5f1f4f6f2073d277f5",
+   "seat_commit": "180202fd41e7cd94d940cc807cca4d7b5bf916b8",
+   "committed": "2026-12-25T02:02:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
