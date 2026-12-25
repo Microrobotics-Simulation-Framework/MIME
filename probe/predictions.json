@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T07:32:52+00:00, committed before the probe ran: diag probe layatt-t20, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "layatt",
+  "arms": {
+   "one": "python grad3.py one,coarse big",
+   "strip": "python grad3.py strip big",
+   "stripp": "python grad3.py strip,box one",
+   "box": "python grad3.py box,L big",
+   "boxe": "python grad3.py strip,box big emin",
+   "box5": "python grad3.py box5 big",
+   "two": "python grad3.py box,L two"
+  },
+  "files": [
+   "grad3.py",
+   "lay.py",
+   "lay3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f976f657d7b5727a0c9ed22c47e947f4e88a2e2cbd7528b4ef50846baf18be00",
+   "seat_commit": "ba5be0f21c000f7d60dcf0b3023e55663c4f8233",
+   "committed": "2026-12-25T07:32:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
