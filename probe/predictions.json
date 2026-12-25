@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T05:25:47+00:00, committed before the probe ran: diag probe place3-a2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "place3",
+  "arms": {
+   "a0": "mkdir -p out && python fool.py out/a0.json 200 220",
+   "a1": "mkdir -p out && python fool.py out/a1.json 220 240",
+   "a2": "mkdir -p out && python fool.py out/a2.json 240 260",
+   "a3": "mkdir -p out && python fool.py out/a3.json 260 280",
+   "a4": "mkdir -p out && python fool.py out/a4.json 280 300",
+   "a9": "mkdir -p out && python fool.py out/a9.json 1000 1040"
+  },
+  "files": [
+   "fool.py",
+   "parts.py",
+   "rule3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "772d6ccf6c4a96faee9056f9e5b24267ce0baf74dd5ecea25746427a07da9088",
+   "seat_commit": "b5a44f477cd25c8ae58a39c877d72d927314c282",
+   "committed": "2026-12-25T05:25:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
