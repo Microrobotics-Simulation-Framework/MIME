@@ -1,0 +1,32 @@
+[
+ {
+  "path": "acc.py",
+  "sha256_local": "d87839cabf31323b2d3455c615392e395c73d7a1ef4d1fba76667c137b6cf8f3",
+  "sha256_copied": "d87839cabf31323b2d3455c615392e395c73d7a1ef4d1fba76667c137b6cf8f3"
+ },
+ {
+  "path": "acc12.json",
+  "sha256_local": "c44692e6b313aa3a62bfa9dea652e23e1072db669274a28f16b8077b2883bf9e",
+  "sha256_copied": "c44692e6b313aa3a62bfa9dea652e23e1072db669274a28f16b8077b2883bf9e"
+ },
+ {
+  "path": "deep.json",
+  "sha256_local": "58f14622b54d7eddcaacd7d757f755345ca192baa0bbe5a24c53073948e7690c",
+  "sha256_copied": "58f14622b54d7eddcaacd7d757f755345ca192baa0bbe5a24c53073948e7690c"
+ },
+ {
+  "path": "dvx.py",
+  "sha256_local": "d78ee45b07aea18566e5450ab6d1d8283d37c82bcee3d08f8c0f72ca20e14480",
+  "sha256_copied": "d78ee45b07aea18566e5450ab6d1d8283d37c82bcee3d08f8c0f72ca20e14480"
+ },
+ {
+  "path": "fresh40.json",
+  "sha256_local": "709e00cbe5b6066243f407606c27c2a1cf227320c4d1bcb2673cebb2e407c584",
+  "sha256_copied": "709e00cbe5b6066243f407606c27c2a1cf227320c4d1bcb2673cebb2e407c584"
+ },
+ {
+  "path": "stripx.py",
+  "sha256_local": "4887a6c83b296c0cbe7708c6faf776cff8607bfc3ff1f29751ce22158e214eb7",
+  "sha256_copied": "4887a6c83b296c0cbe7708c6faf776cff8607bfc3ff1f29751ce22158e214eb7"
+ }
+]
