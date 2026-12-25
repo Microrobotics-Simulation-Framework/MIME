@@ -1,0 +1,10 @@
+q00	python run.py out.jsonl form=tc5 planes=-3,0,3 box:3
+q01	python run.py out.jsonl form=tc5 planes=-4,-1,2 box:3
+q02	python run.py out.jsonl form=tc5 planes=-4,-1,2 cap:0
+q03	python run.py out.jsonl form=tc5 planes=-3,0,3 ball:0
+q04	python run.py out.jsonl form=tc5 planes=-3,-1,1,3 ball:0
+q05	python run.py out.jsonl form=tc5 planes=-4,-1,2 ball:0
+q06	python run.py out.jsonl form=tc5 planes=-4,-2,0,2,4 box:2
+q07	python run.py out.jsonl form=tc5 planes=-4,-1,2 box:2
+q08	python run.py out.jsonl form=tc5 planes=-3,0,3 cap:4
+q09	python run.py out.jsonl form=tc5 planes=-3,0,3 ball:2
