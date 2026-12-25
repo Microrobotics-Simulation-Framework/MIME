@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T09:21:20+00:00, committed before the probe ran: diag probe gatt-t1, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "src",
+  "arms": {
+   "u0": "mkdir -p out ; python run.py out 88101:0 88101:1 88101:2",
+   "u1": "mkdir -p out ; python run.py out 88101:3 88101:5 88101:8",
+   "u2": "mkdir -p out ; python run.py out 88101:6 88101:7 88101:4",
+   "own": "mkdir -p out ; python own.py out \"88101:1;h=2.0;L=0\" \"88101:12;h=2.0;L=0\" \"88101:7;h=2.0;L=0\""
+  },
+  "files": [
+   "block.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "geom.py",
+   "gmap.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "own.py",
+   "parts.py",
+   "ref.py",
+   "run.py",
+   "scene.py",
+   "slots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b9a4e0cbb8f83ca2ce37a1527db1c9de7c9a921d6505259d4c79db7958885531",
+   "seat_commit": "b8de67f8c713a14fda95acb819ded12871fc9613",
+   "committed": "2026-12-25T09:21:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
