@@ -1,0 +1,16 @@
+G0	mkdir -p out && python run.py G 0 out/G0.jsonl
+G1	mkdir -p out && python run.py G 1 out/G1.jsonl
+G2	mkdir -p out && python run.py G 2 out/G2.jsonl
+H0	mkdir -p out && python run.py H 0 out/H0.jsonl
+H1	mkdir -p out && python run.py H 1 out/H1.jsonl
+H2	mkdir -p out && python run.py H 2 out/H2.jsonl
+I0	mkdir -p out && python run.py I 0 out/I0.jsonl
+I1	mkdir -p out && python run.py I 1 out/I1.jsonl
+I2	mkdir -p out && python run.py I 2 out/I2.jsonl
+I3	mkdir -p out && python run.py I 3 out/I3.jsonl
+I4	mkdir -p out && python run.py I 4 out/I4.jsonl
+I5	mkdir -p out && python run.py I 5 out/I5.jsonl
+I6	mkdir -p out && python run.py I 6 out/I6.jsonl
+I7	mkdir -p out && python run.py I 7 out/I7.jsonl
+J0	mkdir -p out && python run.py J 0 out/J0.jsonl
+J1	mkdir -p out && python run.py J 1 out/J1.jsonl

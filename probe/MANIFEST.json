@@ -1,0 +1,12 @@
+[
+ {
+  "path": "rig.py",
+  "sha256_local": "94e65dad846ac806937d47c423d41dafe7d1301c330001d7d721f53b73f19a1f",
+  "sha256_copied": "94e65dad846ac806937d47c423d41dafe7d1301c330001d7d721f53b73f19a1f"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "c3fd66ac51f2807eb631d4ab4d716c0bcdaaf31fedd528e3ab1b9beb6018d509",
+  "sha256_copied": "c3fd66ac51f2807eb631d4ab4d716c0bcdaaf31fedd528e3ab1b9beb6018d509"
+ }
+]
