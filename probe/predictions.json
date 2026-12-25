@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T02:05:36+00:00, committed before the probe ran: diag probe zatta-n4, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatta",
+  "arms": {
+   "n1": "mkdir -p out && python cases.py --case two --g 1e-1 1e-2 1e-3 1e-4 --ninv 2 4 8 16 --kind hermn --out out/n1.jsonl",
+   "n2": "mkdir -p out && python cases.py --case three --g 1e-2 1e-3 1e-4 --ninv 2 4 8 16 --kind hermn --out out/n2.jsonl",
+   "n3": "mkdir -p out && python cases.py --case two --g 1e-2 --ninv 4 8 16 32 --kind herm --out out/n3.jsonl",
+   "n3b": "mkdir -p out && python cases.py --case two --g 1e-3 1e-4 --ninv 4 8 16 --kind herm --out out/n3b.jsonl",
+   "n4": "mkdir -p out && python cases.py --case three --g 1e-2 --ninv 4 8 16 32 --kind herm --out out/n4.jsonl",
+   "n5": "mkdir -p out && python cases.py --case two --g 1e-2 1e-3 --ninv 4 8 --kind hermn --x0 0.071 --y0 0.093 --out out/n5.jsonl",
+   "n6": "mkdir -p out && python cases.py --case two --g 1e-5 1e-7 1e-9 0 --ninv 4 8 --kind hermn --full --out out/n6.jsonl",
+   "n7": "mkdir -p out && python cases.py --case twofix --g 1e-2 --ninv 2 4 8 16 --out out/n7.jsonl",
+   "n8": "mkdir -p out && python cases.py --case one --g 1e-2 --ninv 2 4 8 16 --out out/n8.jsonl"
+  },
+  "files": [
+   "cases.py",
+   "ref.py",
+   "zc.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2b1ce040997de6390e1ae4aee03995f06831c8dec4c864f0449f03b0ae79ff36",
+   "seat_commit": "74991ddb22ddd9e8b1d226d97555152026019b83",
+   "committed": "2026-12-25T02:05:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
