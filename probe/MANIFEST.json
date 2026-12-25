@@ -1,0 +1,42 @@
+[
+ {
+  "path": "cases.json",
+  "sha256_local": "f7b75925a16348949cb14f186b4d15727749e97b70de11652a02e0b92e368a35",
+  "sha256_copied": "f7b75925a16348949cb14f186b4d15727749e97b70de11652a02e0b92e368a35"
+ },
+ {
+  "path": "d2.py",
+  "sha256_local": "429de6fb3f291ba806aa3ed9bda80c7edb4df21df3536589266c0c105eff5533",
+  "sha256_copied": "429de6fb3f291ba806aa3ed9bda80c7edb4df21df3536589266c0c105eff5533"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "7ea35da8adaf57211e7c3b6ff59a6b31741f6f3e1ef00adf2ca41b869b93d9d6",
+  "sha256_copied": "7ea35da8adaf57211e7c3b6ff59a6b31741f6f3e1ef00adf2ca41b869b93d9d6"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "23f09a5cbe788ea16c20a94e4c407a321d262b8a371c2de676b8f563779a1e26",
+  "sha256_copied": "23f09a5cbe788ea16c20a94e4c407a321d262b8a371c2de676b8f563779a1e26"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e",
+  "sha256_copied": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e"
+ },
+ {
+  "path": "loop.py",
+  "sha256_local": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9",
+  "sha256_copied": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9"
+ },
+ {
+  "path": "m2.py",
+  "sha256_local": "a14af930d5c055095105d9640ef52c18602875b5950f0abe89d044e2e5954e46",
+  "sha256_copied": "a14af930d5c055095105d9640ef52c18602875b5950f0abe89d044e2e5954e46"
+ },
+ {
+  "path": "runset.py",
+  "sha256_local": "ede379f9b0672075fddbeea21e6ab4ead1c5ca4ee6cae2faa0efe4bb73cf3513",
+  "sha256_copied": "ede379f9b0672075fddbeea21e6ab4ead1c5ca4ee6cae2faa0efe4bb73cf3513"
+ }
+]
