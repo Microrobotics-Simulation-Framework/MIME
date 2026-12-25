@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-25T00:26:37+00:00, committed before the probe ran: diag probe s3grad-4, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3grad",
+  "arms": {
+   "m5": "python run.py mot N=5 ck=2 name=m5",
+   "m20X": "python run.py mot N=20 names=X es=1e-3,1e-4,1e-5,1e-6 name=m20X ck=5",
+   "m20Y": "python run.py mot N=20 names=Y es=1e-3,1e-4,1e-5,1e-6 name=m20Y",
+   "m20a": "python run.py mot N=20 names=a es=1e-3,1e-4,1e-5,1e-6 name=m20a",
+   "m20mu": "python run.py mot N=20 names=mu es=1e-3,1e-4,1e-5,1e-6 name=m20mu",
+   "m20rho": "python run.py mot N=20 names=rho es=1e-3,1e-4,1e-5,1e-6 name=m20rho",
+   "m20FX": "python run.py mot N=20 names=FX es=1e-3,1e-4,1e-5,1e-6 name=m20FX",
+   "m20FT": "python run.py mot N=20 names=FT es=1e-3,1e-4,1e-5,1e-6 name=m20FT",
+   "m50X": "python run.py mot N=50 names=X es=1e-5,3e-6,1e-6 name=m50X ck=7",
+   "m50Y": "python run.py mot N=50 names=Y es=1e-5,3e-6,1e-6 name=m50Y",
+   "m50a": "python run.py mot N=50 names=a es=1e-5,3e-6,1e-6 name=m50a",
+   "m50rho": "python run.py mot N=50 names=rho es=1e-5,3e-6,1e-6 name=m50rho",
+   "m20q": "python run.py mot N=20 dt=0.05 rho=0 names=X,Y,a,mu es=1e-4,1e-5 name=m20q"
+  },
+  "files": [
+   "g2.py",
+   "g2m.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6cd6724c466eb4fa572f885fccf357836e33c910aacb363fe0298d922802d88c",
+   "seat_commit": "d4b25ec19a941be5d555c9198c045b532cd695bf",
+   "committed": "2026-12-25T00:26:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
