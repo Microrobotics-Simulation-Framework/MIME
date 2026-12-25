@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-25T06:59:24+00:00, committed before the probe ran: diag probe tie-d, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tie",
+  "arms": {
+   "q8a": "python -W ignore rows.py slab 8 p,a:1e-3,d:1e-1,d:1e-2 0,0.01,0.1,1 0.3,1e-1,1e-2,1e-3 out.json",
+   "q8b": "python -W ignore rows.py slab 8 p,a:1e-3,d:1e-1,d:1e-2 0,0.01,0.1,1 1e-4,1e-5,1e-6 out.json",
+   "q8n": "python -W ignore rows.py none 8 p 0,0.01,0.1,1 0 out.json",
+   "q8neg": "python -W ignore rows.py slab 8 p,d:1e-1 0,0.01,0.1,1 -0.3,-1e-3 out.json",
+   "q16a": "python -W ignore rows.py slab 16 p,d:1e-1 0,0.1 1e-2,1e-4 out.json",
+   "q16b": "python -W ignore rows.py slab 16 p,d:1e-1 0,0.1 1e-6 out.json",
+   "qbox": "python -W ignore rows.py boxmix 8 p,d:1e-1 0,0.01,0.1,1 1e-1,1e-2,1e-3 out.json",
+   "qch": "python -W ignore rows.py chan 8 p,d:1e-1 0,0.01,0.1,1 0.3,0.03,0.003 out.json"
+  },
+  "files": [
+   "mf.py",
+   "rows.py",
+   "tie.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fb819e14b9b7de2a35b798dd59b83af60325328899bfbe00aaa0b1fab4514542",
+   "seat_commit": "218ad38380eaf7405ac737c797723cfa554c8d58",
+   "committed": "2026-12-25T06:59:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
