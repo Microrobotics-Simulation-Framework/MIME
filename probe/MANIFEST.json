@@ -1,0 +1,17 @@
+[
+ {
+  "path": "fool.py",
+  "sha256_local": "5a70e0968064a60a0912d981fbb833e7661394db064f2f1571f43f7e800a4856",
+  "sha256_copied": "5a70e0968064a60a0912d981fbb833e7661394db064f2f1571f43f7e800a4856"
+ },
+ {
+  "path": "parts.py",
+  "sha256_local": "a306152d85719d83b0eb0c70c6c76b73d91a5cb8f83e8fcca3da1c578ddcfef4",
+  "sha256_copied": "a306152d85719d83b0eb0c70c6c76b73d91a5cb8f83e8fcca3da1c578ddcfef4"
+ },
+ {
+  "path": "rule3.py",
+  "sha256_local": "30a69562209749759e9bf98a17a64528c00669300dc9b4efd95be5d16fc3fbe2",
+  "sha256_copied": "30a69562209749759e9bf98a17a64528c00669300dc9b4efd95be5d16fc3fbe2"
+ }
+]
