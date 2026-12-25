@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T01:19:14+00:00, committed before the probe ran: diag probe zsimc-x1, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zsimc",
+  "arms": {
+   "xt1": "python arm.py 4 1e-4 1e-14 two=1 side=1 ref=exact",
+   "xt2": "python arm.py 4 1e-6 1e-14,-1e-14 two=1 side=1 ref=exact",
+   "xt3": "python arm.py 4 1e-6 1e-14 ref=exact",
+   "ls": "python arm.py 16 1e-4 1e-14,-1e-14 two=1 side=1 && python arm.py 16 1e-6 1e-14 two=1 side=1 && python arm.py 16 1e-5 1e-14 && python arm.py 16 0.005 1e-2,1e-8,1e-14,-1e-14 && python arm.py 32 0.005 1e-14 && python arm.py 32 1e-4 1e-14 two=1 side=1 && python arm.py 8 0.02 1e-14,1e-8"
+  },
+  "files": [
+   "arm.py",
+   "model.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c619987df7bb04270ce7dd3d1fe7df0c4fa65df202746fd87a2964aad113378e",
+   "seat_commit": "c0d8148b501d7dafef35aa082b1b572d11489b2e",
+   "committed": "2026-12-25T01:18:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
