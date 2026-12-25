@@ -1,0 +1,15 @@
+ovalspin-d02-e
+fall30-d08-e
+discline-h5-e
+free30-h25-e
+discwall-d08-e
+free30-h25-r1
+ovalspin-d02-r1
+ovalspin-d04-r1
+fall30-d08-r1
+fall30-d04-r1
+discwall-d08-r1
+discwall-d04-r1
+discline-h5-r1
+boxline-d04-r1
+free10-h25-r1
