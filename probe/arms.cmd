@@ -1,0 +1,16 @@
+n10lead0	python run.py move scene=side end=lead s0=0 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10
+n10lead3	python run.py move scene=side end=lead s0=3 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10
+n10lead6	python run.py move scene=side end=lead s0=6 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10
+n10lead9	python run.py move scene=side end=lead s0=9 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10
+n10trail0	python run.py move scene=side end=trail s0=0 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10
+n10trail3	python run.py move scene=side end=trail s0=3 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10
+n10trail6	python run.py move scene=side end=trail s0=6 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10
+n10trail9	python run.py move scene=side end=trail s0=9 m=3 Re=10,100 dt=10,12 kinds=PZY ng=10
+n14lead0	python run.py move scene=side end=lead s0=0 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14
+n14lead3	python run.py move scene=side end=lead s0=3 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14
+n14lead6	python run.py move scene=side end=lead s0=6 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14
+n14lead9	python run.py move scene=side end=lead s0=9 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14
+n14trail0	python run.py move scene=side end=trail s0=0 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14
+n14trail3	python run.py move scene=side end=trail s0=3 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14
+n14trail6	python run.py move scene=side end=trail s0=6 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14
+n14trail9	python run.py move scene=side end=trail s0=9 m=3 Re=10,100 dt=10,12 kinds=PZY ng=14
