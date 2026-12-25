@@ -1,0 +1,5 @@
+wZ10	python go.py o.jsonl 'Z B0w 1 0 / Z B0w 1 .23 / Z B0w 1 .41 / Z D_1w 1 0 / Z D_1w 1 .23 / Z D_1w 1 .41 / Z F_.1w 1 0 / Z F_.1w 1 .23 / Z F_.1w 1 .41'
+wZ11	python go.py o.jsonl 'Z C_1w 1 0 / Z C_1w 1 .23 / Z C_1w 1 .41 / Z E_.1w 1 0 / Z E_.1w 1 .23 / Z E_.1w 1 .41'
+wZ50	python go.py o.jsonl 'Z B0w .5 0 / Z B0w .5 .23 / Z B0w .5 .41 / Z D_1w .5 0 / Z D_1w .5 .23 / Z D_1w .5 .41 / Z F_.1w .5 0 / Z F_.1w .5 .23 / Z F_.1w .5 .41'
+wZ51	python go.py o.jsonl 'Z C_1w .5 0 / Z C_1w .5 .23 / Z C_1w .5 .41 / Z E_.1w .5 0 / Z E_.1w .5 .23 / Z E_.1w .5 .41'
+wZq	python go.py o.jsonl 'Z B0w .25 0 / Z D_1w .25 0'
