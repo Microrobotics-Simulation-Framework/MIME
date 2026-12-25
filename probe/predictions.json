@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-25T03:54:25+00:00, committed before the probe ran: diag probe place-1, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "place",
+  "arms": {
+   "draft0": "python pl.py out.jsonl draft 0 3",
+   "draft1": "python pl.py out.jsonl draft 1 3",
+   "draft2": "python pl.py out.jsonl draft 2 3",
+   "b10": "python pl.py out.jsonl b1 0 3",
+   "b11": "python pl.py out.jsonl b1 1 3",
+   "b12": "python pl.py out.jsonl b1 2 3",
+   "hand0": "python pl.py out.jsonl hand 0 2",
+   "hand1": "python pl.py out.jsonl hand 1 2",
+   "drv0": "python pl.py out.jsonl drv 0 3",
+   "drv1": "python pl.py out.jsonl drv 1 3",
+   "drv2": "python pl.py out.jsonl drv 2 3",
+   "path0": "python pl.py out.jsonl path 0 1",
+   "misc": "python pl.py out.jsonl refs 0 1 && python pl.py out.jsonl pathref 0 1 && python pl.py out.jsonl blind 0 1 && python pl.py out.jsonl b1c 0 1 && python pl.py out.jsonl binf 0 1",
+   "pathd": "python scenes.py out.jsonl 0 1 && python pl.py out.jsonl pathd 0 1",
+   "fine0": "python pl.py out.jsonl fine 0 2",
+   "fine1": "python pl.py out.jsonl fine 1 2"
+  },
+  "files": [
+   "cases25.py",
+   "field.py",
+   "front.py",
+   "geo.py",
+   "jobs.py",
+   "model.py",
+   "pbox.py",
+   "pl.py",
+   "place.py",
+   "ref.py",
+   "rules.py",
+   "scenes.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "41291a23c26a4e4c5c673a707bde49be2807ebdc05714c018dd164c3713b566f",
+   "seat_commit": "4e619fae7fea5f0006588ee3768e9ed028c79bb6",
+   "committed": "2026-12-25T03:54:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
