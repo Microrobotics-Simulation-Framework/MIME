@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-25T07:00:28+00:00, committed before the probe ran: diag probe cv2att-a, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "cv2att",
+  "arms": {
+   "R1": "python run.py R ball320p 0 16 && python run.py R ellip320 0 16 && python run.py R caps 0 16 && python run.py R capsf 0 16 && python run.py R cyl 0 16 && python run.py R cylf 0 16",
+   "R2": "python run.py R torus 0 16 && python run.py R torusf 0 16 && python run.py R ribbon 0 16 && python run.py R barrel 0 16 && python run.py R box 0 16",
+   "R3": "python run.py R ball1280p 0 12",
+   "A_cyl": "python run.py A cyl 0 25",
+   "A_capsA": "python run.py A capsA 0 25",
+   "A_brev": "python run.py A brev 0 25",
+   "A_torusA": "python run.py A torusA 0 25",
+   "A_barrel": "python run.py A barrel 0 25",
+   "A_box": "python run.py A box 0 25",
+   "A_ribbon": "python run.py A ribbon 0 25",
+   "A_ball320": "python run.py A ball320 0 25",
+   "A_torusf": "python run.py A torusf 0 25",
+   "A_cylf": "python run.py A cylf 0 25",
+   "O": "python run.py O ball 0 6"
+  },
+  "files": [
+   "bodies.py",
+   "qc.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0ef309911c02ba97c2a4f5a27c55209aac99ff1cb2ee28200dff7bf56a6c6d4e",
+   "seat_commit": "8cd6b4e92dbbb8ba01185c5bd6d6cc91d232fb15",
+   "committed": "2026-12-25T06:53:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
