@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T11:25:50+00:00, committed before the probe ran: diag probe solf-1c, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solf",
+  "arms": {
+   "c_disc_1": "python fcase.py c_disc_1 case=disc rhob=0.1 soft=0.01 T=.8,case=disc rhob=0.1 soft=0.01 T=.8 two=0 rg=0,case=disc rhob=0.1 soft=0.0001 T=.8,case=disc rhob=0.1 soft=0.0001 T=.8 two=0 rg=0,case=disc rhob=0.1 soft=1e-06 T=.8,case=disc rhob=0.1 soft=1e-06 T=.8 two=0 rg=0,case=disc rhob=0.1 soft=1e-08 T=.8,case=disc rhob=0.1 soft=1e-08 T=.8 two=0 rg=0,case=disc rhob=0.1 soft=1e-10 T=.8,case=disc rhob=0.1 soft=1e-10 T=.8 two=0 rg=0,case=disc rhob=0.1 soft=0 T=.8,case=disc rhob=0.1 soft=0 T=.8 two=0 rg=0",
+   "c_disc_10": "python fcase.py c_disc_10 case=disc rhob=1 soft=0.01 T=.8,case=disc rhob=1 soft=0.01 T=.8 two=0 rg=0,case=disc rhob=1 soft=0.0001 T=.8,case=disc rhob=1 soft=0.0001 T=.8 two=0 rg=0,case=disc rhob=1 soft=1e-06 T=.8,case=disc rhob=1 soft=1e-06 T=.8 two=0 rg=0,case=disc rhob=1 soft=1e-08 T=.8,case=disc rhob=1 soft=1e-08 T=.8 two=0 rg=0,case=disc rhob=1 soft=1e-10 T=.8,case=disc rhob=1 soft=1e-10 T=.8 two=0 rg=0,case=disc rhob=1 soft=0 T=.8,case=disc rhob=1 soft=0 T=.8 two=0 rg=0",
+   "c_disc_100": "python fcase.py c_disc_100 case=disc rhob=10 soft=0.01 T=.8,case=disc rhob=10 soft=0.01 T=.8 two=0 rg=0,case=disc rhob=10 soft=0.0001 T=.8,case=disc rhob=10 soft=0.0001 T=.8 two=0 rg=0,case=disc rhob=10 soft=1e-06 T=.8,case=disc rhob=10 soft=1e-06 T=.8 two=0 rg=0,case=disc rhob=10 soft=1e-08 T=.8,case=disc rhob=10 soft=1e-08 T=.8 two=0 rg=0,case=disc rhob=10 soft=1e-10 T=.8,case=disc rhob=10 soft=1e-10 T=.8 two=0 rg=0,case=disc rhob=10 soft=0 T=.8,case=disc rhob=10 soft=0 T=.8 two=0 rg=0",
+   "c_rod_1": "python fcase.py c_rod_1 case=rod rhob=0.1 soft=0.01 T=.8,case=rod rhob=0.1 soft=0.01 T=.8 two=0 rg=0,case=rod rhob=0.1 soft=0.0001 T=.8,case=rod rhob=0.1 soft=0.0001 T=.8 two=0 rg=0,case=rod rhob=0.1 soft=1e-06 T=.8,case=rod rhob=0.1 soft=1e-06 T=.8 two=0 rg=0,case=rod rhob=0.1 soft=1e-08 T=.8,case=rod rhob=0.1 soft=1e-08 T=.8 two=0 rg=0,case=rod rhob=0.1 soft=1e-10 T=.8,case=rod rhob=0.1 soft=1e-10 T=.8 two=0 rg=0,case=rod rhob=0.1 soft=0 T=.8,case=rod rhob=0.1 soft=0 T=.8 two=0 rg=0",
+   "c_rod_10": "python fcase.py c_rod_10 case=rod rhob=1 soft=0.01 T=.8,case=rod rhob=1 soft=0.01 T=.8 two=0 rg=0,case=rod rhob=1 soft=0.0001 T=.8,case=rod rhob=1 soft=0.0001 T=.8 two=0 rg=0,case=rod rhob=1 soft=1e-06 T=.8,case=rod rhob=1 soft=1e-06 T=.8 two=0 rg=0,case=rod rhob=1 soft=1e-08 T=.8,case=rod rhob=1 soft=1e-08 T=.8 two=0 rg=0,case=rod rhob=1 soft=1e-10 T=.8,case=rod rhob=1 soft=1e-10 T=.8 two=0 rg=0,case=rod rhob=1 soft=0 T=.8,case=rod rhob=1 soft=0 T=.8 two=0 rg=0",
+   "c_rod_100": "python fcase.py c_rod_100 case=rod rhob=10 soft=0.01 T=.8,case=rod rhob=10 soft=0.01 T=.8 two=0 rg=0,case=rod rhob=10 soft=0.0001 T=.8,case=rod rhob=10 soft=0.0001 T=.8 two=0 rg=0,case=rod rhob=10 soft=1e-06 T=.8,case=rod rhob=10 soft=1e-06 T=.8 two=0 rg=0,case=rod rhob=10 soft=1e-08 T=.8,case=rod rhob=10 soft=1e-08 T=.8 two=0 rg=0,case=rod rhob=10 soft=1e-10 T=.8,case=rod rhob=10 soft=1e-10 T=.8 two=0 rg=0,case=rod rhob=10 soft=0 T=.8,case=rod rhob=10 soft=0 T=.8 two=0 rg=0",
+   "c_softell_1": "python fcase.py c_softell_1 case=softell rhob=0.1 soft=0.01 T=.8,case=softell rhob=0.1 soft=0.01 T=.8 two=0 rg=0,case=softell rhob=0.1 soft=0.0001 T=.8,case=softell rhob=0.1 soft=0.0001 T=.8 two=0 rg=0,case=softell rhob=0.1 soft=1e-06 T=.8,case=softell rhob=0.1 soft=1e-06 T=.8 two=0 rg=0,case=softell rhob=0.1 soft=1e-08 T=.8,case=softell rhob=0.1 soft=1e-08 T=.8 two=0 rg=0,case=softell rhob=0.1 soft=1e-10 T=.8,case=softell rhob=0.1 soft=1e-10 T=.8 two=0 rg=0,case=softell rhob=0.1 soft=0 T=.8,case=softell rhob=0.1 soft=0 T=.8 two=0 rg=0",
+   "c_softell_10": "python fcase.py c_softell_10 case=softell rhob=1 soft=0.01 T=.8,case=softell rhob=1 soft=0.01 T=.8 two=0 rg=0,case=softell rhob=1 soft=0.0001 T=.8,case=softell rhob=1 soft=0.0001 T=.8 two=0 rg=0,case=softell rhob=1 soft=1e-06 T=.8,case=softell rhob=1 soft=1e-06 T=.8 two=0 rg=0,case=softell rhob=1 soft=1e-08 T=.8,case=softell rhob=1 soft=1e-08 T=.8 two=0 rg=0,case=softell rhob=1 soft=1e-10 T=.8,case=softell rhob=1 soft=1e-10 T=.8 two=0 rg=0,case=softell rhob=1 soft=0 T=.8,case=softell rhob=1 soft=0 T=.8 two=0 rg=0",
+   "c_softell_100": "python fcase.py c_softell_100 case=softell rhob=10 soft=0.01 T=.8,case=softell rhob=10 soft=0.01 T=.8 two=0 rg=0,case=softell rhob=10 soft=0.0001 T=.8,case=softell rhob=10 soft=0.0001 T=.8 two=0 rg=0,case=softell rhob=10 soft=1e-06 T=.8,case=softell rhob=10 soft=1e-06 T=.8 two=0 rg=0,case=softell rhob=10 soft=1e-08 T=.8,case=softell rhob=10 soft=1e-08 T=.8 two=0 rg=0,case=softell rhob=10 soft=1e-10 T=.8,case=softell rhob=10 soft=1e-10 T=.8 two=0 rg=0,case=softell rhob=10 soft=0 T=.8,case=softell rhob=10 soft=0 T=.8 two=0 rg=0",
+   "c_twosoft_1": "python fcase.py c_twosoft_1 case=twosoft rhob=0.1 soft=0.01 T=.8,case=twosoft rhob=0.1 soft=0.01 T=.8 two=0 rg=0,case=twosoft rhob=0.1 soft=0.0001 T=.8,case=twosoft rhob=0.1 soft=0.0001 T=.8 two=0 rg=0,case=twosoft rhob=0.1 soft=1e-06 T=.8,case=twosoft rhob=0.1 soft=1e-06 T=.8 two=0 rg=0,case=twosoft rhob=0.1 soft=1e-08 T=.8,case=twosoft rhob=0.1 soft=1e-08 T=.8 two=0 rg=0,case=twosoft rhob=0.1 soft=1e-10 T=.8,case=twosoft rhob=0.1 soft=1e-10 T=.8 two=0 rg=0,case=twosoft rhob=0.1 soft=0 T=.8,case=twosoft rhob=0.1 soft=0 T=.8 two=0 rg=0",
+   "c_twosoft_10": "python fcase.py c_twosoft_10 case=twosoft rhob=1 soft=0.01 T=.8,case=twosoft rhob=1 soft=0.01 T=.8 two=0 rg=0,case=twosoft rhob=1 soft=0.0001 T=.8,case=twosoft rhob=1 soft=0.0001 T=.8 two=0 rg=0,case=twosoft rhob=1 soft=1e-06 T=.8,case=twosoft rhob=1 soft=1e-06 T=.8 two=0 rg=0,case=twosoft rhob=1 soft=1e-08 T=.8,case=twosoft rhob=1 soft=1e-08 T=.8 two=0 rg=0,case=twosoft rhob=1 soft=1e-10 T=.8,case=twosoft rhob=1 soft=1e-10 T=.8 two=0 rg=0,case=twosoft rhob=1 soft=0 T=.8,case=twosoft rhob=1 soft=0 T=.8 two=0 rg=0",
+   "c_twosoft_100": "python fcase.py c_twosoft_100 case=twosoft rhob=10 soft=0.01 T=.8,case=twosoft rhob=10 soft=0.01 T=.8 two=0 rg=0,case=twosoft rhob=10 soft=0.0001 T=.8,case=twosoft rhob=10 soft=0.0001 T=.8 two=0 rg=0,case=twosoft rhob=10 soft=1e-06 T=.8,case=twosoft rhob=10 soft=1e-06 T=.8 two=0 rg=0,case=twosoft rhob=10 soft=1e-08 T=.8,case=twosoft rhob=10 soft=1e-08 T=.8 two=0 rg=0,case=twosoft rhob=10 soft=1e-10 T=.8,case=twosoft rhob=10 soft=1e-10 T=.8 two=0 rg=0,case=twosoft rhob=10 soft=0 T=.8,case=twosoft rhob=10 soft=0 T=.8 two=0 rg=0",
+   "c_joint_1": "python fcase.py c_joint_1 case=joint rhob=0.1 soft=0.01 T=.8,case=joint rhob=0.1 soft=0.01 T=.8 two=0 rg=0,case=joint rhob=0.1 soft=0.0001 T=.8,case=joint rhob=0.1 soft=0.0001 T=.8 two=0 rg=0,case=joint rhob=0.1 soft=1e-06 T=.8,case=joint rhob=0.1 soft=1e-06 T=.8 two=0 rg=0,case=joint rhob=0.1 soft=1e-08 T=.8,case=joint rhob=0.1 soft=1e-08 T=.8 two=0 rg=0,case=joint rhob=0.1 soft=1e-10 T=.8,case=joint rhob=0.1 soft=1e-10 T=.8 two=0 rg=0,case=joint rhob=0.1 soft=0 T=.8,case=joint rhob=0.1 soft=0 T=.8 two=0 rg=0",
+   "c_joint_10": "python fcase.py c_joint_10 case=joint rhob=1 soft=0.01 T=.8,case=joint rhob=1 soft=0.01 T=.8 two=0 rg=0,case=joint rhob=1 soft=0.0001 T=.8,case=joint rhob=1 soft=0.0001 T=.8 two=0 rg=0,case=joint rhob=1 soft=1e-06 T=.8,case=joint rhob=1 soft=1e-06 T=.8 two=0 rg=0,case=joint rhob=1 soft=1e-08 T=.8,case=joint rhob=1 soft=1e-08 T=.8 two=0 rg=0,case=joint rhob=1 soft=1e-10 T=.8,case=joint rhob=1 soft=1e-10 T=.8 two=0 rg=0,case=joint rhob=1 soft=0 T=.8,case=joint rhob=1 soft=0 T=.8 two=0 rg=0",
+   "c_joint_100": "python fcase.py c_joint_100 case=joint rhob=10 soft=0.01 T=.8,case=joint rhob=10 soft=0.01 T=.8 two=0 rg=0,case=joint rhob=10 soft=0.0001 T=.8,case=joint rhob=10 soft=0.0001 T=.8 two=0 rg=0,case=joint rhob=10 soft=1e-06 T=.8,case=joint rhob=10 soft=1e-06 T=.8 two=0 rg=0,case=joint rhob=10 soft=1e-08 T=.8,case=joint rhob=10 soft=1e-08 T=.8 two=0 rg=0,case=joint rhob=10 soft=1e-10 T=.8,case=joint rhob=10 soft=1e-10 T=.8 two=0 rg=0,case=joint rhob=10 soft=0 T=.8,case=joint rhob=10 soft=0 T=.8 two=0 rg=0",
+   "e_softdisc": "python fcase.py e_softdisc case=softdisc rhob=0.1 mu=0.0005 dt=0.04 T=1.6,case=softdisc rhob=0.1 mu=0.0005 dt=0.04 T=1.6 two=0 rg=0,case=softdisc rhob=0.1 mu=0.05 dt=0.16 T=3.2,case=softdisc rhob=0.1 mu=0.05 dt=0.16 T=3.2 two=0 rg=0,case=softdisc rhob=0.1 mu=0.5 dt=0.16 T=3.2,case=softdisc rhob=0.1 mu=0.5 dt=0.16 T=3.2 two=0 rg=0,case=softdisc rhob=3 mu=0.0005 dt=0.16 T=3.2,case=softdisc rhob=3 mu=0.0005 dt=0.16 T=3.2 two=0 rg=0,case=softdisc rhob=3 mu=0.0005 dt=0.02 T=0.8,case=softdisc rhob=3 mu=0.0005 dt=0.02 T=0.8 two=0 rg=0,case=softdisc rhob=10 mu=0.5 dt=0.16 T=3.2,case=softdisc rhob=10 mu=0.5 dt=0.16 T=3.2 two=0 rg=0",
+   "e_softell": "python fcase.py e_softell case=softell rhob=0.1 mu=0.0005 dt=0.04 T=1.6,case=softell rhob=0.1 mu=0.0005 dt=0.04 T=1.6 two=0 rg=0,case=softell rhob=0.1 mu=0.05 dt=0.16 T=3.2,case=softell rhob=0.1 mu=0.05 dt=0.16 T=3.2 two=0 rg=0,case=softell rhob=0.1 mu=0.5 dt=0.16 T=3.2,case=softell rhob=0.1 mu=0.5 dt=0.16 T=3.2 two=0 rg=0,case=softell rhob=3 mu=0.0005 dt=0.16 T=3.2,case=softell rhob=3 mu=0.0005 dt=0.16 T=3.2 two=0 rg=0,case=softell rhob=3 mu=0.0005 dt=0.02 T=0.8,case=softell rhob=3 mu=0.0005 dt=0.02 T=0.8 two=0 rg=0,case=softell rhob=10 mu=0.5 dt=0.16 T=3.2,case=softell rhob=10 mu=0.5 dt=0.16 T=3.2 two=0 rg=0",
+   "e_softrod": "python fcase.py e_softrod case=softrod rhob=0.1 mu=0.0005 dt=0.04 T=1.6,case=softrod rhob=0.1 mu=0.0005 dt=0.04 T=1.6 two=0 rg=0,case=softrod rhob=0.1 mu=0.05 dt=0.16 T=3.2,case=softrod rhob=0.1 mu=0.05 dt=0.16 T=3.2 two=0 rg=0,case=softrod rhob=0.1 mu=0.5 dt=0.16 T=3.2,case=softrod rhob=0.1 mu=0.5 dt=0.16 T=3.2 two=0 rg=0,case=softrod rhob=3 mu=0.0005 dt=0.16 T=3.2,case=softrod rhob=3 mu=0.0005 dt=0.16 T=3.2 two=0 rg=0,case=softrod rhob=3 mu=0.0005 dt=0.02 T=0.8,case=softrod rhob=3 mu=0.0005 dt=0.02 T=0.8 two=0 rg=0,case=softrod rhob=10 mu=0.5 dt=0.16 T=3.2,case=softrod rhob=10 mu=0.5 dt=0.16 T=3.2 two=0 rg=0",
+   "e_core": "python fcase.py e_core case=core rhob=0.1 mu=0.0005 dt=0.04 T=1.6 ex=1,case=core rhob=0.1 mu=0.0005 dt=0.04 T=1.6 ex=1 two=0 rg=0,case=core rhob=0.1 mu=0.05 dt=0.16 T=3.2 ex=1,case=core rhob=0.1 mu=0.05 dt=0.16 T=3.2 ex=1 two=0 rg=0,case=core rhob=0.1 mu=0.5 dt=0.16 T=3.2 ex=1,case=core rhob=0.1 mu=0.5 dt=0.16 T=3.2 ex=1 two=0 rg=0,case=core rhob=3 mu=0.0005 dt=0.16 T=3.2 ex=1,case=core rhob=3 mu=0.0005 dt=0.16 T=3.2 ex=1 two=0 rg=0,case=core rhob=3 mu=0.0005 dt=0.02 T=0.8 ex=1,case=core rhob=3 mu=0.0005 dt=0.02 T=0.8 ex=1 two=0 rg=0,case=core rhob=10 mu=0.5 dt=0.16 T=3.2 ex=1,case=core rhob=10 mu=0.5 dt=0.16 T=3.2 ex=1 two=0 rg=0",
+   "e_twosoft": "python fcase.py e_twosoft case=twosoft rhob=0.1 mu=0.0005 dt=0.04 T=1.6,case=twosoft rhob=0.1 mu=0.0005 dt=0.04 T=1.6 two=0 rg=0,case=twosoft rhob=0.1 mu=0.05 dt=0.16 T=3.2,case=twosoft rhob=0.1 mu=0.05 dt=0.16 T=3.2 two=0 rg=0,case=twosoft rhob=0.1 mu=0.5 dt=0.16 T=3.2,case=twosoft rhob=0.1 mu=0.5 dt=0.16 T=3.2 two=0 rg=0,case=twosoft rhob=3 mu=0.0005 dt=0.16 T=3.2,case=twosoft rhob=3 mu=0.0005 dt=0.16 T=3.2 two=0 rg=0,case=twosoft rhob=3 mu=0.0005 dt=0.02 T=0.8,case=twosoft rhob=3 mu=0.0005 dt=0.02 T=0.8 two=0 rg=0,case=twosoft rhob=10 mu=0.5 dt=0.16 T=3.2,case=twosoft rhob=10 mu=0.5 dt=0.16 T=3.2 two=0 rg=0",
+   "e_L": "python fcase.py e_L case=L rhob=0.1 mu=0.0005 dt=0.04 T=1.6 soft=1,case=L rhob=0.1 mu=0.0005 dt=0.04 T=1.6 soft=1 two=0 rg=0,case=L rhob=0.1 mu=0.05 dt=0.16 T=3.2 soft=1,case=L rhob=0.1 mu=0.05 dt=0.16 T=3.2 soft=1 two=0 rg=0,case=L rhob=0.1 mu=0.5 dt=0.16 T=3.2 soft=1,case=L rhob=0.1 mu=0.5 dt=0.16 T=3.2 soft=1 two=0 rg=0,case=L rhob=3 mu=0.0005 dt=0.16 T=3.2 soft=1,case=L rhob=3 mu=0.0005 dt=0.16 T=3.2 soft=1 two=0 rg=0,case=L rhob=3 mu=0.0005 dt=0.02 T=0.8 soft=1,case=L rhob=3 mu=0.0005 dt=0.02 T=0.8 soft=1 two=0 rg=0,case=L rhob=10 mu=0.5 dt=0.16 T=3.2 soft=1,case=L rhob=10 mu=0.5 dt=0.16 T=3.2 soft=1 two=0 rg=0"
+  },
+  "files": [
+   "cases.json",
+   "fcase.py",
+   "flu.py",
+   "geo.py",
+   "law.py",
+   "sf.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7f7e4abc70557991efbeb1f3b3ae79d3c6b4009c68e59afa7663321216bc69ad",
+   "seat_commit": "851e00e36ceafdbfd7253b7e0c742e62747d1115",
+   "committed": "2026-12-25T11:20:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
