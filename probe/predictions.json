@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-25T22:55:06+00:00, committed before the probe ran: diag probe r4cont-6, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4cont",
+  "arms": {
+   "held": "python run6.py held.json dt0=.005 budget=2900 log=1 th=0 grow_t=1.2 dtmax=.1 grow=.35 tend=2.3 bR=.02 clamp=2",
+   "held1": "python run6.py held1.json dt0=.005 budget=2900 log=1 th=0 grow_t=1.2 dtmax=.1 grow=.35 tend=2.3 bR=.01 clamp=2 grow=.45",
+   "b03": "python run6.py b03.json dt0=.005 budget=2900 log=1 th=0 grow_t=1.2 dtmax=.1 grow=.35 tend=2.3 bR=.03 tend=1",
+   "b04": "python run6.py b04.json dt0=.005 budget=2900 log=1 th=0 grow_t=1.2 dtmax=.1 grow=.35 tend=2.3 bR=.04 tend=1",
+   "rea": "python run6.py rea.json dt0=.005 budget=2900 log=1 th=0 grow_t=1.2 dtmax=.1 grow=.35 tend=2.3 bR=.02 reach=.3 tend=1",
+   "off": "python run6.py off.json dt0=.005 budget=2900 log=1 th=0 grow_t=1.2 dtmax=.1 grow=.35 tend=2.3 bR=.02 ang=.01 tend=1",
+   "nol": "python run6.py nol.json dt0=.005 budget=2900 log=1 th=0 grow_t=1.2 dtmax=.1 grow=.35 tend=2.3 bR=.02 law=0 tend=1",
+   "two3": "python run6.py two3.json dt0=.005 budget=2900 log=1 th=0 grow_t=1.2 dtmax=.1 grow=.35 tend=2.3 bR=.03 kind=two Hmax=.15 tend=1"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "con.py",
+   "el.py",
+   "film1.py",
+   "front.py",
+   "geo.py",
+   "lat.py",
+   "law.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "run6.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b9441a0a15e6e7e4835f3699599b5e3262e9e251b9cabcf49f4462d4171a35f9",
+   "seat_commit": "1d07ef2775cc1769ef370a5b562f1cb98e3d718a",
+   "committed": "2026-12-25T22:55:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
