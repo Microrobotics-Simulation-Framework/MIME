@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T07:52:19+00:00, committed before the probe ran: diag probe tie2-one, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tie2",
+  "arms": {
+   "big": "python run.py pose out/a.json 64 0-1 p,d:0.1 3"
+  },
+  "files": [
+   "form.py",
+   "geom.py",
+   "prec.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c695d1a5b808027f1626f3bcc65ced5183fa4d7b75779e26946872bc24c579f0",
+   "seat_commit": "1c75fbb556f5f159ed8b8e398f9a62fef3e6c644",
+   "committed": "2026-12-25T07:51:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
