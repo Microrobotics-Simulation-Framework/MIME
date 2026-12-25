@@ -1,0 +1,10 @@
+f0	mkdir -p out ; python share.py out 0 60 free
+f1	mkdir -p out ; python share.py out 60 120 free
+al	mkdir -p out ; python share.py out 0 60 align
+fi	mkdir -p out ; python share.py out 0 60 film
+tr	mkdir -p out ; python share.py out 0 60 trio
+pl	mkdir -p out ; python share.py out 0 60 plate
+ti	mkdir -p out ; python share.py out 0 60 tiny
+pa	mkdir -p out ; python share.py out 0 60 pack
+th	mkdir -p out ; python share.py out 0 60 through
+co	mkdir -p out ; python share.py out 0 60 corner
