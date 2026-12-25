@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T03:20:50+00:00, committed before the probe ran: diag probe b3att-r1, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3att",
+  "arms": {
+   "r101l": "mkdir -p out && python rest.py 101 l out/r101l.jsonl 0.8 40",
+   "r102l": "mkdir -p out && python rest.py 102 l out/r102l.jsonl 0.8 40",
+   "r103l": "mkdir -p out && python rest.py 103 l out/r103l.jsonl 0.8 40",
+   "r104l": "mkdir -p out && python rest.py 104 l out/r104l.jsonl 0.8 40",
+   "r105l": "mkdir -p out && python rest.py 105 l out/r105l.jsonl 0.8 40"
+  },
+  "files": [
+   "b3.py",
+   "rest.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f122d91f80152b02e2d35eb40ac2ac082d4d65f78aa8b524d2c8cc338e76946d",
+   "seat_commit": "ec9cec2bafd5f02d39c48c411836aee94eb9f6be",
+   "committed": "2026-12-25T03:05:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
