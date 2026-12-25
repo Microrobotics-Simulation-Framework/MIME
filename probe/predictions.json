@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T04:48:00+00:00, committed before the probe ran: diag probe place3-t, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "place3",
+  "arms": {
+   "t": "mkdir -p out && python cost.py out/t.jsonl r11 q=16,b=1 q=8,b=1,old=1 blind=1,q=16,b=1,drv=.5,its=4"
+  },
+  "files": [
+   "cases.py",
+   "cost.py",
+   "disc.py",
+   "draft3.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "more.py",
+   "parts.py",
+   "rule3.py",
+   "scenes.py",
+   "union.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "39ddc20ad8ba98caa0d8c7e02ca2185ba0b895bacc317f7aa319f83f145814d1",
+   "seat_commit": "cdf1e45d6830590a8a020cf47493fa6d482db61c",
+   "committed": "2026-12-25T04:47:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
