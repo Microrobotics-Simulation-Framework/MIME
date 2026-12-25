@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-25T10:40:25+00:00, committed before the probe ran: diag probe born-d, 31 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "born",
+  "arms": {
+   "drag-0": "mkdir -p out && python still.py drag 0 5 out/drag-0.json",
+   "film-0": "mkdir -p out && python still.py film 0 3 out/film-0.json",
+   "seal-0": "mkdir -p out && python still.py seal 0 3 out/seal-0.json",
+   "drag-1": "mkdir -p out && python still.py drag 1 5 out/drag-1.json",
+   "film-1": "mkdir -p out && python still.py film 1 3 out/film-1.json",
+   "seal-1": "mkdir -p out && python still.py seal 1 3 out/seal-1.json",
+   "drag-2": "mkdir -p out && python still.py drag 2 5 out/drag-2.json",
+   "film-2": "mkdir -p out && python still.py film 2 3 out/film-2.json",
+   "seal-2": "mkdir -p out && python still.py seal 2 3 out/seal-2.json",
+   "dragthin-0": "mkdir -p out && python still.py dragthin 0 3 out/dragthin-0.json",
+   "dragthin-1": "mkdir -p out && python still.py dragthin 1 3 out/dragthin-1.json",
+   "dragthin-2": "mkdir -p out && python still.py dragthin 2 3 out/dragthin-2.json",
+   "dragthin-3": "mkdir -p out && python still.py dragthin 3 3 out/dragthin-3.json",
+   "dragthin-4": "mkdir -p out && python still.py dragthin 4 3 out/dragthin-4.json",
+   "solve-0": "mkdir -p out && python still.py solve 0 10 out/solve-0.json",
+   "solve-1": "mkdir -p out && python still.py solve 1 10 out/solve-1.json",
+   "solve-2": "mkdir -p out && python still.py solve 2 10 out/solve-2.json",
+   "slot-0": "mkdir -p out && python still.py slot 0 2 out/slot-0.json",
+   "wedge-0": "mkdir -p out && python still.py wedge 0 2 out/wedge-0.json",
+   "energy-0": "mkdir -p out && python still.py energy 0 2 out/energy-0.json",
+   "slot-1": "mkdir -p out && python still.py slot 1 2 out/slot-1.json",
+   "wedge-1": "mkdir -p out && python still.py wedge 1 2 out/wedge-1.json",
+   "energy-1": "mkdir -p out && python still.py energy 1 2 out/energy-1.json",
+   "turnP-720": "mkdir -p out && python still.py turnP 0 720 out/turnP-720.json",
+   "turnPo-720": "mkdir -p out && python still.py turnPo 0 720 out/turnPo-720.json",
+   "turnP-2880": "mkdir -p out && python still.py turnP 0 2880 out/turnP-2880.json",
+   "turnPo-2880": "mkdir -p out && python still.py turnPo 0 2880 out/turnPo-2880.json",
+   "turnS-720": "mkdir -p out && python still.py turnS 0 720 out/turnS-720.json",
+   "turnR-720": "mkdir -p out && python still.py turnR 0 720 out/turnR-720.json",
+   "turnS-1080": "mkdir -p out && python still.py turnS 0 1080 out/turnS-1080.json",
+   "turnR-1080": "mkdir -p out && python still.py turnR 0 1080 out/turnR-1080.json"
+  },
+  "files": [
+   "bo.py",
+   "ev.py",
+   "mot.py",
+   "still.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "423d0cf94c175db6b27b94dafcf5757bcbac925c7c61eb402d017361abe509ad",
+   "seat_commit": "0dd82912a57a8f4415b698b69c684d5157f496d4",
+   "committed": "2026-12-25T10:39:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
