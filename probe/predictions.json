@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-25T05:57:22+00:00, committed before the probe ran: diag probe place3-d2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "place3",
+  "arms": {
+   "r13": "mkdir -p out && python cost.py out/r13.jsonl r13 rho=.8,gamma=1,kappa=4,b=1,edge=.25",
+   "r23": "mkdir -p out && python cost.py out/r23.jsonl r23 rho=.8,gamma=1,kappa=4,b=1,edge=.25",
+   "f31": "mkdir -p out && python cost.py out/f31.jsonl f31 rho=.8,gamma=1,kappa=4,b=1,edge=.25",
+   "f42": "mkdir -p out && python cost.py out/f42.jsonl f42 rho=.8,gamma=1,kappa=4,b=1,edge=.25",
+   "p1": "mkdir -p out && python cost.py out/p1.jsonl p1 rho=.8,gamma=1,kappa=4,b=1,edge=1",
+   "ebox0010": "mkdir -p out && python cost.py out/ebox0010.jsonl box_001_0 rho=.8,gamma=1,kappa=4,b=1,edge=1 rho=.8,gamma=1,kappa=4,b=1,edge=.5 rho=.8,gamma=1,kappa=4,b=1,edge=.125 rho=1.6,gamma=1,kappa=4,b=1,edge=.5",
+   "ebox011": "mkdir -p out && python cost.py out/ebox011.jsonl box_01_1 rho=.8,gamma=1,kappa=4,b=1,edge=1 rho=.8,gamma=1,kappa=4,b=1,edge=.5 rho=.8,gamma=1,kappa=4,b=1,edge=.125 rho=1.6,gamma=1,kappa=4,b=1,edge=.5",
+   "vcball0003": "mkdir -p out && python cost.py out/vcball0003.jsonl c_ball_0003 blind=1,q=16,b=1,drv=.5,tmax=3000,wmax=8000",
+   "vcapsule0010": "mkdir -p out && python cost.py out/vcapsule0010.jsonl capsule_001_0 blind=1,q=16,b=1,drv=.5,tmax=3000,wmax=8000",
+   "vtwo0010": "mkdir -p out && python cost.py out/vtwo0010.jsonl two_001_0 blind=1,q=16,b=1,drv=.5,tmax=3000,wmax=8000",
+   "vbox0010": "mkdir -p out && python cost.py out/vbox0010.jsonl box_001_0 blind=1,q=16,b=1,drv=.5,tmax=3000,wmax=8000",
+   "vc2cappar001": "mkdir -p out && python cost.py out/vc2cappar001.jsonl c_2cap_par_001 blind=1,q=16,b=1,drv=.5,tmax=3000,wmax=8000"
+  },
+  "files": [
+   "cases.py",
+   "cost.py",
+   "disc.py",
+   "draft3.py",
+   "geom.py",
+   "graph.py",
+   "hard.json",
+   "levels.py",
+   "loop.py",
+   "more.py",
+   "parts.py",
+   "rule3.py",
+   "scenes.py",
+   "union.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "63bfb0bb5a920b2945c626b051566916b2ae26675535c98f6b60ca90e98173eb",
+   "seat_commit": "b83b14ee5a92408edaf90cde2da1ab72ffdd6ac1",
+   "committed": "2026-12-25T05:55:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
