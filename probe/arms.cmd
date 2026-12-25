@@ -1,0 +1,8 @@
+t_H2	python sweep.py t_H2.json "case=T law=nh H=2 dt=.02 T=2" "case=T law=nh H=2 dt=.04 T=2" "case=T law=nh H=2 dt=.01 T=1.4"
+t_H1	python sweep.py t_H1.json "case=T law=nh H=1 dt=.02 T=2" "case=T law=nh H=1 dt=.04 T=2"
+t_H05a	python sweep.py t_H05a.json "case=T law=nh H=.5 dt=.02 T=2"
+t_H05b	python sweep.py t_H05b.json "case=T law=nh H=.5 dt=.04 T=2"
+t_H05c	python sweep.py t_H05c.json "case=T law=nh H=.5 dt=.01 T=1.4"
+t_H025	python sweep.py t_H025.json "case=T law=nh H=.25 dt=.02 T=1.4"
+t_ref	python sweep.py t_ref.json "case=T law=nh h=.5 H=.5 dt=.02 T=1.4 budget=3300"
+t_h2	python sweep.py t_h2.json "case=T law=nh h=2 H=1 dt=.02 T=2" "case=T law=nh h=2 H=.5 dt=.02 T=2"
