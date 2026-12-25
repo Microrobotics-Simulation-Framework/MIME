@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T11:29:41+00:00, committed before the probe ran: diag probe solf-2m, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solf",
+  "arms": {
+   "m_softell_0": "python mono.py m_softell_0.json case=softell  rhob=0.1 && python steps.py m_softell_0s1.json near=1 case=softell  rhob=0.1 && python steps.py m_softell_0s2.json near=2 case=softell  rhob=0.1",
+   "m_softell_1": "python mono.py m_softell_1.json case=softell  rhob=1 && python steps.py m_softell_1s1.json near=1 case=softell  rhob=1 && python steps.py m_softell_1s2.json near=2 case=softell  rhob=1",
+   "m_softell_2": "python mono.py m_softell_2.json case=softell  rhob=10 && python steps.py m_softell_2s1.json near=1 case=softell  rhob=10 && python steps.py m_softell_2s2.json near=2 case=softell  rhob=10",
+   "m_corex_0": "python mono.py m_corex_0.json case=core ex=1 rhob=0.1 && python steps.py m_corex_0s1.json near=1 case=core ex=1 rhob=0.1 && python steps.py m_corex_0s2.json near=2 case=core ex=1 rhob=0.1",
+   "m_corex_1": "python mono.py m_corex_1.json case=core ex=1 rhob=1 && python steps.py m_corex_1s1.json near=1 case=core ex=1 rhob=1 && python steps.py m_corex_1s2.json near=2 case=core ex=1 rhob=1",
+   "m_corex_2": "python mono.py m_corex_2.json case=core ex=1 rhob=10 && python steps.py m_corex_2s1.json near=1 case=core ex=1 rhob=10 && python steps.py m_corex_2s2.json near=2 case=core ex=1 rhob=10",
+   "m_twosoft_0": "python mono.py m_twosoft_0.json case=twosoft  rhob=0.1 && python steps.py m_twosoft_0s1.json near=1 case=twosoft  rhob=0.1 && python steps.py m_twosoft_0s2.json near=2 case=twosoft  rhob=0.1",
+   "m_twosoft_1": "python mono.py m_twosoft_1.json case=twosoft  rhob=1 && python steps.py m_twosoft_1s1.json near=1 case=twosoft  rhob=1 && python steps.py m_twosoft_1s2.json near=2 case=twosoft  rhob=1",
+   "m_twosoft_2": "python mono.py m_twosoft_2.json case=twosoft  rhob=10 && python steps.py m_twosoft_2s1.json near=1 case=twosoft  rhob=10 && python steps.py m_twosoft_2s2.json near=2 case=twosoft  rhob=10",
+   "m_joint_0": "python mono.py m_joint_0.json case=joint ratio=1e6 H=.4 rhob=0.1 && python steps.py m_joint_0s1.json near=1 case=joint ratio=1e6 H=.4 rhob=0.1 && python steps.py m_joint_0s2.json near=2 case=joint ratio=1e6 H=.4 rhob=0.1",
+   "m_joint_1": "python mono.py m_joint_1.json case=joint ratio=1e6 H=.4 rhob=1 && python steps.py m_joint_1s1.json near=1 case=joint ratio=1e6 H=.4 rhob=1 && python steps.py m_joint_1s2.json near=2 case=joint ratio=1e6 H=.4 rhob=1",
+   "m_joint_2": "python mono.py m_joint_2.json case=joint ratio=1e6 H=.4 rhob=10 && python steps.py m_joint_2s1.json near=1 case=joint ratio=1e6 H=.4 rhob=10 && python steps.py m_joint_2s2.json near=2 case=joint ratio=1e6 H=.4 rhob=10",
+   "m_jointx_0": "python mono.py m_jointx_0.json case=joint ex=1 H=.4 rhob=0.1 && python steps.py m_jointx_0s1.json near=1 case=joint ex=1 H=.4 rhob=0.1 && python steps.py m_jointx_0s2.json near=2 case=joint ex=1 H=.4 rhob=0.1",
+   "m_jointx_1": "python mono.py m_jointx_1.json case=joint ex=1 H=.4 rhob=1 && python steps.py m_jointx_1s1.json near=1 case=joint ex=1 H=.4 rhob=1 && python steps.py m_jointx_1s2.json near=2 case=joint ex=1 H=.4 rhob=1",
+   "m_jointx_2": "python mono.py m_jointx_2.json case=joint ex=1 H=.4 rhob=10 && python steps.py m_jointx_2s1.json near=1 case=joint ex=1 H=.4 rhob=10 && python steps.py m_jointx_2s2.json near=2 case=joint ex=1 H=.4 rhob=10",
+   "m_swim_0": "python mono.py m_swim_0.json case=swim ratio=1 H=.4 rhob=0.1 && python steps.py m_swim_0s1.json near=1 case=swim ratio=1 H=.4 rhob=0.1 && python steps.py m_swim_0s2.json near=2 case=swim ratio=1 H=.4 rhob=0.1",
+   "m_swim_1": "python mono.py m_swim_1.json case=swim ratio=1 H=.4 rhob=1 && python steps.py m_swim_1s1.json near=1 case=swim ratio=1 H=.4 rhob=1 && python steps.py m_swim_1s2.json near=2 case=swim ratio=1 H=.4 rhob=1",
+   "m_swim_2": "python mono.py m_swim_2.json case=swim ratio=1 H=.4 rhob=10 && python steps.py m_swim_2s1.json near=1 case=swim ratio=1 H=.4 rhob=10 && python steps.py m_swim_2s2.json near=2 case=swim ratio=1 H=.4 rhob=10",
+   "m_dt": "python mono.py m_dt1.json case=softell dt=.16 && python mono.py m_dt2.json case=softell dt=.01 && python mono.py m_dt3.json case=softell mu=.0005 && python steps.py m_dt4.json near=1 case=softell dt=.16 && python steps.py m_dt5.json near=1 case=softell dt=.01"
+  },
+  "files": [
+   "cases.json",
+   "fcase.py",
+   "flu.py",
+   "geo.py",
+   "law.py",
+   "mono.py",
+   "sf.py",
+   "shapes.py",
+   "steps.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "73e933c7a00ee9628ed46b486733377125aeba1110609ae4f70a53b585289a9f",
+   "seat_commit": "4666ef7b534b9295b2ef3fd4553962fd5f5cb870",
+   "committed": "2026-12-25T11:29:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
