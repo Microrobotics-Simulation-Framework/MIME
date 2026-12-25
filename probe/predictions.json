@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-25T01:57:29+00:00, committed before the probe ran: diag probe ebuild-2c, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ebuild",
+  "arms": {
+   "b24": "python move.py out.jsonl mode=throw,eps=1e-5,h=0.125,steps=100,f32=0 mode=throw,eps=1e-6,h=0.125,steps=100,f32=0",
+   "b25": "python move.py out.jsonl mode=throw,eps=1e-5,h=0.125,steps=100,f32=1 mode=throw,eps=1e-6,h=0.125,steps=100,f32=1",
+   "b26": "python move.py out.jsonl mode=throw,eps=1e-8,h=0.125,steps=100,f32=0 mode=throw,eps=1e-10,h=0.125,steps=100,f32=0",
+   "b27": "python move.py out.jsonl mode=throw,eps=1e-8,h=0.125,steps=100,f32=1 mode=throw,eps=1e-10,h=0.125,steps=100,f32=1",
+   "b28": "python move.py out.jsonl mode=throw,eps=0,h=0.25,steps=100 mode=throw,eps=1e-3,h=0.25,steps=100 mode=throw,eps=1e-6,h=0.25,steps=100",
+   "b29": "python move.py out.jsonl mode=free,eps=0,h=0.125,steps=126,f32=0 mode=free,eps=1e-2,h=0.125,steps=126,f32=0",
+   "b30": "python move.py out.jsonl mode=free,eps=0,h=0.125,steps=126,f32=1 mode=free,eps=1e-2,h=0.125,steps=126,f32=1",
+   "b31": "python move.py out.jsonl mode=free,eps=1e-3,h=0.125,steps=126,f32=0 mode=free,eps=1e-4,h=0.125,steps=126,f32=0",
+   "b32": "python move.py out.jsonl mode=free,eps=1e-3,h=0.125,steps=126,f32=1 mode=free,eps=1e-4,h=0.125,steps=126,f32=1",
+   "b33": "python move.py out.jsonl mode=free,eps=1e-5,h=0.125,steps=126,f32=0 mode=free,eps=1e-6,h=0.125,steps=126,f32=0",
+   "b34": "python move.py out.jsonl mode=free,eps=1e-5,h=0.125,steps=126,f32=1 mode=free,eps=1e-6,h=0.125,steps=126,f32=1",
+   "b35": "python move.py out.jsonl mode=free,eps=1e-8,h=0.125,steps=126,f32=0 mode=free,eps=1e-10,h=0.125,steps=126,f32=0",
+   "b36": "python move.py out.jsonl mode=free,eps=1e-8,h=0.125,steps=126,f32=1 mode=free,eps=1e-10,h=0.125,steps=126,f32=1",
+   "b37": "python move.py out.jsonl mode=free,eps=0,h=0.25,steps=126 mode=free,eps=1e-3,h=0.25,steps=126 mode=free,eps=1e-6,h=0.25,steps=126",
+   "b38": "python move.py out.jsonl mode=throw,eps=0,h=0.0625,steps=100",
+   "b39": "python move.py out.jsonl mode=throw,eps=1e-3,h=0.0625,steps=100",
+   "b40": "python move.py out.jsonl mode=throw,eps=1e-6,h=0.0625,steps=100"
+  },
+  "files": [
+   "body.py",
+   "geo.py",
+   "lat.py",
+   "move.py",
+   "one.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "46ced4ce6cc52636468d4e44f894a94319c0b83e31abf1d5ff330b466f766ddb",
+   "seat_commit": "15bee71652c49d1c84c2a90e45e203a581430509",
+   "committed": "2026-12-25T01:56:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
