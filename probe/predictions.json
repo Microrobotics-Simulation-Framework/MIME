@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T08:08:36+00:00, committed before the probe ran: diag probe floor-x, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "floor",
+  "arms": {
+   "x00": "mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:ed:1:1e-3@0.0005 m:c:14:4@0.0005 f:44@0.001",
+   "x01": "mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:ed:6:1e-6@0.0005 m:c:17:4@0.0005 f:49@0.001",
+   "x02": "mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut b:vi:1:1e-6@0.0005 m:c:21:4@0.0005 f:58@0.001",
+   "x03": "mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:10@0.0005 b:ed:1:1e-3@0.001 m:c:14:4@0.001",
+   "x04": "mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:18@0.0005 b:ed:6:1e-6@0.001 m:c:17:4@0.001",
+   "x05": "mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:44@0.0005 b:vi:1:1e-6@0.001 m:c:21:4@0.001",
+   "x06": "mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:49@0.0005 f:10@0.001",
+   "x07": "mkdir -p out && python -W ignore sep.py out/a.jsonl kcut=1e-13 mark=1e-15 more=0 pert=0 arms=cut f:58@0.0005 f:18@0.001"
+  },
+  "files": [
+   "boxrig.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "gcases.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "maps.py",
+   "parts.py",
+   "poses.csv",
+   "rigs.py",
+   "run3.py",
+   "sep.py",
+   "shifted.json",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3b7829b87416c48061a6ea7c834ff7f812b416b441aed24db2fd20ea4266459e",
+   "seat_commit": "37a787c9d9f6f97be72129134b44e35759743b6b",
+   "committed": "2026-12-25T08:08:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
