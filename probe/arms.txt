@@ -1,0 +1,16 @@
+ovalspin-s1
+discwall-s1
+boxspin-s1
+fall30-s1
+ovalspin-s5
+discwall-s5
+boxspin-s5
+fall30-s5
+ovalspin-s25
+discwall-s25
+boxspin-s25
+fall30-s25
+boxspin-r1-d02
+ovalspin-r1-d01
+boxspin-r1-d01
+boxspin-r1-d04
