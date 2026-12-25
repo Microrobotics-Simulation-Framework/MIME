@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-25T10:05:03+00:00, committed before the probe ran: diag probe spint-1, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "spint",
+  "arms": {
+   "A0": "mkdir -p out && python run.py A 0 out/A0.jsonl",
+   "A1": "mkdir -p out && python run.py A 1 out/A1.jsonl",
+   "A2": "mkdir -p out && python run.py A 2 out/A2.jsonl",
+   "B0": "mkdir -p out && python run.py B 0 out/B0.jsonl",
+   "B1": "mkdir -p out && python run.py B 1 out/B1.jsonl",
+   "B2": "mkdir -p out && python run.py B 2 out/B2.jsonl",
+   "C0": "mkdir -p out && python run.py C 0 out/C0.jsonl",
+   "C1": "mkdir -p out && python run.py C 1 out/C1.jsonl",
+   "C2": "mkdir -p out && python run.py C 2 out/C2.jsonl",
+   "D0": "mkdir -p out && python run.py D 0 out/D0.jsonl",
+   "D1": "mkdir -p out && python run.py D 1 out/D1.jsonl",
+   "D2": "mkdir -p out && python run.py D 2 out/D2.jsonl",
+   "D11": "mkdir -p out && python run.py D 11 out/D11.jsonl",
+   "D12": "mkdir -p out && python run.py D 12 out/D12.jsonl",
+   "D13": "mkdir -p out && python run.py D 13 out/D13.jsonl",
+   "D14": "mkdir -p out && python run.py D 14 out/D14.jsonl",
+   "E0": "mkdir -p out && python run.py E 0 out/E0.jsonl",
+   "F0": "mkdir -p out && python run.py F 0 out/F0.jsonl",
+   "F1": "mkdir -p out && python run.py F 1 out/F1.jsonl",
+   "S0": "mkdir -p out && python swirl.py 0 out/S0.jsonl",
+   "S1": "mkdir -p out && python swirl.py 1 out/S1.jsonl"
+  },
+  "files": [
+   "rig.py",
+   "run.py",
+   "swirl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "627fc30cdff03c39c73de3ccc88300660a983dc991e748a684728d8f74b6b65d",
+   "seat_commit": "68470c33c74820f7591547b8fd6c22c20db4d9fe",
+   "committed": "2026-12-25T09:54:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
