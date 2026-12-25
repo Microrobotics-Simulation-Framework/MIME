@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-25T04:34:29+00:00, committed before the probe ran: diag probe gvatt-1, 27 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gvatt",
+  "arms": {
+   "brk0": "python sweep.py brk 0 10",
+   "brk1": "python sweep.py brk 1 10",
+   "brk2": "python sweep.py brk 2 10",
+   "brk3": "python sweep.py brk 3 10",
+   "brk4": "python sweep.py brk 4 10",
+   "brk5": "python sweep.py brk 5 10",
+   "brk6": "python sweep.py brk 6 10",
+   "brk7": "python sweep.py brk 7 10",
+   "brk8": "python sweep.py brk 8 10",
+   "brk9": "python sweep.py brk 9 10",
+   "str0": "python sweep.py str 0 2",
+   "str1": "python sweep.py str 1 2",
+   "dt0": "python sweep.py dt 0 4",
+   "dt1": "python sweep.py dt 1 4",
+   "dt2": "python sweep.py dt 2 4",
+   "dt3": "python sweep.py dt 3 4",
+   "err0": "python sweep.py err 0 6",
+   "err1": "python sweep.py err 1 6",
+   "err2": "python sweep.py err 2 6",
+   "err3": "python sweep.py err 3 6",
+   "err4": "python sweep.py err 4 6",
+   "err5": "python sweep.py err 5 6",
+   "ref0": "python sweep.py ref 0 5",
+   "ref1": "python sweep.py ref 1 5",
+   "ref2": "python sweep.py ref 2 5",
+   "ref3": "python sweep.py ref 3 5",
+   "ref4": "python sweep.py ref 4 5"
+  },
+  "files": [
+   "e1.py",
+   "sweep.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bfc17ab34cb081e3f4aeaec40f36454084cdf7c8a9ea07b16a957e10390512c8",
+   "seat_commit": "39829b12ced47e3905b15edeba97492fc6364b4b",
+   "committed": "2026-12-25T04:25:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
