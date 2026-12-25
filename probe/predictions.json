@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-25T05:55:59+00:00, committed before the probe ran: diag probe oneatt-c, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "oneatt",
+  "arms": {
+   "c-disc-0.5": "python c2.py disc free 0.5",
+   "c-disc-0.1": "python c2.py disc free 0.1",
+   "c-disc-1e-2": "python c2.py disc free 1e-2",
+   "c-disc-1e-4": "python c2.py disc free 1e-4",
+   "c-disc-1e-6": "python c2.py disc free 1e-6",
+   "t-disc-a": "python c2.py disc torque 0.3",
+   "t-disc-b": "python c2.py disc torque 0.02",
+   "q-disc": "python c2.py disc quad",
+   "c-ellipse-0.5": "python c2.py ellipse free 0.5",
+   "c-ellipse-0.1": "python c2.py ellipse free 0.1",
+   "c-ellipse-1e-2": "python c2.py ellipse free 1e-2",
+   "c-ellipse-1e-4": "python c2.py ellipse free 1e-4",
+   "c-ellipse-1e-6": "python c2.py ellipse free 1e-6",
+   "t-ellipse-a": "python c2.py ellipse torque 0.3",
+   "t-ellipse-b": "python c2.py ellipse torque 0.02",
+   "q-ellipse": "python c2.py ellipse quad",
+   "a-0.5": "python a2.py 0.5",
+   "a-0.1": "python a2.py 0.1",
+   "a-1e-2": "python a2.py 1e-2",
+   "a-1e-4": "python a2.py 1e-4"
+  },
+  "files": [
+   "a2.py",
+   "c2.py",
+   "el2b.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "496931e1879d69429c061f627e24b9baa2a77ab1f96b970a8cd0815668282f7f",
+   "seat_commit": "419593b882232a010db6caea866e361c8fb4a76e",
+   "committed": "2026-12-25T05:46:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
