@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T02:24:24+00:00, committed before the probe ran: diag probe ecjoin-1b, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ecjoin",
+  "arms": {
+   "r2b": "python join.py out.jsonl disc:0.1 r4 r5 r6 r7 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=2",
+   "r2d": "python join.py out.jsonl disc:0.01 r11 r13 r17 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=2",
+   "n2b": "python join.py out.jsonl notch:0.02 r0 r1 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=2",
+   "b2a": "python join.py out.jsonl thin:0.05:4:0.3 r0 r1 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=2",
+   "b2b": "python join.py out.jsonl thin:0.005:4:0.3 r0 r1 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=2",
+   "y10": "python join.py out.jsonl disc:0.1 0.3@0 0.1@0 0.03@0 0.01@0 3e-3@0 1e-3@0 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1 y1=1",
+   "r1b": "python join.py out.jsonl disc:0.1 r4 r5 r6 r7 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "r1c": "python join.py out.jsonl disc:0.03 r2 r5 r7 3e-3@0 3e-4@0 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "r1d": "python join.py out.jsonl disc:0.01 r11 r13 r17 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "n1a": "python join.py out.jsonl notch:0.1 r0 r1 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "n1b": "python join.py out.jsonl notch:0.02 r0 r1 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "b1a": "python join.py out.jsonl thin:0.05:4:0.3 r0 r1 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "b1b": "python join.py out.jsonl thin:0.005:4:0.3 r0 r1 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "c1": "python join.py out.jsonl disc:0.01 T18,0,0.3,2.5 T18,0,1e-6,2.5 T18,0,1e-12,2.5 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "o1": "python join.py out.jsonl disc:0.1 0.01@0.01 1e-3@0.001 1e-3@0.01 1e-4@0.01 1e-2@0.1 1e-3@0.1 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 tau=1",
+   "h4y": "python join.py out.jsonl disc:0.1 0.3@0 3e-4@0 1e-6@0 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 Hc=4 y1=1",
+   "u0": "python join.py out.jsonl disc:0.1 0.3@0 3e-4@0 r0 1e-6@0 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 sb=0",
+   "nnf": "python join.py out.jsonl disc:0.001 r0 rs=0,1e2,1e4,1e5,1e6,1e8 chain=1 nn=1 forms=S",
+   "v1": "python join.py out.jsonl disc:0.1 3e-4@0 rs=1e4 forms=V exV=1 modes=tau,none"
+  },
+  "files": [
+   "bench_cases.py",
+   "boxq.py",
+   "bz.py",
+   "drv.py",
+   "form.py",
+   "join.py",
+   "phi.py",
+   "rigsys.py",
+   "rule4.py",
+   "solve.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b4958cf2d5a187827b691a58bcd0658b9e7c4451e395a3baf04ee01c1d9a157a",
+   "seat_commit": "3c3e5b04e83ece2d9cbb77cdc6b84b861d84af91",
+   "committed": "2026-12-25T02:23:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
