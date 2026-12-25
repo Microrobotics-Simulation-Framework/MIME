@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-25T06:44:22+00:00, committed before the probe ran: diag probe tie-b, 26 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tie",
+  "arms": {
+   "ch4_0.3": "python -W ignore tie.py chan 8 4 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 0.3 star,diag,gpoly_3,gpoly_5 out.json",
+   "ch2_0.3": "python -W ignore tie.py chan 8 2 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 0.3 star,diag,gpoly_3 out.json",
+   "ch6_0.3": "python -W ignore tie.py chan 8 6 p,d:1e-1,d:1 0.3 star,diag,gpoly_3 out.json",
+   "ch4_0.03": "python -W ignore tie.py chan 8 4 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 0.03 star,diag,gpoly_3,gpoly_5 out.json",
+   "ch2_0.03": "python -W ignore tie.py chan 8 2 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 0.03 star,diag,gpoly_3 out.json",
+   "ch6_0.03": "python -W ignore tie.py chan 8 6 p,d:1e-1,d:1 0.03 star,diag,gpoly_3 out.json",
+   "ch4_0.003": "python -W ignore tie.py chan 8 4 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 0.003 star,diag,gpoly_3,gpoly_5 out.json",
+   "ch2_0.003": "python -W ignore tie.py chan 8 2 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 0.003 star,diag,gpoly_3 out.json",
+   "ch6_0.003": "python -W ignore tie.py chan 8 6 p,d:1e-1,d:1 0.003 star,diag,gpoly_3 out.json",
+   "sl_0.1": "python -W ignore tie.py slab 8 0 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 0.1 star,diag,gpoly_3,gpoly_5 out.json",
+   "sl_1e-3": "python -W ignore tie.py slab 8 0 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 1e-3 star,diag,gpoly_3,gpoly_5 out.json",
+   "sl_1e-6": "python -W ignore tie.py slab 8 0 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 1e-6 star,diag,gpoly_3,gpoly_5 out.json",
+   "sl_1e-9": "python -W ignore tie.py slab 8 0 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 1e-9 star,diag,gpoly_3,gpoly_5 out.json",
+   "rnd_10": "python -W ignore tie.py rnd 8 0 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 10,11,12,13,14 star,diag,gpoly_3,gpoly_5 out.json",
+   "rnd_15": "python -W ignore tie.py rnd 8 0 p,d:1e-2,d:1e-1,d:1,h:1e-1,a:1e-3 15,16,17,18,19 star,diag,gpoly_3,gpoly_5 out.json",
+   "n8": "python -W ignore tie.py births1 8 40-45 p,d:1e-1,d:1,a:1e-3,c:1e-3 1e-4,1e-6 out.json",
+   "n9": "python -W ignore tie.py births1 8 45-50 p,d:1e-1,d:1,a:1e-3,c:1e-3 1e-4,1e-6 out.json",
+   "n10": "python -W ignore tie.py births1 8 50-55 p,d:1e-1,d:1,a:1e-3,c:1e-3 1e-4,1e-6 out.json",
+   "n11": "python -W ignore tie.py births1 8 55-60 p,d:1e-1,d:1,a:1e-3,c:1e-3 1e-4,1e-6 out.json",
+   "b8": "python -W ignore tie.py births 8 40-45 p,d:1e-1,c:1e-3 1e-6 out.json",
+   "bd6": "python -W ignore tie.py body 6 0 p,d:1e-2,d:1e-1,d:1,h:1e-3 0 - out.json",
+   "bd8": "python -W ignore tie.py body 8 0 p,d:1e-2,d:1e-1,d:1,h:1e-3 0 - out.json",
+   "bd12": "python -W ignore tie.py body 12 0 p,d:1e-2,d:1e-1,d:1,h:1e-3 0 - out.json",
+   "bd16": "python -W ignore tie.py body 16 0 p,d:1e-2,d:1e-1,d:1,h:1e-3 0 - out.json",
+   "bds16": "python -W ignore tie.py body 16 0 p,d:1e-1 0 star,diag,gpoly_3,gpoly_5 out.json",
+   "ch16": "python -W ignore tie.py chan 16 8 p,d:1e-1 0.03 star,diag,gpoly_3 out.json"
+  },
+  "files": [
+   "mf.py",
+   "tie.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "72fd4f085b76ac574fba307b9645d6a205d20e0fb0cd7f7aa6a69cc8bf4cd1ef",
+   "seat_commit": "053696bf6cab26ad6a1878fdb30001039c544998",
+   "committed": "2026-12-25T06:40:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
