@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-25T04:20:28+00:00, committed before the probe ran: diag probe zv2att-2, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zv2att",
+  "arms": {
+   "a1d1TRa": "python run.py a1 disc 1 TRa 8,12,16,24,32,48,64 > out.txt 2>&1",
+   "a1d1TRa96": "python run.py a1 disc 1 TRa 96 > out.txt 2>&1",
+   "a1e1TRa": "python run.py a1 ell 1 TRa 8,12,16,24,32,48,64 > out.txt 2>&1",
+   "a1d1TRb": "python run.py a1 disc 1 TRb 8,12,16,24,32,48,64 > out.txt 2>&1",
+   "a1d1TRb96": "python run.py a1 disc 1 TRb 96 > out.txt 2>&1",
+   "a1e1TRb": "python run.py a1 ell 1 TRb 8,12,16,24,32,48,64 > out.txt 2>&1",
+   "a1d1Pen_1e4": "python run.py a1 disc 1 Pen 32,64 1e4 > out.txt 2>&1",
+   "a1d1Pen96_1e4": "python run.py a1 disc 1 Pen 96 1e4 > out.txt 2>&1",
+   "a2_Pen_1e4": "python run.py a2 Pen 100 0.12 32,64 1e4 > out.txt 2>&1",
+   "a2_Pen96_1e4": "python run.py a2 Pen 100 0.12 96 1e4 > out.txt 2>&1",
+   "a2k1_Pen_1e4": "python run.py a2 Pen 1 0.12 32,64 1e4 > out.txt 2>&1",
+   "a2k1_Pen96_1e4": "python run.py a2 Pen 1 0.12 96 1e4 > out.txt 2>&1",
+   "a1d1Pen_1e5": "python run.py a1 disc 1 Pen 32,64 1e5 > out.txt 2>&1",
+   "a1d1Pen96_1e5": "python run.py a1 disc 1 Pen 96 1e5 > out.txt 2>&1",
+   "a2_Pen_1e5": "python run.py a2 Pen 100 0.12 32,64 1e5 > out.txt 2>&1",
+   "a2_Pen96_1e5": "python run.py a2 Pen 100 0.12 96 1e5 > out.txt 2>&1",
+   "a2k1_Pen_1e5": "python run.py a2 Pen 1 0.12 32,64 1e5 > out.txt 2>&1",
+   "a2k1_Pen96_1e5": "python run.py a2 Pen 1 0.12 96 1e5 > out.txt 2>&1",
+   "a2k1_U96": "python run.py a2 U 1 0.12 96 > out.txt 2>&1",
+   "filmfar100": "python run.py film 100 0.35 16,32,64 > out.txt 2>&1",
+   "filmfar100_128": "python run.py film 100 0.35 128 > out.txt 2>&1",
+   "filmfar1": "python run.py film 1 0.35 16,32,64 > out.txt 2>&1",
+   "filmfar1_128": "python run.py film 1 0.35 128 > out.txt 2>&1",
+   "zdrop32": "python zdrop.py 32 > out.txt 2>&1"
+  },
+  "files": [
+   "av.py",
+   "run.py",
+   "zdrop.py",
+   "zvol_vol2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b3466886e2443c62129a1176518efd22c9e942ee91e77cf5ba3f0beb6275b9fc",
+   "seat_commit": "99361caa6c203b7b5f2f1d594e5fba3cd9d7638a",
+   "committed": "2026-12-25T04:20:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
