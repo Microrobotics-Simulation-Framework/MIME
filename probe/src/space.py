@@ -1,0 +1,856 @@
+import numpy as np, numba as nb, scipy.sparse as sp
+from geo import jit, phi, ends, wind, sdist
+SH = 1 << 26
+DEEP = -1
+ZERO = 0
+GRADE = 0
+CORNERS = None
+QI = 0
+ARM = 'K'
+WAY = (0, 0, 0)
+HOOK = None
+FILMQ = 0
+SEE = None
+
+def code(c):
+    return (c[:, 0] + (SH >> 1)) * SH + c[:, 1] + (SH >> 1)
+
+@jit
+def find(u, lo, hi, v):
+    e = hi
+    while lo < hi:
+        m = lo + hi >> 1
+        if u[m] < v:
+            lo = m + 1
+        else:
+            hi = m
+    return lo if lo < e and u[lo] == v else -1
+
+class Tree:
+
+    def __init__(t, cells, h):
+        t.h = h
+        cells = [c[np.argsort(code(c))] for c in cells if len(c)]
+        t.K = len(cells) - 1
+        t.off = np.cumsum([0] + [len(c) for c in cells])
+        t.ij = np.concatenate(cells)
+        t.lev = np.repeat(np.arange(len(cells)), [len(c) for c in cells])
+        t.code = np.concatenate([code(c) for c in cells])
+        n = len(t.ij)
+        t.par = np.full(n, -1)
+        t.leaf = np.ones(n, bool)
+        t.node = np.full((n, 9), -1)
+        t.nn = 0
+        t.full = np.zeros((n, 9), bool)
+        t.nid = []
+        t.nxy = []
+        ab = np.array([(a, b) for a in range(3) for b in range(3)])
+        for k, c in enumerate(cells):
+            o = t.off[k]
+            if k:
+                q = t.off[k - 1] + np.searchsorted(t.code[t.off[k - 1]:t.off[k]], code(c >> 1))
+                t.par[o:o + len(c)] = q
+                t.leaf[q] = False
+            z = (2 * c[:, None] + ab[None]).reshape(-1, 2)
+            u, inv, cnt = np.unique(code(z), return_inverse=True, return_counts=True)
+            x, y = (u // SH - (SH >> 1), u % SH - (SH >> 1))
+            full = (cnt == np.where(x % 2 == 0, 2, 1) * np.where(y % 2 == 0, 2, 1)) | (k == 0)
+            if HOOK is not None and k:
+                full = HOOK(cells, k, x, y, cnt, full)
+            on = full & ~((k > 0) & (x % 2 == 0) & (y % 2 == 0))
+            num = np.where(on, t.nn + np.cumsum(on) - 1, -1)
+            t.nn += int(on.sum())
+            t.node[o:o + len(c)] = num[inv].reshape(-1, 9)
+            t.full[o:o + len(c)] = full[inv].reshape(-1, 9)
+            t.nid.append(inv.reshape(-1, 9))
+            t.nxy.append(np.stack([x, y], 1) * (h / 2 ** (k + 1)))
+        t.key = t.code[t.leaf].tobytes()
+        t.ridge = np.full((n, 9), -1)
+        t.sdn = np.zeros((n, 9))
+        t.nr = 0
+        t.box = None
+        t.n = t.nn
+
+    def locate(t, X):
+        return _locate(t.code, t.off, t.h, X)
+
+    def add_ridge(t, sd):
+        for k in range(t.K + 1):
+            s = slice(t.off[k], t.off[k + 1])
+            Q = sd(t.nxy[k])[t.nid[k]]
+            t.sdn[s] = Q
+            cut = ~((Q >= 0).all(1) | (Q <= 0).all(1))
+            m = np.zeros(len(t.nxy[k]), bool)
+            m[t.nid[k][cut & t.leaf[s]]] = True
+            full = np.zeros(len(m), bool)
+            full[t.nid[k][t.full[s]]] = True
+            m &= full
+            num = np.where(m, t.nr + np.cumsum(m) - 1, -1)
+            t.nr += int(m.sum())
+            t.ridge[s] = np.where(cut[:, None], num[t.nid[k]], -1)
+        t.ridge[t.ridge >= 0] += t.nn
+        t.n = t.nn + t.nr
+
+@jit
+def _locate(cd, off, h, X):
+    o = np.full(len(X), -1)
+    for i in range(len(X)):
+        H = h
+        for k in range(len(off) - 1):
+            c = (int(np.floor(X[i, 0] / H)) + (SH >> 1)) * SH + int(np.floor(X[i, 1] / H)) + (SH >> 1)
+            q = find(cd, off[k], off[k + 1], c)
+            if q < 0:
+                break
+            o[i] = q
+            H /= 2
+    return o
+
+def union(a, b):
+    if a.key == b.key:
+        return a
+    C = []
+    for k in range(max(a.K, b.K) + 1):
+        z = [t.ij[t.off[k]:t.off[k + 1]] for t in (a, b) if k <= t.K]
+        C.append(np.unique(np.concatenate(z), axis=0))
+    return Tree(C, a.h)
+
+@jit
+def spans(p, x0, x1, y0, y1, out):
+    if p[0] == 0:
+        lo, hi = (0.0, 1.0)
+        for k in range(2):
+            a = p[2 + k]
+            d = p[4 + k] - a
+            u, v = (x0, x1) if k == 0 else (y0, y1)
+            if abs(d) < 1e-15:
+                if a < u - 1e-13 or a > v + 1e-13:
+                    return 0
+            else:
+                s, t = ((u - a) / d, (v - a) / d)
+                if s > t:
+                    s, t = (t, s)
+                lo = max(lo, s)
+                hi = min(hi, t)
+        if hi - lo > 1e-14:
+            out[0, 0] = lo
+            out[0, 1] = hi
+            return 1
+        return 0
+    r, a0, a1 = (p[4], p[5], p[6])
+    c = np.empty(18)
+    n = 2
+    c[0] = a0
+    c[1] = a1
+    for u in (x0, x1):
+        z = (u - p[2]) / r
+        if abs(z) < 1:
+            t = np.arccos(z)
+            for q in (t, -t):
+                q = a0 + (q - a0) % (2 * np.pi)
+                if q < a1:
+                    c[n] = q
+                    n += 1
+    for u in (y0, y1):
+        z = (u - p[3]) / r
+        if abs(z) < 1:
+            t = np.arcsin(z)
+            for q in (t, np.pi - t):
+                q = a0 + (q - a0) % (2 * np.pi)
+                if q < a1:
+                    c[n] = q
+                    n += 1
+    c = np.sort(c[:n])
+    m = 0
+    for i in range(n - 1):
+        if c[i + 1] - c[i] < 1e-14:
+            continue
+        q = 0.5 * (c[i] + c[i + 1])
+        x, y = (p[2] + r * np.cos(q), p[3] + r * np.sin(q))
+        if x0 <= x <= x1 and y0 <= y <= y1:
+            out[m, 0] = c[i]
+            out[m, 1] = c[i + 1]
+            m += 1
+    return m
+
+@jit
+def bbox(P):
+    o = np.empty((len(P), 4))
+    for i in range(len(P)):
+        p = P[i]
+        x0, y0, x1, y1 = ends(p)
+        a, b, c, d = (min(x0, x1), max(x0, x1), min(y0, y1), max(y0, y1))
+        if p[0] == 1:
+            for q in range(-16, 17):
+                t = q * np.pi / 2
+                if p[5] < t < p[6]:
+                    x, y = (p[2] + p[4] * np.cos(t), p[3] + p[4] * np.sin(t))
+                    a = min(a, x)
+                    b = max(b, x)
+                    c = min(c, y)
+                    d = max(d, y)
+        o[i] = (a, b, c, d)
+    return o
+
+@jit
+def boxpoints(B, E, bb, t1, w1):
+    ng = len(t1)
+    cap = max(1024, len(B) * ng * ng * 2)
+    X = np.empty((cap, 2))
+    W = np.empty(cap)
+    Ib = np.empty(cap, np.int64)
+    Is = np.empty(cap, np.int64)
+    n = 0
+    ms = 1024
+    M = np.empty((ms, 2))
+    ns = 0
+    bad = np.zeros(len(B), nb.boolean)
+    e = 1e-12
+    tmp = np.empty((20, 2))
+    S = np.empty((4096, 3))
+    br = np.empty(9000)
+    for ib in range(len(B)):
+        x0, x1, y0, y1 = B[ib]
+        m = 0
+        for j in range(len(E)):
+            if bb[j, 0] <= x1 + e and bb[j, 1] >= x0 - e and (bb[j, 2] <= y1 + e) and (bb[j, 3] >= y0 - e):
+                for q in range(spans(E[j], x0, x1, y0, y1, tmp)):
+                    S[m, 0] = j
+                    S[m, 1] = tmp[q, 0]
+                    S[m, 2] = tmp[q, 1]
+                    m += 1
+        q0 = q1 = 1.0
+        l0 = l1 = 0.0
+        for i in range(m):
+            p = E[int(S[i, 0])]
+            s, t = (S[i, 1], S[i, 2])
+            if p[0] == 1:
+                a, b = (np.sin(s), np.sin(t))
+                q0 = min(q0, 0.0 if a * b <= 0 else min(abs(a), abs(b)))
+                l1 += p[4] * abs(b - a)
+                a, b = (np.cos(s), np.cos(t))
+                q1 = min(q1, 0.0 if a * b <= 0 else min(abs(a), abs(b)))
+                l0 += p[4] * abs(b - a)
+            else:
+                l0 += abs(p[4] - p[2]) * (t - s)
+                l1 += abs(p[5] - p[3]) * (t - s)
+        if max(q0, q1) < 0.45:
+            bad[ib] = True
+            continue
+        k = (0 if l0 >= l1 else 1) if min(q0, q1) >= 0.45 else 0 if q0 > q1 else 1
+        xa, xb, ya, yb = (x0, x1, y0, y1) if k == 0 else (y0, y1, x0, x1)
+        br[0] = xa
+        br[1] = xb
+        nbk = 2
+        R = np.empty((m, 3))
+        for i in range(m):
+            p = E[int(S[i, 0])]
+            s, t = (S[i, 1], S[i, 2])
+            if p[0] == 0:
+                u, v = (p[2 + k] + (p[4 + k] - p[2 + k]) * s, p[2 + k] + (p[4 + k] - p[2 + k]) * t)
+            else:
+                u, v = (p[2] + p[4] * np.cos(s), p[2] + p[4] * np.cos(t)) if k == 0 else (p[3] + p[4] * np.sin(s), p[3] + p[4] * np.sin(t))
+            if u > v:
+                u, v = (v, u)
+            R[i] = (u, v, 0.5 * (s + t))
+            br[nbk] = min(xb, max(xa, u))
+            br[nbk + 1] = min(xb, max(xa, v))
+            nbk += 2
+        b_ = np.sort(br[:nbk])
+        prev = b_[0]
+        for z in range(1, nbk):
+            if b_[z] - prev < 2e-13:
+                continue
+            u, v = (prev, b_[z])
+            prev = v
+            mid = 0.5 * (u + v)
+            Y = np.empty((m + 2, ng + 1))
+            Y[0] = ya
+            Y[1] = yb
+            ny = 2
+            for i in range(m):
+                if not R[i, 0] < mid < R[i, 1]:
+                    continue
+                p = E[int(S[i, 0])]
+                for g in range(ng + 1):
+                    x = u + (v - u) * t1[g] if g < ng else mid
+                    if p[0] == 0:
+                        y = p[3 - k] + (p[5 - k] - p[3 - k]) * (x - p[2 + k]) / (p[4 + k] - p[2 + k])
+                    else:
+                        c = np.sin(R[i, 2]) if k == 0 else np.cos(R[i, 2])
+                        y = p[3 - k] + np.sqrt(max(p[4] ** 2 - (x - p[2 + k]) ** 2, 0.0)) * (1.0 if c > 0 else -1.0)
+                    Y[ny, g] = min(yb, max(ya, y))
+                ny += 1
+            o = np.argsort(Y[:ny, ng])
+            for a in range(ny - 1):
+                lo, hi = (Y[o[a]], Y[o[a + 1]])
+                if hi[ng] - lo[ng] < 1e-13:
+                    continue
+                if n + ng * ng > len(W):
+                    X2 = np.empty((2 * len(W), 2))
+                    X2[:n] = X[:n]
+                    W2 = np.empty(2 * len(W))
+                    W2[:n] = W[:n]
+                    I2 = np.empty(2 * len(W), np.int64)
+                    I2[:n] = Ib[:n]
+                    I3 = np.empty(2 * len(W), np.int64)
+                    I3[:n] = Is[:n]
+                    X, W, Ib, Is = (X2, W2, I2, I3)
+                if ns >= len(M):
+                    M2 = np.empty((2 * len(M), 2))
+                    M2[:ns] = M[:ns]
+                    M = M2
+                for g in range(ng):
+                    H = max(hi[g] - lo[g], 0.0)
+                    x = u + (v - u) * t1[g]
+                    for f in range(ng):
+                        y = lo[g] + H * t1[f]
+                        if k == 0:
+                            X[n, 0] = x
+                            X[n, 1] = y
+                        else:
+                            X[n, 0] = y
+                            X[n, 1] = x
+                        W[n] = (v - u) * w1[g] * H * w1[f]
+                        Ib[n] = ib
+                        Is[n] = ns
+                        n += 1
+                y = 0.5 * (lo[ng] + hi[ng])
+                if k == 0:
+                    M[ns, 0] = mid
+                    M[ns, 1] = y
+                else:
+                    M[ns, 0] = y
+                    M[ns, 1] = mid
+                ns += 1
+    return (X[:n], W[:n], Ib[:n], Is[:n], M[:ns], bad)
+
+@jit
+def classify(P, st, kind, X):
+    o = np.full(len(X), -1)
+    for i in range(len(X)):
+        for c in range(len(st) - 1):
+            w = abs(wind(P, st[c], st[c + 1], X[i, 0], X[i, 1])) > 0.5
+            if kind[c] == -2:
+                if not w:
+                    o[i] = -2
+                    break
+            elif w:
+                o[i] = kind[c]
+                break
+    return o
+
+class Geom:
+
+    def __init__(g, curves, owners, nown):
+        g.P = np.concatenate([c for c, _ in curves])
+        q = g.P[:, 0] == 0
+        z = g.P[q, 2:6] * 128.0
+        near = np.round(z)
+        g.P[q, 2:6] = np.where(abs(z - near) < 1e-12, near, z) / 128.0
+        g.kind = np.array([k for _, k in curves])
+        g.st = np.cumsum([0] + [len(c) for c, _ in curves])
+        g.own = np.concatenate(owners)
+        g.nown = nown
+        m = g.own >= 0
+        g.N = g.P[m].copy()
+        g.N[:, 1] = g.own[m]
+        g.bb = bbox(g.P)
+
+    def mat(g, X):
+        return classify(g.P, g.st, g.kind, X)
+
+    def fields(g, X, mat):
+        N = len(X)
+        Ph, dPh, sh, dsh = (np.zeros(N), np.zeros((N, 2)), np.zeros((N, g.nown)), np.zeros((N, g.nown, 2)))
+        r = np.zeros(N, bool)
+        for b in range(g.nown):
+            m = mat == g.bodyof[b]
+            r |= m
+            sh[m, b] = 1.0
+            Ph[m] = np.inf
+        f = np.flatnonzero(~r)
+        if len(g.N) and len(f):
+            A = phi(g.N, g.nown, X[f])
+            P, dP = (A[:, :, 0].sum(1), A[:, :, 1:].sum(1))
+            Ph[f] = P
+            dPh[f] = dP
+            s = A[:, :, 0] / P[:, None]
+            sh[f] = s
+            dsh[f] = (A[:, :, 1:] - s[:, :, None] * dP[:, None]) / P[:, None, None]
+        return (Ph, dPh, sh, dsh)
+
+def quadrature(tree, g, tol, ng=6, extra=(), inside=False, maxlev=14):
+    t1, w1 = np.polynomial.legendre.leggauss(ng)
+    t1, w1 = (0.5 * (t1 + 1), 0.5 * w1)
+    E = np.concatenate([g.P] + [e.P for e in extra])
+    bb = np.concatenate([g.bb] + [e.bb for e in extra])
+    lf = np.flatnonzero(tree.leaf)
+    H = tree.h / 2.0 ** tree.lev[lf]
+    c = tree.ij[lf] * H[:, None]
+    B = np.stack([c[:, 0], c[:, 0] + H, c[:, 1], c[:, 1] + H], 1)
+    cell = np.arange(len(lf))
+    keep = []
+
+    def ev(B, cell):
+        X, W, ib, st, M, bad = boxpoints(B, E, bb, t1, w1)
+        mm = g.mat(M)
+        m = mm[st]
+        k = m != -2 if inside else (m != -2) & ~np.isin(m, g.bodyof[g.bodyof >= 0])
+        X, W, ib, m = (X[k], W[k], ib[k], m[k])
+        F = g.fields(X, m)
+        Hq = H[cell[ib]]
+        Hq = np.full(len(Hq), tree.h / 2.0 ** (tree.K if DEEP < 0 else DEEP)) if QI else Hq
+        a = np.where(np.isinf(F[0]), 0.0, 1 / (1 + Hq * np.where(np.isinf(F[0]), 0, F[0])))
+        q = np.concatenate([np.ones((len(X), 1)), ((Hq * a * a) ** 2 * (F[1] ** 2).sum(1) + (a / Hq) ** 2)[:, None], (F[3] ** 2).sum(2)] + ([(F[3] ** 2).sum(2) ** 2] if FILMQ else []), 1)
+        S = np.stack([np.bincount(ib, W * q[:, j], len(B)) for j in range(q.shape[1])], 1)
+        return (X, W, ib, m, F, S, bad)
+    X, W, ib, m, F, S, bad = ev(B, cell)
+    nc = len(lf)
+    done = np.zeros((nc, S.shape[1]))
+    for lev in range(maxlev):
+        act = (S[:, 0] > 0) | bad
+        if not act.any():
+            break
+        a = np.flatnonzero(act)
+        xm, ym = (0.5 * (B[a, 0] + B[a, 1]), 0.5 * (B[a, 2] + B[a, 3]))
+        ch = np.concatenate([np.stack(z, 1) for z in ((B[a, 0], xm, B[a, 2], ym), (xm, B[a, 1], B[a, 2], ym), (B[a, 0], xm, ym, B[a, 3]), (xm, B[a, 1], ym, B[a, 3]))])
+        par = np.tile(np.arange(len(a)), 4)
+        cc = cell[a][par]
+        X2, W2, i2, m2, F2, T, b2 = ev(ch, cc)
+        Tp = np.stack([np.bincount(par, T[:, j], len(a)) for j in range(T.shape[1])], 1)
+        tot = done + np.stack([np.bincount(cell[a], Tp[:, j], nc) for j in range(T.shape[1])], 1)
+        ok = ~bad[a] & ~(np.bincount(par, b2, len(a)) > 0) & (abs(Tp - S[a]) <= tol * tot[cell[a]] + 1e-300).all(1)
+        if GRADE:
+            for z in CORNERS:
+                ok &= ~((B[a, 0] <= z[0]) & (z[0] <= B[a, 1]) & (B[a, 2] <= z[1]) & (z[1] <= B[a, 3]))
+        if SEE is not None and len(a):                       # boxes no longer than the film's own length scale where a film runs through them
+            for i in range(0, len(a), 2000):
+                b = B[a[i:i + 2000]]; q = SEE[0]; on = (b[:, :1] <= q[:, 0]) & (q[:, 0] <= b[:, 1:2]) & (b[:, 2:3] <= q[:, 1]) & (q[:, 1] <= b[:, 3:4])
+                ok[i:i + 2000] &= b[:, 1] - b[:, 0] <= np.where(on, SEE[1], np.inf).min(1)
+        good = np.zeros(len(B), bool)
+        good[a[ok]] = True
+        k = good[ib]
+        keep.append((X[k], W[k], cell[ib[k]], m[k], *[f[k] for f in F]))
+        for j in range(T.shape[1]):
+            done[:, j] += np.bincount(cell[a[ok]], S[a[ok], j], nc)
+        r = ~ok[par]
+        q = np.flatnonzero(r)
+        new = -np.ones(len(ch), int)
+        new[q] = np.arange(len(q))
+        k = r[i2]
+        X, W, ib, m, F = (X2[k], W2[k], new[i2[k]], m2[k], tuple((f[k] for f in F2)))
+        B, cell, S, bad = (ch[q], cc[q], T[q], b2[q])
+    else:
+        keep.append((X, W, cell[ib], m, *F))
+    Z = [np.concatenate([k[j] for k in keep]) for j in range(8)]
+    o = np.argsort(Z[2], kind='stable')
+    Z = [z[o] for z in Z]
+    Z[2] = lf[Z[2]]
+    return (Z[0], Z[1], Z[2], Z[3], tuple(Z[4:]))
+
+@jit
+def _sizes(gl, par, node, ridge):
+    m = np.zeros(len(gl), np.int64)
+    for g in range(len(gl)):
+        c = gl[g]
+        while c >= 0:
+            m[g] += (node[c] >= 0).sum() + (ridge[c] >= 0).sum()
+            c = par[c]
+    return m
+
+@jit
+def _basis(X, gp, gl, h, lev, ij, par, node, ridge, sdn, Ph, dPh, dp, bp, wl):
+    D = np.empty(dp[-1], np.int64)
+    V = np.empty(bp[-1])
+    Gx = np.empty(bp[-1])
+    Gy = np.empty(bp[-1])
+    for g in range(len(gl)):
+        m = dp[g + 1] - dp[g]
+        c = gl[g]
+        o = dp[g]
+        q = 0
+        while c >= 0:
+            H = h / 2.0 ** lev[c]
+            nN = (node[c] >= 0).sum()
+            nR = (ridge[c] >= 0).sum()
+            z = 0
+            if nN + nR == 0:
+                c = par[c]
+                continue
+            for j in range(9):
+                if node[c, j] >= 0:
+                    D[o + q + z] = node[c, j]
+                    z += 1
+            for j in range(9):
+                if ridge[c, j] >= 0:
+                    D[o + q + z] = ridge[c, j]
+                    z += 1
+            for i in range(gp[g], gp[g + 1]):
+                b = bp[g] + (i - gp[g]) * m + q
+                P = Ph[i]
+                if P == np.inf:
+                    for z in range(nN + nR):
+                        V[b + z] = 0.0
+                        Gx[b + z] = 0.0
+                        Gy[b + z] = 0.0
+                    continue
+                wH = wl[lev[c]]
+                w = 1 / (1 + wH * P)
+                wx, wy = (-wH * w * w * dPh[i, 0], -wH * w * w * dPh[i, 1])
+                s, t = (X[i, 0] / H - ij[c, 0], X[i, 1] / H - ij[c, 1])
+                A = ((1 - s) * (1 - 2 * s), 4 * s * (1 - s), s * (2 * s - 1))
+                B = ((1 - t) * (1 - 2 * t), 4 * t * (1 - t), t * (2 * t - 1))
+                dA = ((4 * s - 3) / H, (4 - 8 * s) / H, (4 * s - 1) / H)
+                dB = ((4 * t - 3) / H, (4 - 8 * t) / H, (4 * t - 1) / H)
+                z = 0
+                for j in range(9):
+                    if node[c, j] >= 0:
+                        u, v = (j // 3, j % 3)
+                        f = A[u] * B[v]
+                        V[b + z] = w * f
+                        Gx[b + z] = w * dA[u] * B[v] + wx * f
+                        Gy[b + z] = w * A[u] * dB[v] + wy * f
+                        z += 1
+                if nR:
+                    I = Ix = Iy = J = Jx = Jy = 0.0
+                    for j in range(9):
+                        u, v = (j // 3, j % 3)
+                        Q = sdn[c, j]
+                        aQ = abs(Q)
+                        f, fx, fy = (A[u] * B[v], dA[u] * B[v], A[u] * dB[v])
+                        I += f * Q
+                        Ix += fx * Q
+                        Iy += fy * Q
+                        J += f * aQ
+                        Jx += fx * aQ
+                        Jy += fy * aQ
+                    sg = 1.0 if I >= 0 else -1.0
+                    k, kx, ky = (J - sg * I, Jx - sg * Ix, Jy - sg * Iy)
+                    r, rx, ry = (w * k, wx * k + w * kx, wy * k + w * ky)
+                    for j in range(9):
+                        if ridge[c, j] >= 0:
+                            u, v = (j // 3, j % 3)
+                            f = A[u] * B[v]
+                            V[b + z] = r * f
+                            Gx[b + z] = r * dA[u] * B[v] + rx * f
+                            Gy[b + z] = r * A[u] * dB[v] + ry * f
+                            z += 1
+            q += nN + nR
+            c = par[c]
+    return (D, V, Gx, Gy)
+
+@jit
+def _apply(gp, dp, bp, D, A, a, out):
+    for g in range(len(gp) - 1):
+        m = dp[g + 1] - dp[g]
+        for i in range(gp[g], gp[g + 1]):
+            b = bp[g] + (i - gp[g]) * m
+            for j in range(m):
+                d = D[dp[g] + j]
+                for c in range(a.shape[1]):
+                    out[i, c] += A[b + j] * a[d, c]
+
+@jit
+def _applyT(gp, dp, bp, D, A, f, out):
+    for g in range(len(gp) - 1):
+        m = dp[g + 1] - dp[g]
+        for i in range(gp[g], gp[g + 1]):
+            b = bp[g] + (i - gp[g]) * m
+            for j in range(m):
+                d = D[dp[g] + j]
+                for c in range(f.shape[1]):
+                    out[d, c] += A[b + j] * f[i, c]
+
+@jit
+def _stiff(gp, dp, bp, D, V, Gx, Gy, cm, C, n):
+    tot = 0
+    for g in range(len(gp) - 1):
+        m = 2 * (dp[g + 1] - dp[g])
+        tot += m * (m + 1) // 2
+    R = np.empty(tot, np.int32)
+    S = np.empty(tot, np.int32)
+    Z = np.empty(tot)
+    q = 0
+    for g in range(len(gp) - 1):
+        m = dp[g + 1] - dp[g]
+        N = gp[g + 1] - gp[g]
+        s = slice(bp[g], bp[g + 1])
+        v, x, y = (V[s].reshape(N, m), Gx[s].reshape(N, m), Gy[s].reshape(N, m))
+        G = np.empty((3 * N, 2 * m))
+        G2 = np.empty((3 * N, 2 * m))
+        G = np.zeros((6 * N, 2 * m))
+        G2 = np.zeros((6 * N, 2 * m))
+        for i in range(N):
+            c = C[gp[g] + i]
+            mm = cm[gp[g] + i]
+            for j in range(m):
+                a = (x[i, j], y[i, j])
+                for r in range(4):
+                    G2[6 * i + r, j] = c[r, 0] * a[0] + c[r, 1] * a[1]
+                    G2[6 * i + r, j + m] = c[r, 2] * a[0] + c[r, 3] * a[1]
+                G[6 * i, j] = a[0]
+                G[6 * i + 1, j] = a[1]
+                G[6 * i + 2, j + m] = a[0]
+                G[6 * i + 3, j + m] = a[1]
+                G[6 * i + 4, j] = v[i, j]
+                G[6 * i + 5, j + m] = v[i, j]
+                G2[6 * i + 4, j] = mm * v[i, j]
+                G2[6 * i + 5, j + m] = mm * v[i, j]
+        L = G.T @ G2
+        for a in range(2 * m):
+            da = D[dp[g] + a] if a < m else D[dp[g] + a - m] + n
+            for b in range(a + 1):
+                db = D[dp[g] + b] if b < m else D[dp[g] + b - m] + n
+                R[q] = max(da, db)
+                S[q] = min(da, db)
+                Z[q] = L[a, b]
+                q += 1
+    return (R, S, Z)
+SUBD = np.array([[1, 0, 0], [0.5, 0.5, 0], [0.25, 0.5, 0.25], [0, 0.5, 0.5], [0, 0, 1.0]])
+
+def nodal(t):
+    P = []
+    for k in range(t.K + 1):
+        s = slice(t.off[k], t.off[k + 1])
+        nid = t.nid[k]
+        N = len(t.nxy[k])
+        num = np.full(N, -1)
+        num[nid] = t.node[s]
+        q = np.flatnonzero(num >= 0)
+        U = sp.csr_matrix((np.ones(len(q)), (q, num[q])), (N, t.nn))
+        if k:
+            c = np.full(N, -1)
+            a = np.zeros(N, int)
+            j = np.tile(np.arange(9), len(nid))
+            c[nid.ravel()] = np.repeat(np.arange(len(nid)), 9)
+            a[nid.ravel()] = j
+            q = np.flatnonzero(num < 0)
+            c, a = (c[q], a[q])
+            ij = t.ij[s][c]
+            lg = lambda x: np.stack([(1 - x) * (1 - 2 * x), 4 * x * (1 - x), x * (2 * x - 1)], 1)
+            A, B = (lg((2 * (ij[:, 0] % 2) + a // 3) / 4.0), lg((2 * (ij[:, 1] % 2) + a % 3) / 4.0))
+            if ARM[0] == 'B':
+                fn = np.zeros(N, bool)
+                fn[nid.ravel()] = t.full[s].ravel()
+                keep = (fn[q] & (a // 3 % 2 == 0) & (a % 3 % 2 == 0))[:, None]
+                A = np.where(keep, A, SUBD[2 * (ij[:, 0] % 2) + a // 3])
+                B = np.where(keep, B, SUBD[2 * (ij[:, 1] % 2) + a % 3])
+            L = (A[:, :, None] * B[:, None]).reshape(-1, 9)
+            pn = t.nid[k - 1][t.par[s][c] - t.off[k - 1]]
+            M = sp.csr_matrix((L.ravel(), (np.repeat(q, 9), pn.ravel())), (N, len(t.nxy[k - 1])))
+            M.eliminate_zeros()
+            U = U + M @ P[-1]
+        U = U.tocsr()
+        U.eliminate_zeros()
+        P.append(U)
+    return P
+
+def leafmaps(t, gl):
+    P = nodal(t)
+    D, E = ([], [])
+    for c in gl:
+        k = t.lev[c]
+        R = P[k][t.nid[k][c - t.off[k]]]
+        u, inv = np.unique(R.indices, return_inverse=True)
+        e = np.zeros((9, len(u)))
+        e[np.repeat(np.arange(9), np.diff(R.indptr)), inv] = R.data
+        D.append(u)
+        E.append(e)
+    return (D, E)
+
+def basis_leaf(o, F, wl):
+    t = o.t
+    D, E = leafmaps(t, o.gl)
+    no = np.full_like(t.node, -1)
+    mr = _sizes(o.gl, t.par, no, t.ridge)
+    dr = np.r_[0, np.cumsum(mr)]
+    N = np.diff(o.gp)
+    br = np.r_[0, np.cumsum(mr * N)]
+    R = _basis(o.X, o.gp, o.gl, t.h, t.lev, t.ij, t.par, no, t.ridge, t.sdn, F[0], F[1], dr, br, wl)
+    H = t.h / 2.0 ** t.lev[o.gl]
+    g = np.repeat(np.arange(len(o.gl)), N)
+    x = o.X / H[g][:, None] - t.ij[o.gl][g]
+    lg = (lambda x: (np.stack([(1 - x) * (1 - x), 2 * x * (1 - x), x * x], 1), np.stack([-2 * (1 - x), 2 - 4 * x, 2 * x], 1) / H[g][:, None])) if ARM[0] == 'B' else lambda x: (np.stack([(1 - x) * (1 - 2 * x), 4 * x * (1 - x), x * (2 * x - 1)], 1), np.stack([4 * x - 3, 4 - 8 * x, 4 * x - 1], 1) / H[g][:, None])
+    (A, dA), (B, dB) = (lg(x[:, 0]), lg(x[:, 1]))
+    pr = lambda a, b: (a[:, :, None] * b[:, None]).reshape(-1, 9)
+    f, fx, fy = (pr(A, B), pr(dA, B), pr(A, dB))
+    inf = np.isinf(F[0])
+    l = wl[0]
+    w = np.where(inf, 0.0, 1 / (1 + l * np.where(inf, 0, F[0])))
+    dw = -l * (w * w)[:, None] * np.where(inf[:, None], 0, F[1])
+    V, X, Y = (w[:, None] * f, w[:, None] * fx + dw[:, :1] * f, w[:, None] * fy + dw[:, 1:] * f)
+    m = np.array([len(d) for d in D], int) + mr
+    o.dp = np.r_[0, np.cumsum(m)]
+    o.bp = np.r_[0, np.cumsum(m * N)]
+    Q = [[], [], []]
+    DD = []
+    for i in range(len(o.gl)):
+        s = slice(o.gp[i], o.gp[i + 1])
+        DD += [D[i], R[0][dr[i]:dr[i + 1]]]
+        for q, z, r in zip(Q, (V, X, Y), R[1:]):
+            q.append(np.hstack([z[s] @ E[i], r[br[i]:br[i + 1]].reshape(N[i], mr[i])]).ravel())
+    c = lambda z, d=float: np.concatenate(z).astype(d) if z else np.zeros(0, d)
+    return (c(DD, np.int64), *map(c, Q))
+
+class Ops:
+
+    def __init__(o, tree, X, W, leaf, mat, F, T, dT):
+        o.t, o.X, o.W, o.mat = (tree, X, W, mat)
+        o.F = F
+        o.T, o.dT = (T, dT)
+        o.nU = T.shape[2]
+        o.n = tree.n
+        ch = np.flatnonzero(np.diff(leaf)) + 1
+        o.gp = np.r_[0, ch, len(leaf)] if len(leaf) else np.array([0])
+        o.gl = leaf[o.gp[:-1]]
+        m = _sizes(o.gl, tree.par, tree.node, tree.ridge)
+        o.dp = np.r_[0, np.cumsum(m)]
+        o.bp = np.r_[0, np.cumsum(m * np.diff(o.gp))]
+        wl = tree.h / 2.0 ** np.arange(tree.K + 1) if ARM == 'K' else np.full(tree.K + 1, tree.h / (1 if ARM[1] == '0' else 2.0 ** (tree.K if DEEP < 0 else DEEP)))
+        if ARM[0] in 'NB':
+            o.D, o.V, o.Gx, o.Gy = basis_leaf(o, F, wl)
+            import pbox
+            pbox.patch(o)
+            return
+        o.D, o.V, o.Gx, o.Gy = _basis(X, o.gp, o.gl, tree.h, tree.lev, tree.ij, tree.par, tree.node, tree.ridge, tree.sdn, F[0], F[1], o.dp, o.bp, wl)
+
+    def split(o, a):
+        return (np.stack([a[:o.n], a[o.n:2 * o.n]], 1), a[2 * o.n:])
+
+    def val(o, a):
+        s, U = o.split(a)
+        r = o.T @ U
+        _apply(o.gp, o.dp, o.bp, o.D, o.V, s, r)
+        return r
+
+    def grad(o, a):
+        s, U = o.split(a)
+        r = o.dT @ U
+        x, y = (r[:, :, 0].copy(), r[:, :, 1].copy())
+        _apply(o.gp, o.dp, o.bp, o.D, o.Gx, s, x)
+        _apply(o.gp, o.dp, o.bp, o.D, o.Gy, s, y)
+        return np.stack([x, y], 2)
+
+    def tval(o, f):
+        f = f * o.W[:, None]
+        r = np.zeros((o.n, 2))
+        _applyT(o.gp, o.dp, o.bp, o.D, o.V, f, r)
+        return np.r_[r[:, 0], r[:, 1], np.einsum('qik,qi->k', o.T, f)]
+
+    def tgrad(o, f):
+        f = f * o.W[:, None, None]
+        r = np.zeros((o.n, 2))
+        _applyT(o.gp, o.dp, o.bp, o.D, o.Gx, np.ascontiguousarray(f[:, :, 0]), r)
+        _applyT(o.gp, o.dp, o.bp, o.D, o.Gy, np.ascontiguousarray(f[:, :, 1]), r)
+        return np.r_[r[:, 0], r[:, 1], np.einsum('qijk,qij->k', o.dT, f)]
+
+    def matrix(o, cm, C):
+        n = o.n
+        I, J, Z = _stiff(o.gp, o.dp, o.bp, o.D, o.V, o.Gx, o.Gy, cm * o.W, C * o.W[:, None, None], n)
+        A = sp.csr_matrix((Z, (I, J)), (2 * n, 2 * n))
+        A = A + sp.tril(A, -1).T
+        dT = o.dT.reshape(len(o.X), 4, o.nU)
+        S = np.einsum('qrs,qsk->qrk', C, dT)
+        R = np.zeros((2 * n, o.nU))
+        for k in range(o.nU):
+            R[:, k] = o.tgrad(S[:, :, k].reshape(-1, 2, 2))[:2 * n] + o.tval(cm[:, None] * o.T[:, :, k])[:2 * n]
+        TT = np.einsum('q,qrk,qrl->kl', o.W, dT, S) + np.einsum('q,qik,qil->kl', o.W * cm, o.T, o.T)
+        return sp.bmat([[A, sp.csr_matrix(R)], [sp.csr_matrix(R.T), sp.csr_matrix(TT)]], format='csr')
+
+    def rows(o, lab):
+        N = len(o.X)
+        g = np.repeat(np.arange(len(o.gl)), np.diff(o.gp))
+        q = np.flatnonzero(lab >= 0)
+        key = g[q] * (lab.max() + 2) + lab[q]
+        u, inv = np.unique(key, return_inverse=True)
+        nr = len(u)
+        w = o.W[q]
+        A = np.bincount(inv, w, nr)
+        H = (o.t.h / 2.0 ** o.t.lev[o.gl])[g[q]]
+        c = np.stack([np.bincount(inv, w * o.X[q, k], nr) / A for k in (0, 1)], 1)
+        z = (o.X[q] - c[inv]) / H[:, None]
+        r = np.stack([np.ones(len(q)), z[:, 0], z[:, 1]])
+        o.r = (q, inv, r, nr)
+        o.rmat = u % (lab.max() + 2)
+        m = np.stack([np.bincount(inv, w * r[k] ** 2, nr) for k in range(3)], 1).ravel()
+        I, J, Z = ([], [], [])
+        s = np.argsort(inv, kind='stable')
+        I, J, Z = _rows2(o.gp, o.dp, o.bp, o.D, o.Gx, o.Gy, np.r_[0, np.cumsum(np.bincount(inv, minlength=nr))], q[s], g[q][s], (r * w)[:, s], o.n)
+        o.zeroed = o.write_zero(I, J, Z, u // (lab.max() + 2)) if ZERO else [0, 0.0, 0]
+        o.tiny = float((A / np.bincount(inv, H ** 2, nr) * np.bincount(inv, minlength=nr)).min())
+        B = sp.csr_matrix((Z, (I, J)), (3 * nr, 2 * o.n))
+        dv = o.dT[q, 0, 0] + o.dT[q, 1, 1]
+        BU = np.stack([np.bincount(inv, w * r[k] * dv[:, l], nr) for l in range(o.nU) for k in range(3)], 1).reshape(nr, o.nU, 3).transpose(0, 2, 1).reshape(-1, o.nU) if o.nU else np.zeros((3 * nr, 0))
+        return (sp.hstack([B, sp.csr_matrix(BU)], format='csr'), m)
+
+    def write_zero(o, I, J, Z, gr):
+        cnt = np.bincount(o.D, minlength=o.n)
+        no = np.bincount(gr, minlength=len(o.gl)) > 1
+        no |= (o.t.ridge[o.gl] >= 0).any(1)
+        H = o.t.h / 2.0 ** o.t.lev[o.gl]
+        c = o.t.ij[o.gl] * H[:, None]
+        for _, p, q in getattr(o, 'open', []):
+            t0, t1 = (np.zeros(len(H)), np.ones(len(H)))
+            d = q - p
+            for k in (0, 1):
+                if d[k] == 0:
+                    out = (p[k] < c[:, k]) | (p[k] > c[:, k] + H)
+                    t0[out] = 2.0
+                    continue
+                a, b = ((c[:, k] - p[k]) / d[k], (c[:, k] + H - p[k]) / d[k])
+                t0, t1 = (np.maximum(t0, np.minimum(a, b)), np.minimum(t1, np.maximum(a, b)))
+            no |= t0 <= t1
+        z = (I % 3 == 0) & (cnt[J % o.n] == 1) & ((ZERO == 2) | ~no[gr[I // 3]])
+        r = [int(z.sum()), float(abs(Z[z]).max()) if z.any() else 0.0, int(no.sum())]
+        Z[z] = 0.0
+        return r
+
+    def rtest(o, f):
+        q, inv, r, nr = o.r
+        return np.stack([np.bincount(inv, o.W[q] * r[k] * f[q], nr) for k in range(3)], 1).ravel()
+
+    def rcomp(o, c):
+        q, inv, r, nr = o.r
+        w = o.W[q] * c[q]
+        I, J, Z = ([], [], [])
+        for a in range(3):
+            for b in range(3):
+                I.append(3 * np.arange(nr) + a)
+                J.append(3 * np.arange(nr) + b)
+                Z.append(np.bincount(inv, w * r[a] * r[b], nr))
+        return sp.csr_matrix((np.concatenate(Z), (np.concatenate(I), np.concatenate(J))), (3 * nr, 3 * nr))
+
+    def rfield(o, p):
+        q, inv, r, nr = o.r
+        f = np.zeros(len(o.X))
+        P = p.reshape(-1, 3)
+        f[q] = (P[inv].T * r).sum(0)
+        return f
+
+@jit
+def _rows2(gp, dp, bp, D, Gx, Gy, rp, pt, pg, Rw, n):
+    tot = 0
+    for r in range(len(rp) - 1):
+        g = pg[rp[r]]
+        tot += 6 * (dp[g + 1] - dp[g])
+    I = np.empty(tot, np.int64)
+    J = np.empty(tot, np.int64)
+    Z = np.empty(tot)
+    q = 0
+    for r in range(len(rp) - 1):
+        g = pg[rp[r]]
+        m = dp[g + 1] - dp[g]
+        L = np.zeros((3, 2 * m))
+        for z in range(rp[r], rp[r + 1]):
+            b = bp[g] + (pt[z] - gp[g]) * m
+            for k in range(3):
+                for j in range(m):
+                    L[k, j] += Rw[k, z] * Gx[b + j]
+                    L[k, j + m] += Rw[k, z] * Gy[b + j]
+        for k in range(3):
+            for j in range(2 * m):
+                I[q] = 3 * r + k
+                J[q] = D[dp[g] + j] if j < m else D[dp[g] + j - m] + n
+                Z[q] = L[k, j]
+                q += 1
+    return (I, J, Z)
