@@ -1,0 +1,2 @@
+{"soft":{"tend":2.3},"stiff":{"bR":0.05,"tend":2.5},"two1":{"R2":6,"tend":2.3},"two2":{"R2":9,"G2":2,"tend":2.3},"r02":{"bR":0.02,"tend":2.5},"r01":{"bR":0.01,"tend":2.5},
+"op05":{"bR":0.05,"release":3,"pull":0.2,"gopen":11},"op1":{"bR":0.1,"release":3,"pull":0.2,"gopen":11},"op2":{"bR":0.2,"release":3,"pull":0.2,"gopen":11},"sl05":{"bR":0.05,"side":0.01,"tend":4},"sl2":{"side":0.01,"tend":4}}
