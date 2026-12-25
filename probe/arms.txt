@@ -1,0 +1,8 @@
+q8a
+q8b
+q8n
+q8neg
+q16a
+q16b
+qbox
+qch
