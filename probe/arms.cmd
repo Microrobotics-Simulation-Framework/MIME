@@ -1,0 +1,9 @@
+sbw200p0	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=0 to=3 name=s
+sbw200p1	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=3 to=6 name=s
+sbw200p2	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=6 to=9 name=s
+sbw200p3	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=9 to=12 name=s
+sbw200p4	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=12 to=14 name=s
+sbw200p5	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=14 to=17 name=s
+sbw200p6	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=17 to=20 name=s
+sbw200p7	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=20 to=23 name=s
+sbw200p8	python run.py scan face=bw lo=0.0 hi=0.5 M=26 goals=acc N=200 dt=0.005 from=23 to=26 name=s
