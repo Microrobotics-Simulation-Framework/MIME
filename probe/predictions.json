@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-25T00:21:24+00:00, committed before the probe ran: diag probe s3grad-d1, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3",
+  "arms": {
+   "p7g10": "mkdir -p out && python d3.py out/p7g10.json 7 0.1 2 1 grad",
+   "p7g10e3": "mkdir -p out && python d3.py out/p7g10e3.json 7 0.1 2 1 fd 1e-3",
+   "p7g10e4": "mkdir -p out && python d3.py out/p7g10e4.json 7 0.1 2 1 fd 1e-4",
+   "p7g10e5": "mkdir -p out && python d3.py out/p7g10e5.json 7 0.1 2 1 fd 1e-5",
+   "p0g3": "mkdir -p out && python d3.py out/p0g3.json 0 0.03 1 3 grad",
+   "p0g3e4": "mkdir -p out && python d3.py out/p0g3e4.json 0 0.03 1 3 fd 1e-4",
+   "p0g3e5": "mkdir -p out && python d3.py out/p0g3e5.json 0 0.03 1 3 fd 1e-5",
+   "p0g3e6": "mkdir -p out && python d3.py out/p0g3e6.json 0 0.03 1 3 fd 1e-6",
+   "p7g3": "mkdir -p out && python d3.py out/p7g3.json 7 0.03 1 3 grad",
+   "p7g3e4": "mkdir -p out && python d3.py out/p7g3e4.json 7 0.03 1 3 fd 1e-4",
+   "p7g3e5": "mkdir -p out && python d3.py out/p7g3e5.json 7 0.03 1 3 fd 1e-5",
+   "p7g3e6": "mkdir -p out && python d3.py out/p7g3e6.json 7 0.03 1 3 fd 1e-6",
+   "p3g3": "mkdir -p out && python d3.py out/p3g3.json 3 0.03 1 3 grad",
+   "p3g3e4": "mkdir -p out && python d3.py out/p3g3e4.json 3 0.03 1 3 fd 1e-4",
+   "p3g3e5": "mkdir -p out && python d3.py out/p3g3e5.json 3 0.03 1 3 fd 1e-5"
+  },
+  "files": [
+   "d3.py",
+   "disc.py",
+   "geom.py",
+   "geomc.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0aa857a263d5047c32d2621b78c7cb41356b1c93efef62c64be88a82d356c8b8",
+   "seat_commit": "6a496779f258012e6a309be84751bcca3966d3b1",
+   "committed": "2026-12-25T00:01:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
