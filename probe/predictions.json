@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-25T04:57:52+00:00, committed before the probe ran: diag probe bfatt-n2, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bfatt",
+  "arms": {
+   "g00": "mkdir -p out && python net.py out/g00.jsonl 1 31 cellg",
+   "g01": "mkdir -p out && python net.py out/g01.jsonl 31 61 cellg",
+   "g02": "mkdir -p out && python net.py out/g02.jsonl 61 91 cellg",
+   "g03": "mkdir -p out && python net.py out/g03.jsonl 91 121 cellg",
+   "g04": "mkdir -p out && python net.py out/g04.jsonl 121 151 cellg",
+   "g05": "mkdir -p out && python net.py out/g05.jsonl 151 181 cellg",
+   "g06": "mkdir -p out && python net.py out/g06.jsonl 181 211 cellg",
+   "g07": "mkdir -p out && python net.py out/g07.jsonl 211 241 cellg",
+   "g08": "mkdir -p out && python net.py out/g08.jsonl 241 271 cellg",
+   "g09": "mkdir -p out && python net.py out/g09.jsonl 271 301 cellg",
+   "gring": "mkdir -p out && python net.py out/gring.jsonl ring cellg"
+  },
+  "files": [
+   "net.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "45ef4a0730f1a49ba4e73b33f52e679661f6da063440104bfaba9659f790194e",
+   "seat_commit": "5f1724f408e5315898801742be17f36f605c6ff3",
+   "committed": "2026-12-25T04:57:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
