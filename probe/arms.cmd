@@ -1,0 +1,9 @@
+n3	python ws.py thinN3 suite=thin 'i=(3,)' 'lat=(3,)' forms=W
+n5	python ws.py thinN5 suite=thin 'i=(5,)' 'lat=(3,)' forms=W
+n6	python ws.py thinN6 suite=thin 'i=(6,)' 'lat=(3,)' forms=W
+n15	python ws.py thinN15 suite=thin 'i=(15,)' 'lat=(3,)' forms=W
+n17	python ws.py thinN17 suite=thin 'i=(17,)' 'lat=(3,)' forms=W
+n26	python ws.py thinN26 suite=thin 'i=(26,)' 'lat=(3,)' forms=W
+n27	python ws.py thinN27 suite=thin 'i=(27,)' 'lat=(3,)' forms=W
+n38	python ws.py thinN38 suite=thin 'i=(38,)' 'lat=(3,)' forms=W
+n39	python ws.py thinN39 suite=thin 'i=(39,)' 'lat=(3,)' forms=W
