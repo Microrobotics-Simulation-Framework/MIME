@@ -1,0 +1,15 @@
+s16_0	python run.py s16_0 sealed 16 3 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s16_1	python run.py s16_1 sealed 16 1.5 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s16_2	python run.py s16_2 sealed 16 0.7 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s16_3	python run.py s16_3 sealed 16 0.3 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s16_4	python run.py s16_4 sealed 16 1e-2 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s16_5	python run.py s16_5 sealed 16 1e-4 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s16_6	python run.py s16_6 sealed 16 1e-6 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s8_a	python run.py s8_a sealed 8 3,1.5,0.7,0.3 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s8_b	python run.py s8_b sealed 8 1e-2,1e-4,1e-6 0.37,0.05,0.81 P,r,f,l,fr,C,PH,H,HC
+s32_0	python run.py s32_0 sealed 32 0.7 0.37 P,H,HC
+s32_1	python run.py s32_1 sealed 32 0.3 0.37 P,H,HC
+s32_2	python run.py s32_2 sealed 32 1e-3 0.37 P,H,HC
+s32_3	python run.py s32_3 sealed 32 1e-6 0.37 P,H,HC
+law_t	python run.py law_t sealed 16 2.5,2,1.2,1.0,0.9,0.5,0.1,0.03,1e-3,1e-5 0.37 P,H
+law_o	python run.py law_o sealed 16 0.3 0.0,0.01,0.1,0.2,0.5,0.69,0.7,0.75,0.9,0.99 P,H,HC
