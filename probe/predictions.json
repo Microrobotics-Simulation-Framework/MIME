@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T05:56:22+00:00, committed before the probe ran: diag probe one2d-t, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "one2d",
+  "arms": {
+   "t_H2": "python sweep.py t_H2.json \"case=T law=nh H=2 dt=.02 T=2\" \"case=T law=nh H=2 dt=.04 T=2\" \"case=T law=nh H=2 dt=.01 T=1.4\"",
+   "t_H1": "python sweep.py t_H1.json \"case=T law=nh H=1 dt=.02 T=2\" \"case=T law=nh H=1 dt=.04 T=2\"",
+   "t_H05a": "python sweep.py t_H05a.json \"case=T law=nh H=.5 dt=.02 T=2\"",
+   "t_H05b": "python sweep.py t_H05b.json \"case=T law=nh H=.5 dt=.04 T=2\"",
+   "t_H05c": "python sweep.py t_H05c.json \"case=T law=nh H=.5 dt=.01 T=1.4\"",
+   "t_H025": "python sweep.py t_H025.json \"case=T law=nh H=.25 dt=.02 T=1.4\"",
+   "t_ref": "python sweep.py t_ref.json \"case=T law=nh h=.5 H=.5 dt=.02 T=1.4 budget=3300\"",
+   "t_h2": "python sweep.py t_h2.json \"case=T law=nh h=2 H=1 dt=.02 T=2\" \"case=T law=nh h=2 H=.5 dt=.02 T=2\""
+  },
+  "files": [
+   "cases.py",
+   "one2.py",
+   "reg.py",
+   "solid.py",
+   "sweep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "87d23fac3278468a0c2a15e921e31976792c63e285ddb68237f8fe8f95641ec5",
+   "seat_commit": "a8c0f88b38071919d56309e8d5c9d164898fbce3",
+   "committed": "2026-12-25T05:53:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
