@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T02:10:28+00:00, committed before the probe ran: diag probe iclose-s3, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "iclose",
+  "arms": {
+   "p0": "python s2.py 0 out_p0.json A4,A8,A16,B4,B8,B16,D4,D8,D16,C4,C8,C16,N8,N16,N32,D32,REF smooth",
+   "p1": "python s2.py 1 out_p1.json A4,A8,A16,B4,B8,B16,D4,D8,D16,C4,C8,C16,N8,N16,N32,D32,REF smooth",
+   "p2": "python s2.py 2 out_p2.json A4,A8,A16,B4,B8,B16,D4,D8,D16,C4,C8,C16,N8,N16,N32,D32,REF smooth",
+   "p3": "python s2.py 3 out_p3.json A4,A8,A16,B4,B8,B16,D4,D8,D16,C4,C8,C16,N8,N16,N32,D32,REF smooth",
+   "p4": "python s2.py 4 out_p4.json A4,A8,A16,B4,B8,B16,D4,D8,D16,C4,C8,C16,N8,N16,N32,D32,REF smooth",
+   "p5": "python s2.py 5 out_p5.json A4,A8,A16,B4,B8,B16,D4,D8,D16,C4,C8,C16,N8,N16,N32,D32,REF smooth"
+  },
+  "files": [
+   "c2.py",
+   "s2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8c1a6b5d49fd32cfde538b998f36419c05f2cdebd6cee65f398ca49948b360a8",
+   "seat_commit": "71840c21e9d66baba6a9bcebab2b0098630e1781",
+   "committed": "2026-12-25T02:09:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
