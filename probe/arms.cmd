@@ -1,0 +1,9 @@
+c7	mkdir -p out && CUT=1 python -W ignore go.py out/c7.jsonl 774411 7,18 P5/P5c/oP5/R
+c9	mkdir -p out && CUT=1 python -W ignore go.py out/c9.jsonl 774411 9,20 P5/P5c/oP5/R
+c10	mkdir -p out && CUT=1 python -W ignore go.py out/c10.jsonl 774411 10,21 P5/P5c/oP5/R
+c29	mkdir -p out && CUT=1 python -W ignore go.py out/c29.jsonl 774411 29,40 P5/P5c/oP5/R
+c31	mkdir -p out && CUT=1 python -W ignore go.py out/c31.jsonl 774411 31,42 P5/P5c/oP5/R
+c32	mkdir -p out && CUT=1 python -W ignore go.py out/c32.jsonl 774411 32,43 P5/P5c/oP5/R
+c51	mkdir -p out && CUT=1 python -W ignore go.py out/c51.jsonl 774411 51,62 P5/P5c/oP5/R
+c53	mkdir -p out && CUT=1 python -W ignore go.py out/c53.jsonl 774411 53,64 P5/P5c/oP5/R
+c54	mkdir -p out && CUT=1 python -W ignore go.py out/c54.jsonl 774411 54,65 P5/P5c/oP5/R
