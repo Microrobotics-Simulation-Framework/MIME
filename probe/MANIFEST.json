@@ -1,0 +1,32 @@
+[
+ {
+  "path": "bref.py",
+  "sha256_local": "a8dc5b51ea0ffd543c9b26a967c486ad410249bb35eec7e8ef2e27919f775d1b",
+  "sha256_copied": "a8dc5b51ea0ffd543c9b26a967c486ad410249bb35eec7e8ef2e27919f775d1b"
+ },
+ {
+  "path": "brig.py",
+  "sha256_local": "765acd5bf6c15a722d7185dc34a0cb687d55d41f937f6a87e3a61ba135d7efa6",
+  "sha256_copied": "765acd5bf6c15a722d7185dc34a0cb687d55d41f937f6a87e3a61ba135d7efa6"
+ },
+ {
+  "path": "cases.json",
+  "sha256_local": "5db89dafaa659363840a282e355976a90e47af9a646326898c78a899a65cdd6d",
+  "sha256_copied": "5db89dafaa659363840a282e355976a90e47af9a646326898c78a899a65cdd6d"
+ },
+ {
+  "path": "cut2d.py",
+  "sha256_local": "3c0b0f7872a54ac1365776d9fe5feddb902a91ea6ffb6df8beedbb7c7a2c1f40",
+  "sha256_copied": "3c0b0f7872a54ac1365776d9fe5feddb902a91ea6ffb6df8beedbb7c7a2c1f40"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "c3b9bf00e6c581c24d968ffcb5bc7cdfb50be01ec473850596645417b47c7a9a",
+  "sha256_copied": "c3b9bf00e6c581c24d968ffcb5bc7cdfb50be01ec473850596645417b47c7a9a"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "6516b0102370202fe7560dec2ba879c8e7691c78f83a142eb51b13028e671e08",
+  "sha256_copied": "6516b0102370202fe7560dec2ba879c8e7691c78f83a142eb51b13028e671e08"
+ }
+]
