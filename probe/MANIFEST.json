@@ -1,0 +1,27 @@
+[
+ {
+  "path": "form.py",
+  "sha256_local": "2a5e8c8ed8c362cb550b8041bf68406801c8f14141f4ff32a30095d9adaec862",
+  "sha256_copied": "2a5e8c8ed8c362cb550b8041bf68406801c8f14141f4ff32a30095d9adaec862"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2c4678e6eefee4185bebce278431aeee7631c2fd3264a39356c3b868045ba7ae",
+  "sha256_copied": "2c4678e6eefee4185bebce278431aeee7631c2fd3264a39356c3b868045ba7ae"
+ },
+ {
+  "path": "prec.py",
+  "sha256_local": "b77909fa6cb19fbac8f35a251be532f0c2cb579c9195522457e50619bdba5640",
+  "sha256_copied": "b77909fa6cb19fbac8f35a251be532f0c2cb579c9195522457e50619bdba5640"
+ },
+ {
+  "path": "ref2.py",
+  "sha256_local": "fd2df1805a7ffd83e52e4c070b065c3f5203db2e1140460a050a425ddc530fbc",
+  "sha256_copied": "fd2df1805a7ffd83e52e4c070b065c3f5203db2e1140460a050a425ddc530fbc"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "fe4da665d18d660e20bc90e2ab82fda54205ac61ed62ae4ff5892c90ca47fdd3",
+  "sha256_copied": "fe4da665d18d660e20bc90e2ab82fda54205ac61ed62ae4ff5892c90ca47fdd3"
+ }
+]
