@@ -1,0 +1,14 @@
+flag
+z
+n1
+n2
+hb
+hc
+hd
+he
+p1
+p1off
+p1k
+p3
+l1
+l3
