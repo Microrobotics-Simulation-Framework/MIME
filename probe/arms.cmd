@@ -1,0 +1,10 @@
+ord_0	mkdir -p out && for k in 0 1 2 3; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_1	mkdir -p out && for k in 4 5 6 7; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_2	mkdir -p out && for k in 8 9 10 11; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_3	mkdir -p out && for k in 12 13 14 15; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_4	mkdir -p out && for k in 16 17 18 19; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_5	mkdir -p out && for k in 20 21 22 23; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_6	mkdir -p out && for k in 24 25 26 27; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_7	mkdir -p out && for k in 28 29 30 31; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_8	mkdir -p out && for k in 32 33 34 35; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
+ord_9	mkdir -p out && for k in 36 37 38 39; do python run.py ord $k out/ord_$k.json 1,.5 2 U,D,B,S,D10; done
