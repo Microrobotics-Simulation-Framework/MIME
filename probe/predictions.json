@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-25T04:43:55+00:00, committed before the probe ran: diag probe asetup-4, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "nh0": "mkdir -p out && python -W ignore dset.py h0L3 --mode mem --steps 45 --settle 1 --form new --out out/r1_h0L3_new.json; python -W ignore dset.py h0L5 --mode mem --steps 45 --settle 1 --form new --out out/r1_h0L5_new.json; python -W ignore dset.py h0L7 --mode mem --steps 45 --settle 1 --form new --out out/r1_h0L7_new.json",
+   "nh5": "mkdir -p out && python -W ignore dset.py h5L3 --mode mem --steps 45 --settle 1 --form new --out out/r1_h5L3_new.json; python -W ignore dset.py h5L5 --mode mem --steps 45 --settle 1 --form new --out out/r1_h5L5_new.json; python -W ignore dset.py h5L7 --mode mem --steps 45 --settle 1 --form new --out out/r1_h5L7_new.json",
+   "nj0": "mkdir -p out && python -W ignore dset.py j0L3 --mode mem --steps 45 --settle 1 --form new --out out/r1_j0L3_new.json; python -W ignore dset.py j0L5 --mode mem --steps 45 --settle 1 --form new --out out/r1_j0L5_new.json; python -W ignore dset.py j0L7 --mode mem --steps 45 --settle 1 --form new --out out/r1_j0L7_new.json",
+   "t": "mkdir -p out && python -W ignore dset.py h0L3 --mode mem --steps 12 --trace 1 --settle 1 --form new --out out/r1_trace_h0L3_new.json; python -W ignore dset.py h0L5 --mode mem --steps 12 --trace 1 --settle 1 --form new --out out/r1_trace_h0L5_new.json; python -W ignore dset.py h0L7 --mode mem --steps 12 --trace 1 --settle 1 --form new --out out/r1_trace_h0L7_new.json",
+   "w": "mkdir -p out && python -W ignore dset.py h0L3 --mode mem --steps 12 --settle 1 --walk \"merge 0,transfer 0,in cycle,kept\" --form new --out out/r1_walk_h0L3_new.json",
+   "s": "mkdir -p out && python -W ignore dset.py j2L3 --mode same --out out/r1_same_j2L3.json; python -W ignore dset.py j2L5 --mode same --out out/r1_same_j2L5.json",
+   "c": "mkdir -p out && python -W ignore dset.py j10L3 --mode cmp --out out/r1_cmp_j10L3.json; python -W ignore dset.py j3L3 --mode cmp --out out/r1_cmp_j3L3.json"
+  },
+  "files": [
+   "bx.py",
+   "cases3.py",
+   "casesl.py",
+   "core.py",
+   "cset.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "dset.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "gs.py",
+   "lf.py",
+   "light.py",
+   "loc.py",
+   "mem.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2ad4c7a5da436a6fb44613a5f3e081bfef1a2324572c76f4b14a0ede5135cee5",
+   "seat_commit": "7ce927296434b6c13925c9340d8fce9a49183f71",
+   "committed": "2026-12-25T04:43:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
