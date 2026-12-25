@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-25T03:03:13+00:00, committed before the probe ran: diag probe s3face-2a, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3face",
+  "arms": {
+   "ebw0d4": "python run.py mev face=bw Y=0.21 N=15 dt=0.04 lo=0.02 hi=0.22 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw0d2": "python run.py mev face=bw Y=0.21 N=20 dt=0.02 lo=0.02 hi=0.22 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw0d1": "python run.py mev face=bw Y=0.21 N=30 dt=0.01 lo=0.02 hi=0.22 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw1d4": "python run.py mev face=bw Y=0.37 N=15 dt=0.04 lo=0.13 hi=0.33 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw1d2": "python run.py mev face=bw Y=0.37 N=20 dt=0.02 lo=0.13 hi=0.33 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw1d1": "python run.py mev face=bw Y=0.37 N=30 dt=0.01 lo=0.13 hi=0.33 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw2d4": "python run.py mev face=bw Y=0.05 N=15 dt=0.04 lo=0.24 hi=0.44 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw2d2": "python run.py mev face=bw Y=0.05 N=20 dt=0.02 lo=0.24 hi=0.44 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw2d1": "python run.py mev face=bw Y=0.05 N=30 dt=0.01 lo=0.24 hi=0.44 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw3d4": "python run.py mev face=bw Y=-0.13 N=15 dt=0.04 lo=0.35 hi=0.55 M=5 goals=end,work,acc es=1e-8,1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw3d2": "python run.py mev face=bw Y=-0.13 N=20 dt=0.02 lo=0.35 hi=0.55 M=5 goals=end,work,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "ebw3d1": "python run.py mev face=bw Y=-0.13 N=30 dt=0.01 lo=0.35 hi=0.55 M=5 goals=end,acc es=1e-6,1e-4,1e-3,1e-2 name=m",
+   "law1": "python run.py ev seed=91 count=8 faces=0,0-,bw,bw- es=1e-4,3e-4,1e-3,3e-3,1e-2,3e-2 name=law1",
+   "law2": "python run.py ev seed=92 count=8 faces=0,0-,bw,bw- es=1e-4,3e-4,1e-3,3e-3,1e-2,3e-2 name=law2"
+  },
+  "files": [
+   "g2.py",
+   "g2m.py",
+   "run.py",
+   "run0.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "89e307bc7984c50d020d8be0339b46d87869f0481c1b0094262979117de2884a",
+   "seat_commit": "468b83f2e294d755a772f9e90a9faa38bdf0cc4f",
+   "committed": "2026-12-25T02:53:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
