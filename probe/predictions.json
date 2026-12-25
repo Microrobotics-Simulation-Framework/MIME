@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T21:25:37+00:00, committed before the probe ran: diag probe r4pass-qs, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4pass",
+  "arms": {
+   "r4pass-qs": "python -W ignore pq2.py out_qs crush T=.2 dt=.1 v=3 nospin=1 pmax=200 qcap=.25 rule=M"
+  },
+  "files": [
+   "dyn.py",
+   "el.py",
+   "lin.py",
+   "pq2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "754fd8f30a6d3ed34e7e0294cb4865fd0486fefd03ad579184a03b448d77c2c2",
+   "seat_commit": "b70ef72333c99d8301baa1cd7b7aac9400b5e41c",
+   "committed": "2026-12-25T21:25:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
