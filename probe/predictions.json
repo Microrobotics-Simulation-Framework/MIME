@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T07:17:28+00:00, committed before the probe ran: diag probe tip2-g, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tip2",
+  "arms": {
+   "a": "python run.py l8T2 lat 8 1e-2 T 6 61 && python run.py l8U2 lat 8 1e-2 U 6 61",
+   "b": "python run.py l8T lat 8 0.3 T 6 62 && python run.py t8T3 tip 8 1e-3 T 20 64",
+   "c": "python run.py t8T tip 8 0.3 T 30 63",
+   "d": "python run.py k8T kick 8 0.3 T 601 && python run.py s8 sealed 8 0.3,1e-2 0.37,0.05 H,T,TC",
+   "e": "python run.py q8T path 8 0.3 T 0.37 && python run.py l16T2 lat 16 1e-2 T 4 65"
+  },
+  "files": [
+   "et.py",
+   "geo.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bd42d4526084fbd5d4d2f2c42caaa5c213f84150aca1a5bd11bd0e8f0f1ad289",
+   "seat_commit": "b61bad3bce5620089d634f55c0b46fd2be6ea70f",
+   "committed": "2026-12-25T07:17:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
