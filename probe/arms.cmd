@@ -1,0 +1,10 @@
+f0	python run.py out.jsonl lose=2 ball:1:0
+f1	python run.py out.jsonl lose=2 cap:2:0
+f2	python run.py out.jsonl lose=2 box:1:0
+f3	python run.py out.jsonl lose=2 ball:0:0
+f4	python run.py out.jsonl lose=2 ball:2:2
+f5	python run.py out.jsonl lose=2 old/levb:4
+h0	python run.py out.jsonl planes=-3,1 cap:1:4
+h1	python run.py out.jsonl planes=-3,1 cap:2:1
+h2	python run.py out.jsonl planes=-3,1 old/fine:4
+h3	python run.py out.jsonl planes=-3,1 old/fine:5
