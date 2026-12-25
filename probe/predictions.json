@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-25T13:32:16+00:00, committed before the probe ran: diag probe sols-f, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sols",
+  "arms": {
+   "r_blob0_0": "python sref.py cases.json r4_blob0.json blob0 0.1 0.06 0.005",
+   "r_blob0_1": "python sref.py cases.json r5_blob0.json blob0 0.07 0.06 0.01",
+   "r_blob0_2": "python sref.py cases.json r6_blob0.json blob0 0.05 0.05 0.005",
+   "r_blob0_3": "python sref.py cases.json r7_blob0.json blob0 0.05 0.05 0.01",
+   "r_blob3_0": "python sref.py cases.json r4_blob3.json blob3 0.1 0.06 0.005",
+   "r_blob3_1": "python sref.py cases.json r5_blob3.json blob3 0.07 0.06 0.01",
+   "r_blob3_2": "python sref.py cases.json r6_blob3.json blob3 0.05 0.05 0.005",
+   "r_blob3_3": "python sref.py cases.json r7_blob3.json blob3 0.05 0.05 0.01",
+   "r_near1_1": "python sref.py cases.json r5_near1.json near1 .045 .04 .005 && python sref.py cases.json r6_near1.json near1 .03 .04 .005",
+   "r_near0_1": "python sref.py cases.json r5_near0.json near0 .03 .04 .005"
+  },
+  "files": [
+   "cases.json",
+   "rcase.py",
+   "ref.py",
+   "shapes.py",
+   "sref.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "85b0b364cd3e07b07946bfc9c143ccff5f0e48b312e14fc505615b88511df9ea",
+   "seat_commit": "b3424cf75cec3ffe6fced63e6eba18b6b90d8fd4",
+   "committed": "2026-12-25T13:31:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
