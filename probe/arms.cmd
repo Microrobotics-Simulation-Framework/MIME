@@ -1,0 +1,6 @@
+s00a_L4	mkdir -p out && python walk2.py 0 3.97 4 out/s00a_L4.json
+s06a_L3	mkdir -p out && python walk2.py 6 3.97 3 out/s06a_L3.json
+s06a_L4	mkdir -p out && python walk2.py 6 3.97 4 out/s06a_L4.json
+s03b_L3	mkdir -p out && python walk2.py 3 3.99 3 out/s03b_L3.json
+s03b_L4	mkdir -p out && python walk2.py 3 3.99 4 out/s03b_L4.json
+sn8_L3	mkdir -p out && python walk2.py 0.6951376928284508 0.16765032099344335 0.8727775062578615 -0.8633277037194252 0.15934033759931684 0.4788276650364722 3.97 3 out/sn8_L3.json
