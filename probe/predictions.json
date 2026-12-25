@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-25T00:06:26+00:00, committed before the probe ran: diag probe d3ib-2, 39 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3ib",
+  "arms": {
+   "drop2": "python sw1.py drop2",
+   "w0": "python sw2.py wavy 0",
+   "w1": "python sw2.py wavy 1",
+   "w2": "python sw2.py wavy 2",
+   "w3": "python sw2.py wavy 3",
+   "w4": "python sw2.py wavy 4",
+   "w5": "python sw2.py wavy 5",
+   "w6": "python sw2.py wavy 6",
+   "w7": "python sw2.py wavy 7",
+   "w8": "python sw2.py wavy 8",
+   "w9": "python sw2.py wavy 9",
+   "w10": "python sw2.py wavy 10",
+   "w11": "python sw2.py wavy 11",
+   "w12": "python sw2.py wavy 12",
+   "w13": "python sw2.py wavy 13",
+   "w14": "python sw2.py wavy 14",
+   "w15": "python sw2.py wavy 15",
+   "w16": "python sw2.py wavy 16",
+   "w17": "python sw2.py wavy 17",
+   "w18": "python sw2.py wavy 18",
+   "w19": "python sw2.py wavy 19",
+   "w20": "python sw2.py wavy 20",
+   "w21": "python sw2.py wavy 21",
+   "w22": "python sw2.py wavy 22",
+   "w23": "python sw2.py wavy 23",
+   "w24": "python sw2.py wavy 24",
+   "w25": "python sw2.py wavy 25",
+   "w26": "python sw2.py wavy 26",
+   "w27": "python sw2.py wavy 27",
+   "w28": "python sw2.py wavy 28",
+   "w29": "python sw2.py wavy 29",
+   "c0": "python sw2.py conv 0",
+   "c1": "python sw2.py conv 1",
+   "c2": "python sw2.py conv 2",
+   "c3": "python sw2.py conv 3",
+   "c4": "python sw2.py conv 4",
+   "f0": "python sw2.py flat 0",
+   "f1": "python sw2.py flat 1",
+   "f2": "python sw2.py flat 2"
+  },
+  "files": [
+   "film1d.py",
+   "film2d.py",
+   "sw1.py",
+   "sw2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "68a05749e6d03f7012a8b60c1d82ddc33cd435b7f915e1681e87656dd22ddc40",
+   "seat_commit": "fa16abd92c23f8d67ae68d186dd20494e2570d89",
+   "committed": "2026-12-25T00:06:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
