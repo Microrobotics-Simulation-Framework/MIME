@@ -1,0 +1,11 @@
+p0	python run.py out/p0.jsonl deep 0 11
+p1	python run.py out/p1.jsonl deep 1 11
+p2	python run.py out/p2.jsonl deep 2 11
+p3	python run.py out/p3.jsonl deep 3 11
+p4	python run.py out/p4.jsonl deep 4 11
+p5	python run.py out/p5.jsonl deep 5 11
+p6	python run.py out/p6.jsonl deep 6 11
+p7	python run.py out/p7.jsonl deep 7 11
+p8	python run.py out/p8.jsonl deep 8 11
+p9	python run.py out/p9.jsonl deep 9 11
+p10	python run.py out/p10.jsonl deep 10 11
