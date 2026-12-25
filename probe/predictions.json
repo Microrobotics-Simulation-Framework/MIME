@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T00:12:21+00:00, committed before the probe ran: diag probe d3ib-3, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3ib",
+  "arms": {
+   "s0": "python sw3.py 0",
+   "s1": "python sw3.py 1",
+   "s2": "python sw3.py 2",
+   "s3": "python sw3.py 3",
+   "s4": "python sw3.py 4",
+   "s5": "python sw3.py 5",
+   "s6": "python sw3.py 6",
+   "s7": "python sw3.py 7",
+   "s8": "python sw3.py 8",
+   "s9": "python sw3.py 9",
+   "s10": "python sw3.py 10",
+   "s11": "python sw3.py 11"
+  },
+  "files": [
+   "film2d.py",
+   "sw3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e28399cd0f4d7800c19edd045e4ebaac9e24983b1aa94452723c40c5af000e84",
+   "seat_commit": "dd1cfc2cdbd3250180c9ae4ca507a2ce0f02a47b",
+   "committed": "2026-12-25T00:12:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
