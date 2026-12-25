@@ -1,0 +1,9 @@
+n0	mkdir -p out && python -W ignore count3.py out/n0.jsonl '#0,8,16,24,32' P5,P5c,P2,P1,old5
+n1	mkdir -p out && python -W ignore count3.py out/n1.jsonl '#1,9,17,25,33' P5,P5c,P2,P1,old5
+n2	mkdir -p out && python -W ignore count3.py out/n2.jsonl '#2,10,18,26,34' P5,P5c,P2,P1,old5
+n3	mkdir -p out && python -W ignore count3.py out/n3.jsonl '#3,11,19,27,35' P5,P5c,P2,P1,old5
+n4	mkdir -p out && python -W ignore count3.py out/n4.jsonl '#4,12,20,28,36' P5,P5c,P2,P1,old5
+n5	mkdir -p out && python -W ignore count3.py out/n5.jsonl '#5,13,21,29,37' P5,P5c,P2,P1,old5
+n6	mkdir -p out && python -W ignore count3.py out/n6.jsonl '#6,14,22,30,38' P5,P5c,P2,P1,old5
+n7	mkdir -p out && python -W ignore count3.py out/n7.jsonl '#7,15,23,31,39' P5,P5c,P2,P1,old5
+d4	mkdir -p out && python -W ignore count3.py out/d4.jsonl d1/4 P5,P2,P1,old5
