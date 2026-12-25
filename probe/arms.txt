@@ -1,0 +1,13 @@
+p_rod
+p_L
+p_ell
+p_two
+p_rodf
+j_v1e2
+j_v1e4
+j_v1e6
+j_vr
+j_f1e2
+j_f1e4
+j_f1e6
+j_fr
