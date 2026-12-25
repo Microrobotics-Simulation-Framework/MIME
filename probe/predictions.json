@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T01:15:47+00:00, committed before the probe ran: diag probe d3att-2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d3att",
+  "arms": {
+   "exact_s": "python sw.py exact_s",
+   "exact_1": "python sw.py exact_1",
+   "exact_2": "python sw.py exact_2",
+   "exact_3": "python sw.py exact_3",
+   "exact_4": "python sw.py exact_4",
+   "kink": "python sw.py kink"
+  },
+  "files": [
+   "brk.py",
+   "brk2.py",
+   "brk3.py",
+   "sw.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "11f1e42035cfff64296cf2b206ba67e2b0248b9039d053b754e5058b8ff7271e",
+   "seat_commit": "0a36ffbd72f4d2268a1626c4cca4593977359426",
+   "committed": "2026-12-25T01:15:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
