@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T00:24:00+00:00, committed before the probe ran: diag probe ecountb-3, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ecountb",
+  "arms": {
+   "ha": "python geneo2d.py out.jsonl plain,2,spec,6,2,0,pos,36 plain,4,spec,6,2,0,pos,36 plain,2,spec,3,1,0,pos,36 plain,2,spec,4,1,0,pos,36 plain,2,spec,6,2,2,pos,36 plain,2,spec,3,1,2,pos,36 strip=0.03,2,spec,6,2,0,pos,36 strip=0.03,4,spec,6,2,0,pos,36 strip=0.03,2,spec,3,1,0,pos,36 strip=0.03,2,spec,4,1,0,pos,36 strip=0.03,2,spec,6,2,2,pos,36 strip=0.03,2,spec,3,1,2,pos,36 strip=0.0001,2,spec,6,2,0,pos,36 strip=0.0001,4,spec,6,2,0,pos,36 strip=0.0001,2,spec,3,1,0,pos,36 strip=0.0001,2,spec,4,1,0,pos,36 strip=0.0001,2,spec,6,2,2,pos,36 strip=0.0001,2,spec,3,1,2,pos,36 strip=1e-08,2,spec,6,2,0,pos,36 strip=1e-08,4,spec,6,2,0,pos,36 strip=1e-08,2,spec,3,1,0,pos,36 strip=1e-08,2,spec,4,1,0,pos,36 strip=1e-08,2,spec,6,2,2,pos,36 strip=1e-08,2,spec,3,1,2,pos,36 strip=1e-11,2,spec,6,2,0,pos,36 strip=1e-11,4,spec,6,2,0,pos,36 strip=1e-11,2,spec,3,1,0,pos,36 strip=1e-11,2,spec,4,1,0,pos,36 strip=1e-11,2,spec,6,2,2,pos,36 strip=1e-11,2,spec,3,1,2,pos,36",
+   "hb": "python geneo2d.py out.jsonl film2=0.003,2,spec,6,2,0,pos,36 film2=0.003,4,spec,6,2,0,pos,36 film2=0.003,2,spec,3,1,0,pos,36 film2=0.003,2,spec,4,1,0,pos,36 film2=0.003,2,spec,6,2,2,pos,36 film2=0.003,2,spec,3,1,2,pos,36 film4=0.003,2,spec,6,2,0,pos,36 film4=0.003,4,spec,6,2,0,pos,36 film4=0.003,2,spec,3,1,0,pos,36 film4=0.003,2,spec,4,1,0,pos,36 film4=0.003,2,spec,6,2,2,pos,36 film4=0.003,2,spec,3,1,2,pos,36 film2long=0.003,2,spec,6,2,0,pos,36 film2long=0.003,4,spec,6,2,0,pos,36 film2long=0.003,2,spec,3,1,0,pos,36 film2long=0.003,2,spec,4,1,0,pos,36 film2long=0.003,2,spec,6,2,2,pos,36 film2long=0.003,2,spec,3,1,2,pos,36 mixedmod=8,2,spec,6,2,0,pos,36 mixedmod=8,4,spec,6,2,0,pos,36 mixedmod=8,2,spec,3,1,0,pos,36 mixedmod=8,2,spec,4,1,0,pos,36 mixedmod=8,2,spec,6,2,2,pos,36 mixedmod=8,2,spec,3,1,2,pos,36 mixedmod=9,2,spec,6,2,0,pos,36 mixedmod=9,4,spec,6,2,0,pos,36 mixedmod=9,2,spec,3,1,0,pos,36 mixedmod=9,2,spec,4,1,0,pos,36 mixedmod=9,2,spec,6,2,2,pos,36 mixedmod=9,2,spec,3,1,2,pos,36 mixedmod=10,2,spec,6,2,0,pos,36 mixedmod=10,4,spec,6,2,0,pos,36 mixedmod=10,2,spec,3,1,0,pos,36 mixedmod=10,2,spec,4,1,0,pos,36 mixedmod=10,2,spec,6,2,2,pos,36 mixedmod=10,2,spec,3,1,2,pos,36",
+   "hn0": "python geneo2d.py out.jsonl plain,2,spec,6,2,0,pos,60 plain,2,spec,6,2,2,pos,60 plain,2,spec,3,1,0,pos,60 plain,2,spec,3,1,2,pos,60",
+   "hn1": "python geneo2d.py out.jsonl film2=0.003,2,spec,6,2,0,pos,60 film2=0.003,2,spec,6,2,2,pos,60 film2=0.003,2,spec,3,1,0,pos,60 film2=0.003,2,spec,3,1,2,pos,60",
+   "hn2": "python geneo2d.py out.jsonl mixedmod=8,2,spec,6,2,0,pos,60 mixedmod=8,2,spec,6,2,2,pos,60 mixedmod=8,2,spec,3,1,0,pos,60 mixedmod=8,2,spec,3,1,2,pos,60",
+   "hn3": "python geneo2d.py out.jsonl mixedmod=9,2,spec,6,2,0,pos,60 mixedmod=9,2,spec,6,2,2,pos,60 mixedmod=9,2,spec,3,1,0,pos,60 mixedmod=9,2,spec,3,1,2,pos,60"
+  },
+  "files": [
+   "geneo2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "37366aaf1d6f71fa4aebd15e0ff5c3849b97c96e504fcffb63379f047e30f0e3",
+   "seat_commit": "ba3eebe305271f94dd0068990b12981d7b27199f",
+   "committed": "2026-12-25T00:23:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
