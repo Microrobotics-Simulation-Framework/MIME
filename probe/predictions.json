@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T00:09:20+00:00, committed before the probe ran: diag probe gtranb-c, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "gtranb",
+  "arms": {
+   "j64": "python tr2d.py 64 1 1",
+   "j128": "python tr2d.py 128 1 1",
+   "s32": "python tr2d.py 32 0 1",
+   "s64": "python tr2d.py 64 0 1",
+   "s128": "python tr2d.py 128 0 1",
+   "j64h": "python tr2d.py 64 1 0.5",
+   "j64q": "python tr2d.py 64 1 0.25",
+   "s64h": "python tr2d.py 64 0 0.5"
+  },
+  "files": [
+   "tr2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1051e042c8b4905039326e4e6643e07a7777f8262390d63ad7b1095bc73405db",
+   "seat_commit": "392406897bdedd704f8403b36e0812c63eff74c5",
+   "committed": "2026-12-25T00:07:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
