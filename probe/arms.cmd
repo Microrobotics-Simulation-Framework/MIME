@@ -1,0 +1,10 @@
+capsa	python run.py out.jsonl seed=733291 ring=1 move=.1 first=0 count=20 caps:0
+capsb	python run.py out.jsonl seed=733291 ring=1 move=.1 first=21 count=40 caps:0
+boxa	python run.py out.jsonl seed=733291 ring=1 move=.1 first=0 count=20 box:3
+boxb	python run.py out.jsonl seed=733291 ring=1 move=.1 first=21 count=40 box:3
+twoa	python run.py out.jsonl seed=733291 ring=1 move=.1 first=0 count=20 two:2
+twob	python run.py out.jsonl seed=733291 ring=1 move=.1 first=21 count=40 two:2
+platea	python run.py out.jsonl seed=733291 ring=1 move=.1 first=0 count=20 plate:2
+plateb	python run.py out.jsonl seed=733291 ring=1 move=.1 first=21 count=40 plate:2
+throata	python run.py out.jsonl seed=733291 ring=1 move=.1 first=0 count=20 throat:6
+throatb	python run.py out.jsonl seed=733291 ring=1 move=.1 first=21 count=40 throat:6

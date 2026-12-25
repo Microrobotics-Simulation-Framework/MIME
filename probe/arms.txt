@@ -1,0 +1,10 @@
+capsa
+capsb
+boxa
+boxb
+twoa
+twob
+platea
+plateb
+throata
+throatb
