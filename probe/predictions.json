@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T10:10:16+00:00, committed before the probe ran: diag probe solc-t, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solc",
+  "arms": {
+   "small": "python cases.py joint T=1 h=.2 ref=2 nx=1 ny=1"
+  },
+  "files": [
+   "cases.py",
+   "sol.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dbb9cc59c94e603508919e2e0173d2bc4dd75d77e287ed975ca464870c6cd5da",
+   "seat_commit": "665f73d62e39520a2fcf2d1ff2aec1e0577b6d3a",
+   "committed": "2026-12-25T10:10:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
