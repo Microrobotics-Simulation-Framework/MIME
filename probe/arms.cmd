@@ -1,0 +1,12 @@
+a00	python runz.py path fim00 1
+a01	python runz.py path fim01 1
+a02	python runz.py path slm00 1
+a03	python runz.py path edm00 1
+a04	python runz.py path edm01 1
+a05	python runz.py path thm02 1
+a06	python runz.py path clm00 1
+a07	python runz.py path clm02 1
+a08	python runz.py path bim00 1
+a09	python runz.py path rom00 1
+a10	python runz.py path pom02 1
+a11	python runz.py path mam00 1
