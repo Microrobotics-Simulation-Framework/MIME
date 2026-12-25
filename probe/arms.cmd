@@ -1,0 +1,9 @@
+g01	mkdir -p out && python run3.py out/g01.jsonl rod .1 1 .8 1 4 G --len .3
+g02	mkdir -p out && python run3.py out/g02.jsonl rod .1 1 .8 1 4 G --len .1
+g03	mkdir -p out && python run3.py out/g03.jsonl rod .1 1 1.6 1 4 G --len .1
+g04	mkdir -p out && python run3.py out/g04.jsonl rod .03 1 .8 1 4 G --len .3
+g05	mkdir -p out && python run3.py out/g05.jsonl rod .03 1 .8 1 4 G --len .1
+g06	mkdir -p out && python run3.py out/g06.jsonl rod .03 1 .8 1 4 G --len .03
+g07	mkdir -p out && python run3.py out/g07.jsonl rod .03 1 1.6 1 4 G --len .03
+g08	mkdir -p out && python run3.py out/g08.jsonl ball 1e-3 1 .8 1 4 G --len .3
+g09	mkdir -p out && python run3.py out/g09.jsonl rod .01 1 .8 1 4 G --len .01
