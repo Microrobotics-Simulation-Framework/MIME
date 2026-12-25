@@ -1,0 +1,11 @@
+p1
+p2
+p4
+pt
+q1
+q2
+fa
+fd
+fe
+s1
+s2
