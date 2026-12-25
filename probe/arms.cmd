@@ -1,0 +1,24 @@
+r5	python -W ignore pt3.py scenes 5
+r7	python -W ignore pt3.py scenes 7
+r13	python -W ignore pt3.py scenes 13
+r15	python -W ignore pt3.py scenes 15
+r21	python -W ignore pt3.py scenes 21
+r23	python -W ignore pt3.py scenes 23
+r29	python -W ignore pt3.py scenes 29
+r31	python -W ignore pt3.py scenes 31
+r37	python -W ignore pt3.py scenes 37
+r39	python -W ignore pt3.py scenes 39
+r45	python -W ignore pt3.py scenes 45
+r47	python -W ignore pt3.py scenes 47
+r53	python -W ignore pt3.py scenes 53
+r55	python -W ignore pt3.py scenes 55
+r61	python -W ignore pt3.py scenes 61
+r63	python -W ignore pt3.py scenes 63
+r69	python -W ignore pt3.py scenes 69
+r71	python -W ignore pt3.py scenes 71
+r77	python -W ignore pt3.py scenes 77
+r79	python -W ignore pt3.py scenes 79
+d0	python -W ignore pt3.py deep .01
+d1	python -W ignore pt3.py deep .003
+d2	python -W ignore pt3.py deep .001
+f0	python -W ignore pt3.py scenes 12 36 60
