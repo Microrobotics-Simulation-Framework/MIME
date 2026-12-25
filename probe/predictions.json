@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-25T19:05:49+00:00, committed before the probe ran: diag probe r4cell-w2, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "wf1": "python -W ignore run.py out/w_F_0.1.json wide F 0.1 7 2 0.1 Q50:0 Q80:0 Q32:1 Q40:1 Q50:1 Q54:1 Q80:1 Q32:2 Q50:2 Q80:2",
+   "xf1": "python -W ignore run.py out/x_F_0.1.json wide F 0.1 7 2 0.1 Q32:3 Q50:3",
+   "rf1": "python -W ignore run.py out/r_F_0.1.json wide F 0.1 7 2 0.1 R:1 Q95:2",
+   "wf01": "python -W ignore run.py out/w_F_0.01.json wide F 0.01 7 2 0.1 Q50:0 Q80:0 Q32:1 Q40:1 Q50:1 Q54:1 Q80:1 Q32:2 Q50:2 Q80:2",
+   "xf01": "python -W ignore run.py out/x_F_0.01.json wide F 0.01 7 2 0.1 Q32:3 Q50:3",
+   "rf01": "python -W ignore run.py out/r_F_0.01.json wide F 0.01 7 2 0.1 R:1 Q95:2",
+   "we1": "python -W ignore run.py out/w_E_0.1.json wide E 0.1 7 2 0.1 Q50:0 Q80:0 Q32:1 Q40:1 Q50:1 Q54:1 Q80:1 Q32:2 Q50:2 Q80:2",
+   "xe1": "python -W ignore run.py out/x_E_0.1.json wide E 0.1 7 2 0.1 Q32:3 Q50:3",
+   "re1": "python -W ignore run.py out/r_E_0.1.json wide E 0.1 7 2 0.1 R:1 Q95:2",
+   "we01": "python -W ignore run.py out/w_E_0.01.json wide E 0.01 7 2 0.1 Q50:0 Q80:0 Q32:1 Q40:1 Q50:1 Q54:1 Q80:1 Q32:2 Q50:2 Q80:2",
+   "xe01": "python -W ignore run.py out/x_E_0.01.json wide E 0.01 7 2 0.1 Q32:3 Q50:3",
+   "re01": "python -W ignore run.py out/r_E_0.01.json wide E 0.01 7 2 0.1 R:1 Q95:2",
+   "wc1": "python -W ignore run.py out/w_C_0.1.json wide C 0.1 7 2 0.1 Q50:0 Q80:0 Q32:1 Q40:1 Q50:1 Q54:1 Q80:1 Q32:2 Q50:2 Q80:2",
+   "xc1": "python -W ignore run.py out/x_C_0.1.json wide C 0.1 7 2 0.1 Q32:3 Q50:3",
+   "rc1": "python -W ignore run.py out/r_C_0.1.json wide C 0.1 7 2 0.1 R:1 Q95:2",
+   "wc01": "python -W ignore run.py out/w_C_0.01.json wide C 0.01 7 2 0.1 Q50:0 Q80:0 Q32:1 Q40:1 Q50:1 Q54:1 Q80:1 Q32:2 Q50:2 Q80:2",
+   "xc01": "python -W ignore run.py out/x_C_0.01.json wide C 0.01 7 2 0.1 Q32:3 Q50:3",
+   "rc01": "python -W ignore run.py out/r_C_0.01.json wide C 0.01 7 2 0.1 R:1 Q95:2"
+  },
+  "files": [
+   "cell3.py",
+   "run.py",
+   "run3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "befdd8b87d6e0246f0bc21e83ea61ac8594287667980d960a31b71e92405d393",
+   "seat_commit": "1e05ffb2e0f64f53d346d0b4e164bdda90ed4cec",
+   "committed": "2026-12-25T19:04:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
