@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-25T03:54:06+00:00, committed before the probe ran: diag probe ecrow-l, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ecrow",
+  "arms": {
+   "l3b": "python rows.py out.jsonl disc:0.01 r0 r3 L=3 modes=E,T,none",
+   "l3c": "python rows.py out.jsonl disc:0.001 r0 L=3 modes=E,none",
+   "l4a": "python rows.py out.jsonl disc:0.1 r0 3e-4@0 L=4 modes=E,none",
+   "l4b": "python rows.py out.jsonl disc:0.01 r0 L=4 modes=E,none",
+   "l4c": "python rows.py out.jsonl disc:0.001 r0 L=4 modes=E,none",
+   "l5a": "python rows.py out.jsonl disc:0.1 r0 L=5 modes=E,none",
+   "l5b": "python rows.py out.jsonl disc:0.01 r0 L=5 modes=E,none",
+   "l5c": "python rows.py out.jsonl disc:0.001 r0 L=5 modes=E,none",
+   "l6a": "python rows.py out.jsonl disc:0.1 r0 L=6 modes=E,none",
+   "l6b": "python rows.py out.jsonl disc:0.01 r0 L=6 modes=E,none",
+   "l6c": "python rows.py out.jsonl disc:0.001 r0 L=6 modes=E,none",
+   "l6d": "python rows.py out.jsonl disc:0.1 3e-4@0 L=6 modes=E,none"
+  },
+  "files": [
+   "bench_cases.py",
+   "boxq.py",
+   "boxrig.py",
+   "bz.py",
+   "disc.py",
+   "drv.py",
+   "form.py",
+   "geom.py",
+   "levsys.py",
+   "phi.py",
+   "rigsys.py",
+   "rows.py",
+   "rule4.py",
+   "solve.py",
+   "sys3.py",
+   "tw.py",
+   "volx.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ec9f05ce352ece49b88cc4da4cdcc3ba95d68017a9551e41ce5dd6cbff05dd64",
+   "seat_commit": "f7df6b14e08cd8abb30c6225bf93064a48967471",
+   "committed": "2026-12-25T03:51:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
