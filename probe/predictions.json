@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T06:34:02+00:00, committed before the probe ran: diag probe zvers-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "rig",
+  "arms": {
+   "smoke": "python -B job.py out/smoke.jsonl smoke 0 1"
+  },
+  "files": [
+   "cases.py",
+   "cases25.py",
+   "filmlift.py",
+   "front.py",
+   "geo.py",
+   "job.py",
+   "jobs.py",
+   "model.py",
+   "pbox.py",
+   "place.py",
+   "potential.py",
+   "present.py",
+   "run.py",
+   "scenes.py",
+   "solve.py",
+   "space.py",
+   "wedge.py",
+   "zc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c8dc049d97f56a1936ce97bf54e3277671670cabf589738fe5f3dcfb50fd2e5a",
+   "seat_commit": "15ef161b6f6be59a2bf5e66b47cd553f4fdf8987",
+   "committed": "2026-12-25T06:33:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
