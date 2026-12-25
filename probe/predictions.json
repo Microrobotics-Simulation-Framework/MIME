@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-25T14:03:48+00:00, committed before the probe ran: diag probe zatt-t1, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatt",
+  "arms": {
+   "t0": "python touch.py out.json \"faces 0 1 Z 0 1/faces 0.1 0.5 P 0 1/faces 0.001 0.5 Z 0 1/faces 1e-05 1 Z 1 1/discs 0 1 Z 0 1/discs 0.1 0.5 P 0 1/discs 0.001 0.5 Z 0 1/discs 1e-05 1 Z 1 1/ring 0 1 Z 0 1/ring 0.1 0.5 P 0 1/ring 0.001 0.5 Z 0 1/ring 1e-05 1 Z 1 1/tip 0 1 Z 0 1/tip 0.1 0.5 P 0 1/tip 0.001 0.5 Z 0 1/tip 1e-05 1 Z 1 1\"",
+   "t1": "python touch.py out.json \"faces 0 1 Z 1 1/faces 0.01 1 Z 0 1/faces 0.001 0.5 P 0 1/faces 1e-05 0.5 Z 0 1/discs 0 1 Z 1 1/discs 0.01 1 Z 0 1/discs 0.001 0.5 P 0 1/discs 1e-05 0.5 Z 0 1/ring 0 1 Z 1 1/ring 0.01 1 Z 0 1/ring 0.001 0.5 P 0 1/ring 1e-05 0.5 Z 0 1/tip 0 1 Z 1 1/tip 0.01 1 Z 0 1/tip 0.001 0.5 P 0 1/tip 1e-05 0.5 Z 0 1\"",
+   "t2": "python touch.py out.json \"faces 0 0.5 Z 0 1/faces 0.01 1 Z 1 1/faces 0.0001 1 Z 0 1/faces 1e-05 0.5 P 0 1/discs 0 0.5 Z 0 1/discs 0.01 1 Z 1 1/discs 0.0001 1 Z 0 1/discs 1e-05 0.5 P 0 1/ring 0 0.5 Z 0 1/ring 0.01 1 Z 1 1/ring 0.0001 1 Z 0 1/ring 1e-05 0.5 P 0 1/tip 0 0.5 Z 0 1/tip 0.01 1 Z 1 1/tip 0.0001 1 Z 0 1/tip 1e-05 0.5 P 0 1\"",
+   "t3": "python touch.py out.json \"faces 0 0.5 P 0 1/faces 0.01 0.5 Z 0 1/faces 0.0001 1 Z 1 1/faces 1e-06 1 Z 0 1/discs 0 0.5 P 0 1/discs 0.01 0.5 Z 0 1/discs 0.0001 1 Z 1 1/discs 1e-06 1 Z 0 1/ring 0 0.5 P 0 1/ring 0.01 0.5 Z 0 1/ring 0.0001 1 Z 1 1/ring 1e-06 1 Z 0 1/tip 0 0.5 P 0 1/tip 0.01 0.5 Z 0 1/tip 0.0001 1 Z 1 1/tip 1e-06 1 Z 0 1\"",
+   "t4": "python touch.py out.json \"faces 0.1 1 Z 0 1/faces 0.01 0.5 P 0 1/faces 0.0001 0.5 Z 0 1/faces 1e-06 1 Z 1 1/discs 0.1 1 Z 0 1/discs 0.01 0.5 P 0 1/discs 0.0001 0.5 Z 0 1/discs 1e-06 1 Z 1 1/ring 0.1 1 Z 0 1/ring 0.01 0.5 P 0 1/ring 0.0001 0.5 Z 0 1/ring 1e-06 1 Z 1 1/tip 0.1 1 Z 0 1/tip 0.01 0.5 P 0 1/tip 0.0001 0.5 Z 0 1/tip 1e-06 1 Z 1 1\"",
+   "t5": "python touch.py out.json \"faces 0.1 1 Z 1 1/faces 0.001 1 Z 0 1/faces 0.0001 0.5 P 0 1/faces 1e-06 0.5 Z 0 1/discs 0.1 1 Z 1 1/discs 0.001 1 Z 0 1/discs 0.0001 0.5 P 0 1/discs 1e-06 0.5 Z 0 1/ring 0.1 1 Z 1 1/ring 0.001 1 Z 0 1/ring 0.0001 0.5 P 0 1/ring 1e-06 0.5 Z 0 1/tip 0.1 1 Z 1 1/tip 0.001 1 Z 0 1/tip 0.0001 0.5 P 0 1/tip 1e-06 0.5 Z 0 1\"",
+   "t6": "python touch.py out.json \"faces 0.1 0.5 Z 0 1/faces 0.001 1 Z 1 1/faces 1e-05 1 Z 0 1/faces 1e-06 0.5 P 0 1/discs 0.1 0.5 Z 0 1/discs 0.001 1 Z 1 1/discs 1e-05 1 Z 0 1/discs 1e-06 0.5 P 0 1/ring 0.1 0.5 Z 0 1/ring 0.001 1 Z 1 1/ring 1e-05 1 Z 0 1/ring 1e-06 0.5 P 0 1/tip 0.1 0.5 Z 0 1/tip 0.001 1 Z 1 1/tip 1e-05 1 Z 0 1/tip 1e-06 0.5 P 0 1\""
+  },
+  "files": [
+   "form.py",
+   "geom.py",
+   "jets.py",
+   "present.py",
+   "run1.py",
+   "scenes.py",
+   "touch.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f8d558675519b7f4fcb6a7368ca3dadee1145a094487bee8d61b6a458178ae7e",
+   "seat_commit": "aa6d5701f7810ef92dec4291350bc4ef8c8b07d6",
+   "committed": "2026-12-25T14:01:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
