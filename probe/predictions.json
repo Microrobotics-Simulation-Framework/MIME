@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-25T22:51:16+00:00, committed before the probe ran: diag probe r4genx-0, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "tsp0a": "python fe.py ./ soft_box_.1_10_10 && python go.py o.jsonl ./ 'P soft_box_.1_10_10 2 0 4 / P soft_box_.1_10_10 1 0 4 / P soft_box_.1_10_10 1 0.23 4 / P soft_box_.1_10_10 1 0.41 4 / P soft_box_.1_10_10 1 0 4 bad'",
+   "trz3": "python fe.py ./ thin_.3_.4_50 && python go.py o.jsonl ./ 'Z thin_.3_.4_50 2 0 1 / Z thin_.3_.4_50 1 0 1 / Z thin_.3_.4_50 1 0.23 1 / Z thin_.3_.4_50 1 0.41 1 / Z thin_.3_.4_50 0.5 0 1 / Z thin_.3_.4_50 0.5 0.23 1 / Z thin_.3_.4_50 .5 0 1 bad / Z thin_.3_.4_50 .35 0 1'",
+   "tlz3away": "python slope.py o.jsonl 'Z .3 away 1 0.01 / Z .3 away 1 -0.0137 / Z .3 away 1 0.0213 / Z .3 away .5 0.01 / Z .3 away 1 0.01 14'"
+  },
+  "files": [
+   "cases.py",
+   "fe.py",
+   "geo.py",
+   "go.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "mf.py",
+   "own.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "slope.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0942a02c4fdb188a2656366332932c862b8e02f25a0991b48f746e78d09c5c44",
+   "seat_commit": "702aa12b263ab3fc5d47e6d75fbd1086bd1b7e50",
+   "committed": "2026-12-25T22:50:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
