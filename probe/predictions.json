@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-25T03:51:44+00:00, committed before the probe ran: diag probe pwise-1a, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pwise",
+  "arms": {
+   "a_sq_0p5": "mkdir -p out && python pw.py out/a_sq_0p5.jsonl mot=sq g=0.5 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sq_0p5.jsonl mot=sq g=0.5 h=4,8,16 arm=B,B2",
+   "a_sq_0p2": "mkdir -p out && python pw.py out/a_sq_0p2.jsonl mot=sq g=0.2 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sq_0p2.jsonl mot=sq g=0.2 h=4,8,16 arm=B,B2",
+   "a_sq_0p1": "mkdir -p out && python pw.py out/a_sq_0p1.jsonl mot=sq g=0.1 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sq_0p1.jsonl mot=sq g=0.1 h=4,8,16 arm=B,B2",
+   "a_sq_0p05": "mkdir -p out && python pw.py out/a_sq_0p05.jsonl mot=sq g=0.05 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sq_0p05.jsonl mot=sq g=0.05 h=4,8,16 arm=B,B2",
+   "a_sq_0p02": "mkdir -p out && python pw.py out/a_sq_0p02.jsonl mot=sq g=0.02 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sq_0p02.jsonl mot=sq g=0.02 h=4,8,16 arm=B,B2",
+   "a_sq_0p01": "mkdir -p out && python pw.py out/a_sq_0p01.jsonl mot=sq g=0.01 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sq_0p01.jsonl mot=sq g=0.01 h=4,8,16 arm=B,B2",
+   "a_sq_0p001": "mkdir -p out && python pw.py out/a_sq_0p001.jsonl mot=sq g=0.001 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sq_0p001.jsonl mot=sq g=0.001 h=4,8,16 arm=B,B2",
+   "a_sl_0p5": "mkdir -p out && python pw.py out/a_sl_0p5.jsonl mot=sl g=0.5 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sl_0p5.jsonl mot=sl g=0.5 h=4,8,16 arm=B,B2",
+   "a_sl_0p2": "mkdir -p out && python pw.py out/a_sl_0p2.jsonl mot=sl g=0.2 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sl_0p2.jsonl mot=sl g=0.2 h=4,8,16 arm=B,B2",
+   "a_sl_0p1": "mkdir -p out && python pw.py out/a_sl_0p1.jsonl mot=sl g=0.1 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sl_0p1.jsonl mot=sl g=0.1 h=4,8,16 arm=B,B2",
+   "a_sl_0p05": "mkdir -p out && python pw.py out/a_sl_0p05.jsonl mot=sl g=0.05 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sl_0p05.jsonl mot=sl g=0.05 h=4,8,16 arm=B,B2",
+   "a_sl_0p02": "mkdir -p out && python pw.py out/a_sl_0p02.jsonl mot=sl g=0.02 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sl_0p02.jsonl mot=sl g=0.02 h=4,8,16 arm=B,B2",
+   "a_sl_0p01": "mkdir -p out && python pw.py out/a_sl_0p01.jsonl mot=sl g=0.01 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sl_0p01.jsonl mot=sl g=0.01 h=4,8,16 arm=B,B2",
+   "a_sl_0p001": "mkdir -p out && python pw.py out/a_sl_0p001.jsonl mot=sl g=0.001 h=1 arm=P,P:2,P:3,P:4,P:6,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L,L:2,L:3,L:4,L:6,L:2:2,L:3:3,L:4:4,L:6:6,LS,B,B2,XB,XB2,LA shift=0,1,2 eig=1 && python pw.py out/a_sl_0p001.jsonl mot=sl g=0.001 h=4,8,16 arm=B,B2"
+  },
+  "files": [
+   "pw.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7af252589cf2ace55f554907e5938c893af3223c24da9c2ea99bf2d9ed07a693",
+   "seat_commit": "8ab6c23dcd6d119b8474f9333a94074e3c0e0f36",
+   "committed": "2026-12-25T03:48:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
