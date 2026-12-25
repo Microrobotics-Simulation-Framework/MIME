@@ -1,0 +1,12 @@
+[
+ {
+  "path": "fe.py",
+  "sha256_local": "e126f092d9d499a7688334d33e5d1b341979aa6a3708e895a9a44c49c0416739",
+  "sha256_copied": "e126f092d9d499a7688334d33e5d1b341979aa6a3708e895a9a44c49c0416739"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "df39af9a76e4cccee200e86598c15537b3e89db60a16ab734be724cf678c4862",
+  "sha256_copied": "df39af9a76e4cccee200e86598c15537b3e89db60a16ab734be724cf678c4862"
+ }
+]
