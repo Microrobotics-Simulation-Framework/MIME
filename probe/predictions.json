@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-25T02:55:29+00:00, committed before the probe ran: diag probe z3att-ma, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "z3att",
+  "arms": {
+   "s3": "python za.py sph '{\"n\": 3, \"gap\": 1.0, \"sub\": 3}' s3",
+   "s4": "python za.py sph '{\"n\": 4, \"gap\": 1.0, \"nnz\": 1}' s4",
+   "o4": "python za.py sph '{\"n\": 4, \"gap\": 1.0, \"off\": [0.5, 0, 0], \"modes\": [0, 1]}' o4",
+   "f3": "python za.py sph '{\"n\": 3, \"gap\": 0.25, \"off\": [0.2, 0, 0], \"modes\": [0, 1]}' f3",
+   "f3L4": "python za.py sph '{\"n\": 3, \"gap\": 0.25, \"off\": [0.2, 0, 0], \"modes\": [0, 1], \"L\": 4}' f3L4",
+   "ell2": "python za.py ell '{\"n\": 2, \"modes\": [0, 1]}' ell2",
+   "ell3": "python za.py ell '{\"n\": 3, \"modes\": [0, 1]}' ell3",
+   "cap3": "python za.py cap '{\"n\": 3, \"modes\": [0, 1]}' cap3",
+   "box3": "python za.py box '{\"n\": 3, \"modes\": [0, 1]}' box3",
+   "ell4": "python za.py ell '{\"n\": 4, \"modes\": [0, 1]}' ell4",
+   "cap4": "python za.py cap '{\"n\": 4, \"modes\": [0, 1]}' cap4",
+   "box4": "python za.py box '{\"n\": 4, \"modes\": [0, 1]}' box4",
+   "ef3": "python za.py ell '{\"n\": 3, \"tilt\": 0, \"c\": [0.95, 0, 0], \"modes\": [0, 1]}' ef3",
+   "ef3L4": "python za.py ell '{\"n\": 3, \"tilt\": 0, \"c\": [0.95, 0, 0], \"modes\": [0, 1], \"L\": 4}' ef3L4",
+   "tw3": "python za.py two '{\"n\": 3, \"modes\": [0, 1]}' tw3",
+   "tw3L4": "python za.py two '{\"n\": 3, \"modes\": [0, 1], \"L\": 4}' tw3L4"
+  },
+  "files": [
+   "za.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4268768817c58013620b072d12e3b3f66f485375d2699962a5789361473d7e18",
+   "seat_commit": "989a801cdd399ed8eb3f3be5ce4966915f680660",
+   "committed": "2026-12-25T02:51:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
