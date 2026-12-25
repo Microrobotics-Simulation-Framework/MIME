@@ -1,0 +1,9 @@
+film-0
+film-1
+film-2
+slot-0
+seal-0
+slot-1
+seal-1
+turnPo-720
+drag-0

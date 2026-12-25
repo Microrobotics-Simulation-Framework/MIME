@@ -1,0 +1,9 @@
+film-0	mkdir -p out && python still.py film 0 3 out/film-0.json
+film-1	mkdir -p out && python still.py film 1 3 out/film-1.json
+film-2	mkdir -p out && python still.py film 2 3 out/film-2.json
+slot-0	mkdir -p out && python still.py slot 0 2 out/slot-0.json
+seal-0	mkdir -p out && python still.py seal 0 2 out/seal-0.json
+slot-1	mkdir -p out && python still.py slot 1 2 out/slot-1.json
+seal-1	mkdir -p out && python still.py seal 1 2 out/seal-1.json
+turnPo-720	mkdir -p out && python still.py turnPo 0 720 out/turnPo-720.json
+drag-0	mkdir -p out && python still.py drag 0 5 out/drag-0.json
