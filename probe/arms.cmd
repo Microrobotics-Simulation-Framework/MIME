@@ -1,0 +1,12 @@
+j00	python atk.py out.jsonl seed=835207 joined=1 ball:0
+j01	python atk.py out.jsonl seed=835207 joined=1 cap:1
+j02	python atk.py out.jsonl seed=835207 joined=1 box:2
+j03	python atk.py out.jsonl seed=835207 joined=1 plate:3
+j04	python atk.py out.jsonl seed=835207 joined=1 pair:4
+j05	python atk.py out.jsonl seed=835207 joined=1 ball:3
+j06	python atk.py out.jsonl seed=835207 joined=1 vert:1
+j07	python atk.py out.jsonl seed=835207 joined=1 nook:1
+j08	python atk.py out.jsonl seed=835207 joined=1 room:0
+j09	python atk.py out.jsonl seed=835207 joined=1 room:9
+j10	python atk.py out.jsonl seed=835207 joined=1 film:0
+j11	python atk.py out.jsonl seed=835207 joined=1 film:5
