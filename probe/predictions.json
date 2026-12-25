@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T02:57:46+00:00, committed before the probe ran: diag probe s2rod3-c1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s2rod3",
+  "arms": {
+   "r1": "mkdir -p out && RS=1 CG=0.35 python mfs.py 1 1 0.8 out/mfs_1_1_0.8_r1_c0.35.json",
+   "r2": "mkdir -p out && RS=1 CG=0.35 python mfs.py 1 3 0.85 out/mfs_1_3_0.85_r1_c0.35.json",
+   "r5": "mkdir -p out && RS=2 CG=0.35 python mfs.py 1 1 0.8 out/mfs_1_1_0.8_r2_c0.35.json",
+   "r6": "mkdir -p out && RS=2 CG=0.35 python mfs.py 1 3 0.85 out/mfs_1_3_0.85_r2_c0.35.json",
+   "r9": "mkdir -p out && RS=3 CG=0.35 python mfs.py 1 1 0.8 out/mfs_1_1_0.8_r3_c0.35.json",
+   "r13": "mkdir -p out && RS=1 CG=0.22 python mfs.py 1 1 0.95 out/mfs_1_1_0.95_r1_c0.22.json"
+  },
+  "files": [
+   "mfs.py",
+   "parts.py",
+   "place3.py",
+   "scenes.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ff8cdaea1043397cc336f27e6056261994c65b7f5006619005c9c1c0d74fe251",
+   "seat_commit": "a1333faf920fab5b4f13bdb4b394a9b56749b678",
+   "committed": "2026-12-25T02:57:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
