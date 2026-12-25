@@ -1,0 +1,10 @@
+e0	python run.py out/e0.jsonl heldell 0 6
+e1	python run.py out/e1.jsonl heldell 1 6
+e2	python run.py out/e2.jsonl heldell 2 6
+e3	python run.py out/e3.jsonl heldell 3 6
+e4	python run.py out/e4.jsonl heldell 4 6
+e5	python run.py out/e5.jsonl heldell 5 6
+f0	python run.py out/f0.jsonl fastck 0 4
+f1	python run.py out/f1.jsonl fastck 1 4
+f2	python run.py out/f2.jsonl fastck 2 4
+f3	python run.py out/f3.jsonl fastck 3 4
