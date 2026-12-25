@@ -1,0 +1,11 @@
+a	python chain.py out.jsonl caps:7 0.1 4
+b	python chain.py out.jsonl box:3 0.1 4
+c	python chain.py out.jsonl box:5 0.1 4
+d	python chain.py out.jsonl plate:1 0.1 4
+e	python chain.py out.jsonl plate:4 0.1 4
+f	python chain.py out.jsonl two:2 0.1 4
+g	python chain.py out.jsonl two:5 0.1 4
+h	python chain.py out.jsonl throat:2 0.1 4
+i	python chain.py out.jsonl layer:3 0.02 4
+j	python chain.py out.jsonl layer:4 0.02 4
+k	python chain.py out.jsonl caps:4 0.1 4
