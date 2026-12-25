@@ -1,0 +1,57 @@
+[
+ {
+  "path": "disc.py",
+  "sha256_local": "1049d8af643e50655b90f1c9fc1557dc0b690e925ab1dae531bdce57f5cf246d",
+  "sha256_copied": "1049d8af643e50655b90f1c9fc1557dc0b690e925ab1dae531bdce57f5cf246d"
+ },
+ {
+  "path": "gcg.py",
+  "sha256_local": "947ff3c9340e4374d7a2111d60c36085e7e17222c5d2fa37b445aca3cb021525",
+  "sha256_copied": "947ff3c9340e4374d7a2111d60c36085e7e17222c5d2fa37b445aca3cb021525"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874",
+  "sha256_copied": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874"
+ },
+ {
+  "path": "graph.py",
+  "sha256_local": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc",
+  "sha256_copied": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "d1fab493c9e6e94f3318e37bbeac1ac5786c353cee004f33cb3a3bc0e40b1a24",
+  "sha256_copied": "d1fab493c9e6e94f3318e37bbeac1ac5786c353cee004f33cb3a3bc0e40b1a24"
+ },
+ {
+  "path": "loop.py",
+  "sha256_local": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9",
+  "sha256_copied": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9"
+ },
+ {
+  "path": "parts.py",
+  "sha256_local": "8b7e7d8deb254064b984e11a96e36905414c6750e01d2a26d78ea7c428e0a2c1",
+  "sha256_copied": "8b7e7d8deb254064b984e11a96e36905414c6750e01d2a26d78ea7c428e0a2c1"
+ },
+ {
+  "path": "poses.json",
+  "sha256_local": "49b12afba3dacb309672042c73bceb93ebc550b594c7c82dda7d2b43b2af8468",
+  "sha256_copied": "49b12afba3dacb309672042c73bceb93ebc550b594c7c82dda7d2b43b2af8468"
+ },
+ {
+  "path": "rule3.py",
+  "sha256_local": "4c7b6b7d8ec725629029d7b37bfd35da13a50521168b06b20787ae0e1067a229",
+  "sha256_copied": "4c7b6b7d8ec725629029d7b37bfd35da13a50521168b06b20787ae0e1067a229"
+ },
+ {
+  "path": "run4.py",
+  "sha256_local": "48972a20ce3c411d21ddf6166c0c3e304d114cd3bc9bb71321ec6d2a5bdf8ed2",
+  "sha256_copied": "48972a20ce3c411d21ddf6166c0c3e304d114cd3bc9bb71321ec6d2a5bdf8ed2"
+ },
+ {
+  "path": "union.py",
+  "sha256_local": "572fe8b885fc59ea6bbc0337cf54ba123b2ff8d32393be71b76f683173442f95",
+  "sha256_copied": "572fe8b885fc59ea6bbc0337cf54ba123b2ff8d32393be71b76f683173442f95"
+ }
+]
