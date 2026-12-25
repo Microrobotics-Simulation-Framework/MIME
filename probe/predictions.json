@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-25T20:03:14+00:00, committed before the probe ran: diag probe r4vel-q, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "src",
+  "arms": {
+   "p1-side": "python vel.py P:side:110-117:1,P:side:110-117:0.5",
+   "p2-side": "python vel.py P:side:110-112:0.25",
+   "p1-gate": "python vel.py P:gate:110-117:1,P:gate:110-117:0.5",
+   "p2-gate": "python vel.py P:gate:110-112:0.25",
+   "p1-comb": "python vel.py P:comb:110-117:1,P:comb:110-117:0.5",
+   "p2-comb": "python vel.py P:comb:110-112:0.25",
+   "p1-hole": "python vel.py P:hole:110-117:1,P:hole:110-117:0.5",
+   "p2-hole": "python vel.py P:hole:110-112:0.25",
+   "p1-tcomb": "python vel.py P:tcomb:110-117:1,P:tcomb:110-117:0.5",
+   "p1-tgate": "python vel.py P:tgate:110-117:1,P:tgate:110-117:0.5",
+   "p1-box": "python vel.py P:box:110-117:1,P:box:110-117:0.5",
+   "p2-box": "python vel.py P:box:110-112:0.25",
+   "p1-two": "python vel.py P:two:110-117:1,P:two:110-117:0.5",
+   "p2-two": "python vel.py P:two:110-112:0.25",
+   "p1-near": "python vel.py P:near:110-117:1,P:near:110-117:0.5",
+   "p2-near": "python vel.py P:near:110-112:0.25",
+   "p1-plate": "python vel.py P:plate:110-117:1,P:plate:110-117:0.5",
+   "p2-plate": "python vel.py P:plate:110-112:0.25"
+  },
+  "files": [
+   "base.py",
+   "cut.py",
+   "jet.py",
+   "ref2.py",
+   "scenes.py",
+   "vel.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f3f97c2a38f4547799abdd9ca5790b44db707f6bf3655542459f3326242193b0",
+   "seat_commit": "2f9ecfa23fd6408de0a20976b222693b4e15e72b",
+   "committed": "2026-12-25T20:03:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
