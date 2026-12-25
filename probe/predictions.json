@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-25T01:35:16+00:00, committed before the probe ran: diag probe z3d-sweep, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "z3d",
+  "arms": {
+   "A01": "python run_set.py A01",
+   "A02": "python run_set.py A02",
+   "A03": "python run_set.py A03",
+   "A04": "python run_set.py A04",
+   "A05": "python run_set.py A05",
+   "A06": "python run_set.py A06",
+   "A07": "python run_set.py A07",
+   "A08": "python run_set.py A08",
+   "A09": "python run_set.py A09",
+   "A10": "python run_set.py A10",
+   "A11": "python run_set.py A11",
+   "A12": "python run_set.py A12",
+   "A13": "python run_set.py A13",
+   "A14": "python run_set.py A14",
+   "A15": "python run_set.py A15"
+  },
+  "files": [
+   "run_set.py",
+   "sets.py",
+   "vp3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dbaaaae8cb845a05e1b3a3121d1de0e7a436310a3cc03274bd13bf5b857cfcbb",
+   "seat_commit": "76f5309f96a28dc4277f3f968e8875d0c03e46e8",
+   "committed": "2026-12-25T01:35:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
