@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-25T22:52:16+00:00, committed before the probe ran: diag probe r4plx-a, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "present",
+  "arms": {
+   "a1": "NQ=6 python -W ignore rimrun.py g1L2.json 0.1 2 1; NQ=6 python -W ignore rimrun.py g1L3.json 0.1 3 1; PLANT=1 NQ=6 python -W ignore rimrun.py plant.json 0.1 2 1",
+   "a2": "NQ=6 python -W ignore rimrun.py g1L3t1.json 0.1 3 1 1; NQ=6 python -W ignore rimrun.py g1L4t1.json 0.1 4 1 1",
+   "a3": "NQ=6 python -W ignore rimrun.py g1L4.json 0.1 4 1",
+   "a4": "NQ=6 python -W ignore rimrun.py g1L5t2.json 0.1 5 1 2",
+   "a5": "NQ=6 python -W ignore rimrun.py g01L2.json 0.01 2 1; NQ=6 python -W ignore rimrun.py g01L3.json 0.01 3 1",
+   "a6": "NQ=6 python -W ignore rimrun.py g01L3t1.json 0.01 3 1 1; NQ=6 python -W ignore rimrun.py g01L4t1.json 0.01 4 1 1",
+   "a7": "NQ=6 python -W ignore rimrun.py g01L5t1.json 0.01 5 1 1",
+   "a8": "NQ=6 python -W ignore rimrun.py g01L5b.json 0.01 5 0.5 1; NQ=6 python -W ignore rimrun.py g1L3b.json 0.1 3 0.5 1",
+   "a9": "for z in 1 2; do NQ=6 python -W ignore rimrun.py g1L3z$z.json 0.1 3 1 1 $z; done; for z in 1 2; do NQ=6 python -W ignore rimrun.py g01L4z$z.json 0.01 4 1 1 $z; done",
+   "a10": "NQ=9 python -W ignore rimrun.py g01L3q9.json 0.01 3 1 1; NQ=9 python -W ignore rimrun.py g1L3q9.json 0.1 3 1 1",
+   "a11": "NQ=6 python -W ignore rimrun.py g01L6b.json 0.01 6 0.5 1"
+  },
+  "files": [
+   "boxrig.py",
+   "cases.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "lean.py",
+   "levels.py",
+   "mine.py",
+   "plrun.py",
+   "rigs.py",
+   "rimrun.py",
+   "slots.py",
+   "space.py",
+   "store.py",
+   "wdisc.py",
+   "wslots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "42e8a85d57d26a999fb829dd9322679fb62bc4ca61a38e213b5a4a5ac07dc7ca",
+   "seat_commit": "b5373ec5f3b4256a6511dba1201e7487525536a8",
+   "committed": "2026-12-25T22:52:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
