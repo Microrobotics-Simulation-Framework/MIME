@@ -1,0 +1,12 @@
+[
+ {
+  "path": "run3.py",
+  "sha256_local": "37feaba5802fec43c8ab690bbb3db13e974accd74c8b29b4763717c60100fdf4",
+  "sha256_copied": "37feaba5802fec43c8ab690bbb3db13e974accd74c8b29b4763717c60100fdf4"
+ },
+ {
+  "path": "w3.py",
+  "sha256_local": "05e5ac3f28af0703b7538a5d408e39fdd9a751d8a105aa8700a0377993363d2f",
+  "sha256_copied": "05e5ac3f28af0703b7538a5d408e39fdd9a751d8a105aa8700a0377993363d2f"
+ }
+]
