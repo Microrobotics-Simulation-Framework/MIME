@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-25T06:32:12+00:00, committed before the probe ran: diag probe place3-f, 23 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "place3",
+  "arms": {
+   "g0": "mkdir -p out && python cost.py out/g0.jsonl g.001 q=8,b=1 rho=.8,gamma=1,kappa=4,b=1 rho=1.6,gamma=2,kappa=8,b=1",
+   "g1": "mkdir -p out && python cost.py out/g1.jsonl g.0001 q=8,b=1 rho=.8,gamma=1,kappa=4,b=1 rho=1.6,gamma=2,kappa=8,b=1",
+   "g2": "mkdir -p out && python cost.py out/g2.jsonl g.00001 q=8,b=1 rho=.8,gamma=1,kappa=4,b=1 rho=1.6,gamma=2,kappa=8,b=1",
+   "p1": "mkdir -p out && python cost.py out/p1.jsonl p1 rho=.8,gamma=1,kappa=4,b=1,face=1.6",
+   "p2": "mkdir -p out && python cost.py out/p2.jsonl p2 rho=.8,gamma=1,kappa=4,b=1,face=1.6",
+   "p3": "mkdir -p out && python cost.py out/p3.jsonl p3 rho=.8,gamma=1,kappa=4,b=1,face=1.6",
+   "p5": "mkdir -p out && python cost.py out/p5.jsonl p5 rho=.8,gamma=1,kappa=4,b=1,face=1.6",
+   "m1": "mkdir -p out && python cost.py out/m1.jsonl m1 rho=.8,gamma=1,kappa=4,b=1,face=1.6",
+   "m1c": "mkdir -p out && python cost.py out/m1c.jsonl m1 q=8,b=1,face=1.6",
+   "m2": "mkdir -p out && python cost.py out/m2.jsonl m2 rho=.8,gamma=1,kappa=4,b=1,face=1.6",
+   "m2c": "mkdir -p out && python cost.py out/m2c.jsonl m2 q=8,b=1,face=1.6",
+   "m3": "mkdir -p out && python cost.py out/m3.jsonl m3 rho=.8,gamma=1,kappa=4,b=1,face=1.6",
+   "m3c": "mkdir -p out && python cost.py out/m3c.jsonl m3 q=8,b=1,face=1.6",
+   "t0": "mkdir -p out && python cost.py out/t0.jsonl r11 rho=.8,gamma=1,kappa=4,b=1,edge=.25",
+   "t1": "mkdir -p out && python cost.py out/t1.jsonl c_ball_0003 rho=.8,gamma=1,kappa=4,b=1,edge=.25",
+   "t2": "mkdir -p out && python cost.py out/t2.jsonl capsule_001_0 rho=.8,gamma=1,kappa=4,b=1,edge=.25",
+   "t3": "mkdir -p out && python cost.py out/t3.jsonl two_001_0 rho=.8,gamma=1,kappa=4,b=1,edge=.25",
+   "a0": "mkdir -p out && python fool.py out/a0.json 300 320",
+   "a1": "mkdir -p out && python fool.py out/a1.json 320 340",
+   "a2": "mkdir -p out && python fool.py out/a2.json 340 360",
+   "a3": "mkdir -p out && python fool.py out/a3.json 360 380",
+   "a4": "mkdir -p out && python fool.py out/a4.json 380 400",
+   "a9": "mkdir -p out && python fool.py out/a9.json 1100 1140"
+  },
+  "files": [
+   "cases.py",
+   "cost.py",
+   "disc.py",
+   "draft3.py",
+   "fool.py",
+   "geom.py",
+   "graph.py",
+   "hard.json",
+   "levels.py",
+   "loop.py",
+   "more.py",
+   "parts.py",
+   "rule3.py",
+   "scenes.py",
+   "union.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "442af01515a80bc38ca60d7b4e27ad6f78f2a775c6daf3b5b1a3b70a2598719d",
+   "seat_commit": "46bdc62258bdee7a3829e62942ae8fcb26d150f0",
+   "committed": "2026-12-25T06:31:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
