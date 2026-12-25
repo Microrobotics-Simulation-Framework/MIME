@@ -1,0 +1,12 @@
+[
+ {
+  "path": "bx.py",
+  "sha256_local": "8ac874b9c6252b5ab21216fcc127db4084b7c083e578dc9b8ea0bf96949daaaf",
+  "sha256_copied": "8ac874b9c6252b5ab21216fcc127db4084b7c083e578dc9b8ea0bf96949daaaf"
+ },
+ {
+  "path": "thr.py",
+  "sha256_local": "32f0f6066d4808bd0f5751258243e109dccdbb2258fc02bf9a6b87999ab63309",
+  "sha256_copied": "32f0f6066d4808bd0f5751258243e109dccdbb2258fc02bf9a6b87999ab63309"
+ }
+]
