@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-25T02:56:16+00:00, committed before the probe ran: diag probe bkick-q14, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "code",
+  "arms": {
+   "yb0": "mkdir -p out && python many.py \"out/vq_box_k3_o0.json shape=box k=3 origin=0 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_box_k2_o0.json shape=box k=2 origin=0 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yb1": "mkdir -p out && python many.py \"out/vq_box_k3_o1.json shape=box k=3 origin=1 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_box_k2_o1.json shape=box k=2 origin=1 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yb2": "mkdir -p out && python many.py \"out/vq_box_k3_o2.json shape=box k=3 origin=2 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_box_k2_o2.json shape=box k=2 origin=2 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yb3": "mkdir -p out && python many.py \"out/vq_box_k3_o3.json shape=box k=3 origin=3 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_box_k2_o3.json shape=box k=2 origin=3 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yb4": "mkdir -p out && python many.py \"out/vq_box_k3_o4.json shape=box k=3 origin=4 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_box_k2_o4.json shape=box k=2 origin=4 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yc0": "mkdir -p out && python many.py \"out/vq_corner_k3_o0.json shape=corner k=3 origin=0 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_corner_k2_o0.json shape=corner k=2 origin=0 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yc1": "mkdir -p out && python many.py \"out/vq_corner_k3_o1.json shape=corner k=3 origin=1 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_corner_k2_o1.json shape=corner k=2 origin=1 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yc2": "mkdir -p out && python many.py \"out/vq_corner_k3_o2.json shape=corner k=3 origin=2 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_corner_k2_o2.json shape=corner k=2 origin=2 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yc3": "mkdir -p out && python many.py \"out/vq_corner_k3_o3.json shape=corner k=3 origin=3 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_corner_k2_o3.json shape=corner k=2 origin=3 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\"",
+   "yc4": "mkdir -p out && python many.py \"out/vq_corner_k3_o4.json shape=corner k=3 origin=4 mu=1. t0=4 n=480 dt=.0015625 every=4 secs=1300\" \"out/vq_corner_k2_o4.json shape=corner k=2 origin=4 mu=1. t0=4 n=480 dt=.0015625 every=1 secs=1300\""
+  },
+  "files": [
+   "cutk.py",
+   "many.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5264b4d44ba5b46a3ddf604ad254570872c51f205498601300a3001d3b8df0c1",
+   "seat_commit": "f53f2a6289994d884e9467236912e1db1b1eb310",
+   "committed": "2026-12-25T02:56:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
