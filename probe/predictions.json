@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T07:02:00+00:00, committed before the probe ran: diag probe kick-s2, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "kick",
+  "arms": {
+   "kdiag_flat_e": "python toy2d.py arm kdiag flat 1 0.1,1,10,100,1000 16,64,256,1024,4096,16384",
+   "kdiag_flat_l": "python toy2d.py arm kdiag flat -1 0.1,1,10,100,1000 16,64,256,1024,4096,16384",
+   "ktrue_flat_e": "python toy2d.py arm ktrue flat 1 0.1,1,10,100,1000 16,64,256,1024,4096,16384",
+   "ktrue_flat_l": "python toy2d.py arm ktrue flat -1 0.1,1,10,100,1000 16,64,256,1024,4096,16384",
+   "fade_flat_e": "python toy2d.py arm fade flat 1 0.1,1,10,100,1000 16,64,256,1024,4096,16384",
+   "b4_kdiag_flat_e": "python toy2d.py arm kdiag flat 1 0.1,10,1000 16,64,256,1024,4096 4",
+   "b4_kdiag_flat_l": "python toy2d.py arm kdiag flat -1 0.1,10,1000 16,64,256,1024,4096 4",
+   "energy": "python toy2d.py energy"
+  },
+  "files": [
+   "toy2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3ea5ac5e3a7ea3ff4e7632cabf58763fde3c82014e90abdedfaf013c38a24139",
+   "seat_commit": "55769f4377142ee22b2ae8c2621353cea6ab9df1",
+   "committed": "2026-12-25T07:00:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
