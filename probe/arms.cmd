@@ -1,0 +1,12 @@
+v_vac_48	python g1v.py vac 48 4,2,1,0.5 0.5,0.25,0.125
+v_vac_96	python g1v.py vac 96 4,2,1,0.5 0.5,0.25,0.125
+v_bar-2_48	python g1v.py bar-2 48 4,2,1,0.5 0.5,0.25,0.125
+v_bar-2_96	python g1v.py bar-2 96 4,2,1,0.5 0.5,0.25,0.125
+v_bar-1000_48	python g1v.py bar-1000 48 4,2,1,0.5 0.5,0.25,0.125
+v_bar-1000_96	python g1v.py bar-1000 96 4,2,1,0.5 0.5,0.25,0.125
+v_gas-2_48	python g1v.py gas-2 48 4,2,1,0.5 0.5,0.25,0.125
+v_gas-2_96	python g1v.py gas-2 96 4,2,1,0.5 0.5,0.25,0.125
+v_porous-2_48	python g1v.py porous-2 48 4,2,1,0.5 0.5,0.25,0.125
+v_porous-2_96	python g1v.py porous-2 96 4,2,1,0.5 0.5,0.25,0.125
+v_wall-2_48	python g1v.py wall-2 48 4,2,1,0.5 0.5,0.25,0.125
+v_wall-2_96	python g1v.py wall-2 96 4,2,1,0.5 0.5,0.25,0.125
