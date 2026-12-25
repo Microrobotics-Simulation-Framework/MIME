@@ -1,0 +1,27 @@
+[
+ {
+  "path": "core.py",
+  "sha256_local": "5ab12e0f73629a072d30084576d7505e2610132eaa7f2d7ea9bee33f10212e70",
+  "sha256_copied": "5ab12e0f73629a072d30084576d7505e2610132eaa7f2d7ea9bee33f10212e70"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12",
+  "sha256_copied": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b",
+  "sha256_copied": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b"
+ },
+ {
+  "path": "join3.py",
+  "sha256_local": "48347f56dceed0c527fb434cb77819562d0d8e86921991ccaf22c3757878ac4c",
+  "sha256_copied": "48347f56dceed0c527fb434cb77819562d0d8e86921991ccaf22c3757878ac4c"
+ },
+ {
+  "path": "poses.csv",
+  "sha256_local": "3bcad5a678d1bf0f2139d741a6e2ae75d9db2cf036b448b36c7fc12190e71d07",
+  "sha256_copied": "3bcad5a678d1bf0f2139d741a6e2ae75d9db2cf036b448b36c7fc12190e71d07"
+ }
+]
