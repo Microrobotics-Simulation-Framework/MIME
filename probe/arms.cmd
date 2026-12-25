@@ -1,0 +1,14 @@
+p00	python pose.py a0,a14,a28 --name p00
+p01	python pose.py a1,a15,a29 --name p01
+p02	python pose.py a2,a16,a30 --name p02
+p03	python pose.py a3,a17,a31 --name p03
+p04	python pose.py a4,a18,a32 --name p04
+p05	python pose.py a5,a19,a33 --name p05
+p06	python pose.py a6,a20,a34 --name p06
+p07	python pose.py a7,a21,a35 --name p07
+p08	python pose.py a8,a22,a36 --name p08
+p09	python pose.py a9,a23,a37 --name p09
+p10	python pose.py a10,a24,a38 --name p10
+p11	python pose.py a11,a25,a39 --name p11
+p12	python pose.py a12,a26 --name p12
+p13	python pose.py a13,a27 --name p13
