@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T15:49:30+00:00, committed before the probe ran: diag probe zlab-v, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zlab",
+  "arms": {
+   "low": "python low.py > low.txt",
+   "v1-1": "NQ=9 SMALL=.03 python3 vel.py combw:.1:1:25,combw:.1:1:0 S/V13,S/V19,N/V13,R/RIM",
+   "v1-5": "NQ=9 SMALL=.03 python3 vel.py combw:.1:.5:25,combw:.1:.5:0 S/V13,S/V19,N/V13,R/RIM",
+   "v01-1": "NQ=9 SMALL=.03 python3 vel.py combw:.01:1:25,combw:.01:1:0 S/V13,S/V19,N/V13,R/RIM",
+   "v01-5": "NQ=9 SMALL=.03 python3 vel.py combw:.01:.5:25,combw:.01:.5:0 S/V13,S/V19,N/V13,R/RIM",
+   "v001-1": "NQ=9 SMALL=.03 python3 vel.py combw:.001:1:25,combw:.001:1:0 S/V13,S/V19,N/V13,R/RIM",
+   "v001-5": "NQ=9 SMALL=.03 python3 vel.py combw:.001:.5:25,combw:.001:.5:0 S/V13,S/V19,N/V13,R/RIM"
+  },
+  "files": [
+   "err0.py",
+   "jet.py",
+   "low.py",
+   "ref.py",
+   "scene.py",
+   "vel.py",
+   "zl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1ee83db5bc0f9a12c22314098d7126d940f0a357a5396ef3197e11d996c0e5ed",
+   "seat_commit": "156086d49ba3795da0fd023a2467692d2d877b07",
+   "committed": "2026-12-25T15:49:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
