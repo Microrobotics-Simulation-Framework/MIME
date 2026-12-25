@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-25T01:58:43+00:00, committed before the probe ran: diag probe iclose-g2b, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "iclose",
+  "arms": {
+   "body0": "python run2.py body 30 500 out_body0.json",
+   "body1": "python run2.py body 31 500 out_body1.json",
+   "small0": "python run2.py small 30 500 out_small0.json",
+   "small1": "python run2.py small 31 500 out_small1.json",
+   "film0": "python run2.py film 30 500 out_film0.json",
+   "film1": "python run2.py film 31 500 out_film1.json",
+   "tipc0": "python run2.py tipc 30 500 out_tipc0.json",
+   "tipc1": "python run2.py tipc 31 500 out_tipc1.json",
+   "tipb0": "python run2.py tipb 30 500 out_tipb0.json",
+   "tipb1": "python run2.py tipb 31 500 out_tipb1.json",
+   "tipfar0": "python run2.py tipfar 30 500 out_tipfar0.json",
+   "tipfar1": "python run2.py tipfar 31 500 out_tipfar1.json"
+  },
+  "files": [
+   "c2.py",
+   "run2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "37c21c6f76a05c5da72bee55b95c033c1f40e194a7c0793bac50759f7d4fdf72",
+   "seat_commit": "704e031c7c707cf08bfb565842e7dcfbb616e887",
+   "committed": "2026-12-25T01:57:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
