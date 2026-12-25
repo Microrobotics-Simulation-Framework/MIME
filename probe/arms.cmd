@@ -1,0 +1,16 @@
+k0	python -B run.py out/k0.jsonl cut 0 16
+k1	python -B run.py out/k1.jsonl cut 1 16
+k2	python -B run.py out/k2.jsonl cut 2 16
+k3	python -B run.py out/k3.jsonl cut 3 16
+k4	python -B run.py out/k4.jsonl cut 4 16
+k5	python -B run.py out/k5.jsonl cut 5 16
+k6	python -B run.py out/k6.jsonl cut 6 16
+k7	python -B run.py out/k7.jsonl cut 7 16
+k8	python -B run.py out/k8.jsonl cut 8 16
+k9	python -B run.py out/k9.jsonl cut 9 16
+k10	python -B run.py out/k10.jsonl cut 10 16
+k11	python -B run.py out/k11.jsonl cut 11 16
+k12	python -B run.py out/k12.jsonl cut 12 16
+k13	python -B run.py out/k13.jsonl cut 13 16
+k14	python -B run.py out/k14.jsonl cut 14 16
+k15	python -B run.py out/k15.jsonl cut 15 16
