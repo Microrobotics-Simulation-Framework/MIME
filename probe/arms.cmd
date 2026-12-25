@@ -1,0 +1,16 @@
+r00	python -W ignore sc2.py a1 3 ; python -W ignore sc2.py a2 3 ; python -W ignore sc2.py a3 3 ; python -W ignore sc2.py a4 3
+r01	python -W ignore sc2.py a5 3 ; python -W ignore sc2.py a6 3 ; python -W ignore sc2.py a7 3 ; python -W ignore sc2.py a8 3
+r02	python -W ignore sc2.py a9 3 ; python -W ignore sc2.py a10 3 ; python -W ignore sc2.py a11 3 ; python -W ignore sc2.py a12 3
+r03	python -W ignore sc2.py a13 3 ; python -W ignore sc2.py a14 3 ; python -W ignore sc2.py a15 3 ; python -W ignore sc2.py a16 3
+r04	python -W ignore sc2.py a17 3 ; python -W ignore sc2.py a18 3 ; python -W ignore sc2.py a19 3 ; python -W ignore sc2.py a20 3
+r05	python -W ignore sc2.py a21 3 ; python -W ignore sc2.py a22 3 ; python -W ignore sc2.py a23 3 ; python -W ignore sc2.py a24 3
+r06	python -W ignore sc2.py a25 3 ; python -W ignore sc2.py a26 3 ; python -W ignore sc2.py a27 3 ; python -W ignore sc2.py a28 3
+r07	python -W ignore sc2.py a29 3 ; python -W ignore sc2.py a30 3 ; python -W ignore sc2.py a31 3 ; python -W ignore sc2.py g0 3
+r08	python -W ignore sc2.py g1 3 ; python -W ignore sc2.py g2 3 ; python -W ignore sc2.py g3 3 ; python -W ignore sc2.py g4 3
+r09	python -W ignore sc2.py g5 3 ; python -W ignore sc2.py g6 3 ; python -W ignore sc2.py g7 3 ; python -W ignore sc2.py g8 3
+r10	python -W ignore sc2.py g9 3 ; python -W ignore sc2.py g10 3 ; python -W ignore sc2.py g11 3 ; python -W ignore sc2.py v0_3 3
+r11	python -W ignore sc2.py v0_6 3 ; python -W ignore sc2.py v0_9 3 ; python -W ignore sc2.py v1_3 3 ; python -W ignore sc2.py v1_6 3
+r12	python -W ignore sc2.py v1_9 3 ; python -W ignore sc2.py v2_3 3 ; python -W ignore sc2.py v2_6 3 ; python -W ignore sc2.py v2_9 3
+r13	python -W ignore sc2.py v3_3 3 ; python -W ignore sc2.py v3_6 3 ; python -W ignore sc2.py v3_9 3 ; python -W ignore sc2.py n8 3
+r14	python -W ignore sc2.py n11 3 ; python -W ignore sc2.py n17 3 ; python -W ignore sc2.py n19 3 ; python -W ignore sc2.py n21 3
+r15	python -W ignore sc2.py o7 3 ; python -W ignore sc2.py xa_z 3 ; python -W ignore sc2.py xe_m6 3 ; python -W ignore sc2.py xe_m9 3

@@ -1,0 +1,57 @@
+[
+ {
+  "path": "cas.py",
+  "sha256_local": "42f36f19fe625748062477e8ba3964a99959adc3c3a525d1b2ae94e67a779aae",
+  "sha256_copied": "42f36f19fe625748062477e8ba3964a99959adc3c3a525d1b2ae94e67a779aae"
+ },
+ {
+  "path": "cases3.py",
+  "sha256_local": "c73d8843fe32c041c8c468faff8f3d21e50e94eb053d343a34e497e593151e7b",
+  "sha256_copied": "c73d8843fe32c041c8c468faff8f3d21e50e94eb053d343a34e497e593151e7b"
+ },
+ {
+  "path": "casetab.py",
+  "sha256_local": "06e0c0ec15b54cc560457574a5fb7acba8e2b8a1cb74fc9afb9a761886ef059e",
+  "sha256_copied": "06e0c0ec15b54cc560457574a5fb7acba8e2b8a1cb74fc9afb9a761886ef059e"
+ },
+ {
+  "path": "corr.py",
+  "sha256_local": "0851317a366b9e40431917e191abe39916e274870031b8d0eab367d590d857e0",
+  "sha256_copied": "0851317a366b9e40431917e191abe39916e274870031b8d0eab367d590d857e0"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12",
+  "sha256_copied": "e35fbfb37ee999746e6d281f98a2f538f79094f11c3d05a132362bee07309d12"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b",
+  "sha256_copied": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e",
+  "sha256_copied": "d41f2bf0230ededad84812992058391d6e75e7f5789ccc2abdcafb60de115d5e"
+ },
+ {
+  "path": "loop.py",
+  "sha256_local": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9",
+  "sha256_copied": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9"
+ },
+ {
+  "path": "lp.py",
+  "sha256_local": "5948fb37f5ec66b7b9b4c6bc741cbc03ed552ae38b0868235e78f549d585f76e",
+  "sha256_copied": "5948fb37f5ec66b7b9b4c6bc741cbc03ed552ae38b0868235e78f549d585f76e"
+ },
+ {
+  "path": "sc2.py",
+  "sha256_local": "ee2f76dea7e76b98b29f84f2bb7e6e1facb469ea15f2cd76edd1312d66ea6a2c",
+  "sha256_copied": "ee2f76dea7e76b98b29f84f2bb7e6e1facb469ea15f2cd76edd1312d66ea6a2c"
+ },
+ {
+  "path": "truth.py",
+  "sha256_local": "5e9bd4151c6b4d33652f68e78d8a30983289021b5929ac9d82622575ee270c04",
+  "sha256_copied": "5e9bd4151c6b4d33652f68e78d8a30983289021b5929ac9d82622575ee270c04"
+ }
+]
