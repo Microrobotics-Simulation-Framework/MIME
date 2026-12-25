@@ -1,0 +1,22 @@
+[
+ {
+  "path": "bf.py",
+  "sha256_local": "32ee115a194e94882c3201a92b873ec1aa598f8e6cd81eac1732932a42cc2135",
+  "sha256_copied": "32ee115a194e94882c3201a92b873ec1aa598f8e6cd81eac1732932a42cc2135"
+ },
+ {
+  "path": "fade2d.py",
+  "sha256_local": "4ffff201a3d5c635c95c7405b5a07eadc55c0bfd3c8cc89a57c247f4d3423d2a",
+  "sha256_copied": "4ffff201a3d5c635c95c7405b5a07eadc55c0bfd3c8cc89a57c247f4d3423d2a"
+ },
+ {
+  "path": "jump2d.py",
+  "sha256_local": "ec8620fddf7a7d991563528a06360032403fcacf1d08a3bceffed7c6db7c56a5",
+  "sha256_copied": "ec8620fddf7a7d991563528a06360032403fcacf1d08a3bceffed7c6db7c56a5"
+ },
+ {
+  "path": "motion2d.py",
+  "sha256_local": "cde371405f65a1ad3077bc6cfa5f83599b38e91380892ca1a2b4a8a9ccebdae4",
+  "sha256_copied": "cde371405f65a1ad3077bc6cfa5f83599b38e91380892ca1a2b4a8a9ccebdae4"
+ }
+]
