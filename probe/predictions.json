@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T04:07:50+00:00, committed before the probe ran: diag probe pwise-2b, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pwise",
+  "arms": {
+   "i_sl_0p001": "mkdir -p out && python pw.py out/i_sl_0p001.jsonl mot=sl g=0.001 h=1 arm=L:inf,P:inf,L:inf:3,L:inf:6,LA,P:2:1,P:2:2,P:3:3,P:4:4,P:6:6,L:2:2,L:3:3,L:4:4,L:6:6 shift=0,1,2 eig=1",
+   "e2": "mkdir -p out && python pw.py out/e2.jsonl mot=sq,sl g=0.1 h=1 arm=P:2:2,P:3:3,L:3:3 shift=-1,1 ox=0.137 doy=1e-3 eig=1 && python pw.py out/e2.jsonl mot=sq,sl g=0.1 h=1 arm=P:2:2,P:3:3,L:3:3 shift=-1,1 ox=0.137 doy=1e-5 eig=1 && python pw.py out/e2.jsonl mot=sq,sl g=0.1 h=1 arm=P:2:2,P:3:3,L:3:3 shift=-1,1 ox=0.137 doy=1e-7 eig=1"
+  },
+  "files": [
+   "pw.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "92864c4b8be568d71815768dbbd9dc91df3bd678c9b0701fe557f341d01501c5",
+   "seat_commit": "89f0217adccd5ac5e914be3aaeb132e79e0fa8bb",
+   "committed": "2026-12-25T04:06:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
