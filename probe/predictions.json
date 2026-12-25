@@ -1,0 +1,91 @@
+{
+ "written": "2026-12-25T01:57:22+00:00, committed before the probe ran: diag probe hcon-g, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "hcon",
+  "arms": {
+   "s10": "python press.py s10.json sig=.1 Hs=3 dt0=.03 grow_t=1.2 tend=5",
+   "s10h": "python press.py s10h.json sig=.1 Hs=3 dt0=.015 grow_t=1.1 tend=5",
+   "s10m": "python press.py s10m.json sig=.1 Hs=1 dt0=.03 grow_t=1.2 tend=5",
+   "s10f": "python press.py s10f.json sig=.1 Hs=3 dt0=.03 grow_t=1.2 tend=5 fgam=4",
+   "s10p": "python press.py s10p.json sig=.1 Hs=3 dt0=.03 grow_t=1.2 tend=5 rot=.35 ox=.7",
+   "s10q": "python press.py s10q.json sig=.1 Hs=3 dt0=.03 grow_t=1.2 tend=5 Q=0",
+   "s06": "python press.py s06.json sig=.06 Hs=3 dt0=.01 grow_t=1.2 tend=5",
+   "s06h": "python press.py s06h.json sig=.06 Hs=3 dt0=.005 grow_t=1.1 tend=5",
+   "s036": "python press.py s036.json sig=.036 Hs=3 dt0=.004 grow_t=1.2 tend=4",
+   "s022": "python press.py s022.json sig=.022 Hs=3 dt0=.0015 grow_t=1.2 tend=4",
+   "off": "python press.py off.json sig=.1 Hs=3 dt0=.03 grow_t=1.2 tend=5 law=off",
+   "offc": "python press.py offc.json sig=.1 Hs=3 dt0=.03 grow_t=1.2 tend=30 law=off K_film=2",
+   "offh": "python press.py offh.json sig=.1 Hs=3 dt0=.015 grow_t=1.1 tend=5 law=off",
+   "rel": "python press.py rel.json sig=.1 Hs=3 dt0=.03 grow_t=1.2 tend=12 release=4",
+   "hit0": "python press.py hit0.json sig=.1 Hs=3 dt0=.11 grow_t=1. mu=.0003 v0=.03 push=0 transport=0 tend=8",
+   "hit1": "python press.py hit1.json sig=.1 Hs=3 dt0=.11 grow_t=1. mu=.0003 v0=.03 push=0 transport=1 tend=8",
+   "l10": "python lub.py l10.json bR=.2 sig=.1 Hb=.03 dt0=.03 grow_t=1.2 tend=5",
+   "l10h": "python lub.py l10h.json bR=.2 sig=.1 Hb=.03 dt0=.015 grow_t=1.1 tend=5",
+   "l10f": "python lub.py l10f.json bR=.2 sig=.1 Hb=.015 dt0=.003 grow_t=1.03 tend=5",
+   "l06": "python lub.py l06.json bR=.2 sig=.06 Hb=.03 dt0=.01 grow_t=1.2 tend=5",
+   "l06f": "python lub.py l06f.json bR=.2 sig=.06 Hb=.015 dt0=.002 grow_t=1.05 tend=5",
+   "l036": "python lub.py l036.json bR=.2 sig=.036 Hb=.02 dt0=.004 grow_t=1.2 tend=4",
+   "l036f": "python lub.py l036f.json bR=.2 sig=.036 Hb=.01 dt0=.001 grow_t=1.05 tend=4",
+   "l022": "python lub.py l022.json bR=.2 sig=.022 Hb=.015 dt0=.0015 grow_t=1.2 tend=4",
+   "l022f": "python lub.py l022f.json bR=.2 sig=.022 Hb=.0075 dt0=.0004 grow_t=1.05 tend=4"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "con.py",
+   "fast.py",
+   "front.py",
+   "geo.py",
+   "law.py",
+   "lub.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "press.py",
+   "ref.py",
+   "soft.py",
+   "solve.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1435759d78820693cf8e87c7f23c174a46be379e59391a9cf72d18cf6e3b61be",
+   "seat_commit": "62488cc29ca0daa5d6e8ee4cfa873f9aab52fedb",
+   "committed": "2026-12-25T01:55:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
