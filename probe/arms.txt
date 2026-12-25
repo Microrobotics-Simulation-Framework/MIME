@@ -1,0 +1,8 @@
+f8s16
+f8s64
+g8s16
+g8s64
+f4s64
+h8s64
+k8s64
+touch
