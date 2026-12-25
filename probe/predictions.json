@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T00:11:33+00:00, committed before the probe ran: diag probe d1geo-g1, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "d1geo",
+  "arms": {
+   "two1": "mkdir -p out && python chk_geom.py two 0-1 out/two1.json plant"
+  },
+  "files": [
+   "cases.py",
+   "chk_geom.py",
+   "geom.py",
+   "parts.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ca78a3e2ef738c1c3658721d4c61e75e120ce676be0908ba17728b9f4b8ef7a5",
+   "seat_commit": "1fa324f8c76f00982fbab6c8eaf4ba8cb8e77da5",
+   "committed": "2026-12-25T00:11:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
