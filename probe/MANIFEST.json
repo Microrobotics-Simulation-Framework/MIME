@@ -1,0 +1,12 @@
+[
+ {
+  "path": "bc.py",
+  "sha256_local": "4cdb6ebc66736fb605113199172cecefc2b477524334d7bb5d08b72d9a169781",
+  "sha256_copied": "4cdb6ebc66736fb605113199172cecefc2b477524334d7bb5d08b72d9a169781"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "c3042c185f467d6deaaa9e76b332638365a243717756b8b6553c2b2078f86a4d",
+  "sha256_copied": "c3042c185f467d6deaaa9e76b332638365a243717756b8b6553c2b2078f86a4d"
+ }
+]
