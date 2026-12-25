@@ -1,0 +1,7 @@
+k0	python event.py o.json "box 0.1 1 2100 0 0.02 0.2"
+k1	python event.py o.json "box 0.01 1 2100 1 0.02 0.2"
+k2	python event.py o.json "chamber 0.01 1 2100 1 0.02 0.2"
+k3	python event.py o.json "pair 0.01 1 2100 0 0.02 0.2"
+k4	python event.py o.json "edge_0.05 0.01 1 2100 0 0.02 0.2"
+k5	python event.py o.json "box 0.01 1 2111 0 0.02 0.2"
+k6	python event.py o.json "comb 0.1 1 2100 0 0.02 0.2"
