@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25T16:05:27+00:00, committed before the probe ran: diag probe slima-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "slima",
+  "arms": {
+   "swing1-1p5": "python ex.py swing .1 1.5"
+  },
+  "files": [
+   "ex.py",
+   "sl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "df8350f3fb32283abfeab1ce6616df12df92b5d54d34a3b8e1a66d8bea8e7041",
+   "seat_commit": "e3edc6cbb5c11bd1e8f50d639ff48ed0e5c8e421",
+   "committed": "2026-12-25T16:04:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
