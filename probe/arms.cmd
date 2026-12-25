@@ -1,0 +1,12 @@
+t077	python fs.py out.jsonl tip 50 corner 15 1 -8.5 -5.5 1 ; python fs.py out.jsonl tip 50 corner 15 2 -12.5 -3 1
+t079	python fs.py out.jsonl tip 50 corner 15 3 -8.5 -5.5 2 ; python fs.py out.jsonl tip 50 corner 15 4 -12.5 -3 2
+t081	python fs.py out.jsonl tip 50 corner 15 5 -8.5 -5.5 3 ; python fs.py out.jsonl tip 50 corner 15 6 -12.5 -3 3
+t083	python fs.py out.jsonl tip 50 corner 15 7 -8.5 -5.5 4 ; python fs.py out.jsonl tip 50 corner 15 8 -12.5 -3 4
+t085	python fs.py out.jsonl tip 50 notch27 15 9 -8.5 -5.5 1 ; python fs.py out.jsonl tip 50 notch27 15 10 -12.5 -3 1
+t087	python fs.py out.jsonl tip 50 notch27 15 11 -8.5 -5.5 2 ; python fs.py out.jsonl tip 50 notch27 15 12 -12.5 -3 2
+t089	python fs.py out.jsonl tip 50 notch27 15 13 -8.5 -5.5 3 ; python fs.py out.jsonl tip 50 notch27 15 14 -12.5 -3 3
+t091	python fs.py out.jsonl tip 50 notch27 15 15 -8.5 -5.5 4 ; python fs.py out.jsonl tip 50 notch27 15 16 -12.5 -3 4
+t093	python fs.py out.jsonl tip 50 notch9 15 17 -8.5 -5.5 1 ; python fs.py out.jsonl tip 50 notch9 15 18 -12.5 -3 1
+t095	python fs.py out.jsonl tip 50 notch9 15 19 -8.5 -5.5 2 ; python fs.py out.jsonl tip 50 notch9 15 20 -12.5 -3 2
+t097	python fs.py out.jsonl tip 50 notch9 15 21 -8.5 -5.5 3 ; python fs.py out.jsonl tip 50 notch9 15 22 -12.5 -3 3
+t099	python fs.py out.jsonl tip 50 notch9 15 23 -8.5 -5.5 4 ; python fs.py out.jsonl tip 50 notch9 15 24 -12.5 -3 4
