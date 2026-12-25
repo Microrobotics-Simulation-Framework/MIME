@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-25T15:38:14+00:00, committed before the probe ran: diag probe cn4att-w, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "w0": "python why.py out.jsonl seed=835207 fine:1 box:1",
+   "w1": "python why.py out.jsonl seed=835207 count:ball*17,cap*17,box*17,plate*17,pair*17,vert*10,edge*5,nook*10,room*20,film*10,fine*6,levb*8,levc*4"
+  },
+  "files": [
+   "atk.py",
+   "boxrig.py",
+   "cases.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "jl.py",
+   "levels.py",
+   "own2.py",
+   "rigs.py",
+   "slots.py",
+   "space.py",
+   "tc.py",
+   "truth.py",
+   "two.py",
+   "wdisc.py",
+   "why.py",
+   "wslots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9aa55d40cd311d390c2bcb887df3ed197baa745da717eb36a8c130bae255895c",
+   "seat_commit": "47cae0b4b221cdbab15c27385584a5416f4c7c10",
+   "committed": "2026-12-25T15:37:46+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
