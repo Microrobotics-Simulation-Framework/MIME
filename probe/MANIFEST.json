@@ -1,0 +1,22 @@
+[
+ {
+  "path": "lev1d.py",
+  "sha256_local": "7aff2e6855465792d8dfb75f1f52e2b9e44a78c88af989bcb0fe6a1735da9fa2",
+  "sha256_copied": "7aff2e6855465792d8dfb75f1f52e2b9e44a78c88af989bcb0fe6a1735da9fa2"
+ },
+ {
+  "path": "t_dyn.py",
+  "sha256_local": "b1bb90c0ebc456d8e0ff5578838865250ad283e63fa6f37cdec6a3c3219e031a",
+  "sha256_copied": "b1bb90c0ebc456d8e0ff5578838865250ad283e63fa6f37cdec6a3c3219e031a"
+ },
+ {
+  "path": "t_proj.py",
+  "sha256_local": "e8f3b0701270b31ea0526bbadd7a79ca5e5205a684ce8bed973c14222e28ef85",
+  "sha256_copied": "e8f3b0701270b31ea0526bbadd7a79ca5e5205a684ce8bed973c14222e28ef85"
+ },
+ {
+  "path": "t_sliver.py",
+  "sha256_local": "47e3dcd12736b9aa130528f213035c81be1aab9a37e61e4bd53352f1d12b6af2",
+  "sha256_copied": "47e3dcd12736b9aa130528f213035c81be1aab9a37e61e4bd53352f1d12b6af2"
+ }
+]
