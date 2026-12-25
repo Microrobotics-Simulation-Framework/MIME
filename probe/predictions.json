@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T04:48:46+00:00, committed before the probe ran: diag probe etip-c, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "etip",
+  "arms": {
+   "E": "python run.py t32H1 tip 32 0.3 H 10 101 && python run.py t32Xf1 tip 32 0.3 Xf 6 101",
+   "F": "python run.py t16H3 tip 16 1e-3 H 24 103 && python run.py t16H0 tip 16 1 H 24 100 && python run.py t8H0 tip 8 1 H 40 100 && python run.py t8H2 tip 8 1e-2 H 40 102 && python run.py q16H path 16 0.3 H 0.37",
+   "G": "NQ=16 python run.py t16Xc1n16 tip 16 0.3 Xc 12 101 && NQ=16 python run.py t8Xc1n16 tip 8 0.3 Xc 20 101 && python run.py q16Xc path 16 0.3 Xc 0.37",
+   "H": "python run.py t8Xv1 tip 8 0.3 Xv 40 101 && python run.py t16Xv1 tip 16 0.3 Xv 12 101 && python run.py k8Xv1 kick 8 0.3 Xv 301 && python run.py q8Xv path 8 0.3 Xv 0.37 && python run.py q16Xv path 16 0.3 Xv 0.37",
+   "I": "python run.py t16Xc3 tip 16 1e-3 Xc 24 103 && python run.py t16Xc0 tip 16 1 Xc 24 100 && python run.py k16Xf1 kick 16 0.3 Xf 301 && python run.py k8H3 kick 8 1e-3 H 303 && python run.py k8Xc3 kick 8 1e-3 Xc 303"
+  },
+  "files": [
+   "et.py",
+   "geo.py",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9559cd1cb7b59d908b96ac8e483120261ed0ea6d638c9b8a849d6e776b635bc4",
+   "seat_commit": "654affc368d236988ef4517299ffed0ddc6db577",
+   "committed": "2026-12-25T04:48:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
