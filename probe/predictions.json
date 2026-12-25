@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-25T04:30:02+00:00, committed before the probe ran: diag probe oldatt-s2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sw",
+  "arms": {
+   "c-first": "python -B stepsw.py 1 v8 scan=60 part=30:60 first=1",
+   "c-cut": "python -B stepsw.py 1 v8,v12 scan=60 part=30:60 how=1"
+  },
+  "files": [
+   "cases25.py",
+   "front.py",
+   "geo.py",
+   "model.py",
+   "paths.py",
+   "place.py",
+   "solve.py",
+   "space.py",
+   "space1.py",
+   "stepsw.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d3e1d08bc077f8437d57f494ed08208a2550de22edf6e19237b89d746e899ab6",
+   "seat_commit": "221bb979a6ca99f71da7c5d300776c0b9bc244dd",
+   "committed": "2026-12-25T04:29:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
