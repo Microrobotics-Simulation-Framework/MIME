@@ -1,0 +1,8 @@
+capdisc
+capell
+capbox
+ptdisc
+ptell
+flat
+plate
+shut
