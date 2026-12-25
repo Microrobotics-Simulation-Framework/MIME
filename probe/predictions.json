@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T03:20:38+00:00, committed before the probe ran: diag probe z3att-me, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "z3att",
+  "arms": {
+   "tw3L4m1": "python za.py two '{\"n\":3,\"modes\":[0,1],\"L\":4,\"norm\":1}' tw3L4m1",
+   "tw4L4m0": "python za.py two '{\"n\":4,\"modes\":[0,1],\"L\":4,\"norm\":0}' tw4L4m0",
+   "tw4L4m1": "python za.py two '{\"n\":4,\"modes\":[0,1],\"L\":4,\"norm\":1}' tw4L4m1",
+   "tw3L6m1": "python za.py two '{\"n\":3,\"modes\":[0,1],\"L\":6,\"norm\":1}' tw3L6m1",
+   "tw3L6m0": "python za.py two '{\"n\":3,\"modes\":[0,1],\"L\":6,\"norm\":0}' tw3L6m0"
+  },
+  "files": [
+   "za.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2235298409233b5042a536adc61551372b4540e99bb3b45052f2e65721ef0d22",
+   "seat_commit": "7eed33d3479d4cb13b31c7821f9dd0a3f897a861",
+   "committed": "2026-12-25T03:11:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
