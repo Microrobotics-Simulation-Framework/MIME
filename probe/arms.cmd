@@ -1,0 +1,10 @@
+a00	python runr.py rest fir00x,fir10x,slr00x,slr10x,slr20x,edr06x,thr08x,clr08x,ror00x,por02x,mar04x,tir02x,tir12x,tir22x .5,.4
+a01	python runr.py rest fir01x,fir11x,slr01x,slr11x,slr21x,edr07x,thr09x,clr09x,ror01x,por03x,mar05x,tir03x,tir13x,tir23x .5,.4
+a02	python runr.py rest fir02x,fir12x,slr02x,slr12x,slr22x,thr00x,clr00x,bir00x,ror02x,por04x,mar06x,tir04x,tir14x .5,.4
+a03	python runr.py rest fir03x,fir13x,slr03x,slr13x,slr23x,thr01x,clr01x,bir01x,ror03x,por05x,mar07x,tir05x,tir15x .5,.4
+a04	python runr.py rest fir04x,fir14x,slr04x,slr14x,edr00x,thr02x,clr02x,bir02x,ror04x,por06x,mar08x,tir06x,tir16x .5,.4
+a05	python runr.py rest fir05x,fir15x,slr05x,slr15x,edr01x,thr03x,clr03x,bir03x,ror05x,por07x,mar09x,tir07x,tir17x .5,.4
+a06	python runr.py rest fir06x,fir16x,slr06x,slr16x,edr02x,thr04x,clr04x,bir04x,ror06x,mar00x,mar10x,tir08x,tir18x .5,.4
+a07	python runr.py rest fir07x,fir17x,slr07x,slr17x,edr03x,thr05x,clr05x,bir05x,ror07x,mar01x,mar11x,tir09x,tir19x .5,.4
+a08	python runr.py rest fir08x,fir18x,slr08x,slr18x,edr04x,thr06x,clr06x,bir06x,por00x,mar02x,tir00x,tir10x,tir20x .5,.4
+a09	python runr.py rest fir09x,fir19x,slr09x,slr19x,edr05x,thr07x,clr07x,bir07x,por01x,mar03x,tir01x,tir11x,tir21x .5,.4
