@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-25T02:31:32+00:00, committed before the probe ran: diag probe rowatt-b, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r3",
+  "arms": {
+   "bf15": "mkdir -p out && python -W ignore att3b.py f15 out/f15.json",
+   "bf03": "mkdir -p out && python -W ignore att3b.py f03 out/f03.json",
+   "bf02": "mkdir -p out && python -W ignore att3b.py f02 out/f02.json",
+   "bf10": "mkdir -p out && python -W ignore att3b.py f10 out/f10.json",
+   "bxa_z": "mkdir -p out && python -W ignore att3b.py xa_z out/xa_z.json",
+   "bxa_p3": "mkdir -p out && python -W ignore att3b.py xa_p3 out/xa_p3.json",
+   "bn8": "mkdir -p out && python -W ignore att3b.py n8 out/n8.json",
+   "bp7_0d03": "mkdir -p out && python -W ignore att3b.py p7_0.03 out/p7_0.03.json",
+   "bn17": "mkdir -p out && python -W ignore att3b.py n17 out/n17.json",
+   "bf00": "mkdir -p out && python -W ignore att3b.py f00 out/f00.json",
+   "bf05": "mkdir -p out && python -W ignore att3b.py f05 out/f05.json",
+   "bp0_0d03": "mkdir -p out && python -W ignore att3b.py p0_0.03 out/p0_0.03.json"
+  },
+  "files": [
+   "att3.py",
+   "att3b.py",
+   "disc.py",
+   "fresh.json",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "99edb4fc1db8404663d992b775a6f1a4f081175c9c5dff669c5ef852751c35e7",
+   "seat_commit": "1d6e94a669314f6e1a22beae8d4d5ea1d3ae036f",
+   "committed": "2026-12-25T02:31:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
