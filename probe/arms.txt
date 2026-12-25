@@ -1,0 +1,6 @@
+u-r-edge5
+u-r-edge10
+u-r-corner12
+u-e-edge5
+u-e-edge10
+u-e-corner12
