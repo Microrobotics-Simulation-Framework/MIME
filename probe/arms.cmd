@@ -1,0 +1,11 @@
+v30	python -W ignore adv.py out 369684 card1 30
+v46	python -W ignore adv.py out 369684 card1 46
+v06	python -W ignore adv.py out 369684 card1 6
+v56	python -W ignore adv.py out 369684 card1 56
+v47	python -W ignore adv.py out 369684 card1 47
+v28	python -W ignore adv.py out 369684 card1 28
+v01	python -W ignore adv.py out 369684 card1 1
+v10	python -W ignore adv.py out 369684 card1 10
+v19	python -W ignore adv.py out 369684 card1 19
+v11	python -W ignore adv.py out 369684 card1 11
+v4d	python -W ignore adv.py out 12220910 deep 4
