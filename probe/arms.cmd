@@ -1,0 +1,11 @@
+v0	mkdir -p out && python -W ignore run4.py out/slabs_05.jsonl slabs_05 oP5/F5/P5c/P5/fit 21000
+v1	mkdir -p out && python -W ignore run4.py out/slabs_1.jsonl slabs_1 oP5/F5/P5c/P5/fit 21000
+v2	mkdir -p out && python -W ignore run4.py out/slabs_lattice.jsonl slabs_lattice oP5/F5/P5c/P5/fit 21000
+v3	mkdir -p out && python -W ignore run4.py out/plate.jsonl plate oP5/F5/P5c/P5/fit 21000
+v4	mkdir -p out && python -W ignore run4.py out/plate_lattice.jsonl plate_lattice oP5/F5/P5c/P5/fit 21000
+v5	mkdir -p out && python -W ignore run4.py out/hole_4.jsonl hole_4 oP5/F5/P5c/P5/fit 21000
+v6	mkdir -p out && python -W ignore run4.py out/hole_2.jsonl hole_2 oP5/F5/P5c/P5/fit 21000
+v7	mkdir -p out && python -W ignore run4.py out/hole_ball.jsonl hole_ball oP5/F5/P5c/P5/fit 21000
+v8	mkdir -p out && python -W ignore run4.py out/fork_15.jsonl fork_15 oP5/F5/P5c/P5/fit 21000
+v9	mkdir -p out && python -W ignore run4.py out/strand_line.jsonl strand_line oP5/F5/P5c/P5/fit 21000
+v10	mkdir -p out && python -W ignore run4.py out/p264.jsonl p264 oP5/F5/P5c/P5/fit 21000
