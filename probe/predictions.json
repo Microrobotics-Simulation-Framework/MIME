@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-25T01:50:42+00:00, committed before the probe ran: diag probe fatt-fill, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fatt",
+  "arms": {
+   "a": "python fill3d.py 5 6",
+   "b": "python fill3d.py 7 6",
+   "c": "python fill3d.py 4 12 ; python fill3d.py 5 12",
+   "d": "python fill3d.py 5 6 40"
+  },
+  "files": [
+   "fill3d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9bb27761e5417b07f63fbfdf0c59eec5289ba7b8c467698b037a196302e1dbb9",
+   "seat_commit": "b87b434abff0ffa97cb106816987cbbebc6be3d1",
+   "committed": "2026-12-25T01:50:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
