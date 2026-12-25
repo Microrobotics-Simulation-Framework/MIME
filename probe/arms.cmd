@@ -1,0 +1,10 @@
+s_co6_0.001_1	mkdir -p out && python sens.py co6 0.001 1 out/s_co6_0.001_1.json
+s_co6_0.001_0.5	mkdir -p out && python sens.py co6 0.001 0.5 out/s_co6_0.001_0.5.json
+s_u52_0.01_1	mkdir -p out && python sens.py u52 0.01 1 out/s_u52_0.01_1.json
+s_u52_0.01_0.5	mkdir -p out && python sens.py u52 0.01 0.5 out/s_u52_0.01_0.5.json
+s_c2_0.001_1	mkdir -p out && python sens.py c2 0.001 1 out/s_c2_0.001_1.json
+s_c2_0.001_0.5	mkdir -p out && python sens.py c2 0.001 0.5 out/s_c2_0.001_0.5.json
+s_c3_0.01_1	mkdir -p out && python sens.py c3 0.01 1 out/s_c3_0.01_1.json
+s_c3_0.01_0.5	mkdir -p out && python sens.py c3 0.01 0.5 out/s_c3_0.01_0.5.json
+s_lid4_0.01_1	mkdir -p out && python sens.py lid4 0.01 1 out/s_lid4_0.01_1.json
+s_lid4_0.01_0.5	mkdir -p out && python sens.py lid4 0.01 0.5 out/s_lid4_0.01_0.5.json
