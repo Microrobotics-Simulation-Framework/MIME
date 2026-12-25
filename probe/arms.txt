@@ -1,0 +1,8 @@
+pa8
+pn8
+pn8o
+pa16
+pn16
+pn8f
+pa4
+pn4
