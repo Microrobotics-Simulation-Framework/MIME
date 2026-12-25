@@ -1,0 +1,14 @@
+d0	python -B run.py out/d0.jsonl deep 0 14
+d1	python -B run.py out/d1.jsonl deep 1 14
+d2	python -B run.py out/d2.jsonl deep 2 14
+d3	python -B run.py out/d3.jsonl deep 3 14
+d4	python -B run.py out/d4.jsonl deep 4 14
+d5	python -B run.py out/d5.jsonl deep 5 14
+d6	python -B run.py out/d6.jsonl deep 6 14
+d7	python -B run.py out/d7.jsonl deep 7 14
+d8	python -B run.py out/d8.jsonl deep 8 14
+d9	python -B run.py out/d9.jsonl deep 9 14
+d10	python -B run.py out/d10.jsonl deep 10 14
+d11	python -B run.py out/d11.jsonl deep 11 14
+d12	python -B run.py out/d12.jsonl deep 12 14
+d13	python -B run.py out/d13.jsonl deep 13 14
