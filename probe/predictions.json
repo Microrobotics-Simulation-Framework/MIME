@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-25T01:57:45+00:00, committed before the probe ran: diag probe iclose-s2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "iclose",
+  "arms": {
+   "p0": "python s2.py 0 out_p0.json",
+   "p1": "python s2.py 1 out_p1.json",
+   "p2": "python s2.py 2 out_p2.json",
+   "p3": "python s2.py 3 out_p3.json",
+   "p4": "python s2.py 4 out_p4.json",
+   "p5": "python s2.py 5 out_p5.json"
+  },
+  "files": [
+   "c2.py",
+   "s2.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "37c21c6f76a05c5da72bee55b95c033c1f40e194a7c0793bac50759f7d4fdf72",
+   "seat_commit": "704e031c7c707cf08bfb565842e7dcfbb616e887",
+   "committed": "2026-12-25T01:57:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
