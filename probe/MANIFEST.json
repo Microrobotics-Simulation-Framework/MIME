@@ -1,0 +1,17 @@
+[
+ {
+  "path": "arm.py",
+  "sha256_local": "336617ead91dc9f4be2820fec888090a3d7c34befee9303a7b6eea443a44a225",
+  "sha256_copied": "336617ead91dc9f4be2820fec888090a3d7c34befee9303a7b6eea443a44a225"
+ },
+ {
+  "path": "diagk.py",
+  "sha256_local": "83110c881cdcdb46e0274cf507b165dc55250e0f7d99327ec6b6ae30e76054bc",
+  "sha256_copied": "83110c881cdcdb46e0274cf507b165dc55250e0f7d99327ec6b6ae30e76054bc"
+ },
+ {
+  "path": "model.py",
+  "sha256_local": "b14789f083fe2c3c033661f4ab9f697048141c2b814be8fe74582e05c3b322d8",
+  "sha256_copied": "b14789f083fe2c3c033661f4ab9f697048141c2b814be8fe74582e05c3b322d8"
+ }
+]
