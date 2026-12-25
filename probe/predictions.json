@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-25T14:09:04+00:00, committed before the probe ran: diag probe side-e, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "e",
+  "arms": {
+   "k-100-0": "mkdir -p out && python run.py win side 0 1 100 Qk 4,7,10,13 1",
+   "k-100-1": "mkdir -p out && python run.py win side 1 1 100 Qk 4,7,10,13 1",
+   "k-100-20": "mkdir -p out && BIRTH=1 python run.py win side 20 1 100 Qk 4,7,10,13 1",
+   "k-100-21": "mkdir -p out && BIRTH=1 python run.py win side 21 1 100 Qk 4,7,10,13 1",
+   "k-1000-0": "mkdir -p out && python run.py win side 0 1 1000 Qk 4,7,10,13 1",
+   "k-1000-1": "mkdir -p out && python run.py win side 1 1 1000 Qk 4,7,10,13 1",
+   "k-1000-20": "mkdir -p out && BIRTH=1 python run.py win side 20 1 1000 Qk 4,7,10,13 1",
+   "k-1000-21": "mkdir -p out && BIRTH=1 python run.py win side 21 1 1000 Qk 4,7,10,13 1",
+   "rest": "mkdir -p out && python run.py step side 5 5 Qk,Qo 1"
+  },
+  "files": [
+   "bo.py",
+   "mo.py",
+   "run.py",
+   "sd.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c394d33b2d075c625dc4532e7be4b91a33a3044c165ed97ab9abbdc66a65dc22",
+   "seat_commit": "9fd5bb52fac1500cb595829e3a179a1ec954e701",
+   "committed": "2026-12-25T14:08:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
