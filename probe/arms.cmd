@@ -1,0 +1,12 @@
+ac0	python acc.py 0 2
+ac2	python acc.py 2 4
+ac4	python acc.py 4 6
+ac6	python acc.py 6 8
+ac8	python acc.py 8 10
+ac10	python acc.py 10 12
+ac12	python acc.py 12 14
+ac14	python acc.py 14 16
+ac16	python acc.py 16 18
+ac18	python acc.py 18 20
+ac20	python acc.py 20 22
+ac22	python acc.py 22 24
