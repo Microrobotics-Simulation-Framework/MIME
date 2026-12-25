@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-25T06:46:37+00:00, committed before the probe ran: diag probe sol3d-dbg2, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sol3d",
+  "arms": {
+   "dbg": "python sol3.py o1.json sweep 1 H0 f64 gen 2>&1 | head -3 ; python sol3.py o2.json sweep 0 H1 f64 gen 2>&1 | head -3 ; python sol3.py o3.json sweep 1e-6 H0 f32 x 2>&1 | head -2 ; python sol3.py o7.json sweep 1e-4 H1 f64 gen 2>&1 | tail -4 ; python sol3.py o4.json bend 0.3333333333333333 2>&1 | head -9 ; python ctl3.py o5.json spin 1e-4 2>&1 | head -2; python ctl3.py o6.json ref 2>&1 | head -2;  python sol3.py o8.json ref 2>&1 | head -2"
+  },
+  "files": [
+   "ctl3.py",
+   "sol3.py",
+   "top.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "977d9537b67a562c23fcbe7bfbb81dd3f81c508afac183a87408b15e75038198",
+   "seat_commit": "cb9dc4e1c4fa2cd694698638a8955f1dea52c311",
+   "committed": "2026-12-25T06:45:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
