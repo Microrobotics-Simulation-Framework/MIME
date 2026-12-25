@@ -1,0 +1,89 @@
+{
+ "written": "2026-12-25T06:32:38+00:00, committed before the probe ran: diag probe amove-p, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p00": "python pose.py a0,a14,a28 --name p00",
+   "p01": "python pose.py a1,a15,a29 --name p01",
+   "p02": "python pose.py a2,a16,a30 --name p02",
+   "p03": "python pose.py a3,a17,a31 --name p03",
+   "p04": "python pose.py a4,a18,a32 --name p04",
+   "p05": "python pose.py a5,a19,a33 --name p05",
+   "p06": "python pose.py a6,a20,a34 --name p06",
+   "p07": "python pose.py a7,a21,a35 --name p07",
+   "p08": "python pose.py a8,a22,a36 --name p08",
+   "p09": "python pose.py a9,a23,a37 --name p09",
+   "p10": "python pose.py a10,a24,a38 --name p10",
+   "p11": "python pose.py a11,a25,a39 --name p11",
+   "p12": "python pose.py a12,a26 --name p12",
+   "p13": "python pose.py a13,a27 --name p13"
+  },
+  "files": [
+   "bx.py",
+   "cases3.py",
+   "casetab.py",
+   "core.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "gcase.py",
+   "gs.py",
+   "lf.py",
+   "light.py",
+   "mass.py",
+   "mg.py",
+   "mot.py",
+   "pose.py",
+   "poses.py",
+   "refs.py",
+   "shape.py",
+   "solve.py",
+   "sp.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6ff4ba34387ed11d9d68c3db23f6d1572856c52a0fc2433ba4bf6b1d0b13c0b4",
+   "seat_commit": "9639260c52695f3d7213e40a5ba035b0b915639b",
+   "committed": "2026-12-25T06:13:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
