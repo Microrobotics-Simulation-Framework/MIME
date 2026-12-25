@@ -1,0 +1,22 @@
+[
+ {
+  "path": "cross.py",
+  "sha256_local": "341a436f3afe9a3ce43ae42481bd717823431959d41460249df19d763dc0c89c",
+  "sha256_copied": "341a436f3afe9a3ce43ae42481bd717823431959d41460249df19d763dc0c89c"
+ },
+ {
+  "path": "fmq.py",
+  "sha256_local": "d0a85e22b4f2cfd5f6864666517485866766b970d7e303a23746a1861a07a2c6",
+  "sha256_copied": "d0a85e22b4f2cfd5f6864666517485866766b970d7e303a23746a1861a07a2c6"
+ },
+ {
+  "path": "fx.py",
+  "sha256_local": "76fecc123c6a4c9be022f6f819b3dfc808680ab26f7d83abfa108cc1b69c0c99",
+  "sha256_copied": "76fecc123c6a4c9be022f6f819b3dfc808680ab26f7d83abfa108cc1b69c0c99"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "01b33832031567b7a12e3f16d6ed2b2f19a3df862850ee780cd171aaa905f46b",
+  "sha256_copied": "01b33832031567b7a12e3f16d6ed2b2f19a3df862850ee780cd171aaa905f46b"
+ }
+]
