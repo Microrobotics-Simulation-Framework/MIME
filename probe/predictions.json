@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-25T03:44:19+00:00, committed before the probe ran: diag probe bthroat-c2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bthroat",
+  "arms": {
+   "dd-face": "mkdir -p out && python conv.py out/c.jsonl dd:face 0.3,0.1,0.03,0.01 1,2,4,8,16",
+   "tt-face": "mkdir -p out && python conv.py out/c.jsonl tt:face 0.3,0.1,0.03,0.01 1,2,4,8,16",
+   "dw-face": "mkdir -p out && python conv.py out/c.jsonl dw:face 0.3,0.1,0.03,0.01 1,2,4,8,16",
+   "cw-face": "mkdir -p out && python conv.py out/c.jsonl cw:face 0.3,0.1,0.03,0.01 1,2,4,8,16",
+   "dd-cell": "mkdir -p out && python conv.py out/c.jsonl dd:cell 0.3,0.1,0.03,0.01 1,2,4,8,16",
+   "tt-cell": "mkdir -p out && python conv.py out/c.jsonl tt:cell 0.3,0.1,0.03,0.01 1,2,4,8,16"
+  },
+  "files": [
+   "bf.py",
+   "conv.py",
+   "t2d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "977093fdedd2542648fca3cd7f161505bf2f44466a0e9918788fe724fdb26f52",
+   "seat_commit": "d7b1f424783eef106312311ecc65dc27bcdf34cc",
+   "committed": "2026-12-25T03:43:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
