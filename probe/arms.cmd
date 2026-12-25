@@ -1,0 +1,11 @@
+sweep0	python -B run.py out/sweep0.jsonl sweep 0 5
+sweep1	python -B run.py out/sweep1.jsonl sweep 1 5
+sweep2	python -B run.py out/sweep2.jsonl sweep 2 5
+sweep3	python -B run.py out/sweep3.jsonl sweep 3 5
+sweep4	python -B run.py out/sweep4.jsonl sweep 4 5
+event0	python -B run.py out/event0.jsonl event 0 2
+event1	python -B run.py out/event1.jsonl event 1 2
+path0	python -B run.py out/path0.jsonl path 0 4
+path1	python -B run.py out/path1.jsonl path 1 4
+path2	python -B run.py out/path2.jsonl path 2 4
+path3	python -B run.py out/path3.jsonl path 3 4
