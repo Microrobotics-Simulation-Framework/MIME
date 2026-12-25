@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-25T11:21:13+00:00, committed before the probe ran: diag probe solf-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "solf",
+  "arms": {
+   "z0": "python fcase.py z0 case=rod dt=.04 T=.4,case=core ex=1 T=.4,case=twosoft T=.4,case=swim ex=1 T=.4,case=spin h=.05 H=.025 dt=.1 T=.4 && python fref.py z0r.json case=tail hf=.3 amax=.5 dt=.08 T=.8 && python acase.py z0k case=rod h=.5 H=.25 dt=.04 T=.2 && python joint.py z0j ratio=1e6 h=1 dt=.08 T=.4 && python bref.py z0b turns=.1 spt=30"
+  },
+  "files": [
+   "acase.py",
+   "bref.py",
+   "cases.json",
+   "fcase.py",
+   "flu.py",
+   "fref.py",
+   "geo.py",
+   "joint.py",
+   "law.py",
+   "one2.py",
+   "one2b.py",
+   "ref.py",
+   "reg.py",
+   "sf.py",
+   "shapes.py",
+   "solg.py",
+   "solid.py",
+   "two.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7f7e4abc70557991efbeb1f3b3ae79d3c6b4009c68e59afa7663321216bc69ad",
+   "seat_commit": "851e00e36ceafdbfd7253b7e0c742e62747d1115",
+   "committed": "2026-12-25T11:20:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
