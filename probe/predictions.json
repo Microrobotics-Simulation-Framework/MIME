@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-25T20:49:53+00:00, committed before the probe ran: diag probe r4up-q, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "q0": "mkdir -p out && python up.py out p266 a=8,8,12 b=12,12,16 tag=_q",
+   "q1": "mkdir -p out && python up.py out p080 a=8,8,12 b=12,12,16 tag=_q",
+   "q2": "mkdir -p out && python up.py out p116 a=8,8,12 b=12,12,16 tag=_q",
+   "q3": "mkdir -p out && python up.py out p056 a=8,8,12 b=12,12,16 tag=_q",
+   "q4": "mkdir -p out && python up.py out p318 a=8,8,12 b=12,12,16 tag=_q",
+   "q5": "mkdir -p out && python up.py out p051 a=8,8,12 b=12,12,16 tag=_q",
+   "q6": "mkdir -p out && python up.py out p092 a=8,8,12 b=12,12,16 tag=_q",
+   "q7": "mkdir -p out && python up.py out p197 a=8,8,12 b=12,12,16 tag=_q",
+   "q8": "mkdir -p out && python up.py out f96 set=poses_f.json a=8,8,12 b=12,12,16 tag=_q",
+   "q9": "mkdir -p out && python up.py out f94 set=poses_f.json a=8,8,12 b=12,12,16 tag=_q"
+  },
+  "files": [
+   "d3geo.py",
+   "dev.py",
+   "disc.py",
+   "geom.py",
+   "parts.py",
+   "pmark.py",
+   "poses.json",
+   "poses_f.json",
+   "rule3.py",
+   "table.json",
+   "up.py",
+   "upper3.py",
+   "wall3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0a0d0d7793af90c3da5c8463a5c0eee51f22522b1200150b278da07f66e34a02",
+   "seat_commit": "552b1784214e57f22539473549702e0fc16ad5b0",
+   "committed": "2026-12-25T20:49:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
