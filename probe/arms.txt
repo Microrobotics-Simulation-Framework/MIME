@@ -1,0 +1,14 @@
+p_0
+pr_0
+p_1
+pr_1
+p_2
+pr_2
+f_16
+f_8
+f_4
+f_2
+fr
+i_j2
+i_t2
+i_near1
