@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-25T16:24:09+00:00, committed before the probe ran: diag probe onef2-m, 32 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "onef2",
+  "arms": {
+   "shut-new-a": "python -W ignore mot.py shut 32,128 form=all mod=new",
+   "shut-new-b": "python -W ignore mot.py shut 512 form=all mod=new",
+   "shut-old-a": "python -W ignore mot.py shut 32,128 form=all mod=old",
+   "shut-old-b": "python -W ignore mot.py shut 512 form=all mod=old",
+   "close-new-a": "python -W ignore mot.py close 32,128 form=all mod=new",
+   "close-new-b": "python -W ignore mot.py close 512 form=all mod=new",
+   "close-old-a": "python -W ignore mot.py close 32,128 form=all mod=old",
+   "close-old-b": "python -W ignore mot.py close 512 form=all mod=old",
+   "plate-new-a": "python -W ignore mot.py plate 32,128 form=all mod=new",
+   "plate-new-b": "python -W ignore mot.py plate 512 form=all mod=new",
+   "plate-old-a": "python -W ignore mot.py plate 32,128 form=all mod=old",
+   "plate-old-b": "python -W ignore mot.py plate 512 form=all mod=old",
+   "box-new-a": "python -W ignore mot.py box 32,128 form=all mod=new",
+   "box-new-b": "python -W ignore mot.py box 512 form=all mod=new",
+   "box-old-a": "python -W ignore mot.py box 32,128 form=all mod=old",
+   "box-old-b": "python -W ignore mot.py box 512 form=all mod=old",
+   "tri-new-a": "python -W ignore mot.py tri 32,128 form=all mod=new",
+   "tri-new-b": "python -W ignore mot.py tri 512 form=all mod=new",
+   "tri-old-a": "python -W ignore mot.py tri 32,128 form=all mod=old",
+   "tri-old-b": "python -W ignore mot.py tri 512 form=all mod=old",
+   "gap-new-a": "python -W ignore mot.py gap 32,128 form=all mod=new",
+   "gap-new-b": "python -W ignore mot.py gap 512 form=all mod=new",
+   "gap-old-a": "python -W ignore mot.py gap 32,128 form=all mod=old",
+   "gap-old-b": "python -W ignore mot.py gap 512 form=all mod=old",
+   "shut-ox-new": "python -W ignore mot.py shut 32,128,512 form=all ox=0.15 L=.35 mod=new",
+   "shut-ox-old": "python -W ignore mot.py shut 32,128,512 form=all ox=0.15 L=.35 mod=old",
+   "shut-cr1": "python -W ignore mot.py shut 32,128,512 form=all CR=1 mod=new",
+   "plate-cr1": "python -W ignore mot.py plate 32,128,512 form=all CR=1 mod=new",
+   "box-cr1": "python -W ignore mot.py box 32,128,512 form=all CR=1 mod=new",
+   "tri-cr1": "python -W ignore mot.py tri 32,128,512 form=all CR=1 mod=new",
+   "shut-xtie": "python -W ignore mot.py shut 32,128,512 form=xtie mod=new",
+   "close-xtie": "python -W ignore mot.py close 32,128,512 form=xtie mod=new"
+  },
+  "files": [
+   "fref.py",
+   "geo.py",
+   "join.py",
+   "lcore.py",
+   "mot.py",
+   "one.py",
+   "onem.py",
+   "pq.py",
+   "pqm.py",
+   "scn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "273347761425b8d10ca11221aa43456b9320f57e4abb0a475cbb042f7a18e2e9",
+   "seat_commit": "02db830d11779fc4d14726b19203b7c4f535f2fb",
+   "committed": "2026-12-25T16:19:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
