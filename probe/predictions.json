@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-25T02:45:24+00:00, committed before the probe ran: diag probe hcon-n, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "hcon",
+  "arms": {
+   "q3a": "python press.py q3a.json sig=.1 Hs=3 dt0=.0075 grow_t=1.05 tend=3 qw=10",
+   "q3b": "python press.py q3b.json sig=.1 Hs=3 dt0=.0075 grow_t=1.05 tend=3 qw=100",
+   "q3c": "python press.py q3c.json sig=.1 Hs=3 dt0=.03 grow_t=1.2 tend=5 qw=100",
+   "q3d": "python press.py q3d.json sig=.1 Hs=3 dt0=.0075 grow_t=1.05 tend=3 qw=10000",
+   "q1a": "python press.py q1a.json sig=.1 Hs=1 dt0=.0075 grow_t=1.05 tend=3 qw=100",
+   "h05": "python press.py h05.json sig=.1 Hs=.5 dt0=.0075 grow_t=1.05 tend=2.5",
+   "l4": "python lub.py l4.json bR=.2 sig=.1 Hb=.02 dt0=.0075 grow_t=1.05 tend=3.5",
+   "Ls": "python sweep.py Ls.jsonl hold @grow=.2,Hb=.01,steps=8,K=6,bR=.05,start=1,tieh=.001,kappa=.01 sig=.01/.001/.0001",
+   "Lt": "python sweep.py Lt.jsonl hold @grow=.2,Hb=.01,steps=8,K=6,bR=.05,start=1,tieh=.001,kappa=.01,ox=.81,oy=.57 sig=.01/.001/.0001",
+   "Lu": "python sweep.py Lu.jsonl hold @grow=.2,Hb=.02,steps=30,K=6,bR=.05,tieh=.001,kappa=.01 sig=.01/.001",
+   "Ms": "python sweep.py Ms.jsonl ref @grow=.2,Hb=.01,bR=.05,mode=path,tie=1e-3 sig=.01/.001/.0001"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "con.py",
+   "fast.py",
+   "front.py",
+   "geo.py",
+   "hold.py",
+   "law.py",
+   "lub.py",
+   "model.py",
+   "motion.py",
+   "place.py",
+   "press.py",
+   "ref.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py",
+   "sweep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d03d649dcf6b41705f991c1e7d4584a1e2ceb6ce27b04639e9f1285348e50858",
+   "seat_commit": "cd7446c5b9e6c875626d138b54cc6496098c6ccd",
+   "committed": "2026-12-25T02:45:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
