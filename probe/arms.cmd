@@ -1,0 +1,9 @@
+k0	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@/side Z .5 .0001953125 1000 12 0 1@/top Z .5 .003125 100 12 0 1@" > log.txt
+k1	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@{'n':14}/side Z .5 .0001953125 1000 12 0 1@{'n':14}/top Z .5 .003125 100 12 0 1@{'n':14}" > log.txt
+k2	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@{'ridge':1e-12}/side Z .5 .0001953125 1000 12 0 1@{'ridge':1e-12}/top Z .5 .003125 100 12 0 1@{'ridge':1e-12}" > log.txt
+k3	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@{'ridge':1e-16}/side Z .5 .0001953125 1000 12 0 1@{'ridge':1e-16}/top Z .5 .003125 100 12 0 1@{'ridge':1e-16}" > log.txt
+k4	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@{'it':30}/side Z .5 .0001953125 1000 12 0 1@{'it':30}/top Z .5 .003125 100 12 0 1@{'it':30}" > log.txt
+k5	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@{'dense':9000}/side Z .5 .0001953125 1000 12 0 1@{'dense':9000}/top Z .5 .003125 100 12 0 1@{'dense':9000}" > log.txt
+k6	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@{'dense':9000,'drop':1e-22}/side Z .5 .0001953125 1000 12 0 1@{'dense':9000,'drop':1e-22}/top Z .5 .003125 100 12 0 1@{'dense':9000,'drop':1e-22}" > log.txt
+k7	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@{'dense':9000,'drop':1e-40}/side Z .5 .0001953125 1000 12 0 1@{'dense':9000,'drop':1e-40}/top Z .5 .003125 100 12 0 1@{'dense':9000,'drop':1e-40}" > log.txt
+k8	python motion.py mo.json "slide Z .5 .0001953125 100 12 0 1@{'ridge':1e-10,'it':0}/side Z .5 .0001953125 1000 12 0 1@{'ridge':1e-10,'it':0}/top Z .5 .003125 100 12 0 1@{'ridge':1e-10,'it':0}" > log.txt
