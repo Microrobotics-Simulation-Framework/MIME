@@ -1,0 +1,16 @@
+s3
+s4
+o4
+f3
+f3L4
+ell2
+ell3
+cap3
+box3
+ell4
+cap4
+box4
+ef3
+ef3L4
+tw3
+tw3L4
