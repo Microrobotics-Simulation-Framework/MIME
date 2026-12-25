@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-25T02:55:08+00:00, committed before the probe ran: diag probe refbi-c, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refbi",
+  "arms": {
+   "b1": "mkdir -p out && python run.py c_cube_free 4:2:1 6:2:1 8:2:1 5:2:2 7:2:2 6:2:3 8:2:3 && python run.py c_box_ball 4:2:1 6:2:1 8:2:1 5:2:2 7:2:2 8:2:2",
+   "b2": "mkdir -p out && python run.py c_ball_03 6:2:1 8:2:1 8:1.4:1 && python run.py c_ball_01 6:2:1 8:2:1 8:1.4:1 && python run.py c_ball_003 6:2:1 8:2:1 8:1.4:1",
+   "b3": "mkdir -p out && python run.py c_ball_001 6:2:1 8:2:1 8:1.4:1 9:1.4:1 && python run.py c_ball_0003 6:2:1 8:2:1 8:1.4:1 9:1.4:1",
+   "two1": "mkdir -p out && python run.py two_03_1 4:2:1 6:2:1 6:1.4:1 8:2:1 8:1.4:1 && python run.py two_01_1 4:2:1 6:2:1 6:1.4:1 8:2:1 8:1.4:1 && python run.py two_003_1 4:2:1 6:2:1 6:1.4:1 8:2:1 8:1.4:1 && python run.py two_001_1 4:2:1 6:2:1 6:1.4:1 8:2:1 8:1.4:1",
+   "pla": "mkdir -p out && python run.py plate_03_0 4:2:1 6:2:1 8:2:1 6:1.4:1 && python run.py plate_01_0 4:2:1 6:2:1 8:2:1 6:1.4:1",
+   "plb": "mkdir -p out && python run.py plate_003_0 4:2:1 6:2:1 8:2:1 6:1.4:1 && python run.py plate_001_0 4:2:1 6:2:1 8:2:1 6:1.4:1",
+   "mix": "mkdir -p out && python run.py mixed_03_0 4:2:1 6:2:1 8:2:1 6:1.4:1 && python run.py mixed_01_0 4:2:1 6:2:1 8:2:1 6:1.4:1 && python run.py mixed_003_0 4:2:1 6:2:1 8:2:1 6:1.4:1 && python run.py mixed_001_0 4:2:1 6:2:1 8:2:1 6:1.4:1",
+   "cc01": "mkdir -p out && python run.py c_2ball_01 6:2:1 8:2:1 8:1.4:1 && python run.py c_2cap_cross_01 6:2:1 8:2:1 6:1.4:1 6:2:2 && python run.py c_2cap_par_01 4:2:1 6:2:1 8:3:1 6:1.4:1",
+   "cc003": "mkdir -p out && python run.py c_2ball_003 6:2:1 8:2:1 8:1.4:1 && python run.py c_2cap_cross_003 6:2:1 8:2:1 6:1.4:1 6:2:2 && python run.py c_2cap_par_003 4:2:1 6:2:1 8:3:1 6:1.4:1",
+   "cc001": "mkdir -p out && python run.py c_2ball_001 6:2:1 8:2:1 8:1.4:1 && python run.py c_2cap_cross_001 6:2:1 8:2:1 6:1.4:1 6:2:2 && python run.py c_2cap_par_001 4:2:1 6:2:1 8:3:1 6:1.4:1",
+   "tube": "mkdir -p out && python run.py tube 4:2:1 6:2:1 8:2:1 6:2:2 && python run.py tube,rc=.9 6:2:1 8:2:1"
+  },
+  "files": [
+   "bi.py",
+   "run.py",
+   "scenes.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "837d824c13eefceb8d59198f3ce3d7428d80ec799af034214c1805dfa77e8644",
+   "seat_commit": "fa0119b51e97824b30da4d0414e9c07557f68eaa",
+   "committed": "2026-12-25T02:46:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
