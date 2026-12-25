@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-25T18:41:06+00:00, committed before the probe ran: diag probe r4pot-a1, 32 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p00": "python run1.py o.jsonl 'rest film-disc 1 A16 / rest film-disc 1 A22 / rest film-disc 1 W22 / rest film-disc 1 A24 / rest film-disc 1 A30 / rest film-disc 1 W30 / rest film-disc 1 A22 patch=2 / rest film-disc 1 A22 nq=6 / rest film-disc 1 A22 nq=14'",
+   "f00": "python run1.py o.jsonl 'rest film-disc .5 A16 / rest film-disc .5 A22 / rest film-disc .5 A30 / rest film-disc 1 A54 count=0 / rest film-disc .5 A54 count=0 nq=12'",
+   "p01": "python run1.py o.jsonl 'rest film-box 1 A16 / rest film-box 1 A22 / rest film-box 1 W22 / rest film-box 1 A24 / rest film-box 1 A30 / rest film-box 1 W30 / rest film-box 1 A22 patch=2 / rest film-box 1 A22 nq=6 / rest film-box 1 A22 nq=14'",
+   "f01": "python run1.py o.jsonl 'rest film-box .5 A16 / rest film-box .5 A22 / rest film-box .5 A30 / rest film-box 1 A54 count=0 / rest film-box .5 A54 count=0 nq=12'",
+   "p02": "python run1.py o.jsonl 'rest slot 1 A16 / rest slot 1 A22 / rest slot 1 W22 / rest slot 1 A24 / rest slot 1 A30 / rest slot 1 W30 / rest slot 1 A22 patch=2 / rest slot 1 A22 nq=6 / rest slot 1 A22 nq=14'",
+   "f02": "python run1.py o.jsonl 'rest slot .5 A16 / rest slot .5 A22 / rest slot .5 A30 / rest slot 1 A54 count=0 / rest slot .5 A54 count=0 nq=12'",
+   "p03": "python run1.py o.jsonl 'rest edge 1 A16 / rest edge 1 A22 / rest edge 1 W22 / rest edge 1 A24 / rest edge 1 A30 / rest edge 1 W30 / rest edge 1 A22 patch=2 / rest edge 1 A22 nq=6 / rest edge 1 A22 nq=14'",
+   "f03": "python run1.py o.jsonl 'rest edge .5 A16 / rest edge .5 A22 / rest edge .5 A30 / rest edge 1 A54 count=0 / rest edge .5 A54 count=0 nq=12'",
+   "p04": "python run1.py o.jsonl 'rest fins 1 A16 / rest fins 1 A22 / rest fins 1 W22 / rest fins 1 A24 / rest fins 1 A30 / rest fins 1 W30 / rest fins 1 A22 patch=2 / rest fins 1 A22 nq=6 / rest fins 1 A22 nq=14'",
+   "f04": "python run1.py o.jsonl 'rest fins .5 A16 / rest fins .5 A22 / rest fins .5 A30 / rest fins 1 A54 count=0 / rest fins .5 A54 count=0 nq=12'",
+   "p05": "python run1.py o.jsonl 'rest sealed 1 A16 / rest sealed 1 A22 / rest sealed 1 W22 / rest sealed 1 A24 / rest sealed 1 A30 / rest sealed 1 W30 / rest sealed 1 A22 patch=2 / rest sealed 1 A22 nq=6 / rest sealed 1 A22 nq=14'",
+   "f05": "python run1.py o.jsonl 'rest sealed .5 A16 / rest sealed .5 A22 / rest sealed .5 A30 / rest sealed 1 A54 count=0 / rest sealed .5 A54 count=0 nq=12'",
+   "p06": "python run1.py o.jsonl 'rest closing 1 A16 / rest closing 1 A22 / rest closing 1 W22 / rest closing 1 A24 / rest closing 1 A30 / rest closing 1 W30 / rest closing 1 A22 patch=2 / rest closing 1 A22 nq=6 / rest closing 1 A22 nq=14'",
+   "f06": "python run1.py o.jsonl 'rest closing .5 A16 / rest closing .5 A22 / rest closing .5 A30 / rest closing 1 A54 count=0 / rest closing .5 A54 count=0 nq=12'",
+   "p07": "python run1.py o.jsonl 'rest birth 1 A16 / rest birth 1 A22 / rest birth 1 W22 / rest birth 1 A24 / rest birth 1 A30 / rest birth 1 W30 / rest birth 1 A22 patch=2 / rest birth 1 A22 nq=6 / rest birth 1 A22 nq=14'",
+   "f07": "python run1.py o.jsonl 'rest birth .5 A16 / rest birth .5 A22 / rest birth .5 A30 / rest birth 1 A54 count=0 / rest birth .5 A54 count=0 nq=12'",
+   "p08": "python run1.py o.jsonl 'rest long 1 A16 / rest long 1 A22 / rest long 1 W22 / rest long 1 A24 / rest long 1 A30 / rest long 1 W30 / rest long 1 A22 patch=2 / rest long 1 A22 nq=6 / rest long 1 A22 nq=14'",
+   "f08": "python run1.py o.jsonl 'rest long .5 A16 / rest long .5 A22 / rest long .5 A30 / rest long 1 A54 count=0 / rest long .5 A54 count=0 nq=12'",
+   "p09": "python run1.py o.jsonl 'rest rotor 1 A16 / rest rotor 1 A22 / rest rotor 1 W22 / rest rotor 1 A24 / rest rotor 1 A30 / rest rotor 1 W30 / rest rotor 1 A22 patch=2 / rest rotor 1 A22 nq=6 / rest rotor 1 A22 nq=14'",
+   "f09": "python run1.py o.jsonl 'rest rotor .5 A16 / rest rotor .5 A22 / rest rotor .5 A30 / rest rotor 1 A54 count=0 / rest rotor .5 A54 count=0 nq=12'",
+   "p10": "python run1.py o.jsonl 'rest posts 1 A16 / rest posts 1 A22 / rest posts 1 W22 / rest posts 1 A24 / rest posts 1 A30 / rest posts 1 W30 / rest posts 1 A22 patch=2 / rest posts 1 A22 nq=6 / rest posts 1 A22 nq=14'",
+   "f10": "python run1.py o.jsonl 'rest posts .5 A16 / rest posts .5 A22 / rest posts .5 A30 / rest posts 1 A54 count=0 / rest posts .5 A54 count=0 nq=12'",
+   "p11": "python run1.py o.jsonl 'rest hole 1 A16 / rest hole 1 A22 / rest hole 1 W22 / rest hole 1 A24 / rest hole 1 A30 / rest hole 1 W30 / rest hole 1 A22 patch=2 / rest hole 1 A22 nq=6 / rest hole 1 A22 nq=14'",
+   "f11": "python run1.py o.jsonl 'rest hole .5 A16 / rest hole .5 A22 / rest hole .5 A30 / rest hole 1 A54 count=0 / rest hole .5 A54 count=0 nq=12'",
+   "p12": "python run1.py o.jsonl 'rest open 1 A16 / rest open 1 A22 / rest open 1 W22 / rest open 1 A24 / rest open 1 A30 / rest open 1 W30 / rest open 1 A22 patch=2 / rest open 1 A22 nq=6 / rest open 1 A22 nq=14'",
+   "f12": "python run1.py o.jsonl 'rest open .5 A16 / rest open .5 A22 / rest open .5 A30 / rest open 1 A54 count=0 / rest open .5 A54 count=0 nq=12'",
+   "p13": "python run1.py o.jsonl 'rest fall 1 A16 / rest fall 1 A22 / rest fall 1 W22 / rest fall 1 A24 / rest fall 1 A30 / rest fall 1 W30 / rest fall 1 A22 patch=2 / rest fall 1 A22 nq=6 / rest fall 1 A22 nq=14'",
+   "f13": "python run1.py o.jsonl 'rest fall .5 A16 / rest fall .5 A22 / rest fall .5 A30 / rest fall 1 A54 count=0 / rest fall .5 A54 count=0 nq=12'",
+   "m_edge": "python run1.py o.jsonl 'path edge 1 A22 0.1 4 every=1 / path edge 1 A22 0.01 4 every=1 / path edge 1 A22 0.001 4 every=1'",
+   "m_fall": "python run1.py o.jsonl 'path fall 1 A22 0.1 4 every=1 / path fall 1 A22 0.01 4 every=1 / path fall 1 A22 0.001 4 every=1'",
+   "m_rotor": "python run1.py o.jsonl 'path rotor 1 A22 0.1 4 every=1 / path rotor 1 A22 0.01 4 every=1 / path rotor 1 A22 0.001 4 every=1'",
+   "m_hole": "python run1.py o.jsonl 'path hole 1 A22 0.1 4 every=1 / path hole 1 A22 0.01 4 every=1 / path hole 1 A22 0.001 4 every=1'"
+  },
+  "files": [
+   "form.py",
+   "iface.py",
+   "kern.py",
+   "pot.py",
+   "run1.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "796ab1d31864a91e99137bb6e164e404c390ba4b5f7766eed52261ae331458fe",
+   "seat_commit": "44320ca1e22a4d05e909efa234fa3a5f64986ffb",
+   "committed": "2026-12-25T18:36:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
