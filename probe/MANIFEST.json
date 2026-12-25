@@ -1,0 +1,52 @@
+[
+ {
+  "path": "acc.py",
+  "sha256_local": "a7032565d61354fcf1ec788cc7554bc43df8aeb00132515ae22c0ecea472830b",
+  "sha256_copied": "a7032565d61354fcf1ec788cc7554bc43df8aeb00132515ae22c0ecea472830b"
+ },
+ {
+  "path": "cyc.py",
+  "sha256_local": "2dbabebd1cbfce176f4461db1a4ea63b06ebab06ce252a324d7182827fb88244",
+  "sha256_copied": "2dbabebd1cbfce176f4461db1a4ea63b06ebab06ce252a324d7182827fb88244"
+ },
+ {
+  "path": "ev.py",
+  "sha256_local": "44e51fdc51469fb27fb4e3530b91fd737daa760179c1901d28ef9663b2f3ae28",
+  "sha256_copied": "44e51fdc51469fb27fb4e3530b91fd737daa760179c1901d28ef9663b2f3ae28"
+ },
+ {
+  "path": "film.py",
+  "sha256_local": "d3cab9a0ce9865f81d3bf6117213a7b9423cedc1e89ccf2f93c4b9c3a8b22814",
+  "sha256_copied": "d3cab9a0ce9865f81d3bf6117213a7b9423cedc1e89ccf2f93c4b9c3a8b22814"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "2a2f9d7ef390493c5e4b028d91e8145918b7186ce8f650204f5baba2b547b551",
+  "sha256_copied": "2a2f9d7ef390493c5e4b028d91e8145918b7186ce8f650204f5baba2b547b551"
+ },
+ {
+  "path": "mot.py",
+  "sha256_local": "475ad285b002f0432ad6f1c1ea4c57b7f7b57e914aaf215e0e9b9b0f3bc22ab2",
+  "sha256_copied": "475ad285b002f0432ad6f1c1ea4c57b7f7b57e914aaf215e0e9b9b0f3bc22ab2"
+ },
+ {
+  "path": "one.py",
+  "sha256_local": "e43bcce8429393d8f0f17e08ed4a7f29a042ce55a0ae1bf755b257f56bc1136f",
+  "sha256_copied": "e43bcce8429393d8f0f17e08ed4a7f29a042ce55a0ae1bf755b257f56bc1136f"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "87447b945f191b11627d4eae71e99a2e8d82f97229db780fcf11ec61e6861a7c",
+  "sha256_copied": "87447b945f191b11627d4eae71e99a2e8d82f97229db780fcf11ec61e6861a7c"
+ },
+ {
+  "path": "seal.py",
+  "sha256_local": "a7cf25d4894218314eb7fabaa36a7460bd075126d83917b56af1334e3807dbe1",
+  "sha256_copied": "a7cf25d4894218314eb7fabaa36a7460bd075126d83917b56af1334e3807dbe1"
+ },
+ {
+  "path": "slot.py",
+  "sha256_local": "6a5e12a5eed44abc346d8c1dc3e3e5185715bf4046e9ca37887560f899e38ab0",
+  "sha256_copied": "6a5e12a5eed44abc346d8c1dc3e3e5185715bf4046e9ca37887560f899e38ab0"
+ }
+]
