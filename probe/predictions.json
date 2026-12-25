@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T02:32:34+00:00, committed before the probe ran: diag probe zatta-pass, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatta",
+  "arms": {
+   "pa8": "mkdir -p out && python mot.py --ninv 8 --sub 16 --cells 4.8 --pair 0.01 --cy -0.25 --start -0.30137 --kind herm --out out/pa8.jsonl",
+   "pn8": "mkdir -p out && python mot.py --ninv 8 --sub 16 --cells 4.8 --pair 0.01 --cy -0.25 --start -0.30137 --kind hermn --out out/pn8.jsonl",
+   "pn8o": "mkdir -p out && python mot.py --ninv 8 --sub 16 --cells 4.8 --pair 0.01 --cy -0.25 --start -0.30137 --kind hermn --x0 0.031 --y0 0.047 --out out/pn8o.jsonl",
+   "pa16": "mkdir -p out && python mot.py --ninv 16 --sub 8 --cells 9.6 --pair 0.01 --cy -0.25 --start -0.30137 --kind herm --out out/pa16.jsonl",
+   "pn16": "mkdir -p out && python mot.py --ninv 16 --sub 8 --cells 9.6 --pair 0.01 --cy -0.25 --start -0.30137 --kind hermn --out out/pn16.jsonl",
+   "pn8f": "mkdir -p out && python mot.py --ninv 8 --sub 64 --cells 4.8 --pair 0.01 --cy -0.25 --start -0.30137 --kind hermn --out out/pn8f.jsonl",
+   "pa4": "mkdir -p out && python mot.py --ninv 4 --sub 32 --cells 2.4 --pair 0.01 --cy -0.25 --start -0.30137 --kind herm --out out/pa4.jsonl",
+   "pn4": "mkdir -p out && python mot.py --ninv 4 --sub 32 --cells 2.4 --pair 0.01 --cy -0.25 --start -0.30137 --kind hermn --out out/pn4.jsonl"
+  },
+  "files": [
+   "mot.py",
+   "zc.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ef63817a01871b6e6af772eeb45ea1f6a674e8067a8828ed250528380e298024",
+   "seat_commit": "ed81b1e327ef08fa20373a2052d25261577e4bff",
+   "committed": "2026-12-25T02:28:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
