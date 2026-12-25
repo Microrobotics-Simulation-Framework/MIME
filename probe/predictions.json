@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T02:24:14+00:00, committed before the probe ran: diag probe zatta-sp3, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "zatta",
+  "arms": {
+   "p8n": "mkdir -p out && python sp3.py 8 none out/p8n.json",
+   "p8b": "mkdir -p out && python sp3.py 8 body out/p8b.json",
+   "p12n": "mkdir -p out && python sp3.py 12 none out/p12n.json",
+   "p12b": "mkdir -p out && python sp3.py 12 body out/p12b.json",
+   "p16n": "mkdir -p out && python sp3.py 16 none out/p16n.json",
+   "p16b": "mkdir -p out && python sp3.py 16 body out/p16b.json"
+  },
+  "files": [
+   "sp3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "87e400a2991ada2cf4215f5ed12b475b838fe6b69ca444f3b36de9317ab1a37f",
+   "seat_commit": "2b24ae53d4b6b541a9948682f753accfefb3e48c",
+   "committed": "2026-12-25T02:24:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
