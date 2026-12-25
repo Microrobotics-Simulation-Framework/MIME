@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-25T07:09:38+00:00, committed before the probe ran: diag probe sol3d-sw2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "sol3d",
+  "arms": {
+   "t-H0-10": "python sol3.py o32b.json sweep 10 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H0-1": "python sol3.py o32b.json sweep 1 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H0-1e-2": "python sol3.py o32b.json sweep 1e-2 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H0-1e-4": "python sol3.py o32b.json sweep 1e-4 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H0-1e-6": "python sol3.py o32b.json sweep 1e-6 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H0-1e-9": "python sol3.py o32b.json sweep 1e-9 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H0-1e-12": "python sol3.py o32b.json sweep 1e-12 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H0-0": "python sol3.py o32b.json sweep 0 H0 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H1-10": "python sol3.py o32b.json sweep 10 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H1-1": "python sol3.py o32b.json sweep 1 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H1-1e-2": "python sol3.py o32b.json sweep 1e-2 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H1-1e-4": "python sol3.py o32b.json sweep 1e-4 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H1-1e-6": "python sol3.py o32b.json sweep 1e-6 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H1-1e-9": "python sol3.py o32b.json sweep 1e-9 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H1-1e-12": "python sol3.py o32b.json sweep 1e-12 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt",
+   "t-H1-0": "python sol3.py o32b.json sweep 0 H1 f32 gen inf,1e8,1e6 > log32b.txt 2>&1 ; cat log32b.txt"
+  },
+  "files": [
+   "sol3.py",
+   "top.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fff6b220707c75d9e63b0f3fd0d099b0aca6976eab580e3d990bd811e56b0b6b",
+   "seat_commit": "13ed874d42559eefac01424911f7bfd03704e958",
+   "committed": "2026-12-25T07:08:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
