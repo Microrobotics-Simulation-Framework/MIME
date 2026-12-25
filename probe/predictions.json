@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-25T04:24:57+00:00, committed before the probe ran: diag probe s3face-7, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "s3face",
+  "arms": {
+   "w73a1": "python run.py ev seed=73 count=10 r=1 only=vertex faces=0,bw arc=1 always=1 es=1e-8,1e-6,1e-4 name=w",
+   "w74a1": "python run.py ev seed=74 count=10 r=1 only=vertex faces=0,bw arc=1 always=1 es=1e-8,1e-6,1e-4 name=w",
+   "w75a1": "python run.py ev seed=75 count=10 r=1 only=vertex faces=0,bw arc=1 always=1 es=1e-8,1e-6,1e-4 name=w",
+   "w75a0": "python run.py ev seed=75 count=10 r=1 only=vertex faces=0,bw arc=1 always=0 es=1e-8,1e-6,1e-4 name=w",
+   "w76a1": "python run.py ev seed=76 count=10 r=1 only=vertex faces=0,bw arc=1 always=1 es=1e-8,1e-6,1e-4 name=w",
+   "w76a0": "python run.py ev seed=76 count=10 r=1 only=vertex faces=0,bw arc=1 always=0 es=1e-8,1e-6,1e-4 name=w"
+  },
+  "files": [
+   "g2.py",
+   "g2m.py",
+   "run.py",
+   "run0.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0c0653673ad2ec173fc62862b8d556a37c426bd9938be33ee2e290a94e43825e",
+   "seat_commit": "80163ec5b3adbdca2516d760e1589dc7813cc622",
+   "committed": "2026-12-25T04:24:53+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
