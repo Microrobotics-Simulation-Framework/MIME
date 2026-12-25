@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-25T02:41:23+00:00, committed before the probe ran: diag probe i3d-n2, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "m2f1_0": "mkdir -p out && python c2.py out/m2f1_0.json flat:.1:-1e-1:A flat:.1:-1e-1:B flat:.1:-1e-1:K flat:.1:-1e-1:W flat:.1:-1e-1:X flat:.1:-1e-1:D flat:.1:-1e-6:A flat:.1:-1e-6:B flat:.1:-1e-6:K flat:.1:-1e-6:W flat:.1:-1e-6:X flat:.1:-1e-6:D flat:.1:1e-3:A flat:.1:1e-3:B flat:.1:1e-3:K flat:.1:1e-3:W flat:.1:1e-3:X flat:.1:1e-3:D flat:.1:-.761:A flat:.1:-.761:B flat:.1:-.761:K flat:.1:-.761:W flat:.1:-.761:X flat:.1:-.761:D",
+   "m2f1_1": "mkdir -p out && python c2.py out/m2f1_1.json flat:.1:-1e-2:A flat:.1:-1e-2:B flat:.1:-1e-2:K flat:.1:-1e-2:W flat:.1:-1e-2:X flat:.1:-1e-2:D flat:.1:0:A flat:.1:0:B flat:.1:0:K flat:.1:0:W flat:.1:0:X flat:.1:0:D flat:.1:1e-2:A flat:.1:1e-2:B flat:.1:1e-2:K flat:.1:1e-2:W flat:.1:1e-2:X flat:.1:1e-2:D",
+   "m2f1_2": "mkdir -p out && python c2.py out/m2f1_2.json flat:.1:-1e-3:A flat:.1:-1e-3:B flat:.1:-1e-3:K flat:.1:-1e-3:W flat:.1:-1e-3:X flat:.1:-1e-3:D flat:.1:1e-6:A flat:.1:1e-6:B flat:.1:1e-6:K flat:.1:1e-6:W flat:.1:1e-6:X flat:.1:1e-6:D flat:.1:1e-1:A flat:.1:1e-1:B flat:.1:1e-1:K flat:.1:1e-1:W flat:.1:1e-1:X flat:.1:1e-1:D",
+   "m2f1_3": "mkdir -p out && python c2.py out/m2f1_3.json flat:.1:-1e-4:A flat:.1:-1e-4:B flat:.1:-1e-4:K flat:.1:-1e-4:W flat:.1:-1e-4:X flat:.1:-1e-4:D flat:.1:1e-4:A flat:.1:1e-4:B flat:.1:1e-4:K flat:.1:1e-4:W flat:.1:1e-4:X flat:.1:1e-4:D flat:.1:-.283:A flat:.1:-.283:B flat:.1:-.283:K flat:.1:-.283:W flat:.1:-.283:X flat:.1:-.283:D",
+   "m2f03_0": "mkdir -p out && python c2.py out/m2f03_0.json flat:.03:-1e-1:A flat:.03:-1e-1:B flat:.03:-1e-1:K flat:.03:-1e-1:W flat:.03:-1e-1:X flat:.03:-1e-1:D flat:.03:-1e-6:A flat:.03:-1e-6:B flat:.03:-1e-6:K flat:.03:-1e-6:W flat:.03:-1e-6:X flat:.03:-1e-6:D flat:.03:1e-3:A flat:.03:1e-3:B flat:.03:1e-3:K flat:.03:1e-3:W flat:.03:1e-3:X flat:.03:1e-3:D flat:.03:-.761:A flat:.03:-.761:B flat:.03:-.761:K flat:.03:-.761:W flat:.03:-.761:X flat:.03:-.761:D",
+   "m2f03_1": "mkdir -p out && python c2.py out/m2f03_1.json flat:.03:-1e-2:A flat:.03:-1e-2:B flat:.03:-1e-2:K flat:.03:-1e-2:W flat:.03:-1e-2:X flat:.03:-1e-2:D flat:.03:0:A flat:.03:0:B flat:.03:0:K flat:.03:0:W flat:.03:0:X flat:.03:0:D flat:.03:1e-2:A flat:.03:1e-2:B flat:.03:1e-2:K flat:.03:1e-2:W flat:.03:1e-2:X flat:.03:1e-2:D",
+   "m2f03_2": "mkdir -p out && python c2.py out/m2f03_2.json flat:.03:-1e-3:A flat:.03:-1e-3:B flat:.03:-1e-3:K flat:.03:-1e-3:W flat:.03:-1e-3:X flat:.03:-1e-3:D flat:.03:1e-6:A flat:.03:1e-6:B flat:.03:1e-6:K flat:.03:1e-6:W flat:.03:1e-6:X flat:.03:1e-6:D flat:.03:1e-1:A flat:.03:1e-1:B flat:.03:1e-1:K flat:.03:1e-1:W flat:.03:1e-1:X flat:.03:1e-1:D",
+   "m2f03_3": "mkdir -p out && python c2.py out/m2f03_3.json flat:.03:-1e-4:A flat:.03:-1e-4:B flat:.03:-1e-4:K flat:.03:-1e-4:W flat:.03:-1e-4:X flat:.03:-1e-4:D flat:.03:1e-4:A flat:.03:1e-4:B flat:.03:1e-4:K flat:.03:1e-4:W flat:.03:1e-4:X flat:.03:1e-4:D flat:.03:-.283:A flat:.03:-.283:B flat:.03:-.283:K flat:.03:-.283:W flat:.03:-.283:X flat:.03:-.283:D",
+   "m2f01_0": "mkdir -p out && python c2.py out/m2f01_0.json flat:.01:-1e-1:A flat:.01:-1e-1:B flat:.01:-1e-1:K flat:.01:-1e-1:W flat:.01:-1e-1:X flat:.01:-1e-1:D flat:.01:-1e-6:A flat:.01:-1e-6:B flat:.01:-1e-6:K flat:.01:-1e-6:W flat:.01:-1e-6:X flat:.01:-1e-6:D flat:.01:1e-3:A flat:.01:1e-3:B flat:.01:1e-3:K flat:.01:1e-3:W flat:.01:1e-3:X flat:.01:1e-3:D flat:.01:-.761:A flat:.01:-.761:B flat:.01:-.761:K flat:.01:-.761:W flat:.01:-.761:X flat:.01:-.761:D",
+   "m2f01_1": "mkdir -p out && python c2.py out/m2f01_1.json flat:.01:-1e-2:A flat:.01:-1e-2:B flat:.01:-1e-2:K flat:.01:-1e-2:W flat:.01:-1e-2:X flat:.01:-1e-2:D flat:.01:0:A flat:.01:0:B flat:.01:0:K flat:.01:0:W flat:.01:0:X flat:.01:0:D flat:.01:1e-2:A flat:.01:1e-2:B flat:.01:1e-2:K flat:.01:1e-2:W flat:.01:1e-2:X flat:.01:1e-2:D",
+   "m2f01_2": "mkdir -p out && python c2.py out/m2f01_2.json flat:.01:-1e-3:A flat:.01:-1e-3:B flat:.01:-1e-3:K flat:.01:-1e-3:W flat:.01:-1e-3:X flat:.01:-1e-3:D flat:.01:1e-6:A flat:.01:1e-6:B flat:.01:1e-6:K flat:.01:1e-6:W flat:.01:1e-6:X flat:.01:1e-6:D flat:.01:1e-1:A flat:.01:1e-1:B flat:.01:1e-1:K flat:.01:1e-1:W flat:.01:1e-1:X flat:.01:1e-1:D",
+   "m2f01_3": "mkdir -p out && python c2.py out/m2f01_3.json flat:.01:-1e-4:A flat:.01:-1e-4:B flat:.01:-1e-4:K flat:.01:-1e-4:W flat:.01:-1e-4:X flat:.01:-1e-4:D flat:.01:1e-4:A flat:.01:1e-4:B flat:.01:1e-4:K flat:.01:1e-4:W flat:.01:1e-4:X flat:.01:1e-4:D flat:.01:-.283:A flat:.01:-.283:B flat:.01:-.283:K flat:.01:-.283:W flat:.01:-.283:X flat:.01:-.283:D",
+   "m2t1_0": "mkdir -p out && python c2.py out/m2t1_0.json tube:.1:-1e-1:A tube:.1:-1e-1:B tube:.1:-1e-1:K tube:.1:-1e-1:W tube:.1:-1e-1:X tube:.1:-1e-1:D tube:.1:-1e-6:A tube:.1:-1e-6:B tube:.1:-1e-6:K tube:.1:-1e-6:W tube:.1:-1e-6:X tube:.1:-1e-6:D tube:.1:1e-3:A tube:.1:1e-3:B tube:.1:1e-3:K tube:.1:1e-3:W tube:.1:1e-3:X tube:.1:1e-3:D tube:.1:-.761:A tube:.1:-.761:B tube:.1:-.761:K tube:.1:-.761:W tube:.1:-.761:X tube:.1:-.761:D",
+   "m2t1_1": "mkdir -p out && python c2.py out/m2t1_1.json tube:.1:-1e-2:A tube:.1:-1e-2:B tube:.1:-1e-2:K tube:.1:-1e-2:W tube:.1:-1e-2:X tube:.1:-1e-2:D tube:.1:0:A tube:.1:0:B tube:.1:0:K tube:.1:0:W tube:.1:0:X tube:.1:0:D tube:.1:1e-2:A tube:.1:1e-2:B tube:.1:1e-2:K tube:.1:1e-2:W tube:.1:1e-2:X tube:.1:1e-2:D",
+   "m2t1_2": "mkdir -p out && python c2.py out/m2t1_2.json tube:.1:-1e-3:A tube:.1:-1e-3:B tube:.1:-1e-3:K tube:.1:-1e-3:W tube:.1:-1e-3:X tube:.1:-1e-3:D tube:.1:1e-6:A tube:.1:1e-6:B tube:.1:1e-6:K tube:.1:1e-6:W tube:.1:1e-6:X tube:.1:1e-6:D tube:.1:1e-1:A tube:.1:1e-1:B tube:.1:1e-1:K tube:.1:1e-1:W tube:.1:1e-1:X tube:.1:1e-1:D",
+   "m2t1_3": "mkdir -p out && python c2.py out/m2t1_3.json tube:.1:-1e-4:A tube:.1:-1e-4:B tube:.1:-1e-4:K tube:.1:-1e-4:W tube:.1:-1e-4:X tube:.1:-1e-4:D tube:.1:1e-4:A tube:.1:1e-4:B tube:.1:1e-4:K tube:.1:1e-4:W tube:.1:1e-4:X tube:.1:1e-4:D tube:.1:-.283:A tube:.1:-.283:B tube:.1:-.283:K tube:.1:-.283:W tube:.1:-.283:X tube:.1:-.283:D",
+   "m2t03_0": "mkdir -p out && python c2.py out/m2t03_0.json tube:.03:-1e-1:A tube:.03:-1e-1:B tube:.03:-1e-1:K tube:.03:-1e-1:W tube:.03:-1e-1:X tube:.03:-1e-1:D tube:.03:-1e-6:A tube:.03:-1e-6:B tube:.03:-1e-6:K tube:.03:-1e-6:W tube:.03:-1e-6:X tube:.03:-1e-6:D tube:.03:1e-3:A tube:.03:1e-3:B tube:.03:1e-3:K tube:.03:1e-3:W tube:.03:1e-3:X tube:.03:1e-3:D tube:.03:-.761:A tube:.03:-.761:B tube:.03:-.761:K tube:.03:-.761:W tube:.03:-.761:X tube:.03:-.761:D",
+   "m2t03_1": "mkdir -p out && python c2.py out/m2t03_1.json tube:.03:-1e-2:A tube:.03:-1e-2:B tube:.03:-1e-2:K tube:.03:-1e-2:W tube:.03:-1e-2:X tube:.03:-1e-2:D tube:.03:0:A tube:.03:0:B tube:.03:0:K tube:.03:0:W tube:.03:0:X tube:.03:0:D tube:.03:1e-2:A tube:.03:1e-2:B tube:.03:1e-2:K tube:.03:1e-2:W tube:.03:1e-2:X tube:.03:1e-2:D",
+   "m2t03_2": "mkdir -p out && python c2.py out/m2t03_2.json tube:.03:-1e-3:A tube:.03:-1e-3:B tube:.03:-1e-3:K tube:.03:-1e-3:W tube:.03:-1e-3:X tube:.03:-1e-3:D tube:.03:1e-6:A tube:.03:1e-6:B tube:.03:1e-6:K tube:.03:1e-6:W tube:.03:1e-6:X tube:.03:1e-6:D tube:.03:1e-1:A tube:.03:1e-1:B tube:.03:1e-1:K tube:.03:1e-1:W tube:.03:1e-1:X tube:.03:1e-1:D",
+   "m2t03_3": "mkdir -p out && python c2.py out/m2t03_3.json tube:.03:-1e-4:A tube:.03:-1e-4:B tube:.03:-1e-4:K tube:.03:-1e-4:W tube:.03:-1e-4:X tube:.03:-1e-4:D tube:.03:1e-4:A tube:.03:1e-4:B tube:.03:1e-4:K tube:.03:1e-4:W tube:.03:1e-4:X tube:.03:1e-4:D tube:.03:-.283:A tube:.03:-.283:B tube:.03:-.283:K tube:.03:-.283:W tube:.03:-.283:X tube:.03:-.283:D",
+   "m2t01_0": "mkdir -p out && python c2.py out/m2t01_0.json tube:.01:-1e-1:A tube:.01:-1e-1:B tube:.01:-1e-1:K tube:.01:-1e-1:W tube:.01:-1e-1:X tube:.01:-1e-1:D tube:.01:-1e-6:A tube:.01:-1e-6:B tube:.01:-1e-6:K tube:.01:-1e-6:W tube:.01:-1e-6:X tube:.01:-1e-6:D tube:.01:1e-3:A tube:.01:1e-3:B tube:.01:1e-3:K tube:.01:1e-3:W tube:.01:1e-3:X tube:.01:1e-3:D tube:.01:-.761:A tube:.01:-.761:B tube:.01:-.761:K tube:.01:-.761:W tube:.01:-.761:X tube:.01:-.761:D",
+   "m2t01_1": "mkdir -p out && python c2.py out/m2t01_1.json tube:.01:-1e-2:A tube:.01:-1e-2:B tube:.01:-1e-2:K tube:.01:-1e-2:W tube:.01:-1e-2:X tube:.01:-1e-2:D tube:.01:0:A tube:.01:0:B tube:.01:0:K tube:.01:0:W tube:.01:0:X tube:.01:0:D tube:.01:1e-2:A tube:.01:1e-2:B tube:.01:1e-2:K tube:.01:1e-2:W tube:.01:1e-2:X tube:.01:1e-2:D",
+   "m2t01_2": "mkdir -p out && python c2.py out/m2t01_2.json tube:.01:-1e-3:A tube:.01:-1e-3:B tube:.01:-1e-3:K tube:.01:-1e-3:W tube:.01:-1e-3:X tube:.01:-1e-3:D tube:.01:1e-6:A tube:.01:1e-6:B tube:.01:1e-6:K tube:.01:1e-6:W tube:.01:1e-6:X tube:.01:1e-6:D tube:.01:1e-1:A tube:.01:1e-1:B tube:.01:1e-1:K tube:.01:1e-1:W tube:.01:1e-1:X tube:.01:1e-1:D",
+   "m2t01_3": "mkdir -p out && python c2.py out/m2t01_3.json tube:.01:-1e-4:A tube:.01:-1e-4:B tube:.01:-1e-4:K tube:.01:-1e-4:W tube:.01:-1e-4:X tube:.01:-1e-4:D tube:.01:1e-4:A tube:.01:1e-4:B tube:.01:1e-4:K tube:.01:1e-4:W tube:.01:1e-4:X tube:.01:1e-4:D tube:.01:-.283:A tube:.01:-.283:B tube:.01:-.283:K tube:.01:-.283:W tube:.01:-.283:X tube:.01:-.283:D"
+  },
+  "files": [
+   "c2.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "rigs.py",
+   "run3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8a4bf535b036f2e53be9daeadeccb393f15ce768cadd752a4e5a2c3495c3e0cb",
+   "seat_commit": "eef14f659cec3f2e43468e3bf505dd578179d002",
+   "committed": "2026-12-25T02:40:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
