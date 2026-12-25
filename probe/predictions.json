@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-25T03:03:09+00:00, committed before the probe ran: diag probe ascore3-ac2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "c2",
+  "arms": {
+   "r00": "python -W ignore sc2.py a1 3 ; python -W ignore sc2.py a2 3 ; python -W ignore sc2.py a3 3 ; python -W ignore sc2.py a4 3",
+   "r01": "python -W ignore sc2.py a5 3 ; python -W ignore sc2.py a6 3 ; python -W ignore sc2.py a7 3 ; python -W ignore sc2.py a8 3",
+   "r02": "python -W ignore sc2.py a9 3 ; python -W ignore sc2.py a10 3 ; python -W ignore sc2.py a11 3 ; python -W ignore sc2.py a12 3",
+   "r03": "python -W ignore sc2.py a13 3 ; python -W ignore sc2.py a14 3 ; python -W ignore sc2.py a15 3 ; python -W ignore sc2.py a16 3",
+   "r04": "python -W ignore sc2.py a17 3 ; python -W ignore sc2.py a18 3 ; python -W ignore sc2.py a19 3 ; python -W ignore sc2.py a20 3",
+   "r05": "python -W ignore sc2.py a21 3 ; python -W ignore sc2.py a22 3 ; python -W ignore sc2.py a23 3 ; python -W ignore sc2.py a24 3",
+   "r06": "python -W ignore sc2.py a25 3 ; python -W ignore sc2.py a26 3 ; python -W ignore sc2.py a27 3 ; python -W ignore sc2.py a28 3",
+   "r07": "python -W ignore sc2.py a29 3 ; python -W ignore sc2.py a30 3 ; python -W ignore sc2.py a31 3 ; python -W ignore sc2.py g0 3",
+   "r08": "python -W ignore sc2.py g1 3 ; python -W ignore sc2.py g2 3 ; python -W ignore sc2.py g3 3 ; python -W ignore sc2.py g4 3",
+   "r09": "python -W ignore sc2.py g5 3 ; python -W ignore sc2.py g6 3 ; python -W ignore sc2.py g7 3 ; python -W ignore sc2.py g8 3",
+   "r10": "python -W ignore sc2.py g9 3 ; python -W ignore sc2.py g10 3 ; python -W ignore sc2.py g11 3 ; python -W ignore sc2.py v0_3 3",
+   "r11": "python -W ignore sc2.py v0_6 3 ; python -W ignore sc2.py v0_9 3 ; python -W ignore sc2.py v1_3 3 ; python -W ignore sc2.py v1_6 3",
+   "r12": "python -W ignore sc2.py v1_9 3 ; python -W ignore sc2.py v2_3 3 ; python -W ignore sc2.py v2_6 3 ; python -W ignore sc2.py v2_9 3",
+   "r13": "python -W ignore sc2.py v3_3 3 ; python -W ignore sc2.py v3_6 3 ; python -W ignore sc2.py v3_9 3 ; python -W ignore sc2.py n8 3",
+   "r14": "python -W ignore sc2.py n11 3 ; python -W ignore sc2.py n17 3 ; python -W ignore sc2.py n19 3 ; python -W ignore sc2.py n21 3",
+   "r15": "python -W ignore sc2.py o7 3 ; python -W ignore sc2.py xa_z 3 ; python -W ignore sc2.py xe_m6 3 ; python -W ignore sc2.py xe_m9 3"
+  },
+  "files": [
+   "cas.py",
+   "cases3.py",
+   "casetab.py",
+   "corr.py",
+   "disc.py",
+   "geom.py",
+   "levels.py",
+   "loop.py",
+   "lp.py",
+   "sc2.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c65bc7119e168026426ff2914a4ff67d170399acf0fc94b11cdcb10f504be2e7",
+   "seat_commit": "eb82777a5df10aebb182150b800fec9cfad14816",
+   "committed": "2026-12-25T02:58:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
