@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-25T06:15:12+00:00, committed before the probe ran: diag probe curv3-d, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "curv3",
+  "arms": {
+   "fl_12": "python fan.py line 1 12",
+   "fl_24": "python fan.py line 1 24",
+   "fl_48": "python fan.py line 1 48",
+   "fp_24": "python fan.py point 1 24"
+  },
+  "files": [
+   "cvd.py",
+   "fan.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "625eb22c420b1de77df139e0cc7a7b91cf5f04028267f720fb760c6cb632fcb8",
+   "seat_commit": "e3040247aa68744987d68a8de8fb8f7cb9731659",
+   "committed": "2026-12-25T06:15:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
