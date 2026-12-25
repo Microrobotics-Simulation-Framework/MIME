@@ -1,0 +1,17 @@
+p00g03r4
+p03g03r4
+p06g03r4
+p07g03r4
+p12g03r4
+p00g01r4
+p03g01r4
+p14g01r4
+p00nofr4
+p03nofr4
+p06nofr4
+p07nofr4
+n8r4
+n11r4
+n17r4
+n19r4
+n21r4
