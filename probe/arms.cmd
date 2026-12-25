@@ -1,0 +1,10 @@
+gH	mkdir -p out && python run2d.py H out/H.jsonl
+gIabs	mkdir -p out && python run2d.py Iabs out/Iabs.jsonl
+gIex	mkdir -p out && python run2d.py Iex out/Iex.jsonl
+gJ	mkdir -p out && python run2d.py J out/J.jsonl
+gKabs	mkdir -p out && python run2d.py Kabs out/Kabs.jsonl
+gKex	mkdir -p out && python run2d.py Kex out/Kex.jsonl
+gKexr	mkdir -p out && python run2d.py Kexr out/Kexr.jsonl
+gKexc	mkdir -p out && python run2d.py Kexc out/Kexc.jsonl
+gKvol	mkdir -p out && python run2d.py Kvol out/Kvol.jsonl
+gKexrc	mkdir -p out && python run2d.py Kexrc out/Kexrc.jsonl
