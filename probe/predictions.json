@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-25T02:37:46+00:00, committed before the probe ran: diag probe ags2-y, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ags2",
+  "arms": {
+   "n11": "mkdir -p out && python arm.py out -z x:n11",
+   "fl1": "mkdir -p out && python floor.py out m:c:6:7",
+   "fl2": "mkdir -p out && python floor.py out m:f2:6:6",
+   "fl3": "mkdir -p out && python floor.py out f:48 && python floor.py out x:n8"
+  },
+  "files": [
+   "arm.py",
+   "boxrig.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "floor.py",
+   "gcases.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "poses.csv",
+   "ref.py",
+   "rigs.py",
+   "xcases.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0494fbf67f3b64b27db36458cf2f83951623df91f839377a7098928f7747e8fc",
+   "seat_commit": "521b34ce5a0fb6c36942a566e153497ed7f21442",
+   "committed": "2026-12-25T02:37:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
