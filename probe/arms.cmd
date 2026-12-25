@@ -1,0 +1,1 @@
+t0	mkdir -p out && python uni.py out/r.jsonl c=2,b=.007,n=8,steps=6,rule=LEV && python scen.py out/r.jsonl kol n=8,co=2,ns=4,rule=LEV && python scen.py out/r.jsonl rest n=12,ns=4,nu=4.5,rule=LEV && python scen.py out/r.jsonl tg n=8,ns=4,nu=1e-4,rule=LEV
