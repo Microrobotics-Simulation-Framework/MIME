@@ -1,0 +1,12 @@
+b13	timeout 1500 python sc2.py p13; timeout 1500 python sc2.py p38; timeout 1500 python sc2.py w3; timeout 1500 python sc2.py s4; true
+b14	timeout 1500 python sc2.py p14; timeout 1500 python sc2.py p39; timeout 1500 python sc2.py w4; timeout 1500 python sc2.py s5; true
+b15	timeout 1500 python sc2.py p15; timeout 1500 python sc2.py p40; timeout 1500 python sc2.py w5; timeout 1500 python sc2.py s6; true
+b16	timeout 1500 python sc2.py p16; timeout 1500 python sc2.py p41; timeout 1500 python sc2.py w6; timeout 1500 python sc2.py s7; true
+b17	timeout 1500 python sc2.py p17; timeout 1500 python sc2.py p42; timeout 1500 python sc2.py w7; timeout 1500 python sc2.py Kx.n8; true
+b18	timeout 1500 python sc2.py p18; timeout 1500 python sc2.py p43; timeout 1500 python sc2.py w8; timeout 1500 python sc2.py Kx.n11; true
+b19	timeout 1500 python sc2.py p19; timeout 1500 python sc2.py p44; timeout 1500 python sc2.py w9; timeout 1500 python sc2.py Kx.p7_0.03; true
+b20	timeout 1500 python sc2.py p20; timeout 1500 python sc2.py p45; timeout 1500 python sc2.py w10; timeout 1500 python sc2.py Kx.xa_z; true
+b21	timeout 1500 python sc2.py p21; timeout 1500 python sc2.py p46; timeout 1500 python sc2.py w11; timeout 1500 python sc2.py Kx.xa_p3; true
+b22	timeout 1500 python sc2.py p22; timeout 1500 python sc2.py p47; timeout 1500 python sc2.py b0; timeout 1500 python sc2.py Kx.xe_m6; true
+b23	timeout 1500 python sc2.py p23; timeout 1500 python sc2.py p48; timeout 1500 python sc2.py b1; timeout 1500 python sc2.py Kx.xe_m9; true
+b24	timeout 1500 python sc2.py p24; timeout 1500 python sc2.py p49; timeout 1500 python sc2.py b2; timeout 1500 python sc2.py Kf.48; true
