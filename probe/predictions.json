@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-25T19:51:38+00:00, committed before the probe ran: diag probe r4cell-p3, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "e1": "python -W ignore run.py out/p_E_0.1.json pts E 0.1 Q50 8:3:0.3:v 4:3:0.3 5:4:0.3 5:3:0.6 4:3:0.6 5:3:1 6:4:1",
+   "e01": "python -W ignore run.py out/p_E_0.01.json pts E 0.01 Q50 8:3:0.3:v 4:3:0.3 5:4:0.3 5:3:0.6 4:3:0.6 5:3:1 6:4:1",
+   "c1": "python -W ignore run.py out/p_C2_0.1.json pts C2 0.1 Q50 8:3:0.3:v 4:3:0.3 5:4:0.3 5:3:0.6 4:3:0.6 5:3:1 6:4:1",
+   "c01": "python -W ignore run.py out/p_C2_0.01.json pts C2 0.01 Q50 8:3:0.3:v 4:3:0.3 5:4:0.3 5:3:0.6 4:3:0.6 5:3:1 6:4:1"
+  },
+  "files": [
+   "cell3.py",
+   "run.py",
+   "run3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f83afaa02d2907b50497a03dbff63e5dfd4872dc178edf7d4caba270ef86ea8e",
+   "seat_commit": "8bfc79ac73f3d104faac99884ae26a55da5e96ba",
+   "committed": "2026-12-25T19:51:35+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
