@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-25T03:38:09+00:00, committed before the probe ran: diag probe asetup-2b, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "c0L5": "mkdir -p out && python -W ignore dset.py j0L5 --mode cmp --out out/cmp_j0L5.json; python -W ignore dset.py j1L5 --mode cmp --out out/cmp_j1L5.json",
+   "c2L5": "mkdir -p out && python -W ignore dset.py j2L5 --mode cmp --out out/cmp_j2L5.json",
+   "c0L7": "mkdir -p out && python -W ignore dset.py j0L7 --mode cmp --out out/cmp_j0L7.json",
+   "c1L7": "mkdir -p out && python -W ignore dset.py j1L7 --mode cmp --out out/cmp_j1L7.json",
+   "s0L3": "mkdir -p out && python -W ignore dset.py j0L3 --mode same --out out/same_j0L3.json; python -W ignore dset.py j1L5 --mode same --out out/same_j1L5.json",
+   "t7": "mkdir -p out && python -W ignore dset.py h0L7 --mode mem --trace 1 --steps 12 --form old --out out/trace_h0L7_old.json && python -W ignore dset.py h0L7 --mode mem --trace 1 --steps 12 --form new --out out/trace_h0L7_new.json; python -W ignore dset.py h0L3 --mode mem --steps 12 --plant 1e8 --trace 1 --out out/plant_h0L3.json"
+  },
+  "files": [
+   "bx.py",
+   "cases3.py",
+   "casesl.py",
+   "core.py",
+   "cset.py",
+   "dev.py",
+   "dev2.py",
+   "dg.py",
+   "dset.py",
+   "dv.py",
+   "f1.py",
+   "fc.py",
+   "fd.py",
+   "gs.py",
+   "lf.py",
+   "light.py",
+   "loc.py",
+   "mem.py",
+   "mg.py",
+   "mot.py",
+   "poses.py",
+   "refs.py",
+   "solve.py",
+   "sp.py",
+   "split.py",
+   "sysb.py",
+   "use.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c3e1d8296a53c4f49c8fcf93e6b7123575ed281f942a1d65a64447e0a9b57ee6",
+   "seat_commit": "719e15df0e8e3589d5681b57809d2bdb383fa9fe",
+   "committed": "2026-12-25T03:15:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
