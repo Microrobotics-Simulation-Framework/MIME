@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-26T15:04:30+00:00, committed before the probe ran: diag probe r5qua-a, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "c2": "python qs.py n=6,9,12 ds=2 ws=3 tag=chk",
+   "c2b": "python qs.py n=6,9,12,16 ds=2 ws=2 arms=s tag=chk",
+   "c5": "python qs.py n=6,9,12 ds=5 ws=3 arms=s tag=chk",
+   "f1": "python qs.py n=4,8 small={\"gap\":0.1} ds=2 film=none,elim,elimT mode=0 tag=film",
+   "f2": "python qs.py n=4,8 small={\"gap\":0.1} ds=2 film=joint,elim,elimT mode=2 tag=film",
+   "big": "python qs.py n=24 ds=2 ws=2 ang=35 axis=[1,2,3] tag=box"
+  },
+  "files": [
+   "geo.py",
+   "qs.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d6585dfefccd7be714c7dc1574b79b15671819b3856201fca89f7f388d911ea6",
+   "seat_commit": "e825dd33bf4c81cc6246100c7f8d5c1af7230edd",
+   "committed": "2026-12-26T14:59:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
