@@ -1,0 +1,92 @@
+{
+ "written": "2026-12-26T15:43:53+00:00, committed before the probe ran: diag probe r5qua-h, 40 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "sh0": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=0 wall=harm ds=3 film=none arms=n,s,c tag=kinds",
+   "bh0": "python qs2.py n=8,12,16 kinds=0 wall=harm ds=3 arms=n,s,c tag=kindsbox",
+   "sh1": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=1 wall=harm ds=3 film=none arms=n,s,c tag=kinds",
+   "bh1": "python qs2.py n=8,12,16 kinds=1 wall=harm ds=3 arms=n,s,c tag=kindsbox",
+   "sh2": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=2 wall=harm ds=3 film=none arms=n,s,c tag=kinds",
+   "sh4": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=4 wall=harm ds=3 film=none arms=n,s,c tag=kinds",
+   "bh4": "python qs2.py n=6,8,12 kinds=4 wall=harm ds=3 arms=n,s,c tag=kindsbox",
+   "sh8": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=8 wall=harm ds=3 film=none arms=n,s,c tag=kinds",
+   "sh3": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=3 wall=harm ds=3 film=none arms=n,s,c tag=kinds",
+   "sh5": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=5 wall=harm ds=3 film=none arms=n,s,c tag=kinds",
+   "sh7": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=7 wall=harm ds=3 film=none arms=n,s,c tag=kinds",
+   "fh0": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=0 wall=harm ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "fh1": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=1 wall=harm ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "fh2": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=2 wall=harm ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "fh4": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=4 wall=harm ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "fh7": "python qs2.py n=4 'small={\"gap\":0.1}' gap=0.1 kinds=7 wall=harm ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "wh1": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=1 wall=harm ds=3 w=3 ws=3 film=none arms=n,s tag=kinds",
+   "wh8": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=8 wall=harm ds=3 w=3 ws=3 film=none arms=n,s tag=kinds",
+   "wh4": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=4 wall=harm ds=3 w=3 ws=3 film=none arms=n,s tag=kinds",
+   "wh7": "python qs2.py n=4 'small={\"gap\":0.1}' gap=0.1 kinds=7 wall=harm ds=3 w=3 ws=3 film=none arms=n,s tag=kinds",
+   "sc0": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=0 wall=cut ds=3 film=none arms=n,s,c tag=kinds",
+   "bc0": "python qs2.py n=8,12,16 kinds=0 wall=cut ds=3 arms=n,s,c tag=kindsbox",
+   "sc1": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=1 wall=cut ds=3 film=none arms=n,s,c tag=kinds",
+   "bc1": "python qs2.py n=8,12,16 kinds=1 wall=cut ds=3 arms=n,s,c tag=kindsbox",
+   "sc2": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=2 wall=cut ds=3 film=none arms=n,s,c tag=kinds",
+   "sc4": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=4 wall=cut ds=3 film=none arms=n,s,c tag=kinds",
+   "bc4": "python qs2.py n=6,8,12 kinds=4 wall=cut ds=3 arms=n,s,c tag=kindsbox",
+   "sc8": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=8 wall=cut ds=3 film=none arms=n,s,c tag=kinds",
+   "sc3": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=3 wall=cut ds=3 film=none arms=n,s,c tag=kinds",
+   "sc5": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=5 wall=cut ds=3 film=none arms=n,s,c tag=kinds",
+   "sc7": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=7 wall=cut ds=3 film=none arms=n,s,c tag=kinds",
+   "fc0": "python qs2.py n=4,8,12,16 'small={\"gap\":0.1}' gap=0.1 kinds=0 wall=cut ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "fc1": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=1 wall=cut ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "fc2": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=2 wall=cut ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "fc4": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=4 wall=cut ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "fc7": "python qs2.py n=4 'small={\"gap\":0.1}' gap=0.1 kinds=7 wall=cut ds=3 film=elim mode=3 arms=n,s tag=kindsfilm",
+   "wc1": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=1 wall=cut ds=3 w=3 ws=3 film=none arms=n,s tag=kinds",
+   "wc8": "python qs2.py n=4,8,12 'small={\"gap\":0.1}' gap=0.1 kinds=8 wall=cut ds=3 w=3 ws=3 film=none arms=n,s tag=kinds",
+   "wc4": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=4 wall=cut ds=3 w=3 ws=3 film=none arms=n,s tag=kinds",
+   "wc7": "python qs2.py n=4 'small={\"gap\":0.1}' gap=0.1 kinds=7 wall=cut ds=3 w=3 ws=3 film=none arms=n,s tag=kinds"
+  },
+  "files": [
+   "geo2.py",
+   "qs2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6ce68d6583930b111dbd68bd3917899432130f589fa51e3434bdaa9ca52aec9c",
+   "seat_commit": "8987f5032e83861b1078ab68630fe646534c8696",
+   "committed": "2026-12-26T15:43:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
