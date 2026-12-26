@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-26T05:02:48+00:00, committed before the probe ran: diag probe r4shrk-r, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "Roc5a": "python go.py R o_c_.5 .5 200",
+   "Roc5b": "python go.py R o_c_.5 .4 200",
+   "Roc5c": "python go.py R o_c_.5 .5 400",
+   "Roc05a": "python go.py R o_c_.05 .5 200",
+   "Roc05b": "python go.py R o_c_.05 .4 200",
+   "Roc05c": "python go.py R o_c_.05 .5 400",
+   "Rof5a": "python go.py R o_f_.5 .5 200",
+   "Rof5b": "python go.py R o_f_.5 .4 200",
+   "Rof5c": "python go.py R o_f_.5 .5 400",
+   "Rof05a": "python go.py R o_f_.05 .5 200",
+   "Rof05b": "python go.py R o_f_.05 .4 200",
+   "Rof05c": "python go.py R o_f_.05 .5 400",
+   "Rxc5a": "python go.py R x_c_.5 .5 200",
+   "Rxc5b": "python go.py R x_c_.5 .4 200",
+   "Rxc5c": "python go.py R x_c_.5 .5 400",
+   "Rxc05a": "python go.py R x_c_.05 .5 200",
+   "Rxc05b": "python go.py R x_c_.05 .4 200",
+   "Rxc05c": "python go.py R x_c_.05 .5 400",
+   "Rxf05a": "python go.py R x_f_.05 .5 200",
+   "Rxf05b": "python go.py R x_f_.05 .4 200",
+   "Rxf05c": "python go.py R x_f_.05 .5 400"
+  },
+  "files": [
+   "cr.py",
+   "fem.py",
+   "go.py",
+   "iface.py",
+   "mf.py",
+   "ref.py",
+   "scn.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1fc67d9b839844584922a6640c1a5c9c116827a6b3254682d74b2d340e4d3fd0",
+   "seat_commit": "8c71c53511e4e18c9cef65e250fad0584c9558fc",
+   "committed": "2026-12-26T05:01:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
