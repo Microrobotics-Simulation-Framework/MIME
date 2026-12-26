@@ -1,0 +1,52 @@
+[
+ {
+  "path": "geom.py",
+  "sha256_local": "102781ddafbff40078e3c6bcc170466680360711108715fb103e412735ff4781",
+  "sha256_copied": "102781ddafbff40078e3c6bcc170466680360711108715fb103e412735ff4781"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f",
+  "sha256_copied": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f"
+ },
+ {
+  "path": "near.py",
+  "sha256_local": "b12d2ec5da65b1be43cadfdc88446d6baf1f006487e909b86e63f1a3c6671f6f",
+  "sha256_copied": "b12d2ec5da65b1be43cadfdc88446d6baf1f006487e909b86e63f1a3c6671f6f"
+ },
+ {
+  "path": "ref_disc.json",
+  "sha256_local": "6ebe4d3be7ad11ee2436e952ff33ca5f85f296ce3e4c9ac209f6f29da4b6efb2",
+  "sha256_copied": "6ebe4d3be7ad11ee2436e952ff33ca5f85f296ce3e4c9ac209f6f29da4b6efb2"
+ },
+ {
+  "path": "ref_level.json",
+  "sha256_local": "2a5a924198759f834d5e73e6b6aab258b3f9350f4078487db0dfe09cd3ea106f",
+  "sha256_copied": "2a5a924198759f834d5e73e6b6aab258b3f9350f4078487db0dfe09cd3ea106f"
+ },
+ {
+  "path": "ref_tilt.json",
+  "sha256_local": "56a56935d2d6045b04624559533b43939046c989f465dfae4cf4669575190d3e",
+  "sha256_copied": "56a56935d2d6045b04624559533b43939046c989f465dfae4cf4669575190d3e"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "4b9e04b2e071ec27b224268430230894cdde664e5fbde5c1b1640bdc8ad6ad58",
+  "sha256_copied": "4b9e04b2e071ec27b224268430230894cdde664e5fbde5c1b1640bdc8ad6ad58"
+ },
+ {
+  "path": "t1.py",
+  "sha256_local": "c9227778d8e988e7091332b15b2553666fd4518393f4a638733a18388ad58647",
+  "sha256_copied": "c9227778d8e988e7091332b15b2553666fd4518393f4a638733a18388ad58647"
+ },
+ {
+  "path": "tab.py",
+  "sha256_local": "c46dcce9a9cef63290b1e46482d8b7a110468aee3a32e2d6e800d95c2e5f1581",
+  "sha256_copied": "c46dcce9a9cef63290b1e46482d8b7a110468aee3a32e2d6e800d95c2e5f1581"
+ },
+ {
+  "path": "vel.py",
+  "sha256_local": "28273ecb16d3b8ead56f5d4992a34a8b888e2ec8c46f3f0d6d6f8a771d17cd01",
+  "sha256_copied": "28273ecb16d3b8ead56f5d4992a34a8b888e2ec8c46f3f0d6d6f8a771d17cd01"
+ }
+]
