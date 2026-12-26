@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-26T15:20:04+00:00, committed before the probe ran: diag probe r5qua-d, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t26-hs": "python qs.py n=8,12,16 ang=26.565 wall=harm ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "t26-hb": "python qs.py n=24 ang=26.565 wall=harm ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "t26-cs": "python qs.py n=8,12,16 ang=26.565 wall=cut ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "t26-cb": "python qs.py n=24 ang=26.565 wall=cut ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "t45-hs": "python qs.py n=8,12,16 ang=45 wall=harm ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "t45-hb": "python qs.py n=24 ang=45 wall=harm ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "t45-cs": "python qs.py n=8,12,16 ang=45 wall=cut ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "t45-cb": "python qs.py n=24 ang=45 wall=cut ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "gen-hs": "python qs.py n=8,12,16 ang=35 axis=[1,2,3] wall=harm ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "gen-hb": "python qs.py n=24 ang=35 axis=[1,2,3] wall=harm ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "gen-cs": "python qs.py n=8,12,16 ang=35 axis=[1,2,3] wall=cut ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "gen-cb": "python qs.py n=24 ang=35 axis=[1,2,3] wall=cut ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "st-hs": "python qs.py n=8,12,16 o=0.137 wall=harm ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "st-hb": "python qs.py n=24 o=0.137 wall=harm ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "st-cs": "python qs.py n=8,12,16 o=0.137 wall=cut ds=2 w=3 ws=3 arms=n,s,c tag=box3",
+   "st-cb": "python qs.py n=24 o=0.137 wall=cut ds=2 w=3 ws=3 arms=n,s,c tag=box3"
+  },
+  "files": [
+   "geo.py",
+   "qs.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "896ca473b8161fec62af978fd3bc76cdfdb45bcfd44e47e97c8100605ce8af9c",
+   "seat_commit": "891af2bcf1f8b5cba6d84e5a31b8ff9c2dda26c8",
+   "committed": "2026-12-26T15:20:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
