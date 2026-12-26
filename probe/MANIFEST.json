@@ -1,0 +1,22 @@
+[
+ {
+  "path": "auth.py",
+  "sha256_local": "4aeb5a9191814379a1862462adc65a863848bf1248f6f714ae1be6b653396e26",
+  "sha256_copied": "4aeb5a9191814379a1862462adc65a863848bf1248f6f714ae1be6b653396e26"
+ },
+ {
+  "path": "cut.py",
+  "sha256_local": "9819adfe1e22b05eb0841392432afb10b4c01bff8e2fdc458fa6c05c6bad4c08",
+  "sha256_copied": "9819adfe1e22b05eb0841392432afb10b4c01bff8e2fdc458fa6c05c6bad4c08"
+ },
+ {
+  "path": "sb.py",
+  "sha256_local": "88095e8836d7a0ac5e727c46fd6b048cd9c02b570781f53894363f4e7a79b8d2",
+  "sha256_copied": "88095e8836d7a0ac5e727c46fd6b048cd9c02b570781f53894363f4e7a79b8d2"
+ },
+ {
+  "path": "seam.py",
+  "sha256_local": "4d76900b840aefd6603d9e739c8dc8a16dc2a21b9319734e0ef82a4674e0fc94",
+  "sha256_copied": "4d76900b840aefd6603d9e739c8dc8a16dc2a21b9319734e0ef82a4674e0fc94"
+ }
+]

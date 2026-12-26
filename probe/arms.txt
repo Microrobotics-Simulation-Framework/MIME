@@ -1,0 +1,13 @@
+hs-d
+hsw-d
+hsb-d
+hsbw-d
+hsq-d
+hsqw-d
+hs-t
+hsqw-t
+au-hat-0
+au-hat-1
+au-p0-0
+au-p0-1
+cut
