@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-26T14:21:25+00:00, committed before the probe ran: diag probe r5add-e, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "c3": "python runs.py closing \"h=1.0,drop=1e-12,fine=1\" | tee c3.txt"
+  },
+  "files": [
+   "ring.py",
+   "runs.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "458e2b621f65b5c9484ce16dff003096950e47f3579b884168b51a501d9e979b",
+   "seat_commit": "fdd146cbafee62e2cf5ca45c7f67b78b58f43acb",
+   "committed": "2026-12-26T14:19:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
