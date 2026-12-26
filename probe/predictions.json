@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-26T00:19:36+00:00, committed before the probe ran: diag probe r4score2-m1, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a00": "python mrun.py 1591673979 mam06 1 1/1 ; python mrun.py 1591673979 thm00 1 1/1",
+   "a01": "python mrun.py 1591673979 mam00 1 1/1 ; python mrun.py 1591673979 slm03 1 1/1",
+   "a02": "python mrun.py 1591673979 rom03 1 1/1 ; python mrun.py 1591673979 bim02 1 1/1 ; python mrun.py 1591673979 clm05 1 1/1",
+   "a03": "python mrun.py 1591673979 clm02 1 1/1 ; python mrun.py 1591673979 clm00 1 1/1 ; python mrun.py 1591673979 rom05 1 1/1",
+   "a04": "python mrun.py 1591673979 bim05 1 1/1 ; python mrun.py 1591673979 slm02 1 1/1 ; python mrun.py 1591673979 fim01 1 1/1 ; python mrun.py 1591673979 thm05 1 1/1",
+   "a05": "python mrun.py 1591673979 edm03 1 1/1 ; python mrun.py 1591673979 bim04 1 1/1",
+   "l": "python mrun.py 1591673979 lom00 0 1/1"
+  },
+  "files": [
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "mine.py",
+   "mrun.py",
+   "pstat.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c5db52145469a3b4627764a63c08fdcbd23177f844790be823b1d9d56c042608",
+   "seat_commit": "07b22886c1982af0da981ca6d2dc30b3f79f0271",
+   "committed": "2026-12-26T00:19:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
