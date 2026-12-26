@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-26T04:50:26+00:00, committed before the probe ran: diag probe r4zmrk-dr, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r0": "python zrun.py path ref 11 bim00,thm03 .4",
+   "r1": "python zrun.py path ref 11 bim02,thm04 .4",
+   "r2": "python zrun.py path ref 11 bim03,thm05 .4",
+   "r3": "python zrun.py path ref 11 bim04,edm00 .4",
+   "r4": "python zrun.py path ref 11 bim06,edm01 .4",
+   "r5": "python zrun.py path ref 11 bim10,edm02 .4",
+   "r6": "python zrun.py path ref 11 bim14,fim00 .4",
+   "r7": "python zrun.py path ref 11 thm00,fim01 .4",
+   "r8": "python zrun.py path ref 11 thm01,clm00 .4",
+   "r9": "python zrun.py path ref 11 thm02,clm01 .4"
+  },
+  "files": [
+   "fem.py",
+   "genk.py",
+   "genlead.py",
+   "genold.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pl.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "shape.py",
+   "zl.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py",
+   "zrun.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9581265df74061115f7e2195e6ba442aae06acb876a117f87de938f00467891d",
+   "seat_commit": "8cbb3c3994fb8cbf8061709dca04f1fa59113161",
+   "committed": "2026-12-26T04:34:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
