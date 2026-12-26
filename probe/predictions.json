@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-26T19:41:28+00:00, committed before the probe ran: diag probe r5sco-r0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "s1": "python -W ignore refr.py 0,100,10000 p1,level:.1,corner3:1 ; python -W ignore refr.py 0 p0,level:.001 ; python -W ignore refm.py fall .45 3 ; python -W ignore refm.py free .45 3"
+  },
+  "files": [
+   "fem.py",
+   "films.py",
+   "fresh.py",
+   "iface.py",
+   "ref.py",
+   "refm.py",
+   "refr.py",
+   "scenes.py",
+   "seed.txt",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4942fbaff07198d18296c91ebeed86db377a06ff3b8399081a99eaf2c0ef2b63",
+   "seat_commit": "06be66004c99dd48ddcf4e1e08592f250f54adeb",
+   "committed": "2026-12-26T19:40:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
