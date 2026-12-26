@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-26T05:28:07+00:00, committed before the probe ran: diag probe r4zmrk-fr, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r00": "python zrun.py free ref 1415035277 Fbim00,Fedm00 .5,.4",
+   "r01": "python zrun.py free ref 1415035277 Fbim01,Fedm01 .5,.4",
+   "r02": "python zrun.py free ref 1415035277 Fbim02,Fedm02 .5,.4",
+   "r03": "python zrun.py free ref 1415035277 Fbim04,Ffim00 .5,.4",
+   "r04": "python zrun.py free ref 1415035277 Fbim06,Fclm00 .5,.4",
+   "r05": "python zrun.py free ref 1415035277 Fbim10,Fclm01 .5,.4",
+   "r06": "python zrun.py free ref 1415035277 Fbim14 .5,.4",
+   "r07": "python zrun.py free ref 1415035277 Fbim18 .5,.4",
+   "r08": "python zrun.py free ref 1415035277 Fbim22 .5,.4",
+   "r09": "python zrun.py free ref 1415035277 Fthm00 .5,.4",
+   "r10": "python zrun.py free ref 1415035277 Fthm02 .5,.4",
+   "r11": "python zrun.py free ref 1415035277 Fthm03 .5,.4",
+   "r12": "python zrun.py free ref 1415035277 Fthm05 .5,.4",
+   "r13": "python zrun.py free ref 1415035277 Fthm06 .5,.4"
+  },
+  "files": [
+   "fem.py",
+   "free_1415035277.json",
+   "genk.py",
+   "genlead.py",
+   "genold.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pl.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "shape.py",
+   "zl.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py",
+   "zrun.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.5,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "440cac33da05bfec113f9dfe4947c2bc87886532228fd48a0aa575e8d8d7fcb2",
+   "seat_commit": "c9a173d8afe6d479186dc60c2d68ae3e23a66037",
+   "committed": "2026-12-26T05:27:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
