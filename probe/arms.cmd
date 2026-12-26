@@ -1,0 +1,10 @@
+z0	python runm.py tir00i,tir09i,tir03xi anga,angb,angc,dama,damb
+z1	python runm.py tir00s,tir09s,tir03xs anga,angb,angc,dama,damb
+z2	python runm.py tir01i,tir11i,fir19i anga,angb,angc,dama,damb
+z3	python runm.py tir01s,tir11s,fir19s anga,angb,angc,dama,damb
+z4	python runm.py tir03i,tir12i,slr05i anga,angb,angc,dama,damb
+z5	python runm.py tir03s,tir12s,slr05s anga,angb,angc,dama,damb
+z6	python runm.py tir04i,tir13i,slr12i anga,angb,angc,dama,damb
+z7	python runm.py tir04s,tir13s,slr12s anga,angb,angc,dama,damb
+z8	python runm.py tir05i,tir15i,fir03i anga,angb,angc,dama,damb
+z9	python runm.py tir05s,tir15s,fir03s anga,angb,angc,dama,damb
