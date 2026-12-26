@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-26T19:29:34+00:00, committed before the probe ran: diag probe r5std-6, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5std_k_una": "python s3.py una.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 lev=2 n=3 smin=.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0",
+   "r5std_k_unb": "python s3.py unb.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 lev=2 n=4 smin=.025 rows=massi max=130 ek=1e-8 er=1e-8 cut=0",
+   "r5std_k_unc": "python s3.py unc.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 lev=2 n=4 smin=.0125 rows=massi max=130 ek=1e-8 er=1e-8 cut=0",
+   "r5std_k_uea": "python s3.py uea.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 lev=2 n=3 smin=.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 edge=1",
+   "r5std_k_ueb": "python s3.py ueb.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 lev=2 n=4 smin=.025 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 edge=1",
+   "r5std_k_uec": "python s3.py uec.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 lev=2 n=4 smin=.0125 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 edge=1",
+   "r5std_k_vna": "python s3.py vna.json L=2 bodies=1,1,.35,.5,.5,.5,0,0 org=1,1,.05 lev=3 n=3 smin=.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0",
+   "r5std_k_vnb": "python s3.py vnb.json L=2 bodies=1,1,.35,.5,.5,.5,0,0 org=1,1,.05 lev=3 n=4 smin=.025 rows=massi max=130 ek=1e-8 er=1e-8 cut=0",
+   "r5std_k_vnc": "python s3.py vnc.json L=2 bodies=1,1,.35,.5,.5,.5,0,0 org=1,1,.05 lev=3 n=4 smin=.0125 rows=massi max=130 ek=1e-8 er=1e-8 cut=0",
+   "r5std_k_vea": "python s3.py vea.json L=2 bodies=1,1,.35,.5,.5,.5,0,0 org=1,1,.05 lev=3 n=3 smin=.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 edge=1",
+   "r5std_k_veb": "python s3.py veb.json L=2 bodies=1,1,.35,.5,.5,.5,0,0 org=1,1,.05 lev=3 n=4 smin=.025 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 edge=1",
+   "r5std_k_vec": "python s3.py vec.json L=2 bodies=1,1,.35,.5,.5,.5,0,0 org=1,1,.05 lev=3 n=4 smin=.0125 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 edge=1"
+  },
+  "files": [
+   "f3.py",
+   "f4.py",
+   "s3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "839f0866711212ab8ad4890fa126b158d661c82e749a6bef4a8e48f6abc113de",
+   "seat_commit": "f7787e8c552f4dd867ff6d306a7cff20497a26ff",
+   "committed": "2026-12-26T19:29:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
