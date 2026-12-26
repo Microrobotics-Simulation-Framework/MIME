@@ -1,0 +1,16 @@
+a5p2
+a5p3
+a5m2
+a5m3
+a5g1
+a5g2
+a5g3
+a5x
+b5p2
+b5p3
+b5m2
+b5m3
+b5g1
+b5g2
+b5g3
+b5x
