@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-26T02:34:34+00:00, committed before the probe ran: diag probe r4tron-3, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "hpeda": "python trun.py p eda 100 1 1,0 .5",
+   "hpbia": "python trun.py p bia 100 1 1,0 .5",
+   "hproa": "python trun.py p roa 100 1 1,0 .5",
+   "hptwb": "python trun.py p twb 100 1 1,0 .5",
+   "hzeda": "python trun.py z eda 100 1 1,0 .5",
+   "hzbia": "python trun.py z bia 100 1 1,0 .5",
+   "hzroa": "python trun.py z roa 100 1 1,0 .5",
+   "hztwb": "python trun.py z twb 100 1 1,0 .5"
+  },
+  "files": [
+   "fem.py",
+   "gen.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "minet.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "run.py",
+   "shape.py",
+   "trun.py",
+   "tscene.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "aca43015e27bab53e95a5f3484b8f58b36dac2d063c8eb732816feba424d3928",
+   "seat_commit": "1993beaf8823c3f70e97d7615f9e4f154c3a02a4",
+   "committed": "2026-12-26T02:34:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
