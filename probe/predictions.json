@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-26T01:01:51+00:00, committed before the probe ran: diag probe r4cnsc-w, 30 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "wbase": "python sw.py wbase.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none",
+   "wstart": "python sw.py wstart.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=start",
+   "wend": "python sw.py wend.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=end",
+   "wnosh": "python sw.py wnosh.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=noslip",
+   "wg8": "python sw.py wg8.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=g.125",
+   "wg4": "python sw.py wg4.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=g.25",
+   "wg2": "python sw.py wg2.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=g.5",
+   "wth1": "python sw.py wth1.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none th=1",
+   "wacc0": "python sw.py wacc0.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none acc=0 itmax=200",
+   "wheld": "python sw.py wheld.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none clamp=2",
+   "wdt2": "python sw.py wdt2.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none dtmax=.035 grow_t=1.15",
+   "wdt4": "python sw.py wdt4.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none dt0=.0025 dtmax=.0175 grow_t=1.07",
+   "wdt8": "python sw.py wdt8.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none dt0=.001 dtmax=.00875 grow_t=1.04",
+   "wang": "python sw.py wang.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none ang=.05",
+   "wfine": "python sw.py wfine.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none grow=.3 Hs=5 Hbmax=.1 Hmax=.12",
+   "wm4": "python sw.py wm4.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none m=4",
+   "wendg2": "python sw.py wendg2.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=end sw=g.5 th=1",
+   "wreach": "python sw.py wreach.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 tend=0.8 sw=none reach=.4",
+   "xbase": "python sw.py xbase.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 tend=1.6 sw=none",
+   "xg2": "python sw.py xg2.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 tend=1.6 sw=g.5",
+   "xstart": "python sw.py xstart.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 tend=1.6 sw=start",
+   "xheld": "python sw.py xheld.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 tend=1.6 sw=none clamp=2",
+   "xdt4": "python sw.py xdt4.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 tend=1.6 sw=none dt0=.0025 dtmax=.0175 grow_t=1.07",
+   "xend": "python sw.py xend.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 tend=1.6 sw=end",
+   "ybase": "python sw.py ybase.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.3 bR=0.09931 sig=0.07219 g0d=0.7149 p0r=8.424 nu=0.3669 G=1.022 mu=0.9226 R2=9.595 G2=2.137 tend=1.6 kind=two Hmax=.15 sw=none",
+   "yg2": "python sw.py yg2.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.3 bR=0.09931 sig=0.07219 g0d=0.7149 p0r=8.424 nu=0.3669 G=1.022 mu=0.9226 R2=9.595 G2=2.137 tend=1.6 kind=two Hmax=.15 sw=g.5",
+   "ystart": "python sw.py ystart.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.3 bR=0.09931 sig=0.07219 g0d=0.7149 p0r=8.424 nu=0.3669 G=1.022 mu=0.9226 R2=9.595 G2=2.137 tend=1.6 kind=two Hmax=.15 sw=start",
+   "yend": "python sw.py yend.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.3 bR=0.09931 sig=0.07219 g0d=0.7149 p0r=8.424 nu=0.3669 G=1.022 mu=0.9226 R2=9.595 G2=2.137 tend=1.6 kind=two Hmax=.15 sw=end",
+   "qc1": "python sw.py qc1.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.3 bR=0.1406 sig=0.08181 g0d=0.7814 p0r=7.468 nu=0.2497 G=1.076 mu=1.405 tend=2.4 sw=mu9",
+   "qc3": "python sw.py qc3.json budget=2900 log=1 th=0 dt0=.005 grow_t=1.2 dtmax=.1 grow=.3 bR=0.06654 sig=0.08954 g0d=1.197 p0r=10.22 nu=0.3789 G=1.322 mu=1.301 tend=2.4 sw=mu9"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "con.py",
+   "el.py",
+   "film1.py",
+   "front.py",
+   "geo.py",
+   "lat.py",
+   "law.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "run6.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py",
+   "sw.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ce87099c5fc368b0325aabcf2bc3e3a08d6fb4a6e706719bc5b31f602da13747",
+   "seat_commit": "275f2fca0b879ce88223ed5b07c60f46e245a23f",
+   "committed": "2026-12-26T01:01:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
