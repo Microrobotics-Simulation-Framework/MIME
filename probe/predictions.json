@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-26T00:32:40+00:00, committed before the probe ran: diag probe r4zgap-rf, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r",
+  "arms": {
+   "e00": "python runr.py rest tir00y,tir10y,tir20y,slr02y 0.4,0.5",
+   "e01": "python runr.py rest tir01y,tir11y,tir21y,slr03y 0.4,0.5",
+   "e02": "python runr.py rest tir02y,tir12y,tir22y,slr04y 0.4,0.5",
+   "e03": "python runr.py rest tir03y,tir13y,tir23y,slr05y 0.4,0.5",
+   "e04": "python runr.py rest tir04y,tir14y,tir24y,fir00y 0.4,0.5",
+   "e05": "python runr.py rest tir05y,tir15y,tir25y,fir01y 0.4,0.5",
+   "e06": "python runr.py rest tir06y,tir16y,tir26y,fir02y 0.4,0.5",
+   "e07": "python runr.py rest tir07y,tir17y,tir27y,fir03y 0.4,0.5",
+   "e08": "python runr.py rest tir08y,tir18y,slr00y,fir04y 0.4,0.5",
+   "e09": "python runr.py rest tir09y,tir19y,slr01y,fir05y 0.4,0.5"
+  },
+  "files": [
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "ref.py",
+   "runr.py",
+   "scn.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "db4ce713c358553c3a8314020a288e5734f66f7e7106802da92c2c275275c1d3",
+   "seat_commit": "7616c4e81f44376ed0c94f3d26f9fb23ca5477e1",
+   "committed": "2026-12-26T00:30:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
