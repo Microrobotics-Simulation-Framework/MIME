@@ -1,0 +1,12 @@
+r5prow_g100	python ev.py G 8 100 g100.json 0.3 2.3 100
+r5prow_g10	python ev.py G 8 100 g10.json 0.3 2.3 10
+r5prow_g1	python ev.py G 8 100 g1.json 0.3 2.3 1
+r5prow_g005	python ev.py G 8 100 g005.json 0.3 2.3 0.05
+r5prow_g0	python ev.py G 8 100 g0.json 0.3 2.3 0.0001
+r5prow_g1000	python ev.py G 8 100 g1000.json 0.3 2.3 1000
+r5prow_h100	python ev.py H 8 100 h100.json 0.3 2.3 100
+r5prow_g100s1	python ev.py G 8 1 g100s1.json 0.3 2.3 100
+r5prow_g100b	python ev.py G 8 100 g100b.json 0.7 2.3 100
+r5prow_g100c	python ev.py G 8 100 g100c.json 1.1 2.1 100
+r5prow_g100d	python ev.py G 8 100 g100d.json 0.3 1.5 100
+r5prow_g10b	python ev.py G 8 100 g10b.json 0.7 2.3 10
