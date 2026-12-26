@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-26T04:51:27+00:00, committed before the probe ran: diag probe r4thin-a2, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "d0": "python snap.py r dedm00@1591673979,dedm03@1591673979,dedm05@1591673979,dthm00@1591673979 0.5,0.4 0,1000",
+   "d1": "python snap.py r dthm02@1591673979,dthm04@1591673979,dclm01@1591673979,dclm02@1591673979 0.5,0.4 0,1000",
+   "d2": "python snap.py r dlom00@1591673979,dlom03@1591673979,drom00@1591673979,drom04@1591673979 0.5,0.4 0,1000",
+   "d3": "python snap.py r dmam01@1591673979,dmam04@1591673979,dpom00@1591673979,dfim02@1591673979 0.5,0.4 0,1000",
+   "d4": "python snap.py r dslm01@1591673979,dbim00@1591673979,dbim03@1591673979,dbim07@1591673979 0.5,0.4 0,1000"
+  },
+  "files": [
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "mouth.py",
+   "ref.py",
+   "run_.py",
+   "shape.py",
+   "snap.py",
+   "vary.py",
+   "zmk.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "78694416b2c91aa0c6f4ac3bd467f80d01c1e32c65980fd711080f81a3d9531c",
+   "seat_commit": "ae47e7dbf50163bda4f0fafc220caf674fbdf067",
+   "committed": "2026-12-26T04:51:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
