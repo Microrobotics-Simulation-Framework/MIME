@@ -1,0 +1,12 @@
+cg0_bim00	python run.py cg0 path 1591673979 bim00 1 1
+cg0_bim03	python run.py cg0 path 1591673979 bim03 1 1
+cg0_clm00	python run.py cg0 path 1591673979 clm00 1 1
+cg0_edm00	python run.py cg0 path 1591673979 edm00 1 1
+cg0_fim00	python run.py cg0 path 1591673979 fim00 1 1
+cg0_clm03	python run.py cg0 path 1591673979 clm03 1 1
+cg10_bim00	python run.py cg10 path 1591673979 bim00 1 1
+cg10_bim03	python run.py cg10 path 1591673979 bim03 1 1
+cg10_clm00	python run.py cg10 path 1591673979 clm00 1 1
+cg10_edm00	python run.py cg10 path 1591673979 edm00 1 1
+cg10_fim00	python run.py cg10 path 1591673979 fim00 1 1
+cg10_clm03	python run.py cg10 path 1591673979 clm03 1 1

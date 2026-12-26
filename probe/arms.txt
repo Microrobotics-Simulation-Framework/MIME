@@ -1,0 +1,12 @@
+cg0_bim00
+cg0_bim03
+cg0_clm00
+cg0_edm00
+cg0_fim00
+cg0_clm03
+cg10_bim00
+cg10_bim03
+cg10_clm00
+cg10_edm00
+cg10_fim00
+cg10_clm03
