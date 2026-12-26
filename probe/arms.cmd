@@ -1,0 +1,23 @@
+gp50	python -W ignore ke.py gp50.json j=0,1,2,3,4,5,6,7,8,9,10,11 scene=plate gap=0.5 L=1 top=1 shift=11
+gp51	python -W ignore ke.py gp51.json j=12,13,14,15,16,17,18,19,20,21,22,23 scene=plate gap=0.5 L=1 top=1 shift=11
+gp52	python -W ignore ke.py gp52.json j=24,25,26,27,28,29,30,31,32,33,34 scene=plate gap=0.5 L=1 top=1 shift=11
+gp10	python -W ignore ke.py gp10.json j=0,1,2,3,4,5,6,7,8,9,10,11 scene=plate gap=0.1 L=3 top=1 shift=11
+gp11	python -W ignore ke.py gp11.json j=12,13,14,15,16,17,18,19,20,21,22,23 scene=plate gap=0.1 L=3 top=1 shift=11
+gp12	python -W ignore ke.py gp12.json j=24,25,26,27,28,29,30,31,32,33,34 scene=plate gap=0.1 L=3 top=1 shift=11
+gc50	python -W ignore ke.py gc50.json j=0,1,2,3,4,5,6,7,8,9,10,11 scene=cube gap=0.5 L=1 top=1 shift=11
+gc51	python -W ignore ke.py gc51.json j=12,13,14,15,16,17,18,19,20,21,22,23 scene=cube gap=0.5 L=1 top=1 shift=11
+gc52	python -W ignore ke.py gc52.json j=24,25,26,27,28,29,30,31,32,33,34 scene=cube gap=0.5 L=1 top=1 shift=11
+gc10	python -W ignore ke.py gc10.json j=0,1,2,3,4,5,6,7,8,9,10,11 scene=cube gap=0.1 L=3 top=1 shift=11
+gc11	python -W ignore ke.py gc11.json j=12,13,14,15,16,17,18,19,20,21,22,23 scene=cube gap=0.1 L=3 top=1 shift=11
+gc12	python -W ignore ke.py gc12.json j=24,25,26,27,28,29,30,31,32,33,34 scene=cube gap=0.1 L=3 top=1 shift=11
+gb50	python -W ignore ke.py gb50.json j=0,1,2,3,4,5,6,7,8,9,10,11 scene=ball gap=0.5 L=1 beta=1.5 shift=11
+gb51	python -W ignore ke.py gb51.json j=12,13,14,15,16,17,18,19,20,21,22,23 scene=ball gap=0.5 L=1 beta=1.5 shift=11
+gb52	python -W ignore ke.py gb52.json j=24,25,26,27,28,29,30,31,32,33,34 scene=ball gap=0.5 L=1 beta=1.5 shift=11
+gb10	python -W ignore ke.py gb10.json j=0,1,2,3,4,5,6,7,8,9,10,11 scene=ball gap=0.1 L=3 beta=1.5 shift=11
+gb11	python -W ignore ke.py gb11.json j=12,13,14,15,16,17,18,19,20,21,22,23 scene=ball gap=0.1 L=3 beta=1.5 shift=11
+gb12	python -W ignore ke.py gb12.json j=24,25,26,27,28,29,30,31,32,33,34 scene=ball gap=0.1 L=3 beta=1.5 shift=11
+zpa0	python -W ignore ke.py zpa0.json j=33,34,35,36,37,38,39,40,41,42,43,44,45,46,47 scene=plate gap=0.5 L=1 top=1 step=.005
+zpb0	python -W ignore ke.py zpb0.json j=100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119 scene=plate gap=0.5 L=1 top=1 step=.005
+zca0	python -W ignore ke.py zca0.json j=33,34,35,36,37,38,39,40,41,42,43,44,45,46,47 scene=cube gap=0.5 L=1 top=1 step=.005
+zcb0	python -W ignore ke.py zcb0.json j=100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119 scene=cube gap=0.5 L=1 top=1 step=.005
+p90	python -W ignore ke.py p90.json j=5,6,7,8,9,10,11 scene=plate gap=0.1 L=3 top=1
