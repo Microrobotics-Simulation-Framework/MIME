@@ -1,0 +1,15 @@
+s-level5-1
+s-level5-5
+s-level5-25
+s-level1-1
+s-level1-5
+s-level1-25
+s-level01-1
+s-level01-5
+s-level01-25
+s-round5-1
+s-round5-5
+s-round5-25
+s-tilt1-1
+s-tilt1-5
+s-tilt1-25

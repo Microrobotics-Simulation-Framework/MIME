@@ -1,0 +1,15 @@
+s-level5-1	python -W ignore spec.py out T:level:0.5:1:0 O:level:0.5:1:0 T:level:0.5:1:.21 T:level:0.5:1:.33
+s-level5-5	python -W ignore spec.py out T:level:0.5:.5:0 O:level:0.5:.5:0 T:level:0.5:.5:.21 T:level:0.5:.5:.33
+s-level5-25	python -W ignore spec.py out T:level:0.5:.25:0 O:level:0.5:.25:0 T:level:0.5:.25:.21 T:level:0.5:.25:.33
+s-level1-1	python -W ignore spec.py out T:level:0.1:1:0 O:level:0.1:1:0 T:level:0.1:1:.21 T:level:0.1:1:.33
+s-level1-5	python -W ignore spec.py out T:level:0.1:.5:0 O:level:0.1:.5:0 T:level:0.1:.5:.21 T:level:0.1:.5:.33
+s-level1-25	python -W ignore spec.py out T:level:0.1:.25:0 O:level:0.1:.25:0 T:level:0.1:.25:.21 T:level:0.1:.25:.33
+s-level01-1	python -W ignore spec.py out T:level:0.01:1:0 O:level:0.01:1:0 T:level:0.01:1:.21 T:level:0.01:1:.33
+s-level01-5	python -W ignore spec.py out T:level:0.01:.5:0 O:level:0.01:.5:0 T:level:0.01:.5:.21 T:level:0.01:.5:.33
+s-level01-25	python -W ignore spec.py out T:level:0.01:.25:0 O:level:0.01:.25:0 T:level:0.01:.25:.21 T:level:0.01:.25:.33
+s-round5-1	python -W ignore spec.py out T:round:0.5:1:0 O:round:0.5:1:0 T:round:0.5:1:.21 T:round:0.5:1:.33
+s-round5-5	python -W ignore spec.py out T:round:0.5:.5:0 O:round:0.5:.5:0 T:round:0.5:.5:.21 T:round:0.5:.5:.33
+s-round5-25	python -W ignore spec.py out T:round:0.5:.25:0 O:round:0.5:.25:0 T:round:0.5:.25:.21 T:round:0.5:.25:.33
+s-tilt1-1	python -W ignore spec.py out T:tilt:0.1:1:0 O:tilt:0.1:1:0 T:tilt:0.1:1:.21 T:tilt:0.1:1:.33
+s-tilt1-5	python -W ignore spec.py out T:tilt:0.1:.5:0 O:tilt:0.1:.5:0 T:tilt:0.1:.5:.21 T:tilt:0.1:.5:.33
+s-tilt1-25	python -W ignore spec.py out T:tilt:0.1:.25:0 O:tilt:0.1:.25:0 T:tilt:0.1:.25:.21 T:tilt:0.1:.25:.33
