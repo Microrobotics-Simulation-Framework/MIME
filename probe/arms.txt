@@ -1,0 +1,13 @@
+r4kicx_ea8
+r4kicx_el8
+r4kicx_en8
+r4kicx_el16
+r4kicx_en16
+r4kicx_eb16
+r4kicx_eb24
+r4kicx_ea8s
+r4kicx_el8s
+r4kicx_en8s
+r4kicx_eb24s
+r4kicx_el8t
+r4kicx_eb24t
