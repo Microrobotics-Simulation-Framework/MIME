@@ -1,0 +1,10 @@
+e00	python runr.py rest tir00y,tir10y,tir20y,slr02y 0.4,0.5
+e01	python runr.py rest tir01y,tir11y,tir21y,slr03y 0.4,0.5
+e02	python runr.py rest tir02y,tir12y,tir22y,slr04y 0.4,0.5
+e03	python runr.py rest tir03y,tir13y,tir23y,slr05y 0.4,0.5
+e04	python runr.py rest tir04y,tir14y,tir24y,fir00y 0.4,0.5
+e05	python runr.py rest tir05y,tir15y,tir25y,fir01y 0.4,0.5
+e06	python runr.py rest tir06y,tir16y,tir26y,fir02y 0.4,0.5
+e07	python runr.py rest tir07y,tir17y,tir27y,fir03y 0.4,0.5
+e08	python runr.py rest tir08y,tir18y,slr00y,fir04y 0.4,0.5
+e09	python runr.py rest tir09y,tir19y,slr01y,fir05y 0.4,0.5
