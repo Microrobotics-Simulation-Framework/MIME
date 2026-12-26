@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-26T13:59:55+00:00, committed before the probe ran: diag probe r5vor-2, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t1-f4-8-1e4": "mkdir -p out && python -W ignore t1.py 8 F4 1e4 24 > out/r.txt",
+   "t1-f4-8-1": "mkdir -p out && python -W ignore t1.py 8 F4 1 24 > out/r.txt",
+   "t1-f4-16-1e4": "mkdir -p out && python -W ignore t1.py 16 F4 1e4 16 > out/r.txt",
+   "t1-f4-16-1": "mkdir -p out && python -W ignore t1.py 16 F4 1 16 > out/r.txt",
+   "t3-f4-1-jit": "mkdir -p out && python -W ignore t3.py F4 1 jit > out/r.txt",
+   "t3-f4-1-lloyd": "mkdir -p out && python -W ignore t3.py F4 1 lloyd > out/r.txt",
+   "t3-f4-1000-jit": "mkdir -p out && python -W ignore t3.py F4 1000 jit > out/r.txt",
+   "t3-f4-1000-lloyd": "mkdir -p out && python -W ignore t3.py F4 1000 lloyd > out/r.txt",
+   "t2-f4": "mkdir -p out && python -W ignore t2.py F4 > out/r.txt",
+   "t1-f4s-8-1e4": "mkdir -p out && python -W ignore t1.py 8 F4s 1e4 24 > out/r.txt",
+   "t1-f4s-8-1": "mkdir -p out && python -W ignore t1.py 8 F4s 1 24 > out/r.txt",
+   "t1-f4s-16-1e4": "mkdir -p out && python -W ignore t1.py 16 F4s 1e4 16 > out/r.txt",
+   "t1-f4s-16-1": "mkdir -p out && python -W ignore t1.py 16 F4s 1 16 > out/r.txt",
+   "t3-f4s-1-jit": "mkdir -p out && python -W ignore t3.py F4s 1 jit > out/r.txt",
+   "t3-f4s-1-lloyd": "mkdir -p out && python -W ignore t3.py F4s 1 lloyd > out/r.txt",
+   "t3-f4s-1000-jit": "mkdir -p out && python -W ignore t3.py F4s 1000 jit > out/r.txt",
+   "t3-f4s-1000-lloyd": "mkdir -p out && python -W ignore t3.py F4s 1000 lloyd > out/r.txt",
+   "t2-f4s": "mkdir -p out && python -W ignore t2.py F4s > out/r.txt",
+   "t7b": "mkdir -p out && python -W ignore t7b.py > out/r.txt"
+  },
+  "files": [
+   "t1.py",
+   "t2.py",
+   "t3.py",
+   "t7b.py",
+   "vor.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a688b04ba5fa492d7987e9959e395d1a493dad20078cb9d0c006a3523862a623",
+   "seat_commit": "64addad328bbbf8f55bbcda8df78ad706e8b3c8d",
+   "committed": "2026-12-26T13:59:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
