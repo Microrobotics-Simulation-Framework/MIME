@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-26T04:30:18+00:00, committed before the probe ran: diag probe r4thin-a0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "q0": "python snap.py r b6 0.5,0.4 0,1000"
+  },
+  "files": [
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "mouth.py",
+   "ref.py",
+   "run_.py",
+   "shape.py",
+   "snap.py",
+   "vary.py",
+   "zmk.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ce7ef6cd365aa89053d53c093cab8784c528ba6053a039862034654672d8113b",
+   "seat_commit": "fcb7169dfd2bd6f84c488965cede870015f96b1a",
+   "committed": "2026-12-26T04:30:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
