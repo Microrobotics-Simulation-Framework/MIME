@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-26T18:48:37+00:00, committed before the probe ran: diag probe r5sf2-1, 30 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "h1-g03-a": "python -W ignore t1.py 1 .1,1,100 .03 TP/P TP/P/d=.2",
+   "h1-g03-b": "python -W ignore t1.py 1 .1,1,100 .03 TP/P/d=.1",
+   "h1-g03-c": "python -W ignore t1.py 1 .1,1,100 .03 TP/P/e=.05 TP/P/e=.02",
+   "h1-g03-i": "python -W ignore t1.py 1 .1,1,100 .03 TP/c/e=.05 TP/L/e=.05",
+   "h1-g03-o": "python -W ignore t1.py 1 .1,1,100 .03 T/P/e=.05 N/P/e=.05",
+   "h1-g3-a": "python -W ignore t1.py 1 .1,1,100 .3 TP/P TP/P/d=.2",
+   "h1-g3-b": "python -W ignore t1.py 1 .1,1,100 .3 TP/P/d=.1",
+   "h1-g3-c": "python -W ignore t1.py 1 .1,1,100 .3 TP/P/e=.05 TP/P/e=.02",
+   "h1-g3-i": "python -W ignore t1.py 1 .1,1,100 .3 TP/c/e=.05 TP/L/e=.05",
+   "h1-g3-o": "python -W ignore t1.py 1 .1,1,100 .3 T/P/e=.05 N/P/e=.05",
+   "h1-g1-a": "python -W ignore t1.py 1 .1,1,100 1 TP/P TP/P/d=.2",
+   "h1-g1-b": "python -W ignore t1.py 1 .1,1,100 1 TP/P/d=.1",
+   "h1-g1-c": "python -W ignore t1.py 1 .1,1,100 1 TP/P/e=.05 TP/P/e=.02",
+   "h1-g1-i": "python -W ignore t1.py 1 .1,1,100 1 TP/c/e=.05 TP/L/e=.05",
+   "h1-g1-o": "python -W ignore t1.py 1 .1,1,100 1 T/P/e=.05 N/P/e=.05",
+   "h5-g03-a": "python -W ignore t1.py .5 .1,1,100 .03 TP/P TP/P/d=.2",
+   "h5-g03-b": "python -W ignore t1.py .5 .1,1,100 .03 TP/P/d=.1",
+   "h5-g03-c": "python -W ignore t1.py .5 .1,1,100 .03 TP/P/e=.05 TP/P/e=.02",
+   "h5-g03-i": "python -W ignore t1.py .5 .1,1,100 .03 TP/c/e=.05 TP/L/e=.05",
+   "h5-g03-o": "python -W ignore t1.py .5 .1,1,100 .03 T/P/e=.05 N/P/e=.05",
+   "h5-g3-a": "python -W ignore t1.py .5 .1,1,100 .3 TP/P TP/P/d=.2",
+   "h5-g3-b": "python -W ignore t1.py .5 .1,1,100 .3 TP/P/d=.1",
+   "h5-g3-c": "python -W ignore t1.py .5 .1,1,100 .3 TP/P/e=.05 TP/P/e=.02",
+   "h5-g3-i": "python -W ignore t1.py .5 .1,1,100 .3 TP/c/e=.05 TP/L/e=.05",
+   "h5-g3-o": "python -W ignore t1.py .5 .1,1,100 .3 T/P/e=.05 N/P/e=.05",
+   "h5-g1-a": "python -W ignore t1.py .5 .1,1,100 1 TP/P TP/P/d=.2",
+   "h5-g1-b": "python -W ignore t1.py .5 .1,1,100 1 TP/P/d=.1",
+   "h5-g1-c": "python -W ignore t1.py .5 .1,1,100 1 TP/P/e=.05 TP/P/e=.02",
+   "h5-g1-i": "python -W ignore t1.py .5 .1,1,100 1 TP/c/e=.05 TP/L/e=.05",
+   "h5-g1-o": "python -W ignore t1.py .5 .1,1,100 1 T/P/e=.05 N/P/e=.05"
+  },
+  "files": [
+   "loops.py",
+   "ref.py",
+   "row.py",
+   "soft.py",
+   "t1.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ea37f65d241f94ea79038cf960848a0393edbf2e18e9408ad2f599f4cf0bc53e",
+   "seat_commit": "f1faa48b9b45432570e94abf3b2e6c8850959022",
+   "committed": "2026-12-26T18:17:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
