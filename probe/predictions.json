@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-26T01:44:58+00:00, committed before the probe ran: diag probe r4pl2-q, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "price",
+  "arms": {
+   "p10": "DX=-0.03 NQ=6 python -W ignore rimrun.py x3.97.json 0.1 3 0.5 1 3 && DX=-0.02 NQ=6 python -W ignore rimrun.py x3.98.json 0.1 3 0.5 1 3 && DX=-0.01 NQ=6 python -W ignore rimrun.py x3.99.json 0.1 3 0.5 1 3 && DX=0.00 NQ=6 python -W ignore rimrun.py x4.00.json 0.1 3 0.5 1 3 && DX=0.01 NQ=6 python -W ignore rimrun.py x4.01.json 0.1 3 0.5 1 3",
+   "p11": "DX=0.02 NQ=6 python -W ignore rimrun.py x4.02.json 0.1 3 0.5 1 3 && DX=0.03 NQ=6 python -W ignore rimrun.py x4.03.json 0.1 3 0.5 1 3 && DX=0.04 NQ=6 python -W ignore rimrun.py x4.04.json 0.1 3 0.5 1 3 && DX=0.05 NQ=6 python -W ignore rimrun.py x4.05.json 0.1 3 0.5 1 3 && DX=0.06 NQ=6 python -W ignore rimrun.py x4.06.json 0.1 3 0.5 1 3",
+   "p12": "DX=0.07 NQ=6 python -W ignore rimrun.py x4.07.json 0.1 3 0.5 1 3 && DX=0.08 NQ=6 python -W ignore rimrun.py x4.08.json 0.1 3 0.5 1 3 && DX=0.09 NQ=6 python -W ignore rimrun.py x4.09.json 0.1 3 0.5 1 3 && DX=0.10 NQ=6 python -W ignore rimrun.py x4.10.json 0.1 3 0.5 1 3 && DX=0.11 NQ=6 python -W ignore rimrun.py x4.11.json 0.1 3 0.5 1 3",
+   "p13": "DX=0.12 NQ=6 python -W ignore rimrun.py x4.12.json 0.1 3 0.5 1 3 && DX=0.13 NQ=6 python -W ignore rimrun.py x4.13.json 0.1 3 0.5 1 3 && DX=0.14 NQ=6 python -W ignore rimrun.py x4.14.json 0.1 3 0.5 1 3 && DX=0.15 NQ=6 python -W ignore rimrun.py x4.15.json 0.1 3 0.5 1 3 && DX=0.16 NQ=6 python -W ignore rimrun.py x4.16.json 0.1 3 0.5 1 3",
+   "p14": "DX=0.17 NQ=6 python -W ignore rimrun.py x4.17.json 0.1 3 0.5 1 3 && DX=0.18 NQ=6 python -W ignore rimrun.py x4.18.json 0.1 3 0.5 1 3 && DX=0.19 NQ=6 python -W ignore rimrun.py x4.19.json 0.1 3 0.5 1 3 && DX=0.20 NQ=6 python -W ignore rimrun.py x4.20.json 0.1 3 0.5 1 3 && DX=0.21 NQ=6 python -W ignore rimrun.py x4.21.json 0.1 3 0.5 1 3",
+   "p15": "DX=0.22 NQ=6 python -W ignore rimrun.py x4.22.json 0.1 3 0.5 1 3 && DX=0.23 NQ=6 python -W ignore rimrun.py x4.23.json 0.1 3 0.5 1 3 && DX=0.24 NQ=6 python -W ignore rimrun.py x4.24.json 0.1 3 0.5 1 3 && DX=0.25 NQ=6 python -W ignore rimrun.py x4.25.json 0.1 3 0.5 1 3 && DX=0.26 NQ=6 python -W ignore rimrun.py x4.26.json 0.1 3 0.5 1 3",
+   "p20": "DX=-0.03 NQ=6 python -W ignore rimrun.py x3.97.json 0.01 5 0.5 1 3 && DX=-0.02 NQ=6 python -W ignore rimrun.py x3.98.json 0.01 5 0.5 1 3 && DX=-0.01 NQ=6 python -W ignore rimrun.py x3.99.json 0.01 5 0.5 1 3",
+   "p21": "DX=0.00 NQ=6 python -W ignore rimrun.py x4.00.json 0.01 5 0.5 1 3 && DX=0.01 NQ=6 python -W ignore rimrun.py x4.01.json 0.01 5 0.5 1 3 && DX=0.02 NQ=6 python -W ignore rimrun.py x4.02.json 0.01 5 0.5 1 3",
+   "p22": "DX=0.03 NQ=6 python -W ignore rimrun.py x4.03.json 0.01 5 0.5 1 3 && DX=0.04 NQ=6 python -W ignore rimrun.py x4.04.json 0.01 5 0.5 1 3 && DX=0.05 NQ=6 python -W ignore rimrun.py x4.05.json 0.01 5 0.5 1 3",
+   "p23": "DX=0.06 NQ=6 python -W ignore rimrun.py x4.06.json 0.01 5 0.5 1 3 && DX=0.07 NQ=6 python -W ignore rimrun.py x4.07.json 0.01 5 0.5 1 3 && DX=0.08 NQ=6 python -W ignore rimrun.py x4.08.json 0.01 5 0.5 1 3",
+   "p24": "DX=0.09 NQ=6 python -W ignore rimrun.py x4.09.json 0.01 5 0.5 1 3 && DX=0.10 NQ=6 python -W ignore rimrun.py x4.10.json 0.01 5 0.5 1 3 && DX=0.11 NQ=6 python -W ignore rimrun.py x4.11.json 0.01 5 0.5 1 3",
+   "p25": "DX=0.12 NQ=6 python -W ignore rimrun.py x4.12.json 0.01 5 0.5 1 3 && DX=0.13 NQ=6 python -W ignore rimrun.py x4.13.json 0.01 5 0.5 1 3 && DX=0.14 NQ=6 python -W ignore rimrun.py x4.14.json 0.01 5 0.5 1 3",
+   "p26": "DX=0.15 NQ=6 python -W ignore rimrun.py x4.15.json 0.01 5 0.5 1 3 && DX=0.16 NQ=6 python -W ignore rimrun.py x4.16.json 0.01 5 0.5 1 3 && DX=0.17 NQ=6 python -W ignore rimrun.py x4.17.json 0.01 5 0.5 1 3",
+   "p27": "DX=0.18 NQ=6 python -W ignore rimrun.py x4.18.json 0.01 5 0.5 1 3 && DX=0.19 NQ=6 python -W ignore rimrun.py x4.19.json 0.01 5 0.5 1 3 && DX=0.20 NQ=6 python -W ignore rimrun.py x4.20.json 0.01 5 0.5 1 3",
+   "p28": "DX=0.21 NQ=6 python -W ignore rimrun.py x4.21.json 0.01 5 0.5 1 3 && DX=0.22 NQ=6 python -W ignore rimrun.py x4.22.json 0.01 5 0.5 1 3 && DX=0.23 NQ=6 python -W ignore rimrun.py x4.23.json 0.01 5 0.5 1 3",
+   "p29": "DX=0.24 NQ=6 python -W ignore rimrun.py x4.24.json 0.01 5 0.5 1 3 && DX=0.25 NQ=6 python -W ignore rimrun.py x4.25.json 0.01 5 0.5 1 3 && DX=0.26 NQ=6 python -W ignore rimrun.py x4.26.json 0.01 5 0.5 1 3"
+  },
+  "files": [
+   "boxrig.py",
+   "cases.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "lean.py",
+   "levels.py",
+   "mine.py",
+   "plrun.py",
+   "rigs.py",
+   "rimrun.py",
+   "slots.py",
+   "space.py",
+   "store.py",
+   "wdisc.py",
+   "wslots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ebacfd2e4412acb6f4adad7afd9b6b5b7251c448c18974e4592814c2943ab9ef",
+   "seat_commit": "87433e0cae6656ed90526d848c2a3f8e199fcb57",
+   "committed": "2026-12-26T01:42:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
