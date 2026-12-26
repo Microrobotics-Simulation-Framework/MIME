@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-26T15:21:55+00:00, committed before the probe ran: diag probe r5atr-4, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5atr_s1S": "python s3.py out.json 1. S one=1",
+   "r5atr_s1H": "python s3.py out.json 1. H one=1",
+   "r5atr_s2S": "python s3.py out.json .5 S one=1",
+   "r5atr_s2H": "python s3.py out.json .5 H one=1",
+   "r5atr_s4S": "python s3.py out.json .25 S",
+   "r5atr_s4H": "python s3.py out.json .25 H",
+   "r5atr_s4c": "python s3.py out.json .25 S one=1"
+  },
+  "files": [
+   "f2.py",
+   "mg.py",
+   "s3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "59b580e6b8e1f700797ecdafdc21a05dc68821fa615ac7f5b37ca7a0f2bfc983",
+   "seat_commit": "357342d50b5f19023cf0cdc7ee523f9e6725a19b",
+   "committed": "2026-12-26T15:20:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
