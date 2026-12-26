@@ -1,0 +1,62 @@
+r4half-x00	python hv.py x00 cases=J0,S9 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x01	python hv.py x01 cases=J1,S8 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x02	python hv.py x02 cases=J2,S7 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x03	python hv.py x03 cases=J3,S6 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x04	python hv.py x04 cases=J4,S5 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x05	python hv.py x05 cases=J5,S4 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x06	python hv.py x06 cases=J6,S3 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x07	python hv.py x07 cases=J7,S2 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x08	python hv.py x08 cases=J8,S1 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x09	python hv.py x09 cases=J9,S0 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x10	python hv.py x10 cases=K0,W9 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x11	python hv.py x11 cases=K1,W8 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x12	python hv.py x12 cases=K2,W7 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x13	python hv.py x13 cases=K3,W6 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x14	python hv.py x14 cases=K4,W5 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x15	python hv.py x15 cases=K5,W4 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x16	python hv.py x16 cases=K6,W3 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x17	python hv.py x17 cases=K7,W2 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x18	python hv.py x18 cases=C0,W1 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x19	python hv.py x19 cases=C1,W0 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x20	python hv.py x20 cases=C2,L5 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x21	python hv.py x21 cases=C3,L4 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x22	python hv.py x22 cases=T0,L3 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x23	python hv.py x23 cases=T1,L2 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x24	python hv.py x24 cases=T2,L1 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x25	python hv.py x25 cases=T3,L0 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x26	python hv.py x26 cases=T4,D4 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x27	python hv.py x27 cases=T5,D3 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x28	python hv.py x28 cases=T6,D2 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x29	python hv.py x29 cases=T7,D1 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x30	python hv.py x30 cases=T8,D0 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x31	python hv.py x31 cases=T9,I7 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x32	python hv.py x32 cases=N0,I6 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x33	python hv.py x33 cases=N1,I5 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x34	python hv.py x34 cases=N2,I4 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x35	python hv.py x35 cases=N3,I3 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x36	python hv.py x36 cases=N4,I2 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x37	python hv.py x37 cases=N5,I1 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x38	python hv.py x38 cases=N6,I0 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x39	python hv.py x39 cases=N7,M8 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x40	python hv.py x40 cases=E0,M7 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x41	python hv.py x41 cases=E1,M6 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x42	python hv.py x42 cases=E2,M5 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x43	python hv.py x43 cases=E3,M4 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x44	python hv.py x44 cases=E4,M3 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x45	python hv.py x45 cases=E5,M2 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x46	python hv.py x46 cases=E6,M1 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x47	python hv.py x47 cases=E7,M0 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x48	python hv.py x48 cases=E8,U5 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x49	python hv.py x49 cases=E9,U4 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x50	python hv.py x50 cases=Q0,U3 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x51	python hv.py x51 cases=Q1,U2 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x52	python hv.py x52 cases=Q2,U1 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x53	python hv.py x53 cases=Q3,U0 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x54	python hv.py x54 cases=Q4,Q8 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x55	python hv.py x55 cases=Q5,Q7 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-x56	python hv.py x56 cases=Q6 guard=none,sign,wave acc=1e-2,1e-3 tmax=140 seed=2
+r4half-y0	python hit.py y0 .003 .3 2.5 45
+r4half-y1	python hit.py y1 .01 .3 2.5 45
+r4half-y2	python hit.py y2 .03 .3 2.5 45
+r4half-y3	python hit.py y3 .1 .3 2.5 45
+r4half-y4	python hit.py y4 .3 .3 2.5 45
