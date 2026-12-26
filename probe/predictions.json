@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-26T00:46:34+00:00, committed before the probe ran: diag probe r4cnsc-s, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "s": "python fem.py fs.json bR=.05503 sig=.1053 g0d=.6877 p0r=6.081 nu=.3027 G=1.486 mu=.8691 tend=1.5 dt=.04 fine=.15"
+  },
+  "files": [
+   "fem.py",
+   "ref.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "905cc1a340b3df96d14287ca693f8f74fb573f9fafca1adc9dcb5622f4b1c324",
+   "seat_commit": "404b5ff2bfa7b279048fda40bbed746c5a11e633",
+   "committed": "2026-12-26T00:46:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
