@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-26T13:22:53+00:00, committed before the probe ran: diag probe r5zfun-m, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5zf_m1": "python -W ignore shift.py o.json gap=.35 n=4",
+   "r5zf_m2": "python -W ignore shift.py o.json gap=.1 n=8",
+   "r5zf_m3": "python -W ignore shift.py o.json gap=.1h n=4",
+   "r5zf_m4": "python -W ignore shift.py o.json gap=.1h n=8",
+   "r5zf_m5": "python -W ignore shift.py o.json gap=.1 n=4 arm=c",
+   "r5zf_m6": "python -W ignore shift.py o.json gap=.01h n=4"
+  },
+  "files": [
+   "plane.py",
+   "shift.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "df3677fb1cbe9a6eaa762454d8a0f841d3f8979f75c0d70455b62dfcba18ebfd",
+   "seat_commit": "ef53e567d980405494c676117de4670ee3b5a384",
+   "committed": "2026-12-26T13:22:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
