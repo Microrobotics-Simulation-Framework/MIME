@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-26T06:29:20+00:00, committed before the probe ran: diag probe r4shrk-j, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "Ixc05j": "python go.py I x_c_.05 .5 200",
+   "Ixf05j": "python go.py I x_f_.05 .5 200",
+   "Ioc01j": "python go.py I o_c_.01 .5 200",
+   "Inc05j": "python go.py I n_c_.05 .5 200",
+   "Ioc0535j": "python go.py I o_c_.05_.35 .5 200",
+   "Iof0535j": "python go.py I o_f_.05_.35 .5 200",
+   "Iof032j": "python go.py I o_f_.03_.2 .5 200",
+   "Zof0535j": "python go.py Z o_f_.05_.35 .5 200"
+  },
+  "files": [
+   "cp.py",
+   "cz.py",
+   "geo.py",
+   "go.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "mf.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "scn.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e4a8762deb40b50741612482fb16e17a513c8b93be809252abb1442797a15cfc",
+   "seat_commit": "57eea9964180b172b3191891d0bfec6e45850a2c",
+   "committed": "2026-12-26T06:29:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
