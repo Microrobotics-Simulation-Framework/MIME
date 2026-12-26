@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-26T14:03:00+00:00, committed before the probe ran: diag probe r5add-b, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q1": "python prec.py 1. | tee q1.txt",
+   "q2": "python prec.py .5 | tee q2.txt",
+   "q4": "python prec.py .25 | tee q4.txt",
+   "t": "python touch.py | tee t.txt",
+   "n": "python null.py | tee n.txt",
+   "c3": "python runs.py closing \"h=1.0,drop=1e-12,fine=1\" | tee c3.txt",
+   "d1": "python runs.py film \"form='W',h=1.0,delta=1.0\" | tee d1.txt",
+   "d2": "python runs.py film \"form='W',h=1.0,delta=2.5\" | tee d2.txt"
+  },
+  "files": [
+   "null.py",
+   "prec.py",
+   "ring.py",
+   "runs.py",
+   "touch.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5ba45bcc3a0885261912caa47844ed6ba702c65b661cc9f7b635db0cf23b5e4c",
+   "seat_commit": "b27e30e355962308181661a0185b4ad491e0649b",
+   "committed": "2026-12-26T14:02:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
