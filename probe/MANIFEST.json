@@ -1,0 +1,42 @@
+[
+ {
+  "path": "cases.json",
+  "sha256_local": "974c77f01067e009a162f94eda816355a65e24feb3c82bef53413c9e59b9a96a",
+  "sha256_copied": "974c77f01067e009a162f94eda816355a65e24feb3c82bef53413c9e59b9a96a"
+ },
+ {
+  "path": "lb.py",
+  "sha256_local": "b231e15f5b7f1a1b9d6a40531cc84893bf1f3674e1ece77555b6b258701bfa13",
+  "sha256_copied": "b231e15f5b7f1a1b9d6a40531cc84893bf1f3674e1ece77555b6b258701bfa13"
+ },
+ {
+  "path": "lev.py",
+  "sha256_local": "b649eee6c977c1d42944dc8018855c75cc5c3869b2ddd4b8810a77f6070e8072",
+  "sha256_copied": "b649eee6c977c1d42944dc8018855c75cc5c3869b2ddd4b8810a77f6070e8072"
+ },
+ {
+  "path": "order.json",
+  "sha256_local": "c219dbeb5b8e517bd0e738d7ba69ffc4d35c69ef471a6a7844cffaa0ab741a97",
+  "sha256_copied": "c219dbeb5b8e517bd0e738d7ba69ffc4d35c69ef471a6a7844cffaa0ab741a97"
+ },
+ {
+  "path": "score.py",
+  "sha256_local": "4e88b2d60cb93959069938baea0f86a7f4957b973ec09bd4a08c197d583507c0",
+  "sha256_copied": "4e88b2d60cb93959069938baea0f86a7f4957b973ec09bd4a08c197d583507c0"
+ },
+ {
+  "path": "sharp.py",
+  "sha256_local": "46514f7d9d90393d2dd2f8fb58a8407892f264ac6cc683be18373b1cb58283a6",
+  "sha256_copied": "46514f7d9d90393d2dd2f8fb58a8407892f264ac6cc683be18373b1cb58283a6"
+ },
+ {
+  "path": "spin.py",
+  "sha256_local": "3fe8000c204676e9771d19f30969651b89ce922b30b54fbc7748071f5c7844e4",
+  "sha256_copied": "3fe8000c204676e9771d19f30969651b89ce922b30b54fbc7748071f5c7844e4"
+ },
+ {
+  "path": "tri.py",
+  "sha256_local": "3ae2e3b81ed21f292c6a469a5f8e4ec42d3b2f3ed59926f7e4819db49bb7e0e8",
+  "sha256_copied": "3ae2e3b81ed21f292c6a469a5f8e4ec42d3b2f3ed59926f7e4819db49bb7e0e8"
+ }
+]
