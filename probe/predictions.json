@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-26T15:07:52+00:00, committed before the probe ran: diag probe r5atr-2, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5atr_level01S": "python mg.py out.json level 0.1 1,.5,.25,.125,.0625 S",
+   "r5atr_level01H": "python mg.py out.json level 0.1 1,.5,.25,.125,.0625 H",
+   "r5atr_level01A": "python mg.py out.json level 0.1 1,.5,.25,.125,.0625 A",
+   "r5atr_disc01S": "python mg.py out.json disc 0.1 1,.5,.25,.125,.0625 S",
+   "r5atr_disc01H": "python mg.py out.json disc 0.1 1,.5,.25,.125,.0625 H",
+   "r5atr_disc01A": "python mg.py out.json disc 0.1 1,.5,.25,.125,.0625 A",
+   "r5atr_open1S": "python mg.py out.json open 1 1,.5,.25,.125,.0625 S",
+   "r5atr_open1H": "python mg.py out.json open 1 1,.5,.25,.125,.0625 H",
+   "r5atr_open1A": "python mg.py out.json open 1 1,.5,.25,.125,.0625 A",
+   "r5atr_tilt001S": "python mg.py out.json tilt 0.01 1,.5,.25,.125,.0625 S",
+   "r5atr_tilt001H": "python mg.py out.json tilt 0.01 1,.5,.25,.125,.0625 H",
+   "r5atr_tilt001A": "python mg.py out.json tilt 0.01 1,.5,.25,.125,.0625 A",
+   "r5atr_level03S": "python mg.py out.json level 0.3 1,.5,.25,.125,.0625 S",
+   "r5atr_level03H": "python mg.py out.json level 0.3 1,.5,.25,.125,.0625 H",
+   "r5atr_level03A": "python mg.py out.json level 0.3 1,.5,.25,.125,.0625 A",
+   "r5atr_leveln2": "python mg.py out.json level .1 1,.5,.25,.125,.0625 S 2",
+   "r5atr_discn2": "python mg.py out.json disc .1 1,.5,.25,.125,.0625 S 2",
+   "r5atr_none": "python mg.py out.json none .1 1,.5,.25,.125,.0625 S"
+  },
+  "files": [
+   "f2.py",
+   "mg.py",
+   "ref_disc.json"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ffab91a1bbc5dc3cd4102e8335a51e0a7bfe2439d4d9f346cc65af958fb26d9f",
+   "seat_commit": "bfdb7d09c90aef3977f4f8fc8351c55ffb016283",
+   "committed": "2026-12-26T15:07:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
