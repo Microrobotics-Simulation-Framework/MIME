@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-26T01:18:10+00:00, committed before the probe ran: diag probe r4dist-m, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubc",
+  "arms": {
+   "m0": "mkdir -p out; python d3.py t18 --fast --limit 80 --body 2 --tag cover2; python d3.py t18 --fast --limit 80 --body 2.5,1.7 --tag cover4",
+   "m1": "mkdir -p out; python d3.py l21 --fast --limit 80 --body 2 --tag cover2; python d3.py l21 --fast --limit 80 --body 2.5,1.7 --tag cover4",
+   "m2": "mkdir -p out; python d3.py t22 --fast --limit 80 --body 2 --tag cover2; python d3.py t22 --fast --limit 80 --body 2.5,1.7 --tag cover4",
+   "m3": "mkdir -p out; python d3.py l25 --fast --limit 80 --body 2 --tag cover2; python d3.py l25 --fast --limit 80 --body 2.5,1.7 --tag cover4",
+   "m4": "mkdir -p out; python d3.py f20 --fast --limit 80 --body 2 --tag cover2; python d3.py f20 --fast --limit 80 --body 2.5,1.7 --tag cover4",
+   "m5": "mkdir -p out; python d3.py t18 --fast --limit 80 --body 2.2,1.6,1.2 --tag cover8",
+   "m6": "mkdir -p out; RULE=quick python d3.py b28 --fast --limit 80 --tag quick; RULE=true python d3.py b28 --fast --limit 80 --tag true; RULE=quick python d3.py b29 --fast --limit 80 --tag quick; RULE=true python d3.py b29 --fast --limit 80 --tag true; RULE=quick python d3.py b30 --fast --limit 80 --tag quick; RULE=true python d3.py b30 --fast --limit 80 --tag true; RULE=quick python d3.py b31 --fast --limit 80 --tag quick; RULE=true python d3.py b31 --fast --limit 80 --tag true"
+  },
+  "files": [
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4085c418622cc96beae61712823a0114fa6195d60e6b6ac983c0c608ccd8ad79",
+   "seat_commit": "d01644f3b3b9fc365e20324566b778a82833c79a",
+   "committed": "2026-12-26T01:18:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
