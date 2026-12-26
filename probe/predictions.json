@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-26T13:21:31+00:00, committed before the probe ran: diag probe r5prow-3, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5prow_p1": "python ev.py G 8 100 p1.json 0.3 2.3 1 plain",
+   "r5prow_p10": "python ev.py G 8 100 p10.json 0.3 2.3 10 plain",
+   "r5prow_p100": "python ev.py G 8 100 p100.json 0.3 2.3 100 plain",
+   "r5prow_p005": "python ev.py G 8 100 p005.json 0.3 2.3 0.05 plain",
+   "r5prow_p10b": "python ev.py G 8 100 p10b.json 0.7 2.3 10 plain",
+   "r5prow_p10s1": "python ev.py G 8 1 p10s1.json 0.3 2.3 10 plain"
+  },
+  "files": [
+   "ev.py",
+   "kx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "aca5845bf66df965ef8418802cd4c54056d57e01f4d9d486c965b55b1d0c8493",
+   "seat_commit": "6596775e129ad3da2878ab624c2f0e3bacb2f858",
+   "committed": "2026-12-26T13:21:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
