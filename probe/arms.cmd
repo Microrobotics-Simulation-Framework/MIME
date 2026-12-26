@@ -1,0 +1,16 @@
+a00	python kstat.py 26122026 edm00 2 1 71 base
+a01	python kstat.py 26122026 edm00 2 69 141 base
+a02	python kstat.py 26122026 edm02 2 1 103 base
+a03	python kstat.py 26122026 edm02 2 101 205 base
+a04	python kstat.py 26122026 edm04 2 1 103 base
+a05	python kstat.py 26122026 edm04 2 101 205 base
+a06	python kstat.py 26122026 bim00 2 1 71 base
+a07	python kstat.py 26122026 bim00 2 69 141 base
+a08	python kstat.py 26122026 bim02 2 1 71 base
+a09	python kstat.py 26122026 bim02 2 69 141 base
+a10	python kstat.py 26122026 fim03 2 1 71 base
+a11	python kstat.py 26122026 fim03 2 69 141 base
+a12	python kstat.py 26122026 clm00 2 1 115 base
+a13	python kstat.py 26122026 clm00 2 113 229 base
+a14	python kstat.py 26122026 pom01 2 1 90 base
+a15	python kstat.py 26122026 pom01 2 88 178 base
