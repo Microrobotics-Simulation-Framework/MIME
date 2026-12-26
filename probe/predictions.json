@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-26T05:08:57+00:00, committed before the probe ran: diag probe r4ke3-s1, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "second",
+  "arms": {
+   "p50": "python -W ignore ke.py p50.json j=0,1,2,3,4,5,6 scene=plate gap=0.5 dbl=",
+   "p51": "python -W ignore ke.py p51.json j=7,8,9,10,11,12,13 scene=plate gap=0.5 dbl=",
+   "p52": "python -W ignore ke.py p52.json j=14,15,16,17,18,19,20 scene=plate gap=0.5 dbl=15,16,17,18,19",
+   "p53": "python -W ignore ke.py p53.json j=21,22,23,24,25,26,27 scene=plate gap=0.5 dbl=",
+   "p54": "python -W ignore ke.py p54.json j=28,29,30,31,32,33,34 scene=plate gap=0.5 dbl=",
+   "p10": "python -W ignore ke.py p10.json j=0,1,2,3,4,5,6 scene=plate gap=0.1 dbl=",
+   "p11": "python -W ignore ke.py p11.json j=7,8,9,10,11,12,13 scene=plate gap=0.1 dbl=",
+   "p12": "python -W ignore ke.py p12.json j=14,15,16,17,18,19,20 scene=plate gap=0.1 dbl=15,16,17,18,19",
+   "p13": "python -W ignore ke.py p13.json j=21,22,23,24,25,26,27 scene=plate gap=0.1 dbl=",
+   "p14": "python -W ignore ke.py p14.json j=28,29,30,31,32,33,34 scene=plate gap=0.1 dbl=",
+   "c50": "python -W ignore ke.py c50.json j=0,1,2,3,4,5,6 scene=cube gap=0.5 dbl=",
+   "c51": "python -W ignore ke.py c51.json j=7,8,9,10,11,12,13 scene=cube gap=0.5 dbl=",
+   "c52": "python -W ignore ke.py c52.json j=14,15,16,17,18,19,20 scene=cube gap=0.5 dbl=15,16,17,18,19",
+   "c53": "python -W ignore ke.py c53.json j=21,22,23,24,25,26,27 scene=cube gap=0.5 dbl=",
+   "c54": "python -W ignore ke.py c54.json j=28,29,30,31,32,33,34 scene=cube gap=0.5 dbl=",
+   "c10": "python -W ignore ke.py c10.json j=0,1,2,3,4,5,6 scene=cube gap=0.1 dbl=",
+   "c11": "python -W ignore ke.py c11.json j=7,8,9,10,11,12,13 scene=cube gap=0.1 dbl=",
+   "c12": "python -W ignore ke.py c12.json j=14,15,16,17,18,19,20 scene=cube gap=0.1 dbl=15,16,17,18,19",
+   "c13": "python -W ignore ke.py c13.json j=21,22,23,24,25,26,27 scene=cube gap=0.1 dbl=",
+   "c14": "python -W ignore ke.py c14.json j=28,29,30,31,32,33,34 scene=cube gap=0.1 dbl=",
+   "m0": "python -W ignore ke.py m0.json j=0,1,2,3,4,5,6 scene=plate gap=0.5 co=1",
+   "m1": "python -W ignore ke.py m1.json j=7,8,9,10,11,12,13 scene=plate gap=0.5 co=1",
+   "m2": "python -W ignore ke.py m2.json j=14,15,16,17,18,19,20 scene=plate gap=0.5 co=1",
+   "m3": "python -W ignore ke.py m3.json j=21,22,23,24,25,26,27 scene=plate gap=0.5 co=1",
+   "m4": "python -W ignore ke.py m4.json j=28,29,30,31,32,33,34 scene=plate gap=0.5 co=1"
+  },
+  "files": [
+   "geo.py",
+   "jets.py",
+   "ke.py",
+   "mix.py",
+   "pf.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b7b242ed763f46a6024397f0afce695c37b8ef70bc1fa7500bd4e39d46b0ea36",
+   "seat_commit": "3d14c3652417dbbf70acdeac0814b5c66463fefa",
+   "committed": "2026-12-26T05:08:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
