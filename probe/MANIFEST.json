@@ -1,0 +1,32 @@
+[
+ {
+  "path": "cases.json",
+  "sha256_local": "974c77f01067e009a162f94eda816355a65e24feb3c82bef53413c9e59b9a96a",
+  "sha256_copied": "974c77f01067e009a162f94eda816355a65e24feb3c82bef53413c9e59b9a96a"
+ },
+ {
+  "path": "lev.py",
+  "sha256_local": "b649eee6c977c1d42944dc8018855c75cc5c3869b2ddd4b8810a77f6070e8072",
+  "sha256_copied": "b649eee6c977c1d42944dc8018855c75cc5c3869b2ddd4b8810a77f6070e8072"
+ },
+ {
+  "path": "order.json",
+  "sha256_local": "c219dbeb5b8e517bd0e738d7ba69ffc4d35c69ef471a6a7844cffaa0ab741a97",
+  "sha256_copied": "c219dbeb5b8e517bd0e738d7ba69ffc4d35c69ef471a6a7844cffaa0ab741a97"
+ },
+ {
+  "path": "score.py",
+  "sha256_local": "e8a6a3d306efd1e6adece5975fb7dcf0ee0e4cd65fbd72f49ef4ae3f977df229",
+  "sha256_copied": "e8a6a3d306efd1e6adece5975fb7dcf0ee0e4cd65fbd72f49ef4ae3f977df229"
+ },
+ {
+  "path": "spin.py",
+  "sha256_local": "3fe8000c204676e9771d19f30969651b89ce922b30b54fbc7748071f5c7844e4",
+  "sha256_copied": "3fe8000c204676e9771d19f30969651b89ce922b30b54fbc7748071f5c7844e4"
+ },
+ {
+  "path": "tri.py",
+  "sha256_local": "3ae2e3b81ed21f292c6a469a5f8e4ec42d3b2f3ed59926f7e4819db49bb7e0e8",
+  "sha256_copied": "3ae2e3b81ed21f292c6a469a5f8e4ec42d3b2f3ed59926f7e4819db49bb7e0e8"
+ }
+]
