@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-26T03:21:43+00:00, committed before the probe ran: diag probe r4tron-4, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a": "python prof.py 0 32 100 && python prof.py 0 32 25",
+   "b": "python prof.py 1 32 100 && python prof.py 1 32 25",
+   "c": "python prof.py 0 128 100",
+   "d": "python prof.py 1 128 100"
+  },
+  "files": [
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "minet.py",
+   "prof.py",
+   "ref.py",
+   "run.py",
+   "shape.py",
+   "trun.py",
+   "tscene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9675c5fdc311aa577dbe6a75d00bcb8fc5bb88da11ebf9383339c3783b11ffa4",
+   "seat_commit": "c55680af38c4a06ba634d7ed7ecca571e7d93447",
+   "committed": "2026-12-26T03:21:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
