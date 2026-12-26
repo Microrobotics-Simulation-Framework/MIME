@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-26T14:28:42+00:00, committed before the probe ran: diag probe r5reqq-7, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "r5reqq_crM": "python fm.py cross crM.json 8 M",
+   "r5reqq_crY": "python fm.py cross crY.json 8 Y",
+   "r5reqq_crT": "python fm.py cross crT.json 8 T",
+   "r5reqq_sp8": "python fm.py spec sp8.json 8",
+   "r5reqq_sp16": "python fm.py spec sp16.json 16",
+   "r5reqq_sp24": "python fm.py spec sp24.json 24"
+  },
+  "files": [
+   "fm.py",
+   "kx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c47f279914004afc522573ff8cd1690e49ed56fca8726718a182ec53cd992151",
+   "seat_commit": "709860f9c8c719356f6d1eb2fe9f47b7523829ae",
+   "committed": "2026-12-26T14:28:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
