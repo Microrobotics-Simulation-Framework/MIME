@@ -1,0 +1,12 @@
+[
+ {
+  "path": "gr.py",
+  "sha256_local": "42c48759744fd33579d98952121ec72e3f9d86859489715570e4a0ed5429b87c",
+  "sha256_copied": "42c48759744fd33579d98952121ec72e3f9d86859489715570e4a0ed5429b87c"
+ },
+ {
+  "path": "nx.py",
+  "sha256_local": "779271fa59ce0e9d48deaee91c640be1a5c89ea4f2450bfe56cee3e14b762381",
+  "sha256_copied": "779271fa59ce0e9d48deaee91c640be1a5c89ea4f2450bfe56cee3e14b762381"
+ }
+]
