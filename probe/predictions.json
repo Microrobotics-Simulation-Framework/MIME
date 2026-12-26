@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-26T02:08:46+00:00, committed before the probe ran: diag probe r4pl2-w, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "w1": "python -W ignore steps.py o.json h=1 gap=0.1 plan=glued:32:2,glued:64:2,glued:32:3 keep=10",
+   "w2": "python -W ignore steps.py o.json h=1 gap=0.1 plan=glued:32:2 reach=99 keep=10; python -W ignore steps.py p.json h=1 gap=0.1 plan=glued:32:2 rich=0 keep=10; python -W ignore steps.py q.json h=1 gap=0.1 plan=glued:32:2 rich=3 keep=10",
+   "w3": "python -W ignore steps.py o.json h=0.5 gap=0.1 plan=glued:64:2 keep=15",
+   "w4": "python -W ignore steps.py o.json h=0.5 gap=0.1 plan=glued:32:2 rich=0 keep=15",
+   "w5": "python -W ignore steps.py o.json h=0.5 gap=0.1 plan=glued:32:2 rich=1 keep=15"
+  },
+  "files": [
+   "geo.py",
+   "jets.py",
+   "mix.py",
+   "pf.py",
+   "steps.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5387d089ea58aa93300c8748b84d512332001b10903073018f75a4afca7697d4",
+   "seat_commit": "a33a152d7289d6bee3372e2c0d1aa3639c7142c2",
+   "committed": "2026-12-26T02:08:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
