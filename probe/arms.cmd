@@ -1,0 +1,25 @@
+r5atv2-side-1e4	mkdir -p out && python t1v.py side 1 1e4 128 3 12
+r5atv2-side-0	mkdir -p out && python t1v.py side 1 0 128 3 12
+r5atv2-corner-1e4	mkdir -p out && python t1v.py corner 1 1e4 128 3 12
+r5atv2-corner-0	mkdir -p out && python t1v.py corner 1 0 128 3 12
+r5atv2-disc-1e4	mkdir -p out && python t1v.py disc 1 1e4 128 3 12
+r5atv2-disc-0	mkdir -p out && python t1v.py disc 1 0 128 3 12
+r5atv2-rbox-1e4	mkdir -p out && python t1v.py rbox 1 1e4 128 3 12
+r5atv2-rbox-0	mkdir -p out && python t1v.py rbox 1 0 128 3 12
+r5atv2-two-1e4	mkdir -p out && python t1v.py two 1 1e4 128 3 12
+r5atv2-two-0	mkdir -p out && python t1v.py two 1 0 128 3 12
+r5atv2-twob-1e4	mkdir -p out && python t1v.py twob 1 1e4 128 3 12
+r5atv2-twob-0	mkdir -p out && python t1v.py twob 1 0 128 3 12
+r5atv2-shift-1e4	mkdir -p out && python t1v.py shift 1 1e4 128 3 12
+r5atv2-shift-0	mkdir -p out && python t1v.py shift 1 0 128 3 12
+r5atv2-gapbox-1e4	mkdir -p out && python t1v.py gapbox 1 1e4 128 3 12
+r5atv2-gapbox-0	mkdir -p out && python t1v.py gapbox 1 0 128 3 12
+r5atv2-gapdisc-1e4	mkdir -p out && python t1v.py gapdisc 1 1e4 128 3 12
+r5atv2-gapdisc-0	mkdir -p out && python t1v.py gapdisc 1 0 128 3 12
+r5atv2-slidebox-1e4	mkdir -p out && python t1v.py slidebox 1 1e4 128 3 12
+r5atv2-slidebox-0	mkdir -p out && python t1v.py slidebox 1 0 128 3 12
+r5atv2-hard	mkdir -p out && python t1v.py gapbox 1 1e4 128 3 12 hard
+r5atv2-side-h2	mkdir -p out && python t1v.py side 0.5 1e4 64 2 10
+r5atv2-corner-h2	mkdir -p out && python t1v.py corner 0.5 1e4 64 2 10
+r5atv2-disc-h2	mkdir -p out && python t1v.py disc 0.5 1e4 64 2 10
+r5atv2-rbox-h2	mkdir -p out && python t1v.py rbox 0.5 1e4 64 2 10
