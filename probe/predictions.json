@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-26T04:31:56+00:00, committed before the probe ran: diag probe r4kicx-2, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4kicx",
+  "arms": {
+   "r4kicx_ea8": "python ev.py A 8 100 ea8.json",
+   "r4kicx_el8": "python ev.py L 8 100 el8.json",
+   "r4kicx_en8": "python ev.py N 8 100 en8.json",
+   "r4kicx_el16": "python ev.py L 16 100 el16.json",
+   "r4kicx_en16": "python ev.py N 16 100 en16.json",
+   "r4kicx_eb16": "python ev.py B 16 100 eb16.json",
+   "r4kicx_eb24": "python ev.py B 24 100 eb24.json",
+   "r4kicx_ea8s": "python ev.py A 8 1 ea8s.json",
+   "r4kicx_el8s": "python ev.py L 8 1 el8s.json",
+   "r4kicx_en8s": "python ev.py N 8 1 en8s.json",
+   "r4kicx_eb24s": "python ev.py B 24 1 eb24s.json",
+   "r4kicx_el8t": "python ev.py L 8 100 el8t.json 0.9",
+   "r4kicx_eb24t": "python ev.py B 24 100 eb24t.json 0.9"
+  },
+  "files": [
+   "ev.py",
+   "kx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e6bfc9cf55c40e8c2052fb298fc9dd5ea7acbbca9955c51989438801d0b5038e",
+   "seat_commit": "704f3aff1f37822a4c775e1abd4993129640dec0",
+   "committed": "2026-12-26T04:31:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
