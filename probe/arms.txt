@@ -1,0 +1,8 @@
+kc08
+kc16
+kc26
+kc34
+kc42
+kd02
+kd14
+kd20
