@@ -1,0 +1,12 @@
+h0	python sco.py all ord:24 ord:36 ord:48 forms=tc
+h1	python sco.py all ord:25 ord:37 ord:49 forms=tc
+h2	python sco.py all ord:26 ord:38 ord:50 forms=tc
+h3	python sco.py all ord:27 ord:39 ord:51 forms=tc
+h4	python sco.py all ord:28 ord:40 ord:52 forms=tc
+h5	python sco.py all ord:29 ord:41 ord:53 forms=tc
+h6	python sco.py all ord:30 ord:42 ord:54 forms=tc
+h7	python sco.py all ord:31 ord:43 ord:55 forms=tc
+h8	python sco.py all ord:32 ord:44 ord:56 forms=tc
+h9	python sco.py all ord:33 ord:45 ord:57 forms=tc
+h10	python sco.py all ord:34 ord:46 ord:58 forms=tc
+h11	python sco.py all ord:35 ord:47 ord:59 forms=tc
