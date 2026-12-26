@@ -1,0 +1,12 @@
+r4halx-t00	python st.py t00 seed=1 secs=1100 fams=V,X,F,C,B acc=1e-2
+r4halx-t01	python st.py t01 seed=2 secs=1100 fams=V acc=1e-2,1e-3
+r4halx-t02	python st.py t02 seed=3 secs=1100 fams=C,F acc=1e-2,3e-2
+r4halx-t03	python st.py t03 seed=4 secs=1100 fams=X,V,J acc=1e-2
+r4halx-t04	python st.py t04 seed=5 secs=1100 fams=V,X,F,C,B acc=1e-2,1e-3
+r4halx-t05	python st.py t05 seed=6 secs=1100 fams=V acc=1e-2,3e-2
+r4halx-t06	python st.py t06 seed=7 secs=1100 fams=C,F acc=1e-2
+r4halx-t07	python st.py t07 seed=8 secs=1100 fams=X,V,J acc=1e-2,1e-3
+r4halx-t08	python st.py t08 seed=9 secs=1100 fams=V,X,F,C,B acc=1e-2,3e-2
+r4halx-t09	python st.py t09 seed=10 secs=1100 fams=V acc=1e-2
+r4halx-t10	python st.py t10 seed=11 secs=1100 fams=C,F acc=1e-2,1e-3
+r4halx-t11	python st.py t11 seed=12 secs=1100 fams=X,V,J acc=1e-2,3e-2
