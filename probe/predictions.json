@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-26T21:48:01+00:00, committed before the probe ran: diag probe r5sdn-a, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "h4s": "python -W ignore dn3.py out/h4s.json h=.25 dif=1 mot=slide,push a=100,1e4,1e6,0 arms=both/cell/mg kmax=60",
+   "h4e": "python -W ignore dn3.py out/h4e.json h=.25 dif=1 mot=slide a=100,1e4,1e6 arms=both/cell/lu kmax=60",
+   "h8a": "python -W ignore dn3.py out/h8a.json h=.125 dif=1 mot=slide a=1e4 arms=both/cell/mg kmax=36",
+   "h8b": "python -W ignore dn3.py out/h8b.json h=.125 dif=1 mot=slide a=100 arms=both/cell/mg kmax=30",
+   "L32": "python -W ignore dn3.py out/L32.json h=.5 L=32,4,4 pos=1.2,2 dif=1 mot=slide a=0,1,100,1e4 arms=both/cell/mg kmax=80",
+   "L64": "python -W ignore dn3.py out/L64.json h=.5 L=64,4,4 pos=1.2,2 dif=1 mot=slide a=0,1,100,1e4 arms=both/cell/mg kmax=80",
+   "L16": "python -W ignore dn3.py out/L16.json h=.5 L=16,4,4 pos=1.2,2 dif=1 mot=slide a=0,1,100,1e4 arms=both/cell/mg kmax=80",
+   "L8": "python -W ignore dn3.py out/L8.json h=.5 L=8,4,4 pos=1.2,2 dif=1 mot=slide a=0,1,100,1e4 arms=both/cell/mg kmax=80"
+  },
+  "files": [
+   "dn3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED3.md",
+   "sha256": "6f80e28c947bf561880d2fed61f43b96c27ce953663a81ff6538b518fca63497",
+   "seat_commit": "c606dfb7409a1bb064ff3af7176f3ce178e85e30",
+   "committed": "2026-12-26T21:47:35+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
