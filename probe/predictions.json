@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-26T01:19:59+00:00, committed before the probe ran: diag probe r4slop-t2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t0": "python tj.py o.jsonl 'P_1_0 3 2.775835474869076 1.7215774600335338/P_1_1 3 2.7803458523856515 1.7294810855088925/P_1_2 3 1.7596120902048658 2.744062429404061/P_0.5_0 3 2.7410476410298217 1.6776192689282028/P_0.5_1 3 2.797442851042759 1.782447771545736/P_0.5_2 3 1.8254837850160877 2.840295482012025/Z_0.5_3 4 2.011743605634632 0.4078899900137851/Z_1_3 4 1.9644082930774063 0.40154141569158136'",
+   "t8": "python tj.py o.jsonl 'P_0.5_3 4 1.8124333021799794 -0.4246579351454404/P_1_3 4 1.9439075269720945 0.13256204011245618'"
+  },
+  "files": [
+   "fem.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "opt.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "rs.py",
+   "scn.py",
+   "shape.py",
+   "sl.py",
+   "tj.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6f08f69241a78eef6d8ebc7d27a38a315d61a55510a7ac70e82e4d846bc1934e",
+   "seat_commit": "98932a141a30b8b27a55c846c6872b404a42c89c",
+   "committed": "2026-12-26T01:09:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
