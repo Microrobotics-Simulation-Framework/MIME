@@ -1,0 +1,12 @@
+[
+ {
+  "path": "plane.py",
+  "sha256_local": "5d89b25c49362449ce50ca2cfc4f7cf85f1353cf22920cc1c03f8378c5eda2fb",
+  "sha256_copied": "5d89b25c49362449ce50ca2cfc4f7cf85f1353cf22920cc1c03f8378c5eda2fb"
+ },
+ {
+  "path": "shift.py",
+  "sha256_local": "cba070ca9dc46d227992150a94f9ece066c03c66cc053fbc7a55fb8d3cce392b",
+  "sha256_copied": "cba070ca9dc46d227992150a94f9ece066c03c66cc053fbc7a55fb8d3cce392b"
+ }
+]
