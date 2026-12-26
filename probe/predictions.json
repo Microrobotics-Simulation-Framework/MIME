@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-26T04:25:54+00:00, committed before the probe ran: diag probe r4kicx-1, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4kicx",
+  "arms": {
+   "r4kicx_a8": "python kx.py A 8 100 16 8 a8.json",
+   "r4kicx_l8": "python kx.py L 8 100 16 8 l8.json",
+   "r4kicx_m8": "python kx.py M 8 100 16 8 m8.json",
+   "r4kicx_l16": "python kx.py L 16 100 16 8 l16.json",
+   "r4kicx_b16": "python kx.py B 16 100 16 8 b16.json",
+   "r4kicx_b24": "python kx.py B 24 100 16 8 b24.json",
+   "r4kicx_b32": "python kx.py B 32 100 16 8 b32.json",
+   "r4kicx_l8q": "python kx.py L 8 100 24 12 l8q.json",
+   "r4kicx_b24q": "python kx.py B 24 100 24 12 b24q.json",
+   "r4kicx_a8s": "python kx.py A 8 1 16 8 a8s.json",
+   "r4kicx_l8s": "python kx.py L 8 1 16 8 l8s.json",
+   "r4kicx_b24s": "python kx.py B 24 1 16 8 b24s.json",
+   "r4kicx_l8t": "python kx.py L 8 100 16 8 l8t.json 0.9",
+   "r4kicx_b24t": "python kx.py B 24 100 16 8 b24t.json 0.9",
+   "r4kicx_n8": "python kx.py N 8 100 16 8 n8.json",
+   "r4kicx_n16": "python kx.py N 16 100 16 8 n16.json"
+  },
+  "files": [
+   "kx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0886081257f2d22619ca122d5086920fd245a2b5f0b7b87a4c27b33ab8b47c27",
+   "seat_commit": "a9b2d0266271c267f10273a08bb0da0f8d481430",
+   "committed": "2026-12-26T04:25:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
