@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-26T00:09:03+00:00, committed before the probe ran: diag probe r4pasx-1, 37 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4pasx-b00": "python blind.py b00.json J0 I4",
+   "r4pasx-b01": "python blind.py b01.json J1 I5",
+   "r4pasx-b02": "python blind.py b02.json J2 I6",
+   "r4pasx-b03": "python blind.py b03.json J3 I7",
+   "r4pasx-b04": "python blind.py b04.json J4 I8",
+   "r4pasx-b05": "python blind.py b05.json J5 D0",
+   "r4pasx-b06": "python blind.py b06.json J6 D1",
+   "r4pasx-b07": "python blind.py b07.json J7 D2",
+   "r4pasx-b08": "python blind.py b08.json K0 D3",
+   "r4pasx-b09": "python blind.py b09.json K1 D4",
+   "r4pasx-b10": "python blind.py b10.json K2 D5",
+   "r4pasx-b11": "python blind.py b11.json K3 D6",
+   "r4pasx-b12": "python blind.py b12.json K4 D7",
+   "r4pasx-b13": "python blind.py b13.json K5 L0",
+   "r4pasx-b14": "python blind.py b14.json K6 L1",
+   "r4pasx-b15": "python blind.py b15.json K7 L2",
+   "r4pasx-b16": "python blind.py b16.json T0 L3",
+   "r4pasx-b17": "python blind.py b17.json T1 L4",
+   "r4pasx-b18": "python blind.py b18.json T2 L5",
+   "r4pasx-b19": "python blind.py b19.json T3 L6",
+   "r4pasx-b20": "python blind.py b20.json T4 L7",
+   "r4pasx-b21": "python blind.py b21.json T5 W0",
+   "r4pasx-b22": "python blind.py b22.json T6 W1",
+   "r4pasx-b23": "python blind.py b23.json T7 W2",
+   "r4pasx-b24": "python blind.py b24.json M0 W3",
+   "r4pasx-b25": "python blind.py b25.json M1 W4",
+   "r4pasx-b26": "python blind.py b26.json M2 W5",
+   "r4pasx-b27": "python blind.py b27.json M3 W6",
+   "r4pasx-b28": "python blind.py b28.json M4 W7",
+   "r4pasx-b29": "python blind.py b29.json M5 S0",
+   "r4pasx-b30": "python blind.py b30.json M6 S1",
+   "r4pasx-b31": "python blind.py b31.json M7 S2",
+   "r4pasx-b32": "python blind.py b32.json M8 S3",
+   "r4pasx-b33": "python blind.py b33.json I0 S4",
+   "r4pasx-b34": "python blind.py b34.json I1 S5",
+   "r4pasx-b35": "python blind.py b35.json I2 S6",
+   "r4pasx-b36": "python blind.py b36.json I3 S7"
+  },
+  "files": [
+   "blind.py",
+   "cases.py",
+   "px.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2ed4275242a585cd939be529718c50d816d4e8b41e08ebf7f8bab09b4687f2e5",
+   "seat_commit": "42420de7fdd06a64a7836460c583fdca3277ee17",
+   "committed": "2026-12-26T00:05:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
