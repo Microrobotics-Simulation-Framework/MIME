@@ -1,0 +1,12 @@
+r4halx-u00	python st.py u00 seed=101 secs=1000 fams=V acc=1e-2
+r4halx-u01	python st.py u01 seed=102 secs=1000 fams=X,F acc=1e-2
+r4halx-u02	python st.py u02 seed=103 secs=1000 fams=V,C acc=1e-2
+r4halx-u03	python st.py u03 seed=104 secs=1000 fams=V acc=1e-2
+r4halx-u04	python st.py u04 seed=105 secs=1000 fams=X,F acc=1e-2
+r4halx-u05	python st.py u05 seed=106 secs=1000 fams=V,C acc=1e-2
+r4halx-u06	python st.py u06 seed=107 secs=1000 fams=V acc=1e-2
+r4halx-u07	python st.py u07 seed=108 secs=1000 fams=X,F acc=1e-2
+r4halx-u08	python st.py u08 seed=109 secs=1000 fams=V,C acc=1e-2
+r4halx-u09	python st.py u09 seed=110 secs=1000 fams=V acc=1e-2
+r4halx-u10	python st.py u10 seed=111 secs=1000 fams=X,F acc=1e-2
+r4halx-u11	python st.py u11 seed=112 secs=1000 fams=V,C acc=1e-2
