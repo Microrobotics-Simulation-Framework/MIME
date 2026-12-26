@@ -1,0 +1,17 @@
+lc1x
+fc1x
+lc3x
+fc3x
+lc5x
+fc5x
+lc6x
+kc6x
+fc6x
+lc7x
+fc7x
+lc8x
+fc8x
+lc9x
+fc9x
+lo1x
+fo1x
