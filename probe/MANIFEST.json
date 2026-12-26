@@ -1,0 +1,17 @@
+[
+ {
+  "path": "film.py",
+  "sha256_local": "ec1b348a3718d2ba72a0162660ba89988222f75861e34a1be39916af6b456cdd",
+  "sha256_copied": "ec1b348a3718d2ba72a0162660ba89988222f75861e34a1be39916af6b456cdd"
+ },
+ {
+  "path": "fit.py",
+  "sha256_local": "dd8a30b523e18819d66bdec5fb4db4292b04b30ea000aa0b1476a349f03888be",
+  "sha256_copied": "dd8a30b523e18819d66bdec5fb4db4292b04b30ea000aa0b1476a349f03888be"
+ },
+ {
+  "path": "fix.py",
+  "sha256_local": "63c6d104df36311a1ec3a9052e941296741a57e31e8fda261660d47725e03da0",
+  "sha256_copied": "63c6d104df36311a1ec3a9052e941296741a57e31e8fda261660d47725e03da0"
+ }
+]
