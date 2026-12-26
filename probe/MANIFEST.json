@@ -1,0 +1,117 @@
+[
+ {
+  "path": "boxrig.py",
+  "sha256_local": "39df87763810755d7c063eb920ed4a4f423dd7d92e0d119defce931787a3aba2",
+  "sha256_copied": "39df87763810755d7c063eb920ed4a4f423dd7d92e0d119defce931787a3aba2"
+ },
+ {
+  "path": "day.py",
+  "sha256_local": "2f74fb941cee082596e3fa6211a2551b58d8c74d859176d91edb6a070ca224f8",
+  "sha256_copied": "2f74fb941cee082596e3fa6211a2551b58d8c74d859176d91edb6a070ca224f8"
+ },
+ {
+  "path": "dd.py",
+  "sha256_local": "403078756ed248e749f18976977cfb1bdb4787fdca429911c6934f6ed16a0f22",
+  "sha256_copied": "403078756ed248e749f18976977cfb1bdb4787fdca429911c6934f6ed16a0f22"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "11bb9e20ffd3767850fd4e26a6944c596c983c31ec72075d6d23ddbfccedb7d2",
+  "sha256_copied": "11bb9e20ffd3767850fd4e26a6944c596c983c31ec72075d6d23ddbfccedb7d2"
+ },
+ {
+  "path": "facemap.py",
+  "sha256_local": "b155aa4bc1ba390f5526ec9c1bcf4bd51a9a284498c3ae130bb2e695194e005f",
+  "sha256_copied": "b155aa4bc1ba390f5526ec9c1bcf4bd51a9a284498c3ae130bb2e695194e005f"
+ },
+ {
+  "path": "flowf.py",
+  "sha256_local": "f716fc1e64331985bc69bc514c4ab585b6b64e2437ccd63c54e0c45ce92d9611",
+  "sha256_copied": "f716fc1e64331985bc69bc514c4ab585b6b64e2437ccd63c54e0c45ce92d9611"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b",
+  "sha256_copied": "2ad2f43eb9cea66d1a13310687673f47c4f7df4a95c7b870581a2b1b4f24115b"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "4955ded4fa442251bfe9bd85187951d9cae592cd324643cf3b6db5dd83b2e1f1",
+  "sha256_copied": "4955ded4fa442251bfe9bd85187951d9cae592cd324643cf3b6db5dd83b2e1f1"
+ },
+ {
+  "path": "look.py",
+  "sha256_local": "aaf847713261efad8696b3991b0918e9252c6f761283269073d3ce498fbd7f3b",
+  "sha256_copied": "aaf847713261efad8696b3991b0918e9252c6f761283269073d3ce498fbd7f3b"
+ },
+ {
+  "path": "own.py",
+  "sha256_local": "47659a5e6df72016db0a81c39d6a008e05dfea6352b8ae97fa6284047a316d71",
+  "sha256_copied": "47659a5e6df72016db0a81c39d6a008e05dfea6352b8ae97fa6284047a316d71"
+ },
+ {
+  "path": "plan.py",
+  "sha256_local": "e142bf433ad48113a736777514c23678eba8e46bf5b204153ff8c352da55c7a7",
+  "sha256_copied": "e142bf433ad48113a736777514c23678eba8e46bf5b204153ff8c352da55c7a7"
+ },
+ {
+  "path": "rigs.py",
+  "sha256_local": "d944d421f7e47302ccad553898f61923a1c0c96859037f20390ba0de9a25499b",
+  "sha256_copied": "d944d421f7e47302ccad553898f61923a1c0c96859037f20390ba0de9a25499b"
+ },
+ {
+  "path": "room.py",
+  "sha256_local": "3d2009d5a0f12fd7654dd7884030d5bf28d3055f31814cbc08987ade79b93f39",
+  "sha256_copied": "3d2009d5a0f12fd7654dd7884030d5bf28d3055f31814cbc08987ade79b93f39"
+ },
+ {
+  "path": "sco.py",
+  "sha256_local": "2d23ff83917d0211aed74ef988b96914667746df962fec5640d8f7920ff615b9",
+  "sha256_copied": "2d23ff83917d0211aed74ef988b96914667746df962fec5640d8f7920ff615b9"
+ },
+ {
+  "path": "slots.py",
+  "sha256_local": "09228e7fda22eb8c1e0822d097f22f2ba573c312bbf159d059402d45e1b11630",
+  "sha256_copied": "09228e7fda22eb8c1e0822d097f22f2ba573c312bbf159d059402d45e1b11630"
+ },
+ {
+  "path": "space.py",
+  "sha256_local": "fd45574cb5bc73ed2b863bab10625979d6cc3cc07e5ee840f77c520754e281aa",
+  "sha256_copied": "fd45574cb5bc73ed2b863bab10625979d6cc3cc07e5ee840f77c520754e281aa"
+ },
+ {
+  "path": "sparsechol.py",
+  "sha256_local": "dc9da80e2afea224e831db7f929cdb06c874b3e7eeb62110fb5eb4f47019aaea",
+  "sha256_copied": "dc9da80e2afea224e831db7f929cdb06c874b3e7eeb62110fb5eb4f47019aaea"
+ },
+ {
+  "path": "tc.py",
+  "sha256_local": "c0e7eba01b4af8dda0ee557db13dc1f7176c056ef997480c2b18a47255b782d0",
+  "sha256_copied": "c0e7eba01b4af8dda0ee557db13dc1f7176c056ef997480c2b18a47255b782d0"
+ },
+ {
+  "path": "tc5.py",
+  "sha256_local": "e40e971d5c033e03153f9deb8364e1478f4aac782b82e260946cf36e60cfbfeb",
+  "sha256_copied": "e40e971d5c033e03153f9deb8364e1478f4aac782b82e260946cf36e60cfbfeb"
+ },
+ {
+  "path": "truth.py",
+  "sha256_local": "5aab7916fb2a53316850715df78579dffdd21ac6c9f500118ae9ddba6cf8868d",
+  "sha256_copied": "5aab7916fb2a53316850715df78579dffdd21ac6c9f500118ae9ddba6cf8868d"
+ },
+ {
+  "path": "tsc.py",
+  "sha256_local": "19fe4c29a3c24c3bb1d4c3d5e5eb24c8ea4ac2fcfd7225d9b3755e6ecb019a0c",
+  "sha256_copied": "19fe4c29a3c24c3bb1d4c3d5e5eb24c8ea4ac2fcfd7225d9b3755e6ecb019a0c"
+ },
+ {
+  "path": "wdisc.py",
+  "sha256_local": "964feb51a4f754e1ea631b1d623f27a1d937d450d75bf570ddd6e38f63318b36",
+  "sha256_copied": "964feb51a4f754e1ea631b1d623f27a1d937d450d75bf570ddd6e38f63318b36"
+ },
+ {
+  "path": "wslots.py",
+  "sha256_local": "7c39d031abc8596360ab3700371b41399dc44300b2126c3804ea1c43cfdc260d",
+  "sha256_copied": "7c39d031abc8596360ab3700371b41399dc44300b2126c3804ea1c43cfdc260d"
+ }
+]
