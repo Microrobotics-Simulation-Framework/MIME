@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-26T14:13:37+00:00, committed before the probe ran: diag probe r5atn-b, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r5atn",
+  "arms": {
+   "hs-d": "python sb.py HS 1 1e4 > out.json",
+   "hsw-d": "python sb.py HSw 1 1e4 > out.json",
+   "hsb-d": "python sb.py HSb 1 1e4 > out.json",
+   "hsbw-d": "python sb.py HSbw 1 1e4 > out.json",
+   "hsq-d": "python sb.py HSq 1 1e4 > out.json",
+   "hsqw-d": "python sb.py HSqw 1 1e4 > out.json",
+   "hs-t": "python sb.py HS 1 1 > out.json",
+   "hsqw-t": "python sb.py HSqw 1 1 > out.json",
+   "au-hat-0": "python auth.py 0 hat 6 > out.txt",
+   "au-hat-1": "python auth.py 1 hat 6 > out.txt",
+   "au-p0-0": "python auth.py 0 p0 6 > out.txt",
+   "au-p0-1": "python auth.py 1 p0 6 > out.txt",
+   "cut": "python cut.py > out.txt"
+  },
+  "files": [
+   "auth.py",
+   "cut.py",
+   "sb.py",
+   "seam.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0da517b6a5611182a624f11846c846ddfec03d196351d9fb990414bda379ce0d",
+   "seat_commit": "5a6eea3a6a8a07e108b45a29b53ce9c0e55f39df",
+   "committed": "2026-12-26T14:13:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
