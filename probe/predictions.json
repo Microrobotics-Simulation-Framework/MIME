@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-26T00:14:45+00:00, committed before the probe ran: diag probe r4tsco-4, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "h0": "python sco.py all ord:24 ord:36 ord:48 forms=tc",
+   "h1": "python sco.py all ord:25 ord:37 ord:49 forms=tc",
+   "h2": "python sco.py all ord:26 ord:38 ord:50 forms=tc",
+   "h3": "python sco.py all ord:27 ord:39 ord:51 forms=tc",
+   "h4": "python sco.py all ord:28 ord:40 ord:52 forms=tc",
+   "h5": "python sco.py all ord:29 ord:41 ord:53 forms=tc",
+   "h6": "python sco.py all ord:30 ord:42 ord:54 forms=tc",
+   "h7": "python sco.py all ord:31 ord:43 ord:55 forms=tc",
+   "h8": "python sco.py all ord:32 ord:44 ord:56 forms=tc",
+   "h9": "python sco.py all ord:33 ord:45 ord:57 forms=tc",
+   "h10": "python sco.py all ord:34 ord:46 ord:58 forms=tc",
+   "h11": "python sco.py all ord:35 ord:47 ord:59 forms=tc"
+  },
+  "files": [
+   "boxrig.py",
+   "day.py",
+   "dd.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "levels.py",
+   "look.py",
+   "own.py",
+   "plan.py",
+   "rigs.py",
+   "room.py",
+   "sco.py",
+   "slots.py",
+   "space.py",
+   "sparsechol.py",
+   "tc.py",
+   "tc5.py",
+   "truth.py",
+   "tsc.py",
+   "wdisc.py",
+   "wslots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fb2883d5454877822ace2a3b05dbd1dbf6aa66f4c2f86f23e2badb79c8f9c72a",
+   "seat_commit": "86cb90b6739981de707fdaddfb7d2ee8546da18b",
+   "committed": "2026-12-26T00:14:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
