@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-26T16:42:03+00:00, committed before the probe ran: diag probe r5w6-s3d, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r5w6",
+  "arms": {
+   "r5w6-m12w3": "python s3d.py 12 .37 0 3 matched",
+   "r5w6-m12w2": "python s3d.py 12 .37 0 2 matched",
+   "r5w6-e12w3": "python s3d.py 12 .37 0 3 equal",
+   "r5w6-e8w3": "python s3d.py 8 .37 0 3 equal",
+   "r5w6-e6w3": "python s3d.py 6 .37 0 3 equal",
+   "r5w6-p12w3": "python s3d.py 12 .5 .5 3 matched",
+   "r5w6-p6w3": "python s3d.py 6 .5 .5 3 matched",
+   "r5w6-p8w3": "python s3d.py 8 .5 .5 3 matched"
+  },
+  "files": [
+   "s3d.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "14c6df814b69c93933f6876c793cc23a3d3e5d13d169f7aa770d9a6aa461d8fa",
+   "seat_commit": "6e891c3a06c838e1ef94c1bf4e6bcd7f1b7c5fc0",
+   "committed": "2026-12-26T16:28:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
