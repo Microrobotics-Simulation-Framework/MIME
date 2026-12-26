@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-26T01:10:54+00:00, committed before the probe ran: diag probe r4cross-m2, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a13": "python run.py codep rest 942578673 fir13,fir33,slr09,slr29,thr09,clr09,bir09,por03,mar09,tir09,tir29,hor13,hor33,opr17 2,1,.5 && python run.py codep rest 942578673 fir13,fir33,slr09,slr29,thr09,clr09,bir09,por03,mar09,tir09,tir29,hor13,hor33,opr17 1 off2 && python run.py codez rest 942578673 fir13,fir33,slr09,slr29,thr09,clr09,bir09,por03,mar09,tir09,tir29,hor13,hor33,opr17 2,1,.5 && python run.py codez rest 942578673 fir13,fir33,slr09,slr29,thr09,clr09,bir09,por03,mar09,tir09,tir29,hor13,hor33,opr17 1 off2",
+   "a14": "python run.py codep rest 942578673 fir14,fir34,slr10,edr00,thr10,clr10,bir10,por04,mar10,tir10,tir30,hor14,hor34,opr18 2,1,.5 && python run.py codep rest 942578673 fir14,fir34,slr10,edr00,thr10,clr10,bir10,por04,mar10,tir10,tir30,hor14,hor34,opr18 1 off2 && python run.py codez rest 942578673 fir14,fir34,slr10,edr00,thr10,clr10,bir10,por04,mar10,tir10,tir30,hor14,hor34,opr18 2,1,.5 && python run.py codez rest 942578673 fir14,fir34,slr10,edr00,thr10,clr10,bir10,por04,mar10,tir10,tir30,hor14,hor34,opr18 1 off2",
+   "a15": "python run.py codep rest 942578673 fir15,fir35,slr11,edr01,thr11,clr11,bir11,por05,mar11,tir11,tir31,hor15,hor35,opr19 2,1,.5 && python run.py codep rest 942578673 fir15,fir35,slr11,edr01,thr11,clr11,bir11,por05,mar11,tir11,tir31,hor15,hor35,opr19 1 off2 && python run.py codez rest 942578673 fir15,fir35,slr11,edr01,thr11,clr11,bir11,por05,mar11,tir11,tir31,hor15,hor35,opr19 2,1,.5 && python run.py codez rest 942578673 fir15,fir35,slr11,edr01,thr11,clr11,bir11,por05,mar11,tir11,tir31,hor15,hor35,opr19 1 off2",
+   "a16": "python run.py codep rest 942578673 fir16,fir36,slr12,edr02,thr12,clr12,ror00,por06,mar12,tir12,tir32,hor16,opr00,opr20 2,1,.5 && python run.py codep rest 942578673 fir16,fir36,slr12,edr02,thr12,clr12,ror00,por06,mar12,tir12,tir32,hor16,opr00,opr20 1 off2 && python run.py codez rest 942578673 fir16,fir36,slr12,edr02,thr12,clr12,ror00,por06,mar12,tir12,tir32,hor16,opr00,opr20 2,1,.5 && python run.py codez rest 942578673 fir16,fir36,slr12,edr02,thr12,clr12,ror00,por06,mar12,tir12,tir32,hor16,opr00,opr20 1 off2",
+   "a17": "python run.py codep rest 942578673 fir17,fir37,slr13,edr03,thr13,clr13,ror01,por07,mar13,tir13,tir33,hor17,opr01,opr21 2,1,.5 && python run.py codep rest 942578673 fir17,fir37,slr13,edr03,thr13,clr13,ror01,por07,mar13,tir13,tir33,hor17,opr01,opr21 1 off2 && python run.py codez rest 942578673 fir17,fir37,slr13,edr03,thr13,clr13,ror01,por07,mar13,tir13,tir33,hor17,opr01,opr21 2,1,.5 && python run.py codez rest 942578673 fir17,fir37,slr13,edr03,thr13,clr13,ror01,por07,mar13,tir13,tir33,hor17,opr01,opr21 1 off2",
+   "a18": "python run.py codep rest 942578673 fir18,fir38,slr14,edr04,thr14,clr14,ror02,por08,mar14,tir14,tir34,hor18,opr02,opr22 2,1,.5 && python run.py codep rest 942578673 fir18,fir38,slr14,edr04,thr14,clr14,ror02,por08,mar14,tir14,tir34,hor18,opr02,opr22 1 off2 && python run.py codez rest 942578673 fir18,fir38,slr14,edr04,thr14,clr14,ror02,por08,mar14,tir14,tir34,hor18,opr02,opr22 2,1,.5 && python run.py codez rest 942578673 fir18,fir38,slr14,edr04,thr14,clr14,ror02,por08,mar14,tir14,tir34,hor18,opr02,opr22 1 off2",
+   "a19": "python run.py codep rest 942578673 fir19,fir39,slr15,edr05,thr15,clr15,ror03,por09,mar15,tir15,tir35,hor19,opr03,opr23 2,1,.5 && python run.py codep rest 942578673 fir19,fir39,slr15,edr05,thr15,clr15,ror03,por09,mar15,tir15,tir35,hor19,opr03,opr23 1 off2 && python run.py codez rest 942578673 fir19,fir39,slr15,edr05,thr15,clr15,ror03,por09,mar15,tir15,tir35,hor19,opr03,opr23 2,1,.5 && python run.py codez rest 942578673 fir19,fir39,slr15,edr05,thr15,clr15,ror03,por09,mar15,tir15,tir35,hor19,opr03,opr23 1 off2"
+  },
+  "files": [
+   "codem.py",
+   "codep.py",
+   "coder.py",
+   "codez.py",
+   "fem.py",
+   "gen.py",
+   "genlead.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "mine.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "run.py",
+   "shape.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d14f585d90c7906ac4c85df7c2bcbbb26e7314fe501283cea949e746cce253c8",
+   "seat_commit": "0f2c09dc9e88f901a7933e291757c2350bf15d82",
+   "committed": "2026-12-26T01:08:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
