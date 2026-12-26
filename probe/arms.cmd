@@ -1,0 +1,15 @@
+gp50	python -W ignore ke.py gp50.json j=0,1,2,3,4,5,6 scene=plate gap=0.5 org=.81,.52,-.11
+gp51	python -W ignore ke.py gp51.json j=7,8,9,10,11,12,13 scene=plate gap=0.5 org=.81,.52,-.11
+gp52	python -W ignore ke.py gp52.json j=14,15,16,17,18,19,20 scene=plate gap=0.5 org=.81,.52,-.11
+gp53	python -W ignore ke.py gp53.json j=21,22,23,24,25,26,27 scene=plate gap=0.5 org=.81,.52,-.11
+gp54	python -W ignore ke.py gp54.json j=28,29,30,31,32,33,34 scene=plate gap=0.5 org=.81,.52,-.11
+gc50	python -W ignore ke.py gc50.json j=0,1,2,3,4,5,6 scene=cube gap=0.5 org=.81,.52,-.11
+gc51	python -W ignore ke.py gc51.json j=7,8,9,10,11,12,13 scene=cube gap=0.5 org=.81,.52,-.11
+gc52	python -W ignore ke.py gc52.json j=14,15,16,17,18,19,20 scene=cube gap=0.5 org=.81,.52,-.11
+gc53	python -W ignore ke.py gc53.json j=21,22,23,24,25,26,27 scene=cube gap=0.5 org=.81,.52,-.11
+gc54	python -W ignore ke.py gc54.json j=28,29,30,31,32,33,34 scene=cube gap=0.5 org=.81,.52,-.11
+gc10	python -W ignore ke.py gc10.json j=0,1,2,3,4,5,6 scene=cube gap=0.1 org=.81,.52,-.11
+gc11	python -W ignore ke.py gc11.json j=7,8,9,10,11,12,13 scene=cube gap=0.1 org=.81,.52,-.11
+gc12	python -W ignore ke.py gc12.json j=14,15,16,17,18,19,20 scene=cube gap=0.1 org=.81,.52,-.11
+gc13	python -W ignore ke.py gc13.json j=21,22,23,24,25,26,27 scene=cube gap=0.1 org=.81,.52,-.11
+gc14	python -W ignore ke.py gc14.json j=28,29,30,31,32,33,34 scene=cube gap=0.1 org=.81,.52,-.11
