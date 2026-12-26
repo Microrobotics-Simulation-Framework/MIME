@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-26T15:58:16+00:00, committed before the probe ran: diag probe r5w2-t2, 33 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "t1",
+  "arms": {
+   "t-side": "python -W ignore t1.py T side 1",
+   "t-corner": "python -W ignore t1.py T corner 1",
+   "t-disc": "python -W ignore t1.py T disc 1",
+   "t-along": "python -W ignore t1.py T along 1",
+   "t-shift": "python -W ignore t1.py T shift 1",
+   "t-slide3": "python -W ignore t1.py T slide3 1",
+   "t-slide7": "python -W ignore t1.py T slide7 1",
+   "t-slidet": "python -W ignore t1.py T slidet 1",
+   "t-rise": "python -W ignore t1.py T rise 1",
+   "t-riset": "python -W ignore t1.py T riset 1",
+   "t-roundr": "python -W ignore t1.py T roundr 1",
+   "t-split": "python -W ignore t1.py T split 1",
+   "th-side": "python -W ignore t1.py T side .5",
+   "th-corner": "python -W ignore t1.py T corner .5",
+   "th-slide3": "python -W ignore t1.py T slide3 .5",
+   "th-slidet": "python -W ignore t1.py T slidet .5",
+   "th-rise": "python -W ignore t1.py T rise .5",
+   "th-riset": "python -W ignore t1.py T riset .5",
+   "th-shift": "python -W ignore t1.py T shift .5",
+   "tc-side": "python -W ignore t1.py Tc side 1",
+   "tc-corner": "python -W ignore t1.py Tc corner 1",
+   "tc-slide3": "python -W ignore t1.py Tc slide3 1",
+   "tc-rise": "python -W ignore t1.py Tc rise 1",
+   "tg-gap": "python -W ignore t1.py T gap 1",
+   "tgr-gap": "python -W ignore t1.py T gap 1 0",
+   "tg-touch": "python -W ignore t1.py T touch 1",
+   "tgr-touch": "python -W ignore t1.py T touch 1 0",
+   "tn-side": "python -W ignore t1.py T10 side 1",
+   "tn-rise": "python -W ignore t1.py T10 rise 1",
+   "tcr-side": "python -W ignore t1.py Tc side 1 0",
+   "tr0-side": "python -W ignore t1.py T side 1 0",
+   "tr0-rise": "python -W ignore t1.py T rise 1 0",
+   "tr0-slide3": "python -W ignore t1.py T slide3 1 0"
+  },
+  "files": [
+   "calm.py",
+   "force.py",
+   "iface.py",
+   "near.py",
+   "row.py",
+   "scenes.py",
+   "t1.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "885bab4440010123314a1e6ceeb7237ee5e16c29a2ef7f7a91b354f5d18fc9e1",
+   "seat_commit": "b7881a95dd618368682bca71f2fb8c15eb19a82b",
+   "committed": "2026-12-26T15:57:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
