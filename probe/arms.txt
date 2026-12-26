@@ -1,0 +1,13 @@
+lev-n10
+lev-n10c
+lev-1024
+level-1024
+disc-n10
+slant-n10
+film-n10
+film-512
+life1
+life5
+life3
+hand7
+hand5

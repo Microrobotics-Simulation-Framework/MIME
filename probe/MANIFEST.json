@@ -1,0 +1,17 @@
+[
+ {
+  "path": "many.py",
+  "sha256_local": "3a78be743809ea185aeb5f830d4bd7a68795c33769c8e1c004fd9d1e92977f80",
+  "sha256_copied": "3a78be743809ea185aeb5f830d4bd7a68795c33769c8e1c004fd9d1e92977f80"
+ },
+ {
+  "path": "relay.py",
+  "sha256_local": "e1cbf13c7341be1e1766cd6a9f7f79dfa0889c973cbdc262ec9833ea32e87db4",
+  "sha256_copied": "e1cbf13c7341be1e1766cd6a9f7f79dfa0889c973cbdc262ec9833ea32e87db4"
+ },
+ {
+  "path": "row.py",
+  "sha256_local": "185b28de06d8e79622f8fc9dae298a09fd3a3f2ee55e601f7f721fcf5756677c",
+  "sha256_copied": "185b28de06d8e79622f8fc9dae298a09fd3a3f2ee55e601f7f721fcf5756677c"
+ }
+]
