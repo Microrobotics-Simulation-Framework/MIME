@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-26T14:41:13+00:00, committed before the probe ran: diag probe r5gen-g, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5gen-g0": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 8",
+   "r5gen-g1": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 16",
+   "r5gen-g2": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 24",
+   "r5gen-g3": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 32",
+   "r5gen-g4": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 0.2 pin0 .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 8",
+   "r5gen-g5": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 0.2 pin0 .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 16",
+   "r5gen-g6": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 0.2 pin0 .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 24",
+   "r5gen-g7": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 0.2 pin0 .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 32",
+   "r5gen-g8": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 1 fB .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 8",
+   "r5gen-g9": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 1 fB .5 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 16",
+   "r5gen-g10": "SL=between P=7 NG=12 DX=0.0063 RE=1 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-g11": "SL=between P=7 NG=12 DX=0.006301 RE=1 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-g12": "SL=between P=7 NG=12 DX=0.00631 RE=1 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-g13": "SL=between P=7 NG=12 DX=0.0064 RE=1 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-g14": "SL=between P=7 NG=12 DX=0.0073 RE=1 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16"
+  },
+  "files": [
+   "cases.py",
+   "sp5.py",
+   "sp6.py",
+   "sp7.py",
+   "sx.py",
+   "tr.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "69b8254047e98f5eed9350a470e922b41aed010b9fc037a47abd3733654305df",
+   "seat_commit": "2c8560939c91707916799158ea629d424fed5317",
+   "committed": "2026-12-26T14:41:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
