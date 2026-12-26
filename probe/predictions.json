@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-26T03:41:20+00:00, committed before the probe ran: diag probe r4halx-u, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4halx-u00": "python st.py u00 seed=101 secs=1000 fams=V acc=1e-2",
+   "r4halx-u01": "python st.py u01 seed=102 secs=1000 fams=X,F acc=1e-2",
+   "r4halx-u02": "python st.py u02 seed=103 secs=1000 fams=V,C acc=1e-2",
+   "r4halx-u03": "python st.py u03 seed=104 secs=1000 fams=V acc=1e-2",
+   "r4halx-u04": "python st.py u04 seed=105 secs=1000 fams=X,F acc=1e-2",
+   "r4halx-u05": "python st.py u05 seed=106 secs=1000 fams=V,C acc=1e-2",
+   "r4halx-u06": "python st.py u06 seed=107 secs=1000 fams=V acc=1e-2",
+   "r4halx-u07": "python st.py u07 seed=108 secs=1000 fams=X,F acc=1e-2",
+   "r4halx-u08": "python st.py u08 seed=109 secs=1000 fams=V,C acc=1e-2",
+   "r4halx-u09": "python st.py u09 seed=110 secs=1000 fams=V acc=1e-2",
+   "r4halx-u10": "python st.py u10 seed=111 secs=1000 fams=X,F acc=1e-2",
+   "r4halx-u11": "python st.py u11 seed=112 secs=1000 fams=V,C acc=1e-2"
+  },
+  "files": [
+   "cs.py",
+   "lo.py",
+   "st.py",
+   "tr.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4be4604f0a41b6ea5d5635097c24f28f624bcbfa8615aca7f3a5d2e79002b411",
+   "seat_commit": "622fbd6d733fbcd60663f731da54a3cef1167b3e",
+   "committed": "2026-12-26T03:41:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
