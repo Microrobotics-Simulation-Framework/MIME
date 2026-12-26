@@ -1,0 +1,7 @@
+r5atr_s1S
+r5atr_s1H
+r5atr_s2S
+r5atr_s2H
+r5atr_s4S
+r5atr_s4H
+r5atr_s4c
