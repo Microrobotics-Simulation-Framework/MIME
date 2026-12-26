@@ -1,0 +1,16 @@
+h0	python run.py cg0 rest 3222077385 fx000,fx002,fx004,fx006,fx008,fx010,fx012,fx014,fx016,fx018 0.5 off && python run.py cg2 rest 3222077385 fx000,fx002,fx004,fx006,fx008,fx010,fx012,fx014,fx016,fx018 0.5 off
+h1	python run.py cg0 rest 3222077385 fx100,fx102,fx104,fx106,fx108,fx110,fx112,fx114,fx116,fx118 0.5 off && python run.py cg2 rest 3222077385 fx100,fx102,fx104,fx106,fx108,fx110,fx112,fx114,fx116,fx118 0.5 off
+h2	python run.py cg0 rest 3222077385 fx200,fx202,fx204,fx206,fx208,fx210,fx212,fx214,fx216,fx218 0.5 off && python run.py cg2 rest 3222077385 fx200,fx202,fx204,fx206,fx208,fx210,fx212,fx214,fx216,fx218 0.5 off
+h3	python run.py cg0 rest 3222077385 fx300,fx302,fx304,fx306,fx308,fx310,fx312,fx314,fx316,fx318 0.5 off && python run.py cg2 rest 3222077385 fx300,fx302,fx304,fx306,fx308,fx310,fx312,fx314,fx316,fx318 0.5 off
+h4	python run.py cg0 rest 3222077385 fx400,fx402,fx404,fx406,fx408,fx410,fx412,fx414,fx416,fx418 0.5 off && python run.py cg2 rest 3222077385 fx400,fx402,fx404,fx406,fx408,fx410,fx412,fx414,fx416,fx418 0.5 off
+h5	python run.py cg0 rest 3222077385 fx500,fx502,fx504,fx506,fx508,fx510,fx512,fx514,fx516,fx518 0.5 off && python run.py cg2 rest 3222077385 fx500,fx502,fx504,fx506,fx508,fx510,fx512,fx514,fx516,fx518 0.5 off
+h6	python run.py cg0 rest 3222077385 fx600,fx602,fx604,fx606,fx608,fx610,fx612,fx614,fx616,fx618 0.5 off && python run.py cg2 rest 3222077385 fx600,fx602,fx604,fx606,fx608,fx610,fx612,fx614,fx616,fx618 0.5 off
+h7	python run.py cg0 rest 3222077385 fx700,fx702,fx704,fx706,fx708,fx710,fx712,fx714,fx716,fx718 0.5 off && python run.py cg2 rest 3222077385 fx700,fx702,fx704,fx706,fx708,fx710,fx712,fx714,fx716,fx718 0.5 off
+h8	python run.py cg0 rest 3222077385 fx001,fx003,fx005,fx007,fx009,fx011,fx013,fx015,fx017,fx019 0.5 off && python run.py cg2 rest 3222077385 fx001,fx003,fx005,fx007,fx009,fx011,fx013,fx015,fx017,fx019 0.5 off
+h9	python run.py cg0 rest 3222077385 fx101,fx103,fx105,fx107,fx109,fx111,fx113,fx115,fx117,fx119 0.5 off && python run.py cg2 rest 3222077385 fx101,fx103,fx105,fx107,fx109,fx111,fx113,fx115,fx117,fx119 0.5 off
+h10	python run.py cg0 rest 3222077385 fx201,fx203,fx205,fx207,fx209,fx211,fx213,fx215,fx217,fx219 0.5 off && python run.py cg2 rest 3222077385 fx201,fx203,fx205,fx207,fx209,fx211,fx213,fx215,fx217,fx219 0.5 off
+h11	python run.py cg0 rest 3222077385 fx301,fx303,fx305,fx307,fx309,fx311,fx313,fx315,fx317,fx319 0.5 off && python run.py cg2 rest 3222077385 fx301,fx303,fx305,fx307,fx309,fx311,fx313,fx315,fx317,fx319 0.5 off
+h12	python run.py cg0 rest 3222077385 fx401,fx403,fx405,fx407,fx409,fx411,fx413,fx415,fx417,fx419 0.5 off && python run.py cg2 rest 3222077385 fx401,fx403,fx405,fx407,fx409,fx411,fx413,fx415,fx417,fx419 0.5 off
+h13	python run.py cg0 rest 3222077385 fx501,fx503,fx505,fx507,fx509,fx511,fx513,fx515,fx517,fx519 0.5 off && python run.py cg2 rest 3222077385 fx501,fx503,fx505,fx507,fx509,fx511,fx513,fx515,fx517,fx519 0.5 off
+h14	python run.py cg0 rest 3222077385 fx601,fx603,fx605,fx607,fx609,fx611,fx613,fx615,fx617,fx619 0.5 off && python run.py cg2 rest 3222077385 fx601,fx603,fx605,fx607,fx609,fx611,fx613,fx615,fx617,fx619 0.5 off
+h15	python run.py cg0 rest 3222077385 fx701,fx703,fx705,fx707,fx709,fx711,fx713,fx715,fx717,fx719 0.5 off && python run.py cg2 rest 3222077385 fx701,fx703,fx705,fx707,fx709,fx711,fx713,fx715,fx717,fx719 0.5 off
