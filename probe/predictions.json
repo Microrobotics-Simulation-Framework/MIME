@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-26T07:07:28+00:00, committed before the probe ran: diag probe r4thsc-rk, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "k0a": "python one.py path r eo00 .5 3",
+   "k0b": "python one.py path r eo00 .4 3",
+   "k1a": "python one.py path r eo02 .5 3",
+   "k1b": "python one.py path r eo02 .4 3"
+  },
+  "files": [
+   "cases.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "mea.py",
+   "measure.py",
+   "mouth.py",
+   "one.py",
+   "ref.py",
+   "run_.py",
+   "shape.py",
+   "snap.py",
+   "vary.py",
+   "zmk.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c9c31c547499f359ff72b4e210de0ec64fe356a98b20fc1decbb544e163f5974",
+   "seat_commit": "a767dc89e372b2600f80b16f18f002f7a61dbd12",
+   "committed": "2026-12-26T07:07:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
