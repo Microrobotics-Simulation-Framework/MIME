@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-26T13:41:54+00:00, committed before the probe ran: diag probe r5zsol-c, 44 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5zsol-e8": "python sc.py kind=E p=3 n=8 arms=none,s2,s5,s5x",
+   "r5zsol-ff8": "python sc.py kind=F n=8 arms=none,s5",
+   "r5zsol-q8": "python sc.py kind=E p=2 n=8 arms=none,s5",
+   "r5zsol-g8": "python sc.py kind=E p=3 n=8 loc=0 arms=s5",
+   "r5zsol-e16": "python sc.py kind=E p=3 n=16 arms=none,s2,s5,s5x",
+   "r5zsol-ff16": "python sc.py kind=F n=16 arms=none,s5",
+   "r5zsol-q16": "python sc.py kind=E p=2 n=16 arms=none,s5",
+   "r5zsol-g16": "python sc.py kind=E p=3 n=16 loc=0 arms=s5",
+   "r5zsol-e32": "python sc.py kind=E p=3 n=32 arms=none,s2,s5,s5x",
+   "r5zsol-ff32": "python sc.py kind=F n=32 arms=none,s5",
+   "r5zsol-q32": "python sc.py kind=E p=2 n=32 arms=none,s5",
+   "r5zsol-g32": "python sc.py kind=E p=3 n=32 loc=0 arms=s5",
+   "r5zsol-o5": "python sc.py kind=E p=3 n=8,16,32 o=0.5 arms=none,s5",
+   "r5zsol-o95": "python sc.py kind=E p=3 n=8,16,32 o=0.95 arms=none,s5",
+   "r5zsol-p5f0d": "python sc.py kind=E p=3 n=8,16,32 gap=0.5 film=0 drop=0.0 arms=none,s5b",
+   "r5zsol-p5f0x": "python sc.py kind=E p=3 n=8,16,32 gap=0.5 film=0 arms=s5bx",
+   "r5zsol-p5f0d001": "python sc.py kind=E p=3 n=8,16,32 gap=0.5 film=0 drop=0.001 arms=none,s5b",
+   "r5zsol-p5f2d": "python sc.py kind=E p=3 n=8,16,32 gap=0.5 film=2 drop=0.0 arms=none,s5b,s5bf",
+   "r5zsol-p5f2x": "python sc.py kind=E p=3 n=8,16,32 gap=0.5 film=2 arms=s5bfx",
+   "r5zsol-p5f2d001": "python sc.py kind=E p=3 n=8,16,32 gap=0.5 film=2 drop=0.001 arms=none,s5b,s5bf",
+   "r5zsol-p05f0d": "python sc.py kind=E p=3 n=8,16,32 gap=0.05 film=0 drop=0.0 arms=none,s5b",
+   "r5zsol-p05f0x": "python sc.py kind=E p=3 n=8,16,32 gap=0.05 film=0 arms=s5bx",
+   "r5zsol-p05f0d001": "python sc.py kind=E p=3 n=8,16,32 gap=0.05 film=0 drop=0.001 arms=none,s5b",
+   "r5zsol-p05f2d": "python sc.py kind=E p=3 n=8,16,32 gap=0.05 film=2 drop=0.0 arms=none,s5b,s5bf",
+   "r5zsol-p05f2x": "python sc.py kind=E p=3 n=8,16,32 gap=0.05 film=2 arms=s5bfx",
+   "r5zsol-p05f2d001": "python sc.py kind=E p=3 n=8,16,32 gap=0.05 film=2 drop=0.001 arms=none,s5b,s5bf",
+   "r5zsol-p005f0d": "python sc.py kind=E p=3 n=8,16,32 gap=0.005 film=0 drop=0.0 arms=none,s5b",
+   "r5zsol-p005f0x": "python sc.py kind=E p=3 n=8,16,32 gap=0.005 film=0 arms=s5bx",
+   "r5zsol-p005f0d001": "python sc.py kind=E p=3 n=8,16,32 gap=0.005 film=0 drop=0.001 arms=none,s5b",
+   "r5zsol-p005f2d": "python sc.py kind=E p=3 n=8,16,32 gap=0.005 film=2 drop=0.0 arms=none,s5b,s5bf",
+   "r5zsol-p005f2x": "python sc.py kind=E p=3 n=8,16,32 gap=0.005 film=2 arms=s5bfx",
+   "r5zsol-p005f2d001": "python sc.py kind=E p=3 n=8,16,32 gap=0.005 film=2 drop=0.001 arms=none,s5b,s5bf",
+   "r5zsol-r10d": "python sc.py kind=E p=3 n=8,16,32 ang=10 drop=0.0 arms=none,s2,s5",
+   "r5zsol-r10d001": "python sc.py kind=E p=3 n=8,16,32 ang=10 drop=0.001 arms=none,s2,s5",
+   "r5zsol-r10d01": "python sc.py kind=E p=3 n=8,16,32 ang=10 drop=0.01 arms=none,s2,s5",
+   "r5zsol-r10w": "python sc.py kind=E p=3 n=8,16,32 ang=10 w=3 ws=3 arms=none,s5",
+   "r5zsol-r20d": "python sc.py kind=E p=3 n=8,16,32 ang=20 drop=0.0 arms=none,s2,s5",
+   "r5zsol-r20d001": "python sc.py kind=E p=3 n=8,16,32 ang=20 drop=0.001 arms=none,s2,s5",
+   "r5zsol-r20d01": "python sc.py kind=E p=3 n=8,16,32 ang=20 drop=0.01 arms=none,s2,s5",
+   "r5zsol-r20w": "python sc.py kind=E p=3 n=8,16,32 ang=20 w=3 ws=3 arms=none,s5",
+   "r5zsol-r45d": "python sc.py kind=E p=3 n=8,16,32 ang=45 drop=0.0 arms=none,s2,s5",
+   "r5zsol-r45d001": "python sc.py kind=E p=3 n=8,16,32 ang=45 drop=0.001 arms=none,s2,s5",
+   "r5zsol-r45d01": "python sc.py kind=E p=3 n=8,16,32 ang=45 drop=0.01 arms=none,s2,s5",
+   "r5zsol-r45w": "python sc.py kind=E p=3 n=8,16,32 ang=45 w=3 ws=3 arms=none,s5"
+  },
+  "files": [
+   "ml.py",
+   "sc.py",
+   "sm.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "11788f805f3d07e82a28ef3dcde033f7b0094cdc33ab21681bf317c97dbef33e",
+   "seat_commit": "22348f5bd1ad86729f2c412674adc17a490f0031",
+   "committed": "2026-12-26T13:41:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
