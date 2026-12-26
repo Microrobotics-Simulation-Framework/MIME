@@ -1,0 +1,86 @@
+{
+ "written": "2026-12-26T00:49:39+00:00, committed before the probe ran: diag probe r4cnsc-l, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "lc1x": "python run6.py lc1x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=1.0341 ox=0.412 oy=0.352 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.1406 sig=0.08181 g0d=0.7814 p0r=7.468 nu=0.2497 G=1.076 mu=1.405 grow=.4 Hmax=.15",
+   "fc1x": "python run6.py fc1x.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.1406 sig=0.08181 g0d=0.7814 p0r=7.468 nu=0.2497 G=1.076 mu=1.405 grow=.4 Hmax=.15",
+   "lc3x": "python run6.py lc3x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.3008 ox=0.415 oy=0.275 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.06654 sig=0.08954 g0d=1.197 p0r=10.22 nu=0.3789 G=1.322 mu=1.301 grow=.4 Hmax=.15",
+   "fc3x": "python run6.py fc3x.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.06654 sig=0.08954 g0d=1.197 p0r=10.22 nu=0.3789 G=1.322 mu=1.301 grow=.4 Hmax=.15",
+   "lc5x": "python run6.py lc5x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.3297 ox=0.713 oy=0.756 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.04074 sig=0.09629 g0d=0.9186 p0r=5.807 nu=0.2927 G=1.719 mu=1.431 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "fc5x": "python run6.py fc5x.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.04074 sig=0.09629 g0d=0.9186 p0r=5.807 nu=0.2927 G=1.719 mu=1.431 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "lc6x": "python run6.py lc6x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.9362 ox=0.640 oy=0.183 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "kc6x": "python run6.py kc6x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.3083 ox=0.378 oy=0.562 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "fc6x": "python run6.py fc6x.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "lc7x": "python run6.py lc7x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=1.3563 ox=0.391 oy=0.169 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.0194 sig=0.1159 g0d=0.888 p0r=17.1 nu=0.3117 G=2.573 mu=0.6047 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "fc7x": "python run6.py fc7x.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.0194 sig=0.1159 g0d=0.888 p0r=17.1 nu=0.3117 G=2.573 mu=0.6047 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "lc8x": "python run6.py lc8x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.4900 ox=0.737 oy=0.445 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "fc8x": "python run6.py fc8x.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "lc9x": "python run6.py lc9x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.8426 ox=0.058 oy=0.058 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.01037 sig=0.1472 g0d=0.6068 p0r=16.1 nu=0.3221 G=3.176 mu=0.5077 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "fc9x": "python run6.py fc9x.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.01037 sig=0.1472 g0d=0.6068 p0r=16.1 nu=0.3221 G=3.176 mu=0.5077 grow=.6 Hs=8 Hbmax=.2 Hmax=.2",
+   "lo1x": "python run6.py lo1x.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.8242 ox=0.575 oy=0.019 dt0=.02 grow_t=1.5 dtmax=.25 dtev=.1 bR=0.0698 sig=0.1191 g0d=0.7955 p0r=17.0 nu=0.2872 G=1.169 mu=0.7617 release=2.755 pull=0.3327 gopen=11.0 grow=.4 Hmax=.15",
+   "fo1x": "python run6.py fo1x.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 dtev=.1 bR=0.0698 sig=0.1191 g0d=0.7955 p0r=17.0 nu=0.2872 G=1.169 mu=0.7617 release=2.755 pull=0.3327 gopen=11.0 grow=.4 Hmax=.15"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "con.py",
+   "el.py",
+   "film1.py",
+   "front.py",
+   "geo.py",
+   "lat.py",
+   "law.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "run6.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "905cc1a340b3df96d14287ca693f8f74fb573f9fafca1adc9dcb5622f4b1c324",
+   "seat_commit": "404b5ff2bfa7b279048fda40bbed746c5a11e633",
+   "committed": "2026-12-26T00:46:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
