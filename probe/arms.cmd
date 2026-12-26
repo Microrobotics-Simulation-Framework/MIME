@@ -1,0 +1,13 @@
+a00	python runq.py r s fir08,fir09,fir15,fir23,fir25,slr17 .5,.4 top10
+a01	python runq.py r c fir01,fir09,fir15,fir21,fir31,opr11,opr23,tir20 .5,.4 top10
+a02	python runq.py r c fir07,fir11,fir19,fir23,opr05,opr17,tir02 .5,.4 top10
+a03	python runq.py r g fir04y,slr05,tir04y,tir08x,tir12,tir13,tir16y .5,.4 top10
+a04	python runq.py r g fir19,tir03x,tir05y,tir08y,tir12y,tir16x .5,.4 top10
+a05	python runq.py m s fir10,fir23,fir25,slr05,slr17,slr21,slr23,thr18 .5 top10
+a06	python runq.py m c fir07,fir19,opr17,slr05,tir01,tir09,tir19,tir29,tir33 .5 top10
+a07	python runq.py m c fir09,fir21,opr20,slr17,tir02,tir14,tir20,tir31 .5 top10
+a08	python runq.py m c fir17,opr05,opr23,tir00,tir05,tir15,tir27,tir32 .5 top10
+a09	python runq.py m g fir01y,slr05,tir01x,tir03x,tir05x,tir07x,tir10,tir12y,tir14y,tir17x,tir19y,tir22y,tir27y .5 top10
+a10	python runq.py m g fir04y,slr12,tir02,tir04,tir06,tir08x,tir10y,tir13x,tir15x,tir18x,tir20x,tir23x .5 top10
+a11	python runq.py m g fir19,tir00,tir02x,tir04x,tir06x,tir08y,tir11x,tir14,tir16x,tir18y,tir21x,tir24y .5 top10
+a12	python runq.py m g slr02y,tir00y,tir02y,tir04y,tir06y,tir09x,tir12,tir14x,tir16y,tir19x,tir22x,tir26y .5 top10
