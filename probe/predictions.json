@@ -1,0 +1,88 @@
+{
+ "written": "2026-12-26T03:11:26+00:00, committed before the probe ran: diag probe r4halx-a, 34 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4halx-a00": "python lo.py a00 cases=P6,Z2,Y4,W12,L5,B6,U7,X22,F2,P15,V4,R1,U13,U8,R2,F14,R7,V3,P4,F0,Y5,C4,X11,Y8,U3,Z7,V6,Z6,Y12,X23,V16 draw=0",
+   "r4halx-a01": "python lo.py a01 cases=W10,Y13,J12,W17,J8,V13,R19,X15,V20,V31,B0,V29,W16,Z3,U15,Y15,Z9,R4,W9,R11,U6,U16,P8,W19,F11,Y10,V5,U12,Y1,J4,W5 draw=0",
+   "r4halx-a02": "python lo.py a02 cases=B18,C6,Y0,R18,R13,Y6,V19,V18,V21,B3,X12,F6,R10,U14,R15,J0,X16,W13,L11,V22,L8,X3,X1,X0,P7,B23,R17,L0,R3,L6,W15 draw=0",
+   "r4halx-a03": "python lo.py a03 cases=U11,B1,X8,U4,L9,F4,R9,Y3,J1,J5,F13,X2,C12,J7,U10,Y7,W1,C10,X20,X21,V8,B16,C15,L3,Y14,J13,X7,Z0,V7,L1,R6 draw=0",
+   "r4halx-a04": "python lo.py a04 cases=V15,X6,J14,J10,B8,W18,R14,Z4,B5,U1,V23,F7,P0,B14,P10,Y11,F1,B11,J3,F10,J6,J9,B15,W7,R12,P2,V26,V0,L10,W4,F15 draw=0",
+   "r4halx-a05": "python lo.py a05 cases=Y9,X9,W14,F9,L7,L2,J15,V17,R8,R5,Z8,B10,B13,U5,C3,W3,C14,C2,F3,X19,Y2,L15,V25,J11,U0,V2,C5,W6,V24,L12,B2 draw=0",
+   "r4halx-a06": "python lo.py a06 cases=Z10,X18,X17,X13,W8,V12,U17,C11,X10,V10,C13,Z5,Z1,P14,P9,B17,W0,X4,B9,B12,Z11,P1,J2,W2,F5,F8,U2,P11,B21,V30 draw=0",
+   "r4halx-a07": "python lo.py a07 cases=B4,B7,C0,V28,R16,C7,L4,P5,V14,V9,C8,X5,B20,B22,C1,V1,B19,V11,V27,P13,L13,L14,F12,X14,R0,P3,P12,C9,W11,U9 draw=0",
+   "r4halx-a10": "python lo.py a10 cases=P6,Z2,Y4,W12,L5,B6,U7,X22,F2,P15,V4,R1,U13,U8,R2,F14,R7,V3,P4,F0,Y5,C4,X11,Y8,U3,Z7,V6,Z6,Y12,X23,V16 draw=1",
+   "r4halx-a11": "python lo.py a11 cases=W10,Y13,J12,W17,J8,V13,R19,X15,V20,V31,B0,V29,W16,Z3,U15,Y15,Z9,R4,W9,R11,U6,U16,P8,W19,F11,Y10,V5,U12,Y1,J4,W5 draw=1",
+   "r4halx-a12": "python lo.py a12 cases=B18,C6,Y0,R18,R13,Y6,V19,V18,V21,B3,X12,F6,R10,U14,R15,J0,X16,W13,L11,V22,L8,X3,X1,X0,P7,B23,R17,L0,R3,L6,W15 draw=1",
+   "r4halx-a13": "python lo.py a13 cases=U11,B1,X8,U4,L9,F4,R9,Y3,J1,J5,F13,X2,C12,J7,U10,Y7,W1,C10,X20,X21,V8,B16,C15,L3,Y14,J13,X7,Z0,V7,L1,R6 draw=1",
+   "r4halx-a14": "python lo.py a14 cases=V15,X6,J14,J10,B8,W18,R14,Z4,B5,U1,V23,F7,P0,B14,P10,Y11,F1,B11,J3,F10,J6,J9,B15,W7,R12,P2,V26,V0,L10,W4,F15 draw=1",
+   "r4halx-a15": "python lo.py a15 cases=Y9,X9,W14,F9,L7,L2,J15,V17,R8,R5,Z8,B10,B13,U5,C3,W3,C14,C2,F3,X19,Y2,L15,V25,J11,U0,V2,C5,W6,V24,L12,B2 draw=1",
+   "r4halx-a16": "python lo.py a16 cases=Z10,X18,X17,X13,W8,V12,U17,C11,X10,V10,C13,Z5,Z1,P14,P9,B17,W0,X4,B9,B12,Z11,P1,J2,W2,F5,F8,U2,P11,B21,V30 draw=1",
+   "r4halx-a17": "python lo.py a17 cases=B4,B7,C0,V28,R16,C7,L4,P5,V14,V9,C8,X5,B20,B22,C1,V1,B19,V11,V27,P13,L13,L14,F12,X14,R0,P3,P12,C9,W11,U9 draw=1",
+   "r4halx-a20": "python lo.py a20 cases=P6,Z2,Y4,W12,L5,B6,U7,X22,F2,P15,V4,R1,U13,U8,R2,F14,R7,V3,P4,F0,Y5,C4,X11,Y8,U3,Z7,V6,Z6,Y12,X23,V16 draw=2",
+   "r4halx-a21": "python lo.py a21 cases=W10,Y13,J12,W17,J8,V13,R19,X15,V20,V31,B0,V29,W16,Z3,U15,Y15,Z9,R4,W9,R11,U6,U16,P8,W19,F11,Y10,V5,U12,Y1,J4,W5 draw=2",
+   "r4halx-a22": "python lo.py a22 cases=B18,C6,Y0,R18,R13,Y6,V19,V18,V21,B3,X12,F6,R10,U14,R15,J0,X16,W13,L11,V22,L8,X3,X1,X0,P7,B23,R17,L0,R3,L6,W15 draw=2",
+   "r4halx-a23": "python lo.py a23 cases=U11,B1,X8,U4,L9,F4,R9,Y3,J1,J5,F13,X2,C12,J7,U10,Y7,W1,C10,X20,X21,V8,B16,C15,L3,Y14,J13,X7,Z0,V7,L1,R6 draw=2",
+   "r4halx-a24": "python lo.py a24 cases=V15,X6,J14,J10,B8,W18,R14,Z4,B5,U1,V23,F7,P0,B14,P10,Y11,F1,B11,J3,F10,J6,J9,B15,W7,R12,P2,V26,V0,L10,W4,F15 draw=2",
+   "r4halx-a25": "python lo.py a25 cases=Y9,X9,W14,F9,L7,L2,J15,V17,R8,R5,Z8,B10,B13,U5,C3,W3,C14,C2,F3,X19,Y2,L15,V25,J11,U0,V2,C5,W6,V24,L12,B2 draw=2",
+   "r4halx-a26": "python lo.py a26 cases=Z10,X18,X17,X13,W8,V12,U17,C11,X10,V10,C13,Z5,Z1,P14,P9,B17,W0,X4,B9,B12,Z11,P1,J2,W2,F5,F8,U2,P11,B21,V30 draw=2",
+   "r4halx-a27": "python lo.py a27 cases=B4,B7,C0,V28,R16,C7,L4,P5,V14,V9,C8,X5,B20,B22,C1,V1,B19,V11,V27,P13,L13,L14,F12,X14,R0,P3,P12,C9,W11,U9 draw=2",
+   "r4halx-w00": "python sw.py w00 cases=U0,U1 acc=1e-2,1e-3",
+   "r4halx-w01": "python sw.py w01 cases=U2,U4 acc=1e-2,1e-3",
+   "r4halx-w02": "python sw.py w02 cases=X0,X2 acc=1e-2,1e-3",
+   "r4halx-w03": "python sw.py w03 cases=X3,X5 acc=1e-2,1e-3",
+   "r4halx-w04": "python sw.py w04 cases=L0,L1 acc=1e-2,1e-3",
+   "r4halx-w05": "python sw.py w05 cases=L2,L3 acc=1e-2,1e-3",
+   "r4halx-w06": "python sw.py w06 cases=C0,C1 acc=1e-2,1e-3",
+   "r4halx-w07": "python sw.py w07 cases=B0,B3 acc=1e-2,1e-3",
+   "r4halx-w08": "python sw.py w08 cases=B1,B2 acc=1e-2,1e-3",
+   "r4halx-w09": "python sw.py w09 cases=B4,B5 acc=1e-2,1e-3"
+  },
+  "files": [
+   "cs.py",
+   "lo.py",
+   "sw.py",
+   "tr.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8f95cf2a5dd25f0761e5b6ce2d306b649d5a8e9f0b5205fdbe4b85f507b995d5",
+   "seat_commit": "97c1030f09fad34cb5b7ce6d35e6a436d3a2d5e0",
+   "committed": "2026-12-26T03:11:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
