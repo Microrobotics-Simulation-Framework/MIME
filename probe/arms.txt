@@ -1,0 +1,7 @@
+t6d-shear
+t6d-rolls
+t6d-moving
+t8r-f1b-4
+t8r-f3-4
+t8r-f5s-4
+t8r-f1b-5
