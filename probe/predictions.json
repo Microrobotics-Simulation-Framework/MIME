@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-26T02:59:48+00:00, committed before the probe ran: diag probe r4cr3-c, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "kc08": "mkdir -p out; python -W ignore z.py c08 be=3 floor=.1 lists=59 tag=solo; python -W ignore z.py c08 be=3 floor=.1 lists=59 move=1 tag=mv; python -W ignore u.py c08 move=1 tag=mv",
+   "kc16": "mkdir -p out; python -W ignore z.py c16 be=3 floor=.1 lists=59 tag=solo; python -W ignore z.py c16 be=3 floor=.1 lists=59 move=1 tag=mv; python -W ignore u.py c16 move=1 tag=mv",
+   "kc26": "mkdir -p out; python -W ignore z.py c26 be=3 floor=.1 lists=59 tag=solo; python -W ignore z.py c26 be=3 floor=.1 lists=59 move=1 tag=mv; python -W ignore u.py c26 move=1 tag=mv",
+   "kc34": "mkdir -p out; python -W ignore z.py c34 be=3 floor=.1 lists=59 tag=solo; python -W ignore z.py c34 be=3 floor=.1 lists=59 move=1 tag=mv; python -W ignore u.py c34 move=1 tag=mv",
+   "kc42": "mkdir -p out; python -W ignore z.py c42 be=3 floor=.1 lists=59 tag=solo; python -W ignore z.py c42 be=3 floor=.1 lists=59 move=1 tag=mv; python -W ignore u.py c42 move=1 tag=mv",
+   "kd02": "mkdir -p out; python -W ignore z.py d02 be=3 floor=.1 lists=59 tag=solo; python -W ignore z.py d02 be=3 floor=.1 lists=59 move=1 tag=mv; python -W ignore u.py d02 move=1 tag=mv",
+   "kd14": "mkdir -p out; python -W ignore z.py d14 be=3 floor=.1 lists=59 tag=solo; python -W ignore z.py d14 be=3 floor=.1 lists=59 move=1 tag=mv; python -W ignore u.py d14 move=1 tag=mv",
+   "kd20": "mkdir -p out; python -W ignore z.py d20 be=3 floor=.1 lists=59 tag=solo; python -W ignore z.py d20 be=3 floor=.1 lists=59 move=1 tag=mv; python -W ignore u.py d20 move=1 tag=mv"
+  },
+  "files": [
+   "bi.py",
+   "cnt.py",
+   "com.py",
+   "d2.py",
+   "d3geo.py",
+   "disc.py",
+   "gen.py",
+   "gen2.py",
+   "geom.py",
+   "graph.py",
+   "jets.py",
+   "levels.py",
+   "loop.py",
+   "p.py",
+   "parts.py",
+   "pf.py",
+   "ploop.py",
+   "poses.json",
+   "scenes.json",
+   "t.py",
+   "trial_poses.json",
+   "trial_scenes.json",
+   "u.py",
+   "upper3.py",
+   "wall3.py",
+   "z.py",
+   "zf.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "566634c32cb56d4324a74a18800a3cd658f337f355517e78081c4766813a10bd",
+   "seat_commit": "16f8ba508368333348b06c183a4cf0958de6b143",
+   "committed": "2026-12-26T02:37:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
