@@ -1,0 +1,12 @@
+r5zsol-W0p3w3	python wl.py n=8,16,32 ang=0 p=3 w=3
+r5zsol-W0p3w2	python wl.py n=8,16,32 ang=0 p=3 w=2
+r5zsol-W0p2w2	python wl.py n=8,16,32 ang=0 p=2 w=2
+r5zsol-W0n48	python wl.py n=48 ang=0 p=3 w=3
+r5zsol-W26p3w3	python wl.py n=8,16,32 ang=26.565 p=3 w=3
+r5zsol-W26p3w2	python wl.py n=8,16,32 ang=26.565 p=3 w=2
+r5zsol-W26p2w2	python wl.py n=8,16,32 ang=26.565 p=2 w=2
+r5zsol-W26n48	python wl.py n=48 ang=26.565 p=3 w=3
+r5zsol-W45p3w3	python wl.py n=8,16,32 ang=45 p=3 w=3
+r5zsol-W45p3w2	python wl.py n=8,16,32 ang=45 p=3 w=2
+r5zsol-W45p2w2	python wl.py n=8,16,32 ang=45 p=2 w=2
+r5zsol-W45n48	python wl.py n=48 ang=45 p=3 w=3
