@@ -1,0 +1,42 @@
+[
+ {
+  "path": "coder.py",
+  "sha256_local": "bd517fccc013f106c276e1cefc04a564bf70eee23e254401265739f4913248af",
+  "sha256_copied": "bd517fccc013f106c276e1cefc04a564bf70eee23e254401265739f4913248af"
+ },
+ {
+  "path": "fem.py",
+  "sha256_local": "6a95503e68c6914feafe328dfc4f1012e3ec33284ec2d4c402997a291df1fc9f",
+  "sha256_copied": "6a95503e68c6914feafe328dfc4f1012e3ec33284ec2d4c402997a291df1fc9f"
+ },
+ {
+  "path": "gen.py",
+  "sha256_local": "e9d48ed55540ccbedc7f93180a86e5aa309ec9f2fad41419be13ae831c8df450",
+  "sha256_copied": "e9d48ed55540ccbedc7f93180a86e5aa309ec9f2fad41419be13ae831c8df450"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f",
+  "sha256_copied": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f"
+ },
+ {
+  "path": "measure.py",
+  "sha256_local": "7c947954f4c306387adf095ec596c5882f62ccb7426bd97571a7d78fd55c2607",
+  "sha256_copied": "7c947954f4c306387adf095ec596c5882f62ccb7426bd97571a7d78fd55c2607"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "faf4a03718a1c4f5134de293c712cf3e159b39ff5c75f31b8e25916d3b5bba58",
+  "sha256_copied": "faf4a03718a1c4f5134de293c712cf3e159b39ff5c75f31b8e25916d3b5bba58"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "74ad973b9b7791e4edc9b6e94afc68fb70f7082064fbf13c5cd0ef92e64d4673",
+  "sha256_copied": "74ad973b9b7791e4edc9b6e94afc68fb70f7082064fbf13c5cd0ef92e64d4673"
+ },
+ {
+  "path": "shape.py",
+  "sha256_local": "3a7256e28127da3081b04fb2c91969b2ccd970822971a32662c39219df6c6f15",
+  "sha256_copied": "3a7256e28127da3081b04fb2c91969b2ccd970822971a32662c39219df6c6f15"
+ }
+]
