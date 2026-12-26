@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-26T14:23:39+00:00, committed before the probe ran: diag probe r5gen-d, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5gen-d0": "python -W ignore sp7.py sheet 1 pin0 .5 P+B,P+B+v,P+B+vc1,P+B+vf1,P+B+vf2 8",
+   "r5gen-d1": "python -W ignore sp7.py disc 0.1 1e3 1 .13 P+B,P+B+v,P+B+v+s 8",
+   "r5gen-d2": "python -W ignore sp7.py hole 0.1 P+B,P+B+v,P+B+v+s 8"
+  },
+  "files": [
+   "cases.py",
+   "sp5.py",
+   "sp6.py",
+   "sp7.py",
+   "sx.py",
+   "tr.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "6fea63475d42be5780f4777bc7fb95c3cff3e7704d7fa58729120bb302f2dcb2",
+   "seat_commit": "7d720684f31123c9801444995a2b32a8723748e4",
+   "committed": "2026-12-26T14:23:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
