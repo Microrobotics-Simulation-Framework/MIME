@@ -1,0 +1,2 @@
+r5aux-ha32
+r5aux-hc32
