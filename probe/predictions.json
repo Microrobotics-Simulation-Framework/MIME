@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-26T07:35:33+00:00, committed before the probe ran: diag probe r4shrx-h, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "Is12h": "python drv.py I s12 200 .5 3",
+   "Is13h": "python drv.py I s13 200 .5 3",
+   "Zs12h": "python drv.py Z s12 200 .5 20",
+   "Zs11h": "python drv.py Z s11 200 .5 20",
+   "Ps11h": "python drv.py P s11 200 .5 20",
+   "Ps12h": "python drv.py P s12 200 .5 20"
+  },
+  "files": [
+   "cp.py",
+   "cz.py",
+   "drv.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "mf.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "scn.py",
+   "swx.py",
+   "tru.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0b1289c96c13d13878dd6b215d2c3fec8a4e18928f9211c1dc5d97607c8fb86b",
+   "seat_commit": "95df099dc0c95698a4d60f1884f778f8a8c3c1b9",
+   "committed": "2026-12-26T07:35:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
