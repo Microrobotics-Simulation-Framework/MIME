@@ -1,0 +1,6 @@
+g0	for n in fx001 fx009 fx016 fx103 fx109 fx117 fx203 fx209 fx215 fx301 fx311 fx318 fx405 fx414 fx500 fx511 fx517 fx608 fx618 fx704 fx711 fx717; do python dense.py coder 3222077385 $n 0.4 || exit 1; done
+g1	for n in fx002 fx010 fx018 fx104 fx112 fx118 fx204 fx210 fx216 fx304 fx312 fx319 fx407 fx415 fx503 fx512 fx518 fx609 fx619 fx705 fx712 fx718; do python dense.py coder 3222077385 $n 0.4 || exit 1; done
+g2	for n in fx005 fx011 fx019 fx105 fx113 fx119 fx205 fx211 fx217 fx305 fx313 fx400 fx408 fx416 fx504 fx513 fx602 fx610 fx700 fx706 fx713 fx719; do python dense.py coder 3222077385 $n 0.4 || exit 1; done
+g3	for n in fx006 fx012 fx100 fx106 fx114 fx200 fx206 fx212 fx218 fx306 fx315 fx401 fx411 fx417 fx505 fx514 fx603 fx615 fx701 fx707 fx714; do python dense.py coder 3222077385 $n 0.4 || exit 1; done
+g4	for n in fx007 fx013 fx101 fx107 fx115 fx201 fx207 fx213 fx219 fx309 fx316 fx403 fx412 fx418 fx506 fx515 fx606 fx616 fx702 fx709 fx715; do python dense.py coder 3222077385 $n 0.4 || exit 1; done
+g5	for n in fx008 fx014 fx102 fx108 fx116 fx202 fx208 fx214 fx300 fx310 fx317 fx404 fx413 fx419 fx507 fx516 fx607 fx617 fx703 fx710 fx716; do python dense.py coder 3222077385 $n 0.4 || exit 1; done
