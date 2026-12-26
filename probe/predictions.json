@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-26T14:33:16+00:00, committed before the probe ran: diag probe r5gen-f, 42 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5gen-f0": "SL=between MM=300 python -W ignore sp7.py disc 1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f1": "SL=between MM=300 python -W ignore sp7.py disc 1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f2": "SL=between MM=300 python -W ignore sp7.py disc 1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f3": "SL=between MM=300 python -W ignore sp7.py disc 1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f4": "SL=between MM=300 python -W ignore sp7.py disc 1 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f5": "SL=between MM=300 python -W ignore sp7.py disc 1 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f6": "SL=between MM=900 python -W ignore sp7.py disc 0.1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f7": "SL=between MM=900 python -W ignore sp7.py disc 0.1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f8": "SL=between MM=900 python -W ignore sp7.py disc 0.1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f9": "SL=between MM=900 python -W ignore sp7.py disc 0.1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f10": "SL=between MM=900 python -W ignore sp7.py disc 0.1 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f11": "SL=between MM=900 python -W ignore sp7.py disc 0.1 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f12": "SL=between MM=2600 python -W ignore sp7.py disc 0.03 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f13": "SL=between MM=2600 python -W ignore sp7.py disc 0.03 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f14": "SL=between MM=2600 python -W ignore sp7.py disc 0.03 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f15": "SL=between MM=2600 python -W ignore sp7.py disc 0.03 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f16": "SL=between MM=2600 python -W ignore sp7.py disc 0.03 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f17": "SL=between MM=2600 python -W ignore sp7.py disc 0.03 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f18": "SL=none MM=300 python -W ignore sp7.py disc 1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f19": "SL=none MM=300 python -W ignore sp7.py disc 1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f20": "SL=none MM=300 python -W ignore sp7.py disc 1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f21": "SL=none MM=300 python -W ignore sp7.py disc 1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f22": "SL=none MM=300 python -W ignore sp7.py disc 1 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f23": "SL=none MM=300 python -W ignore sp7.py disc 1 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f24": "SL=none MM=900 python -W ignore sp7.py disc 0.1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f25": "SL=none MM=900 python -W ignore sp7.py disc 0.1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f26": "SL=none MM=900 python -W ignore sp7.py disc 0.1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f27": "SL=none MM=900 python -W ignore sp7.py disc 0.1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f28": "SL=none MM=900 python -W ignore sp7.py disc 0.1 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f29": "SL=none MM=900 python -W ignore sp7.py disc 0.1 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f30": "SL=none MM=2600 python -W ignore sp7.py disc 0.03 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f31": "SL=none MM=2600 python -W ignore sp7.py disc 0.03 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f32": "SL=none MM=2600 python -W ignore sp7.py disc 0.03 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f33": "SL=none MM=2600 python -W ignore sp7.py disc 0.03 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f34": "SL=none MM=2600 python -W ignore sp7.py disc 0.03 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-f35": "SL=none MM=2600 python -W ignore sp7.py disc 0.03 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-f36": "SL=between MM=2600 python -W ignore sp7.py disc 0.03 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 24",
+   "r5gen-f37": "SL=between MM=300 python -W ignore sp7.py disc 1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 24",
+   "r5gen-f38": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B,P+G+B+v,P+G+B+vf1,P+G+B+vf2,P+G+B+v+s 16",
+   "r5gen-f39": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 1 pin0 .5 P+G+B,P+G+B+v,P+G+B+vf1,P+G+B+vf2,P+G+B+v+s 24",
+   "r5gen-f40": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 0.2 pin0 .5 P+G+B,P+G+B+v,P+G+B+vf1,P+G+B+vf2,P+G+B+v+s 16",
+   "r5gen-f41": "SL=between P=7 NG=12 python -W ignore sp7.py sheet 0.2 pin0 .5 P+G+B,P+G+B+v,P+G+B+vf1,P+G+B+vf2,P+G+B+v+s 24"
+  },
+  "files": [
+   "cases.py",
+   "sp5.py",
+   "sp6.py",
+   "sp7.py",
+   "sx.py",
+   "tr.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "d8d7942afd5e68f6c4ecb89fd3c381d85b9aa8b54539c53f0556f1c466d72f68",
+   "seat_commit": "2363384e62a3d4e41b4e28859b916acecb22f41f",
+   "committed": "2026-12-26T14:33:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
