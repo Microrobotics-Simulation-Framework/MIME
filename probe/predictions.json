@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-26T07:07:17+00:00, committed before the probe ran: diag probe r4ke3x-a3, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "two",
+  "arms": {
+   "bbim00-125-0": "python -W ignore fore2.py z 1591673979 bim00 1 near=1.25 froz=0 march=1 far=b2",
+   "bbim00-125-1": "python -W ignore fore2.py z 1591673979 bim00 1 near=1.25 froz=1 march=1 far=b2",
+   "bbim00-25-0": "python -W ignore fore2.py z 1591673979 bim00 1 near=2.5 froz=0 march=1 far=b2",
+   "bedm00-125-0": "python -W ignore fore2.py z 1591673979 edm00 1 near=1.25 froz=0 march=1 far=b2",
+   "bedm00-125-1": "python -W ignore fore2.py z 1591673979 edm00 1 near=1.25 froz=1 march=1 far=b2",
+   "bedm00-25-0": "python -W ignore fore2.py z 1591673979 edm00 1 near=2.5 froz=0 march=1 far=b2",
+   "bedm05-125-0": "python -W ignore fore2.py z 1591673979 edm05 1 near=1.25 froz=0 march=1 far=b2",
+   "bedm05-125-1": "python -W ignore fore2.py z 1591673979 edm05 1 near=1.25 froz=1 march=1 far=b2",
+   "bedm05-25-0": "python -W ignore fore2.py z 1591673979 edm05 1 near=2.5 froz=0 march=1 far=b2",
+   "bfim02-125-0": "python -W ignore fore2.py z 1591673979 fim02 1 near=1.25 froz=0 march=1 far=b2",
+   "bfim02-125-1": "python -W ignore fore2.py z 1591673979 fim02 1 near=1.25 froz=1 march=1 far=b2",
+   "bfim02-25-0": "python -W ignore fore2.py z 1591673979 fim02 1 near=2.5 froz=0 march=1 far=b2",
+   "cedm00": "python -W ignore fore2.py z 1591673979 edm00 2 near=1.25 march=1 far=b2",
+   "cbim00": "python -W ignore fore2.py z 1591673979 bim00 2 near=1.25 march=1 far=b2",
+   "cfim02": "python -W ignore fore2.py z 1591673979 fim02 2 near=1.25 march=1 far=b2"
+  },
+  "files": [
+   "codep.py",
+   "fore2.py",
+   "gen.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7213c59632c7e8481a5f6b78dc506ee78c6353b53f9df4676d8e94f8780d62ef",
+   "seat_commit": "b6f61e36a99efe74d815d497f48e5afb959f61bd",
+   "committed": "2026-12-26T07:06:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
