@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-26T13:29:00+00:00, committed before the probe ran: diag probe r5zsol-0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5zsol-s0": "python sc.py kind=E p=3 n=4 arms=none,s5",
+   "r5zsol-s3": "python sc.py d=3 kind=E p=3 n=6 nl=2 arms=none,s5"
+  },
+  "files": [
+   "ml.py",
+   "sc.py",
+   "sm.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1e918f7b31deb2a59ca0939074ce384f7b35c19de170bd276bbceaf931262757",
+   "seat_commit": "56e79e7b5e602e27deddeb805044ae5bc4e05195",
+   "committed": "2026-12-26T13:25:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
