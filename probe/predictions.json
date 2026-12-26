@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-26T01:27:27+00:00, committed before the probe ran: diag probe r4mbld-rw, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r",
+  "arms": {
+   "w0": "python runr.py rest tir00w,tir08w,tir16w,tir24w,slr04w 0.4,0.5",
+   "w1": "python runr.py rest tir01w,tir09w,tir17w,tir25w,slr05w 0.4,0.5",
+   "w2": "python runr.py rest tir02w,tir10w,tir18w,tir26w,fir00w 0.4,0.5",
+   "w3": "python runr.py rest tir03w,tir11w,tir19w,tir27w,fir01w 0.4,0.5",
+   "w4": "python runr.py rest tir04w,tir12w,tir20w,slr00w,fir02w 0.4,0.5",
+   "w5": "python runr.py rest tir05w,tir13w,tir21w,slr01w,fir03w 0.4,0.5",
+   "w6": "python runr.py rest tir06w,tir14w,tir22w,slr02w,fir04w 0.4,0.5",
+   "w7": "python runr.py rest tir07w,tir15w,tir23w,slr03w,fir05w 0.4,0.5"
+  },
+  "files": [
+   "coder.py",
+   "curve.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "ref.py",
+   "run.py",
+   "runr.py",
+   "scn.py",
+   "shape.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e9ac045a37e12f571e6c4e8147969183b19ca985f0dedebac6208e417af72472",
+   "seat_commit": "1c9628f36fdbc05c5febf10016e0fba84671664f",
+   "committed": "2026-12-26T01:26:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
