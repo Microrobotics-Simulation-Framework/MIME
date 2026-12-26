@@ -1,0 +1,22 @@
+[
+ {
+  "path": "prec.py",
+  "sha256_local": "7b3b754145640dab001afa39570df0664f569a09c7d5182252bf6d176645f9ae",
+  "sha256_copied": "7b3b754145640dab001afa39570df0664f569a09c7d5182252bf6d176645f9ae"
+ },
+ {
+  "path": "prec2.py",
+  "sha256_local": "a5d189e6f15026a5384075217bd9c60234e4bce4281a0464bd78c2c447db4f2f",
+  "sha256_copied": "a5d189e6f15026a5384075217bd9c60234e4bce4281a0464bd78c2c447db4f2f"
+ },
+ {
+  "path": "ring.py",
+  "sha256_local": "e91503a6bd870ff3e7f92929589d32ff0790921c8a57dd40d95ea00ca92ff998",
+  "sha256_copied": "e91503a6bd870ff3e7f92929589d32ff0790921c8a57dd40d95ea00ca92ff998"
+ },
+ {
+  "path": "runs.py",
+  "sha256_local": "e76d9dcbc4bf3bab1bfef8f5346277fa6c02c69be8ab759f151f53546722c830",
+  "sha256_copied": "e76d9dcbc4bf3bab1bfef8f5346277fa6c02c69be8ab759f151f53546722c830"
+ }
+]
