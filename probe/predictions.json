@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-26T05:38:51+00:00, committed before the probe ran: diag probe r4ke3-s6, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "second",
+  "arms": {
+   "f0": "python -W ignore ke.py f0.json j=0,1,2 scene=cube gap=0.5 reach=2.5",
+   "f1": "python -W ignore ke.py f1.json j=3,4,5 scene=cube gap=0.5 reach=2.5",
+   "f2": "python -W ignore ke.py f2.json j=6,7,8 scene=cube gap=0.5 reach=2.5",
+   "f3": "python -W ignore ke.py f3.json j=9,10,11 scene=cube gap=0.5 reach=2.5",
+   "f4": "python -W ignore ke.py f4.json j=12,13 scene=cube gap=0.5 reach=2.5"
+  },
+  "files": [
+   "geo.py",
+   "jets.py",
+   "ke.py",
+   "mix.py",
+   "pf.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1284f2a5a2a9aabbd91c8c0d55e94448c24ec9bf6e8e2afb7cf081238fb55758",
+   "seat_commit": "da66529db1730d8342bbf95f1cd222b7c0b562a4",
+   "committed": "2026-12-26T05:38:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
