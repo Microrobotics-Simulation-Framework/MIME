@@ -1,0 +1,10 @@
+x0	python runm.py tir00w,tir10w,tir20w,slr02w base,tame,dama
+x1	python runm.py tir01w,tir11w,tir21w,slr03w base,tame,dama
+x2	python runm.py tir02w,tir12w,tir22w,slr04w base,tame,dama
+x3	python runm.py tir03w,tir13w,tir23w,slr05w base,tame,dama
+x4	python runm.py tir04w,tir14w,tir24w,fir00w base,tame,dama
+x5	python runm.py tir05w,tir15w,tir25w,fir01w base,tame,dama
+x6	python runm.py tir06w,tir16w,tir26w,fir02w base,tame,dama
+x7	python runm.py tir07w,tir17w,tir27w,fir03w base,tame,dama
+x8	python runm.py tir08w,tir18w,slr00w,fir04w base,tame,dama
+x9	python runm.py tir09w,tir19w,slr01w,fir05w base,tame,dama
