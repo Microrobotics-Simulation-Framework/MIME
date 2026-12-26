@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-26T07:07:55+00:00, committed before the probe ran: diag probe r4thsc-zk, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "k0b": "python one.py path b eo00 1 3",
+   "k0m": "python one.py path m eo00 1 3",
+   "k1b": "python one.py path b eo02 1 3",
+   "k1m": "python one.py path m eo02 1 3"
+  },
+  "files": [
+   "cases.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "mea.py",
+   "measure.py",
+   "mouth.py",
+   "one.py",
+   "ref.py",
+   "run_.py",
+   "shape.py",
+   "snap.py",
+   "vary.py",
+   "zmk.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c9c31c547499f359ff72b4e210de0ec64fe356a98b20fc1decbb544e163f5974",
+   "seat_commit": "a767dc89e372b2600f80b16f18f002f7a61dbd12",
+   "committed": "2026-12-26T07:07:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
