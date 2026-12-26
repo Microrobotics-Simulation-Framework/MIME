@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-26T00:59:39+00:00, committed before the probe ran: diag probe r4dist-d, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubc",
+  "arms": {
+   "d0": "mkdir -p out; RULE=quick python d3.py p022 --fast --limit 80 --tag quick; RULE=true python d3.py p022 --fast --limit 80 --tag true; RULE=quick python d3.py p161 --fast --limit 80 --tag quick; RULE=true python d3.py p161 --fast --limit 80 --tag true; RULE=quick python d3.py p308 --fast --limit 80 --tag quick; RULE=true python d3.py p308 --fast --limit 80 --tag true; RULE=quick python d3.py p029 --fast --limit 80 --tag quick; RULE=true python d3.py p029 --fast --limit 80 --tag true; RULE=quick python d3.py p237 --fast --limit 80 --tag quick; RULE=true python d3.py p237 --fast --limit 80 --tag true; RULE=quick python d3.py p396 --fast --limit 80 --tag quick; RULE=true python d3.py p396 --fast --limit 80 --tag true",
+   "d1": "mkdir -p out; RULE=quick python d3.py p258 --fast --limit 80 --tag quick; RULE=true python d3.py p258 --fast --limit 80 --tag true; RULE=quick python d3.py p172 --fast --limit 80 --tag quick; RULE=true python d3.py p172 --fast --limit 80 --tag true; RULE=quick python d3.py p314 --fast --limit 80 --tag quick; RULE=true python d3.py p314 --fast --limit 80 --tag true; RULE=quick python d3.py p040 --fast --limit 80 --tag quick; RULE=true python d3.py p040 --fast --limit 80 --tag true; RULE=quick python d3.py p282 --fast --limit 80 --tag quick; RULE=true python d3.py p282 --fast --limit 80 --tag true",
+   "d2": "mkdir -p out; RULE=quick python d3.py p005 --fast --limit 80 --tag quick; RULE=true python d3.py p005 --fast --limit 80 --tag true; RULE=quick python d3.py p247 --fast --limit 80 --tag quick; RULE=true python d3.py p247 --fast --limit 80 --tag true; RULE=quick python d3.py p321 --fast --limit 80 --tag quick; RULE=true python d3.py p321 --fast --limit 80 --tag true; RULE=quick python d3.py p054 --fast --limit 80 --tag quick; RULE=true python d3.py p054 --fast --limit 80 --tag true; RULE=quick python d3.py p298 --fast --limit 80 --tag quick; RULE=true python d3.py p298 --fast --limit 80 --tag true",
+   "d3": "mkdir -p out; RULE=quick python d3.py p043 --fast --limit 80 --tag quick; RULE=true python d3.py p043 --fast --limit 80 --tag true; RULE=quick python d3.py p275 --fast --limit 80 --tag quick; RULE=true python d3.py p275 --fast --limit 80 --tag true; RULE=quick python d3.py p332 --fast --limit 80 --tag quick; RULE=true python d3.py p332 --fast --limit 80 --tag true; RULE=quick python d3.py p072 --fast --limit 80 --tag quick; RULE=true python d3.py p072 --fast --limit 80 --tag true; RULE=quick python d3.py p301 --fast --limit 80 --tag quick; RULE=true python d3.py p301 --fast --limit 80 --tag true",
+   "d4": "mkdir -p out; RULE=quick python d3.py p047 --fast --limit 80 --tag quick; RULE=true python d3.py p047 --fast --limit 80 --tag true; RULE=quick python d3.py p281 --fast --limit 80 --tag quick; RULE=true python d3.py p281 --fast --limit 80 --tag true; RULE=quick python d3.py p349 --fast --limit 80 --tag quick; RULE=true python d3.py p349 --fast --limit 80 --tag true; RULE=quick python d3.py p089 --fast --limit 80 --tag quick; RULE=true python d3.py p089 --fast --limit 80 --tag true; RULE=quick python d3.py p320 --fast --limit 80 --tag quick; RULE=true python d3.py p320 --fast --limit 80 --tag true",
+   "d5": "mkdir -p out; RULE=quick python d3.py p095 --fast --limit 80 --tag quick; RULE=true python d3.py p095 --fast --limit 80 --tag true; RULE=quick python d3.py p284 --fast --limit 80 --tag quick; RULE=true python d3.py p284 --fast --limit 80 --tag true; RULE=quick python d3.py p356 --fast --limit 80 --tag quick; RULE=true python d3.py p356 --fast --limit 80 --tag true; RULE=quick python d3.py p096 --fast --limit 80 --tag quick; RULE=true python d3.py p096 --fast --limit 80 --tag true; RULE=quick python d3.py p343 --fast --limit 80 --tag quick; RULE=true python d3.py p343 --fast --limit 80 --tag true",
+   "d6": "mkdir -p out; RULE=quick python d3.py p097 --fast --limit 80 --tag quick; RULE=true python d3.py p097 --fast --limit 80 --tag true; RULE=quick python d3.py p289 --fast --limit 80 --tag quick; RULE=true python d3.py p289 --fast --limit 80 --tag true; RULE=quick python d3.py p366 --fast --limit 80 --tag quick; RULE=true python d3.py p366 --fast --limit 80 --tag true; RULE=quick python d3.py p107 --fast --limit 80 --tag quick; RULE=true python d3.py p107 --fast --limit 80 --tag true; RULE=quick python d3.py p376 --fast --limit 80 --tag quick; RULE=true python d3.py p376 --fast --limit 80 --tag true",
+   "d7": "mkdir -p out; RULE=quick python d3.py p104 --fast --limit 80 --tag quick; RULE=true python d3.py p104 --fast --limit 80 --tag true; RULE=quick python d3.py p293 --fast --limit 80 --tag quick; RULE=true python d3.py p293 --fast --limit 80 --tag true; RULE=quick python d3.py p367 --fast --limit 80 --tag quick; RULE=true python d3.py p367 --fast --limit 80 --tag true; RULE=quick python d3.py p120 --fast --limit 80 --tag quick; RULE=true python d3.py p120 --fast --limit 80 --tag true; RULE=quick python d3.py p383 --fast --limit 80 --tag quick; RULE=true python d3.py p383 --fast --limit 80 --tag true",
+   "d8": "mkdir -p out; RULE=quick python d3.py p139 --fast --limit 80 --tag quick; RULE=true python d3.py p139 --fast --limit 80 --tag true; RULE=quick python d3.py p304 --fast --limit 80 --tag quick; RULE=true python d3.py p304 --fast --limit 80 --tag true; RULE=quick python d3.py p372 --fast --limit 80 --tag quick; RULE=true python d3.py p372 --fast --limit 80 --tag true; RULE=quick python d3.py p190 --fast --limit 80 --tag quick; RULE=true python d3.py p190 --fast --limit 80 --tag true; RULE=quick python d3.py p390 --fast --limit 80 --tag quick; RULE=true python d3.py p390 --fast --limit 80 --tag true"
+  },
+  "files": [
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "028e53595f28dac4d3f0b858af7ffc7546b2fd0bb7db0a6ca66007d01dc66ea9",
+   "seat_commit": "8bea854d7814e5191f0928bb78e38f295468d8bc",
+   "committed": "2026-12-26T00:46:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
