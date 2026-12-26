@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-26T21:34:40+00:00, committed before the probe ran: diag probe r5asf-7, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "thin-25": "python -W ignore run.py thin .25 m=0",
+   "turned-25": "python -W ignore run.py turned .25 m=0",
+   "unlikeB-25": "python -W ignore run.py unlikeB .25 m=0",
+   "unlikeA-25": "python -W ignore run.py unlikeA .25 m=2",
+   "rigdisc-25": "python -W ignore run.py rigdisc .25 m=2",
+   "bent-25": "python -W ignore run.py bent .25 m=1",
+   "steep-25": "python -W ignore run.py steep .25 m=0",
+   "bsheet-1": "python -W ignore run.py bsheet 1",
+   "bsheet-5": "python -W ignore run.py bsheet .5",
+   "btwo-1": "python -W ignore run.py btwo 1",
+   "btwo-5": "python -W ignore run.py btwo .5",
+   "bsheet-25": "python -W ignore run.py bsheet .25 m=0",
+   "btwo-25": "python -W ignore run.py btwo .25 m=0",
+   "sq-5-hand": "python -W ignore run.py square .5 core=hand",
+   "sq-5-90": "python -W ignore run.py square .5 core=90",
+   "sq-5-none": "python -W ignore run.py square .5 core=none"
+  },
+  "files": [
+   "fem.py",
+   "loops.py",
+   "row.py",
+   "run.py",
+   "scn.py",
+   "soft.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e70d7f438a357c8fce107c25d489b157e30c7c4f2856f9b28dd814b50427e148",
+   "seat_commit": "a346981e8f471b7d36ac7ee9271821df524af8a4",
+   "committed": "2026-12-26T20:42:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
