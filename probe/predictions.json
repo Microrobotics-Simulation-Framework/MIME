@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-26T15:31:47+00:00, committed before the probe ran: diag probe r5qua-g, 38 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t26-3s": "python qs.py n=8,12,16 ang=26.565 ds=3 w=3 ws=3 arms=s,c tag=box",
+   "t26-3b": "python qs.py n=24 ang=26.565 ds=3 w=3 ws=3 arms=s,c tag=box",
+   "t26-32": "python qs.py n=8,12,16 ang=26.565 ds=3 w=3 ws=2 arms=c tag=box",
+   "t26-23": "python qs.py n=8,12,16 ang=26.565 ds=3 w=2 ws=3 arms=c tag=box",
+   "t26-c3": "python qs.py n=8,12,16 ang=26.565 wall=cut ds=3 w=3 ws=3 arms=c tag=box",
+   "t45-3s": "python qs.py n=8,12,16 ang=45 ds=3 w=3 ws=3 arms=s,c tag=box",
+   "t45-3b": "python qs.py n=24 ang=45 ds=3 w=3 ws=3 arms=s,c tag=box",
+   "t45-32": "python qs.py n=8,12,16 ang=45 ds=3 w=3 ws=2 arms=c tag=box",
+   "t45-23": "python qs.py n=8,12,16 ang=45 ds=3 w=2 ws=3 arms=c tag=box",
+   "t45-c3": "python qs.py n=8,12,16 ang=45 wall=cut ds=3 w=3 ws=3 arms=c tag=box",
+   "gen-3s": "python qs.py n=8,12,16 ang=35 axis=[1,2,3] ds=3 w=3 ws=3 arms=s,c tag=box",
+   "gen-3b": "python qs.py n=24 ang=35 axis=[1,2,3] ds=3 w=3 ws=3 arms=s,c tag=box",
+   "gen-32": "python qs.py n=8,12,16 ang=35 axis=[1,2,3] ds=3 w=3 ws=2 arms=c tag=box",
+   "gen-23": "python qs.py n=8,12,16 ang=35 axis=[1,2,3] ds=3 w=2 ws=3 arms=c tag=box",
+   "gen-c3": "python qs.py n=8,12,16 ang=35 axis=[1,2,3] wall=cut ds=3 w=3 ws=3 arms=c tag=box",
+   "st-33": "python qs.py n=8,12,16,24 o=0.137 ds=3 w=3 ws=3 arms=s,c tag=box",
+   "pa2": "python qs.py n=4,8,16,32 'small={\"gap\":0.1}' gap=0.1 ds=3 w=2 ws=2 film=none,elim mode=0 arms=s,c tag=small3",
+   "pb2": "python qs.py n=4,8,16,32 'small={\"gap\":0.01}' gap=0.01 ds=3 w=2 ws=2 film=none,elim mode=0 arms=s,c tag=small3",
+   "ptwo2": "python qs.py n=4,8,16,32 'small={\"gap\":0.1,\"two\":1}' gap=0.1 ds=3 w=2 ws=2 film=none,elim mode=0 arms=s,c tag=small3",
+   "ps2": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 ds=3 w=2 ws=2 film=elim mode=1 arms=s,c tag=small3",
+   "pt2": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 ang=35 axis=[1,2,3] ds=3 w=2 ws=2 film=none,elim mode=0 arms=s,c tag=small3",
+   "po2": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.71 ds=3 w=2 ws=2 film=none,elim mode=0 arms=s,c tag=small3",
+   "pl2": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 ds=3 w=2 ws=2 film=joint mode=2 arms=s,c tag=small3",
+   "pa3": "python qs.py n=4,8,16,32 'small={\"gap\":0.1}' gap=0.1 ds=3 w=3 ws=3 film=none,elim mode=0 arms=s,c tag=small3",
+   "pb3": "python qs.py n=4,8,16,32 'small={\"gap\":0.01}' gap=0.01 ds=3 w=3 ws=3 film=none,elim mode=0 arms=s,c tag=small3",
+   "ptwo3": "python qs.py n=4,8,16,32 'small={\"gap\":0.1,\"two\":1}' gap=0.1 ds=3 w=3 ws=3 film=none,elim mode=0 arms=s,c tag=small3",
+   "ps3": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 ds=3 w=3 ws=3 film=elim mode=1 arms=s,c tag=small3",
+   "pt3": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 ang=35 axis=[1,2,3] ds=3 w=3 ws=3 film=none,elim mode=0 arms=s,c tag=small3",
+   "po3": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.71 ds=3 w=3 ws=3 film=none,elim mode=0 arms=s,c tag=small3",
+   "pl3": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 ds=3 w=3 ws=3 film=joint mode=2 arms=s,c tag=small3",
+   "d100": "python qs.py n=8,12,16,24 mass=100 ds=3 arms=s,c tag=dense3",
+   "dp100": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 mass=100 ds=3 film=none,elim mode=0 arms=s,c tag=dense3",
+   "dt100": "python qs.py n=8,16 ang=45 mass=100 ds=3 w=3 ws=3 arms=c tag=dense3",
+   "d10000": "python qs.py n=8,12,16,24 mass=10000 ds=3 arms=s,c tag=dense3",
+   "dp10000": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 mass=10000 ds=3 film=none,elim mode=0 arms=s,c tag=dense3",
+   "dt10000": "python qs.py n=8,16 ang=45 mass=10000 ds=3 w=3 ws=3 arms=c tag=dense3",
+   "e3harm": "python qs.py n=8,12,16,24 wall=harm deg=1 ds=3 arms=s,c tag=edge",
+   "e3cut": "python qs.py n=8,12,16,24 wall=cut deg=1 ds=3 arms=s,c tag=edge"
+  },
+  "files": [
+   "geo.py",
+   "qs.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e032f450954ef5c0c48247ecbb8d3bb093fe4342483e4f6a328b6f15397785b6",
+   "seat_commit": "e3273411fde906d23eb3766aa8c288808a8412d9",
+   "committed": "2026-12-26T15:31:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
