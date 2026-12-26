@@ -1,0 +1,137 @@
+"""R5SF2: plane, at rest. Every wall is a closed loop with (Psi, velocity). See ../IDEA.md.
+out : 'T' (1-T) W lattice | 'TP' + curl(T W^2 Phi) | 'N' whole lattice, no T.   ins : 'c' cubic alone | 'P' + curl(W^2 Phi) | 'L' + W lattice with its own rows"""
+import numpy as np, time
+from row import clip, area, edges, outside, quad, q2, shapes
+from loops import *
+RM = np.array([0., 0., 7., 4.]); OFF = np.array([.37, .21])
+ROOM = np.array([[0., 0.], [7., 0.], [7., 4.], [0., 4.]])
+def bspl(x): return np.stack([(1-x)**2/2, .5+x-x*x, x*x/2]), np.stack([x-1, 1-2*x, x]), np.stack([0*x+1, 0*x-2, 0*x+1])
+def refine(P, C, g, out, k=.8, depth=0):
+    lo, hi = P.min(0), P.max(0); L = np.hypot(*(hi-lo)); d = 1e9
+    if len(C): e = np.roll(P, -1, 0)-P; t = np.clip(((C[:, None]-P[None])*e).sum(2)/(e*e).sum(1), 0, 1); d = np.hypot(*(P[None]+t[:, :, None]*e-C[:, None]).transpose(2, 0, 1)).min()
+    if L <= max(k*d, g)*1.42 or depth > 30: out.append(P); return
+    e = np.roll(P, -1, 0)-P; j = int(np.argmax(np.hypot(*e.T))); n = e[j]/np.hypot(*e[j]); a = P@n; c = (a.min()+a.max())/2
+    for Q in (clip(P, n, c), clip(P, -n, -c)):
+        if area(Q) > 1e-18: refine(Q, C, g, out, k, depth+1)
+def inside(R, B, n, c):
+    for k in range(len(B)): R = clip(R, -n[k], -c[k])
+    return [R] if area(R) > 1e-15 else []
+
+
+class Body:
+    """geo: outline corners (convex, ccw) for integration; nodes: loop nodes; M: loop numbers <- free numbers; mu; core (centre, half width, angle) of a sheet's side function or None"""
+    def __init__(s, geo, nodes, mu, M=None, core=None, c=None, given=None, rate=0.): s.geo, s.nodes, s.mu, s.core, s.given, s.rate = np.asarray(geo, float), np.asarray(nodes, float), mu, core, given, rate; s.M = np.eye(4*len(nodes)) if M is None else M; s.c = s.geo.mean(0) if c is None else np.asarray(c, float)
+    def rigid(s):
+        """tied faces: rigid motion + level"""
+        L = Loop(s.nodes); r = lambda k: (lambda X: np.broadcast_to(np.eye(2)[k], X.shape) if k < 2 else np.stack([-(X[:, 1]-s.c[1]), X[:, 0]-s.c[0]], 1)); lev = np.zeros(L.nd); lev[:L.m] = 1; s.M = np.stack([L.sample(r(0))[0], L.sample(r(1))[0], L.sample(r(2))[0], lev], 1); return s
+def graded(x0, y0, x1, y1, d, e, q=1.6):
+    """nodes of a rectangle: spacing e at the corners, growing by q up to d"""
+    def f(L):
+        s = [0.]; a = min(e, L/2)
+        while s[-1]+a < L/2: s.append(s[-1]+a); a = min(a*q, d)
+        s = np.array(s); k = (L/2)/(s[-1]+a/2) if len(s) > 1 else 1.; s = s*k; return np.unique(np.round(np.r_[s, L-s[1:]] if len(s) > 1 else np.r_[0, L/2], 12))
+    a, b = f(x1-x0), f(y1-y0); return np.array([[x0+t, y0] for t in a]+[[x1, y0+t] for t in b]+[[x1-t, y1] for t in a]+[[x0, y1-t] for t in b])
+def sheet(x0, y0, L, t, mu, d, core=True, e=0.): return Body([[x0, y0], [x0+L, y0], [x0+L, y0+t], [x0, y0+t]], graded(x0, y0, x0+L, y0+t, d, e) if e else rect(x0, y0, x0+L, y0+t, d), mu, core=((x0+L/2, y0+t/2), L/2-t/2, 0.) if core else None)
+def smooth(Y, mu, nc):
+    """smooth outline drawn with many sides Y: free numbers = periodic cubic splines in arc length for Psi and for the speed along the wall, nc knots each"""
+    m = len(Y); e = np.roll(Y, -1, 0)-Y; L = np.hypot(*e.T); t = e/L[:, None]; s = np.r_[0, np.cumsum(L)[:-1]]; T = L.sum(); w = np.roll(L, 1); tn = t*w[:, None]+np.roll(t, 1, 0)*L[:, None]; tn /= np.hypot(*tn.T)[:, None]; nn = np.stack([tn[:, 1], -tn[:, 0]], 1); H = T/nc
+    def B(x):
+        u = (x[:, None]/H-np.arange(nc)+nc/2) % nc-nc/2; a = abs(u); v = np.where(a < 1, 2/3-a*a+a**3/2, np.where(a < 2, (2-a)**3/6, 0)); d = np.where(a < 1, -2*a+1.5*a*a, np.where(a < 2, -(2-a)**2/2, 0))*np.sign(u)/H; return v, d
+    v, d = B(s); vm, _ = B(s+L/2); M = np.zeros((4*m, 2*nc)); M[:m, :nc] = v
+    for k in (0, 1): M[m+k:3*m:2, :nc] = d*nn[:, k:k+1]; M[m+k:3*m:2, nc:] = v*tn[:, k:k+1]
+    M[3*m:, nc:] = vm; return Body(Y, Y, mu, M)
+def disc(c, r, mu, nc, n=64): f = 2*np.pi*(np.arange(n)+.234)/n; r = r*np.sqrt(np.pi/(n/2*np.sin(2*np.pi/n))); return smooth(np.asarray(c)+r*np.stack([np.cos(f), np.sin(f)], 1), mu, nc)
+def sidefun(X, core):
+    (cx, cy), a_, th = core; ct, st = np.cos(th), np.sin(th); rx, ry = X[:, 0]-cx, X[:, 1]-cy; X_, Y_ = ct*rx+st*ry, -st*rx+ct*ry; e = np.where(abs(X_) > a_, X_-np.sign(X_)*a_, 0.); i_ = 1/np.hypot(e, Y_); o_ = (e != 0)*1.
+    x_, y_ = -e*Y_*i_**3, e*e*i_**3; return Y_*i_, np.stack([ct*x_-st*y_, st*x_+ct*y_], 1)
+
+
+class Form:
+    def __init__(s, bodies, h, off=OFF, out='TP', ins='P', lo=1., hi=2., nq=8, kq=.7, shared=False, ng=5, far=None):
+        off = np.asarray(off, float); s.h, s.bodies, s.out, s.ins = h, bodies, out, ins; i0 = np.floor((RM[:2]-off)/h).astype(int); n = np.ceil((RM[2:]-off)/h).astype(int)-i0; s.i0, s.n, s.off = i0, n, off; s.lo, s.hi = lo, hi; s.ng = ng
+        s.cores = [b.core for b in bodies if b.core] if not shared else []; nv = 2*int(np.prod(2*n+1)); npp = int(np.prod(n+2)); nb = len(bodies); s.nv, s.np = nv, npp; cs = 1+len(s.cores)
+        s.wo = [nv*i for i in range(cs)]; q = nv*cs; s.po = [q+npp*i for i in range(cs)]; q += npp*cs; s.bo = []; s.io = []
+        for b in bodies: s.bo.append(q); q += b.M.shape[1]; s.io.append(q); q += nv if ins == 'L' else npp
+        s.N = q; s.room = Loop(ROOM, -1); s.loops = [Loop(b.nodes, 1) for b in bodies]; s.K = np.zeros((q, q)); nh = int(np.prod(n+1)); s.B = np.zeros((nh*(cs+nb), q)); s.F = np.zeros((q, 0)); fl = []; s.npt = 0; s.par = []
+        E = [edges(b.geo) for b in bodies]; C = []
+        for b in bodies:
+            t = np.roll(b.geo, -1, 0)-b.geo; t /= np.hypot(*t.T)[:, None]; u = np.roll(t, 1, 0); C.append(b.geo[abs(u[:, 0]*t[:, 1]-u[:, 1]*t[:, 0]) > .3])
+        C = np.concatenate(C); s.C = C; ND = (np.concatenate([b.nodes for b in bodies]), min(L.L.min() for L in s.loops)); xs = [[] for _ in range(nb+1)]
+        for i in range(n[0]):
+            for j in range(n[1]):
+                A = np.maximum(off+(np.array([i, j])+i0)*h, RM[:2]); e = np.minimum(off+(np.array([i, j])+i0+1)*h, RM[2:])
+                if (e-A).min() < 1e-13: continue
+                R = np.array([A, [e[0], A[1]], e, [A[0], e[1]]]); ps = [R]
+                for k, b in enumerate(bodies):
+                    B = b.geo; nr = (B.min(0)-h < e).all() and (B.max(0)+h > A).all()
+                    if nr:
+                        ps = [z for p in ps for z in outside(p, B, *E[k])] if len(ps) else []
+                        for p in inside(R, B, *E[k]): s.cut(p, C, .05*h, kq, nq, xs[k+1], (i, j), ND)
+                for p in ps: s.cut(p, C, .05*h, kq, nq, xs[0], (i, j), ND)
+        for k, L in enumerate(xs):
+            X = np.concatenate([l[0] for l in L]); w = np.concatenate([l[1] for l in L]); cid = np.concatenate([np.full(len(l[1]), l[2][0]*n[1]+l[2][1]) for l in L]); o = np.argsort(cid, kind='stable'); X, w, cid = X[o], w[o], cid[o]; s.npt += len(w)
+            for a in np.array_split(np.arange(len(w)), max(1, len(w)//(600 if k else 3000))): s.add(X[a], w[a], cid[a], k)
+    @staticmethod
+    def cut(p, C, g, kq, nq, out, key, nodes):
+        o = []; refine(p, C, g, o, kq)
+        r = []
+        for Q in o: refine(Q, nodes[0], .6*nodes[1], r, 1.2)                      # points must see every node of a face, not only the corners
+        for Q in r: x, w = quad(Q, nq); out.append((x, w, key))
+    def fun(s, X, k):
+        """functions at X in region k (0 fluid, 1.. body): dof (p, f), values (p, f, 2), gradients (p, f, 2, 2), number of functions that enter rows, their side values"""
+        h = s.h; c, z = q2(X, s.off, h, s.i0, s.n); N, G, ix = shapes(c, z, h, s.n); p = len(X); D, V, S = [], [], []; vix = (2*ix[:, :, None]+np.arange(2)).reshape(p, 18)
+        (a, a1, a2), (b, b1, b2) = bspl(z[:, 0]), bspl(z[:, 1]); Ph = np.stack([np.stack([a[i]*b[j], a1[i]*b[j]/h, a[i]*b1[j]/h, a2[i]*b[j]/h**2, a1[i]*b1[j]/h**2, a[i]*b2[j]/h**2], 1) for i in range(3) for j in range(3)], 2); pix = ((c[:, 0, None, None]+np.arange(3)[:, None])*(s.n[1]+2)+c[:, 1, None, None]+np.arange(3)).reshape(p, 9)
+        def lat(w, dw, o):
+            v = np.zeros((p, 18, 2)); g = np.zeros((p, 18, 2, 2)); u = w[:, None]*N; du = dw[:, None]*N[:, :, None]+w[:, None, None]*G
+            for q in (0, 1): v[:, q::2, q] = u; g[:, q::2, q] = du
+            D.append(o+vix); V.append(v); S.append(g)
+        def pot(P, d): v, g = curl(P); D.append(d); V.append(v); S.append(g)
+        if k:
+            bd = s.bodies[k-1]; d, _, _ = s.loops[k-1].mean(X, False, -1); w = mulJ(d, powr(d+h*np.eye(6)[0], -1.)); nr = 0
+            if s.ins == 'L': lat(w[:, 0], w[:, 1:3], s.io[k-1]); nr = 18
+            pot(np.einsum('pqf,fg->pqg', s.loops[k-1].chords(X, s.ng), bd.M), np.broadcast_to(s.bo[k-1]+np.arange(bd.M.shape[1]), (p, bd.M.shape[1])))
+            if s.ins == 'P': pot(mul(Ph, mulJ(w, w)), s.io[k-1]+pix)
+            return np.concatenate(D, 1), np.concatenate(V, 1), np.concatenate(S, 1), nr
+        W = [s.room.mean(X, False)]+[L.mean(X) for L in s.loops]; d = [w[0] for w in W]; sm = sum(powr(x, -1.) for x in d); w = powr(1*np.eye(6)[0]+h*sm, -1.); nw = len(W); pr = [(i, j) for i in range(nw) for j in range(i)]; wt = [powr(mulJ(d[i], d[j]), -4.) for i, j in pr]; iw = powr(sum(wt), -1.); T = 0; psi = [np.zeros((p, 6, b.M.shape[1])) for b in s.bodies]
+        MM = [None]+[(W[i+1][1]@b.M, W[i+1][2]@b.M) for i, b in enumerate(s.bodies)]
+        for (i, j), t in zip(pr, wt):
+            t = mulJ(t, iw); Dd = d[i]+d[j]; x = (Dd/h-s.lo*np.eye(6)[0])/(s.hi-s.lo); v = np.clip(x[:, 0], 0, 1); T = T+mulJ(t, np.eye(6)[0]-fn(x, v**3*(10-15*v+6*v*v), 30*v*v*(1-v)**2, 60*v*(1-v)*(1-2*v)))
+            e = mulJ(d[j], powr(Dd, -1.)); g = mulJ(e, np.eye(6)[0]-e); q = 2*mulJ(mulJ(g, g), Dd)
+            for y, E in ((i, e), (j, np.eye(6)[0]-e)):
+                if y: v = E[:, 0]; H = fn(E, v*v*(3-2*v), 6*v*(1-v), 6-12*v); psi[y-1] += mul(MM[y][0], mulJ(H, t))+mul(MM[y][1], mulJ(q, t))
+        if s.out == 'N': T = 0*T
+        ch = mulJ(w, np.eye(6)[0]-T); be = mulJ(T, mulJ(w, w)); sg = [(np.ones(p), np.zeros((p, 2)))]+[sidefun(X, c_) for c_ in s.cores]; s.sg = [x[0] for x in sg]
+        for i, (x, dx) in enumerate(sg): lat(ch[:, 0]*x, ch[:, 1:3]*x[:, None]+ch[:, :1]*dx, s.wo[i])
+        nr = 18*len(sg)
+        for i, b in enumerate(s.bodies): pot(psi[i], np.broadcast_to(s.bo[i]+np.arange(b.M.shape[1]), (p, b.M.shape[1])))
+        if s.out == 'TP':
+            v, g = curl(mul(Ph, be))
+            for i, (x, dx) in enumerate(sg):                                    # side copies of Phi: curl(sg be Phi); sg's second derivatives are taken numerically below
+                if i == 0: D.append(s.po[0]+pix); V.append(v); S.append(g)
+                else: J6 = sidejet(X, s.cores[i-1]); pot(mul(Ph, mulJ(be, J6)), s.po[i]+pix)
+        return np.concatenate(D, 1), np.concatenate(V, 1), np.concatenate(S, 1), nr
+    def add(s, X, w, cid, k):
+        D, V, G, nr = s.fun(X, k); mu = s.bodies[k-1].mu if k else 1.; S = (G+G.swapaxes(2, 3))*(.5*mu)**.5; n = s.n; c, z = q2(X, s.off, s.h, s.i0, n); hx, hy = np.stack([1-z[:, 0], z[:, 0]]), np.stack([1-z[:, 1], z[:, 1]]); nh = int(np.prod(n+1)); base = (len(s.cores)+k)*nh if k else 0
+        dv = G[:, :nr, 0, 0]+G[:, :nr, 1, 1]; sg = [np.ones(len(X))] if k else s.sg
+        for q in np.unique(cid):
+            m = np.flatnonzero(cid == q); d = D[m[0]]; a = (S[m]*np.sqrt(w[m])[:, None, None, None]).transpose(0, 2, 3, 1).reshape(-1, len(d)); s.K[np.ix_(d, d)] += a.T@a
+            if nr:
+                for t, g in enumerate(sg):
+                    for i in (0, 1):
+                        for j in (0, 1): s.B[base+t*nh+(c[m[0], 0]+i)*(n[1]+1)+c[m[0], 1]+j, d[:nr]] += (hx[i, m]*hy[j, m]*w[m]*g[m])@dv[m]
+        if k: s.par.append((X, w, D, V, k))
+    def solve(s, load, cut=1e-13):
+        """load(X) (cases, 2, p) in the bodies. Returns power matrix"""
+        F = 0
+        for X, w, D, V, k in s.par:
+            f = load(X); z = np.zeros((s.N, len(f))); np.add.at(z, D, np.einsum('kip,pfi,p->pfk', f, V, w)); F = F+z
+        d = np.diag(s.K); act = np.flatnonzero(d > 1e-20); sc = 1/np.sqrt(d[act]); K = s.K[np.ix_(act, act)]*sc*sc[:, None]; B = s.B[:, act]*sc; rn = np.linalg.norm(B, axis=1); ok = rn > 1e-11; B = B[ok]/rn[ok][:, None]
+        l, U = np.linalg.eigh(K); k = l > cut*l[-1]; Y = U[:, k]/np.sqrt(l[k]); r = Y.T@(sc[:, None]*F[act]); s.least = l[k][0]/l[-1]; s.dropped = int((~k).sum()); s.unk = len(act); s.nrow = 0
+        if len(B): u, sv, vt = np.linalg.svd(B@Y, full_matrices=False); m = sv > 1e-9*sv[0]; r = r-vt[m].T@(vt[m]@r); s.nrow = int(m.sum()); s.sv = sv[m][-1]/sv[0]
+        s.c = np.zeros((s.N, F.shape[1])); s.c[act] = sc[:, None]*(Y@r); return F.T@s.c
+    def vel(s, X, k): D, V, _, _ = s.fun(X, k); return np.einsum('pfi,pfk->kpi', V, s.c[D])
+def sidejet(X, core):
+    (cx, cy), a_, th = core; ct, st = np.cos(th), np.sin(th); rx, ry = X[:, 0]-cx, X[:, 1]-cy; X_, Y_ = ct*rx+st*ry, -st*rx+ct*ry; e = np.where(abs(X_) > a_, X_-np.sign(X_)*a_, 0.); i_ = 1/np.hypot(e, Y_); o_ = (e != 0)*1.
+    v, x, y, xx, xy, yy = Y_*i_, -e*Y_*i_**3, e*e*i_**3, o_*Y_*(3*e*e*i_**5-i_**3), o_*(-e*i_**3+3*e*Y_*Y_*i_**5), -3*e*e*Y_*i_**5
+    # xy: derivative of -e Y / r^3 in Y = -e/r^3 + 3 e Y^2/r^5
+    return np.stack([v, ct*x-st*y, st*x+ct*y, ct*ct*xx-2*ct*st*xy+st*st*yy, ct*st*(xx-yy)+(ct*ct-st*st)*xy, st*st*xx+2*ct*st*xy+ct*ct*yy], 1)
