@@ -1,0 +1,11 @@
+z120	python -W ignore cause.py a.json gap=0.01 h=1 n=5 made=0 plan=2:1:l most=2
+z121	python -W ignore cause.py a.json gap=0.01 h=1 n=5 made=1 plan=2:1:l most=2
+z1s0	python -W ignore cause.py a.json gap=0.01 h=1 n=5 made=0 plan=3:2:l most=2
+z1s1	python -W ignore cause.py a.json gap=0.01 h=1 n=5 made=1 plan=3:2:l most=2
+z130	python -W ignore cause.py a.json gap=0.01 h=1 n=5 made=0 plan=3:1:l most=2
+z131	python -W ignore cause.py a.json gap=0.01 h=1 n=5 made=1 plan=3:1:l most=2
+z520	python -W ignore cause.py a.json gap=0.01 h=0.5 n=5 made=0 plan=2:1:l most=2
+z521	python -W ignore cause.py a.json gap=0.01 h=0.5 n=5 made=1 plan=2:1:l most=2
+z5s0	python -W ignore cause.py a.json gap=0.01 h=0.5 n=5 made=0 plan=3:2:l most=2
+z5s1	python -W ignore cause.py a.json gap=0.01 h=0.5 n=5 made=1 plan=3:2:l most=2
+z531	python -W ignore cause.py a.json gap=0.01 h=0.5 n=5 made=1 plan=3:1:l most=2
