@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-26T02:24:55+00:00, committed before the probe ran: diag probe r4kick-2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a00": "python kstat.py 26122026 edm00 2 1 71 base",
+   "a01": "python kstat.py 26122026 edm00 2 69 141 base",
+   "a02": "python kstat.py 26122026 edm02 2 1 103 base",
+   "a03": "python kstat.py 26122026 edm02 2 101 205 base",
+   "a04": "python kstat.py 26122026 edm04 2 1 103 base",
+   "a05": "python kstat.py 26122026 edm04 2 101 205 base",
+   "a06": "python kstat.py 26122026 bim00 2 1 71 base",
+   "a07": "python kstat.py 26122026 bim00 2 69 141 base",
+   "a08": "python kstat.py 26122026 bim02 2 1 71 base",
+   "a09": "python kstat.py 26122026 bim02 2 69 141 base",
+   "a10": "python kstat.py 26122026 fim03 2 1 71 base",
+   "a11": "python kstat.py 26122026 fim03 2 69 141 base",
+   "a12": "python kstat.py 26122026 clm00 2 1 115 base",
+   "a13": "python kstat.py 26122026 clm00 2 113 229 base",
+   "a14": "python kstat.py 26122026 pom01 2 1 90 base",
+   "a15": "python kstat.py 26122026 pom01 2 88 178 base"
+  },
+  "files": [
+   "gen.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "kpath.py",
+   "kstat.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "presentx.py",
+   "prx.py",
+   "run.py",
+   "stepx.py",
+   "var.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "28425800a8e5c930abca5a62a5bee74967f6a4200185aa4cfd78a09d7a46520a",
+   "seat_commit": "ad797b77349f305feabe323fab3c3e7496cc136e",
+   "committed": "2026-12-26T02:24:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
