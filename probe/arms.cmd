@@ -1,0 +1,14 @@
+q00	python -W ignore shift.py q00.json form=second dir=.62,-.7846,0 weight=2000 k=0,1
+q02	python -W ignore shift.py q02.json form=second dir=.62,-.7846,0 weight=2000 k=2,3
+q04	python -W ignore shift.py q04.json form=second dir=.62,-.7846,0 weight=2000 k=4,5
+q06	python -W ignore shift.py q06.json form=second dir=.62,-.7846,0 weight=2000 k=6,7
+q08	python -W ignore shift.py q08.json form=second dir=.62,-.7846,0 weight=2000 k=8,9
+q10	python -W ignore shift.py q10.json form=second dir=.62,-.7846,0 weight=2000 k=10,11
+q12	python -W ignore shift.py q12.json form=second dir=.62,-.7846,0 weight=2000 k=12,13
+q14	python -W ignore shift.py q14.json form=second dir=.62,-.7846,0 weight=2000 k=14,15
+q16	python -W ignore shift.py q16.json form=second dir=.62,-.7846,0 weight=2000 k=16,17
+q18	python -W ignore shift.py q18.json form=second dir=.62,-.7846,0 weight=2000 k=18,19
+q20	python -W ignore shift.py q20.json form=second dir=.62,-.7846,0 weight=2000 k=20,21
+q22	python -W ignore shift.py q22.json form=second dir=.62,-.7846,0 weight=2000 k=22,23
+q24	python -W ignore shift.py q24.json form=second dir=.62,-.7846,0 weight=2000 k=24,25
+q26	python -W ignore shift.py q26.json form=second dir=.62,-.7846,0 weight=2000 k=26,27
