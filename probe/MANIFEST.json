@@ -1,0 +1,57 @@
+[
+ {
+  "path": "cs.py",
+  "sha256_local": "ae729c65b7c09db9f2d340f11af131a99343396e8e6bcbaad3abcbc49148fa6a",
+  "sha256_copied": "ae729c65b7c09db9f2d340f11af131a99343396e8e6bcbaad3abcbc49148fa6a"
+ },
+ {
+  "path": "fl.py",
+  "sha256_local": "d8b7f27a4f4bd3af55891a79325a7bd3fd7ddf1948abd038c1a5556e7537c459",
+  "sha256_copied": "d8b7f27a4f4bd3af55891a79325a7bd3fd7ddf1948abd038c1a5556e7537c459"
+ },
+ {
+  "path": "fx.py",
+  "sha256_local": "81cff7ba1078341d1c34c6a03a69a79a9bef0ebf3073d12e79edfa8413c56cc5",
+  "sha256_copied": "81cff7ba1078341d1c34c6a03a69a79a9bef0ebf3073d12e79edfa8413c56cc5"
+ },
+ {
+  "path": "geo.py",
+  "sha256_local": "b26927932de99e4d845329a8b1de64f4e9ffe12024360939b275fb8bc6fcab14",
+  "sha256_copied": "b26927932de99e4d845329a8b1de64f4e9ffe12024360939b275fb8bc6fcab14"
+ },
+ {
+  "path": "geo3.py",
+  "sha256_local": "f4a948c16782a8aeaf35a5ba0184e84f04672749bf6d76b2c1fe276790109211",
+  "sha256_copied": "f4a948c16782a8aeaf35a5ba0184e84f04672749bf6d76b2c1fe276790109211"
+ },
+ {
+  "path": "law.py",
+  "sha256_local": "1c28a31eb0e4b0573af87e53ea7a53025e63aeba50481eb71581aa2edb79d4d9",
+  "sha256_copied": "1c28a31eb0e4b0573af87e53ea7a53025e63aeba50481eb71581aa2edb79d4d9"
+ },
+ {
+  "path": "law7.py",
+  "sha256_local": "f745e7a613d0aa5f5c802748a748878699cc3e504638fb69a8ee33c833e50b47",
+  "sha256_copied": "f745e7a613d0aa5f5c802748a748878699cc3e504638fb69a8ee33c833e50b47"
+ },
+ {
+  "path": "mine.json",
+  "sha256_local": "0ef8be5479dd28b6bda061cff2edc96ed2c6fd70fbb398b0ff92122991c244d0",
+  "sha256_copied": "0ef8be5479dd28b6bda061cff2edc96ed2c6fd70fbb398b0ff92122991c244d0"
+ },
+ {
+  "path": "sf.py",
+  "sha256_local": "142ed5a56d0f1bda7c70bba84cecf170dc35c11eea0c11a51ec8e55097783af1",
+  "sha256_copied": "142ed5a56d0f1bda7c70bba84cecf170dc35c11eea0c11a51ec8e55097783af1"
+ },
+ {
+  "path": "sf3.py",
+  "sha256_local": "dfba159aa271fc292f7ec57c74f43e1f1c869e558525278aca2d601a0084e591",
+  "sha256_copied": "dfba159aa271fc292f7ec57c74f43e1f1c869e558525278aca2d601a0084e591"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "3d8b0b69f07324a5238e439aaca1b0c3dc8287a06d5b41d092ebce5c4031ab36",
+  "sha256_copied": "3d8b0b69f07324a5238e439aaca1b0c3dc8287a06d5b41d092ebce5c4031ab36"
+ }
+]
