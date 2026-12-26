@@ -1,0 +1,16 @@
+c32-bx
+c64-bx
+c128-bx
+d64-bx
+c32-bt
+c64-bt
+c128-bt
+d64-bt
+c32-dc
+c64-dc
+c128-dc
+d64-dc
+c32-gp
+c64-gp
+c128-gp
+d64-gp

@@ -1,0 +1,16 @@
+c32-bx	python -W ignore refm.py bx .45 32 32
+c64-bx	python -W ignore refm.py bx .45 64 64
+c128-bx	python -W ignore refm.py bx .45 128 128
+d64-bx	python -W ignore refm.py bx .35 64 64
+c32-bt	python -W ignore refm.py bt .45 32 32
+c64-bt	python -W ignore refm.py bt .45 64 64
+c128-bt	python -W ignore refm.py bt .45 128 128
+d64-bt	python -W ignore refm.py bt .35 64 64
+c32-dc	python -W ignore refm.py dc .45 32 32
+c64-dc	python -W ignore refm.py dc .45 64 64
+c128-dc	python -W ignore refm.py dc .45 128 128
+d64-dc	python -W ignore refm.py dc .35 64 64
+c32-gp	python -W ignore refm.py gp .45 32 32
+c64-gp	python -W ignore refm.py gp .45 64 64
+c128-gp	python -W ignore refm.py gp .45 128 128
+d64-gp	python -W ignore refm.py gp .35 64 64
