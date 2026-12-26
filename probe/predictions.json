@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-26T15:05:03+00:00, committed before the probe ran: diag probe r5atr-1, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5atr_d3": "python f2.py out.json disc .3 .6,.3,.2,.15,.1 A,A1,S,H,S0",
+   "r5atr_l3": "python f2.py out.json level .3 .6,.3,.2,.15,.1 A,A1,S,H,S0",
+   "r5atr_t3": "python f2.py out.json tilt .3 .6,.3,.2,.15,.1 A,A1,S,H,S0",
+   "r5atr_d1": "python f2.py out.json disc .1 .2,.1,.0666666666666666667,.05 A,A1,S,H",
+   "r5atr_l1": "python f2.py out.json level .1 .2,.1,.0666666666666666667,.05 A,A1,S,H",
+   "r5atr_t1": "python f2.py out.json tilt .1 .2,.1,.0666666666666666667,.05 A,A1,S,H",
+   "r5atr_d3a": "python f2.py out.json disc .3 .6,.3,.2,.15,.1 A,A1,S fit=1",
+   "r5atr_l3a": "python f2.py out.json level .3 .6,.3,.2,.15,.1 A,A1,S fit=1",
+   "r5atr_d3b": "python f2.py out.json disc .3 .6,.3,.2,.15,.1 A,A1,S fit=2",
+   "r5atr_l3b": "python f2.py out.json level .3 .6,.3,.2,.15,.1 A,A1,S fit=2",
+   "r5atr_f1": "sh -c \"for g in .1 .03 .01 .001; do for s in disc level tilt; do python f2.py o_$s$g.json $s $g .5 A,S,H,S0; done; done\"",
+   "r5atr_f2": "sh -c \"for g in .1 .03 .01 .001; do for s in disc level tilt; do python f2.py o_$s$g.json $s $g .5 S,H n=12 sub=3; done; done\"",
+   "r5atr_f3": "sh -c \"for g in .3 .1 .03 .01 .001; do for s in disc level tilt; do python f2.py o_$s$g.json $s $g 1.,.25 S,H; done; done\"",
+   "r5atr_g3": "sh -c \"for s in disc level; do for G in .5 .75 1.5 2; do python f2.py o_$s$G.json $s .3 .3,.2,.15 S,H G=$G; done; done\""
+  },
+  "files": [
+   "f2.py",
+   "ref_disc.json",
+   "ref_level.json",
+   "ref_tilt.json"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ec16b231f969d75dbc6b7e54839c80f606b9340340d31e8436303cff20031bcd",
+   "seat_commit": "5587997f6b197c442040c2d7ab90c8bda6f721c4",
+   "committed": "2026-12-26T15:04:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
