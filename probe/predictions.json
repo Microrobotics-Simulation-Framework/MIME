@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-26T06:52:25+00:00, committed before the probe ran: diag probe r4grad-v, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "v-two-12": "python gr.py kind=two n=12 gap=0.05 modes=full only=base,E0,V22,V44,V42,E0+V22,E0+V44,E0+V42,MG4,MG4+V44 && python diag.py kind=two n=12 out=out.jsonl",
+   "v-two-16": "python gr.py kind=two n=16 gap=0.05 modes=full only=base,E0,V22,V44,V42,E0+V22,E0+V44,E0+V42,MG4,MG4+V44 && python diag.py kind=two n=16 out=out.jsonl",
+   "v-ring2-12": "python gr.py kind=ring2 n=12 gap=0.05 modes=full only=base,E0,V22,V44,V42,E0+V22,E0+V44,E0+V42,MG4,MG4+V44 && python diag.py kind=ring2 n=12 out=out.jsonl",
+   "v-ring2-16": "python gr.py kind=ring2 n=16 gap=0.05 modes=full only=base,E0,V22,V44,V42,E0+V22,E0+V44,E0+V42,MG4,MG4+V44 && python diag.py kind=ring2 n=16 out=out.jsonl",
+   "v-two-8": "python gr.py kind=two n=8 gap=0.05 modes=full only=base,E0,V22,V44,V42,E0+V22,E0+V44,E0+V42,MG4,MG4+V44 && python diag.py kind=two n=8 out=out.jsonl"
+  },
+  "files": [
+   "diag.py",
+   "gr.py",
+   "nx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "80c834ed26c64a18b0b46abb0535e295a9a387ca3f7209d317aa49004d534d6a",
+   "seat_commit": "f5f43d764264086e2dbfdb39c2b99216229f7ae3",
+   "committed": "2026-12-26T06:51:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
