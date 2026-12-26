@@ -1,0 +1,16 @@
+r4prlx-b0	python -W ignore go.py film 0.2 3 0.0001 10000.0 10000.0 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 1 1 1 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.01 100 100 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b1	python -W ignore go.py film 0.2 3 1 10000000.0 10000000.0 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 1 100 100 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.01 10000000.0 10000000.0 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b2	NG=16 python -W ignore go.py plate 0.5 0.3 0.1 1 hole fB,pin1 kfa12 16,32 ; python -W ignore go.py film 0.2 3 0.1 10000.0 10000.0 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.001 100 100 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b3	python -W ignore go.py film 0.2 3 0.0001 100000.0 100000.0 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.0001 1 1 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.1 10000000.0 10000000.0 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b4	NG=18 python -W ignore go.py disc 0.13 0.001 1000000.0 n push0 kf12 16,32 ; python -W ignore go.py film 0.2 3 0.01 10000.0 10000.0 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.001 100000.0 1 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b5	python -W ignore go.py film 0.2 3 0.01 100000.0 100000.0 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.01 100000.0 1 n sq kfa12,kf12,k12 8,16,24,32 ; NG=24 python -W ignore go.py plate 0.01 0.3 0.02 1 in fB,pin0 kfa12 16,32
+r4prlx-b6	python -W ignore go.py film 0.2 3 0.0001 100000.0 1 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.1 100000.0 1 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 1 100000.0 1 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b7	python -W ignore go.py film 0.2 3 0.1 100000.0 100000.0 n sq kfa12,kf12,k12 8,16,24,32 ; NG=18 python -W ignore go.py disc 0.13 0.0001 10000000.0 n push0 kf12 16,32 ; python -W ignore go.py film 0.2 3 1 100000.0 100000.0 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b8	python -W ignore go.py disc 0.13 1e-05 300000000.0 n push0 kf12 16,32 ; python -W ignore go.py disc 0.13 0.0001 100000000.0 n push0 kf12 8,16,32
+r4prlx-b9	python -W ignore birth.py 24 true ; python -W ignore go.py film 0.2 3 0.01 1 1 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b10	python -W ignore birth.py 12 true ; python -W ignore go.py film 0.2 3 0.001 10000.0 10000.0 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b11	python -W ignore go.py film 0.2 3 0.0001 100 100 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore birth.py 48 true
+r4prlx-b12	python -W ignore go.py film 0.2 3 0.1 1 1 n sq kfa12,kf12,k12 8,16,24,32 ; NG=16 python -W ignore go.py plate 0.1 0.3 0.02 1 in fB,pin0 kfa12 16,32
+r4prlx-b13	python -W ignore go.py film 0.2 3 0.0001 10000000.0 10000000.0 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.001 100000.0 100000.0 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b14	python -W ignore go.py film 0.2 3 0.1 100 100 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 0.001 1 1 n sq kfa12,kf12,k12 8,16,24,32
+r4prlx-b15	python -W ignore go.py film 0.2 3 0.001 10000000.0 10000000.0 n sq kfa12,kf12,k12 8,16,24,32 ; python -W ignore go.py film 0.2 3 1 10000.0 10000.0 n sq kfa12,kf12,k12 8,16,24,32
