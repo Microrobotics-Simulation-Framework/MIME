@@ -1,0 +1,16 @@
+r4pasx-w00	python ctl.py w00.json 0 J0 T0 M8 D6 W6
+r4pasx-w01	python ctl.py w01.json 0 J1 T1 I0 D7 W7
+r4pasx-w02	python ctl.py w02.json 0 J2 T2 I1 L0 S0
+r4pasx-w03	python ctl.py w03.json 0 J3 T3 I2 L1 S1
+r4pasx-w04	python ctl.py w04.json 0 J4 T4 I3 L2 S2
+r4pasx-w05	python ctl.py w05.json 0 J5 T5 I4 L3 S3
+r4pasx-w06	python ctl.py w06.json 0 J6 T6 I5 L4 S4
+r4pasx-w07	python ctl.py w07.json 0 J7 T7 I6 L5 S5
+r4pasx-w08	python ctl.py w08.json 0 K0 M0 I7 L6 S6
+r4pasx-w09	python ctl.py w09.json 0 K1 M1 I8 L7 S7
+r4pasx-w10	python ctl.py w10.json 0 K2 M2 D0 W0 C0
+r4pasx-w11	python ctl.py w11.json 0 K3 M3 D1 W1 C1
+r4pasx-w12	python ctl.py w12.json 0 K4 M4 D2 W2 C2
+r4pasx-w13	python ctl.py w13.json 0 K5 M5 D3 W3 C3
+r4pasx-w14	python ctl.py w14.json 0 K6 M6 D4 W4 C4
+r4pasx-w15	python ctl.py w15.json 0 K7 M7 D5 W5 C5
