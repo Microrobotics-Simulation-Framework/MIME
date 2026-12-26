@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-26T13:15:55+00:00, committed before the probe ran: diag probe r5prow-2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5prow_g100": "python ev.py G 8 100 g100.json 0.3 2.3 100",
+   "r5prow_g10": "python ev.py G 8 100 g10.json 0.3 2.3 10",
+   "r5prow_g1": "python ev.py G 8 100 g1.json 0.3 2.3 1",
+   "r5prow_g005": "python ev.py G 8 100 g005.json 0.3 2.3 0.05",
+   "r5prow_g0": "python ev.py G 8 100 g0.json 0.3 2.3 0.0001",
+   "r5prow_g1000": "python ev.py G 8 100 g1000.json 0.3 2.3 1000",
+   "r5prow_h100": "python ev.py H 8 100 h100.json 0.3 2.3 100",
+   "r5prow_g100s1": "python ev.py G 8 1 g100s1.json 0.3 2.3 100",
+   "r5prow_g100b": "python ev.py G 8 100 g100b.json 0.7 2.3 100",
+   "r5prow_g100c": "python ev.py G 8 100 g100c.json 1.1 2.1 100",
+   "r5prow_g100d": "python ev.py G 8 100 g100d.json 0.3 1.5 100",
+   "r5prow_g10b": "python ev.py G 8 100 g10b.json 0.7 2.3 10"
+  },
+  "files": [
+   "ev.py",
+   "kx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6e92b688595a2ed3ec1d66363f9a681b9d4d13d9e7bc9979d167e553ef9f9fc2",
+   "seat_commit": "4f567fe7f6b1b0ee77ea0f6a3ff30c76f61f8267",
+   "committed": "2026-12-26T13:15:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
