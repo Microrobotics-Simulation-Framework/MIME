@@ -1,0 +1,10 @@
+c00	python runm.py tir00y,tir10y,tir20y,slr02y base,mouth
+c01	python runm.py tir01y,tir11y,tir21y,slr03y base,mouth
+c02	python runm.py tir02y,tir12y,tir22y,slr04y base,mouth
+c03	python runm.py tir03y,tir13y,tir23y,slr05y base,mouth
+c04	python runm.py tir04y,tir14y,tir24y,fir00y base,mouth
+c05	python runm.py tir05y,tir15y,tir25y,fir01y base,mouth
+c06	python runm.py tir06y,tir16y,tir26y,fir02y base,mouth
+c07	python runm.py tir07y,tir17y,tir27y,fir03y base,mouth
+c08	python runm.py tir08y,tir18y,slr00y,fir04y base,mouth
+c09	python runm.py tir09y,tir19y,slr01y,fir05y base,mouth
