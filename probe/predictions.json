@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-26T14:04:42+00:00, committed before the probe ran: diag probe r5prf-w, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5prf-a16": "python wall.py 3 16 0 2 0.3 W2 W6 W7 > out/a16.jsonl",
+   "r5prf-a32": "python wall.py 3 32 0 2 0.3 W2 W6 W7 > out/a32.jsonl",
+   "r5prf-b16": "python wall.py 3 16 -1 2 0 W2 W6 W7 > out/b16.jsonl",
+   "r5prf-b32": "python wall.py 3 32 -1 2 0 W2 W6 W7 > out/b32.jsonl"
+  },
+  "files": [
+   "lfa.py",
+   "wall.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8bedd6d2dd3d0b175c1c82b97a1fdaf99c72e0354873e765443e16f98f1c6403",
+   "seat_commit": "8dbc74478a4f4845b2eade88e48b84ac9d3d7093",
+   "committed": "2026-12-26T13:53:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
