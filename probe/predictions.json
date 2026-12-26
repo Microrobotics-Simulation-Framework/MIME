@@ -1,0 +1,54 @@
+{
+ "written": "2026-12-26T06:06:14+00:00, committed before the probe ran: diag probe r4shrk-ri, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "Roc032a": "python go.py R o_c_.03_.2 .5 200",
+   "Roc032b": "python go.py R o_c_.03_.2 .4 200",
+   "Rof032a": "python go.py R o_f_.03_.2 .5 200",
+   "Rof032b": "python go.py R o_f_.03_.2 .4 200",
+   "Rnc0515a": "python go.py R n_c_.05_.15 .5 200",
+   "Rnc0515b": "python go.py R n_c_.05_.15 .4 200",
+   "Rxf0535a": "python go.py R x_f_.05_.35 .5 200",
+   "Rxf0535b": "python go.py R x_f_.05_.35 .4 200"
+  },
+  "files": [
+   "cr.py",
+   "fem.py",
+   "go.py",
+   "iface.py",
+   "mf.py",
+   "ref.py",
+   "scn.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b1d493ad24187620a71b18b23ab29dfeece6a4776415e3a07f466b7cfc0a531b",
+   "seat_commit": "9b125652b11ed61ebb28036d35b5b672b7b82b93",
+   "committed": "2026-12-26T06:05:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
