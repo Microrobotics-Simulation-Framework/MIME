@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-26T01:27:16+00:00, committed before the probe ran: diag probe r4seax-q, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q0": "python -W ignore plant2.py out 20261 edges 0 -0.05",
+   "q1": "python -W ignore plant2.py out 20261 piston 1 -0.003",
+   "q2": "python -W ignore plant2.py out 20261 plug 0 -0.05",
+   "q3": "python -W ignore plant2.py out 20261 slit 2 -0.0001"
+  },
+  "files": [
+   "build.py",
+   "corners.py",
+   "geom.py",
+   "one.py",
+   "parts.py",
+   "plant2.py",
+   "rooms.py",
+   "truth.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "69e40b035726f5670a1b8109b9aa5cfe4820961c4c4ed9c355a7bf45235e0553",
+   "seat_commit": "fa8c02f91fb0986993cf56315de54b1b40348934",
+   "committed": "2026-12-26T01:27:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
