@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-26T00:36:58+00:00, committed before the probe ran: diag probe r4slop-q, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "qflat0": "python sl.py o.jsonl P+flat 0:1:33,4:1:33,11:1:33,14:1:33,20:1:33,30:1:33",
+   "qflat1": "python sl.py o.jsonl P+flat 9:1:33,18:1:33,22:1:33,28:1:33,35:1:33,39:1:33",
+   "qride0": "python sl.py o.jsonl P+ride 0:1:33,20:1:33,25:1:33",
+   "qride1": "python sl.py o.jsonl P+ride 31:1:33,33:1:33,35:1:33",
+   "qbase0": "python sl.py o.jsonl P 0:1:33,4:1:33,11:1:33,14:1:33,20:1:33,30:1:33",
+   "qbase1": "python sl.py o.jsonl P 9:1:33,18:1:33,22:1:33,28:1:33,35:1:33,39:1:33",
+   "qz0": "python sl.py o.jsonl P 0:1:49:zoom",
+   "qz20": "python sl.py o.jsonl P 20:1:49:zoom",
+   "qz30": "python sl.py o.jsonl P 30:1:49:zoom",
+   "qz_fix0": "python sl.py o.jsonl P+fix 0:1:49:zoom",
+   "qz_fix20": "python sl.py o.jsonl P+fix 20:1:49:zoom",
+   "qz_fix30": "python sl.py o.jsonl P+fix 30:1:49:zoom",
+   "qz_notie0": "python sl.py o.jsonl P+notie 0:1:49:zoom",
+   "qz_notie20": "python sl.py o.jsonl P+notie 20:1:49:zoom",
+   "qz_notie30": "python sl.py o.jsonl P+notie 30:1:49:zoom",
+   "qz_noown0": "python sl.py o.jsonl P+noown 0:1:49:zoom",
+   "qz_noown20": "python sl.py o.jsonl P+noown 20:1:49:zoom",
+   "qz_noown30": "python sl.py o.jsonl P+noown 30:1:49:zoom",
+   "qz_soft010": "python sl.py o.jsonl P+soft.01 0:1:49:zoom",
+   "qz_soft0120": "python sl.py o.jsonl P+soft.01 20:1:49:zoom",
+   "qz_soft0130": "python sl.py o.jsonl P+soft.01 30:1:49:zoom",
+   "qz_noramp0": "python sl.py o.jsonl P+noramp 0:1:49:zoom",
+   "qz_noramp20": "python sl.py o.jsonl P+noramp 20:1:49:zoom",
+   "qz_noramp30": "python sl.py o.jsonl P+noramp 30:1:49:zoom",
+   "qzz": "python sl.py o.jsonl Z 0:1:49:zoom,20:1:49:zoom,30:1:49:zoom"
+  },
+  "files": [
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "scn.py",
+   "sl.py",
+   "tie/zpot_kern.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b87b2edaf15fc69358e1d0f68a69eda297d467cd1d11d0436804de61e39096ee",
+   "seat_commit": "310fe2176571efbe9d2ea421a13ff4f6e43c88b3",
+   "committed": "2026-12-26T00:27:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
