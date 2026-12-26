@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-26T06:19:11+00:00, committed before the probe ran: diag probe r4thsc-r2, 28 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q00a0": "python one.py path r thm00 .5 0",
+   "q00a2": "python one.py path r thm00 .5 2",
+   "q00b0": "python one.py path r thm00 .4 0",
+   "q00b2": "python one.py path r thm00 .4 2",
+   "q01a0": "python one.py path r bim02 .5 0",
+   "q01a2": "python one.py path r bim02 .5 2",
+   "q01b0": "python one.py path r bim02 .4 0",
+   "q01b2": "python one.py path r bim02 .4 2",
+   "q02a0": "python one.py path r rom01 .5 0",
+   "q02a2": "python one.py path r rom01 .5 2",
+   "q02b0": "python one.py path r rom01 .4 0",
+   "q02b2": "python one.py path r rom01 .4 2",
+   "q03a0": "python one.py path r fim00 .5 0",
+   "q03a2": "python one.py path r fim00 .5 2",
+   "q03b0": "python one.py path r fim00 .4 0",
+   "q03b2": "python one.py path r fim00 .4 2",
+   "q04a0": "python one.py path r bim03 .5 0",
+   "q04a2": "python one.py path r bim03 .5 2",
+   "q04b0": "python one.py path r bim03 .4 0",
+   "q04b2": "python one.py path r bim03 .4 2",
+   "q05a0": "python one.py path r fr01 .5 0",
+   "q05a2": "python one.py path r fr01 .5 2",
+   "q05b0": "python one.py path r fr01 .4 0",
+   "q05b2": "python one.py path r fr01 .4 2",
+   "q06a0": "python one.py path r fr04 .5 0",
+   "q06a2": "python one.py path r fr04 .5 2",
+   "q06b0": "python one.py path r fr04 .4 0",
+   "q06b2": "python one.py path r fr04 .4 2"
+  },
+  "files": [
+   "cases.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "mea.py",
+   "measure.py",
+   "mouth.py",
+   "one.py",
+   "ref.py",
+   "run_.py",
+   "shape.py",
+   "snap.py",
+   "vary.py",
+   "zmk.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fe249614b20fff697ae9b9ea11ad62518dbc8c9e82d57c26fd4967dd15a90411",
+   "seat_commit": "9792bc097de65afd9cd2ae66d3e1b38fc4273ba8",
+   "committed": "2026-12-26T06:14:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
