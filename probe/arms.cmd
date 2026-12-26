@@ -1,0 +1,36 @@
+vc00	mkdir -p out; python -W ignore p.py c00 h=2 m=2 tag=w; python -W ignore u.py c00 h=2 m=2 tag=w; python -W ignore p.py c01 h=2 m=2 tag=w; python -W ignore u.py c01 h=2 m=2 tag=w; python -W ignore p.py c02 h=2 m=2 tag=w; python -W ignore u.py c02 h=2 m=2 tag=w; python -W ignore p.py c03 h=2 m=2 tag=w; python -W ignore u.py c03 h=2 m=2 tag=w
+vc04	mkdir -p out; python -W ignore p.py c04 h=2 m=2 tag=w; python -W ignore u.py c04 h=2 m=2 tag=w; python -W ignore p.py c05 h=2 m=2 tag=w; python -W ignore u.py c05 h=2 m=2 tag=w; python -W ignore p.py c06 h=2 m=2 tag=w; python -W ignore u.py c06 h=2 m=2 tag=w; python -W ignore p.py c07 h=2 m=2 tag=w; python -W ignore u.py c07 h=2 m=2 tag=w
+vc08	mkdir -p out; python -W ignore p.py c08 h=2 m=2 tag=w; python -W ignore u.py c08 h=2 m=2 tag=w; python -W ignore p.py c09 h=2 m=2 tag=w; python -W ignore u.py c09 h=2 m=2 tag=w; python -W ignore p.py c10 h=2 m=2 tag=w; python -W ignore u.py c10 h=2 m=2 tag=w; python -W ignore p.py c11 h=2 m=2 tag=w; python -W ignore u.py c11 h=2 m=2 tag=w
+vc12	mkdir -p out; python -W ignore p.py c12 h=2 m=2 tag=w; python -W ignore u.py c12 h=2 m=2 tag=w; python -W ignore p.py c13 h=2 m=2 tag=w; python -W ignore u.py c13 h=2 m=2 tag=w; python -W ignore p.py c14 h=2 m=2 tag=w; python -W ignore u.py c14 h=2 m=2 tag=w; python -W ignore p.py c15 h=2 m=2 tag=w; python -W ignore u.py c15 h=2 m=2 tag=w
+vc16	mkdir -p out; python -W ignore p.py c16 h=2 m=2 tag=w; python -W ignore u.py c16 h=2 m=2 tag=w; python -W ignore p.py c17 h=2 m=2 tag=w; python -W ignore u.py c17 h=2 m=2 tag=w; python -W ignore p.py c18 h=2 m=2 tag=w; python -W ignore u.py c18 h=2 m=2 tag=w; python -W ignore p.py c19 h=2 m=2 tag=w; python -W ignore u.py c19 h=2 m=2 tag=w
+vc20	mkdir -p out; python -W ignore p.py c20 h=2 m=2 tag=w; python -W ignore u.py c20 h=2 m=2 tag=w; python -W ignore p.py c21 h=2 m=2 tag=w; python -W ignore u.py c21 h=2 m=2 tag=w; python -W ignore p.py c22 h=2 m=2 tag=w; python -W ignore u.py c22 h=2 m=2 tag=w; python -W ignore p.py c23 h=2 m=2 tag=w; python -W ignore u.py c23 h=2 m=2 tag=w
+vc24	mkdir -p out; python -W ignore p.py c24 h=2 m=2 tag=w; python -W ignore u.py c24 h=2 m=2 tag=w; python -W ignore p.py c25 h=2 m=2 tag=w; python -W ignore u.py c25 h=2 m=2 tag=w; python -W ignore p.py c26 h=2 m=2 tag=w; python -W ignore u.py c26 h=2 m=2 tag=w; python -W ignore p.py c27 h=2 m=2 tag=w; python -W ignore u.py c27 h=2 m=2 tag=w
+vc28	mkdir -p out; python -W ignore p.py c28 h=2 m=2 tag=w; python -W ignore u.py c28 h=2 m=2 tag=w; python -W ignore p.py c29 h=2 m=2 tag=w; python -W ignore u.py c29 h=2 m=2 tag=w; python -W ignore p.py c30 h=2 m=2 tag=w; python -W ignore u.py c30 h=2 m=2 tag=w; python -W ignore p.py c31 h=2 m=2 tag=w; python -W ignore u.py c31 h=2 m=2 tag=w
+vc32	mkdir -p out; python -W ignore p.py c32 h=2 m=2 tag=w; python -W ignore u.py c32 h=2 m=2 tag=w; python -W ignore p.py c33 h=2 m=2 tag=w; python -W ignore u.py c33 h=2 m=2 tag=w; python -W ignore p.py c34 h=2 m=2 tag=w; python -W ignore u.py c34 h=2 m=2 tag=w; python -W ignore p.py c35 h=2 m=2 tag=w; python -W ignore u.py c35 h=2 m=2 tag=w
+vc36	mkdir -p out; python -W ignore p.py c36 h=2 m=2 tag=w; python -W ignore u.py c36 h=2 m=2 tag=w; python -W ignore p.py c37 h=2 m=2 tag=w; python -W ignore u.py c37 h=2 m=2 tag=w; python -W ignore p.py c38 h=2 m=2 tag=w; python -W ignore u.py c38 h=2 m=2 tag=w; python -W ignore p.py c39 h=2 m=2 tag=w; python -W ignore u.py c39 h=2 m=2 tag=w
+vc40	mkdir -p out; python -W ignore p.py c40 h=2 m=2 tag=w; python -W ignore u.py c40 h=2 m=2 tag=w; python -W ignore p.py c41 h=2 m=2 tag=w; python -W ignore u.py c41 h=2 m=2 tag=w; python -W ignore p.py c42 h=2 m=2 tag=w; python -W ignore u.py c42 h=2 m=2 tag=w; python -W ignore p.py c43 h=2 m=2 tag=w; python -W ignore u.py c43 h=2 m=2 tag=w
+vc44	mkdir -p out; python -W ignore p.py c44 h=2 m=2 tag=w; python -W ignore u.py c44 h=2 m=2 tag=w; python -W ignore p.py c45 h=2 m=2 tag=w; python -W ignore u.py c45 h=2 m=2 tag=w; python -W ignore p.py c46 h=2 m=2 tag=w; python -W ignore u.py c46 h=2 m=2 tag=w; python -W ignore p.py c47 h=2 m=2 tag=w; python -W ignore u.py c47 h=2 m=2 tag=w
+vd00	mkdir -p out; python -W ignore p.py d00 h=2 m=2 tag=w; python -W ignore u.py d00 h=2 m=2 tag=w; python -W ignore p.py d01 h=2 m=2 tag=w; python -W ignore u.py d01 h=2 m=2 tag=w; python -W ignore p.py d02 h=2 m=2 tag=w; python -W ignore u.py d02 h=2 m=2 tag=w; python -W ignore p.py d03 h=2 m=2 tag=w; python -W ignore u.py d03 h=2 m=2 tag=w
+vd04	mkdir -p out; python -W ignore p.py d04 h=2 m=2 tag=w; python -W ignore u.py d04 h=2 m=2 tag=w; python -W ignore p.py d05 h=2 m=2 tag=w; python -W ignore u.py d05 h=2 m=2 tag=w; python -W ignore p.py d06 h=2 m=2 tag=w; python -W ignore u.py d06 h=2 m=2 tag=w; python -W ignore p.py d07 h=2 m=2 tag=w; python -W ignore u.py d07 h=2 m=2 tag=w
+vd08	mkdir -p out; python -W ignore p.py d08 h=2 m=2 tag=w; python -W ignore u.py d08 h=2 m=2 tag=w; python -W ignore p.py d09 h=2 m=2 tag=w; python -W ignore u.py d09 h=2 m=2 tag=w; python -W ignore p.py d10 h=2 m=2 tag=w; python -W ignore u.py d10 h=2 m=2 tag=w; python -W ignore p.py d11 h=2 m=2 tag=w; python -W ignore u.py d11 h=2 m=2 tag=w
+vd12	mkdir -p out; python -W ignore p.py d12 h=2 m=2 tag=w; python -W ignore u.py d12 h=2 m=2 tag=w; python -W ignore p.py d13 h=2 m=2 tag=w; python -W ignore u.py d13 h=2 m=2 tag=w; python -W ignore p.py d14 h=2 m=2 tag=w; python -W ignore u.py d14 h=2 m=2 tag=w; python -W ignore p.py d15 h=2 m=2 tag=w; python -W ignore u.py d15 h=2 m=2 tag=w
+vd16	mkdir -p out; python -W ignore p.py d16 h=2 m=2 tag=w; python -W ignore u.py d16 h=2 m=2 tag=w; python -W ignore p.py d17 h=2 m=2 tag=w; python -W ignore u.py d17 h=2 m=2 tag=w; python -W ignore p.py d18 h=2 m=2 tag=w; python -W ignore u.py d18 h=2 m=2 tag=w; python -W ignore p.py d19 h=2 m=2 tag=w; python -W ignore u.py d19 h=2 m=2 tag=w
+vd20	mkdir -p out; python -W ignore p.py d20 h=2 m=2 tag=w; python -W ignore u.py d20 h=2 m=2 tag=w; python -W ignore p.py d21 h=2 m=2 tag=w; python -W ignore u.py d21 h=2 m=2 tag=w; python -W ignore p.py d22 h=2 m=2 tag=w; python -W ignore u.py d22 h=2 m=2 tag=w; python -W ignore p.py d23 h=2 m=2 tag=w; python -W ignore u.py d23 h=2 m=2 tag=w
+fc06	mkdir -p out; python -W ignore p.py c06 m=6 tag=fi
+fc07	mkdir -p out; python -W ignore p.py c07 m=6 tag=fi
+fc08	mkdir -p out; python -W ignore p.py c08 m=6 tag=fi
+fc09	mkdir -p out; python -W ignore p.py c09 m=6 tag=fi
+fc10	mkdir -p out; python -W ignore p.py c10 m=6 tag=fi
+fc11	mkdir -p out; python -W ignore p.py c11 m=6 tag=fi
+fc36	mkdir -p out; python -W ignore p.py c36 m=6 tag=fi
+fc37	mkdir -p out; python -W ignore p.py c37 m=6 tag=fi
+fc38	mkdir -p out; python -W ignore p.py c38 m=6 tag=fi
+fc39	mkdir -p out; python -W ignore p.py c39 m=6 tag=fi
+fc40	mkdir -p out; python -W ignore p.py c40 m=6 tag=fi
+fc41	mkdir -p out; python -W ignore p.py c41 m=6 tag=fi
+fd06	mkdir -p out; python -W ignore p.py d06 m=6 tag=fi
+fd07	mkdir -p out; python -W ignore p.py d07 m=6 tag=fi
+fd08	mkdir -p out; python -W ignore p.py d08 m=6 tag=fi
+fd09	mkdir -p out; python -W ignore p.py d09 m=6 tag=fi
+fd10	mkdir -p out; python -W ignore p.py d10 m=6 tag=fi
+fd11	mkdir -p out; python -W ignore p.py d11 m=6 tag=fi
