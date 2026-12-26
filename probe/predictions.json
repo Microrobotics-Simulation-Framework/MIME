@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-26T16:28:05+00:00, committed before the probe ran: diag probe r5atv2-ref, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refrun",
+  "arms": {
+   "r5atv2-ref-a": "mkdir -p out && python films.py level 0.15,0.225",
+   "r5atv2-ref-b": "mkdir -p out && python films.py level 0.375,0.45",
+   "r5atv2-ref-c": "mkdir -p out && python films.py level 0.6,0.75",
+   "r5atv2-ref-d": "mkdir -p out && python films.py long 0.3,0.15",
+   "r5atv2-ref-e": "mkdir -p out && python films.py short 0.3,0.15"
+  },
+  "files": [
+   "fem.py",
+   "films.py",
+   "iface.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d460932a194ee825271e293ff3efd2d5590f99aff93dedf5491901c26ac1b26b",
+   "seat_commit": "58c7980a6de66d1664cbb669b03f3cc76c1080b4",
+   "committed": "2026-12-26T16:26:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
