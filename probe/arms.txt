@@ -1,0 +1,16 @@
+thin-25
+turned-25
+unlikeB-25
+unlikeA-25
+rigdisc-25
+bent-25
+steep-25
+bsheet-1
+bsheet-5
+btwo-1
+btwo-5
+bsheet-25
+btwo-25
+sq-5-hand
+sq-5-90
+sq-5-none
