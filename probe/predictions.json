@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-26T16:00:28+00:00, committed before the probe ran: diag probe r5qua-i, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "bh0": "python qs2.py n=8,12,16,24 kinds=0 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "sh0": "python qs2.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 kinds=0 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "bc0": "python qs2.py n=8,12,16,24 kinds=0 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "sc0": "python qs2.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 kinds=0 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "bh8": "python qs2.py n=8,12,16 kinds=8 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "sh8": "python qs2.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 kinds=8 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "bc8": "python qs2.py n=8,12,16 kinds=8 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "sc8": "python qs2.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 kinds=8 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "bh1": "python qs2.py n=8,12,16 kinds=1 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "sh1": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=1 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "bc1": "python qs2.py n=8,12,16 kinds=1 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "sc1": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=1 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "bh4": "python qs2.py n=6,8 kinds=4 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "sh4": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=4 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "bc4": "python qs2.py n=6,8 kinds=4 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "sc4": "python qs2.py n=4,8 'small={\"gap\":0.1}' gap=0.1 kinds=4 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "sh2": "python qs2.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 kinds=2 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "sc2": "python qs2.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 kinds=2 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "sh7": "python qs2.py n=4 'small={\"gap\":0.1}' gap=0.1 kinds=7 wall=harm ds=0 prof=1 arms=n,c tag=prof",
+   "sc7": "python qs2.py n=4 'small={\"gap\":0.1}' gap=0.1 kinds=7 wall=cut ds=0 prof=1 arms=n,c tag=prof",
+   "w0": "python qs2.py n=8,12,16 kinds=0 ds=0 prof=1 w=3 arms=n,c tag=prof",
+   "w8": "python qs2.py n=8,12 kinds=8 ds=0 prof=1 w=3 arms=n,c tag=prof",
+   "w1": "python qs2.py n=8,12 kinds=1 ds=0 prof=1 w=3 arms=n,c tag=prof",
+   "t0": "python qs2.py n=8,12,16 kinds=0 ds=0 prof=1 w=3 ang=45 arms=n,c tag=prof",
+   "t8": "python qs2.py n=8,12 kinds=8 ds=0 prof=1 w=3 ang=45 arms=n,c tag=prof"
+  },
+  "files": [
+   "geo2.py",
+   "qs2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d8e62440c934282479deacf4f234017cc236dcc09b7cf7c7078c1dd22fa3ab76",
+   "seat_commit": "3a7e4e6d6832119c038c3393f3006a2fb022abf3",
+   "committed": "2026-12-26T16:00:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
