@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-26T00:40:02+00:00, committed before the probe ran: diag probe r4seax-2a, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a1": "python -W ignore one.py out 20261,edges,1,-0.003,220",
+   "a5": "python -W ignore one.py out 20261,edges,5,0.0001,220",
+   "a9": "python -W ignore one.py out 20261,corner,3,-1e-06,220",
+   "a13": "python -W ignore one.py out 20261,chain,1,-0.003,220",
+   "a17": "python -W ignore one.py out 20261,chain,5,1e-06,220",
+   "a21": "python -W ignore one.py out 20261,eggs,3,-1e-06,220",
+   "a25": "python -W ignore one.py out 20261,piston,1,-0.003,220",
+   "a29": "python -W ignore one.py out 20261,piston,5,0.01,220",
+   "a33": "python -W ignore one.py out 20261,big,3,-1e-06,220",
+   "a37": "python -W ignore one.py out 20261,slit,1,-0.003,220",
+   "a41": "python -W ignore one.py out 20261,slit,5,0.0001,220",
+   "a45": "python -W ignore one.py out 20261,plug,3,-1e-06,220",
+   "a49": "python -W ignore one.py out 20261,hollow,1,-0.003,220",
+   "a53": "python -W ignore one.py out 20261,hollow,5,1e-05,220",
+   "a57": "python -W ignore one.py out 20261,edges+,11,0.001,220",
+   "a61": "python -W ignore one.py out 20261,corner+,11,0.0001,220",
+   "a65": "python -W ignore one.py out 20261,piston+,11,1e-05,220",
+   "a69": "python -W ignore one.py out 20261,slit+,11,1e-06,220",
+   "a73": "python -W ignore one.py out 20261,plug+,11,0.1,220",
+   "a77": "python -W ignore one.py out 20261,shaft,1,-0.1,220"
+  },
+  "files": [
+   "build.py",
+   "corners.py",
+   "geom.py",
+   "one.py",
+   "parts.py",
+   "rooms.py",
+   "truth.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "eb3c17c090d79ea58a990a69215f2ff6260ce44aeaca2cd2b46aaf4d2a05868b",
+   "seat_commit": "932154e2bcb3d950436f4f8e7899e5322b12040e",
+   "committed": "2026-12-26T00:38:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
