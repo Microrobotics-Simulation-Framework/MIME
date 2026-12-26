@@ -1,0 +1,52 @@
+[
+ {
+  "path": "geom.py",
+  "sha256_local": "102781ddafbff40078e3c6bcc170466680360711108715fb103e412735ff4781",
+  "sha256_copied": "102781ddafbff40078e3c6bcc170466680360711108715fb103e412735ff4781"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f",
+  "sha256_copied": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f"
+ },
+ {
+  "path": "near.py",
+  "sha256_local": "3aaa39349b9188a3ec3e7deabb6d6a58ea582672a55d2012d388f2f6cf4477a1",
+  "sha256_copied": "3aaa39349b9188a3ec3e7deabb6d6a58ea582672a55d2012d388f2f6cf4477a1"
+ },
+ {
+  "path": "ref_disc.json",
+  "sha256_local": "6ebe4d3be7ad11ee2436e952ff33ca5f85f296ce3e4c9ac209f6f29da4b6efb2",
+  "sha256_copied": "6ebe4d3be7ad11ee2436e952ff33ca5f85f296ce3e4c9ac209f6f29da4b6efb2"
+ },
+ {
+  "path": "ref_level.json",
+  "sha256_local": "2a5a924198759f834d5e73e6b6aab258b3f9350f4078487db0dfe09cd3ea106f",
+  "sha256_copied": "2a5a924198759f834d5e73e6b6aab258b3f9350f4078487db0dfe09cd3ea106f"
+ },
+ {
+  "path": "ref_tilt.json",
+  "sha256_local": "56a56935d2d6045b04624559533b43939046c989f465dfae4cf4669575190d3e",
+  "sha256_copied": "56a56935d2d6045b04624559533b43939046c989f465dfae4cf4669575190d3e"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "fbe4019549bbdc7df0e0277827c606089e4ebaf6cfa6d5467a7d395ad61dbfaf",
+  "sha256_copied": "fbe4019549bbdc7df0e0277827c606089e4ebaf6cfa6d5467a7d395ad61dbfaf"
+ },
+ {
+  "path": "t1.py",
+  "sha256_local": "c9227778d8e988e7091332b15b2553666fd4518393f4a638733a18388ad58647",
+  "sha256_copied": "c9227778d8e988e7091332b15b2553666fd4518393f4a638733a18388ad58647"
+ },
+ {
+  "path": "tab.py",
+  "sha256_local": "c46dcce9a9cef63290b1e46482d8b7a110468aee3a32e2d6e800d95c2e5f1581",
+  "sha256_copied": "c46dcce9a9cef63290b1e46482d8b7a110468aee3a32e2d6e800d95c2e5f1581"
+ },
+ {
+  "path": "vel.py",
+  "sha256_local": "d1187bd57f73c4175a488d4e4360aa4dcee482e165f6af899180a8742c72eccc",
+  "sha256_copied": "d1187bd57f73c4175a488d4e4360aa4dcee482e165f6af899180a8742c72eccc"
+ }
+]
