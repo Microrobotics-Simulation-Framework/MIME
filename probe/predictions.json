@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-26T19:15:49+00:00, committed before the probe ran: diag probe r5std-5, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5std_e_n0": "python s3.py n0.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=0 n=3",
+   "r5std_e_e0": "python s3.py e0.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=0 n=3 edge=1",
+   "r5std_e_p0": "python s3.py p0.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=0 n=3 edge=1 opt=pair",
+   "r5std_e_n1": "python s3.py n1.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=1 n=3",
+   "r5std_e_e1": "python s3.py e1.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=1 n=3 edge=1",
+   "r5std_e_p1": "python s3.py p1.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=1 n=3 edge=1 opt=pair",
+   "r5std_e_n2": "python s3.py n2.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=2 n=3",
+   "r5std_e_e2": "python s3.py e2.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=2 n=3 edge=1",
+   "r5std_e_p2": "python s3.py p2.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=2 n=3 edge=1 opt=pair",
+   "r5std_e_e1f": "python s3.py e1f.json L=4 bodies=2,2,.6,1,1,1,0,0 org=2,2,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=1 n=5 edge=1",
+   "r5std_e_L3": "python s3.py e3.json L=2 bodies=1,1,.35,.5,.5,.5,0,0 org=1,1,.05 rows=massi max=130 ek=1e-8 er=1e-8 cut=0 lev=3 n=3 edge=1"
+  },
+  "files": [
+   "f3.py",
+   "f4.py",
+   "s3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "78613f3e57c3b8ca9a9a711c539688e6bfb08fba8a9d79de6ab53d4c8273adcb",
+   "seat_commit": "2c923f8c83eeddab88cfe55531fc181912d8bd96",
+   "committed": "2026-12-26T19:15:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
