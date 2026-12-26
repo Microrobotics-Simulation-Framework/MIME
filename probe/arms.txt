@@ -1,0 +1,6 @@
+sq-1-hand
+sq-1-90
+sq-1-none
+sq-5-hand
+sq-5-90
+sq-5-none
