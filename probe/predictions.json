@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-26T13:16:35+00:00, committed before the probe ran: diag probe r5reqq-5, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub2",
+  "arms": {
+   "r5reqq_c1": "python e.py e1 c1.json 16 1",
+   "r5reqq_c4": "python e.py e4 c4.json 16 1",
+   "r5reqq_csp": "python sp.py csp.json 1",
+   "r5reqq_f1": "python e.py e1 f1.json 32 0",
+   "r5reqq_f4": "python e.py e4 f4.json 32 0",
+   "r5reqq_g1": "python e.py e1 g1.json 32 1",
+   "r5reqq_g4": "python e.py e4 g4.json 32 1",
+   "r5reqq_h1": "python e.py e1 h1.json 8 1"
+  },
+  "files": [
+   "e.py",
+   "sp.py",
+   "za.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1f4d155b636dab033531b5c3d5dbc01857f7fdd492ba5ea87852a0440ba98a8c",
+   "seat_commit": "93eca1f8382388803434fafdc5e89ec94cbfbebf",
+   "committed": "2026-12-26T13:16:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
