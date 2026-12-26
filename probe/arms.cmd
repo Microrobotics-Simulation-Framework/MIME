@@ -1,0 +1,5 @@
+fl	python -W ignore films.py out.json 'scene=level gaps=.001,.003,.01,.03,.1,.3,.5,.7,1,1.3,1.6,2,2.6' 'scene=level h=.5 gaps=.001,.003,.01,.03,.1,.3,.5,.7,1,1.3,1.6,2,2.6'
+ft	python -W ignore films.py out.json 'scene=tilt gaps=.001,.003,.01,.03,.1,.3,.5,.7,1,1.3,1.6,2,2.6' 'scene=tilt h=.5 gaps=.001,.003,.01,.03,.1,.3,.5,.7,1,1.3,1.6,2,2.6'
+fr	python -W ignore films.py out.json 'scene=round gaps=.01,.03,.1,.3,.5,.7,1,1.3,1.6,2,2.6' 'scene=round h=.5 gaps=.01,.03,.1,.3,.5,.7,1,1.3,1.6,2,2.6'
+fc	python -W ignore films.py out.json 'scene=round kind=C gaps=.3,.5,.7,1,1.3,2' 'scene=round kind=O gaps=.01,.03,.1,.3,.5,.7,1,1.3,2' 'scene=level kind=O gaps=.01,.03,.1,.3,.5,.7,1,1.3,2' 'scene=level kind=C gaps=.03,.1,.3,.5,.7,1,1.3,2'
+fq	python -W ignore films.py out.json 'scene=level h=.25 gaps=.3,.5,.7,1,1.3' 'scene=tilt h=.25 gaps=.3,.5,.7,1,1.3'
