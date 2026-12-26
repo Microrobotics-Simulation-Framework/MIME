@@ -1,0 +1,9 @@
+p00	python -W ignore shift.py p00.json form=today dir=.62,-.7846,0 weight=2000 k=0,1,2,3
+p04	python -W ignore shift.py p04.json form=today dir=.62,-.7846,0 weight=2000 k=4,5,6,7
+p08	python -W ignore shift.py p08.json form=today dir=.62,-.7846,0 weight=2000 k=8,9,10,11
+p12	python -W ignore shift.py p12.json form=today dir=.62,-.7846,0 weight=2000 k=12,13,14,15
+p16	python -W ignore shift.py p16.json form=today dir=.62,-.7846,0 weight=2000 k=16,17,18,19
+p20	python -W ignore shift.py p20.json form=today dir=.62,-.7846,0 weight=2000 k=20,21,22,23
+p24	python -W ignore shift.py p24.json form=today dir=.62,-.7846,0 weight=2000 k=24,25,26,27
+pf08	python -W ignore shift.py pf08.json form=today dir=.62,-.7846,0 weight=20 k=8,9,10,11
+pf12	python -W ignore shift.py pf12.json form=today dir=.62,-.7846,0 weight=20 k=12,13,14,15
