@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-26T07:20:09+00:00, committed before the probe ran: diag probe r4tie-5, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q0": "python platetie.py 0/20 nofine",
+   "q1": "python platetie.py 1/20 nofine",
+   "q2": "python platetie.py 2/20 nofine",
+   "q3": "python platetie.py 3/20 nofine",
+   "q4": "python platetie.py 4/20 nofine",
+   "q5": "python platetie.py 5/20 nofine",
+   "q6": "python platetie.py 6/20 nofine",
+   "q7": "python platetie.py 7/20 nofine",
+   "q8": "python platetie.py 8/20 nofine",
+   "q9": "python platetie.py 9/20 nofine",
+   "q10": "python platetie.py 10/20 nofine",
+   "q11": "python platetie.py 11/20 nofine",
+   "q12": "python platetie.py 12/20 nofine",
+   "q13": "python platetie.py 13/20 nofine",
+   "q14": "python platetie.py 14/20 nofine",
+   "q15": "python platetie.py 15/20 nofine",
+   "q16": "python platetie.py 16/20 nofine",
+   "q17": "python platetie.py 17/20 nofine",
+   "q18": "python platetie.py 18/20 nofine",
+   "q19": "python platetie.py 19/20 nofine"
+  },
+  "files": [
+   "gen.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "platetie.py",
+   "pqm.py",
+   "presentx.py",
+   "prx.py",
+   "resttie_.py",
+   "run.py",
+   "smoothtie.py",
+   "stepx.py",
+   "var.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6515c2172257e3d128cbd3396dbb241beb2b9119369c491d8c113f6812f67b04",
+   "seat_commit": "059ee84f355fdd504b1c0323b35107597a6154dc",
+   "committed": "2026-12-26T07:20:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
