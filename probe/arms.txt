@@ -1,0 +1,10 @@
+wa1
+wa6
+wa7
+wb1
+wb6
+wb7
+e31
+e31h
+e32
+e32h
