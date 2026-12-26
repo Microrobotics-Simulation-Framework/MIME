@@ -1,0 +1,16 @@
+r00	python zrun.py rest ref 1415035277 enr00,enr16,plr04,smr00,fir08,thr06,tir06 .5,.4
+r01	python zrun.py rest ref 1415035277 enr01,enr17,plr05,smr01,fir09,thr07,tir07 .5,.4
+r02	python zrun.py rest ref 1415035277 enr02,enr18,plr06,smr02,fir10,bir00,tir08 .5,.4
+r03	python zrun.py rest ref 1415035277 enr03,enr19,plr07,smr03,fir11,bir01,tir09 .5,.4
+r04	python zrun.py rest ref 1415035277 enr04,enr20,plr08,smr04,clr00,bir02,hor00 .5,.4
+r05	python zrun.py rest ref 1415035277 enr05,enr21,plr09,smr05,clr01,bir03,hor01 .5,.4
+r06	python zrun.py rest ref 1415035277 enr06,enr22,plr10,smr06,clr02,bir04,hor02 .5,.4
+r07	python zrun.py rest ref 1415035277 enr07,enr23,plr11,smr07,clr03,bir05,hor03 .5,.4
+r08	python zrun.py rest ref 1415035277 enr08,enr24,plr12,fir00,clr04,bir06,edr00 .5,.4
+r09	python zrun.py rest ref 1415035277 enr09,enr25,plr13,fir01,clr05,bir07,edr01 .5,.4
+r10	python zrun.py rest ref 1415035277 enr10,enr26,plr14,fir02,thr00,tir00,edr02 .5,.4
+r11	python zrun.py rest ref 1415035277 enr11,enr27,plr15,fir03,thr01,tir01,edr03 .5,.4
+r12	python zrun.py rest ref 1415035277 enr12,plr00,plr16,fir04,thr02,tir02,edr04 .5,.4
+r13	python zrun.py rest ref 1415035277 enr13,plr01,plr17,fir05,thr03,tir03,edr05 .5,.4
+r14	python zrun.py rest ref 1415035277 enr14,plr02,plr18,fir06,thr04,tir04 .5,.4
+r15	python zrun.py rest ref 1415035277 enr15,plr03,plr19,fir07,thr05,tir05 .5,.4
