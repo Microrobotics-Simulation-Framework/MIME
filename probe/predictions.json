@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-26T02:49:38+00:00, committed before the probe ran: diag probe r4kick-5r, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a00": "python run.py coder path 26122026 edm00 0.4 1 off",
+   "a01": "python run.py coder path 26122026 edm00 0.5 1 off",
+   "a02": "python run.py coder path 26122026 edm00 0.4 2 off",
+   "a03": "python run.py coder path 26122026 edm02 0.4 1 off",
+   "a04": "python run.py coder path 26122026 edm02 0.5 1 off",
+   "a05": "python run.py coder path 26122026 edm02 0.4 2 off",
+   "a06": "python run.py coder path 26122026 edm04 0.4 1 off",
+   "a07": "python run.py coder path 26122026 edm04 0.5 1 off",
+   "a08": "python run.py coder path 26122026 edm04 0.4 2 off",
+   "a09": "python run.py coder path 26122026 bim00 0.4 1 off",
+   "a10": "python run.py coder path 26122026 bim00 0.5 1 off",
+   "a11": "python run.py coder path 26122026 bim00 0.4 2 off",
+   "a12": "python run.py coder path 26122026 bim02 0.4 1 off",
+   "a13": "python run.py coder path 26122026 bim02 0.5 1 off",
+   "a14": "python run.py coder path 26122026 bim02 0.4 2 off",
+   "a15": "python run.py coder path 26122026 fim03 0.4 1 off",
+   "a16": "python run.py coder path 26122026 fim03 0.5 1 off",
+   "a17": "python run.py coder path 26122026 fim03 0.4 2 off",
+   "a18": "python run.py coder path 26122026 clm00 0.4 1 off",
+   "a19": "python run.py coder path 26122026 clm00 0.5 1 off",
+   "a20": "python run.py coder path 26122026 clm00 0.4 2 off",
+   "a21": "python run.py coder path 26122026 pom01 0.4 1 off",
+   "a22": "python run.py coder path 26122026 pom01 0.5 1 off",
+   "a23": "python run.py coder path 26122026 pom01 0.4 2 off"
+  },
+  "files": [
+   "coder.py",
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "measure.py",
+   "ref.py",
+   "run.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "986a223512ae1fe68c5552f1ca8aa74919c2c722e5c3418ac7804e6279a46e82",
+   "seat_commit": "3d99d3bb9fab46773b26e21269ea649783f98ced",
+   "committed": "2026-12-26T02:48:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
