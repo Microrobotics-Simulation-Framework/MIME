@@ -1,0 +1,12 @@
+r5zf_p2_03	python -W ignore sep.py o.json arm=P p=2 n=8,16,32 rho=.03 mxy=2 mz=3
+r5zf_pq2_03	python -W ignore sep.py o.json arm=Pq p=2 n=8,16,32 rho=.03 mxy=2 mz=3
+r5zf_p2_4	python -W ignore sep.py o.json arm=P p=2 n=8,16,32 rho=.4 mxy=2 mz=3
+r5zf_pq2_4	python -W ignore sep.py o.json arm=Pq p=2 n=8,16,32 rho=.4 mxy=2 mz=3
+r5zf_p2_8	python -W ignore sep.py o.json arm=P p=2 n=8,16,32 rho=.8 mxy=2 mz=3
+r5zf_pq2_8	python -W ignore sep.py o.json arm=Pq p=2 n=8,16,32 rho=.8 mxy=2 mz=3
+r5zf_p3_03	python -W ignore sep.py o.json arm=P p=3 n=8,16,32 rho=.03 mxy=2 mz=5
+r5zf_pq3_03	python -W ignore sep.py o.json arm=Pq p=3 n=8,16,32 rho=.03 mxy=2 mz=5
+r5zf_p3_4	python -W ignore sep.py o.json arm=P p=3 n=8,16,32 rho=.4 mxy=2 mz=5
+r5zf_pq3_4	python -W ignore sep.py o.json arm=Pq p=3 n=8,16,32 rho=.4 mxy=2 mz=5
+r5zf_p3_8	python -W ignore sep.py o.json arm=P p=3 n=8,16,32 rho=.8 mxy=2 mz=5
+r5zf_pq3_8	python -W ignore sep.py o.json arm=Pq p=3 n=8,16,32 rho=.8 mxy=2 mz=5
