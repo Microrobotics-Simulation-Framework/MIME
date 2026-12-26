@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-26T02:08:11+00:00, committed before the probe ran: diag probe r4p1sc-ur, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t1": "python run.py coder rest 3222077385 fx300,fx200,slr00 0.4,0.5 off"
+  },
+  "files": [
+   "att.py",
+   "cg0.py",
+   "cg1.py",
+   "cg2.py",
+   "cg4.py",
+   "cgk.py",
+   "codep.py",
+   "coder.py",
+   "fem.py",
+   "film.py",
+   "fref.py",
+   "gen.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pg.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "run.py",
+   "scn.py",
+   "shape.py",
+   "sl.py",
+   "slc.py",
+   "x3f.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f011d2238656864ccec5a010301b6ad38f5648074c940ee2ce80cd1b4b5d2a08",
+   "seat_commit": "d538550f849b828b6a5fdc8671e99039700dbf77",
+   "committed": "2026-12-26T02:03:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
