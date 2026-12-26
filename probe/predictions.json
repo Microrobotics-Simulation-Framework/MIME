@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-26T02:05:52+00:00, committed before the probe ran: diag probe r4half-o, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubf",
+  "arms": {
+   "r4half-oj10": "python fl.py oj10 case=joint b=0.2 G=30 L=12 rhob=2 g=0.5 Om=.2 wide=2.5 h=0.4 H=0.2 dt=.4 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800",
+   "r4half-ojl": "python fl.py ojl case=joint b=0.2 G=30 L=12 rhob=.3 g=1.6 Om=.2 wide=2.5 h=0.4 H=0.2 dt=.3 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800",
+   "r4half-ojs": "python fl.py ojs case=joint b=.2 w=.5 ratio=1e4 G=30 rhob=2 g=.3 L=12 Om=.2 wide=2.5 h=0.4 H=0.2 dt=.3 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800",
+   "r4half-osq": "python fl.py osq case=joint b=.2 G=6 rhob=2 g=.02 L=12 Om=.2 wide=2.5 h=0.4 H=0.2 gx=1 dt=.3 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800",
+   "r4half-otl": "python fl.py otl case=tail b=.2 G=150 rhob=.5 mu=.02 sw=.1 w=1 ex=1 h=0.4 H=0.2 dt=.4 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800",
+   "r4half-osw": "python fl.py osw case=swim b=.15 w=.4 ratio=1e4 G=30 rhob=1 tau=.05 per=1.6 Om=.2 h=0.3 H=0.15 dt=.3 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800",
+   "r4half-ob0": "python fl.py ob0 case=blob0 h=.5 H=.5 vs=3 dt=.4 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800",
+   "r4half-ob1": "python fl.py ob1 case=blob2 h=.5 H=.5 vs=3 dt=.4 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800",
+   "r4half-on0": "python fl.py on0 case=near0 h=.5 H=.5 soft=.5 vs=3 dt=.4 rg=3 guard=half per=0 acc=1e-2,2e-3 n=4 tmax=800"
+  },
+  "files": [
+   "cases.json",
+   "cs.py",
+   "fl.py",
+   "flu.py",
+   "geo.py",
+   "geo3.py",
+   "law.py",
+   "law7.py",
+   "sf.py",
+   "sf3.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ead85c3189d44e4c89411f06bf04cb7b389b4f95dd2ff3318c443ed4c6e4f512",
+   "seat_commit": "e0a9ae54f3aa84e40ac82673ffe3e7ce53f0e3b2",
+   "committed": "2026-12-26T02:05:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
