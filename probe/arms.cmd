@@ -1,0 +1,15 @@
+Ts1	python drv.py T s1 200 1 && python drv.py T s1 200 .7
+Ts2	python drv.py T s2 200 1 && python drv.py T s2 200 .7
+Ts3	python drv.py T s3 200 1 && python drv.py T s3 200 .7
+Ts4	python drv.py T s4 200 1 && python drv.py T s4 200 .7
+Ts5	python drv.py T s5 200 1 && python drv.py T s5 200 .7
+Ts6	python drv.py T s6 200 1 && python drv.py T s6 200 .7
+Ts7	python drv.py T s7 200 1 && python drv.py T s7 200 .7
+Ts8	python drv.py T s8 200 1 && python drv.py T s8 200 .7
+Ts9	python drv.py T s9 200 1 && python drv.py T s9 200 .7
+Ts10	python drv.py T s10 200 1 && python drv.py T s10 200 .7
+Ts11	python drv.py T s11 200 1 && python drv.py T s11 200 .7
+Ts12	python drv.py T s12 200 1 && python drv.py T s12 200 .7
+Ts13	python drv.py T s13 200 1 && python drv.py T s13 200 .7
+Ts14	python drv.py T s14 200 1 && python drv.py T s14 200 .7
+Tc1	python drv.py T c1 200 1 && python drv.py T c1 200 .7
