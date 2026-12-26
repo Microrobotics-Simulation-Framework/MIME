@@ -1,0 +1,13 @@
+r4halx-c00	python lo.py c00 cases=W0,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,W15,W16,W17,W18,W19 draw=0 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c01	python lo.py c01 cases=W0,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,W15,W16,W17,W18,W19 draw=1 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c02	python lo.py c02 cases=W0,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,W15,W16,W17,W18,W19 draw=2 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c03	python lo.py c03 cases=W0,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,W15,W16,W17,W18,W19 draw=3 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c04	python lo.py c04 cases=W0,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,W15,W16,W17,W18,W19 draw=4 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c05	python lo.py c05 cases=W0,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,W15,W16,W17,W18,W19 draw=5 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c06	python lo.py c06 cases=W0,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,W15,W16,W17,W18,W19 draw=6 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c07	python lo.py c07 cases=W0,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,W15,W16,W17,W18,W19 draw=7 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c08	python lo.py c08 cases=V0,V1,V2,V3,V4,V5,V6,V7,V8,V9,V10,V11,V12,V13,V14,V15,V16,V17,V18,V19,V20,V21,V22,V23 draw=0 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c09	python lo.py c09 cases=X0,X1,X2,X3,X4,X5,X6,X7,X8,X9,X10,X11,X12,X13,X14,X15,X16,X17,X18,X19,X20,X21,X22,X23 draw=0 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c10	python lo.py c10 cases=J0,J1,J2,J3,J4,J5,J6,J7,J8,J9,J10,J11,J12,J13,J14,J15 draw=0 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c11	python lo.py c11 cases=U0,U1,U2,U3,U4,U5,U6,U7,U8,U9,U10,U11,U12,U13,U14,U15,U16,U17 draw=0 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
+r4halx-c12	python lo.py c12 cases=B0,B1,B2,B3,B4,B5,B6,B7,B8,B9,B10,B11 draw=0 guard=wave,full acc=1e-2,1e-3 price=0 glob=0
