@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-26T14:07:26+00:00, committed before the probe ran: diag probe r5vor-4, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t6d-shear": "mkdir -p out && python -W ignore t6.py shear 1 > out/r.txt",
+   "t6d-rolls": "mkdir -p out && python -W ignore t6.py rolls 1 > out/r.txt",
+   "t6d-moving": "mkdir -p out && python -W ignore t6.py moving 1 > out/r.txt",
+   "t8r-f1b-4": "mkdir -p out && python -W ignore t8.py F1b 4 0 > out/r.txt",
+   "t8r-f3-4": "mkdir -p out && python -W ignore t8.py F3 4 0 > out/r.txt",
+   "t8r-f5s-4": "mkdir -p out && python -W ignore t8.py F5s 4 0 > out/r.txt",
+   "t8r-f1b-5": "mkdir -p out && python -W ignore t8.py F1b 5 0 > out/r.txt"
+  },
+  "files": [
+   "t6.py",
+   "t8.py",
+   "vor.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "38b7d52bf9cd94191bdd2467fce557cb59f7d74736084a7eb2d075c0e2499956",
+   "seat_commit": "ab4139e70cc1b08794b99a4d5028d9b78db0d622",
+   "committed": "2026-12-26T14:07:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
