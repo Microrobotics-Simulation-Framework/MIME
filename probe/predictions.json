@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-26T14:25:48+00:00, committed before the probe ran: diag probe r5aux-32, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5aux-a32": "python aux3.py 32 1 0 0 0 3000 > out/a32.jsonl",
+   "r5aux-b32": "python aux3.py 32 1 0 0 0.5 3000 > out/b32.jsonl",
+   "r5aux-c32": "python aux3.py 32 1 2 0 0.3 3000 > out/c32.jsonl",
+   "r5aux-d32": "python aux3.py 32 1 1 1 0.3 3000 > out/d32.jsonl"
+  },
+  "files": [
+   "aux3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "882a00ce0972e7efb4c0ea364bed5ce5dc6070b10e721cf6ee818b7dd101c0ce",
+   "seat_commit": "30e60b346d607c5b09bab39a71aaf37e5d774c46",
+   "committed": "2026-12-26T14:22:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
