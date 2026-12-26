@@ -1,0 +1,10 @@
+r0	python zrun.py path ref 11 bim00,thm03 .4
+r1	python zrun.py path ref 11 bim02,thm04 .4
+r2	python zrun.py path ref 11 bim03,thm05 .4
+r3	python zrun.py path ref 11 bim04,edm00 .4
+r4	python zrun.py path ref 11 bim06,edm01 .4
+r5	python zrun.py path ref 11 bim10,edm02 .4
+r6	python zrun.py path ref 11 bim14,fim00 .4
+r7	python zrun.py path ref 11 thm00,fim01 .4
+r8	python zrun.py path ref 11 thm01,clm00 .4
+r9	python zrun.py path ref 11 thm02,clm01 .4
