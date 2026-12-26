@@ -1,0 +1,6 @@
+r4half-k0p0
+r4half-k0p1
+r4half-k1p0
+r4half-k1p1
+r4half-c0p0
+r4half-c0p1
