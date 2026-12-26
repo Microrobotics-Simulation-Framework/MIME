@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-26T00:53:22+00:00, committed before the probe ran: diag probe r4dist-f, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f0": "RULE=quick python run.py out f00; RULE=true python run.py out f00; RULE=quick python run.py out t06; RULE=true python run.py out t06; RULE=quick python run.py out f12; RULE=true python run.py out f12; RULE=quick python run.py out t18; RULE=true python run.py out t18; RULE=quick python run.py out f24; RULE=true python run.py out f24; RULE=quick python run.py out b30; RULE=true python run.py out b30; RULE=quick python run.py out oldr10; RULE=true python run.py out oldr10",
+   "f1": "RULE=quick python run.py out l01; RULE=true python run.py out l01; RULE=quick python run.py out t07; RULE=true python run.py out t07; RULE=quick python run.py out l13; RULE=true python run.py out l13; RULE=quick python run.py out t19; RULE=true python run.py out t19; RULE=quick python run.py out l25; RULE=true python run.py out l25; RULE=quick python run.py out b31; RULE=true python run.py out b31",
+   "f2": "RULE=quick python run.py out t02; RULE=true python run.py out t02; RULE=quick python run.py out f08; RULE=true python run.py out f08; RULE=quick python run.py out t14; RULE=true python run.py out t14; RULE=quick python run.py out f20; RULE=true python run.py out f20; RULE=quick python run.py out t26; RULE=true python run.py out t26; RULE=quick python run.py out oldk00; RULE=true python run.py out oldk00",
+   "f3": "RULE=quick python run.py out t03; RULE=true python run.py out t03; RULE=quick python run.py out l09; RULE=true python run.py out l09; RULE=quick python run.py out t15; RULE=true python run.py out t15; RULE=quick python run.py out l21; RULE=true python run.py out l21; RULE=quick python run.py out t27; RULE=true python run.py out t27; RULE=quick python run.py out oldk01; RULE=true python run.py out oldk01",
+   "f4": "RULE=quick python run.py out f04; RULE=true python run.py out f04; RULE=quick python run.py out t10; RULE=true python run.py out t10; RULE=quick python run.py out f16; RULE=true python run.py out f16; RULE=quick python run.py out t22; RULE=true python run.py out t22; RULE=quick python run.py out b28; RULE=true python run.py out b28; RULE=quick python run.py out oldk02; RULE=true python run.py out oldk02",
+   "f5": "RULE=quick python run.py out l05; RULE=true python run.py out l05; RULE=quick python run.py out t11; RULE=true python run.py out t11; RULE=quick python run.py out l17; RULE=true python run.py out l17; RULE=quick python run.py out t23; RULE=true python run.py out t23; RULE=quick python run.py out b29; RULE=true python run.py out b29; RULE=quick python run.py out oldr09; RULE=true python run.py out oldr09"
+  },
+  "files": [
+   "block.py",
+   "corr.py",
+   "dd.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geom.py",
+   "gmap.py",
+   "graph.py",
+   "gwdisc.py",
+   "jl.py",
+   "levels.py",
+   "loop.py",
+   "own.py",
+   "own2.py",
+   "own3.py",
+   "parts.py",
+   "poses.json",
+   "ref.py",
+   "run.py",
+   "slots.py",
+   "space.py",
+   "two.py",
+   "wslots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "028e53595f28dac4d3f0b858af7ffc7546b2fd0bb7db0a6ca66007d01dc66ea9",
+   "seat_commit": "8bea854d7814e5191f0928bb78e38f295468d8bc",
+   "committed": "2026-12-26T00:46:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
