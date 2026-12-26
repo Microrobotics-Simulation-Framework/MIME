@@ -1,0 +1,12 @@
+f0	CAP=1000 python sw.py o.jsonl M30 0:1:2:65,0:.5:2:65,0:.25:1:33
+f1	CAP=1000 python sw.py o.jsonl M30 1:1:2:65,1:.5:2:65,1:.25:1:33
+f2	CAP=1000 python sw.py o.jsonl M30 2:1:2:65,2:.5:2:65,2:.25:1:33
+f3	CAP=1000 python sw.py o.jsonl M30 3:1:2:65,3:.5:2:65,3:.25:1:33
+f4	CAP=1000 python sw.py o.jsonl M30 4:1:2:65,4:.5:2:65,4:.25:1:33
+f5	CAP=1000 python sw.py o.jsonl M30 5:1:2:65,5:.5:2:65,5:.25:1:33
+f6	CAP=1000 python sw.py o.jsonl M30 6:1:2:65,6:.5:2:65,6:.25:1:33
+f7	CAP=1000 python sw.py o.jsonl M30 7:1:2:65,7:.5:2:65,7:.25:1:33
+f8	CAP=1000 python sw.py o.jsonl M30 8:1:2:65,8:.5:2:65,8:.25:1:33
+f9	CAP=1000 python sw.py o.jsonl M30 9:1:2:65,9:.5:2:65,9:.25:1:33
+f10	CAP=1000 python sw.py o.jsonl M30 10:1:2:65,10:.5:2:65,10:.25:1:33
+f11	CAP=1000 python sw.py o.jsonl M30 11:1:2:65,11:.5:2:65,11:.25:1:33
