@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-26T14:30:20+00:00, committed before the probe ran: diag probe r5reqq-8, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "r5reqq_xM": "python fm.py cross xM.json 8 M",
+   "r5reqq_xY": "python fm.py cross xY.json 8 Y",
+   "r5reqq_xT": "python fm.py cross xT.json 8 T"
+  },
+  "files": [
+   "fm.py",
+   "kx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4ca8d98b36976302a7e97825e8cfd468a7a664fdd4891ba628b58b7cefb673ab",
+   "seat_commit": "8701344d9fe2c2925a9171e662298d67966180ea",
+   "committed": "2026-12-26T14:29:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
