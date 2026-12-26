@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-26T01:07:04+00:00, committed before the probe ran: diag probe r4seax-n, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "n0cm2": "python -W ignore move.py out 0 c-2",
+   "n0cm1": "python -W ignore move.py out 0 c-1",
+   "n0c0": "python -W ignore move.py out 0 c0",
+   "n0c1": "python -W ignore move.py out 0 c1",
+   "n0c5": "python -W ignore move.py out 0 c5",
+   "n0om1": "python -W ignore move.py out 0 o-1",
+   "n0o0": "python -W ignore move.py out 0 o0",
+   "n0o1": "python -W ignore move.py out 0 o1",
+   "n0cm1em4": "python -W ignore move.py out 0 c-1e-4",
+   "n0c1em4": "python -W ignore move.py out 0 c1e-4",
+   "n0om1em4": "python -W ignore move.py out 0 o-1e-4",
+   "n0o1em4": "python -W ignore move.py out 0 o1e-4",
+   "n0cm1em9": "python -W ignore move.py out 0 c-1e-9",
+   "n0c1em9": "python -W ignore move.py out 0 c1e-9",
+   "n0om1em9": "python -W ignore move.py out 0 o-1e-9",
+   "n0o1em9": "python -W ignore move.py out 0 o1e-9",
+   "n1cm1": "python -W ignore move.py out 1 c-1",
+   "n1c0": "python -W ignore move.py out 1 c0",
+   "n1om1": "python -W ignore move.py out 1 o-1",
+   "n1o0": "python -W ignore move.py out 1 o0"
+  },
+  "files": [
+   "build.py",
+   "corners.py",
+   "geom.py",
+   "move.py",
+   "one.py",
+   "parts.py",
+   "rooms.py",
+   "truth.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "cd0047aed8d642f0c6873dbf774071a575fac43a5ab81bf4db2359d32300255e",
+   "seat_commit": "1c0cb5a1bf14fe7f5af8ecd62246131436bfce66",
+   "committed": "2026-12-26T01:07:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
