@@ -1,0 +1,3 @@
+m1	python -W ignore fe.py ./ sheet_1_.02_1 && python -W ignore go.py o.jsonl ./ 'P sheet_1_.02_1 1 0 4 / Z sheet_1_.02_1 1 0 4 / Z sheet_1_.02_1 .5 0 4 / P sheet_1_.02_1 .5 0 4 / P sheet_1_.02_1 1 0 1 / Z sheet_1_.02_1 1 0 1'
+m2	python -W ignore fe.py ./ sheet_.2_.02_1 && python -W ignore go.py o.jsonl ./ 'P sheet_.2_.02_1 1 0 4 / Z sheet_.2_.02_1 1 0 4 / Z sheet_.2_.02_1 .5 0 4 / P sheet_.2_.02_1 .5 0 4 / P sheet_.2_.02_1 1 0 1 / Z sheet_.2_.02_1 1 0 1'
+m3	python -W ignore fe.py ./ sheet_.05_.02_1 && python -W ignore go.py o.jsonl ./ 'P sheet_.05_.02_1 1 0 4 / Z sheet_.05_.02_1 1 0 4 / Z sheet_.05_.02_1 .5 0 4 / P sheet_.05_.02_1 .5 0 4 / P sheet_.05_.02_1 1 0 1 / Z sheet_.05_.02_1 1 0 1'
