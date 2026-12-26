@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-26T01:43:25+00:00, committed before the probe ran: diag probe r4spsc-k, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "k0": "mkdir -p out && python lb.py out/r.jsonl push.json pdisc0 N=256 ul=.05 && python lb.py out/r.jsonl push.json pdisc0 N=512 ul=.05 && python lb.py out/r.jsonl push.json pdisc0 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pdisc1 N=256 ul=.05 && python lb.py out/r.jsonl push.json pdisc1 N=512 ul=.05 && python lb.py out/r.jsonl push.json pdisc1 N=768 ul=.05",
+   "k1": "mkdir -p out && python lb.py out/r.jsonl push.json pdisc2 N=256 ul=.05 && python lb.py out/r.jsonl push.json pdisc2 N=512 ul=.05 && python lb.py out/r.jsonl push.json pdisc2 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pdisc3 N=256 ul=.05 && python lb.py out/r.jsonl push.json pdisc3 N=512 ul=.05 && python lb.py out/r.jsonl push.json pdisc3 N=768 ul=.05",
+   "k2": "mkdir -p out && python lb.py out/r.jsonl push.json pbox0 N=256 ul=.05 && python lb.py out/r.jsonl push.json pbox0 N=512 ul=.05 && python lb.py out/r.jsonl push.json pbox0 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pbox1 N=256 ul=.05 && python lb.py out/r.jsonl push.json pbox1 N=512 ul=.05 && python lb.py out/r.jsonl push.json pbox1 N=768 ul=.05",
+   "k3": "mkdir -p out && python lb.py out/r.jsonl push.json pbox2 N=256 ul=.05 && python lb.py out/r.jsonl push.json pbox2 N=512 ul=.05 && python lb.py out/r.jsonl push.json pbox2 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pbox3 N=256 ul=.05 && python lb.py out/r.jsonl push.json pbox3 N=512 ul=.05 && python lb.py out/r.jsonl push.json pbox3 N=768 ul=.05",
+   "k4": "mkdir -p out && python lb.py out/r.jsonl push.json pwedge0 N=256 ul=.05 && python lb.py out/r.jsonl push.json pwedge0 N=512 ul=.05 && python lb.py out/r.jsonl push.json pwedge0 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pwedge1 N=256 ul=.05 && python lb.py out/r.jsonl push.json pwedge1 N=512 ul=.05 && python lb.py out/r.jsonl push.json pwedge1 N=768 ul=.05",
+   "k5": "mkdir -p out && python lb.py out/r.jsonl push.json pwedge2 N=256 ul=.05 && python lb.py out/r.jsonl push.json pwedge2 N=512 ul=.05 && python lb.py out/r.jsonl push.json pwedge2 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pwedge3 N=256 ul=.05 && python lb.py out/r.jsonl push.json pwedge3 N=512 ul=.05 && python lb.py out/r.jsonl push.json pwedge3 N=768 ul=.05",
+   "k6": "mkdir -p out && python lb.py out/r.jsonl push.json pplate0 N=256 ul=.05 && python lb.py out/r.jsonl push.json pplate0 N=512 ul=.05 && python lb.py out/r.jsonl push.json pplate0 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pplate1 N=256 ul=.05 && python lb.py out/r.jsonl push.json pplate1 N=512 ul=.05 && python lb.py out/r.jsonl push.json pplate1 N=768 ul=.05",
+   "k7": "mkdir -p out && python lb.py out/r.jsonl push.json pplate2 N=256 ul=.05 && python lb.py out/r.jsonl push.json pplate2 N=512 ul=.05 && python lb.py out/r.jsonl push.json pplate2 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json ptwo0 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptwo0 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptwo0 N=768 ul=.05",
+   "k8": "mkdir -p out && python lb.py out/r.jsonl push.json ptwo1 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptwo1 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptwo1 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json ptwo2 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptwo2 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptwo2 N=768 ul=.05",
+   "k9": "mkdir -p out && python lb.py out/r.jsonl push.json ptwo3 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptwo3 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptwo3 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pwall0 N=256 ul=.05 && python lb.py out/r.jsonl push.json pwall0 N=512 ul=.05 && python lb.py out/r.jsonl push.json pwall0 N=768 ul=.05",
+   "k10": "mkdir -p out && python lb.py out/r.jsonl push.json pwall1 N=256 ul=.05 && python lb.py out/r.jsonl push.json pwall1 N=512 ul=.05 && python lb.py out/r.jsonl push.json pwall1 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json pwall2 N=256 ul=.05 && python lb.py out/r.jsonl push.json pwall2 N=512 ul=.05 && python lb.py out/r.jsonl push.json pwall2 N=768 ul=.05",
+   "k11": "mkdir -p out && python lb.py out/r.jsonl push.json pwall3 N=256 ul=.05 && python lb.py out/r.jsonl push.json pwall3 N=512 ul=.05 && python lb.py out/r.jsonl push.json pwall3 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json ptiny0 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptiny0 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptiny0 N=768 ul=.05",
+   "k12": "mkdir -p out && python lb.py out/r.jsonl push.json ptiny1 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptiny1 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptiny1 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json ptiny2 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptiny2 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptiny2 N=768 ul=.05",
+   "k13": "mkdir -p out && python lb.py out/r.jsonl push.json ptiny3 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptiny3 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptiny3 N=768 ul=.05 && mkdir -p out && python lb.py out/r.jsonl push.json ptiny4 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptiny4 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptiny4 N=768 ul=.05",
+   "k14": "mkdir -p out && python lb.py out/r.jsonl push.json ptiny5 N=256 ul=.05 && python lb.py out/r.jsonl push.json ptiny5 N=512 ul=.05 && python lb.py out/r.jsonl push.json ptiny5 N=768 ul=.05"
+  },
+  "files": [
+   "cases.json",
+   "lb.py",
+   "order.json",
+   "push.json",
+   "sharp.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fac3c115ff0c6616cf6995ddc63f8e891014c39783ca82b498a855f8be07e99c",
+   "seat_commit": "a7934d41d5266d55b9458f506194d1b4a9f64d55",
+   "committed": "2026-12-26T01:41:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
