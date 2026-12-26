@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-26T06:38:04+00:00, committed before the probe ran: diag probe r4grad-s2, 32 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "s-ring2-20f-a": "python gr.py kind=ring2 n=20 gap=0.05 modes=full pt=3 only=base,E0,E4,EJ4,ML4w",
+   "s-ring2-20f-b": "python gr.py kind=ring2 n=20 gap=0.05 modes=full pt=3 only=ML4,ML3,ML2,W4,W4s,E4c4,E4c8",
+   "s-ring2-20f-mg4": "python gr.py kind=ring2 n=20 gap=0.05 modes=full pt=3 only=MG4",
+   "s-ring2-20f-mg2": "python gr.py kind=ring2 n=20 gap=0.05 modes=full pt=3 only=MG2",
+   "s-ring2-24f-a": "python gr.py kind=ring2 n=24 gap=0.05 modes=full pt=3 only=base,E0,E4,EJ4,ML4w",
+   "s-ring2-24f-b": "python gr.py kind=ring2 n=24 gap=0.05 modes=full pt=3 only=ML4,ML3,ML2,W4,W4s,E4c4,E4c8",
+   "s-ring2-24f-mg4": "python gr.py kind=ring2 n=24 gap=0.05 modes=full pt=3 only=MG4",
+   "s-ring2-24f-mg2": "python gr.py kind=ring2 n=24 gap=0.05 modes=full pt=3 only=MG2",
+   "s-ring2-20p-a": "python gr.py kind=ring2 n=20 gap=0.05 modes=full-phi pt=3 only=base,E0,E4,EJ4,ML4w",
+   "s-ring2-20p-b": "python gr.py kind=ring2 n=20 gap=0.05 modes=full-phi pt=3 only=ML4,ML3,ML2,W4,W4s,E4c4,E4c8",
+   "s-ring2-20p-mg4f": "python gr.py kind=ring2 n=20 gap=0.05 modes=full-phi pt=3 only=MG4f",
+   "s-ring2-20p-mg2f": "python gr.py kind=ring2 n=20 gap=0.05 modes=full-phi pt=3 only=MG2f",
+   "s-ring2-24p-a": "python gr.py kind=ring2 n=24 gap=0.05 modes=full-phi pt=3 only=base,E0,E4,EJ4,ML4w",
+   "s-ring2-24p-b": "python gr.py kind=ring2 n=24 gap=0.05 modes=full-phi pt=3 only=ML4,ML3,ML2,W4,W4s,E4c4,E4c8",
+   "s-ring2-24p-mg4f": "python gr.py kind=ring2 n=24 gap=0.05 modes=full-phi pt=3 only=MG4f",
+   "s-ring2-24p-mg2f": "python gr.py kind=ring2 n=24 gap=0.05 modes=full-phi pt=3 only=MG2f",
+   "s-two-20f-a": "python gr.py kind=two n=20 gap=0.05 modes=full pt=3 only=base,E0,E4,EJ4,ML4w",
+   "s-two-20f-b": "python gr.py kind=two n=20 gap=0.05 modes=full pt=3 only=ML4,ML3,ML2,W4,W4s,E4c4,E4c8",
+   "s-two-20f-mg4": "python gr.py kind=two n=20 gap=0.05 modes=full pt=3 only=MG4",
+   "s-two-20f-mg2": "python gr.py kind=two n=20 gap=0.05 modes=full pt=3 only=MG2",
+   "s-two-24f-a": "python gr.py kind=two n=24 gap=0.05 modes=full pt=3 only=base,E0,E4,EJ4,ML4w",
+   "s-two-24f-b": "python gr.py kind=two n=24 gap=0.05 modes=full pt=3 only=ML4,ML3,ML2,W4,W4s,E4c4,E4c8",
+   "s-two-24f-mg4": "python gr.py kind=two n=24 gap=0.05 modes=full pt=3 only=MG4",
+   "s-two-24f-mg2": "python gr.py kind=two n=24 gap=0.05 modes=full pt=3 only=MG2",
+   "s-two-20p-a": "python gr.py kind=two n=20 gap=0.05 modes=full-phi pt=3 only=base,E0,E4,EJ4,ML4w",
+   "s-two-20p-b": "python gr.py kind=two n=20 gap=0.05 modes=full-phi pt=3 only=ML4,ML3,ML2,W4,W4s,E4c4,E4c8",
+   "s-two-20p-mg4f": "python gr.py kind=two n=20 gap=0.05 modes=full-phi pt=3 only=MG4f",
+   "s-two-20p-mg2f": "python gr.py kind=two n=20 gap=0.05 modes=full-phi pt=3 only=MG2f",
+   "s-two-24p-a": "python gr.py kind=two n=24 gap=0.05 modes=full-phi pt=3 only=base,E0,E4,EJ4,ML4w",
+   "s-two-24p-b": "python gr.py kind=two n=24 gap=0.05 modes=full-phi pt=3 only=ML4,ML3,ML2,W4,W4s,E4c4,E4c8",
+   "s-two-24p-mg4f": "python gr.py kind=two n=24 gap=0.05 modes=full-phi pt=3 only=MG4f",
+   "s-two-24p-mg2f": "python gr.py kind=two n=24 gap=0.05 modes=full-phi pt=3 only=MG2f"
+  },
+  "files": [
+   "gr.py",
+   "nx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6a10cfcfe0a5696097c648c7d0f7409d13243e0f8ddccf328a90d5a1fd290d69",
+   "seat_commit": "f7146d95384b49f43e54ec003ae89bf61c742e83",
+   "committed": "2026-12-26T06:29:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
