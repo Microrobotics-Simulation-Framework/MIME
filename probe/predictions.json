@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-26T00:45:17+00:00, committed before the probe ran: diag probe r4slsc-t, 28 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "S3_t0": "python third.py S3_t0.json S3:0.07143:0.08:.01",
+   "S3_t1": "python third.py S3_t1.json S3:0.042858:0.04:.005",
+   "S0_t0": "python third.py S0_t0.json S0:0.1:0.08:.01",
+   "S0_t1": "python third.py S0_t1.json S0:0.06:0.04:.005",
+   "S4_t0": "python third.py S4_t0.json S4:0.05:0.08:.01",
+   "S4_t1": "python third.py S4_t1.json S4:0.03:0.04:.005",
+   "C0_t0": "python third.py C0_t0.json C0:0.1:0.08:.01",
+   "C0_t1": "python third.py C0_t1.json C0:0.06:0.04:.005",
+   "C1_t0": "python third.py C1_t0.json C1:0.1:0.08:.01",
+   "C1_t1": "python third.py C1_t1.json C1:0.06:0.04:.005",
+   "J0_t0": "python third.py J0_t0.json J0:0.1:0.08:.01",
+   "J0_t1": "python third.py J0_t1.json J0:0.06:0.04:.005",
+   "J2_t0": "python third.py J2_t0.json J2:0.05:0.08:.01",
+   "J2_t1": "python third.py J2_t1.json J2:0.03:0.04:.005",
+   "T0_t0": "python third.py T0_t0.json T0:0.1:0.08:.01",
+   "T0_t1": "python third.py T0_t1.json T0:0.06:0.04:.005",
+   "T2_t0": "python third.py T2_t0.json T2:0.05:0.08:.01",
+   "T2_t1": "python third.py T2_t1.json T2:0.03:0.04:.005",
+   "X0_t0": "python third.py X0_t0.json X0:0.05:0.08:.01",
+   "X0_t1": "python third.py X0_t1.json X0:0.03:0.04:.005",
+   "M0_t0": "python third.py M0_t0.json M0:0.083335:0.08:.01",
+   "M0_t1": "python third.py M0_t1.json M0:0.050001:0.04:.005",
+   "S3_q0": "python fit.py S3_q0.json S3:1:.01",
+   "S3_q1": "python fit.py S3_q1.json S3:.7:.005",
+   "C0_q0": "python fit.py C0_q0.json C0:1:.01",
+   "C0_q1": "python fit.py C0_q1.json C0:.7:.005",
+   "X0_q0": "python fit.py X0_q0.json X0:1:.01",
+   "X0_q1": "python fit.py X0_q1.json X0:.7:.005"
+  },
+  "files": [
+   "cas.py",
+   "cases.json",
+   "fit.py",
+   "ref.py",
+   "shapes.py",
+   "third.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "11e5efcec23dcb8791ef912b47e31f21270aca347c68de76a11ab6aebd3a91ff",
+   "seat_commit": "7d080b3127d94245d05725578f0c9b3442d0c4c1",
+   "committed": "2026-12-26T00:44:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
