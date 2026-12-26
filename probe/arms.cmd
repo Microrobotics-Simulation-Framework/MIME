@@ -1,0 +1,12 @@
+g00	python runm.py tir02,tir07x,tir19x,slr02,thr06,ror01,mar04 base,mouth
+g01	python runm.py tir06,tir08x,tir20x,slr04,clr00,ror02,mar06 base,mouth
+g02	python runm.py tir07,tir09x,tir21x,slr06,clr01,ror04,slr00x base,mouth
+g03	python runm.py tir08,tir10x,tir22x,edr00,clr02,ror06,slr01x base,mouth
+g04	python runm.py tir10,tir11x,tir23x,edr01,clr04,por00,slr02x base,mouth
+g05	python runm.py tir14,tir12x,fir00,edr02,clr06,por01,slr03x base,mouth
+g06	python runm.py tir00x,tir13x,fir01,edr04,bir00,por02,slr04x base,mouth
+g07	python runm.py tir01x,tir14x,fir02,edr06,bir01,por04,slr05x base,mouth
+g08	python runm.py tir02x,tir15x,fir04,thr00,bir02,por06 base,mouth
+g09	python runm.py tir04x,tir16x,fir06,thr01,bir04,mar00 base,mouth
+g10	python runm.py tir05x,tir17x,slr00,thr02,bir06,mar01 base,mouth
+g11	python runm.py tir06x,tir18x,slr01,thr04,ror00,mar02 base,mouth
