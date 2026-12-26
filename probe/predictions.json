@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-26T06:56:59+00:00, committed before the probe ran: diag probe r4tie-4, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p0": "python platetie.py 0/10",
+   "p1": "python platetie.py 1/10",
+   "p2": "python platetie.py 2/10",
+   "p3": "python platetie.py 3/10",
+   "p4": "python platetie.py 4/10",
+   "p5": "python platetie.py 5/10",
+   "p6": "python platetie.py 6/10",
+   "p7": "python platetie.py 7/10",
+   "p8": "python platetie.py 8/10",
+   "p9": "python platetie.py 9/10"
+  },
+  "files": [
+   "gen.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "platetie.py",
+   "pqm.py",
+   "presentx.py",
+   "prx.py",
+   "resttie_.py",
+   "run.py",
+   "smoothtie.py",
+   "stepx.py",
+   "var.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "86666a7deb6edd664f9b73210064470a1223a0ef7429ae6e117dc90030ff14b3",
+   "seat_commit": "6dd9160224159d1a243517b497bd404b552a7c33",
+   "committed": "2026-12-26T06:56:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
