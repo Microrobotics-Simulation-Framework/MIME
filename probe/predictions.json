@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-26T03:23:27+00:00, committed before the probe ran: diag probe r4halx-n, 27 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4halx-n00": "python lo.py n00 cases=B6,J4,C6,B23,C10,C15 draw=0 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n01": "python lo.py n01 cases=B11,J6,B15,B10,C3,C5 draw=0 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n02": "python lo.py n02 cases=B2,B9,B21,C0,L4,B20 draw=0 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n03": "python lo.py n03 cases=B22,V11 draw=0 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n04": "python lo.py n04 cases=B6,F14,C4,W10,J8,V31 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n05": "python lo.py n05 cases=F11,Y10,J4,C6,V19,V18 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n06": "python lo.py n06 cases=J0,B23,L6,J5,C12,C10 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n07": "python lo.py n07 cases=C15,Z4,V23,B11,J6,B15 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n08": "python lo.py n08 cases=L10,F9,B10,B13,C3,C14 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n09": "python lo.py n09 cases=C2,C5,B2,C11,V10,B17 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n10": "python lo.py n10 cases=B9,J2,B21,V30,B4,C0 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n11": "python lo.py n11 cases=L4,C8,B20,B22,V11,V27 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n12": "python lo.py n12 cases=F12,C9 draw=0 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n13": "python lo.py n13 cases=Y4,B6,X22,V3,C4,X11 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n14": "python lo.py n14 cases=J12,V31,Y10,J4,B18,C6 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n15": "python lo.py n15 cases=V19,J0,B23,B1,L9,J1 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n16": "python lo.py n16 cases=J5,C12,C10,C15,V15,J10 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n17": "python lo.py n17 cases=B8,B14,J9,L10,J15,B10 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n18": "python lo.py n18 cases=B13,C3,C14,C2,C5,B2 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n19": "python lo.py n19 cases=C11,C13,Z5,B17,X4,B21 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n20": "python lo.py n20 cases=B4,B7,C0,L4,C8,B20 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n21": "python lo.py n21 cases=B22,C1,B19,V27,F12,C9 draw=1 acc=0.001 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n22": "python lo.py n22 cases=B6,X22,V3,C4,B18,C6 draw=1 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n23": "python lo.py n23 cases=V19,B23,B1,J1,C12,C10 draw=1 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n24": "python lo.py n24 cases=B8,B14,J15,B10,B13,C3 draw=1 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n25": "python lo.py n25 cases=C14,B2,C11,B17,B21,B4 draw=1 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000",
+   "r4halx-n26": "python lo.py n26 cases=B7,C0,B20,B22,B19 draw=1 acc=0.01 guard=wave budget=3000000 tmax=560 glob=0 price=0 wall=3000"
+  },
+  "files": [
+   "cs.py",
+   "lo.py",
+   "tr.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "08d7e080849b4a6654418a0a542dd6547c080eb51af16b74907859fbde4554b5",
+   "seat_commit": "acfc23dd48b50e44ed2729a2eba229b47e34f03c",
+   "committed": "2026-12-26T03:23:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
