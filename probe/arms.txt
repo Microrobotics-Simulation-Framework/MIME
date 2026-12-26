@@ -1,0 +1,7 @@
+r5reqq_q8
+r5reqq_q16
+r5reqq_q24
+r5reqq_f16
+r5reqq_f32
+r5reqq_f48
+r5reqq_f64
