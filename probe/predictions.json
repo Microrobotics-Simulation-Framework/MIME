@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-26T14:14:31+00:00, committed before the probe ran: diag probe r5zsol-e, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5zsol-w5": "python sc.py kind=E p=3 ws=3 n=16,24,32 gap=0.5 w=4 arms=none,s5b",
+   "r5zsol-v5": "python sc.py kind=E p=3 ws=3 n=24 gap=0.5 w=3 arms=none,s5b",
+   "r5zsol-k5w3": "python sc.py kind=E p=3 ws=3 n=16 plate=[[5.2,0.5],[11.3,5.5]] w=3 arms=none,s5b",
+   "r5zsol-k5w4": "python sc.py kind=E p=3 ws=3 n=16 plate=[[5.2,0.5],[11.3,5.5]] w=4 arms=none,s5b",
+   "r5zsol-w05": "python sc.py kind=E p=3 ws=3 n=16,24,32 gap=0.05 w=4 arms=none,s5b",
+   "r5zsol-v05": "python sc.py kind=E p=3 ws=3 n=24 gap=0.05 w=3 arms=none,s5b",
+   "r5zsol-k05w3": "python sc.py kind=E p=3 ws=3 n=16 plate=[[5.2,0.05],[11.3,5.05]] w=3 arms=none,s5b",
+   "r5zsol-k05w4": "python sc.py kind=E p=3 ws=3 n=16 plate=[[5.2,0.05],[11.3,5.05]] w=4 arms=none,s5b",
+   "r5zsol-w005": "python sc.py kind=E p=3 ws=3 n=16,24,32 gap=0.005 w=4 arms=none,s5b",
+   "r5zsol-v005": "python sc.py kind=E p=3 ws=3 n=24 gap=0.005 w=3 arms=none,s5b",
+   "r5zsol-k005w3": "python sc.py kind=E p=3 ws=3 n=16 plate=[[5.2,0.005],[11.3,5.005]] w=3 arms=none,s5b",
+   "r5zsol-k005w4": "python sc.py kind=E p=3 ws=3 n=16 plate=[[5.2,0.005],[11.3,5.005]] w=4 arms=none,s5b",
+   "r5zsol-K9w3": "python sc.py kind=E p=3 ws=3 d=3 nl=3 n=9 plate=[[3.2,3.2,0.05],[6.3,6.3,5.05]] w=3 arms=none,s5b",
+   "r5zsol-K9w4": "python sc.py kind=E p=3 ws=3 d=3 nl=3 n=9 plate=[[3.2,3.2,0.05],[6.3,6.3,5.05]] w=4 arms=none,s5b",
+   "r5zsol-K12w3": "python sc.py kind=E p=3 ws=3 d=3 nl=3 n=12 plate=[[4.2,4.2,0.05],[8.3,8.3,5.05]] w=3 arms=none,s5b",
+   "r5zsol-K12w4": "python sc.py kind=E p=3 ws=3 d=3 nl=3 n=12 plate=[[4.2,4.2,0.05],[8.3,8.3,5.05]] w=4 arms=none,s5b"
+  },
+  "files": [
+   "ml.py",
+   "sc.py",
+   "sm.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3bec6245543af6ad1d5ba9e3d2a58c530e21f403503b40907be6bd09431eb10c",
+   "seat_commit": "528a79f5fe5d918464747fe216ec1300f8c544c9",
+   "committed": "2026-12-26T14:14:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
