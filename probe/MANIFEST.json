@@ -1,0 +1,17 @@
+[
+ {
+  "path": "ev.py",
+  "sha256_local": "535635341371b56560b1197ad84489cb5b9501852c0f5cf9f4c2f2e9146cda86",
+  "sha256_copied": "535635341371b56560b1197ad84489cb5b9501852c0f5cf9f4c2f2e9146cda86"
+ },
+ {
+  "path": "ev2.py",
+  "sha256_local": "db078d937cd169b2b91b0e1fbe20c64a79b37c5d869d43ac5554d8994e13cf83",
+  "sha256_copied": "db078d937cd169b2b91b0e1fbe20c64a79b37c5d869d43ac5554d8994e13cf83"
+ },
+ {
+  "path": "kx.py",
+  "sha256_local": "8953f3214601932c2c4cafab941f6e35120dc21db4b05dcae6e94ebe1a139b06",
+  "sha256_copied": "8953f3214601932c2c4cafab941f6e35120dc21db4b05dcae6e94ebe1a139b06"
+ }
+]
