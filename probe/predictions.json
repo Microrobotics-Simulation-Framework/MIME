@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-26T17:48:46+00:00, committed before the probe ran: diag probe r5lck-st, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "atv2",
+  "arms": {
+   "r5lck-b-corner-0": "mkdir -p out && python t1v.py corner 1 0 128 3 12",
+   "r5lck-b-corner-1e4": "mkdir -p out && python t1v.py corner 1 1e4 128 3 12",
+   "r5lck-b-rbox-0": "mkdir -p out && python t1v.py rbox 1 0 128 3 12",
+   "r5lck-b-rbox-1e4": "mkdir -p out && python t1v.py rbox 1 1e4 128 3 12",
+   "r5lck-b-disc-1e4": "mkdir -p out && python t1v.py disc 1 1e4 128 3 12",
+   "r5lck-b-shift-0": "mkdir -p out && python t1v.py shift 1 0 128 3 12",
+   "r5lck-b-shift-1e4": "mkdir -p out && python t1v.py shift 1 1e4 128 3 12",
+   "r5lck-b-gapbox-0": "mkdir -p out && python t1v.py gapbox 1 0 128 3 12",
+   "r5lck-b-gapbox-1e4": "mkdir -p out && python t1v.py gapbox 1 1e4 128 3 12",
+   "r5lck-b-slidebox-0": "mkdir -p out && python t1v.py slidebox 1 0 128 3 12",
+   "r5lck-b-slidebox-1e4": "mkdir -p out && python t1v.py slidebox 1 1e4 128 3 12",
+   "r5lck-t-corner-0": "mkdir -p out && python t1v.py corner 1 0 128 3 12 two=pair",
+   "r5lck-t-rbox-0": "mkdir -p out && python t1v.py rbox 1 0 128 3 12 two=pair",
+   "r5lck-t-gapbox-0": "mkdir -p out && python t1v.py gapbox 1 0 128 3 12 two=pair",
+   "r5lck-t-slidebox-1e4": "mkdir -p out && python t1v.py slidebox 1 1e4 128 3 12 two=pair",
+   "r5lck-t-two-1e4": "mkdir -p out && python t1v.py two 1 1e4 128 3 12 two=pair",
+   "r5lck-t-twob-1e4": "mkdir -p out && python t1v.py twob 1 1e4 128 3 12 two=pair",
+   "r5lck-hard": "mkdir -p out && python t1v.py gapbox 1 1e4 128 3 12 hard"
+  },
+  "files": [
+   "iface.py",
+   "scenes.py",
+   "t1.py",
+   "t1v.py",
+   "vf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bfc5062c29975ba9b5e1435bf5109fe2b4abed594290e92bbcefd1eac511b9ac",
+   "seat_commit": "d5e9b4b53e9c0b7cf0ccb5df09fb6a0217f5d007",
+   "committed": "2026-12-26T17:48:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
