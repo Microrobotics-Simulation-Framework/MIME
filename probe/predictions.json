@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-26T19:45:15+00:00, committed before the probe ran: diag probe r5bl2-r, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refrun",
+  "arms": {
+   "r5bl2-ref-round0": "python films.py round .01,.03",
+   "r5bl2-ref-round1": "python films.py round .1,.3",
+   "r5bl2-ref-round2": "python films.py round .5,.7,1",
+   "r5bl2-ref-round3": "python films.py round 1.4,2",
+   "r5bl2-ref-plate0": "python films.py plate .01,.03",
+   "r5bl2-ref-plate1": "python films.py plate .1,.3",
+   "r5bl2-ref-plate2": "python films.py plate .5,.7,1",
+   "r5bl2-ref-plate3": "python films.py plate 1.4,2",
+   "r5bl2-ref-nook0": "python films.py nook .01,.03",
+   "r5bl2-ref-nook1": "python films.py nook .1,.3",
+   "r5bl2-ref-nook2": "python films.py nook .5,.7,1",
+   "r5bl2-ref-nook3": "python films.py nook 1.4,2",
+   "r5bl2-ref-level": "python films.py level .5,.7,1,1.4,2",
+   "r5bl2-ref-disc": "python films.py disc .5,.7,1,1.4,2",
+   "r5bl2-ref-tilt": "python films.py tilt .5,.7,1,1.4,2"
+  },
+  "files": [
+   "fem.py",
+   "films.py",
+   "iface.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "97d2344006601b3a7dd02bd9c7a2d2a595a4c2b48fd304340c8d4c93f76ebedb",
+   "seat_commit": "97594a3371433b485b63009673bcbb9d16dccdce",
+   "committed": "2026-12-26T19:42:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
