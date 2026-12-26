@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-26T02:08:06+00:00, committed before the probe ran: diag probe r4half-k2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubf",
+  "arms": {
+   "r4half-k0p0": "python kr.py k0p0 K0:k=1,speed=.0095,g=1,eps=0.05,per=0,budget=2600",
+   "r4half-k0p1": "python kr.py k0p1 K0:k=1,speed=.0095,g=1,eps=0.01,per=0,budget=2600",
+   "r4half-k1p0": "python kr.py k1p0 K1:k=1,speed=.0094,T=.6,g=1,eps=0.05,per=0,budget=2600",
+   "r4half-k1p1": "python kr.py k1p1 K1:k=1,speed=.0094,T=.6,g=1,eps=0.01,per=0,budget=2600",
+   "r4half-c0p0": "python kr.py c0p0 C0:k=2,speed=.048,g=1,eps=0.05,per=0,budget=2600",
+   "r4half-c0p1": "python kr.py c0p1 C0:k=2,speed=.048,g=1,eps=0.01,per=0,budget=2600"
+  },
+  "files": [
+   "cas.py",
+   "cs.py",
+   "drv.py",
+   "fl.py",
+   "flu.py",
+   "geo.py",
+   "geo3.py",
+   "kcases.json",
+   "kr.py",
+   "law.py",
+   "law7.py",
+   "sf.py",
+   "sf3.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9397d02a7bca158d29273b35deff7bf129cf702c311509e8e7c930a7d8d7814b",
+   "seat_commit": "62b8d4d049741b117baa4526c88686997deace35",
+   "committed": "2026-12-26T02:08:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
