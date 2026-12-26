@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-26T13:46:41+00:00, committed before the probe ran: diag probe r5add-a, 23 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "fw1": "python runs.py film \"form='W',h=1.0\" | tee fw1.txt",
+   "fw2": "python runs.py film \"form='W',h=0.5\" | tee fw2.txt",
+   "f01": "python runs.py film \"form='W0',h=1.0\" | tee f01.txt",
+   "ft1": "python runs.py film \"form='T',h=1.0\" | tee ft1.txt",
+   "fwm": "python runs.py film \"form='W',h=1.0,m=0.5,npr=4\" | tee fwm.txt",
+   "fwl": "python runs.py film \"form='W',h=1.0,ln=4\" | tee fwl.txt",
+   "sw1": "python runs.py steep \"form='W',h=1.0,a=1e4,path='move',gap=0\" | tee sw1.txt",
+   "sw2": "python runs.py steep \"form='W',h=0.5,a=1e4,path='move',gap=0\" | tee sw2.txt",
+   "sw3": "python runs.py steep \"form='W',h=1.0,a=1e4,path='shift',gap=0.1\" | tee sw3.txt",
+   "sw4": "python runs.py steep \"form='W',h=0.5,a=1e4,path='shift',gap=0.1\" | tee sw4.txt",
+   "sw5": "python runs.py steep \"form='W',h=1.0,a=0.,path='shift',gap=0.01\" | tee sw5.txt",
+   "sw6": "python runs.py steep \"form='W',h=1.0,a=0.,path='move',gap=0\" | tee sw6.txt",
+   "st1": "python runs.py steep \"form='T',h=1.0,a=1e4,path='move',gap=0\" | tee st1.txt",
+   "st3": "python runs.py steep \"form='T',h=1.0,a=1e4,path='shift',gap=0.1\" | tee st3.txt",
+   "st5": "python runs.py steep \"form='T',h=1.0,a=0.,path='shift',gap=0.01\" | tee st5.txt",
+   "p1": "python runs.py poses \"seed=1,n=250\" | tee p1.txt",
+   "p2": "python runs.py poses \"seed=2,n=250\" | tee p2.txt",
+   "p3": "python runs.py poses \"seed=3,n=250\" | tee p3.txt",
+   "p4": "python runs.py poses \"seed=4,n=250\" | tee p4.txt",
+   "p5": "python runs.py poses \"seed=5,n=100,h=0.5\" | tee p5.txt",
+   "p6": "python runs.py poses \"seed=6,n=100,a=1e4\" | tee p6.txt",
+   "c1": "python runs.py closing \"h=1.0,drop=1e-12\" | tee c1.txt",
+   "c2": "python runs.py closing \"h=1.0,drop=1e-9\" | tee c2.txt"
+  },
+  "files": [
+   "ring.py",
+   "runs.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "adbc70d48a6206e7ee45ba0d555ea04141b48e8499619bd1a945989ea099da7e",
+   "seat_commit": "d8f4a6e7f6b7c0e8b64ce7c3d238afeee9eba430",
+   "committed": "2026-12-26T13:46:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
