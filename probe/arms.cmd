@@ -1,0 +1,6 @@
+mP1	python -W ignore go.py a.json "P1 none" "P1 warm" "P1 second bits=64" "P1 today L=3 SP=1" "P1 today L=3 QRD=1" "P1 today L=3 QRD=1 SP=1"
+wP1	python -W ignore go.py a.json "P1 today L=3" "P1 second" "P1 today L=3 QRD=1" "P1 today L=3" "P1 second" "P1 today L=3 QRD=1" "P1 today L=3" "P1 second" "P1 today L=3 QRD=1"
+mP6	python -W ignore go.py a.json "P6 none" "P6 warm" "P6 second bits=64" "P6 today L=5 SP=1" "P6 today L=5 QRD=1" "P6 today L=5 QRD=1 SP=1"
+wP6	python -W ignore go.py a.json "P6 today L=5" "P6 second" "P6 today L=5 QRD=1" "P6 today L=5" "P6 second" "P6 today L=5 QRD=1" "P6 today L=5" "P6 second" "P6 today L=5 QRD=1"
+mC4	python -W ignore go.py a.json "C4 none" "C4 warm" "C4 second bits=64" "C4 today L=5 SP=1" "C4 today L=5 QRD=1" "C4 today L=5 QRD=1 SP=1"
+wC4	python -W ignore go.py a.json "C4 today L=5" "C4 second" "C4 today L=5 QRD=1" "C4 today L=5" "C4 second" "C4 today L=5 QRD=1" "C4 today L=5" "C4 second" "C4 today L=5 QRD=1"
