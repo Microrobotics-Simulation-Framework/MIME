@@ -1,0 +1,12 @@
+tplate-a	python -W ignore t2.py P tplate .5 .03,.1
+tplate-b	python -W ignore t2.py P tplate .5 .3,.5
+tplate-c	python -W ignore t2.py P tplate .5 1,2
+slat-a	python -W ignore t2.py P slat .5 .03,.1
+slat-b	python -W ignore t2.py P slat .5 .3,.5
+slat-c	python -W ignore t2.py P slat .5 1,2
+tall-a	python -W ignore t2.py P tall .5 .03,.1
+tall-b	python -W ignore t2.py P tall .5 .3,.5
+tall-c	python -W ignore t2.py P tall .5 1,2
+tri-a	python -W ignore t2.py P tri .5 .03,.1
+tri-b	python -W ignore t2.py P tri .5 .3,.5
+tri-c	python -W ignore t2.py P tri .5 1,2

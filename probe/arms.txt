@@ -1,0 +1,12 @@
+tplate-a
+tplate-b
+tplate-c
+slat-a
+slat-b
+slat-c
+tall-a
+tall-b
+tall-c
+tri-a
+tri-b
+tri-c
