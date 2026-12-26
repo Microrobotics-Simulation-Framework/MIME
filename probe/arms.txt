@@ -1,0 +1,17 @@
+rigdisc-1-0
+rigdisc-1-1
+rigdisc-1-2
+rigdisc-5-0
+rigdisc-5-1
+rigdisc-5-2
+rigbox-1
+rigbox-5
+x-qr
+x-none
+x-T
+x-see
+x-q12
+x-N
+x-e
+swallA-1
+swallA-5
