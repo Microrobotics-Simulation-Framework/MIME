@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-26T20:15:34+00:00, committed before the probe ran: diag probe r5sco-r4, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "c32-bx": "python -W ignore refm.py bx .45 32 32",
+   "c64-bx": "python -W ignore refm.py bx .45 64 64",
+   "c128-bx": "python -W ignore refm.py bx .45 128 128",
+   "d64-bx": "python -W ignore refm.py bx .35 64 64",
+   "c32-bt": "python -W ignore refm.py bt .45 32 32",
+   "c64-bt": "python -W ignore refm.py bt .45 64 64",
+   "c128-bt": "python -W ignore refm.py bt .45 128 128",
+   "d64-bt": "python -W ignore refm.py bt .35 64 64",
+   "c32-dc": "python -W ignore refm.py dc .45 32 32",
+   "c64-dc": "python -W ignore refm.py dc .45 64 64",
+   "c128-dc": "python -W ignore refm.py dc .45 128 128",
+   "d64-dc": "python -W ignore refm.py dc .35 64 64",
+   "c32-gp": "python -W ignore refm.py gp .45 32 32",
+   "c64-gp": "python -W ignore refm.py gp .45 64 64",
+   "c128-gp": "python -W ignore refm.py gp .45 128 128",
+   "d64-gp": "python -W ignore refm.py gp .35 64 64"
+  },
+  "files": [
+   "fem.py",
+   "films.py",
+   "fresh.py",
+   "iface.py",
+   "ref.py",
+   "refm.py",
+   "refr.py",
+   "scenes.py",
+   "seed.txt",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "aa1474d8efcab9383c6d09b35b3c80349d1abf59ac873688c3eb6ef422765c81",
+   "seat_commit": "3a0ad4223e7a91b920ec4fcb717380fc8d0e67b2",
+   "committed": "2026-12-26T20:14:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
