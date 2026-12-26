@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-26T00:06:51+00:00, committed before the probe ran: diag probe r4slsc-cal, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "cal0": "python fit.py cal0.json S0:2:.04 S6:2:.04 T2:2:.04 J2:2:.04 V4:2:.04 C0:2:.04",
+   "cal1": "python fit.py cal1.json S1:2:.04 S7:2:.04 T3:2:.04 J3:2:.04 P0:2:.04 C1:2:.04",
+   "cal2": "python fit.py cal2.json S2:2:.04 S8:2:.04 T4:2:.04 V0:2:.04 P1:2:.04 C2:2:.04",
+   "cal3": "python fit.py cal3.json S3:2:.04 S9:2:.04 T5:2:.04 V1:2:.04 P2:2:.04 C3:2:.04",
+   "cal4": "python fit.py cal4.json S4:2:.04 T0:2:.04 J0:2:.04 V2:2:.04 P3:2:.04 C4:2:.04",
+   "cal5": "python fit.py cal5.json S5:2:.04 T1:2:.04 J1:2:.04 V3:2:.04 P4:2:.04"
+  },
+  "files": [
+   "cas.py",
+   "cases.json",
+   "fit.py",
+   "shapes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a1a6a6d2586d23e6460cc19dce2468f8a527577e0772c207591be63f283bddf6",
+   "seat_commit": "76fcce4ff587179ad3b51b73233a7df14df0f9fe",
+   "committed": "2026-12-26T00:06:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
