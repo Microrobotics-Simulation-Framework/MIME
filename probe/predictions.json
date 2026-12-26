@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-26T04:40:52+00:00, committed before the probe ran: diag probe r4kicx-3, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r4kicx",
+  "arms": {
+   "r4kicx_xn8": "python ev2.py N 8 100 xn8.json 1e-10 24 12",
+   "r4kicx_xl8": "python ev2.py L 8 100 xl8.json 1e-10 24 12",
+   "r4kicx_xn16": "python ev2.py N 16 100 xn16.json 1e-10 24 12",
+   "r4kicx_xl16": "python ev2.py L 16 100 xl16.json 1e-10 24 12"
+  },
+  "files": [
+   "ev.py",
+   "ev2.py",
+   "kx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9c53603ae746d9df5ba7a6b466b588c4b97ad92d7c3671ef159e14e2efbf9343",
+   "seat_commit": "267d96867dd8aa14d7b950f155cf0e1a34317d02",
+   "committed": "2026-12-26T04:40:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
