@@ -1,0 +1,12 @@
+r0	python run.py coder rest 3222077385 fx000,fx401,fx003,fx404,fx006,fx407,fx009,fx410,fx012,fx413,fx015,fx416,fx018,fx419,slr01,edr02,slr04,edr05,slr07 0.4,0.5 off
+r1	python run.py coder rest 3222077385 fx100,fx501,fx103,fx504,fx106,fx507,fx109,fx510,fx112,fx513,fx115,fx516,fx118,fx519,thr01,ror02,thr04,ror05,thr07 0.4,0.5 off
+r2	python run.py coder rest 3222077385 fx200,fx601,fx203,fx604,fx206,fx607,fx209,fx610,fx212,fx613,fx215,fx616,fx218,fx619,clr01,por02,clr04,por05,clr07 0.4,0.5 off
+r3	python run.py coder rest 3222077385 fx300,fx701,fx303,fx704,fx306,fx707,fx309,fx710,fx312,fx713,fx315,fx716,fx318,fx719,bir01,mar02,bir04,mar05,bir07 0.4,0.5 off
+r4	python run.py coder rest 3222077385 fx400,fx002,fx403,fx005,fx406,fx008,fx409,fx011,fx412,fx014,fx415,fx017,fx418,slr00,edr01,slr03,edr04,slr06 0.4,0.5 off
+r5	python run.py coder rest 3222077385 fx500,fx102,fx503,fx105,fx506,fx108,fx509,fx111,fx512,fx114,fx515,fx117,fx518,thr00,ror01,thr03,ror04,thr06 0.4,0.5 off
+r6	python run.py coder rest 3222077385 fx600,fx202,fx603,fx205,fx606,fx208,fx609,fx211,fx612,fx214,fx615,fx217,fx618,clr00,por01,clr03,por04,clr06 0.4,0.5 off
+r7	python run.py coder rest 3222077385 fx700,fx302,fx703,fx305,fx706,fx308,fx709,fx311,fx712,fx314,fx715,fx317,fx718,bir00,mar01,bir03,mar04,bir06 0.4,0.5 off
+r8	python run.py coder rest 3222077385 fx001,fx402,fx004,fx405,fx007,fx408,fx010,fx411,fx013,fx414,fx016,fx417,fx019,edr00,slr02,edr03,slr05,edr06 0.4,0.5 off
+r9	python run.py coder rest 3222077385 fx101,fx502,fx104,fx505,fx107,fx508,fx110,fx511,fx113,fx514,fx116,fx517,fx119,ror00,thr02,ror03,thr05,ror06 0.4,0.5 off
+r10	python run.py coder rest 3222077385 fx201,fx602,fx204,fx605,fx207,fx608,fx210,fx611,fx213,fx614,fx216,fx617,fx219,por00,clr02,por03,clr05,por06 0.4,0.5 off
+r11	python run.py coder rest 3222077385 fx301,fx702,fx304,fx705,fx307,fx708,fx310,fx711,fx313,fx714,fx316,fx717,fx319,mar00,bir02,mar03,bir05,mar06 0.4,0.5 off
