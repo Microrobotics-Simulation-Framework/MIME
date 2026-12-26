@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-26T14:16:11+00:00, committed before the probe ran: diag probe r5add-c, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "z1": "python runs.py film \"form='W',h=1.0,npr=0\" | tee z1.txt",
+   "z2": "python runs.py film \"form='W',h=0.5,npr=0\" | tee z2.txt",
+   "m2": "python runs.py film \"form='W',h=1.0,m=0.25,npr=4\" | tee m2.txt"
+  },
+  "files": [
+   "ring.py",
+   "runs.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dacfc90ee91e24d15adbcf08d484cad67a6457e536524484c81f8bf5514d3aea",
+   "seat_commit": "51a451c86c3e7e83beb3484d009320caca814d95",
+   "committed": "2026-12-26T14:16:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
