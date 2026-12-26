@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-26T21:12:44+00:00, committed before the probe ran: diag probe r5brw-b, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5brw-thk-05": "python one.py t0.05 1,.5,.25 0,100,10000 m,s1.5,s1,s1.5/.5,s1.5/2 && python one.py t0.05 .125 0,100,10000 m,s1.5",
+   "r5brw-thk-05-f": "python one.py t0.05 .0625 10000 m,s1.5",
+   "r5brw-thk-1": "python one.py t0.1 1,.5,.25 0,100,10000 m,s1.5,s1,s1.5/.5,s1.5/2 && python one.py t0.1 .125 0,100,10000 m,s1.5",
+   "r5brw-thk-1-f": "python one.py t0.1 .0625 10000 m,s1.5",
+   "r5brw-thk-2": "python one.py t0.2 1,.5,.25 0,100,10000 m,s1.5,s1,s1.5/.5,s1.5/2 && python one.py t0.2 .125 0,100,10000 m,s1.5",
+   "r5brw-thk-2-f": "python one.py t0.2 .0625 10000 m,s1.5",
+   "r5brw-thk-5": "python one.py t0.5 1,.5,.25 0,100,10000 m,s1.5,s1,s1.5/.5,s1.5/2 && python one.py t0.5 .125 0,100,10000 m,s1.5",
+   "r5brw-thk-5-f": "python one.py t0.5 .0625 10000 m,s1.5",
+   "r5brw-pl-m": "python march.py plate ramp 1 m 16 && python march.py plate ramp .5 m 16 && python march.py plate ramp .25 m 16 && python march.py plate const 1 m 16 && python march.py plate const .5 m 16 && python march.py plate const .25 m 16",
+   "r5brw-dc-c-m": "python march.py disc const .5 m && python march.py disc const 1 m && python march.py disc const .25 m",
+   "r5brw-dc-f-m": "python march.py disc const .125 m",
+   "r5brw-pl-s15": "python march.py plate ramp 1 s1.5 16 && python march.py plate ramp .5 s1.5 16 && python march.py plate ramp .25 s1.5 16 && python march.py plate const 1 s1.5 16 && python march.py plate const .5 s1.5 16 && python march.py plate const .25 s1.5 16",
+   "r5brw-dc-c-s15": "python march.py disc const .5 s1.5 && python march.py disc const 1 s1.5 && python march.py disc const .25 s1.5",
+   "r5brw-dc-f-s15": "python march.py disc const .125 s1.5",
+   "r5brw-ph": "python one.py a,on,ta,da 1,.5,.25 0,10000 s1.5 phase=.25 && python one.py a,on,ta,da 1,.5,.25 0,10000 s1.5 phase=.5 && python one.py a,on,ta,da 1,.5,.25 0,10000 s1.5 phase=.75"
+  },
+  "files": [
+   "cases.py",
+   "geom.py",
+   "iface.py",
+   "march.py",
+   "move.py",
+   "near.py",
+   "one.py",
+   "ref_disc.json",
+   "ref_level.json",
+   "ref_tilt.json",
+   "scenes.py",
+   "tab.py",
+   "vel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2527b59be50820f18a2f18db56b880db07fc72e69ed843af6888ddc9d81767ad",
+   "seat_commit": "9e2521ac5e96848ea645b36a674351c3360036cf",
+   "committed": "2026-12-26T21:12:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
