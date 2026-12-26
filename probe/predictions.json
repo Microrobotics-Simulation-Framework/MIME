@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-26T13:36:17+00:00, committed before the probe ran: diag probe r5zsol-b, 37 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5zsol-o137": "python sc.py kind=E p=3 n=8,12,16,24,32 o=0.137 arms=none,s5",
+   "r5zsol-o5": "python sc.py kind=E p=3 n=8,12,16,24,32 o=0.5 arms=none,s5",
+   "r5zsol-o95": "python sc.py kind=E p=3 n=8,12,16,24,32 o=0.95 arms=none,s5",
+   "r5zsol-r10d": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=10 drop=0.0 arms=none,s2,s5",
+   "r5zsol-r10d001": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=10 drop=0.001 arms=none,s2,s5",
+   "r5zsol-r10d01": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=10 drop=0.01 arms=none,s2,s5",
+   "r5zsol-r10w": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=10 w=3 ws=3 arms=none,s5",
+   "r5zsol-r20d": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=20 drop=0.0 arms=none,s2,s5",
+   "r5zsol-r20d001": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=20 drop=0.001 arms=none,s2,s5",
+   "r5zsol-r20d01": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=20 drop=0.01 arms=none,s2,s5",
+   "r5zsol-r20w": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=20 w=3 ws=3 arms=none,s5",
+   "r5zsol-r30d": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=30 drop=0.0 arms=none,s2,s5",
+   "r5zsol-r30d001": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=30 drop=0.001 arms=none,s2,s5",
+   "r5zsol-r30d01": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=30 drop=0.01 arms=none,s2,s5",
+   "r5zsol-r30w": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=30 w=3 ws=3 arms=none,s5",
+   "r5zsol-r45d": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=45 drop=0.0 arms=none,s2,s5",
+   "r5zsol-r45d001": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=45 drop=0.001 arms=none,s2,s5",
+   "r5zsol-r45d01": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=45 drop=0.01 arms=none,s2,s5",
+   "r5zsol-r45w": "python sc.py kind=E p=3 n=8,12,16,24,32 ang=45 w=3 ws=3 arms=none,s5",
+   "r5zsol-B6o5": "python sc.py kind=E p=3 d=3 n=6 nl=3 o=0.5 arms=none,s5",
+   "r5zsol-B6o95": "python sc.py kind=E p=3 d=3 n=6 nl=3 o=0.95 arms=none,s5",
+   "r5zsol-B6r20d": "python sc.py kind=E p=3 d=3 n=6 nl=3 ang=20 drop=0.0 arms=none,s5",
+   "r5zsol-B6r20d001": "python sc.py kind=E p=3 d=3 n=6 nl=3 ang=20 drop=0.001 arms=none,s5",
+   "r5zsol-B6r45d": "python sc.py kind=E p=3 d=3 n=6 nl=3 ang=45 drop=0.0 arms=none,s5",
+   "r5zsol-B6r45d001": "python sc.py kind=E p=3 d=3 n=6 nl=3 ang=45 drop=0.001 arms=none,s5",
+   "r5zsol-B9o5": "python sc.py kind=E p=3 d=3 n=9 nl=3 o=0.5 arms=none,s5",
+   "r5zsol-B9o95": "python sc.py kind=E p=3 d=3 n=9 nl=3 o=0.95 arms=none,s5",
+   "r5zsol-B9r20d": "python sc.py kind=E p=3 d=3 n=9 nl=3 ang=20 drop=0.0 arms=none,s5",
+   "r5zsol-B9r20d001": "python sc.py kind=E p=3 d=3 n=9 nl=3 ang=20 drop=0.001 arms=none,s5",
+   "r5zsol-B9r45d": "python sc.py kind=E p=3 d=3 n=9 nl=3 ang=45 drop=0.0 arms=none,s5",
+   "r5zsol-B9r45d001": "python sc.py kind=E p=3 d=3 n=9 nl=3 ang=45 drop=0.001 arms=none,s5",
+   "r5zsol-B12o5": "python sc.py kind=E p=3 d=3 n=12 nl=3 o=0.5 arms=none,s5",
+   "r5zsol-B12o95": "python sc.py kind=E p=3 d=3 n=12 nl=3 o=0.95 arms=none,s5",
+   "r5zsol-B12r20d": "python sc.py kind=E p=3 d=3 n=12 nl=3 ang=20 drop=0.0 arms=none,s5",
+   "r5zsol-B12r20d001": "python sc.py kind=E p=3 d=3 n=12 nl=3 ang=20 drop=0.001 arms=none,s5",
+   "r5zsol-B12r45d": "python sc.py kind=E p=3 d=3 n=12 nl=3 ang=45 drop=0.0 arms=none,s5",
+   "r5zsol-B12r45d001": "python sc.py kind=E p=3 d=3 n=12 nl=3 ang=45 drop=0.001 arms=none,s5"
+  },
+  "files": [
+   "ml.py",
+   "sc.py",
+   "sm.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "84f13602af76711ee3d9a37ad1e147286dfd6bde179914d8e07f2feaa724ff74",
+   "seat_commit": "c22a4f7d70150ada1115ac855123453193855d36",
+   "committed": "2026-12-26T13:36:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
