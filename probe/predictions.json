@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-26T05:02:55+00:00, committed before the probe ran: diag probe r4thin-s2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "s0": "python snap.py z b6 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 0 5.7.o0.o1",
+   "s1": "python snap.py z b6 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 1000 5.7.o0.o1",
+   "s2": "python snap.py z p:t=.02,p:t=.3 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 0 1.5",
+   "s3": "python snap.py z p:t=.02,p:t=.3 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 1000 1.5",
+   "s4": "python snap.py z p:t=.066:one=1,b2 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 0 1.5",
+   "s5": "python snap.py z p:t=.066:one=1,b2 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 1000 1.5",
+   "s6": "python snap.py z dthm00@1591673979,dthm02@1591673979,dlom00@1591673979,drom04@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 0 o0.o1",
+   "s7": "python snap.py z dthm00@1591673979,dthm02@1591673979,dlom00@1591673979,drom04@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 1000 o0.o1",
+   "s8": "python snap.py z dfim02@1591673979,dclm02@1591673979,dslm01@1591673979,dbim03@1591673979,dpom00@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 0 o0",
+   "s9": "python snap.py z dfim02@1591673979,dclm02@1591673979,dslm01@1591673979,dbim03@1591673979,dpom00@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 1000 o0",
+   "s10": "python snap.py z dfir00@1591673979,dfir01@1591673979,dfir02@1591673979,dfir03@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 0 o0",
+   "s11": "python snap.py z dfir00@1591673979,dfir01@1591673979,dfir02@1591673979,dfir03@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 1000 o0",
+   "s12": "python snap.py z dclr00@1591673979,dclr01@1591673979,dslr00@1591673979,dslr02@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 0 o0",
+   "s13": "python snap.py z dclr00@1591673979,dclr01@1591673979,dslr00@1591673979,dslr02@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 1000 o0",
+   "s14": "python snap.py z dpor00@1591673979,dtir00@1591673979,dtir01@1591673979,dbir02@1591673979,dbir03@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 0 o0",
+   "s15": "python snap.py z dpor00@1591673979,dtir00@1591673979,dtir01@1591673979,dbir02@1591673979,dbir03@1591673979 base,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX0_eY0_fX0_fY0_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_w0_k0_kT0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0,sc4~b2_bX1_bY1_bT0_g0_gX0_gY0_w0_k0_kT0_e0_f0_eX1_eY1_fX0_fY0_iX0_iY0,sc4~b2_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1,sc4~b1_bX0_bY0_bT0_g0_gX0_gY0_w0_k0_kX0_kY0_kT0_q0_e0_f0_i0_eX1_eY1_fX1_fY1_iX0_iY0 1000 o0"
+  },
+  "files": [
+   "fem.py",
+   "gen.py",
+   "iface.py",
+   "mouth.py",
+   "ref.py",
+   "run_.py",
+   "shape.py",
+   "snap.py",
+   "vary.py",
+   "zmk.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "773ebf38a116b539cdd40f051fb6c838c9e613b304760b04abf827fc06c7dd90",
+   "seat_commit": "3ff7560702820f936fbda3aafe233b085913b0f5",
+   "committed": "2026-12-26T05:02:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
