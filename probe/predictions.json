@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-26T13:08:05+00:00, committed before the probe ran: diag probe r5zfun-c, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5zf_p2_03": "python -W ignore sep.py o.json arm=P p=2 n=8,16,32 rho=.03 mxy=2 mz=3",
+   "r5zf_pq2_03": "python -W ignore sep.py o.json arm=Pq p=2 n=8,16,32 rho=.03 mxy=2 mz=3",
+   "r5zf_p2_4": "python -W ignore sep.py o.json arm=P p=2 n=8,16,32 rho=.4 mxy=2 mz=3",
+   "r5zf_pq2_4": "python -W ignore sep.py o.json arm=Pq p=2 n=8,16,32 rho=.4 mxy=2 mz=3",
+   "r5zf_p2_8": "python -W ignore sep.py o.json arm=P p=2 n=8,16,32 rho=.8 mxy=2 mz=3",
+   "r5zf_pq2_8": "python -W ignore sep.py o.json arm=Pq p=2 n=8,16,32 rho=.8 mxy=2 mz=3",
+   "r5zf_p3_03": "python -W ignore sep.py o.json arm=P p=3 n=8,16,32 rho=.03 mxy=2 mz=5",
+   "r5zf_pq3_03": "python -W ignore sep.py o.json arm=Pq p=3 n=8,16,32 rho=.03 mxy=2 mz=5",
+   "r5zf_p3_4": "python -W ignore sep.py o.json arm=P p=3 n=8,16,32 rho=.4 mxy=2 mz=5",
+   "r5zf_pq3_4": "python -W ignore sep.py o.json arm=Pq p=3 n=8,16,32 rho=.4 mxy=2 mz=5",
+   "r5zf_p3_8": "python -W ignore sep.py o.json arm=P p=3 n=8,16,32 rho=.8 mxy=2 mz=5",
+   "r5zf_pq3_8": "python -W ignore sep.py o.json arm=Pq p=3 n=8,16,32 rho=.8 mxy=2 mz=5"
+  },
+  "files": [
+   "sep.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e1a421c5ff116dc5562c2cc75e442e81f1823fcad871cb8176bafecd3ca218ff",
+   "seat_commit": "d7129186c69000b6968da3eaefa574d63d0edeb0",
+   "committed": "2026-12-26T13:07:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
