@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-26T14:42:34+00:00, committed before the probe ran: diag probe r5reqq-11, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "r5reqq_q8": "python fn.py q8.json 8 1.3,.3,.1,.01,.001 Q",
+   "r5reqq_q16": "python fn.py q16.json 16 1.3,.3,.1,.01,.001 Q",
+   "r5reqq_q24": "python fn.py q24.json 24 1.3,.3,.1,.01,.001 Q",
+   "r5reqq_f16": "python fn.py f16.json 16 1.3,.3,.1,.01,.001 F",
+   "r5reqq_f32": "python fn.py f32.json 32 1.3,.3,.1,.01,.001 F",
+   "r5reqq_f48": "python fn.py f48.json 48 1.3,.3,.1,.01,.001 F",
+   "r5reqq_f64": "python fn.py f64.json 64 1.3,.3,.1 F"
+  },
+  "files": [
+   "fm.py",
+   "fn.py",
+   "kx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a15a4c58c5157f99224180b9a3fdb8d44e865aec316642b29d97318fe6b4c693",
+   "seat_commit": "06335610e773dcb80091b5252cd015f215f8f69e",
+   "committed": "2026-12-26T14:42:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
