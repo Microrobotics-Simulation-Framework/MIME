@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-26T14:06:01+00:00, committed before the probe ran: diag probe r5ats-a, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a1": "python s3.py 1 .1 0 .37 min 1 1 2 4 .1 .3",
+   "a2": "python s3.py 1 .1 1 .37 min 1 1 2 4 .1 .3",
+   "a3": "python s3.py 1 .1 1 .77 min 1 1 2 4 .1 .3",
+   "a4": "python s3.py 1 .01 0 .37 min 1 1 2 4 .1 .3",
+   "a5": "python s3.py 1 .01 1 .37 min 1 1 2 4 .1 .3",
+   "q1": "python s3.py 1 .1 1 .37 min 1 1 2 6 .03 .3",
+   "q2": "python s3.py 1 .01 1 .37 min 1 1 2 6 .1 .3",
+   "s1": "python s3.py 1 .1 1 .37 sum 1 1 2 4 .1 .3",
+   "s2": "python s3.py 1 .01 1 .37 sum 1 1 2 4 .1 .3",
+   "f1": "python s3.py 1 .1 1 .37 min 1 0 2 4 .1 .3",
+   "f2": "python s3.py 1 .01 1 .37 min 1 0 2 4 .1 .3",
+   "g1": "python s3.py 1 .1 1 .37 min 0 1 2 4 .1 .3",
+   "g2": "python s3.py 1 .01 1 .37 min 0 1 2 4 .1 .3",
+   "r1": "python s3.py 1 .1 1 .37 min 1 2 2 4 .1 .3",
+   "c1": "python s3.py 2 .1 1 .37 min 1 1 2 4 .1 .3",
+   "c2": "python s3.py 2 .01 1 .37 min 1 1 2 4 .1 .3",
+   "c3": "python s3.py 2 .1 0 .77 min 1 1 2 4 .1 .3",
+   "d1": "python s3.py 1 .1 1 .37 min 1 1 1.5 4 .1 .3",
+   "d3": "python s3.py 1 .1 1 .37 min 1 1 3 4 .1 .3",
+   "d4": "python s3.py 1 .01 1 .37 min 1 1 1.5 4 .1 .3",
+   "d5": "python s3.py 1 .01 1 .37 min 1 1 3 4 .1 .3",
+   "h1": "python s3.py .5 .1 1 .37 min 1 1 2 4 .1 .3",
+   "h2": "python s3.py .5 .01 1 .37 min 1 1 2 4 .1 .3",
+   "h3": "python s3.py .6666666666666666 .1 1 .37 min 1 1 2 4 .1 .3"
+  },
+  "files": [
+   "s3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "57c1c2195a826f7da7ada94a24d15f091180541fed19b9baeb1160ca9667021c",
+   "seat_commit": "a928fbc848034627e5b5164bb2a2e5c032378b80",
+   "committed": "2026-12-26T14:05:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
