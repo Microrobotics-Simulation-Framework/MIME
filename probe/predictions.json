@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-26T12:52:39+00:00, committed before the probe ran: diag probe r5zfun-p, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5zf_o4_200": "python -W ignore plane.py o.json gap=.35 n=4 K=24 nx=50 nt=200 D=2,3",
+   "r5zf_o4_300": "python -W ignore plane.py o.json gap=.35 n=4 K=24 nx=70 nt=300 D=2,3",
+   "r5zf_o8_200": "python -W ignore plane.py o.json gap=.35 n=8 K=24 nx=50 nt=200 D=2,3",
+   "r5zf_o8_300": "python -W ignore plane.py o.json gap=.35 n=8 K=24 nx=70 nt=300 D=2,3",
+   "r5zf_o16_200": "python -W ignore plane.py o.json gap=.35 n=16 K=24 nx=50 nt=200 D=2,3",
+   "r5zf_o16_300": "python -W ignore plane.py o.json gap=.35 n=16 K=24 nx=70 nt=300 D=2,3",
+   "r5zf_n4_200": "python -W ignore plane.py o.json gap=.1 n=4 K=24 nx=50 nt=200 D=2,3",
+   "r5zf_n4_300": "python -W ignore plane.py o.json gap=.1 n=4 K=24 nx=70 nt=300 D=2,3",
+   "r5zf_n8_200": "python -W ignore plane.py o.json gap=.1 n=8 K=24 nx=50 nt=200 D=2,3",
+   "r5zf_n8_300": "python -W ignore plane.py o.json gap=.1 n=8 K=24 nx=70 nt=300 D=2,3",
+   "r5zf_n16_200": "python -W ignore plane.py o.json gap=.1 n=16 K=24 nx=50 nt=200 D=2,3",
+   "r5zf_n16_300": "python -W ignore plane.py o.json gap=.1 n=16 K=24 nx=70 nt=300 D=2,3",
+   "r5zf_f4_200": "python -W ignore plane.py o.json gap=.1h n=4 K=48 nx=50 nt=200 D=2,3",
+   "r5zf_f4_300": "python -W ignore plane.py o.json gap=.1h n=4 K=48 nx=70 nt=300 D=2,3",
+   "r5zf_f8_200": "python -W ignore plane.py o.json gap=.1h n=8 K=48 nx=50 nt=200 D=2,3",
+   "r5zf_f8_300": "python -W ignore plane.py o.json gap=.1h n=8 K=48 nx=70 nt=300 D=2,3",
+   "r5zf_f16_200": "python -W ignore plane.py o.json gap=.1h n=16 K=48 nx=50 nt=200 D=2,3",
+   "r5zf_f16_300": "python -W ignore plane.py o.json gap=.1h n=16 K=48 nx=70 nt=300 D=2,3",
+   "r5zf_g4_200": "python -W ignore plane.py o.json gap=.01h n=4 K=48 nx=50 nt=200 D=2,3",
+   "r5zf_g4_300": "python -W ignore plane.py o.json gap=.01h n=4 K=48 nx=70 nt=300 D=2,3",
+   "r5zf_g8_200": "python -W ignore plane.py o.json gap=.01h n=8 K=48 nx=50 nt=200 D=2,3",
+   "r5zf_g8_300": "python -W ignore plane.py o.json gap=.01h n=8 K=48 nx=70 nt=300 D=2,3",
+   "r5zf_g16_200": "python -W ignore plane.py o.json gap=.01h n=16 K=48 nx=50 nt=200 D=2,3",
+   "r5zf_g16_300": "python -W ignore plane.py o.json gap=.01h n=16 K=48 nx=70 nt=300 D=2,3"
+  },
+  "files": [
+   "plane.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5eb372039f8e43da8734009572fece281a6fa1dd9866b0ab72c8aff41dc09d32",
+   "seat_commit": "3b44dcb84ec4c78e73092f08c904a8be5c4a260a",
+   "committed": "2026-12-26T12:52:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
