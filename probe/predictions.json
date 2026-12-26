@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-26T07:20:38+00:00, committed before the probe ran: diag probe r4shrx-t, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "Ts1": "python drv.py T s1 200 1 && python drv.py T s1 200 .7",
+   "Ts2": "python drv.py T s2 200 1 && python drv.py T s2 200 .7",
+   "Ts3": "python drv.py T s3 200 1 && python drv.py T s3 200 .7",
+   "Ts4": "python drv.py T s4 200 1 && python drv.py T s4 200 .7",
+   "Ts5": "python drv.py T s5 200 1 && python drv.py T s5 200 .7",
+   "Ts6": "python drv.py T s6 200 1 && python drv.py T s6 200 .7",
+   "Ts7": "python drv.py T s7 200 1 && python drv.py T s7 200 .7",
+   "Ts8": "python drv.py T s8 200 1 && python drv.py T s8 200 .7",
+   "Ts9": "python drv.py T s9 200 1 && python drv.py T s9 200 .7",
+   "Ts10": "python drv.py T s10 200 1 && python drv.py T s10 200 .7",
+   "Ts11": "python drv.py T s11 200 1 && python drv.py T s11 200 .7",
+   "Ts12": "python drv.py T s12 200 1 && python drv.py T s12 200 .7",
+   "Ts13": "python drv.py T s13 200 1 && python drv.py T s13 200 .7",
+   "Ts14": "python drv.py T s14 200 1 && python drv.py T s14 200 .7",
+   "Tc1": "python drv.py T c1 200 1 && python drv.py T c1 200 .7"
+  },
+  "files": [
+   "cp.py",
+   "cz.py",
+   "drv.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "mf.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "scn.py",
+   "swx.py",
+   "tru.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7ea682e9fb38a05f250fce8c0193182632f0ca20abeb00642db490d5baf6ba33",
+   "seat_commit": "c3317667f2de289ff7cd2350fe03dd6d40023ed3",
+   "committed": "2026-12-26T07:20:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
