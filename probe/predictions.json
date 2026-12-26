@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-26T15:52:05+00:00, committed before the probe ran: diag probe r5atr-5, 27 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5atr_level01S": "python bl.py out.json level 0.1 .75,.375,.1875,.09375,.046875 S",
+   "r5atr_level01H": "python bl.py out.json level 0.1 .75,.375,.1875,.09375,.046875 H",
+   "r5atr_disc01S": "python bl.py out.json disc 0.1 .75,.375,.1875,.09375,.046875 S",
+   "r5atr_disc01H": "python bl.py out.json disc 0.1 .75,.375,.1875,.09375,.046875 H",
+   "r5atr_disc03S": "python bl.py out.json disc 0.3 .75,.375,.1875,.09375,.046875 S",
+   "r5atr_disc03H": "python bl.py out.json disc 0.3 .75,.375,.1875,.09375,.046875 H",
+   "r5atr_tilt001S": "python bl.py out.json tilt 0.01 .75,.375,.1875,.09375,.046875 S",
+   "r5atr_tilt001H": "python bl.py out.json tilt 0.01 .75,.375,.1875,.09375,.046875 H",
+   "r5atr_tilt03S": "python bl.py out.json tilt 0.3 .75,.375,.1875,.09375,.046875 S",
+   "r5atr_tilt03H": "python bl.py out.json tilt 0.3 .75,.375,.1875,.09375,.046875 H",
+   "r5atr_none": "python bl.py out.json none .1 .75,.375,.1875,.09375,.046875 P,S",
+   "r5atr_ctl": "python bl.py out.json level .1 .75,.375,.1875,.09375 S one=1",
+   "r5atr_levA": "python bl.py out.json level .1 .75,.375,.1875,.09375 A",
+   "r5atr_b1S": "python s3b.py out.json 1. S",
+   "r5atr_b1H": "python s3b.py out.json 1. H",
+   "r5atr_b1P": "python s3b.py out.json 1. P",
+   "r5atr_b2S": "python s3b.py out.json .5 S",
+   "r5atr_b2H": "python s3b.py out.json .5 H",
+   "r5atr_b2P": "python s3b.py out.json .5 P",
+   "r5atr_b4S": "python s3b.py out.json .25 S",
+   "r5atr_b4H": "python s3b.py out.json .25 H",
+   "r5atr_b4P": "python s3b.py out.json .25 P",
+   "r5atr_b6S": "python s3b.py out.json .1666666666667 S",
+   "r5atr_b6H": "python s3b.py out.json .1666666666667 H",
+   "r5atr_b6P": "python s3b.py out.json .1666666666667 P",
+   "r5atr_b4c": "python s3b.py out.json .25 S one=1",
+   "r5atr_b2c": "python s3b.py out.json .5 S one=1"
+  },
+  "files": [
+   "bl.py",
+   "f2.py",
+   "mg.py",
+   "ref_disc.json",
+   "s3.py",
+   "s3b.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e5c042491ab2286d64aaa8fb54c5eccbba30d5b59c9fec93c2cf6c12dfcc4e76",
+   "seat_commit": "cb24da5c9ce108ffbd08cfe6c4137b7ee7047593",
+   "committed": "2026-12-26T15:51:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
