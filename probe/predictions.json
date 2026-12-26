@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-26T00:04:52+00:00, committed before the probe ran: diag probe r4pasx-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4pasx-s0": "python blind.py s0.json M0"
+  },
+  "files": [
+   "blind.py",
+   "cases.py",
+   "px.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d44707522b2cb85e7cf8adad5299b9d1fa075f37ba2fa9158445521fe78d045b",
+   "seat_commit": "13ecc05d25aa6ab3b2244f7024235489a84d2569",
+   "committed": "2026-12-26T00:04:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
