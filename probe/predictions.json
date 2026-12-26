@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-26T01:30:15+00:00, committed before the probe ran: diag probe r4tron-0r, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r": "python trun.py r twb 100 0,1 1,0 .5 && python trun.py r twb 100 0,1 1,0 .4",
+   "s": "python trun.py s twb 100 0,1 1,0 .5",
+   "f": "python trun.py r fr0 100 0,1 1,0 .5 && python trun.py r fr1 100 0,1 1,0 .5"
+  },
+  "files": [
+   "fem.py",
+   "gen.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "minet.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "run.py",
+   "shape.py",
+   "trun.py",
+   "tscene.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c1d0d22dc1a4bd63dee2fbab663201ea7aa3add3e1ebe5679e27764a93f58012",
+   "seat_commit": "f690bab85feb27bbe402c8116f56a85e5d12c91b",
+   "committed": "2026-12-26T01:29:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
