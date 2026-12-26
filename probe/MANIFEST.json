@@ -1,0 +1,32 @@
+[
+ {
+  "path": "fem.py",
+  "sha256_local": "6a95503e68c6914feafe328dfc4f1012e3ec33284ec2d4c402997a291df1fc9f",
+  "sha256_copied": "6a95503e68c6914feafe328dfc4f1012e3ec33284ec2d4c402997a291df1fc9f"
+ },
+ {
+  "path": "films.py",
+  "sha256_local": "7ffabc328f7ac81c6e55d5b2534e3f56606357a7e657577c18a425aa638321d3",
+  "sha256_copied": "7ffabc328f7ac81c6e55d5b2534e3f56606357a7e657577c18a425aa638321d3"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c04208ce7c8fd6d32b7e9cf597ea48c252e7f76d544571e72c3b1f27150de0a3",
+  "sha256_copied": "c04208ce7c8fd6d32b7e9cf597ea48c252e7f76d544571e72c3b1f27150de0a3"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "6f70d0c7d6c1ad100fcc25ee0a2fac70289e84d6160f12ed95edc183c52e1bf9",
+  "sha256_copied": "6f70d0c7d6c1ad100fcc25ee0a2fac70289e84d6160f12ed95edc183c52e1bf9"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "1194f47f64cd5b12a07b00678aadefc0aab24c89e24b7b388bd545486a6feb02",
+  "sha256_copied": "1194f47f64cd5b12a07b00678aadefc0aab24c89e24b7b388bd545486a6feb02"
+ },
+ {
+  "path": "shape.py",
+  "sha256_local": "3a7256e28127da3081b04fb2c91969b2ccd970822971a32662c39219df6c6f15",
+  "sha256_copied": "3a7256e28127da3081b04fb2c91969b2ccd970822971a32662c39219df6c6f15"
+ }
+]

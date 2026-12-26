@@ -1,0 +1,15 @@
+r5bl2-ref-round0	python films.py round .01,.03
+r5bl2-ref-round1	python films.py round .1,.3
+r5bl2-ref-round2	python films.py round .5,.7,1
+r5bl2-ref-round3	python films.py round 1.4,2
+r5bl2-ref-plate0	python films.py plate .01,.03
+r5bl2-ref-plate1	python films.py plate .1,.3
+r5bl2-ref-plate2	python films.py plate .5,.7,1
+r5bl2-ref-plate3	python films.py plate 1.4,2
+r5bl2-ref-nook0	python films.py nook .01,.03
+r5bl2-ref-nook1	python films.py nook .1,.3
+r5bl2-ref-nook2	python films.py nook .5,.7,1
+r5bl2-ref-nook3	python films.py nook 1.4,2
+r5bl2-ref-level	python films.py level .5,.7,1,1.4,2
+r5bl2-ref-disc	python films.py disc .5,.7,1,1.4,2
+r5bl2-ref-tilt	python films.py tilt .5,.7,1,1.4,2
