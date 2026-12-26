@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-26T05:07:32+00:00, committed before the probe ran: diag probe r4zmrk-u, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "u00": "LEV=0 python zrun.py path ref 11 bim02 .4",
+   "u01": "LEV=0 python zrun.py path ref 11 thm03 .4",
+   "u02": "LEV=1 python zrun.py path ref 11 bim02 .4",
+   "u03": "LEV=1 python zrun.py path ref 11 thm03 .4",
+   "u04": "LEV=2 python zrun.py path ref 11 bim02 .4",
+   "u05": "LEV=2 python zrun.py path ref 11 thm03 .4"
+  },
+  "files": [
+   "fem.py",
+   "free_1415035277.json",
+   "genk.py",
+   "genlead.py",
+   "genold.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "measure.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pl.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "ref.py",
+   "shape.py",
+   "zl.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py",
+   "zrun.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9274a762d7da09db3769fa9cdaa0ba022800c330ce9d7d0953aef020d82b5b02",
+   "seat_commit": "5457b98d01af4a80b8b12a847913745d6bee0b5c",
+   "committed": "2026-12-26T05:04:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
