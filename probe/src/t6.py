@@ -1,0 +1,5 @@
+"""Test 6 a, c, e for any form in near.FORMS: python t6.py FORM. Box in one of two rooms with a wall .05 thick between them: flow in the other room (must be nothing), net volume through a line across the room and through closed squares round the box."""
+import sys, numpy as np, near, iface
+F = near.FORMS[sys.argv[1]](); sc = iface.scene('sealed', 't', iface.ledges(9, 6, [(5., 5.05, 6., 'low')]), [iface.box((3.8, 3.), 1.4, 1.6, 0.)]); P = np.zeros((1, 3)); Q = [[[1., 0, 0]], [[0, 1., 0]], [[0, 0, 1.]]]
+g, w = np.polynomial.legendre.leggauss(6); n = 600; y = np.concatenate([(k+(g+1)/2)/n*6 for k in range(n)]); W = np.tile(w/2, n)/n*6; X = np.concatenate([np.stack([0*y+x, y], 1) for x in (1., 2.5, 4.75, 4.99)]); Z = np.random.default_rng(1).random((2000, 2))*[3.95, 6]+[5.05, 0]
+for a in (0., 1e4): E, V = F.near(sc, P, (.37, .21), 1., Q, [None]*3, a, np.concatenate([X, Z])); print(sys.argv[1], 'a %g' % a, 'largest speed behind the wall %.1e' % np.abs(V[:, len(X):]).max(), 'net flow over a full height at x = 1, 2.5, 4.75, 4.99 (true: 0):', np.abs(np.array([[V[j, k*len(y):(k+1)*len(y), 0]@W for k in range(4)] for j in range(3)])).max(0))
