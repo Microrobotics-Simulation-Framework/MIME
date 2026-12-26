@@ -1,0 +1,12 @@
+[
+ {
+  "path": "sp.py",
+  "sha256_local": "12dda424d8d6ae21d349bb03826fc6711e66a61b75e877968d8b199c0e904326",
+  "sha256_copied": "12dda424d8d6ae21d349bb03826fc6711e66a61b75e877968d8b199c0e904326"
+ },
+ {
+  "path": "za.py",
+  "sha256_local": "bc06ccc3d13bde00988d3e912ef4052ededaf49c89e8724556740245caec4a86",
+  "sha256_copied": "bc06ccc3d13bde00988d3e912ef4052ededaf49c89e8724556740245caec4a86"
+ }
+]
