@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-26T03:06:50+00:00, committed before the probe ran: diag probe r4swit-f3, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f0": "CAP=1000 python sw.py o.jsonl M30 0:1:3:65,0:.5:3:65,0:.25:2:33,0:1:quiet,0:.5:quiet,0:.25:quiet",
+   "f1": "CAP=1000 python sw.py o.jsonl M30 1:1:3:65,1:.5:3:65,1:.25:2:33,1:1:quiet,1:.5:quiet,1:.25:quiet",
+   "f2": "CAP=1000 python sw.py o.jsonl M30 2:1:3:65,2:.5:3:65,2:.25:2:33,2:1:quiet,2:.5:quiet,2:.25:quiet",
+   "f3": "CAP=1000 python sw.py o.jsonl M30 3:1:3:65,3:.5:3:65,3:.25:2:33,3:1:quiet,3:.5:quiet,3:.25:quiet",
+   "f4": "CAP=1000 python sw.py o.jsonl M30 4:1:3:65,4:.5:3:65,4:.25:2:33,4:1:quiet,4:.5:quiet,4:.25:quiet",
+   "f5": "CAP=1000 python sw.py o.jsonl M30 5:1:3:65,5:.5:3:65,5:.25:2:33,5:1:quiet,5:.5:quiet,5:.25:quiet",
+   "f6": "CAP=1000 python sw.py o.jsonl M30 6:1:3:65,6:.5:3:65,6:.25:2:33,6:1:quiet,6:.5:quiet,6:.25:quiet",
+   "f7": "CAP=1000 python sw.py o.jsonl M30 7:1:3:65,7:.5:3:65,7:.25:2:33,7:1:quiet,7:.5:quiet,7:.25:quiet",
+   "f8": "CAP=1000 python sw.py o.jsonl M30 8:1:3:65,8:.5:3:65,8:.25:2:33,8:1:quiet,8:.5:quiet,8:.25:quiet",
+   "f9": "CAP=1000 python sw.py o.jsonl M30 9:1:3:65,9:.5:3:65,9:.25:2:33,9:1:quiet,9:.5:quiet,9:.25:quiet",
+   "f10": "CAP=1000 python sw.py o.jsonl M30 10:1:3:65,10:.5:3:65,10:.25:2:33,10:1:quiet,10:.5:quiet,10:.25:quiet",
+   "f11": "CAP=1000 python sw.py o.jsonl M30 11:1:3:65,11:.5:3:65,11:.25:2:33,11:1:quiet,11:.5:quiet,11:.25:quiet",
+   "t": "python sw.py o.jsonl M30 0:1:tie,1:1:tie,2:1:tie,3:1:tie,4:1:tie,5:1:tie,6:1:tie,7:1:tie,8:1:tie,9:1:tie,10:1:tie,11:1:tie,0:.5:tie,1:.5:tie,2:.5:tie,3:.5:tie,4:.5:tie,5:.5:tie,6:.5:tie,7:.5:tie,8:.5:tie,9:.5:tie,10:.5:tie,11:.5:tie,0:.25:tie,1:.25:tie,2:.25:tie,3:.25:tie,4:.25:tie,5:.25:tie,6:.25:tie,7:.25:tie,8:.25:tie,9:.25:tie,10:.25:tie,11:.25:tie",
+   "s": "python sw.py o.jsonl M30 100:1,101:1,102:1,103:1,104:1,105:1,200:1,201:1,202:1,203:1,204:1,205:1,100:.5,101:.5,102:.5,103:.5,104:.5,105:.5,200:.5,201:.5,202:.5,203:.5,204:.5,205:.5,100:.25,101:.25,102:.25,103:.25,104:.25,105:.25,200:.25,201:.25,202:.25,203:.25,204:.25,205:.25 ; python sw.py o.jsonl M11 100:1,101:1,102:1,103:1,104:1,105:1,200:1,201:1,202:1,203:1,204:1,205:1,100:.5,101:.5,102:.5,103:.5,104:.5,105:.5,200:.5,201:.5,202:.5,203:.5,204:.5,205:.5,100:.25,101:.25,102:.25,103:.25,104:.25,105:.25,200:.25,201:.25,202:.25,203:.25,204:.25,205:.25"
+  },
+  "files": [
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "mend/zpot.py",
+   "mend/zpot_kern.py",
+   "mend/zpot_space.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "scn.py",
+   "sl.py",
+   "sw.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "464d11d275e80134ec3cbf75b3c76f2f7dec93e534e1fc8d16837e5b73c57d73",
+   "seat_commit": "77763a2750758d5171f397b0c86012d8ac2b889d",
+   "committed": "2026-12-26T03:06:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
