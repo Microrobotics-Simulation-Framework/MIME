@@ -1,0 +1,27 @@
+[
+ {
+  "path": "null.py",
+  "sha256_local": "85a816eb7a5c3b419d199910441ab656f7fbc8460553d9ee1ab1e9bf8eebf6c5",
+  "sha256_copied": "85a816eb7a5c3b419d199910441ab656f7fbc8460553d9ee1ab1e9bf8eebf6c5"
+ },
+ {
+  "path": "prec.py",
+  "sha256_local": "7b3b754145640dab001afa39570df0664f569a09c7d5182252bf6d176645f9ae",
+  "sha256_copied": "7b3b754145640dab001afa39570df0664f569a09c7d5182252bf6d176645f9ae"
+ },
+ {
+  "path": "ring.py",
+  "sha256_local": "e91503a6bd870ff3e7f92929589d32ff0790921c8a57dd40d95ea00ca92ff998",
+  "sha256_copied": "e91503a6bd870ff3e7f92929589d32ff0790921c8a57dd40d95ea00ca92ff998"
+ },
+ {
+  "path": "runs.py",
+  "sha256_local": "e76d9dcbc4bf3bab1bfef8f5346277fa6c02c69be8ab759f151f53546722c830",
+  "sha256_copied": "e76d9dcbc4bf3bab1bfef8f5346277fa6c02c69be8ab759f151f53546722c830"
+ },
+ {
+  "path": "touch.py",
+  "sha256_local": "a06736789997c913c75ac370d8a37724fbbbb2128d40b732840c8caca0a82047",
+  "sha256_copied": "a06736789997c913c75ac370d8a37724fbbbb2128d40b732840c8caca0a82047"
+ }
+]
