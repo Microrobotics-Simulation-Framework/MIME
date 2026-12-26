@@ -1,0 +1,10 @@
+gP0.2	python -W ignore truth.py g.json 5 4 1.5 GP0.2
+gC0.1	python -W ignore truth.py g.json 5 4 1.5 GC0.1
+gP0.14	python -W ignore truth.py g.json 5 4 1.5 GP0.14
+gC0.07	python -W ignore truth.py g.json 5 4 1.5 GC0.07
+gP0.1	python -W ignore truth.py g.json 5 4 1.5 GP0.1
+gC0.05	python -W ignore truth.py g.json 5 4 1.5 GC0.05
+gP0.07	python -W ignore truth.py g.json 5 4 1.5 GP0.07
+gC0.035	python -W ignore truth.py g.json 5 4 1.5 GC0.035
+gP0.05	python -W ignore truth.py g.json 5 4 1.5 GP0.05
+gC0.025	python -W ignore truth.py g.json 5 4 1.5 GC0.025
