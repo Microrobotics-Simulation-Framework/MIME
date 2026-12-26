@@ -1,0 +1,10 @@
+wall0-a
+wall0-s
+wall1-a
+wall1-t
+wall2-a
+wall3-a
+wall3-s
+wall4-a
+wall5-a
+wall5-t
