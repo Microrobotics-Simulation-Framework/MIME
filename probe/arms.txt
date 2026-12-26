@@ -1,0 +1,10 @@
+r5reqq_el8
+r5reqq_et16
+r5reqq_el16
+r5reqq_et8s
+r5reqq_et16s
+r5reqq_et8b
+r5reqq_el8b
+r5reqq_et12
+r5reqq_el12
+r5reqq_et16b
