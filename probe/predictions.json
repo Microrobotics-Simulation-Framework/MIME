@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-26T01:38:19+00:00, committed before the probe ran: diag probe r4cnsc-i, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "mc1": "python run6.py mc1.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=1.0341 ox=0.412 oy=0.352 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.1406 sig=0.08181 g0d=0.7814 p0r=7.468 nu=0.2497 G=1.076 mu=1.405 grow=.4 Hmax=.15 kap=4",
+   "mc3": "python run6.py mc3.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.3008 ox=0.415 oy=0.275 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.06654 sig=0.08954 g0d=1.197 p0r=10.22 nu=0.3789 G=1.322 mu=1.301 grow=.4 Hmax=.15 kap=4",
+   "mc7": "python run6.py mc7.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=1.3563 ox=0.391 oy=0.169 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.0194 sig=0.1159 g0d=0.888 p0r=17.1 nu=0.3117 G=2.573 mu=0.6047 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 kap=4",
+   "nc1": "python run6.py nc1.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=1.0341 ox=0.412 oy=0.352 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.1406 sig=0.08181 g0d=0.7814 p0r=7.468 nu=0.2497 G=1.076 mu=1.405 grow=.4 Hmax=.15 dt0=.01 grow_t=1.25 dtmax=.125 tend=2.2",
+   "nc3": "python run6.py nc3.json budget=3000 log=1 th=0 lat=1 kap=2 tol=1e-4 rot=0.3008 ox=0.415 oy=0.275 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.06654 sig=0.08954 g0d=1.197 p0r=10.22 nu=0.3789 G=1.322 mu=1.301 grow=.4 Hmax=.15 dt0=.01 grow_t=1.25 dtmax=.125 tend=2.2",
+   "pc3": "python sw.py pc3.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.06654 sig=0.08954 g0d=1.197 p0r=10.22 nu=0.3789 G=1.322 mu=1.301 grow=.4 Hmax=.15 sw=window",
+   "pc5": "python sw.py pc5.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.04074 sig=0.09629 g0d=0.9186 p0r=5.807 nu=0.2927 G=1.719 mu=1.431 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 sw=window",
+   "pc6": "python sw.py pc6.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.02889 sig=0.09188 g0d=0.9314 p0r=3.142 nu=0.3728 G=2.83 mu=0.686 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 sw=window",
+   "pc8": "python sw.py pc8.json budget=3000 log=1 th=0 kap=2 tol=1e-4 clamp=2 dt0=.02 grow_t=1.5 dtmax=.25 tend=2.6 bR=0.01443 sig=0.1021 g0d=0.7263 p0r=16.03 nu=0.3633 G=2.54 mu=1.534 grow=.6 Hs=8 Hbmax=.2 Hmax=.2 sw=window"
+  },
+  "files": [
+   "carry.py",
+   "cases25.py",
+   "con.py",
+   "el.py",
+   "film1.py",
+   "front.py",
+   "geo.py",
+   "lat.py",
+   "law.py",
+   "model.py",
+   "motion.py",
+   "one.py",
+   "place.py",
+   "ref.py",
+   "run6.py",
+   "soft.py",
+   "solve.py",
+   "solvek.py",
+   "space.py",
+   "sw.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d7184a5965097a9108dde6452f6137a88f68898722d9f66ff63efe25d918dba6",
+   "seat_commit": "9ebde0c309af264ae9f228438f85a7e2d2483fc8",
+   "committed": "2026-12-26T01:38:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
