@@ -1,0 +1,52 @@
+[
+ {
+  "path": "d2.py",
+  "sha256_local": "9792c42318f0507bd22102cf5b9a7990c4c8e60bd87220b68486b2fa792d0b35",
+  "sha256_copied": "9792c42318f0507bd22102cf5b9a7990c4c8e60bd87220b68486b2fa792d0b35"
+ },
+ {
+  "path": "d3.py",
+  "sha256_local": "fa8f53053cf59cf076bb9f159e252dd2759410a674465e401fe5b6d381e6e2cf",
+  "sha256_copied": "fa8f53053cf59cf076bb9f159e252dd2759410a674465e401fe5b6d381e6e2cf"
+ },
+ {
+  "path": "d3geo.py",
+  "sha256_local": "97ee2454587352c4b312d0cb49b97bdd47da02fb88dab3aa07b463228f939a2a",
+  "sha256_copied": "97ee2454587352c4b312d0cb49b97bdd47da02fb88dab3aa07b463228f939a2a"
+ },
+ {
+  "path": "disc.py",
+  "sha256_local": "1049d8af643e50655b90f1c9fc1557dc0b690e925ab1dae531bdce57f5cf246d",
+  "sha256_copied": "1049d8af643e50655b90f1c9fc1557dc0b690e925ab1dae531bdce57f5cf246d"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874",
+  "sha256_copied": "7d9996e93d9ca16494d1b3800d0419a58b14d943775a9b5edbae40c23d0e4874"
+ },
+ {
+  "path": "graph.py",
+  "sha256_local": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc",
+  "sha256_copied": "1824aef8ee911471bf802af5b9f8c76bb99dcf405bf46e4f4559e2ad36195bdc"
+ },
+ {
+  "path": "levels.py",
+  "sha256_local": "62240bbc62e3d0d3878e4dfc749161e5f08531ba53c42b26f5c13f04828acb88",
+  "sha256_copied": "62240bbc62e3d0d3878e4dfc749161e5f08531ba53c42b26f5c13f04828acb88"
+ },
+ {
+  "path": "loop.py",
+  "sha256_local": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9",
+  "sha256_copied": "89b334289f3754411f9e3dc2ae9dce6dca5de69b468952c1cd7776a93c8901b9"
+ },
+ {
+  "path": "parts.py",
+  "sha256_local": "09934d036c2361ddee3d26d97d716ed9f7b64e25d32977e7e00e968b2926b6d1",
+  "sha256_copied": "09934d036c2361ddee3d26d97d716ed9f7b64e25d32977e7e00e968b2926b6d1"
+ },
+ {
+  "path": "poses.json",
+  "sha256_local": "ffb0c708440c8cef240e2ee85711c1a6b6b96a7ae452485ec3b1fb26273a6d38",
+  "sha256_copied": "ffb0c708440c8cef240e2ee85711c1a6b6b96a7ae452485ec3b1fb26273a6d38"
+ }
+]

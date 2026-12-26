@@ -1,0 +1,1 @@
+n0	mkdir -p out; RULE=quick python d3.py l01 --fast --limit 80 --tag quick; RULE=true python d3.py l01 --fast --limit 80 --tag true; RULE=quick python d3.py t02 --fast --limit 80 --tag quick; RULE=true python d3.py t02 --fast --limit 80 --tag true; RULE=quick python d3.py t03 --fast --limit 80 --tag quick; RULE=true python d3.py t03 --fast --limit 80 --tag true
