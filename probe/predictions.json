@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-26T01:51:59+00:00, committed before the probe ran: diag probe r4half-h, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4half-h0": "python hv.py h0 cases=H0,H4,H8,H12,H16,H20,H24,H28,H32,H36,H40,H44,H48,H52,H56 guard=none,half,sign,rate,full acc=3e-2,1e-2 tmax=100",
+   "r4half-h1": "python hv.py h1 cases=H1,H5,H9,H13,H17,H21,H25,H29,H33,H37,H41,H45,H49,H53,H57 guard=none,half,sign,rate,full acc=3e-2,1e-2 tmax=100",
+   "r4half-h2": "python hv.py h2 cases=H2,H6,H10,H14,H18,H22,H26,H30,H34,H38,H42,H46,H50,H54,H58 guard=none,half,sign,rate,full acc=3e-2,1e-2 tmax=100",
+   "r4half-h3": "python hv.py h3 cases=H3,H7,H11,H15,H19,H23,H27,H31,H35,H39,H43,H47,H51,H55,H59 guard=none,half,sign,rate,full acc=3e-2,1e-2 tmax=100"
+  },
+  "files": [
+   "cases.py",
+   "hv.py",
+   "px.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e20faff80d9155d871c9f10e9d7aba9bf4fc30dffce0ae7365637f5b4d858b70",
+   "seat_commit": "f227ab3a07e0aa576f35ebad23f454ce70f60648",
+   "committed": "2026-12-26T01:40:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
