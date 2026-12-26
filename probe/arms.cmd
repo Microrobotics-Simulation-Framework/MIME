@@ -1,0 +1,1 @@
+a	python -W ignore ke.py a.json scene=cube gap=0.5 L=1 top=1 at=3.5,3.5 j=0 shift=11 && python -W ignore ke.py b.json scene=plate gap=0.5 L=1 top=1 at=3.5,3.5 j=0 shift=11 && python -W ignore ke.py c.json scene=cube gap=0.5 L=1 top=1 at=3.5,3.5 j=0 shift=12 && python -W ignore ke.py d.json scene=plate gap=0.5 L=1 top=1 at=3.5,3.5 j=0 shift=12
