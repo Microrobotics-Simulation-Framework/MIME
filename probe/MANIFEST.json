@@ -1,0 +1,22 @@
+[
+ {
+  "path": "green.py",
+  "sha256_local": "863f2bfe4d4e5e430c007b488a36a0be0a687d29015532bb2665e2406b11cee3",
+  "sha256_copied": "863f2bfe4d4e5e430c007b488a36a0be0a687d29015532bb2665e2406b11cee3"
+ },
+ {
+  "path": "low.py",
+  "sha256_local": "0e75d64b0bf940bf80640f0796b345b107fc1eaf7fc336936331f35e06b5c8ae",
+  "sha256_copied": "0e75d64b0bf940bf80640f0796b345b107fc1eaf7fc336936331f35e06b5c8ae"
+ },
+ {
+  "path": "poses.json",
+  "sha256_local": "0a0617497509c673dd376dc2b65f04a92f8248a370d2f14fb439430da2e797db",
+  "sha256_copied": "0a0617497509c673dd376dc2b65f04a92f8248a370d2f14fb439430da2e797db"
+ },
+ {
+  "path": "scenes.json",
+  "sha256_local": "9ecb7edf266d19ea670371ee37d0d01d550263dfb1572e221797e2c6a680d43e",
+  "sha256_copied": "9ecb7edf266d19ea670371ee37d0d01d550263dfb1572e221797e2c6a680d43e"
+ }
+]
