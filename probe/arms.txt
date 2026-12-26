@@ -1,0 +1,12 @@
+fim00_01
+fim00_2
+fim01_01
+fim01_2
+clm00_01
+clm00_2
+clm02_01
+clm02_2
+bim00_01
+bim00_2
+bim02_01
+bim02_2
