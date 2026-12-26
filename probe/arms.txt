@@ -1,0 +1,12 @@
+a1p
+a1m
+a1g
+a3p
+a3m
+a3g
+b1p
+b1m
+b1g
+b3p
+b3m
+b3g
