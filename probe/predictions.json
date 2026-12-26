@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-26T15:11:28+00:00, committed before the probe ran: diag probe r5atr-3, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5atr_f1": "python sw.py out.json disc,level,tilt .1,.03,.01,.001 .5 A,S,H,S0",
+   "r5atr_f2": "python sw.py out.json disc,level,tilt .3,.1,.03,.01,.001 .5 S,H n=12 sub=3",
+   "r5atr_f3": "python sw.py out.json disc,level,tilt .3,.1,.03,.01,.001 1.,.25 S,H",
+   "r5atr_f4": "python sw.py out.json disc,level,tilt .1,.03,.01,.001 .5 S slope=0",
+   "r5atr_w1": "python sw.py out.json disc,level,tilt .3 .6,.3,.2 S,H slope=0",
+   "r5atr_g3": "python sw.py out.json disc,level,tilt .3 .6,.4,.3,.2,.15 S,H G=.25,.5,.75,1.5",
+   "r5atr_g1": "python sw.py out.json level,tilt .1 .2,.1,.05 S,H G=.25,.5,.75",
+   "r5atr_r3": "python sw.py out.json round,roundt .3 .6,.3,.2,.15,.1,.075,.05 S,H",
+   "r5atr_r1": "python sw.py out.json round,roundt .1 .2,.1,.0666666666667,.05,.0375 S,H"
+  },
+  "files": [
+   "f2.py",
+   "ref_disc.json",
+   "ref_level.json",
+   "ref_tilt.json",
+   "sw.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d3faad789a83d51f97edcbd2fd02b23c9f91ce955bec0f3c511e7c592c3af61d",
+   "seat_commit": "cfb86ed01260c47be2ac903cdfb1e41a1e1a843e",
+   "committed": "2026-12-26T15:11:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
