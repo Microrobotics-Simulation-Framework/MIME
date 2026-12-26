@@ -1,0 +1,12 @@
+levela	python -W ignore t2.py P level .5 .5,.7,1
+levelb	python -W ignore t2.py P level .5 1.3,1.6
+levelc	python -W ignore t2.py P level .5 2,2.6
+tilta	python -W ignore t2.py P tilt .5 .5,.7,1
+tiltb	python -W ignore t2.py P tilt .5 1.3,1.6
+tiltc	python -W ignore t2.py P tilt .5 2,2.6
+rounda	python -W ignore t2.py P round .5 .5,.7,1
+roundb	python -W ignore t2.py P round .5 1.3,1.6
+roundc	python -W ignore t2.py P round .5 2,2.6
+rounde	python -W ignore t2.py P round 1 .3,.1
+roundf	python -W ignore t2.py P round 1 .03,.01
+levelq	python -W ignore t2.py P level .25 1.3
