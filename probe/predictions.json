@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-26T00:53:57+00:00, committed before the probe ran: diag probe r4dist-c, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubc",
+  "arms": {
+   "c0": "mkdir -p out; RULE=quick python d3.py f00 --fast --limit 80 --tag quick; RULE=true python d3.py f00 --fast --limit 80 --tag true; RULE=quick python d3.py f08 --fast --limit 80 --tag quick; RULE=true python d3.py f08 --fast --limit 80 --tag true; RULE=quick python d3.py f16 --fast --limit 80 --tag quick; RULE=true python d3.py f16 --fast --limit 80 --tag true; RULE=quick python d3.py f24 --fast --limit 80 --tag quick; RULE=true python d3.py f24 --fast --limit 80 --tag true; RULE=quick python d3.py oldk00 --fast --limit 80 --tag quick; RULE=true python d3.py oldk00 --fast --limit 80 --tag true",
+   "c1": "mkdir -p out; RULE=quick python d3.py l01 --fast --limit 80 --tag quick; RULE=true python d3.py l01 --fast --limit 80 --tag true; RULE=quick python d3.py l09 --fast --limit 80 --tag quick; RULE=true python d3.py l09 --fast --limit 80 --tag true; RULE=quick python d3.py l17 --fast --limit 80 --tag quick; RULE=true python d3.py l17 --fast --limit 80 --tag true; RULE=quick python d3.py l25 --fast --limit 80 --tag quick; RULE=true python d3.py l25 --fast --limit 80 --tag true; RULE=quick python d3.py oldk01 --fast --limit 80 --tag quick; RULE=true python d3.py oldk01 --fast --limit 80 --tag true",
+   "c2": "mkdir -p out; RULE=quick python d3.py t02 --fast --limit 80 --tag quick; RULE=true python d3.py t02 --fast --limit 80 --tag true; RULE=quick python d3.py t10 --fast --limit 80 --tag quick; RULE=true python d3.py t10 --fast --limit 80 --tag true; RULE=quick python d3.py t18 --fast --limit 80 --tag quick; RULE=true python d3.py t18 --fast --limit 80 --tag true; RULE=quick python d3.py t26 --fast --limit 80 --tag quick; RULE=true python d3.py t26 --fast --limit 80 --tag true; RULE=quick python d3.py oldk02 --fast --limit 80 --tag quick; RULE=true python d3.py oldk02 --fast --limit 80 --tag true",
+   "c3": "mkdir -p out; RULE=quick python d3.py t03 --fast --limit 80 --tag quick; RULE=true python d3.py t03 --fast --limit 80 --tag true; RULE=quick python d3.py t11 --fast --limit 80 --tag quick; RULE=true python d3.py t11 --fast --limit 80 --tag true; RULE=quick python d3.py t19 --fast --limit 80 --tag quick; RULE=true python d3.py t19 --fast --limit 80 --tag true; RULE=quick python d3.py t27 --fast --limit 80 --tag quick; RULE=true python d3.py t27 --fast --limit 80 --tag true; RULE=quick python d3.py oldr09 --fast --limit 80 --tag quick; RULE=true python d3.py oldr09 --fast --limit 80 --tag true",
+   "c4": "mkdir -p out; RULE=quick python d3.py f04 --fast --limit 80 --tag quick; RULE=true python d3.py f04 --fast --limit 80 --tag true; RULE=quick python d3.py f12 --fast --limit 80 --tag quick; RULE=true python d3.py f12 --fast --limit 80 --tag true; RULE=quick python d3.py f20 --fast --limit 80 --tag quick; RULE=true python d3.py f20 --fast --limit 80 --tag true; RULE=quick python d3.py b28 --fast --limit 80 --tag quick; RULE=true python d3.py b28 --fast --limit 80 --tag true; RULE=quick python d3.py oldr10 --fast --limit 80 --tag quick; RULE=true python d3.py oldr10 --fast --limit 80 --tag true",
+   "c5": "mkdir -p out; RULE=quick python d3.py l05 --fast --limit 80 --tag quick; RULE=true python d3.py l05 --fast --limit 80 --tag true; RULE=quick python d3.py l13 --fast --limit 80 --tag quick; RULE=true python d3.py l13 --fast --limit 80 --tag true; RULE=quick python d3.py l21 --fast --limit 80 --tag quick; RULE=true python d3.py l21 --fast --limit 80 --tag true; RULE=quick python d3.py b29 --fast --limit 80 --tag quick; RULE=true python d3.py b29 --fast --limit 80 --tag true",
+   "c6": "mkdir -p out; RULE=quick python d3.py t06 --fast --limit 80 --tag quick; RULE=true python d3.py t06 --fast --limit 80 --tag true; RULE=quick python d3.py t14 --fast --limit 80 --tag quick; RULE=true python d3.py t14 --fast --limit 80 --tag true; RULE=quick python d3.py t22 --fast --limit 80 --tag quick; RULE=true python d3.py t22 --fast --limit 80 --tag true; RULE=quick python d3.py b30 --fast --limit 80 --tag quick; RULE=true python d3.py b30 --fast --limit 80 --tag true",
+   "c7": "mkdir -p out; RULE=quick python d3.py t07 --fast --limit 80 --tag quick; RULE=true python d3.py t07 --fast --limit 80 --tag true; RULE=quick python d3.py t15 --fast --limit 80 --tag quick; RULE=true python d3.py t15 --fast --limit 80 --tag true; RULE=quick python d3.py t23 --fast --limit 80 --tag quick; RULE=true python d3.py t23 --fast --limit 80 --tag true; RULE=quick python d3.py b31 --fast --limit 80 --tag quick; RULE=true python d3.py b31 --fast --limit 80 --tag true"
+  },
+  "files": [
+   "d2.py",
+   "d3.py",
+   "d3geo.py",
+   "disc.py",
+   "geom.py",
+   "graph.py",
+   "levels.py",
+   "loop.py",
+   "parts.py",
+   "poses.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "028e53595f28dac4d3f0b858af7ffc7546b2fd0bb7db0a6ca66007d01dc66ea9",
+   "seat_commit": "8bea854d7814e5191f0928bb78e38f295468d8bc",
+   "committed": "2026-12-26T00:46:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
