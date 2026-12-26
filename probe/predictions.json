@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-26T01:58:35+00:00, committed before the probe ran: diag probe r4half-r, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4half-r0": "python arch.py r0 A0",
+   "r4half-r1": "python arch.py r1 A1",
+   "r4half-r2": "python arch.py r2 A2",
+   "r4half-r3": "python arch.py r3 A3",
+   "r4half-r4": "python arch.py r4 A4",
+   "r4half-r5": "python arch.py r5 A5",
+   "r4half-r6": "python arch.py r6 A6",
+   "r4half-r7": "python arch.py r7 A7"
+  },
+  "files": [
+   "arch.py",
+   "cases.py",
+   "hv.py",
+   "px.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "32dd72c129eb9b047415d52d83ace041d7142ce8e95913aeb16c668061a634aa",
+   "seat_commit": "17d92868fe259b254dcab549400aaa95b75d5bf6",
+   "committed": "2026-12-26T01:58:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
