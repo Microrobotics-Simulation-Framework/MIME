@@ -1,0 +1,12 @@
+[
+ {
+  "path": "fm.py",
+  "sha256_local": "23ccb24cd21af44280bede2012a7411af63bf7aa1377ea775c2dbb1c22a5b5bd",
+  "sha256_copied": "23ccb24cd21af44280bede2012a7411af63bf7aa1377ea775c2dbb1c22a5b5bd"
+ },
+ {
+  "path": "kx.py",
+  "sha256_local": "d7adf2024a727be9fb6145ced99190c8aecfc48b0a4f6473817b271b1d3c6e72",
+  "sha256_copied": "d7adf2024a727be9fb6145ced99190c8aecfc48b0a4f6473817b271b1d3c6e72"
+ }
+]
