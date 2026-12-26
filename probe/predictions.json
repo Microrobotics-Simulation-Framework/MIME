@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-26T14:43:38+00:00, committed before the probe ran: diag probe r5zfun2-0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub2",
+  "arms": {
+   "r5zf2_t": "python -W ignore slim.py o.jsonl kind=gate g=.001 h=.25 sets=S,B,Bk",
+   "r5zf2_u": "python -W ignore slim.py o.jsonl kind=pair g=.001 h=1 sets=S,BL2"
+  },
+  "files": [
+   "jet.py",
+   "jets.py",
+   "ref.json",
+   "scene.py",
+   "slim.py",
+   "zl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "c0432ac010aaf6816c3057ec12f02d8b6614f2e47167521b1f40593f38978136",
+   "seat_commit": "cc6f26acff3973f33bf0d8a09b30a238dc424a6e",
+   "committed": "2026-12-26T14:43:35+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
