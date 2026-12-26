@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-26T01:11:09+00:00, committed before the probe ran: diag probe r4spsc-l, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "l0": "mkdir -p out && python lb.py out/r.jsonl cases.json disc0 N=256 &&  python lb.py out/r.jsonl cases.json disc0 N=512 &&  python lb.py out/r.jsonl cases.json disc0 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json disc1 N=256 &&  python lb.py out/r.jsonl cases.json disc1 N=512 &&  python lb.py out/r.jsonl cases.json disc1 N=768",
+   "l1": "mkdir -p out && python lb.py out/r.jsonl cases.json disc2 N=256 &&  python lb.py out/r.jsonl cases.json disc2 N=512 &&  python lb.py out/r.jsonl cases.json disc2 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json disc3 N=256 &&  python lb.py out/r.jsonl cases.json disc3 N=512 &&  python lb.py out/r.jsonl cases.json disc3 N=768",
+   "l2": "mkdir -p out && python lb.py out/r.jsonl cases.json box0 N=256 &&  python lb.py out/r.jsonl cases.json box0 N=512 &&  python lb.py out/r.jsonl cases.json box0 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json box1 N=256 &&  python lb.py out/r.jsonl cases.json box1 N=512 &&  python lb.py out/r.jsonl cases.json box1 N=768",
+   "l3": "mkdir -p out && python lb.py out/r.jsonl cases.json box2 N=256 &&  python lb.py out/r.jsonl cases.json box2 N=512 &&  python lb.py out/r.jsonl cases.json box2 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json box3 N=256 &&  python lb.py out/r.jsonl cases.json box3 N=512 &&  python lb.py out/r.jsonl cases.json box3 N=768",
+   "l4": "mkdir -p out && python lb.py out/r.jsonl cases.json wedge0 N=256 &&  python lb.py out/r.jsonl cases.json wedge0 N=512 &&  python lb.py out/r.jsonl cases.json wedge0 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json wedge1 N=256 &&  python lb.py out/r.jsonl cases.json wedge1 N=512 &&  python lb.py out/r.jsonl cases.json wedge1 N=768",
+   "l5": "mkdir -p out && python lb.py out/r.jsonl cases.json wedge2 N=256 &&  python lb.py out/r.jsonl cases.json wedge2 N=512 &&  python lb.py out/r.jsonl cases.json wedge2 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json wedge3 N=256 &&  python lb.py out/r.jsonl cases.json wedge3 N=512 &&  python lb.py out/r.jsonl cases.json wedge3 N=768",
+   "l6": "mkdir -p out && python lb.py out/r.jsonl cases.json plate0 N=256 &&  python lb.py out/r.jsonl cases.json plate0 N=512 &&  python lb.py out/r.jsonl cases.json plate0 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json plate1 N=256 &&  python lb.py out/r.jsonl cases.json plate1 N=512 &&  python lb.py out/r.jsonl cases.json plate1 N=768",
+   "l7": "mkdir -p out && python lb.py out/r.jsonl cases.json plate2 N=256 &&  python lb.py out/r.jsonl cases.json plate2 N=512 &&  python lb.py out/r.jsonl cases.json plate2 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json two0 N=256 &&  python lb.py out/r.jsonl cases.json two0 N=512 &&  python lb.py out/r.jsonl cases.json two0 N=768",
+   "l8": "mkdir -p out && python lb.py out/r.jsonl cases.json two1 N=256 &&  python lb.py out/r.jsonl cases.json two1 N=512 &&  python lb.py out/r.jsonl cases.json two1 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json two2 N=256 &&  python lb.py out/r.jsonl cases.json two2 N=512 &&  python lb.py out/r.jsonl cases.json two2 N=768",
+   "l9": "mkdir -p out && python lb.py out/r.jsonl cases.json two3 N=256 &&  python lb.py out/r.jsonl cases.json two3 N=512 &&  python lb.py out/r.jsonl cases.json two3 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json wall0 N=256 &&  python lb.py out/r.jsonl cases.json wall0 N=512 &&  python lb.py out/r.jsonl cases.json wall0 N=768",
+   "l10": "mkdir -p out && python lb.py out/r.jsonl cases.json wall1 N=256 &&  python lb.py out/r.jsonl cases.json wall1 N=512 &&  python lb.py out/r.jsonl cases.json wall1 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json wall2 N=256 &&  python lb.py out/r.jsonl cases.json wall2 N=512 &&  python lb.py out/r.jsonl cases.json wall2 N=768",
+   "l11": "mkdir -p out && python lb.py out/r.jsonl cases.json wall3 N=256 &&  python lb.py out/r.jsonl cases.json wall3 N=512 &&  python lb.py out/r.jsonl cases.json wall3 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json tiny0 N=256 &&  python lb.py out/r.jsonl cases.json tiny0 N=512 &&  python lb.py out/r.jsonl cases.json tiny0 N=768",
+   "l12": "mkdir -p out && python lb.py out/r.jsonl cases.json tiny1 N=256 &&  python lb.py out/r.jsonl cases.json tiny1 N=512 &&  python lb.py out/r.jsonl cases.json tiny1 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json tiny2 N=256 &&  python lb.py out/r.jsonl cases.json tiny2 N=512 &&  python lb.py out/r.jsonl cases.json tiny2 N=768",
+   "l13": "mkdir -p out && python lb.py out/r.jsonl cases.json tiny3 N=256 &&  python lb.py out/r.jsonl cases.json tiny3 N=512 &&  python lb.py out/r.jsonl cases.json tiny3 N=768 && mkdir -p out && python lb.py out/r.jsonl cases.json tiny4 N=256 &&  python lb.py out/r.jsonl cases.json tiny4 N=512 &&  python lb.py out/r.jsonl cases.json tiny4 N=768",
+   "l14": "mkdir -p out && python lb.py out/r.jsonl cases.json tiny5 N=256 &&  python lb.py out/r.jsonl cases.json tiny5 N=512 &&  python lb.py out/r.jsonl cases.json tiny5 N=768",
+   "h0": "mkdir -p out && python lb.py out/r.jsonl cases.json disc4 N=96 &&  python lb.py out/r.jsonl cases.json disc4 N=128 &&  python lb.py out/r.jsonl cases.json disc4 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json disc5 N=96 &&  python lb.py out/r.jsonl cases.json disc5 N=128 &&  python lb.py out/r.jsonl cases.json disc5 N=192",
+   "h1": "mkdir -p out && python lb.py out/r.jsonl cases.json disc6 N=96 &&  python lb.py out/r.jsonl cases.json disc6 N=128 &&  python lb.py out/r.jsonl cases.json disc6 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json disc7 N=96 &&  python lb.py out/r.jsonl cases.json disc7 N=128 &&  python lb.py out/r.jsonl cases.json disc7 N=192",
+   "h2": "mkdir -p out && python lb.py out/r.jsonl cases.json box4 N=96 &&  python lb.py out/r.jsonl cases.json box4 N=128 &&  python lb.py out/r.jsonl cases.json box4 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json box5 N=96 &&  python lb.py out/r.jsonl cases.json box5 N=128 &&  python lb.py out/r.jsonl cases.json box5 N=192",
+   "h3": "mkdir -p out && python lb.py out/r.jsonl cases.json box6 N=96 &&  python lb.py out/r.jsonl cases.json box6 N=128 &&  python lb.py out/r.jsonl cases.json box6 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json box7 N=96 &&  python lb.py out/r.jsonl cases.json box7 N=128 &&  python lb.py out/r.jsonl cases.json box7 N=192",
+   "h4": "mkdir -p out && python lb.py out/r.jsonl cases.json wedge4 N=96 &&  python lb.py out/r.jsonl cases.json wedge4 N=128 &&  python lb.py out/r.jsonl cases.json wedge4 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json wedge5 N=96 &&  python lb.py out/r.jsonl cases.json wedge5 N=128 &&  python lb.py out/r.jsonl cases.json wedge5 N=192",
+   "h5": "mkdir -p out && python lb.py out/r.jsonl cases.json wedge6 N=96 &&  python lb.py out/r.jsonl cases.json wedge6 N=128 &&  python lb.py out/r.jsonl cases.json wedge6 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json plate3 N=96 &&  python lb.py out/r.jsonl cases.json plate3 N=128 &&  python lb.py out/r.jsonl cases.json plate3 N=192",
+   "h6": "mkdir -p out && python lb.py out/r.jsonl cases.json plate4 N=96 &&  python lb.py out/r.jsonl cases.json plate4 N=128 &&  python lb.py out/r.jsonl cases.json plate4 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json plate5 N=96 &&  python lb.py out/r.jsonl cases.json plate5 N=128 &&  python lb.py out/r.jsonl cases.json plate5 N=192",
+   "h7": "mkdir -p out && python lb.py out/r.jsonl cases.json two4 N=96 &&  python lb.py out/r.jsonl cases.json two4 N=128 &&  python lb.py out/r.jsonl cases.json two4 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json two5 N=96 &&  python lb.py out/r.jsonl cases.json two5 N=128 &&  python lb.py out/r.jsonl cases.json two5 N=192",
+   "h8": "mkdir -p out && python lb.py out/r.jsonl cases.json two6 N=96 &&  python lb.py out/r.jsonl cases.json two6 N=128 &&  python lb.py out/r.jsonl cases.json two6 N=192 && mkdir -p out && python lb.py out/r.jsonl cases.json wall4 N=96 &&  python lb.py out/r.jsonl cases.json wall4 N=128 &&  python lb.py out/r.jsonl cases.json wall4 N=192",
+   "h9": "mkdir -p out && python lb.py out/r.jsonl cases.json wall5 N=96 &&  python lb.py out/r.jsonl cases.json wall5 N=128 &&  python lb.py out/r.jsonl cases.json wall5 N=192"
+  },
+  "files": [
+   "cases.json",
+   "lb.py",
+   "order.json",
+   "sharp.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8ba1ddcbd51141197dc158520d92f5bdef23f5880ba18dace4ec0f1e9427e391",
+   "seat_commit": "feadb9c0ec9858dcad69d44ef02ff18fd601a5ab",
+   "committed": "2026-12-26T01:04:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
