@@ -1,0 +1,89 @@
+{
+ "written": "2026-12-26T07:24:54+00:00, committed before the probe ran: diag probe r4ke3x-c1, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "three",
+  "arms": {
+   "h1125a": "python -W ignore hop.py h1125a.json form=second j=5.7 reach=1.25 weights=2000 'sets=0>0,0>2,2>0'",
+   "h1125b": "python -W ignore hop.py h1125b.json form=second j=5.7 reach=1.25 weights=20,10000 'sets=0>2'",
+   "h12a": "python -W ignore hop.py h12a.json form=second j=5.7 reach=2 weights=2000 'sets=0>0,0>2,2>0'",
+   "h12b": "python -W ignore hop.py h12b.json form=second j=5.7 reach=2 weights=20,10000 'sets=0>2'",
+   "h125a": "python -W ignore hop.py h125a.json form=second j=5.7 reach=2.5 weights=2000 'sets=0>2'",
+   "h2125a": "python -W ignore hop.py h2125a.json form=second j=14 reach=1.25 weights=2000 'sets=0>0,0>2,2>0'",
+   "h2125b": "python -W ignore hop.py h2125b.json form=second j=14 reach=1.25 weights=20,10000 'sets=0>2'",
+   "h22a": "python -W ignore hop.py h22a.json form=second j=14 reach=2 weights=2000 'sets=0>0,0>2,2>0'",
+   "h22b": "python -W ignore hop.py h22b.json form=second j=14 reach=2 weights=20,10000 'sets=0>2'",
+   "h225a": "python -W ignore hop.py h225a.json form=second j=14 reach=2.5 weights=2000 'sets=0>2'",
+   "h3125a": "python -W ignore hop.py h3125a.json form=second j=20.4 reach=1.25 weights=2000 'sets=0>0,0>2,2>0'",
+   "h3125b": "python -W ignore hop.py h3125b.json form=second j=20.4 reach=1.25 weights=20,10000 'sets=0>2'",
+   "h32a": "python -W ignore hop.py h32a.json form=second j=20.4 reach=2 weights=2000 'sets=0>0,0>2,2>0'",
+   "h32b": "python -W ignore hop.py h32b.json form=second j=20.4 reach=2 weights=20,10000 'sets=0>2'",
+   "h325a": "python -W ignore hop.py h325a.json form=second j=20.4 reach=2.5 weights=2000 'sets=0>2'"
+  },
+  "files": [
+   "ball.py",
+   "boxrig.py",
+   "disc.py",
+   "en.py",
+   "facemap.py",
+   "flowf.py",
+   "geo.py",
+   "geom.py",
+   "hop.py",
+   "jets.py",
+   "lean.py",
+   "leanm.py",
+   "levels.py",
+   "mine.py",
+   "mix.py",
+   "pf.py",
+   "plrun.py",
+   "rimrun.py",
+   "slots.py",
+   "space.py",
+   "store.py",
+   "tod.py",
+   "wdisc.py",
+   "wslots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1b39f409c2e6c52e51db9fea80e734372fc907b8960000bfb2ccb29d5f21a5a0",
+   "seat_commit": "7254fe97c0ae9a44a68b80d7bbbecddd8fc60c02",
+   "committed": "2026-12-26T07:24:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
