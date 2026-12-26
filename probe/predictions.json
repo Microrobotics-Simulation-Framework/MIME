@@ -1,0 +1,34 @@
+{
+ "written": "2026-12-26T05:37:52+00:00, committed before the probe ran: diag probe r4nulx-t0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t0": "python nx.py kind=curv n=8 gap=0.1 modes=full,V grads=1 out=out.jsonl && python nx.py kind=one n=16 gap=1 modes=full-phi pt=4 nph=1.0 out=out.jsonl"
+  },
+  "files": [
+   "nx.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "39b9920cd3d68c9932abcb0ea393ea02ec03c2794164a51249e2285f5aadfd78",
+   "seat_commit": "d88543cb4dfae82b4b2fac2905c7af0af646f7c7",
+   "committed": "2026-12-26T05:37:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
