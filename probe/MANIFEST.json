@@ -1,0 +1,12 @@
+[
+ {
+  "path": "ring.py",
+  "sha256_local": "e91503a6bd870ff3e7f92929589d32ff0790921c8a57dd40d95ea00ca92ff998",
+  "sha256_copied": "e91503a6bd870ff3e7f92929589d32ff0790921c8a57dd40d95ea00ca92ff998"
+ },
+ {
+  "path": "runs.py",
+  "sha256_local": "5d38fbb781910d7e714be5e47cfe09b3b77c1b2e1ba80516c146190949ea6fda",
+  "sha256_copied": "5d38fbb781910d7e714be5e47cfe09b3b77c1b2e1ba80516c146190949ea6fda"
+ }
+]
