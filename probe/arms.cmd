@@ -1,0 +1,10 @@
+z0	python runm.py tir00i,tir09i,tir03xi base,tame,thin
+z1	python runm.py tir00s,tir09s,tir03xs base,tame,thin
+z2	python runm.py tir01i,tir11i,fir19i base,tame,thin
+z3	python runm.py tir01s,tir11s,fir19s base,tame,thin
+z4	python runm.py tir03i,tir12i,slr05i base,tame,thin
+z5	python runm.py tir03s,tir12s,slr05s base,tame,thin
+z6	python runm.py tir04i,tir13i,slr12i base,tame,thin
+z7	python runm.py tir04s,tir13s,slr12s base,tame,thin
+z8	python runm.py tir05i,tir15i,fir03i base,tame,thin
+z9	python runm.py tir05s,tir15s,fir03s base,tame,thin
