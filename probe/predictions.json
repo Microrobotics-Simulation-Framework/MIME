@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-26T01:16:03+00:00, committed before the probe ran: diag probe r4spsc-o, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "od-d1": "mkdir -p out && python score.py out/r.jsonl order.json od \"{'n':12,'spt':30,'turns':0.5,'c':[np.float64(0.619001711),np.float64(0.423481855)]}\" \"{'n':24,'spt':60,'turns':0.5,'c':[np.float64(0.619001711),np.float64(0.423481855)]}\" \"{'n':48,'spt':120,'turns':0.5,'c':[np.float64(0.619001711),np.float64(0.423481855)]}\"",
+   "od-d2": "mkdir -p out && python score.py out/r.jsonl order.json od \"{'n':72,'spt':180,'turns':0.5,'c':[np.float64(0.619001711),np.float64(0.423481855)]}\"",
+   "od-s": "mkdir -p out && python score.py out/r.jsonl order.json od \"{'n':48,'spt':15,'turns':0.5,'c':[np.float64(4.952013689),np.float64(3.38785484)]}\" \"{'n':48,'spt':30,'turns':0.5,'c':[np.float64(2.476006845),np.float64(1.69392742)]}\" \"{'n':48,'spt':60,'turns':0.5,'c':[np.float64(1.238003422),np.float64(0.84696371)]}\"",
+   "od-s2": "mkdir -p out && python score.py out/r.jsonl order.json od \"{'n':48,'spt':240,'turns':0.5,'c':[np.float64(0.309500856),np.float64(0.211740928)]}\"",
+   "od-h": "mkdir -p out && python score.py out/r.jsonl order.json od \"{'n':12,'spt':120,'turns':0.5,'c':[np.float64(0.154750428),np.float64(0.105870464)]}\" \"{'n':24,'spt':120,'turns':0.5,'c':[np.float64(0.309500856),np.float64(0.211740928)]}\"",
+   "od-h2": "mkdir -p out && python score.py out/r.jsonl order.json od \"{'n':72,'spt':120,'turns':0.5,'c':[np.float64(0.928502567),np.float64(0.635222783)]}\"",
+   "od-r": "mkdir -p out && python score.py out/r.jsonl order.json od \"{'n':12,'spt':30,'turns':0.5,'c':[0,0]}\" \"{'n':24,'spt':60,'turns':0.5,'c':[0,0]}\" \"{'n':48,'spt':120,'turns':0.5,'c':[0,0]}\"",
+   "ob-d1": "mkdir -p out && python score.py out/r.jsonl order.json ob \"{'n':12,'spt':30,'turns':0.5,'c':[np.float64(0.619001711),np.float64(0.423481855)]}\" \"{'n':24,'spt':60,'turns':0.5,'c':[np.float64(0.619001711),np.float64(0.423481855)]}\" \"{'n':48,'spt':120,'turns':0.5,'c':[np.float64(0.619001711),np.float64(0.423481855)]}\"",
+   "ob-d2": "mkdir -p out && python score.py out/r.jsonl order.json ob \"{'n':72,'spt':180,'turns':0.5,'c':[np.float64(0.619001711),np.float64(0.423481855)]}\"",
+   "ob-s": "mkdir -p out && python score.py out/r.jsonl order.json ob \"{'n':48,'spt':15,'turns':0.5,'c':[np.float64(4.952013689),np.float64(3.38785484)]}\" \"{'n':48,'spt':30,'turns':0.5,'c':[np.float64(2.476006845),np.float64(1.69392742)]}\" \"{'n':48,'spt':60,'turns':0.5,'c':[np.float64(1.238003422),np.float64(0.84696371)]}\"",
+   "ob-s2": "mkdir -p out && python score.py out/r.jsonl order.json ob \"{'n':48,'spt':240,'turns':0.5,'c':[np.float64(0.309500856),np.float64(0.211740928)]}\"",
+   "ob-h": "mkdir -p out && python score.py out/r.jsonl order.json ob \"{'n':12,'spt':120,'turns':0.5,'c':[np.float64(0.154750428),np.float64(0.105870464)]}\" \"{'n':24,'spt':120,'turns':0.5,'c':[np.float64(0.309500856),np.float64(0.211740928)]}\"",
+   "ob-h2": "mkdir -p out && python score.py out/r.jsonl order.json ob \"{'n':72,'spt':120,'turns':0.5,'c':[np.float64(0.928502567),np.float64(0.635222783)]}\"",
+   "ob-r": "mkdir -p out && python score.py out/r.jsonl order.json ob \"{'n':12,'spt':30,'turns':0.5,'c':[0,0]}\" \"{'n':24,'spt':60,'turns':0.5,'c':[0,0]}\" \"{'n':48,'spt':120,'turns':0.5,'c':[0,0]}\"",
+   "ob-l": "mkdir -p out && python lb.py out/r.jsonl order.json ob turns=.5 N=256 && python lb.py out/r.jsonl order.json ob turns=.5 N=512 && python lb.py out/r.jsonl order.json ob turns=.5 N=768",
+   "od-l": "mkdir -p out && python lb.py out/r.jsonl order.json od turns=.5 N=256 && python lb.py out/r.jsonl order.json od turns=.5 N=512 && python lb.py out/r.jsonl order.json od turns=.5 N=768",
+   "disc1-t": "mkdir -p out && python score.py out/r.jsonl cases.json disc1 \"{'turns':17.0}\"",
+   "box2-t": "mkdir -p out && python score.py out/r.jsonl cases.json box2 \"{'turns':17.0}\"",
+   "wedge1-t": "mkdir -p out && python score.py out/r.jsonl cases.json wedge1 \"{'turns':17.0}\"",
+   "two2-t": "mkdir -p out && python score.py out/r.jsonl cases.json two2 \"{'turns':17.0}\"",
+   "plate1-t": "mkdir -p out && python score.py out/r.jsonl cases.json plate1 \"{'turns':17.0}\"",
+   "tiny2-t": "mkdir -p out && python score.py out/r.jsonl cases.json tiny2 \"{'turns':17.0}\"",
+   "box2-r": "mkdir -p out && python score.py out/r.jsonl cases.json box2 \"{'turns':17.0,'c':[0,0]}\"",
+   "wedge1-r": "mkdir -p out && python score.py out/r.jsonl cases.json wedge1 \"{'turns':17.0,'c':[0,0]}\""
+  },
+  "files": [
+   "cases.json",
+   "lb.py",
+   "lev.py",
+   "order.json",
+   "score.py",
+   "sharp.py",
+   "spin.py",
+   "tri.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8ba1ddcbd51141197dc158520d92f5bdef23f5880ba18dace4ec0f1e9427e391",
+   "seat_commit": "feadb9c0ec9858dcad69d44ef02ff18fd601a5ab",
+   "committed": "2026-12-26T01:04:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
