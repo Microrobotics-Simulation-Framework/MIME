@@ -1,0 +1,14 @@
+r00	python zrun.py free ref 1415035277 Fbim00,Fedm00 .5,.4
+r01	python zrun.py free ref 1415035277 Fbim01,Fedm01 .5,.4
+r02	python zrun.py free ref 1415035277 Fbim02,Fedm02 .5,.4
+r03	python zrun.py free ref 1415035277 Fbim04,Ffim00 .5,.4
+r04	python zrun.py free ref 1415035277 Fbim06,Fclm00 .5,.4
+r05	python zrun.py free ref 1415035277 Fbim10,Fclm01 .5,.4
+r06	python zrun.py free ref 1415035277 Fbim14 .5,.4
+r07	python zrun.py free ref 1415035277 Fbim18 .5,.4
+r08	python zrun.py free ref 1415035277 Fbim22 .5,.4
+r09	python zrun.py free ref 1415035277 Fthm00 .5,.4
+r10	python zrun.py free ref 1415035277 Fthm02 .5,.4
+r11	python zrun.py free ref 1415035277 Fthm03 .5,.4
+r12	python zrun.py free ref 1415035277 Fthm05 .5,.4
+r13	python zrun.py free ref 1415035277 Fthm06 .5,.4
