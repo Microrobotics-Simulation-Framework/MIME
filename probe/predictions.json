@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-26T14:52:55+00:00, committed before the probe ran: diag probe r5gen-h, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5gen-h0": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 1 pin0 .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 16",
+   "r5gen-h1": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 1 pin0 .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 24",
+   "r5gen-h2": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 0.2 pin0 .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 16",
+   "r5gen-h3": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 0.2 pin0 .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 24",
+   "r5gen-h4": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 1 fB .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 16",
+   "r5gen-h5": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 1 fB .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 24",
+   "r5gen-h6": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 0.2 fB .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 16",
+   "r5gen-h7": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 0.2 fB .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 24",
+   "r5gen-h8": "SL=none P=5 RS=.12 RT=.0251 NG=11 python -W ignore sp7.py sheet 1 fB .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 16",
+   "r5gen-h9": "SL=none P=5 RS=.12 RT=.0251 NG=9 python -W ignore sp7.py sheet 1 pin0 .3 P+G+B,P+G+B+v,P+G+B+v+s,P+G+B+vc1,P+G+B+vc2,P+G+B+vf1,P+G+B+vf2 32",
+   "r5gen-h10": "SL=none P=5 RS=.12 RT=.0251 NG=9 DX=-0.0007000 RE=1 python -W ignore sp7.py sheet 1 pin0 .3 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-h11": "SL=none P=5 RS=.12 RT=.0251 NG=9 DX=-0.0006990 RE=1 python -W ignore sp7.py sheet 1 pin0 .3 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-h12": "SL=none P=5 RS=.12 RT=.0251 NG=9 DX=-0.0006900 RE=1 python -W ignore sp7.py sheet 1 pin0 .3 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-h13": "SL=none P=5 RS=.12 RT=.0251 NG=9 DX=-0.0006000 RE=1 python -W ignore sp7.py sheet 1 pin0 .3 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-h14": "SL=none P=5 RS=.12 RT=.0251 NG=9 DX=0.0003000 RE=1 python -W ignore sp7.py sheet 1 pin0 .3 P+G+B+v,P+G+B+vc1,P+G+B+vf1 16",
+   "r5gen-h15": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=300 python -W ignore sp7.py disc 1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-h16": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=300 python -W ignore sp7.py disc 1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-h17": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=900 python -W ignore sp7.py disc 0.1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-h18": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=900 python -W ignore sp7.py disc 0.1 1e2 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-h19": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=900 python -W ignore sp7.py disc 0.1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-h20": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=900 python -W ignore sp7.py disc 0.1 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-h21": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=2600 python -W ignore sp7.py disc 0.03 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-h22": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=2600 python -W ignore sp7.py disc 0.03 1e3 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16",
+   "r5gen-h23": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=2600 python -W ignore sp7.py disc 0.03 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 8",
+   "r5gen-h24": "SL=none P=6 NG=11 RS=.13 RT=.0313 MM=2600 python -W ignore sp7.py disc 0.03 1e5 1 .13 P+B+v,P+G+B+v,P+G+B+v+s 16"
+  },
+  "files": [
+   "cases.py",
+   "sp5.py",
+   "sp6.py",
+   "sp7.py",
+   "sx.py",
+   "tr.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "ad655c8ac266b75ff7ed61f405c2440fe774b255fcbf4cb5c2e8010d229f87b4",
+   "seat_commit": "f9298bd206dad290eb68d7dd9c1818974b04e7d2",
+   "committed": "2026-12-26T14:52:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
