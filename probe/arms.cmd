@@ -1,0 +1,9 @@
+r0	python own.py out f16+f00+t03+t06 11 32 14 40
+r1	python own.py out t18+t07+t10+l13 11 32 14 40
+r2	python own.py out f20+t14+b29 11 32 14 40
+r3	python own.py out t23+l01+f04 11 32 14 40
+r4	python own.py out f24+f08+t11 11 32 14 40
+r5	python own.py out t26+t15+b30 11 32 14 40
+r6	python own.py out l17+t19+t02+l05 11 32 14 40
+r7	python own.py out l21+t22+l09+f12 11 32 14 40
+r8	python own.py out l25+t27+b28+b31 11 32 14 40
