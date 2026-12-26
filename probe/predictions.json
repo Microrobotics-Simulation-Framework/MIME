@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-26T00:09:37+00:00, committed before the probe ran: diag probe r4propl-q, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4propl-q0": "python mv.py march 24 80 kf2 40 v10",
+   "r4propl-q1": "python mv.py march 24 80 kf2b 40 v10",
+   "r4propl-q2": "python mv.py march 16 80 kf2 60 v10",
+   "r4propl-q3": "python mv.py kick 16 kf2 v10",
+   "r4propl-q4": "python mv.py kick 32 kf2 v10",
+   "r4propl-q5": "python mv.py kick 32 kf2b v10",
+   "r4propl-q6": "python mv.py march 24 40 kf12 30 v10",
+   "r4propl-q7": "python mv.py march 24 160 kf2b 60 v10",
+   "r4propl-q8": "python mv.py march 24 160 kf2 60 v10"
+  },
+  "files": [
+   "fa.py",
+   "lf.py",
+   "mv.py",
+   "sem.py",
+   "sq.py",
+   "xrun.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "85d6bfe254dbea12eb02e7b6386b98de67c5ee0da0a9ed622b3e92b1d653ec47",
+   "seat_commit": "991b4262991f42643d2f39270db8ad6ab0df4e5b",
+   "committed": "2026-12-26T00:09:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
