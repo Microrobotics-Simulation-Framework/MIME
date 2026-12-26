@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-26T04:11:35+00:00, committed before the probe ran: diag probe r4pl2x-z, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "z0": "python -W ignore go.py a.json \"P1 today L=3 move=1,0,0\" \"P1 second move=1,0,0\" \"C2 today L=3 beta=.25\" \"P1 today L=3 beta=.25\" \"P2 today L=4 SP=1\" \"T2 today L=4 SP=1\"",
+   "z1": "python -W ignore go.py a.json \"P1 today L=1 top=1 beta=1\" \"P1 today L=4 top=0 SP=1\" \"C1 today L=3 top=2 SP=1\" \"C5 today L=5 top=2 SP=1\" \"C5 today L=6 SP=1\""
+  },
+  "files": [
+   "boxrig.py",
+   "cases_x.py",
+   "disc.py",
+   "facemap.py",
+   "flowf.py",
+   "geo.py",
+   "geom.py",
+   "go.py",
+   "jets.py",
+   "lean.py",
+   "levels.py",
+   "mine.py",
+   "mix.py",
+   "one.py",
+   "pf.py",
+   "plrun.py",
+   "rimrun.py",
+   "slots.py",
+   "space.py",
+   "store.py",
+   "tod.py",
+   "wdisc.py",
+   "wslots.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "91084c838a1b425a74114540a955b937b31dc1a28b7a39a3ddd838bd1027b1dc",
+   "seat_commit": "a1e3d626c75f45b5a961872523aedd2d3c7c9da9",
+   "committed": "2026-12-26T04:03:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
