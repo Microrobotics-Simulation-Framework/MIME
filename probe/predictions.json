@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-26T14:19:43+00:00, committed before the probe ran: diag probe r5zsol-f, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r5zsol-W0p3w3": "python wl.py n=8,16,32 ang=0 p=3 w=3",
+   "r5zsol-W0p3w2": "python wl.py n=8,16,32 ang=0 p=3 w=2",
+   "r5zsol-W0p2w2": "python wl.py n=8,16,32 ang=0 p=2 w=2",
+   "r5zsol-W0n48": "python wl.py n=48 ang=0 p=3 w=3",
+   "r5zsol-W26p3w3": "python wl.py n=8,16,32 ang=26.565 p=3 w=3",
+   "r5zsol-W26p3w2": "python wl.py n=8,16,32 ang=26.565 p=3 w=2",
+   "r5zsol-W26p2w2": "python wl.py n=8,16,32 ang=26.565 p=2 w=2",
+   "r5zsol-W26n48": "python wl.py n=48 ang=26.565 p=3 w=3",
+   "r5zsol-W45p3w3": "python wl.py n=8,16,32 ang=45 p=3 w=3",
+   "r5zsol-W45p3w2": "python wl.py n=8,16,32 ang=45 p=3 w=2",
+   "r5zsol-W45p2w2": "python wl.py n=8,16,32 ang=45 p=2 w=2",
+   "r5zsol-W45n48": "python wl.py n=48 ang=45 p=3 w=3"
+  },
+  "files": [
+   "ml.py",
+   "sc.py",
+   "sm.py",
+   "wl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "43cd8c24e588d63fd9d2414e1a28ba50316038d1a8c18d1203ffc754b4783e47",
+   "seat_commit": "706ba21131c564f5ad1514bdf63afc94729a0737",
+   "committed": "2026-12-26T14:19:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
