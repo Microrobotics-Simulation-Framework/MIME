@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-27T22:52:46+00:00, committed before the probe ran: diag probe r6lay-z, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6l_zblade": "python -W ignore zbank.py o.jsonl kind=blade g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zbox0": "python -W ignore zbank.py o.jsonl kind=box0 g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zbox10": "python -W ignore zbank.py o.jsonl kind=box10 g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zbox2": "python -W ignore zbank.py o.jsonl kind=box2 g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zbox45": "python -W ignore zbank.py o.jsonl kind=box45 g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zbox5": "python -W ignore zbank.py o.jsonl kind=box5 g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zcee": "python -W ignore zbank.py o.jsonl kind=cee g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zchamber": "python -W ignore zbank.py o.jsonl kind=chamber g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zcomb": "python -W ignore zbank.py o.jsonl kind=comb g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zedge": "python -W ignore zbank.py o.jsonl kind=edge g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zfins": "python -W ignore zbank.py o.jsonl kind=fins g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zgate": "python -W ignore zbank.py o.jsonl kind=gate g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_znook": "python -W ignore zbank.py o.jsonl kind=nook g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zpair": "python -W ignore zbank.py o.jsonl kind=pair g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zplates": "python -W ignore zbank.py o.jsonl kind=plates g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zplug": "python -W ignore zbank.py o.jsonl kind=plug g=.3,.1,.01,.001 h=2,1 NL=6",
+   "r6l_zslot": "python -W ignore zbank.py o.jsonl kind=slot g=.3,.1,.01,.001 h=2,1 NL=6"
+  },
+  "files": [
+   "bank.py",
+   "cost.py",
+   "dense.py",
+   "fresh.py",
+   "iface.py",
+   "jet.py",
+   "jets.py",
+   "lay.py",
+   "ref.json",
+   "scene.py",
+   "scenes.py",
+   "seed.txt",
+   "slim.py",
+   "zbank.py",
+   "zl.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8050b5bee392dd048feb304df1c37c6605017e3865c81003e0948b154a2dc58f",
+   "seat_commit": "1d3137f3e9542b372498aa1f20c217e2957e1296",
+   "committed": "2026-12-27T22:52:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
