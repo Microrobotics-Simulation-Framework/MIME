@@ -1,0 +1,3 @@
+# Declared, not computed: the arms run no JAX program (probe/declared_mem.py says how the declaration is routed;
+# the step after the run checks the measured peak against the bound).
+*: --raw declared_mem:declared --path probe --arg gib=5
