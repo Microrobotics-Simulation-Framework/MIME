@@ -1,0 +1,22 @@
+[
+ {
+  "path": "carry.py",
+  "sha256_local": "a0a15018488106d01e60eb44a59bc23dd5a0330e2d534a13f6ac26464e69e311",
+  "sha256_copied": "a0a15018488106d01e60eb44a59bc23dd5a0330e2d534a13f6ac26464e69e311"
+ },
+ {
+  "path": "lean.py",
+  "sha256_local": "4f3acef002088f2d2c2754c167b5f9b978f2f9a7f9f07ea73b2703d008a9a917",
+  "sha256_copied": "4f3acef002088f2d2c2754c167b5f9b978f2f9a7f9f07ea73b2703d008a9a917"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "cd7bb8aeec3873df7e0b2a5f8edcdcbfc00a72a69ed927b6388c5c7fceb51d70",
+  "sha256_copied": "cd7bb8aeec3873df7e0b2a5f8edcdcbfc00a72a69ed927b6388c5c7fceb51d70"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "a4a6a57f0c0012a81ad331011717468c4e5586d538c587c9b1d15ecf9c44caf1",
+  "sha256_copied": "a4a6a57f0c0012a81ad331011717468c4e5586d538c587c9b1d15ecf9c44caf1"
+ }
+]
