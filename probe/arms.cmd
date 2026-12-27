@@ -1,0 +1,9 @@
+pflat4g15	python acc2.py flat4_1.5 n > out.txt; mkdir -p out; mv out.txt out/
+pflat4g01	python acc2.py flat4_0.1 n > out.txt; mkdir -p out; mv out.txt out/
+pflat4g001	python acc2.py flat4_0.01 n > out.txt; mkdir -p out; mv out.txt out/
+pflat05g15	python acc2.py flat0.5_1.5 n > out.txt; mkdir -p out; mv out.txt out/
+pflat05g01	python acc2.py flat0.5_0.1 n > out.txt; mkdir -p out; mv out.txt out/
+pflat05g001	python acc2.py flat0.5_0.01 n > out.txt; mkdir -p out; mv out.txt out/
+pedge05g15	python acc2.py edge0.5_1.5 n > out.txt; mkdir -p out; mv out.txt out/
+pedge05g01	python acc2.py edge0.5_0.1 n > out.txt; mkdir -p out; mv out.txt out/
+pedge05g001	python acc2.py edge0.5_0.01 n > out.txt; mkdir -p out; mv out.txt out/
