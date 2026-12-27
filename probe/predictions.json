@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-27T22:02:54+00:00, committed before the probe ran: diag probe r6dop-d, 25 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "stn8": "python ac2.py n=8 rot=0 gh=1e-6 ws=2,3",
+   "stn12": "python ac2.py n=12 rot=0 gh=1e-6 ws=2,3",
+   "stn16": "python ac2.py n=16 rot=0 gh=1e-6 ws=2",
+   "halfn8": "python ac2.py n=8 rot=0 off=.5 gh=1e-6 ws=2,3",
+   "halfn12": "python ac2.py n=12 rot=0 off=.5 gh=1e-6 ws=2,3",
+   "halfn16": "python ac2.py n=16 rot=0 off=.5 gh=1e-6 ws=2",
+   "t26n8": "python ac2.py n=8 rot=26.6 gh=1e-6 ws=2,3",
+   "t26n12": "python ac2.py n=12 rot=26.6 gh=1e-6 ws=2,3",
+   "t26n16": "python ac2.py n=16 rot=26.6 gh=1e-6 ws=2",
+   "t45n8": "python ac2.py n=8 rot=45 gh=1e-6 ws=2,3",
+   "t45n12": "python ac2.py n=12 rot=45 gh=1e-6 ws=2,3",
+   "t45n16": "python ac2.py n=16 rot=45 gh=1e-6 ws=2",
+   "genn8": "python ac2.py n=8 rot=gen gh=1e-6 ws=2,3",
+   "genn12": "python ac2.py n=12 rot=gen gh=1e-6 ws=2,3",
+   "genn16": "python ac2.py n=16 rot=gen gh=1e-6 ws=2",
+   "pstn8": "python ac2.py n=8 rot=0 plate=1 gh=1e-6 ws=2,3",
+   "pstn12": "python ac2.py n=12 rot=0 plate=1 gh=1e-6 ws=2,3",
+   "pstn16": "python ac2.py n=16 rot=0 plate=1 gh=1e-6 ws=2",
+   "p71n8": "python ac2.py n=8 rot=0 off=.71 plate=1 gh=1e-6 ws=2,3",
+   "p71n12": "python ac2.py n=12 rot=0 off=.71 plate=1 gh=1e-6 ws=2,3",
+   "p71n16": "python ac2.py n=16 rot=0 off=.71 plate=1 gh=1e-6 ws=2",
+   "p45n8": "python ac2.py n=8 rot=45 plate=1 gh=1e-6 ws=2,3",
+   "p45n12": "python ac2.py n=12 rot=45 plate=1 gh=1e-6 ws=2,3",
+   "p45n16": "python ac2.py n=16 rot=45 plate=1 gh=1e-6 ws=2",
+   "t26n24": "python ac2.py n=24 rot=26.6 gh=1e-6 ws=2"
+  },
+  "files": [
+   "ac2.py",
+   "path.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "eff71a0dae275fe1fc24d7d6b39e72e1b232ba66c0c2eee396a2af049c22ba4d",
+   "seat_commit": "c758bdd833fe631f6b80a66b4af6ef22086ebf15",
+   "committed": "2026-12-27T22:02:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
