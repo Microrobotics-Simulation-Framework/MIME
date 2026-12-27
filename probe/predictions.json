@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-27T21:42:38+00:00, committed before the probe ran: diag probe r6stp-m, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "ms1e4": "python -W ignore toy3.py a.json n=8 steps=48 cells=1 wall=1,2,0 load=smooth s=1e4 vars=u:1e-2:0,u:1e-3:0,k:1e-2:0,U:1e-2:0,K:1e-2:0,K:1e-1:0,u:1e-2:1,U:1e-2:1,K:1e-2:1,K:1e-1:1,K:1e-3:1",
+   "ms1e5": "python -W ignore toy3.py a.json n=8 steps=48 cells=1 wall=1,2,0 load=smooth s=1e5 vars=u:1e-2:0,u:1e-3:0,k:1e-2:0,U:1e-2:0,K:1e-2:0,K:1e-1:0,u:1e-2:1,U:1e-2:1,K:1e-2:1,K:1e-1:1,K:1e-3:1",
+   "ms4e5": "python -W ignore toy3.py a.json n=8 steps=192 cells=1 wall=1,2,0 load=smooth s=4e5 vars=u:1e-2:0,u:1e-3:0,k:1e-2:0,U:1e-2:0,K:1e-2:0,K:1e-1:0,u:1e-2:1,U:1e-2:1,K:1e-2:1,K:1e-1:1,K:1e-3:1",
+   "ms1e6": "python -W ignore toy3.py a.json n=8 steps=48 cells=1 wall=1,2,0 load=smooth s=1e6 vars=u:1e-2:0,u:1e-3:0,k:1e-2:0,U:1e-2:0,K:1e-2:0,K:1e-1:0,u:1e-2:1,U:1e-2:1,K:1e-2:1,K:1e-1:1,K:1e-3:1",
+   "mn1e4": "python -W ignore toy3.py a.json n=8 steps=48 cells=1 wall=1,2,0 load=nearwall s=1e4 vars=u:1e-2:0,u:1e-3:0,k:1e-2:0,U:1e-2:0,K:1e-2:0,K:1e-1:0,u:1e-2:1,U:1e-2:1,K:1e-2:1,K:1e-1:1,K:1e-3:1",
+   "mn1e5": "python -W ignore toy3.py a.json n=8 steps=48 cells=1 wall=1,2,0 load=nearwall s=1e5 vars=u:1e-2:0,u:1e-3:0,k:1e-2:0,U:1e-2:0,K:1e-2:0,K:1e-1:0,u:1e-2:1,U:1e-2:1,K:1e-2:1,K:1e-1:1,K:1e-3:1",
+   "mn4e5": "python -W ignore toy3.py a.json n=8 steps=192 cells=1 wall=1,2,0 load=nearwall s=4e5 vars=u:1e-2:0,u:1e-3:0,k:1e-2:0,U:1e-2:0,K:1e-2:0,K:1e-1:0,u:1e-2:1,U:1e-2:1,K:1e-2:1,K:1e-1:1,K:1e-3:1",
+   "mn1e6": "python -W ignore toy3.py a.json n=8 steps=48 cells=1 wall=1,2,0 load=nearwall s=1e6 vars=u:1e-2:0,u:1e-3:0,k:1e-2:0,U:1e-2:0,K:1e-2:0,K:1e-1:0,u:1e-2:1,U:1e-2:1,K:1e-2:1,K:1e-1:1,K:1e-3:1"
+  },
+  "files": [
+   "aux3.py",
+   "cert.py",
+   "toy3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "868aff5ba59e93240926ff522d3643059a4233c2f08c031088fb165bad87e6d0",
+   "seat_commit": "eacc34eb3487d55a82c7b21fa1f1fd4c140795a8",
+   "committed": "2026-12-27T21:42:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
