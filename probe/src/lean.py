@@ -1,0 +1,584 @@
+"""Lean potential form in 3-D: flow = curl A, one rigid body in a room, implicit steps with inertia, direct solve.
+
+A = H_b L (rigid potential) + chi a + sum_s g_s a_s + phi grad H_b [+ sum_s sum_j H_s psi(d_s; L_j) c_sj, thin layers].
+a, a_s: matched edge splines (degree 1 along, 2 across); phi: cubic node splines; one fixed lattice.
+"""
+import itertools
+import time
+
+import numpy as np
+import scipy.sparse as sp
+
+import quad
+
+EPS = np.zeros((3, 3, 3))
+for _i, _j, _k in ((0, 1, 2), (1, 2, 0), (2, 0, 1)):
+    EPS[_i, _j, _k] = 1.0
+    EPS[_i, _k, _j] = -1.0
+CROSS = [(i, j, k, EPS[i, j, k]) for i in range(3) for j in range(3) for k in range(3) if EPS[i, j, k]]
+
+
+# ---------------------------------------------------------------- solids
+class Box:
+    def __init__(self, c, half, R=None):
+        self.c = np.array(c, float)
+        self.half = np.array(half, float)
+        self.R = np.eye(3) if R is None else np.array(R, float)
+        self.vol = 8 * np.prod(self.half)
+
+    def at(self, c, R):
+        return Box(c, self.half, R)
+
+    def planes(self):
+        out = []
+        for i in range(3):
+            n = self.R[:, i]
+            m = n @ self.c
+            out += [(n, m + self.half[i]), (-n, -m + self.half[i])]
+        return out
+
+    def reach(self):
+        return np.abs(self.R) @ self.half
+
+    def inside(self, X, tol=0.0):
+        return np.all(np.abs((X - self.c) @ self.R) <= self.half + tol, axis=-1)
+
+    def dist(self, X):
+        q = (X - self.c) @ self.R
+        v = q - np.clip(q, -self.half, self.half)
+        d = np.maximum(np.sqrt((v * v).sum(-1)), 1e-300)
+        n = v / d[:, None]
+        free = (np.abs(q) > self.half).astype(float)
+        Hq = -n[:, :, None] * n[:, None, :]
+        for i in range(3):
+            Hq[:, i, i] += free[:, i]
+        Hq /= d[:, None, None]
+        return d, n @ self.R.T, np.einsum("ia,nab,jb->nij", self.R, Hq, self.R, optimize=True)
+
+    def zspan(self, x, y):
+        lo = np.full(y.shape, -np.inf)
+        hi = np.full(y.shape, np.inf)
+        for n, b in self.planes():
+            r = b - n[0] * x - n[1] * y
+            if n[2] > 1e-14:
+                hi = np.minimum(hi, r / n[2])
+            elif n[2] < -1e-14:
+                lo = np.maximum(lo, r / n[2])
+            else:
+                hi = np.where(r < 0, -np.inf, hi)
+        return lo, np.maximum(hi, lo)
+
+    def inertia(self):
+        """volume integral of r r^T about the centre."""
+        s = self.vol * self.half ** 2 / 3
+        return self.R @ np.diag(s) @ self.R.T
+
+
+class Ball:
+    def __init__(self, c, a, outer=False):
+        self.c = np.array(c, float)
+        self.a = float(a)
+        self.outer = outer
+        self.R = np.eye(3)
+        self.vol = 4 * np.pi * a ** 3 / 3
+
+    def at(self, c, R):
+        return Ball(c, self.a, self.outer)
+
+    def planes(self):
+        return []
+
+    def reach(self):
+        return np.full(3, self.a)
+
+    def inside(self, X, tol=0.0):
+        return ((X - self.c) ** 2).sum(-1) <= (self.a + tol) ** 2
+
+    def dist(self, X):
+        r = X - self.c
+        q = np.maximum(np.sqrt((r * r).sum(-1)), 1e-300)
+        n = r / q[:, None]
+        H = (np.eye(3) - n[:, :, None] * n[:, None, :]) / q[:, None, None]
+        return (self.a - q, -n, -H) if self.outer else (q - self.a, n, H)
+
+    def zspan(self, x, y):
+        s = self.a ** 2 - (x - self.c[0]) ** 2 - (y - self.c[1]) ** 2
+        s = np.sqrt(np.maximum(s, 0))
+        return self.c[2] - s, self.c[2] + s
+
+    def inertia(self):
+        return np.eye(3) * self.vol * self.a ** 2 / 5
+
+
+class Room:
+    """Level box room."""
+    round = False
+
+    def __init__(self, lo, hi):
+        self.lo = np.array(lo, float)
+        self.hi = np.array(hi, float)
+
+    def walls(self, X):
+        for i in range(3):
+            for s, w in ((1.0, self.lo[i]), (-1.0, self.hi[i])):
+                n = np.zeros(3)
+                n[i] = s
+                yield s * (X[:, i] - w), n, None
+
+
+class RoundRoom:
+    round = True
+
+    def __init__(self, c, R):
+        self.ball = Ball(c, R, outer=True)
+        self.lo = self.ball.c - R
+        self.hi = self.ball.c + R
+
+    def walls(self, X):
+        yield self.ball.dist(X)
+
+
+# ---------------------------------------------------------------- shares
+def weight(d, D, p):
+    """w = (1 - d/D)^p / d and two slopes, zero beyond D."""
+    on = d < D
+    d = np.where(on, d, 0.5 * D)
+    t = 1 - d / D
+    f = t ** p
+    f1 = -p * t ** (p - 1) / D
+    f2 = p * (p - 1) * t ** (p - 2) / D ** 2
+    return on * f / d, on * (f1 / d - f / d ** 2), on * (f2 / d - 2 * f1 / d ** 2 + 2 * f / d ** 3)
+
+
+def solidweight(parts, D, p, npt):
+    W = np.zeros(npt)
+    W1 = np.zeros((npt, 3))
+    W2 = np.zeros((npt, 3, 3))
+    for d, n, H in parts:
+        if not (d < D).any():
+            continue
+        w, a, b = weight(d, D, p)
+        W += w
+        if H is None:
+            i = int(np.argmax(np.abs(n)))
+            W1[:, i] += a * n[i]
+            W2[:, i, i] += b
+        else:
+            W1 += a[:, None] * n
+            W2 += b[:, None, None] * n[:, :, None] * n[:, None, :] + a[:, None, None] * H
+    return W, W1, W2
+
+
+def chain(s, s1, s2, f, f1, f2):
+    return f, f1[:, None] * s1, f2[:, None, None] * s1[:, :, None] * s1[:, None, :] + f1[:, None, None] * s2
+
+
+# ---------------------------------------------------------------- splines
+def bspl(p, t, h):
+    """values, first and second slopes; shape (p + 1, n)."""
+    o = np.ones_like(t)
+    if p == 1:
+        return np.array([1 - t, t]), np.array([-o, o]) / h, np.zeros((2, len(t)))
+    if p == 2:
+        return (np.array([(1 - t) ** 2 / 2, 0.5 + t - t * t, t * t / 2]), np.array([t - 1, 1 - 2 * t, t]) / h,
+                np.array([o, -2 * o, o]) / h ** 2)
+    return (np.array([(1 - t) ** 3, 3 * t ** 3 - 6 * t ** 2 + 4, -3 * t ** 3 + 3 * t ** 2 + 3 * t + 1, t ** 3]) / 6,
+            np.array([-(1 - t) ** 2 / 2, 1.5 * t * t - 2 * t, -1.5 * t * t + t + 0.5, t * t / 2]) / h,
+            np.array([1 - t, 3 * t - 2, 1 - 3 * t, t]) / h ** 2)
+
+
+def tensor(deg, T, h, second=True):
+    """tensor splines at points (n, 3): N (n, m), N1 (n, 3, m), N2 (n, 3, 3, m)."""
+    B = [bspl(deg[i], T[:, i], h) for i in range(3)]
+    n = len(T)
+
+    def pr(a, b, c):
+        return np.einsum("in,jn,kn->nijk", B[0][a], B[1][b], B[2][c], optimize=True).reshape(n, -1)
+    N = pr(0, 0, 0)
+    N1 = np.stack([pr(1, 0, 0), pr(0, 1, 0), pr(0, 0, 1)], 1)
+    if not second:
+        return N, N1, None
+    N2 = np.empty((n, 3, 3, N.shape[1]))
+    N2[:, 0, 0] = pr(2, 0, 0)
+    N2[:, 1, 1] = pr(0, 2, 0)
+    N2[:, 2, 2] = pr(0, 0, 2)
+    N2[:, 0, 1] = N2[:, 1, 0] = pr(1, 1, 0)
+    N2[:, 0, 2] = N2[:, 2, 0] = pr(1, 0, 1)
+    N2[:, 1, 2] = N2[:, 2, 1] = pr(0, 1, 1)
+    return N, N1, N2
+
+
+# ---------------------------------------------------------------- the space
+class Space:
+    """Functions of one pose. fields: 'a' (chi), 'w' (own shape of the room), 'b' (own shape of the body), 'p' (film scalar)."""
+
+    def __init__(self, room, body, h, off=(0.0, 0.0, 0.0), reach=2.0, power=2, fields="awbp", layers=()):
+        self.room, self.body, self.h = room, body, float(h)
+        self.o = room.lo - np.array(off) * h - 1e-12
+        self.nc = np.ceil((room.hi - self.o) / h - 1e-9).astype(int)
+        self.D, self.p, self.layers = reach * h, power, tuple(layers)
+        self.fields = fields = list(fields) + [f + str(j) for j in range(len(layers)) for f in "wb"]
+        g = self.nc + 3
+        self.g = g
+        self.m = int(np.prod(g))
+        self.start = {}
+        n = 0
+        for f in fields:
+            self.start[f] = n
+            n += self.m * (1 if f == "p" else 3)
+        self.nf = n
+        self.n = n + 6
+        self.deg = [tuple(1 if i == k else 2 for i in range(3)) for k in range(3)]
+
+    def cells(self):
+        return itertools.product(*[range(n) for n in self.nc])
+
+    def box(self, c):
+        lo = self.o + np.array(c) * self.h
+        return np.maximum(lo, self.room.lo), np.minimum(lo + self.h, self.room.hi)
+
+    def ids(self, c, deg):
+        r = [np.arange(c[i], c[i] + deg[i] + 1) for i in range(3)]
+        return (((r[0][:, None, None] * self.g[1]) + r[1][None, :, None]) * self.g[2] + r[2][None, None, :]).ravel()
+
+    def shares(self, X):
+        n = len(X)
+        Ww = solidweight(self.room.walls(X), self.D, self.p, n)
+        Wb = solidweight([self.body.dist(X)], self.D, self.p, n)
+        self.W = (Ww, Wb)
+        T = 1 / self.D + Ww[0] + Wb[0]
+        T1, T2 = Ww[1] + Wb[1], Ww[2] + Wb[2]
+        S = []
+        for W in (Ww, Wb):
+            s = W[0] / T
+            s1 = (W[1] - s[:, None] * T1) / T[:, None]
+            a = s1[:, :, None] * T1[:, None, :]
+            s2 = (W[2] - a - a.transpose(0, 2, 1) - s[:, None, None] * T2) / T[:, None, None]
+            S.append((s, s1, s2))
+        return S
+
+    def factors(self, X):
+        S = self.shares(X)
+        H = [chain(*s, s[0] ** 2 * (3 - 2 * s[0]), 6 * s[0] * (1 - s[0]), 6 - 12 * s[0]) for s in S]
+        F = {}
+        for f, s, Q, W in zip("wb", S, H, self.W):
+            if self.layers and np.any(s[0]):
+                d = 1 / (W[0] + 2 / self.D)
+                d1 = -d[:, None] ** 2 * W[1]
+                d2 = -d[:, None, None] ** 2 * W[2] + 2 * d[:, None, None] ** 3 * W[1][:, :, None] * W[1][:, None, :]
+                for j, L in enumerate(self.layers):
+                    e = -np.expm1(-d / L)
+                    P = chain(None, d1, d2, d - L * e, e, (1 - e) / L)
+                    x = Q[1][:, :, None] * P[1][:, None, :]
+                    F[f + str(j)] = (Q[0] * P[0], Q[1] * P[0][:, None] + Q[0][:, None] * P[1],
+                                     Q[2] * P[0][:, None, None] + x + x.transpose(0, 2, 1) + Q[0][:, None, None] * P[2])
+        F["a"] = (1 - H[0][0] - H[1][0], -H[0][1] - H[1][1], -H[0][2] - H[1][2])
+        for f, s in zip("wb", S):
+            q = s[0]
+            F[f] = chain(*s, q ** 2 * (1 - q) ** 2, 2 * q - 6 * q ** 2 + 4 * q ** 3, 2 - 12 * q + 12 * q ** 2)
+        return F, H[1]
+
+    def basis(self, c, X, grad=True):
+        """ids, U (3, n, m), G (3, 3, n, m) [i, l] = slope l of u_i; None when grad is False."""
+        T = (X - self.o) / self.h - np.array(c)
+        F, H = self.factors(X)
+        n = len(X)
+        ids, Us, Gs = [], [], []
+        ten = [tensor(d, T, self.h, grad) for d in self.deg]
+        for f in self.fields:
+            if f == "p":
+                if not np.any(H[1]):
+                    continue
+                N, N1, N2 = tensor((3, 3, 3), T, self.h, grad)
+                m = N.shape[1]
+                U = np.zeros((3, n, m))
+                G = np.zeros((3, 3, n, m)) if grad else None
+                for i, j, k, e in CROSS:
+                    U[i] += e * N1[:, j] * H[1][:, k, None]
+                    if grad:
+                        for l in range(3):
+                            G[i, l] += e * (N2[:, j, l] * H[1][:, k, None] + N1[:, j] * H[2][:, k, l, None])
+                ids.append(self.start[f] + self.ids(c, (3, 3, 3)))
+                Us.append(U)
+                Gs.append(G)
+                continue
+            S, S1, S2 = F.get(f, (None,) * 3)
+            if S is None or not np.any(S):
+                continue
+            for k in range(3):
+                N, N1, N2 = ten[k]
+                m = N.shape[1]
+                U = np.zeros((3, n, m))
+                G = np.zeros((3, 3, n, m)) if grad else None
+                for i, j, kk, e in CROSS:
+                    if kk != k:
+                        continue
+                    U[i] = e * (S1[:, j, None] * N + S[:, None] * N1[:, j])
+                    if grad:
+                        for l in range(3):
+                            G[i, l] = e * (S2[:, j, l, None] * N + S1[:, j, None] * N1[:, l]
+                                           + S1[:, l, None] * N1[:, j] + S[:, None] * N2[:, j, l])
+                ids.append(self.start[f] + k * self.m + self.ids(c, self.deg[k]))
+                Us.append(U)
+                Gs.append(G)
+        if np.any(H[0]):
+            r = X - self.body.c
+            U = np.zeros((3, n, 6))
+            G = np.zeros((3, 3, n, 6)) if grad else None
+            E = np.eye(3)
+            for q in range(6):
+                if q < 3:
+                    L = 0.5 * np.cross(E[q], r)
+                    L1 = np.repeat(0.5 * np.cross(E[q], E).T[None], n, 0)     # [n, k, l] = slope l of L_k
+                    V = np.repeat(E[q][None], n, 0)
+                else:
+                    L = -0.5 * (r * r).sum(1)[:, None] * E[q - 3]
+                    L1 = -E[q - 3][None, :, None] * r[:, None, :]
+                    V = np.cross(E[q - 3], r)
+                U[:, :, q] = (np.cross(H[1], L) + H[0][:, None] * V).T
+                if grad:
+                    for i in range(3):
+                        for l in range(3):
+                            G[i, l, :, q] = H[1][:, l] * V[:, i]
+                            if q >= 3:
+                                G[i, l, :, q] += H[0] * np.cross(E[q - 3], E[l])[i]
+                    for i, j, k, e in CROSS:
+                        for l in range(3):
+                            G[i, l, :, q] += e * (H[2][:, j, l] * L[:, k] + H[1][:, j] * L1[:, k, l])
+            ids.append(self.nf + np.arange(6))
+            Us.append(U)
+            Gs.append(G)
+        return np.concatenate(ids), np.concatenate(Us, 2), (np.concatenate(Gs, 3) if grad else None)
+
+    def velocity(self, c, X, x):
+        """flow at points of cell c; rigid inside the body."""
+        out = np.empty((len(X), 3))
+        i = self.body.inside(X)
+        V = x[-6:]
+        out[i] = V[:3] + np.cross(V[3:], X[i] - self.body.c)
+        o = ~i
+        if o.any():
+            ids, U, _ = self.basis(c, X[o], False)
+            out[o] = np.einsum("inm,m->ni", U, x[ids])
+        return out
+
+
+def local(sp_, c, X, w, uo=None, chunk=1500):
+    """K, M and the push of the old flow for the points of one cell."""
+    whole = None
+    for a in range(0, len(X), chunk):
+        x, v = X[a:a + chunk], w[a:a + chunk]
+        ids, U, G = sp_.basis(c, x)
+        q = np.sqrt(v)[:, None]
+        r2 = np.sqrt(2.0)
+        B = np.concatenate([r2 * G[0, 0] * q, r2 * G[1, 1] * q, r2 * G[2, 2] * q,
+                            (G[0, 1] + G[1, 0]) * q, (G[0, 2] + G[2, 0]) * q, (G[1, 2] + G[2, 1]) * q])
+        C = (U * q[None]).reshape(-1, U.shape[2])
+        part = [ids, B.T @ B, C.T @ C, None if uo is None else np.einsum("inm,ni->m", U, uo[a:a + chunk] * v[:, None], optimize=True)]
+        if whole is None:
+            whole = part
+            continue
+        if len(ids) != len(whole[0]) or np.any(ids != whole[0]):
+            al = np.union1d(ids, whole[0])
+            new = [al, np.zeros((len(al),) * 2), np.zeros((len(al),) * 2), None if uo is None else np.zeros(len(al))]
+            for p in (whole, part):
+                k = np.searchsorted(al, p[0])
+                new[1][np.ix_(k, k)] += p[1]
+                new[2][np.ix_(k, k)] += p[2]
+                if uo is not None:
+                    new[3][k] += p[3]
+            whole = new
+        else:
+            for i in (1, 2, 3):
+                if part[i] is not None:
+                    whole[i] = whole[i] + part[i]
+    return whole
+
+
+# ---------------------------------------------------------------- one body, steps
+class March:
+    """viscosity mu, fluid density rho. Extra mass of the body over the fluid it displaces: extra = (density ratio - 1) * rho."""
+
+    def __init__(self, room, body, h, off=(0, 0, 0), mu=1.0, rho=0.0, extra=0.0, n=6, ntet=4, reach=2.0, power=2, fields="awbp",
+                 ridge=1e-12, layers=(), nang=48):
+        self.arg = dict(h=h, off=off, reach=reach, power=power, fields=fields, layers=layers)
+        self.shells = [2 * L for L in layers]
+        self.room, self.body, self.h, self.mu, self.rho, self.extra = room, body, h, mu, rho, extra
+        self.n, self.ntet, self.ridge, self.nang = n, ntet, ridge, nang
+        self.space = Space(room, body, **self.arg)
+        self.x = np.zeros(self.space.n)
+        self.cache = {}
+        self.info = {}
+
+    def points(self, new, old):
+        """yields cell, X, w, inside-new flag, far flag (far cells never change while the body stays away)."""
+        room, h = self.room, self.h
+        if room.round:
+            X, w, inn = quad.ballpoints(room, self.shells, new.body, None if old is None else old.body, new.o, h, self.nang, self.ntet)
+            k = np.clip(np.floor((X - new.o) / h).astype(int), 0, new.nc - 1)
+            key = (k[:, 0] * new.nc[1] + k[:, 1]) * new.nc[2] + k[:, 2]
+            o = np.argsort(key, kind="stable")
+            cut = np.nonzero(np.diff(key[o]))[0] + 1
+            for q in np.split(o, cut):
+                yield tuple(int(v) for v in k[q[0]]), X[q], w[q], inn[q], False
+            return
+        solids = [new.body] + ([old.body] if old is not None else [])
+        top = max(self.shells, default=0.0)
+        near, tags = [], []
+        for c in new.cells():
+            lo, hi = new.box(c)
+            if np.any(hi - lo < 1e-9 * h):
+                continue
+            g = min(np.linalg.norm(np.maximum(np.maximum(lo - s.c - s.reach(), s.c - s.reach() - hi), 0)) for s in solids)
+            if g >= new.D:
+                if c in self.cache:
+                    yield c, None, None, None, True
+                else:
+                    X, w = quad.tensorpoints(lo, hi, room, self.shells, self.n)
+                    yield c, X, w, np.zeros(len(X), bool), True
+            elif g > top:
+                X, w = quad.tensorpoints(lo, hi, room, self.shells, self.n)
+                yield c, X, w, np.zeros(len(X), bool), False
+            else:
+                near.append((lo, hi))
+                tags.append(c)
+        if near:
+            X, w, g, inn = quad.boxpoints(near, range(len(near)), room, self.shells, new.body, None if old is None else old.body, self.ntet, h)
+            o = np.argsort(g, kind="stable")
+            for q in np.split(o, np.nonzero(np.diff(g[o]))[0] + 1):
+                yield tags[g[q[0]]], X[q], w[q], inn[q], False
+
+    def assemble(self, new, old=None, xold=None):
+        """K, M in upper form, right side from the old flow, the old flow's push on the body's own volume, and its square."""
+        rhs = np.zeros(new.n)
+        I, J, VK, VM = [], [], [], []
+        nb = np.zeros(6)
+        sq = vol = volb = 0.0
+        npt = 0
+        for c, X, w, inb, far in self.points(new, old):
+            if X is None:
+                ids, K, M, v = self.cache[c]
+                r = None if old is None else M @ xold[ids]
+                if old is not None:
+                    sq += xold[ids] @ r
+                vol += v
+            else:
+                uo = None if old is None else old.velocity(c, X, xold)
+                if uo is not None and inb.any():
+                    a = uo[inb] * w[inb][:, None]
+                    nb = nb + np.concatenate([a.sum(0), np.cross(X[inb] - new.body.c, a).sum(0)])
+                f = ~inb
+                volb += w[inb].sum()
+                vol += w[f].sum()
+                npt += len(X)
+                if not f.any():
+                    continue
+                if uo is not None:
+                    sq += w[f] @ (uo[f] ** 2).sum(1)
+                ids, K, M, r = local(new, c, X[f], w[f], None if uo is None else uo[f])
+                if far:
+                    self.cache[c] = (ids, K, M, w.sum())
+            if r is not None:
+                rhs[ids] += r
+            a, b = np.triu_indices(len(ids))
+            ia, ib = ids[a], ids[b]
+            I.append(np.minimum(ia, ib).astype(np.int32))
+            J.append(np.maximum(ia, ib).astype(np.int32))
+            VK.append(K[a, b])
+            VM.append(M[a, b])
+        I, J = np.concatenate(I), np.concatenate(J)
+        K = sp.csr_matrix((np.concatenate(VK), (I, J)), (new.n, new.n))
+        M = sp.csr_matrix((np.concatenate(VM), (I, J)), (new.n, new.n))
+        b = new.body
+        S = b.inertia()
+        MB = np.zeros((6, 6))
+        MB[:3, :3] = np.eye(3) * b.vol
+        MB[3:, 3:] = np.trace(S) * np.eye(3) - S
+        self.info.update(points=npt, volume=vol, volume_body=volb)
+        return K, M, rhs, MB, nb, sq
+
+    def solve(self, new, A, B):
+        """free part for right sides B (n, k), rigid part prescribed by the caller; A upper csr."""
+        nf = new.nf
+        d = A.diagonal()[:nf]
+        use = np.nonzero(d > 1e-26 * d.max())[0]
+        s = 1 / np.sqrt(d[use])
+        Q = sp.diags(s) @ A[use][:, use] @ sp.diags(s)
+        Q = sp.csr_matrix(Q + self.ridge * sp.eye(len(use)))
+        Q.sort_indices()
+        t = time.time()
+        import pypardiso
+        ps = pypardiso.PyPardisoSolver(mtype=2)
+        ps.factorize(Q)
+        R = np.asfortranarray(s[:, None] * B[use])
+        y = ps.solve(Q, R).reshape(len(use), -1)
+        full = Q + sp.triu(Q, 1).T
+        y = y + ps.solve(Q, np.asfortranarray(R - full @ y)).reshape(len(use), -1)
+        try:
+            self.info["factor_GB"] = 8e-9 * ps.get_iparm(18)
+        except Exception:
+            pass
+        ps.free_memory(everything=True)
+        X = np.zeros((nf, B.shape[1]))
+        X[use] = s[:, None] * y
+        self.info.update(unknowns=len(use), nnz=Q.nnz, t_solve=time.time() - t)
+        return X
+
+    def step(self, body, dt, V=None, F=None):
+        """One implicit step to the pose `body` with rigid velocity V prescribed, or load F given (6 numbers: force, torque).
+        dt None: flow at rest state (no inertia). Returns a dict."""
+        t0 = time.time()
+        old, xo = self.space, self.x
+        new = Space(self.room, body, **self.arg)
+        steady = dt is None
+        al = 0.0 if steady else self.rho / dt
+        ae = 0.0 if steady else self.extra / dt
+        K, M, r, MB, nb, sq = self.assemble(new, None if steady or not self.rho else old, xo)
+        t1 = time.time() - t0
+        nf = new.nf
+        A = sp.csr_matrix(self.mu * K + al * M)
+        rf = al * r[:nf]
+        KR = A[:nf][:, nf:].toarray()
+        KK = A[nf:][:, nf:].toarray()
+        KK = KK + np.triu(KK, 1).T
+        full = np.concatenate([rf[:, None], -KR], 1)
+        Y = self.solve(new, A, full)
+        S = KK + KR.T @ Y[:, 1:]                       # resistance of the fluid outside the body
+        g = al * r[nf:] - KR.T @ Y[:, 0]               # push of the old flow
+        Vo = xo[-6:]
+        # body filled with fluid (al) + extra mass (ae)
+        gb = al * nb + ae * (MB @ Vo)
+        if V is None:
+            V = np.linalg.solve(S + (al + ae) * MB, np.asarray(F, float) + g + gb)
+        V = np.asarray(V, float)
+        fluid = S @ V - g                              # force the body must give the outer fluid
+        total = fluid + (al + ae) * (MB @ V) - gb
+        x = np.concatenate([Y[:, 0] + Y[:, 1:] @ V, V])
+        sym = lambda Z: float(2 * (x @ (Z @ x)) - Z.diagonal() @ (x * x))
+        ek = 0.5 * self.rho * (sym(M) + V @ MB @ V) + 0.5 * self.extra * V @ MB @ V
+        loss = self.mu * sym(K)
+        kf = 0.5 * self.rho * sym(M)
+        ko = 0.5 * self.rho * sq
+        kd = kf + ko - self.rho * float(r @ x)
+        self.space, self.x, self.body = new, x, body
+        self.info["t_setup"] = t1
+        self.info["t_step"] = time.time() - t0
+        return dict(V=V.tolist(), fluid=fluid.tolist(), total=total.tolist(), kinetic=ek, loss=loss, K=kf, Kold=ko, Kdiff=kd, S=S.tolist(), **self.info)
+
+
+def rot(axis, ang):
+    k = np.array(axis, float)
+    k /= np.linalg.norm(k)
+    Q = np.array([[0, -k[2], k[1]], [k[2], 0, -k[0]], [-k[1], k[0], 0]])
+    return np.eye(3) + np.sin(ang) * Q + (1 - np.cos(ang)) * Q @ Q
+
+
+def lengths(mu, alpha, h, ratio=4.0):
+    """thin-layer lengths: sqrt(mu dt / rho) and its multiples up to half a cell. alpha = rho / dt."""
+    if not alpha:
+        return ()
+    L, out = np.sqrt(mu / alpha), []
+    while L < h / 2:
+        out.append(float(L))
+        L *= ratio
+    return tuple(out)
