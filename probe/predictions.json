@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-27T22:45:05+00:00, committed before the probe ran: diag probe r6lay-a, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6l_ablade": "python -W ignore bank.py o.jsonl kind=blade g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_abox0": "python -W ignore bank.py o.jsonl kind=box0 g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_abox10": "python -W ignore bank.py o.jsonl kind=box10 g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_abox2": "python -W ignore bank.py o.jsonl kind=box2 g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_abox45": "python -W ignore bank.py o.jsonl kind=box45 g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_abox5": "python -W ignore bank.py o.jsonl kind=box5 g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_acee": "python -W ignore bank.py o.jsonl kind=cee g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_achamber": "python -W ignore bank.py o.jsonl kind=chamber g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_acomb": "python -W ignore bank.py o.jsonl kind=comb g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_aedge": "python -W ignore bank.py o.jsonl kind=edge g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_afar": "python -W ignore bank.py o.jsonl kind=far g=1,2,3,4,5,6 h=1,.5 forms=cut,long",
+   "r6l_afins": "python -W ignore bank.py o.jsonl kind=fins g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_agate": "python -W ignore bank.py o.jsonl kind=gate g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_anook": "python -W ignore bank.py o.jsonl kind=nook g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_apair": "python -W ignore bank.py o.jsonl kind=pair g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_aplates": "python -W ignore bank.py o.jsonl kind=plates g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_aplug": "python -W ignore bank.py o.jsonl kind=plug g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_aslot": "python -W ignore bank.py o.jsonl kind=slot g=.3,.1,.01,.001 h=1,.5 forms=cut,long",
+   "r6l_avalve": "python -W ignore bank.py o.jsonl kind=valve g=.3,.1,.01,.001 h=1,.5 forms=cut,long"
+  },
+  "files": [
+   "bank.py",
+   "cost.py",
+   "dense.py",
+   "fresh.py",
+   "iface.py",
+   "jet.py",
+   "jets.py",
+   "lay.py",
+   "ref.json",
+   "scene.py",
+   "scenes.py",
+   "seed.txt",
+   "slim.py",
+   "zbank.py",
+   "zl.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "546664b1af531ae26acccaafd4e32edbd68124ebc8f2276b7d8b2e6aaa97c3a3",
+   "seat_commit": "0977839338f9ef11a69e5473b20ec210ead07b19",
+   "committed": "2026-12-27T22:29:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
