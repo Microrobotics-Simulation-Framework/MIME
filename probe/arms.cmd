@@ -1,0 +1,9 @@
+slant-thin-a-2	python tmac.py slant-thin-a 2 24 32 slant-thin-a_2.npz
+slant-thin-b-2	python tmac.py slant-thin-b 2 24 32 slant-thin-b_2.npz
+slant-thin-c-2	python tmac.py slant-thin-c 2 24 32 slant-thin-c_2.npz
+straight-dense-a-2	python tmac.py straight-dense-a 4 20 32 straight-dense-a_2.npz
+straight-dense-c-2	python tmac.py straight-dense-c 2 20 32 straight-dense-c_2.npz
+slant-dense-c-2	python tmac.py slant-dense-c 2 20 32 slant-dense-c_2.npz
+straight-x2	python tmac.py straight-dense-b 2 28 32 straight-x2.npz
+fr5-1	python tmac.py fresh5-dense-b 1 10 32 fresh5-dense-b_1.npz
+fr5-2	python tmac.py fresh5-dense-b 2 20 32 fresh5-dense-b_2.npz

@@ -1,0 +1,9 @@
+slant-thin-a-2
+slant-thin-b-2
+slant-thin-c-2
+straight-dense-a-2
+straight-dense-c-2
+slant-dense-c-2
+straight-x2
+fr5-1
+fr5-2
