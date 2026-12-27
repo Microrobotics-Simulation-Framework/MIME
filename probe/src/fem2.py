@@ -1,0 +1,163 @@
+"""Fitted finite elements (fem.py) with a mirror plane x = xp (the left half is solved; the second body is the mirror image of the first) and with a finned screw in a round-ended tube.
+python fem2.py SCENE nt nr out.npz [steps]      ball at a wall (fall, graze, slide), mirrored balls (close, drift)
+python fem2.py exact nt nr                      mirrored balls in a round room against the exact sums
+python fem2.py screw nt nr p turn out.npz       screw at rest: whole matrix, torque, thrust, flow"""
+import sys, time, json, numpy as np, scipy.sparse as sp
+import fem
+from fem import FM, surf, grade, shp2, Chol, P0
+from scenes2 import *
+MIR = np.array([-1., 1, 1]); MIT = np.array([1., -1, -1])
+
+
+class Geo2(fem.Geo):
+    """ball (radius a) at c in a box or round room; xp: the mirror plane, room to its left"""
+    def __init__(s, body, c, V, w, room, xp=None):
+        s.c = np.array(c, float); s.V, s.w = np.array(V, float), np.array(w, float); s.Q = np.eye(3); s.inn = ('ball', body['rad']) if body['kind'] == 'ball' else ('box', np.array(body['half'], float)); s.xp = xp; s.out = 'gen'; s.kind = room['kind']
+        if s.kind == 'box': s.D = np.r_[np.array(room['hi']) - s.c, s.c - np.array(room['lo'])]
+        else: s.o = s.c - np.array(room['cen'], float); s.R = room['rad']
+        if xp is not None and s.kind == 'box': s.D[0] = xp - s.c[0]
+    def cand(s, p, dp):
+        """1 / scale to each wall, (n, m) and derivatives (n, k, m); the mirror plane is column 0"""
+        if s.kind == 'box': return np.concatenate([p, -p], 1) / s.D, np.concatenate([dp, -dp], 2) / s.D
+        a = (p * p).sum(1); h = p @ s.o; k = s.o @ s.o - s.R ** 2; q = np.sqrt(h * h - a * k); l = (q - h) / a; w = 2 * (a * l + h); dl = -(2 * (l * l)[:, None] * np.einsum('nkj,nj->nk', dp, p) + 2 * l[:, None] * (dp @ s.o)) / w[:, None]; d = s.xp - s.c[0]
+        return np.stack([p[:, 0] / d, 1 / l], 1), np.stack([dp[:, :, 0] / d, -dl / (l * l)[:, None]], 2)
+    def lam(s, p, dp, b):
+        P = P0 / (1.01 - b); dP = P * P / P0; A, dA = s.cand(p, dp); A = np.maximum(A, 0); M = A.max(1); X = A / M[:, None]; Y = X ** P[:, None]; S = Y.sum(1); i = M * S ** (1 / P); l = 1 / i
+        di = (S ** (1 / P - 1))[:, None] * np.einsum('ni,nki->nk', X ** (P[:, None] - 1), dA); ib = i * (-np.log(S) / P ** 2 + (Y * np.log(np.maximum(X, 1e-300))).sum(1) / (S * P)) * dP; return l, -l[:, None] ** 2 * di, -l * l * ib
+    def slip(s, M):
+        """outer nodes on the mirror plane"""
+        if s.xp is None: return np.zeros(M.ns, bool)
+        f, u, v = M.sf; F = FM[f]; C = F[:, 2] + u[:, None] * F[:, 0] + v[:, None] * F[:, 1]; p = surf(s.inn, (C, F[:, :2]))[0]; A = s.cand(p, np.zeros((len(p), 1, 3)))[0]; return A[:, 0] > A[:, 1:].max(1) * (1 + 1e-9)
+
+
+class Screw:
+    """screw in its tube, axis z, centre 0; the mesh follows straight lines from the screw's surface to the tube's at equal angle. turn: the screw's own angle"""
+    def __init__(s, sh, turn, V=(0, 0, 0), w=(0, 0, 1.)):
+        s.h = sh; s.t = turn; s.c = np.zeros(3); s.V, s.w = np.array(V, float), np.array(w, float); s.inn = ('screw', 0); l = sh['l']; s.A = l + .3 * np.pi; s.Bb = l + sh['r0'] * np.pi / 2 - s.A; s.Bv = l + sh['R'] * np.pi / 2 - s.A
+        x = (np.arange(4000) + .5) / 4000 * 2 - 1; g, wg = np.polynomial.legendre.leggauss(64); z = np.linspace(-l - sh['r0'], l + sh['r0'], 4001); zm = (z[1:] + z[:-1]) / 2; ar = 0.
+        for q in range(256):
+            ph = 2 * np.pi * q / 256; f = np.clip(zm, -l, l); r = np.where(np.abs(zm) > l, np.sqrt(np.maximum(sh['r0'] ** 2 - (zm - f) ** 2, 0)), s.rad(f, ph)); ar += (r * r / 2).sum() * (z[1] - z[0]) * 2 * np.pi / 256
+        s.vb = ar
+    def rad(s, f, th): h = s.h; return h['r0'] + h['a'] * (1 - (f / h['l']) ** 4) ** 2 * ((1 + np.cos(th - s.t - 2 * np.pi * f / h['pitch'])) / 2) ** h['p']
+    def prof(s, la, th, B, vessel):
+        """point (r, z) of the outline and derivatives by la, th"""
+        h = s.h; l = h['l']; x = la / (np.pi / 2); sg = s.A * x + B * x ** 5; ds = (s.A + 5 * B * x ** 4) / (np.pi / 2); R0 = h['R'] if vessel else h['r0']; f = np.clip(sg, -l, l); on = np.abs(sg) < l; mu = (sg - f) / R0; c, S = np.cos(mu), np.sin(mu); r = R0 * c; z = f + R0 * S; rl = np.where(on, 0, -S * ds); zl = np.where(on, ds, c * ds); rt = 0 * r
+        if not vessel:
+            T = (1 - (f / l) ** 4); k = 2 * np.pi / h['pitch']; q = th - s.t - k * f; g = (1 + np.cos(q)) / 2; p = h['p']; G = g ** p; dG = -p * g ** (p - 1) * np.sin(q) / 2; r = r + np.where(on, h['a'] * T * T * G, 0); rt = np.where(on, h['a'] * T * T * dG, 0); rl = rl + np.where(on, h['a'] * (T * T * dG * -k - 8 * T * f ** 3 / l ** 4 * G) * ds, 0)
+        return r, z, rl, zl, rt
+    def map(s, f, u, v, b, jac=True):
+        F = FM[f]; C = F[:, 2] + u[:, None] * F[:, 0] + v[:, None] * F[:, 1]; n, dn = surf(('ball', 1.), (C, F[:, :2])); rr = np.maximum(np.hypot(n[:, 0], n[:, 1]), 1e-300); la = np.arctan2(n[:, 2], rr); th = np.arctan2(n[:, 1], n[:, 0]); er = np.stack([np.cos(th), np.sin(th), 0 * th], 1); et = np.stack([-np.sin(th), np.cos(th), 0 * th], 1)
+        r0, z0, r0l, z0l, r0t = s.prof(la, th, s.Bb, False); r1, z1, r1l, z1l, _ = s.prof(la, th, s.Bv, True); r = r0 + b * (r1 - r0); z = z0 + b * (z1 - z0); X = r[:, None] * er; X[:, 2] = z
+        if not jac: return X
+        dl = dn[:, :, 2] / rr[:, None]; dt = (n[:, None, 0] * dn[:, :, 1] - n[:, None, 1] * dn[:, :, 0]) / (rr * rr)[:, None]; rl = r0l + b * (r1l - r0l); zl = z0l + b * (z1l - z0l); rt = (1 - b) * r0t; ez = np.array([0, 0, 1.])
+        J = dl[..., None] * (rl[:, None] * er + zl[:, None] * ez)[:, None] + dt[..., None] * (rt[:, None] * er + r[:, None] * et)[:, None]; return X, np.concatenate([J, ((r1 - r0)[:, None] * er + (z1 - z0)[:, None] * ez)[:, None]], 1)
+    def rigid(s, X): return s.V + np.cross(s.w, X)
+    def find(s, X):
+        th = np.arctan2(X[:, 1], X[:, 0]); r = np.hypot(X[:, 0], X[:, 1]); z = X[:, 2]; l = s.h['l']; la = np.clip(z / s.A, -1, 1) * np.pi / 2; la = np.where(np.abs(z) > l, np.sign(z) * (l / s.A * np.pi / 2 + np.arctan2(np.abs(z) - l, r) * (1 - l / s.A)), la); r0, z0, *_ = s.prof(la, th, s.Bb, False); r1, z1, *_ = s.prof(la, th, s.Bv, True); b = np.clip(np.hypot(r - r0, z - z0) / np.hypot(r1 - r0, z1 - z0), 0, 1)
+        def res(la, b): r0, z0, r0l, z0l, _ = s.prof(la, th, s.Bb, False); r1, z1, r1l, z1l, _ = s.prof(la, th, s.Bv, True); return r0 + b * (r1 - r0) - r, z0 + b * (z1 - z0) - z, r0l + b * (r1l - r0l), z0l + b * (z1l - z0l), r1 - r0, z1 - z0
+        for it in range(80):
+            e, g, a, c, p, q = res(la, b); D = a * q - c * p; D = np.where(np.abs(D) < 1e-12, 1e-12, D); x = (q * e - p * g) / D; y = (a * g - c * e) / D; N = np.hypot(e, g); t = np.ones_like(x)
+            if N.max() < 1e-12: break
+            for _ in range(12):
+                A, B = np.clip(la - t * x, -np.pi / 2, np.pi / 2), np.clip(b - t * y, -.1, 1.1); k = res(A, B); bad = np.hypot(k[0], k[1]) > N * (1 - 1e-4 * t); bad &= N > 1e-12
+                if not bad.any(): break
+                t = np.where(bad, t / 2, t)
+            la, b = A, B
+        s.miss = float(N.max()); n = np.stack([np.cos(la) * np.cos(th), np.cos(la) * np.sin(th), np.sin(la)], 1); T = n / np.abs(n).max(1)[:, None]; C = np.arctan(T) * 4 / np.pi; f = np.einsum('kj,nj->nk', FM[:, 2], C).argmax(1); return f, np.einsum('nj,nj->n', FM[f, 0], C), np.einsum('nj,nj->n', FM[f, 1], C), np.clip(b, 0, 1)
+    def slip(s, M): return np.zeros(M.ns, bool)
+
+
+def body_volume(G): return G.vb if G.inn[0] == 'screw' else 8 * np.prod(G.inn[1]) if G.inn[0] == 'box' else 4 / 3 * np.pi * G.inn[1] ** 3
+
+
+class Step2:
+    """as fem.Step; the outer nodes stay in the matrix, held ones by rows of the unit matrix; the x speed on the mirror plane is held, the others are free there"""
+    def __init__(s, M, G, al, fac=None):
+        s.M, s.G, s.al = M, G, al; q3 = M.nq; s.X = np.empty((M.ne * q3, 3)); s.W = np.empty((M.ne, q3)); Ke = np.empty((M.ne, 27, 27)); Me = np.empty_like(Ke); Be = np.empty((3, M.ne, 8, 27)); Le = np.empty((M.ne, 8, 8)); Pe = np.empty_like(Le)
+        for a in range(0, M.ne, 1000):
+            c = slice(a, min(a + 1000, M.ne)); n = c.stop - a; k = slice(a * q3, c.stop * q3); X, J = G.map(*[z[k] for z in M.qp]); s.X[k] = X; J = J * np.repeat(M.hs[c], q3, 0)[..., None]; det = np.linalg.det(J); assert (det > 0).all(), 'mesh folded %g' % det.min(); Ji = np.linalg.inv(J).reshape(n, q3, 3, 3); s.W[c] = w = det.reshape(n, q3) * M.w
+            g = np.einsum('eqxk,qki->eqxi', Ji, M.dphi, optimize=True); gp = np.einsum('eqxk,qki->eqxi', Ji, M.dpsi, optimize=True); W = w[..., None]; ga = g.reshape(n, -1, 27) * np.sqrt(np.repeat(w, 3, 1))[..., None]; Ke[c] = np.matmul(ga.transpose(0, 2, 1), ga); ph = M.phi[None] * np.sqrt(W); Me[c] = np.matmul(ph.transpose(0, 2, 1), ph); pw = (M.psi[None] * W).transpose(0, 2, 1)
+            for x in range(3): Be[x, c] = -np.matmul(pw, g[:, :, x])
+            Le[c] = np.matmul(gp.reshape(n, -1, 8).transpose(0, 2, 1), (gp * W[..., None]).reshape(n, -1, 8)); pp = M.psi[None] * np.sqrt(W); Pe[c] = np.matmul(pp.transpose(0, 2, 1), pp)
+        s.Kf = M.pat(Ke); s.Mf = M.pat(Me); del Ke, Me; s.A = (s.Kf + al * s.Mf).tocsr(); s.B = [M.patb(b) for b in Be]; Lp = M.patp(Le); Mp = M.patp(Pe); s.mp = np.asarray(Mp.sum(1)).ravel(); s.vol = s.W.sum(); s.mirror = G.slip(M); two = s.mirror.any(); s.fac = fac or {}; f = np.arange(M.ns, M.N); s.f = f; A = s.A[f][:, f].tocsr(); s.free = []
+        for x in range(2 if two else 1):
+            k = np.ones(len(f), bool); k[-M.ns:] = s.mirror if x else False; s.free.append(k)
+            if two: d = sp.diags(k.astype(float)); H = d @ A @ d + sp.diags(np.where(k, 0., 1.)) + 0 * A            # same pattern at each step
+            else: H = A[k][:, k]
+            s.fac.setdefault('v%d' % x, Chol()).factor(H.tocsr())
+        s.two = two; s.cut = [s.free[0], s.free[-1], s.free[-1]]; s.fac.setdefault('m', Chol()).factor(Mp)
+        if al: s.fac.setdefault('l', Chol()).factor(Lp + 1e-8 * Mp)
+        s.Bf = [(b[:, f] @ sp.diags(k.astype(float))).tocsr() for b, k in zip(s.B, s.cut)]; s.Bt = [b.T.tocsr() for b in s.Bf]
+    def inv(s, r):
+        if s.two: o = np.zeros_like(r); o[:, 0] = s.fac['v0'](r[:, 0] * s.cut[0]); o[:, 1:] = s.fac['v1'](r[:, 1:] * s.cut[1][:, None]); return o
+        o = np.zeros_like(r); k = s.cut[0]; o[k] = s.fac['v0'](r[k]); return o
+    def pre(s, r):
+        z = s.fac['m'](r)
+        if s.al: z = z + s.al * s.fac['l'](r - s.mp * (r.sum() / s.vol))
+        return z - (s.mp @ z) / s.vol
+    def solve(s, ub, L, p=None, tol=1e-9):
+        M = s.M; f = s.f; U = np.zeros((M.N, 3)); U[:M.ns] = ub; b = (L - s.A @ U)[f]; g = -sum(s.B[x] @ U[:, x] for x in range(3)); u0 = s.inv(b)
+        S = lambda q: s.inv(np.stack([s.Bt[x] @ q for x in range(3)], 1)); div = lambda v: sum(s.Bf[x] @ v[:, x] for x in range(3)); p = np.zeros(M.P) if p is None else p - (s.mp @ p) / s.vol; u = u0 - S(p); r = div(u) - g; z = s.pre(r); d = z; rz = r @ z; n = 0; rr = div(u0) - g; ref = rr @ s.pre(rr)
+        while rz > tol ** 2 * ref and n < 300: q = S(d); Sd = div(q); a = rz / (d @ Sd); p = p + a * d; u = u - a * q; r = r - a * Sd; z = s.pre(r); rn = r @ z; d = z + rn / rz * d; rz = rn; n += 1
+        U[f] = u; return U, p, n
+    load = fem.Step.load; at = fem.Step.at; Xb = fem.Step.Xb
+    def force(s, U, p, L):
+        M = s.M; r = s.A @ U - L; r = r[:M.ns] + np.stack([(s.B[x].T @ p)[:M.ns] for x in range(3)], 1); return r.sum(0), np.cross(s.Xb - s.G.c, r).sum(0) + 2 * body_volume(s.G) * s.G.w
+
+
+def mesh2(nt, nr, al, gap=2., fine=1.):
+    """squares: the middle of each side has cells 'fine' times the even size; layers: first one at the body about half a layer thickness"""
+    n = nt / 12; d = min(.15, .6 / np.sqrt(max(al, 1e-9))) / n; b0 = max(d / gap, .0015 / n); M = fem.Mesh.__new__(fem.Mesh); old = fem.grade; k = [0]
+    def g(N, a0, a1, top=1.):
+        k[0] += 1; return old(N, fine * 2 / nt, .999) if k[0] == 1 and fine < 1 else old(N, a0, a1, top)
+    fem.grade = g
+    try: M.__init__(nt, nr, 0, b0, max(3 * b0, .06 / n))
+    finally: fem.grade = old
+    return M
+
+
+def march2(sc, nt, nr, steps=None, out=None, fine=.4, tol=1e-8):
+    """force on each body, speeds in the whole room; two balls: the second is the mirror image"""
+    two = len(sc['bodies']) == 2; xp = sc['room']['hi'][0] / 2 if two else None; rho, dt = sc['rho'], sc['dt']; al = rho / dt; M = mesh2(nt, nr, al, 2. if not two else 1.5, fine); steps = steps or sc['steps']; P = probes2(sc); mir = P[:, 0] > xp if two else np.zeros(len(P), bool); PP = P.copy(); m2 = 2 if two else 1
+    if two: PP[mir, 0] = 2 * xp - P[mir, 0]
+    def geo(t): c, _ = poses(sc, t)[0]; V, w = rates(sc, t)[0]; return Geo2(sc['bodies'][0], c, V, w, sc['room'], xp)
+    pair = lambda F, k: np.stack([F, F * k])if two else F[None]
+    keys = 't F T K Kold Kdiff D u iters sec'.split(); R = {k: [] for k in keys}; G = geo(0.); S = Step2(M, G, 0.); U, p, n = S.solve(G.rigid(S.Xb), np.zeros((M.N, 3)), tol=tol); F, T = S.force(U, p, np.zeros((M.N, 3))); R0 = dict(F0=pair(F, MIR), T0=pair(T, MIT), K0=m2 * rho / 2 * float((U * (S.Mf @ U)).sum())); print(sc['name'], 'nodes', M.N, 'start', n, F, T, flush=True); fac = {}; p = None
+    for k in range(1, steps + 1):
+        t1 = time.time(); H = geo(k * dt); S = Step2(M, H, al, fac); X = S.X; uo = np.zeros_like(X); i = G.inside(X); uo[i] = G.rigid(X[i]); o = ~i; q = G.find(X[o]); uo[o] = M.field(U, *q); L = al * S.load(uo); U, p, n = S.solve(H.rigid(S.Xb), L, p, tol); F, T = S.force(U, p, L); un = S.at(U); W = S.W.ravel(); e = [m2 * rho / 2 * (W @ (v ** 2).sum(1)) for v in (un, uo, un - uo)]; D = m2 * float((U * (S.Kf @ U)).sum()); i = H.inside(PP); pr = np.full((len(P), 3), np.nan); q = H.find(PP[~i]); pr[~i] = M.field(U, *q); pr[mir] *= MIR
+        for a, v in zip(keys, (k * dt, pair(F, MIR), pair(T, MIT), *e, D, pr, n, time.time() - t1)): R[a].append(v)
+        w = m2 * (F @ H.V); print(k, 'F', np.round(F, 5), 'T', np.round(T, 5), 'K', round(e[0], 6), 'its', n, 'bal %.1e' % ((w - (e[0] - e[1] + e[2]) / dt - D) / max(abs(w), e[0] / dt)), 's', round(time.time() - t1, 1), flush=True); G = H
+        if out and (k % 4 == 0 or k == steps): np.savez(out, **{a: np.array(v) for a, v in R.items()}, **R0, nodes=M.N, nt=nt, nr=nr)
+    return R
+
+
+def exact(nt, nr, fine=.4):
+    """the mirrored balls of exact/two_balls.json: line of centres = x here (their z), plane x = 0"""
+    d = json.load(open('two_balls.json')); room = dict(kind='ball', cen=(0, 0, 0), rad=4.)
+    for e in d:
+        E = np.array(e['M']); c = 1 + e['gap'] / 2; M = mesh2(nt, nr, e['al'], 1.5, fine); G = Geo2(BALL, (-c, 0, 0), (0, 0, 0), (0, 0, 0), room, 0.); S = Step2(M, G, float(e['al'])); w = 0; o = []; dd = np.sqrt(np.diag(E))
+        # their ball 0 sits at z = -c, z -> x, x -> y, y -> z
+        for name, j, V, om, sg in (('toward', 2, (1, 0, 0), (0, 0, 0), -1), ('together', 0, (0, 1, 0), (0, 0, 0), 1), ('spin line', 5, (0, 0, 0), (1, 0, 0), 1), ('spin across', 4, (0, 0, 0), (0, 0, 1), -1)):
+            G.V, G.w = np.array(V, float), np.array(om, float); U, p, n = S.solve(G.rigid(S.Xb), np.zeros((M.N, 3)), tol=1e-9); F, T = S.force(U, p, np.zeros((M.N, 3))); got = np.r_[F[1], F[2], F[0], T[1], T[2], T[0]]; true = E[:6, j] + sg * E[:6, 6 + j]; er = np.abs(got - true) / (dd[:6] * dd[j]); w = max(w, er.max()); o.append('%s %.4g/%.4g %.2f%%' % (name, got[j], true[j], 100 * er.max()))
+        print('gap', e['gap'], 'al', e['al'], 'its', n, '| worst %.3f%% |' % (100 * w), '; '.join(o), flush=True)
+
+
+def flux(M, U, G, z=0.):
+    """flow through the disc r < r0 + a (the fin's reach) at height z = minus the flow through the ring outside it"""
+    a = G.h['r0'] + G.h['a']; R = G.h['R']; x, w = np.polynomial.legendre.leggauss(10); r = a + (R - a) * (x + 1) / 2; w = w * (R - a) / 2 * r; th = 2 * np.pi * np.arange(180) / 180; A, B = [q.ravel() for q in np.meshgrid(r, th, indexing='ij')]; u = M.field(U, *G.find(np.stack([A * np.cos(B), A * np.sin(B), 0 * A + z], 1)))[:, 2].reshape(10, 180); return -float(w @ u.sum(1) * 2 * np.pi / 180)
+
+
+def screw_rest(nt, nr, p, turn, out=None):
+    t0 = time.time(); G = Screw(screw(p), np.radians(turn)); M = mesh2(nt, nr, 0.); S = Step2(M, G, 0.); R = np.zeros((6, 6)); q = []; print('nodes', M.N, 'fluid', S.vol, 'should be', np.pi * 4 * 6 + 4 / 3 * np.pi * 8 - G.vb, 'factor GB', S.fac['v0'].gb(), round(time.time() - t0), flush=True)
+    for j in range(6): e = np.eye(6)[j]; G.V, G.w = e[:3], e[3:]; U, pr, n = S.solve(G.rigid(S.Xb), np.zeros((M.N, 3)), tol=1e-9); F, T = S.force(U, pr, np.zeros((M.N, 3))); R[:, j] = np.r_[F, T]; q.append([flux(M, U, G, z) for z in (0., .5, -1.)]); print(j, n, np.round(R[:, j], 4), 'flow at three heights', np.round(q[-1], 5), 'find %.0e' % G.miss, round(time.time() - t0), flush=True)
+    if out: np.savez(out, R=R, flow=np.array(q), nodes=M.N, turn=turn, p=p, vb=G.vb)
+    d = np.sqrt(np.diag(R)); print('sym %.1e' % (np.abs(R - R.T) / np.outer(d, d)).max(), 'torque %.5g thrust %.5g flow %.5g' % (R[5, 5], R[2, 5], q[5][0]))
+
+
+if __name__ == '__main__':
+    a = sys.argv
+    if a[1] == 'exact': exact(int(a[2]), int(a[3]), *map(float, a[4:]))
+    elif a[1] == 'screw': screw_rest(int(a[2]), int(a[3]), int(a[4]), float(a[5]), a[6] if len(a) > 6 else None)
+    else: march2(scene2(a[1]), int(a[2]), int(a[3]), int(a[5]) if len(a) > 5 else None, a[4] if len(a) > 4 else None)
+    try: import resource; print('peak GB', resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1e6)
+    except Exception: pass
