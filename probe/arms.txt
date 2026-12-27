@@ -1,0 +1,5 @@
+r6sca-hslantdensec
+r6sca-hstraightdenseb
+r6sca-hfresh72544densec
+r6sca-hfresh838100midb
+r6sca-hfresh655276thinb
