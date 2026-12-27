@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-27T22:07:59+00:00, committed before the probe ran: diag probe r6wrn-1, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a50d3-0": "python -W ignore run1.py 0.5 3 2.5 out.jsonl S1_disc_flat S2_disc_corner S3_disc_inward T1v_free_1 T1c_free_1 T2v_free_p2 T2c_free_p2",
+   "a50d3-1": "python -W ignore run1.py 0.5 3 2.5 out.jsonl T2v_free_p05 T2c_closed_p05 T3v_p2_gap_p3 T3v_p2_gap_p1 T3v_p2_gap_p03 T3v_p2_gap_p01 T4v_p05_gap_p03",
+   "a50d3-2": "python -W ignore run1.py 0.5 3 2.5 out.jsonl M_1e-1 M_1e0 M_1e2 M_1e4 M_1e6 P1_gap_1e1 P1_gap_1e3",
+   "a50d3-3": "python -W ignore run1.py 0.5 3 2.5 out.jsonl K1_disc_gap_p1 K1_disc_gap_p01 K2_box_gap_p1 K2_box_gap_p01 dense:100:K2_box_gap_p1 dense:10000:K2_box_gap_p1 dense:100:K1_disc_gap_p1",
+   "a50d4-0": "python -W ignore run1.py 0.5 4 2.5 out.jsonl S1_disc_flat S2_disc_corner S3_disc_inward T1v_free_1 T1c_free_1 T2v_free_p2 T2c_free_p2",
+   "a50d4-1": "python -W ignore run1.py 0.5 4 2.5 out.jsonl T2v_free_p05 T2c_closed_p05 T3v_p2_gap_p3 T3v_p2_gap_p1 T3v_p2_gap_p03 T3v_p2_gap_p01 T4v_p05_gap_p03",
+   "a50d4-2": "python -W ignore run1.py 0.5 4 2.5 out.jsonl M_1e-1 M_1e0 M_1e2 M_1e4 M_1e6 P1_gap_1e1 P1_gap_1e3",
+   "a50d4-3": "python -W ignore run1.py 0.5 4 2.5 out.jsonl K1_disc_gap_p1 K1_disc_gap_p01 K2_box_gap_p1 K2_box_gap_p01 dense:100:K2_box_gap_p1 dense:10000:K2_box_gap_p1 dense:100:K1_disc_gap_p1"
+  },
+  "files": [
+   "cz.py",
+   "geo.py",
+   "iface.py",
+   "join.py",
+   "lcore.py",
+   "mf.py",
+   "mform_zfrozen.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "other.py",
+   "own.py",
+   "p4cells.py",
+   "p4geo.py",
+   "p4look.py",
+   "p4place.py",
+   "p4rule4.py",
+   "pqm.py",
+   "pr.py",
+   "present.py",
+   "run1.py",
+   "scn.py",
+   "swx.py",
+   "t0.py",
+   "t1.py",
+   "t2.py",
+   "t_conv.py",
+   "t_ctl.py",
+   "t_ref.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "50f053fc2aa1cf5e0c371542f0f7c82e32ce3e5981ab22abaaaae5b2e30b76d0",
+   "seat_commit": "fbdb5cd00584bbb32fa8fcf48dc21339e508f3d9",
+   "committed": "2026-12-27T22:07:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
