@@ -1,0 +1,12 @@
+r6l_mdc32h1	python -W ignore dense.py path o.jsonl case=dc N=32 h=1 fac=lay nq=12
+r6l_mdc32h5	python -W ignore dense.py path o.jsonl case=dc N=32 h=.5 fac=lay nq=12
+r6l_mdc64h1	python -W ignore dense.py path o.jsonl case=dc N=64 h=1 fac=lay nq=12
+r6l_mdc64h5	python -W ignore dense.py path o.jsonl case=dc N=64 h=.5 fac=lay nq=12
+r6l_mdc128h1	python -W ignore dense.py path o.jsonl case=dc N=128 h=1 fac=lay nq=12
+r6l_mdc128h5	python -W ignore dense.py path o.jsonl case=dc N=128 h=.5 fac=lay nq=12
+r6l_mgp32h1	python -W ignore dense.py path o.jsonl case=gp N=32 h=1 fac=lay nq=12
+r6l_mgp32h5	python -W ignore dense.py path o.jsonl case=gp N=32 h=.5 fac=lay nq=12
+r6l_mgp64h1	python -W ignore dense.py path o.jsonl case=gp N=64 h=1 fac=lay nq=12
+r6l_mgp64h5	python -W ignore dense.py path o.jsonl case=gp N=64 h=.5 fac=lay nq=12
+r6l_mgp128h1	python -W ignore dense.py path o.jsonl case=gp N=128 h=1 fac=lay nq=12
+r6l_mgp128h5	python -W ignore dense.py path o.jsonl case=gp N=128 h=.5 fac=lay nq=12

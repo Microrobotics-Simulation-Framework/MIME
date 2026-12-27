@@ -1,0 +1,12 @@
+r6l_mdc32h1
+r6l_mdc32h5
+r6l_mdc64h1
+r6l_mdc64h5
+r6l_mdc128h1
+r6l_mdc128h5
+r6l_mgp32h1
+r6l_mgp32h5
+r6l_mgp64h1
+r6l_mgp64h5
+r6l_mgp128h1
+r6l_mgp128h5
