@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-27T20:25:03+00:00, committed before the probe ran: diag probe r6dfa-a, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "st-p3": "python qs.py n=8,12,16 o=0.137 ds=3 w=3 ws=3 arms=n,c tag=box",
+   "st-p3-24": "python qs.py n=24 o=0.137 ds=3 w=3 ws=3 arms=c tag=box",
+   "st-t3": "python qs.py n=8,12,16 o=0.137 ds=3 w=3 ws=3 arms=n,c D1=2 D2=4 tag=box",
+   "st-t3-24": "python qs.py n=24 o=0.137 ds=3 w=3 ws=3 arms=c D1=2 D2=4 tag=box",
+   "sh-t3": "python qs.py n=8,12,16 o=0.5 ds=3 w=3 ws=3 arms=n,c D1=2 D2=4 tag=box",
+   "th-p2": "python qs.py n=8,12,16 o=0.95 ds=3 w=2 ws=2 arms=n,c tag=box",
+   "th-t2": "python qs.py n=8,12,16 o=0.95 ds=3 w=2 ws=2 arms=n,c D1=2 D2=4 tag=box",
+   "t45-p3": "python qs.py n=8,12,16 ang=45 ds=3 w=3 ws=3 arms=n,c tag=box",
+   "t45-p3-24": "python qs.py n=24 ang=45 ds=3 w=3 ws=3 arms=c tag=box",
+   "t45-t3": "python qs.py n=8,12,16 ang=45 ds=3 w=3 ws=3 arms=n,c D1=2 D2=4 tag=box",
+   "t45-t3-24": "python qs.py n=24 ang=45 ds=3 w=3 ws=3 arms=c D1=2 D2=4 tag=box",
+   "gen-t3": "python qs.py n=8,12,16 ang=35 axis=[1,2,3] ds=3 w=3 ws=3 arms=n,c D1=2 D2=4 tag=box",
+   "pl137-p3": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.137 ds=3 w=3 ws=3 film=elim mode=0 arms=s,c tag=small",
+   "pl137-p3-32": "python qs.py n=32 'small={\"gap\":0.1}' gap=0.1 ds=3 w=3 ws=3 film=elim mode=0 arms=c tag=small",
+   "pl137-p2": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.137 ds=3 w=2 ws=2 film=elim mode=0 arms=s,c tag=small",
+   "pl537-p2": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.537 ds=3 w=2 ws=2 film=elim mode=0 arms=s,c tag=small",
+   "two-p3": "python qs.py n=8,16 'small={\"gap\":0.1,\"two\":1}' gap=0.1 ds=3 w=3 ws=3 film=elim mode=0 arms=s,c tag=two",
+   "pl137-t3": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.137 ds=3 w=3 ws=3 film=elim mode=0 arms=s,c D1=2 D2=4 tag=small",
+   "pl137-t3-32": "python qs.py n=32 'small={\"gap\":0.1}' gap=0.1 ds=3 w=3 ws=3 film=elim mode=0 arms=c D1=2 D2=4 tag=small",
+   "pl137-t2": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.137 ds=3 w=2 ws=2 film=elim mode=0 arms=s,c D1=2 D2=4 tag=small",
+   "pl537-t2": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.537 ds=3 w=2 ws=2 film=elim mode=0 arms=s,c D1=2 D2=4 tag=small",
+   "two-t3": "python qs.py n=8,16 'small={\"gap\":0.1,\"two\":1}' gap=0.1 ds=3 w=3 ws=3 film=elim mode=0 arms=s,c D1=2 D2=4 tag=two",
+   "st-u3": "python qs.py n=8,12,16 o=0.137 ds=3 w=3 ws=3 arms=n,c D1=1 D2=2 tag=box",
+   "pl137-u3": "python qs.py n=4,8,16 'small={\"gap\":0.1}' gap=0.1 o=0.137 ds=3 w=3 ws=3 film=elim mode=0 arms=s,c D1=1 D2=2 tag=small"
+  },
+  "files": [
+   "geo.py",
+   "qs.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bc79d4def529bb1b7d5df9a1d7b5434929104138b40d2f7be87febae68614421",
+   "seat_commit": "0e6675dcad5bc9b72e9a632cd6da2f5909e1605b",
+   "committed": "2026-12-27T20:24:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
