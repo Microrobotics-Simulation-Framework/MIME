@@ -1,0 +1,16 @@
+e_edge10	python calm3.py out/e.jsonl kind=edge g=.1 h=1 L=1 win=0
+e_edge11	python calm3.py out/e.jsonl kind=edge g=.1 h=1 L=1 win=1
+e_edge20	python calm3.py out/e.jsonl kind=edge g=.1 h=1 L=2 win=0
+e_edge21	python calm3.py out/e.jsonl kind=edge g=.1 h=1 L=2 win=1
+e_gate10	python calm3.py out/e.jsonl kind=gate g=.1 h=1 L=1 win=0
+e_gate11	python calm3.py out/e.jsonl kind=gate g=.1 h=1 L=1 win=1
+e_gate20	python calm3.py out/e.jsonl kind=gate g=.1 h=1 L=2 win=0
+e_gate21	python calm3.py out/e.jsonl kind=gate g=.1 h=1 L=2 win=1
+e_pair10	python calm3.py out/e.jsonl kind=pair g=.1 h=1 L=1 win=0
+e_pair11	python calm3.py out/e.jsonl kind=pair g=.1 h=1 L=1 win=1
+e_pair20	python calm3.py out/e.jsonl kind=pair g=.1 h=1 L=2 win=0
+e_pair21	python calm3.py out/e.jsonl kind=pair g=.1 h=1 L=2 win=1
+e_chamber10	python calm3.py out/e.jsonl kind=chamber g=.1 h=1 L=1 win=0
+e_chamber11	python calm3.py out/e.jsonl kind=chamber g=.1 h=1 L=1 win=1
+e_chamber20	python calm3.py out/e.jsonl kind=chamber g=.1 h=1 L=2 win=0
+e_chamber21	python calm3.py out/e.jsonl kind=chamber g=.1 h=1 L=2 win=1
