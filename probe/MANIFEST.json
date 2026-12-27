@@ -1,0 +1,32 @@
+[
+ {
+  "path": "fast.py",
+  "sha256_local": "29514624a5c898e257e3dcaf2a46e0fb998e022aa83fb6bbad9f8c0d5404aa17",
+  "sha256_copied": "29514624a5c898e257e3dcaf2a46e0fb998e022aa83fb6bbad9f8c0d5404aa17"
+ },
+ {
+  "path": "leak.py",
+  "sha256_local": "24bd4099ee3ab801f7391432f44b9428839c9290272b7c0763c5d4c65681444a",
+  "sha256_copied": "24bd4099ee3ab801f7391432f44b9428839c9290272b7c0763c5d4c65681444a"
+ },
+ {
+  "path": "lean.py",
+  "sha256_local": "0750639a3838b9c4c7897b428d512615a95f7128518749ec5c380bb296e05f93",
+  "sha256_copied": "0750639a3838b9c4c7897b428d512615a95f7128518749ec5c380bb296e05f93"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "91b2b4b64c582d2a751edbce6dfeffd99e88d56b87c6af0b2fc2b7d59cbbddd7",
+  "sha256_copied": "91b2b4b64c582d2a751edbce6dfeffd99e88d56b87c6af0b2fc2b7d59cbbddd7"
+ },
+ {
+  "path": "rest3.py",
+  "sha256_local": "2b4972347aac5e759f190e95a00ff5a167dbb3173367764fc7635eb6629b643f",
+  "sha256_copied": "2b4972347aac5e759f190e95a00ff5a167dbb3173367764fc7635eb6629b643f"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "2e705352d8e77b98f1cd757685a2086c6f3121d6033019a0b8268cbb89048cf8",
+  "sha256_copied": "2e705352d8e77b98f1cd757685a2086c6f3121d6033019a0b8268cbb89048cf8"
+ }
+]
