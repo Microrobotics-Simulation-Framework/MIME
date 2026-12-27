@@ -1,0 +1,12 @@
+k8bs
+k8bn
+k8ds
+k8dn
+k8as
+k8an
+k16bs
+k16bn
+k16ds
+k16dn
+k16as
+k16an
