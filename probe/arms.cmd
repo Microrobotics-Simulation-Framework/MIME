@@ -1,0 +1,14 @@
+r6mv2-m401	python carry.py slant-thin-a 1 2 4 6 slant-thin-a.npz ap
+r6mv2-m402	python carry.py slant-thin-b 1 2 4 6 slant-thin-b.npz ap
+r6mv2-m403	python carry.py slant-thin-c 1 2 4 6 slant-thin-c.npz ap
+r6mv2-m404	python carry.py slant-mid-a 1 2 4 6 slant-mid-a.npz ap
+r6mv2-m405	python carry.py slant-mid-b 1 2 4 6 slant-mid-b.npz ap
+r6mv2-m406	python carry.py slant-mid-c 1 2 4 6 slant-mid-c.npz ap
+r6mv2-m407	python carry.py slant-dense-a 1 2 4 6 slant-dense-a.npz ap
+r6mv2-m408	python carry.py slant-dense-b 1 2 4 6 slant-dense-b.npz ap
+r6mv2-m409	python carry.py slant-dense-c 1 2 4 6 slant-dense-c.npz ap
+r6mv2-m410	python carry.py slant-mid-b 0.5 2 3 6 slant-mid-b-h2.npz ap
+r6mv2-m411	python carry.py fresh1-mid-b 1 2 4 6 fresh1-mid-b.npz ap
+r6mv2-m412	python carry.py fresh2-dense-c 1 2 4 6 fresh2-dense-c.npz ap
+r6mv2-m413	python carry.py fresh3-dense-b 1 2 4 6 fresh3-dense-b.npz ap
+r6mv2-m414	python carry.py slant-mid-b 1 0 4 6 slant-mid-b-nolay.npz awbp
