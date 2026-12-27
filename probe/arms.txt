@@ -1,0 +1,8 @@
+r6sca-latslm0
+r6sca-latslm3
+r6sca-latsld0
+r6sca-latsld3
+r6sca-latstd0
+r6sca-latstd3
+r6sca-ptsl
+r6sca-ptst
