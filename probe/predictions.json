@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-27T20:39:46+00:00, committed before the probe ran: diag probe r6mv2-c2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv2-c201": "python carry.py straight-mid-b 0.5 1 2 5 h.npz awbp 3",
+   "r6mv2-c202": "python carry.py turned-mid-b 0.5 1 2 5 h.npz awbp 3",
+   "r6mv2-c203": "python carry.py straight-thin-b 1 1 2 5 h.npz awbp 1 3",
+   "r6mv2-c204": "python carry.py turned-thin-b 1 1 2 5 h.npz awbp 1 3",
+   "r6mv2-c205": "python carry.py straight-thin-b 0.5 1 2 5 h.npz awbp 1 3",
+   "r6mv2-c206": "python carry.py turned-thin-b 0.5 1 2 5 h.npz awbp 1 3",
+   "r6mv2-c207": "python carry.py straight-thin-b 0.33333333333 1 2 5 h.npz awbp 1",
+   "r6mv2-c208": "python carry.py turned-thin-b 0.33333333333 1 2 5 h.npz awbp 1",
+   "r6mv2-c209": "python carry.py straight-thin-b 1 1 2 5 h.npz ap 1",
+   "r6mv2-c210": "python carry.py tilted-thin-b 1 1 2 5 h.npz awbp 1",
+   "r6mv2-c211": "python carry.py tilted-thin-b 0.5 1 2 5 h.npz awbp 1",
+   "r6mv2-c212": "python carry.py straight-dense-c 0.5 1 2 5 h.npz awbp 2"
+  },
+  "files": [
+   "carry.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "79db0aaf60d8e6acf5b0700be5415ac5c0f80cbff1f34e93d0addca2a87849b3",
+   "seat_commit": "29a4863c1fe06df57af259ccb2a2c359c1e77704",
+   "committed": "2026-12-27T20:39:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
