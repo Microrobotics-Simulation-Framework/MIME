@@ -1,0 +1,86 @@
+{
+ "written": "2026-12-27T23:13:33+00:00, committed before the probe ran: diag probe r6an2-null2, 33 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "n-cube-on": "python run.py cube-on-4.json job=null eps=0 scene=cube pose=on N=4 n=3 && python run.py cube-on-6.json job=null eps=0 scene=cube pose=on N=6 n=3 && python run.py cube-on-8.json job=null eps=0 scene=cube pose=on N=8 n=3",
+   "n-cube-off": "python run.py cube-off-4.json job=null eps=0 scene=cube pose=off N=4 n=3 && python run.py cube-off-6.json job=null eps=0 scene=cube pose=off N=6 n=3 && python run.py cube-off-8.json job=null eps=0 scene=cube pose=off N=8 n=3",
+   "n-cube-t26": "python run.py cube-t26-4.json job=null eps=0 scene=cube pose=t26 N=4 n=4 && python run.py cube-t26-6.json job=null eps=0 scene=cube pose=t26 N=6 n=4 && python run.py cube-t26-8.json job=null eps=0 scene=cube pose=t26 N=8 n=4",
+   "n-cube-t45": "python run.py cube-t45-4.json job=null eps=0 scene=cube pose=t45 N=4 n=4 && python run.py cube-t45-6.json job=null eps=0 scene=cube pose=t45 N=6 n=4 && python run.py cube-t45-8.json job=null eps=0 scene=cube pose=t45 N=8 n=4",
+   "n-cube-gen": "python run.py cube-gen-4.json job=null eps=0 scene=cube pose=gen N=4 n=4 && python run.py cube-gen-6.json job=null eps=0 scene=cube pose=gen N=6 n=4 && python run.py cube-gen-8.json job=null eps=0 scene=cube pose=gen N=8 n=4",
+   "n-plate-on": "python run.py plate-on-4.json job=null eps=0 scene=plate pose=on N=4 n=3 && python run.py plate-on-6.json job=null eps=0 scene=plate pose=on N=6 n=3 && python run.py plate-on-8.json job=null eps=0 scene=plate pose=on N=8 n=3",
+   "n-plate-off": "python run.py plate-off-4.json job=null eps=0 scene=plate pose=off N=4 n=3 && python run.py plate-off-6.json job=null eps=0 scene=plate pose=off N=6 n=3 && python run.py plate-off-8.json job=null eps=0 scene=plate pose=off N=8 n=3",
+   "n-plate-t26": "python run.py plate-t26-4.json job=null eps=0 scene=plate pose=t26 N=4 n=4 && python run.py plate-t26-6.json job=null eps=0 scene=plate pose=t26 N=6 n=4 && python run.py plate-t26-8.json job=null eps=0 scene=plate pose=t26 N=8 n=4",
+   "n-plate-t45": "python run.py plate-t45-4.json job=null eps=0 scene=plate pose=t45 N=4 n=4 && python run.py plate-t45-6.json job=null eps=0 scene=plate pose=t45 N=6 n=4 && python run.py plate-t45-8.json job=null eps=0 scene=plate pose=t45 N=8 n=4",
+   "n-plate-gen": "python run.py plate-gen-4.json job=null eps=0 scene=plate pose=gen N=4 n=4 && python run.py plate-gen-6.json job=null eps=0 scene=plate pose=gen N=6 n=4 && python run.py plate-gen-8.json job=null eps=0 scene=plate pose=gen N=8 n=4",
+   "n-two-on": "python run.py two-on-4.json job=null eps=0 scene=two pose=on N=4 n=3 && python run.py two-on-6.json job=null eps=0 scene=two pose=on N=6 n=3 && python run.py two-on-8.json job=null eps=0 scene=two pose=on N=8 n=3",
+   "n-two-off": "python run.py two-off-4.json job=null eps=0 scene=two pose=off N=4 n=3 && python run.py two-off-6.json job=null eps=0 scene=two pose=off N=6 n=3 && python run.py two-off-8.json job=null eps=0 scene=two pose=off N=8 n=3",
+   "n-two-t26": "python run.py two-t26-4.json job=null eps=0 scene=two pose=t26 N=4 n=4 && python run.py two-t26-6.json job=null eps=0 scene=two pose=t26 N=6 n=4 && python run.py two-t26-8.json job=null eps=0 scene=two pose=t26 N=8 n=4",
+   "n-two-t45": "python run.py two-t45-4.json job=null eps=0 scene=two pose=t45 N=4 n=4 && python run.py two-t45-6.json job=null eps=0 scene=two pose=t45 N=6 n=4 && python run.py two-t45-8.json job=null eps=0 scene=two pose=t45 N=8 n=4",
+   "n-two-gen": "python run.py two-gen-4.json job=null eps=0 scene=two pose=gen N=4 n=4 && python run.py two-gen-6.json job=null eps=0 scene=two pose=gen N=6 n=4 && python run.py two-gen-8.json job=null eps=0 scene=two pose=gen N=8 n=4",
+   "n-ring-on": "python run.py ring-on-4.json job=null eps=0 scene=ring pose=on N=4 n=3 && python run.py ring-on-6.json job=null eps=0 scene=ring pose=on N=6 n=3 && python run.py ring-on-8.json job=null eps=0 scene=ring pose=on N=8 n=3",
+   "n-ring-off": "python run.py ring-off-4.json job=null eps=0 scene=ring pose=off N=4 n=3 && python run.py ring-off-6.json job=null eps=0 scene=ring pose=off N=6 n=3 && python run.py ring-off-8.json job=null eps=0 scene=ring pose=off N=8 n=3",
+   "n-ring-t26": "python run.py ring-t26-4.json job=null eps=0 scene=ring pose=t26 N=4 n=4 && python run.py ring-t26-6.json job=null eps=0 scene=ring pose=t26 N=6 n=4 && python run.py ring-t26-8.json job=null eps=0 scene=ring pose=t26 N=8 n=4",
+   "n-ring-t45": "python run.py ring-t45-4.json job=null eps=0 scene=ring pose=t45 N=4 n=4 && python run.py ring-t45-6.json job=null eps=0 scene=ring pose=t45 N=6 n=4 && python run.py ring-t45-8.json job=null eps=0 scene=ring pose=t45 N=8 n=4",
+   "n-ring-gen": "python run.py ring-gen-4.json job=null eps=0 scene=ring pose=gen N=4 n=4 && python run.py ring-gen-6.json job=null eps=0 scene=ring pose=gen N=6 n=4 && python run.py ring-gen-8.json job=null eps=0 scene=ring pose=gen N=8 n=4",
+   "n-sheet-on": "python run.py sheet-on-4.json job=null eps=0 scene=sheet pose=on N=4 n=3 && python run.py sheet-on-6.json job=null eps=0 scene=sheet pose=on N=6 n=3 && python run.py sheet-on-8.json job=null eps=0 scene=sheet pose=on N=8 n=3",
+   "n-sheet-off": "python run.py sheet-off-4.json job=null eps=0 scene=sheet pose=off N=4 n=3 && python run.py sheet-off-6.json job=null eps=0 scene=sheet pose=off N=6 n=3 && python run.py sheet-off-8.json job=null eps=0 scene=sheet pose=off N=8 n=3",
+   "n-sheet-t26": "python run.py sheet-t26-4.json job=null eps=0 scene=sheet pose=t26 N=4 n=4 && python run.py sheet-t26-6.json job=null eps=0 scene=sheet pose=t26 N=6 n=4 && python run.py sheet-t26-8.json job=null eps=0 scene=sheet pose=t26 N=8 n=4",
+   "n-sheet-t45": "python run.py sheet-t45-4.json job=null eps=0 scene=sheet pose=t45 N=4 n=4 && python run.py sheet-t45-6.json job=null eps=0 scene=sheet pose=t45 N=6 n=4 && python run.py sheet-t45-8.json job=null eps=0 scene=sheet pose=t45 N=8 n=4",
+   "n-sheet-gen": "python run.py sheet-gen-4.json job=null eps=0 scene=sheet pose=gen N=4 n=4 && python run.py sheet-gen-6.json job=null eps=0 scene=sheet pose=gen N=6 n=4 && python run.py sheet-gen-8.json job=null eps=0 scene=sheet pose=gen N=8 n=4",
+   "c-cube-on": "python run.py c-cube-on-4.json job=null tie=0 eps=0 scene=cube pose=on N=4 n=3 && python run.py c-cube-on-6.json job=null tie=0 eps=0 scene=cube pose=on N=6 n=3 && python run.py c-cube-on-8.json job=null tie=0 eps=0 scene=cube pose=on N=8 n=3",
+   "c-cube-off": "python run.py c-cube-off-4.json job=null tie=0 eps=0 scene=cube pose=off N=4 n=3 && python run.py c-cube-off-6.json job=null tie=0 eps=0 scene=cube pose=off N=6 n=3 && python run.py c-cube-off-8.json job=null tie=0 eps=0 scene=cube pose=off N=8 n=3",
+   "c-cube-t26": "python run.py c-cube-t26-4.json job=null tie=0 eps=0 scene=cube pose=t26 N=4 n=4 && python run.py c-cube-t26-6.json job=null tie=0 eps=0 scene=cube pose=t26 N=6 n=4 && python run.py c-cube-t26-8.json job=null tie=0 eps=0 scene=cube pose=t26 N=8 n=4",
+   "e-cube-off": "python run.py e-cube-off-4.json job=null eps=1e-6 scene=cube pose=off N=4 && python run.py e-cube-off-6.json job=null eps=1e-6 scene=cube pose=off N=6 && python run.py e-cube-off-8.json job=null eps=1e-6 scene=cube pose=off N=8",
+   "c-plate-on": "python run.py c-plate-on-4.json job=null tie=0 eps=0 scene=plate pose=on N=4 n=3 && python run.py c-plate-on-6.json job=null tie=0 eps=0 scene=plate pose=on N=6 n=3 && python run.py c-plate-on-8.json job=null tie=0 eps=0 scene=plate pose=on N=8 n=3",
+   "c-plate-off": "python run.py c-plate-off-4.json job=null tie=0 eps=0 scene=plate pose=off N=4 n=3 && python run.py c-plate-off-6.json job=null tie=0 eps=0 scene=plate pose=off N=6 n=3 && python run.py c-plate-off-8.json job=null tie=0 eps=0 scene=plate pose=off N=8 n=3",
+   "c-plate-t26": "python run.py c-plate-t26-4.json job=null tie=0 eps=0 scene=plate pose=t26 N=4 n=4 && python run.py c-plate-t26-6.json job=null tie=0 eps=0 scene=plate pose=t26 N=6 n=4 && python run.py c-plate-t26-8.json job=null tie=0 eps=0 scene=plate pose=t26 N=8 n=4",
+   "e-plate-off": "python run.py e-plate-off-4.json job=null eps=1e-6 scene=plate pose=off N=4 && python run.py e-plate-off-6.json job=null eps=1e-6 scene=plate pose=off N=6 && python run.py e-plate-off-8.json job=null eps=1e-6 scene=plate pose=off N=8"
+  },
+  "files": [
+   "anc.py",
+   "run.py",
+   "slv.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e2f71503e91f9c9aa307f3069c11dafda0c2400df2cf39ca0172bb6af2eff57a",
+   "seat_commit": "293153a5131703d132ee1d62bb7ce98bc4941ee1",
+   "committed": "2026-12-27T22:58:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
