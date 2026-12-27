@@ -1,0 +1,17 @@
+[
+ {
+  "path": "go.py",
+  "sha256_local": "9ffc9cf206d6d35c7c42e5c678fc284a3febb664698dbca7364ce76c20f6744d",
+  "sha256_copied": "9ffc9cf206d6d35c7c42e5c678fc284a3febb664698dbca7364ce76c20f6744d"
+ },
+ {
+  "path": "kern.py",
+  "sha256_local": "f0b8524e0245179f4ab3d7c846711fffafe288613ffbd04b271474311b06c81d",
+  "sha256_copied": "f0b8524e0245179f4ab3d7c846711fffafe288613ffbd04b271474311b06c81d"
+ },
+ {
+  "path": "mv3.py",
+  "sha256_local": "ea79c2db5e2ab611c97010b5a0b01b5d2c1314babd354d206ca4a3ffafafaf25",
+  "sha256_copied": "ea79c2db5e2ab611c97010b5a0b01b5d2c1314babd354d206ca4a3ffafafaf25"
+ }
+]
