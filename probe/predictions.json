@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-27T21:24:35+00:00, committed before the probe ran: diag probe r6lea-h, 32 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub2",
+  "arms": {
+   "m3_05_101": "python march2.py out/m.jsonl g=0.3 h=1.0 L=0 win=1 dt=0.05 steps=40 rho=100.",
+   "m3_05_111": "python march2.py out/m.jsonl g=0.3 h=1.0 L=1 win=1 dt=0.05 steps=40 rho=100.",
+   "m3_05_110": "python march2.py out/m.jsonl g=0.3 h=1.0 L=1 win=0 dt=0.05 steps=40 rho=100.",
+   "m3_05_121": "python march2.py out/m.jsonl g=0.3 h=1.0 L=2 win=1 dt=0.05 steps=40 rho=100.",
+   "m3_05_201": "python march2.py out/m.jsonl g=0.3 h=0.5 L=0 win=1 dt=0.05 steps=40 rho=100.",
+   "m3_05_211": "python march2.py out/m.jsonl g=0.3 h=0.5 L=1 win=1 dt=0.05 steps=40 rho=100.",
+   "m3_05_411": "python march2.py out/m.jsonl g=0.3 h=0.25 L=1 win=1 dt=0.05 steps=40 rho=100.",
+   "m3_05_421": "python march2.py out/m.jsonl g=0.3 h=0.25 L=2 win=1 dt=0.05 steps=40 rho=100.",
+   "m1_05_101": "python march2.py out/m.jsonl g=0.1 h=1.0 L=0 win=1 dt=0.05 steps=40 rho=100.",
+   "m1_05_111": "python march2.py out/m.jsonl g=0.1 h=1.0 L=1 win=1 dt=0.05 steps=40 rho=100.",
+   "m1_05_110": "python march2.py out/m.jsonl g=0.1 h=1.0 L=1 win=0 dt=0.05 steps=40 rho=100.",
+   "m1_05_121": "python march2.py out/m.jsonl g=0.1 h=1.0 L=2 win=1 dt=0.05 steps=40 rho=100.",
+   "m1_05_201": "python march2.py out/m.jsonl g=0.1 h=0.5 L=0 win=1 dt=0.05 steps=40 rho=100.",
+   "m1_05_211": "python march2.py out/m.jsonl g=0.1 h=0.5 L=1 win=1 dt=0.05 steps=40 rho=100.",
+   "m1_05_411": "python march2.py out/m.jsonl g=0.1 h=0.25 L=1 win=1 dt=0.05 steps=40 rho=100.",
+   "m1_05_421": "python march2.py out/m.jsonl g=0.1 h=0.25 L=2 win=1 dt=0.05 steps=40 rho=100.",
+   "m3_0125_101": "python march2.py out/m.jsonl g=0.3 h=1.0 L=0 win=1 dt=0.0125 steps=120 rho=100.",
+   "m3_0125_111": "python march2.py out/m.jsonl g=0.3 h=1.0 L=1 win=1 dt=0.0125 steps=120 rho=100.",
+   "m3_0125_110": "python march2.py out/m.jsonl g=0.3 h=1.0 L=1 win=0 dt=0.0125 steps=120 rho=100.",
+   "m3_0125_121": "python march2.py out/m.jsonl g=0.3 h=1.0 L=2 win=1 dt=0.0125 steps=120 rho=100.",
+   "m3_0125_201": "python march2.py out/m.jsonl g=0.3 h=0.5 L=0 win=1 dt=0.0125 steps=120 rho=100.",
+   "m3_0125_211": "python march2.py out/m.jsonl g=0.3 h=0.5 L=1 win=1 dt=0.0125 steps=120 rho=100.",
+   "m3_0125_411": "python march2.py out/m.jsonl g=0.3 h=0.25 L=1 win=1 dt=0.0125 steps=120 rho=100.",
+   "m3_0125_421": "python march2.py out/m.jsonl g=0.3 h=0.25 L=2 win=1 dt=0.0125 steps=120 rho=100.",
+   "m1_0125_101": "python march2.py out/m.jsonl g=0.1 h=1.0 L=0 win=1 dt=0.0125 steps=120 rho=100.",
+   "m1_0125_111": "python march2.py out/m.jsonl g=0.1 h=1.0 L=1 win=1 dt=0.0125 steps=120 rho=100.",
+   "m1_0125_110": "python march2.py out/m.jsonl g=0.1 h=1.0 L=1 win=0 dt=0.0125 steps=120 rho=100.",
+   "m1_0125_121": "python march2.py out/m.jsonl g=0.1 h=1.0 L=2 win=1 dt=0.0125 steps=120 rho=100.",
+   "m1_0125_201": "python march2.py out/m.jsonl g=0.1 h=0.5 L=0 win=1 dt=0.0125 steps=120 rho=100.",
+   "m1_0125_211": "python march2.py out/m.jsonl g=0.1 h=0.5 L=1 win=1 dt=0.0125 steps=120 rho=100.",
+   "m1_0125_411": "python march2.py out/m.jsonl g=0.1 h=0.25 L=1 win=1 dt=0.0125 steps=120 rho=100.",
+   "m1_0125_421": "python march2.py out/m.jsonl g=0.1 h=0.25 L=2 win=1 dt=0.0125 steps=120 rho=100."
+  },
+  "files": [
+   "jet.py",
+   "jets.py",
+   "lean2.py",
+   "march2.py",
+   "ref.json",
+   "scene.py",
+   "zl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "31d13d1e7539b26b66b48e09e155008645e4206a4c10b7c1a070e9fdf4e4ed34",
+   "seat_commit": "0269c72b29d0570060db0a4f4db9df63c9084aef",
+   "committed": "2026-12-27T21:24:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
