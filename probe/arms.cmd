@@ -1,0 +1,10 @@
+plevel	python -W ignore err.py P 0 level:1,level:.1,level:.01 4,2.8,2,1.4,1,.7,.5
+pplevel	python -W ignore err.py P 0 level:1,level:.1,level:.01 .35,.25,.18
+pturn	python -W ignore err.py P 0 turn:1,turn:.1,turn:.01 4,2.8,2,1.4,1,.7,.5
+ppturn	python -W ignore err.py P 0 turn:1,turn:.1,turn:.01 .35,.25,.18
+pdisc	python -W ignore err.py P 0 disc:1,disc:.1,disc:.01 4,2.8,2,1.4,1,.7,.5
+ppdisc	python -W ignore err.py P 0 disc:1,disc:.1,disc:.01 .35,.25,.18
+pplate	python -W ignore err.py P 0 plate:1,plate:.1,plate:.01 4,2.8,2,1.4,1,.7,.5
+ppplate	python -W ignore err.py P 0 plate:1,plate:.1,plate:.01 .35,.25,.18
+ptwo	python -W ignore err.py P 0 two:1,two:.1,two:.01 4,2.8,2,1.4,1,.7,.5
+pptwo	python -W ignore err.py P 0 two:1,two:.1,two:.01 .35,.25,.18
