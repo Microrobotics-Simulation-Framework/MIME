@@ -1,0 +1,17 @@
+[
+ {
+  "path": "aux3.py",
+  "sha256_local": "4a3bb686ced93506494b7cedb1f2d2ded88b99ce4a25490a926c21df1fb58017",
+  "sha256_copied": "4a3bb686ced93506494b7cedb1f2d2ded88b99ce4a25490a926c21df1fb58017"
+ },
+ {
+  "path": "cert.py",
+  "sha256_local": "60983051ef276893f13ba6c484acd7b8d7ae737b832ca6895aeed3a2525d5c76",
+  "sha256_copied": "60983051ef276893f13ba6c484acd7b8d7ae737b832ca6895aeed3a2525d5c76"
+ },
+ {
+  "path": "toy3.py",
+  "sha256_local": "839caea5cad0cb272a4ffe7943e5436ca16be8ccfb469b7792fa0fc2c9edf010",
+  "sha256_copied": "839caea5cad0cb272a4ffe7943e5436ca16be8ccfb469b7792fa0fc2c9edf010"
+ }
+]
