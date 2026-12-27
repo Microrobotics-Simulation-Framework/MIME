@@ -1,0 +1,14 @@
+c0	python -W ignore run3.py out.jsonl dense:10000:fresh:1798410336:K_box_gap
+c1	python -W ignore run3.py out.jsonl dense:10000:fresh:1798410336:K_tri_gap
+c2	python -W ignore run3.py out.jsonl dense:10000:fresh:1798411336:K_box_gap
+c3	python -W ignore run3.py out.jsonl dense:10000:fresh:1798411336:K_tri_gap
+c4	python -W ignore run3.py out.jsonl dense:10000:fresh:1798412336:K_box_gap
+c5	python -W ignore run3.py out.jsonl dense:10000:fresh:1798412336:K_tri_gap
+c6	python -W ignore run3.py out.jsonl fresh:1798410336:M_high
+c7	python -W ignore run3.py out.jsonl fresh:1798410336:M_mid
+c8	python -W ignore run3.py out.jsonl fresh:1798410336:P_gap
+c9	python -W ignore run3.py out.jsonl fresh:1798411336:P_gap
+c10	python -W ignore run3.py out.jsonl fresh:1798411336:T_v_gap2
+c11	python -W ignore run3.py out.jsonl fresh:1798412336:T_v_free
+c12	python -W ignore run3.py out.jsonl fresh:1798412336:T_v_gap2
+c13	python -W ignore run3.py out.jsonl fresh:1798410336:T_v_gap1
