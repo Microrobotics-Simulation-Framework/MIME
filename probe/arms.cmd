@@ -1,0 +1,3 @@
+cut13_1	FN_CUT=1e-13 python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl M_1e4 M_1e6 J1_soft_stiff C3_gap_p01 T4v_p05_gap_p03 fresh:1798410503:M_high fresh:1798410503:J_soft_stiff fresh:1798412648:J_soft_stiff fresh:1798410503:T_v_gap2 fresh:1798412648:T_v_gap2 fresh:1798412648:T_v_free
+cut13_5	FN_CUT=1e-13 python -W ignore mjudge.py mform_fn .5 .37 .21 out.jsonl M_1e4 M_1e6 J1_soft_stiff C3_gap_p01 T4v_p05_gap_p03 fresh:1798410503:M_high fresh:1798410503:J_soft_stiff fresh:1798412648:J_soft_stiff fresh:1798410503:T_v_gap2 fresh:1798412648:T_v_gap2 fresh:1798412648:T_v_free
+pts	FN_FINE=.4 FN_D=6 python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl S7_pair_closed T4v_p05_gap_p03 J1_soft_stiff C3_gap_p01 K2_box_gap_p1 M_1e2 T2c_free_p05 Q1_slot_p3
