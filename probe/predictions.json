@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-27T20:45:41+00:00, committed before the probe ran: diag probe r6dop-a, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "stn8": "python ac.py n=8 rot=0",
+   "stn16": "python ac.py n=16 rot=0",
+   "halfn8": "python ac.py n=8 rot=0 off=.5",
+   "halfn16": "python ac.py n=16 rot=0 off=.5",
+   "t26n8": "python ac.py n=8 rot=26.6",
+   "t26n16": "python ac.py n=16 rot=26.6",
+   "t45n8": "python ac.py n=8 rot=45",
+   "t45n16": "python ac.py n=16 rot=45",
+   "genn8": "python ac.py n=8 rot=gen",
+   "genn16": "python ac.py n=16 rot=gen",
+   "pstn8": "python ac.py n=8 rot=0 plate=1",
+   "pstn16": "python ac.py n=16 rot=0 plate=1",
+   "p71n8": "python ac.py n=8 rot=0 off=.71 plate=1",
+   "p71n16": "python ac.py n=16 rot=0 off=.71 plate=1",
+   "p45n8": "python ac.py n=8 rot=45 plate=1",
+   "p45n16": "python ac.py n=16 rot=45 plate=1",
+   "ot26n8": "python ac.py n=8 set=open rot=26.6",
+   "ot26n16": "python ac.py n=16 set=open rot=26.6",
+   "ogenn8": "python ac.py n=8 set=open rot=gen",
+   "ogenn16": "python ac.py n=16 set=open rot=gen",
+   "opstn8": "python ac.py n=8 set=open rot=0 plate=1",
+   "opstn16": "python ac.py n=16 set=open rot=0 plate=1",
+   "t26n24": "python ac.py n=24 rot=26.6",
+   "ot26n24": "python ac.py n=24 rot=26.6 set=open"
+  },
+  "files": [
+   "ac.py",
+   "path.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1af08a34adfc1891c14404cf26a62a352c031c2ccdc9f3b8729736f52a2df1bd",
+   "seat_commit": "ab4c568eef7233223c712507356eb7b92c2d6e17",
+   "committed": "2026-12-27T20:45:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
