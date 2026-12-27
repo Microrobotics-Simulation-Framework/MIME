@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-27T23:26:04+00:00, committed before the probe ran: diag probe r6mv2-m9, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv2-m9c1": "python other.py carry cubea-dense-b 1 2 4 6 cubea-dense-b.npz ap 20",
+   "r6mv2-m9g1": "python other.py glued cubea-dense-b 1 4 cubea-dense-b-glued.npz 20",
+   "r6mv2-m9c2": "python other.py carry longb-dense-b 1 2 4 6 longb-dense-b.npz ap 20",
+   "r6mv2-m9g2": "python other.py glued longb-dense-b 1 4 longb-dense-b-glued.npz 20",
+   "r6mv2-m9c3": "python other.py carry widec-dense-b 1 2 4 6 widec-dense-b.npz ap 20",
+   "r6mv2-m9g3": "python other.py glued widec-dense-b 1 4 widec-dense-b-glued.npz 20",
+   "r6mv2-m9c4": "python other.py carry oddd-dense-b 1 2 4 6 oddd-dense-b.npz ap 20",
+   "r6mv2-m9g4": "python other.py glued oddd-dense-b 1 4 oddd-dense-b-glued.npz 20",
+   "r6mv2-m9r1": "python carry.py straight-dense-b 1 2 4 6 straight-dense-b-ridge12.npz ap 18 2 0,0,0 'dict(ridge=1e-12)'",
+   "r6mv2-m9r2": "python carry.py straight-dense-b 1 2 4 6 straight-dense-b-ridge14.npz ap 18 2 0,0,0 'dict(ridge=1e-14)'",
+   "r6mv2-m9h": "python glued.py straight-dense-b 0.5 3 straight-dense-b-gluedh2.npz 24"
+  },
+  "files": [
+   "carry.py",
+   "fast.py",
+   "glued.py",
+   "lean.py",
+   "other.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ec28e6ba4f91462365d2e72fc52fbee8377a0404f5538f2b0085629970f2013a",
+   "seat_commit": "6c553a9df8aa8bbc58d7fae98a1193b584194756",
+   "committed": "2026-12-27T23:25:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
