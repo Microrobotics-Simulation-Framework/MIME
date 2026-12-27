@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-27T21:48:46+00:00, committed before the probe ran: diag probe r6mv2-m2, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv2-m201": "python carry.py turned-mid-b 0.5 2 3 6 turned-mid-b-h2.npz ap",
+   "r6mv2-m202": "python carry.py straight-dense-c 0.5 2 3 6 straight-dense-c-h2.npz ap",
+   "r6mv2-m203": "python carry.py tilted-mid-b 1 2 4 6 tilted-mid-b.npz ap",
+   "r6mv2-m204": "python carry.py oblique-mid-b 1 2 4 6 oblique-mid-b.npz ap",
+   "r6mv2-m205": "python carry.py turning-mid-b 1 2 4 6 turning-mid-b.npz ap",
+   "r6mv2-m207": "python ballrest.py 1 1 64 6 ap g1.json",
+   "r6mv2-m208": "python ballrest.py 1 2 64 6 ap g2.json",
+   "r6mv2-m209": "python ballrest.py 0.5 0 72 6 ap g0h.json",
+   "r6mv2-m210": "python ballrest.py 0.5 1 72 6 ap g1h.json",
+   "r6mv2-m211": "python ballrest.py 0.5 2 72 6 ap g2h.json",
+   "r6mv2-m212": "python ballrest.py 1 2 96 8 ap g2p.json",
+   "r6mv2-m213": "python carry.py turned-dense-c 1 2 4 6 turned-dense-c-oldcut.npz ap 8 2 0,0,0 'dict(oldcut=0.1)'",
+   "r6mv2-m214": "python carry.py ballcar-mid-b 1 2 5 6 ballcar-mid-b.npz ap"
+  },
+  "files": [
+   "ballrest.py",
+   "carry.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "073dd929d43e805b5cf1090ba014dd5cfa9aa15651f76b39e206111bbb4ff3fe",
+   "seat_commit": "9cb56e163aeaa85e17afa80bc215511ca61236e0",
+   "committed": "2026-12-27T21:43:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
