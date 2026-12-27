@@ -1,0 +1,10 @@
+r6mv2-b1	python ball.py 3 1 4 72 2 awbp 2 0 1 b1.json
+r6mv2-b2	python ball.py 3 1 5 48 2 awbp 2 0 1 b2.json
+r6mv2-b3	python ball.py 3 1 4 48 2 awbp 2 1 1 b3.json
+r6mv2-b4	python ball.py 3 1 4 48 2 awbp 2 0 0 b4.json
+r6mv2-b5	python ball.py 3 1 4 48 2 ap 2 0 1 b5.json
+r6mv2-b6	python ball.py 3 1 4 48 3 awbp 2 0 1 b6.json
+r6mv2-b7	python ball.py 3 0.5 4 64 2 awbp 2 0 1 b7.json
+r6mv2-b8	python ball.py 3 0.5 4 64 2 awbp 2 0 0 b8.json
+r6mv2-b9	python ball.py 3 0.5 4 64 2 awbp 4 0 1 b9.json
+r6mv2-b10	python ball.py 3 1 4 48 2 awbp 3 0 1 b10.json

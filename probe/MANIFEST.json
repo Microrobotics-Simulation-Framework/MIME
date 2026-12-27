@@ -1,0 +1,22 @@
+[
+ {
+  "path": "ball.py",
+  "sha256_local": "c13f0e3e0889d9ddf53183854bc991b6a6872a9956d3e2bcf79a8e9ad1a8a8be",
+  "sha256_copied": "c13f0e3e0889d9ddf53183854bc991b6a6872a9956d3e2bcf79a8e9ad1a8a8be"
+ },
+ {
+  "path": "exact.py",
+  "sha256_local": "4f95f1fd8e6830ab62fc701c04d385158260d66e6d1ba2848eeb66520651cd24",
+  "sha256_copied": "4f95f1fd8e6830ab62fc701c04d385158260d66e6d1ba2848eeb66520651cd24"
+ },
+ {
+  "path": "lean.py",
+  "sha256_local": "a438e09e11b01493d3830490efb1a3bbc8e49d2227590bffdd7d483da583de38",
+  "sha256_copied": "a438e09e11b01493d3830490efb1a3bbc8e49d2227590bffdd7d483da583de38"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "238a6cda5070fd33c74dcb88b475581e3907a8cdf436427ff8652b8f364bcabb",
+  "sha256_copied": "238a6cda5070fd33c74dcb88b475581e3907a8cdf436427ff8652b8f364bcabb"
+ }
+]
