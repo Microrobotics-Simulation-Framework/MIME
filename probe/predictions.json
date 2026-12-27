@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-27T22:30:28+00:00, committed before the probe ran: diag probe r6mt2-c, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "e41": "MT2_NQ=4 MT2_FINE=1 python -W ignore moves.py",
+   "e71": "MT2_NQ=7 MT2_FINE=1 python -W ignore moves.py",
+   "e10": "MT2_NQ=10 MT2_FINE=1 python -W ignore moves.py",
+   "e72": "MT2_NQ=7 MT2_FINE=2 python -W ignore moves.py"
+  },
+  "files": [
+   "brief.py",
+   "geom.py",
+   "jumpcheck.py",
+   "look.py",
+   "mform_r6mt2.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "moves.py",
+   "mref.py",
+   "mscene.py",
+   "sheet.py",
+   "smoothcheck.py",
+   "t_conv.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0457b21c8dd12b2fc2b82fce94142be1add424a0393d423a158b6cc8ae95a703",
+   "seat_commit": "8ba1629edf36863403920e35c18d3dadb2353664",
+   "committed": "2026-12-27T22:14:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
