@@ -1,0 +1,12 @@
+a	python tmac.py straight-dense-b 1 16 16 a.npz
+b	python tmac.py straight-dense-b 2 16 16 b.npz
+c	python tmac.py straight-dense-b 4 16 12 c.npz
+d	python tmac.py straight-dense-b 2 24 16 d.npz
+e	python tmac.py straight-dense-b 2 32 12 e.npz
+f	python tmac.py straight-dense-a 4 24 16 f.npz
+g	python tmac.py straight-dense-c 1 24 16 g.npz
+h	python tmac.py straight-dense-c 2 24 12 h.npz
+i	python tmac.py lattice-mid-a 2 24 16 i.npz
+j	python tmac.py lattice-mid-a 3 32 16 j.npz
+k	python tmac.py slant-dense-b 2 16 12 k.npz
+l	python tmac.py slant-dense-b 2 24 12 l.npz

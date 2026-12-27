@@ -1,0 +1,12 @@
+[
+ {
+  "path": "scenes.py",
+  "sha256_local": "f05e600f4bd5af7c9372718db042535ceeccde6f7609ef79d894e6350d26f776",
+  "sha256_copied": "f05e600f4bd5af7c9372718db042535ceeccde6f7609ef79d894e6350d26f776"
+ },
+ {
+  "path": "tmac.py",
+  "sha256_local": "2f2defb28ce29b516eb5b5baac3cb8fbd53b8aaa5a8285f3177709d76bc87280",
+  "sha256_copied": "2f2defb28ce29b516eb5b5baac3cb8fbd53b8aaa5a8285f3177709d76bc87280"
+ }
+]
