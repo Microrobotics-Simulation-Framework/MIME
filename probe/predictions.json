@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-27T20:35:39+00:00, committed before the probe ran: diag probe r6stp-q, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q5a": "python -W ignore plate3.py a.json h=.5 most=140 plant=0",
+   "q5b": "python -W ignore plate3.py a.json h=.5 most=130 plant=0 gap=.01"
+  },
+  "files": [
+   "cert.py",
+   "geo.py",
+   "jets.py",
+   "mix.py",
+   "pf.py",
+   "plate3.py",
+   "solv.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7b479cd73da1d6c7b281b7aff646dc9a02225b2502b2bf2d2eb07e2c6986ef50",
+   "seat_commit": "114320e249887208ef8d24f768d71867988a4254",
+   "committed": "2026-12-27T20:33:35+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
