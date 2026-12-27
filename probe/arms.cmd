@@ -1,0 +1,16 @@
+eA10	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798410503:S_egg_flat
+eA11	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798410503:S_egg_inward
+eA12	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798410503:S_resists
+eA13	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798410503:S_pair_closed
+eA14	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798410503:M_low
+eA15	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798410503:M_mid
+eA16	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798410503:M_drop
+eA17	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798410503:C_gap
+eB10	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798412648:S_egg_flat
+eB11	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798412648:S_egg_inward
+eB12	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798412648:S_resists
+eB13	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798412648:S_pair_closed
+eB14	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798412648:M_low
+eB15	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798412648:M_high
+eB16	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798412648:M_drop
+eB17	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl fresh:1798412648:C_gap
