@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-27T20:35:50+00:00, committed before the probe ran: diag probe r6mv2-c1, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv2-c101": "python carry.py straight-thin-a 1 1 2 5 straight-thin-a.npz",
+   "r6mv2-c102": "python carry.py straight-thin-b 1 1 2 5 straight-thin-b.npz",
+   "r6mv2-c103": "python carry.py straight-thin-c 1 1 2 5 straight-thin-c.npz",
+   "r6mv2-c104": "python carry.py straight-mid-a 1 1 2 5 straight-mid-a.npz",
+   "r6mv2-c105": "python carry.py straight-mid-b 1 1 2 5 straight-mid-b.npz",
+   "r6mv2-c106": "python carry.py straight-mid-c 1 1 2 5 straight-mid-c.npz",
+   "r6mv2-c107": "python carry.py straight-dense-a 1 1 2 5 straight-dense-a.npz",
+   "r6mv2-c108": "python carry.py straight-dense-b 1 1 2 5 straight-dense-b.npz",
+   "r6mv2-c109": "python carry.py straight-dense-c 1 1 2 5 straight-dense-c.npz",
+   "r6mv2-c110": "python carry.py turned-thin-a 1 1 2 5 turned-thin-a.npz",
+   "r6mv2-c111": "python carry.py turned-thin-b 1 1 2 5 turned-thin-b.npz",
+   "r6mv2-c112": "python carry.py turned-thin-c 1 1 2 5 turned-thin-c.npz",
+   "r6mv2-c113": "python carry.py turned-mid-a 1 1 2 5 turned-mid-a.npz",
+   "r6mv2-c114": "python carry.py turned-mid-b 1 1 2 5 turned-mid-b.npz",
+   "r6mv2-c115": "python carry.py turned-mid-c 1 1 2 5 turned-mid-c.npz",
+   "r6mv2-c116": "python carry.py turned-dense-a 1 1 2 5 turned-dense-a.npz",
+   "r6mv2-c117": "python carry.py turned-dense-b 1 1 2 5 turned-dense-b.npz",
+   "r6mv2-c118": "python carry.py turned-dense-c 1 1 2 5 turned-dense-c.npz",
+   "r6mv2-c119": "python carry.py straight-mid-b 1 0 2 5 straight-mid-b-nolay.npz",
+   "r6mv2-c120": "python carry.py straight-dense-b 1 0 2 5 straight-dense-b-nolay.npz",
+   "r6mv2-c121": "python carry.py straight-dense-b 1 1 2 7 straight-dense-b-pts7.npz",
+   "r6mv2-c122": "python carry.py turned-mid-b 1 1 4 6 turned-mid-b-pts4.npz awbp 10"
+  },
+  "files": [
+   "carry.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "83dc26f3828625f0b38eb88b951a0312ea202073b543fe2b073d85f4776785b1",
+   "seat_commit": "5bfc96ee60f69876bc5b12533eaf7e4cdf70a0b0",
+   "committed": "2026-12-27T20:29:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
