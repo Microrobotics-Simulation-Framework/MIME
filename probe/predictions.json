@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-27T22:20:11+00:00, committed before the probe ran: diag probe r6scb-0, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "faces",
+  "arms": {
+   "ctl": "python -W ignore ctl.py box_.1_push box_.01_spin soft_.1_100 sheet_.05_.1_100_push sheet_.05_.01_.02_push por_1e-2",
+   "t1": "python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl K2_box_gap_p1 T2c_free_p05 T7v_bent_gap_p03 S3_disc_inward C1_flat",
+   "t2": "python -W ignore mjudge.py mform_fn .5 .37 .21 out.jsonl K2_box_gap_p1 T2c_free_p05 T7v_bent_gap_p03 S3_disc_inward C1_flat"
+  },
+  "files": [
+   "ctl.py",
+   "ff.py",
+   "fill.py",
+   "mesh.py",
+   "mform_faces.py",
+   "mform_fn.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "scene.py",
+   "t_conv.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "332cd1028d9054df73eb2552e3754218a93d61244524a3127e60be61728ff8e2",
+   "seat_commit": "251881e6bc6f9d5100d357e3ff8782b54799ebc7",
+   "committed": "2026-12-27T22:20:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
