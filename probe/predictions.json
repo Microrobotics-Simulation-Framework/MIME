@@ -1,0 +1,90 @@
+{
+ "written": "2026-12-27T23:44:32+00:00, committed before the probe ran: diag probe r6lay-x, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6l_x64l": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=64 set=Lay",
+   "r6l_x64s": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=64 set=split",
+   "r6l_x64a": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=64 set=splitall",
+   "r6l_x64r": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=64 ratio=2",
+   "r6l_x64t": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=64 top=1.01",
+   "r6l_x128l": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=128 set=Lay",
+   "r6l_x128s": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=128 set=split",
+   "r6l_x128a": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=128 set=splitall",
+   "r6l_x128r": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=128 ratio=2",
+   "r6l_x128t": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=128 top=1.01",
+   "r6l_x128u": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=128 ridge=1e-11",
+   "r6l_x128v": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=128 ridge=5e-14",
+   "r6l_x128w": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=128 ridge=2.5e-14",
+   "r6l_xgl": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=gp N=128 set=Lay",
+   "r6l_xga": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=gp N=128 set=splitall",
+   "r6l_xgt": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=gp N=128 top=1.01",
+   "r6l_xgr": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=gp N=128 ratio=2",
+   "r6l_x512l": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=512 steps=130 ridge=1e-13",
+   "r6l_x512v": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=512 steps=130 ridge=5e-14",
+   "r6l_x512w": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=512 steps=130 ridge=2.5e-14",
+   "r6l_x512u": "python -W ignore dense.py path o.jsonl h=1 fac=lay nq=8 case=bx N=512 steps=130 ridge=1e-11"
+  },
+  "files": [
+   "bank.py",
+   "cost.py",
+   "dense.py",
+   "fresh.py",
+   "iface.py",
+   "jet.py",
+   "jets.py",
+   "lay.py",
+   "ref.json",
+   "scene.py",
+   "scenes.py",
+   "seed.txt",
+   "slim.py",
+   "zbank.py",
+   "zdense.py",
+   "zl.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fefbec108fa50e50251e26f78a903be3bb4e39297b044f835d0b31b9e12219d9",
+   "seat_commit": "ca6aa6f97ca109841112273d2fc803303779079b",
+   "committed": "2026-12-27T23:44:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
