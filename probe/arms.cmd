@@ -1,0 +1,2 @@
+f1	python -W ignore mjudge.py mform_zfrozen 1 .37 .21 out.jsonl fresh:11:M_low fresh:11:M_mid fresh:12:M_low fresh:12:M_mid fresh:13:M_low fresh:13:M_mid fresh:14:M_low fresh:14:M_mid fresh:15:M_low fresh:15:M_mid fresh:16:M_low fresh:16:M_mid
+f5	python -W ignore mjudge.py mform_zfrozen .5 .37 .21 out.jsonl fresh:11:M_low fresh:11:M_mid fresh:12:M_low fresh:12:M_mid fresh:13:M_low fresh:13:M_mid fresh:14:M_low fresh:14:M_mid fresh:15:M_low fresh:15:M_mid fresh:16:M_low fresh:16:M_mid
