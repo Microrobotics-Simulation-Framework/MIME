@@ -1,0 +1,17 @@
+r6l_zblade
+r6l_zbox0
+r6l_zbox10
+r6l_zbox2
+r6l_zbox45
+r6l_zbox5
+r6l_zcee
+r6l_zchamber
+r6l_zcomb
+r6l_zedge
+r6l_zfins
+r6l_zgate
+r6l_znook
+r6l_zpair
+r6l_zplates
+r6l_zplug
+r6l_zslot

@@ -1,0 +1,17 @@
+r6l_zblade	python -W ignore zbank.py o.jsonl kind=blade g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zbox0	python -W ignore zbank.py o.jsonl kind=box0 g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zbox10	python -W ignore zbank.py o.jsonl kind=box10 g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zbox2	python -W ignore zbank.py o.jsonl kind=box2 g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zbox45	python -W ignore zbank.py o.jsonl kind=box45 g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zbox5	python -W ignore zbank.py o.jsonl kind=box5 g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zcee	python -W ignore zbank.py o.jsonl kind=cee g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zchamber	python -W ignore zbank.py o.jsonl kind=chamber g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zcomb	python -W ignore zbank.py o.jsonl kind=comb g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zedge	python -W ignore zbank.py o.jsonl kind=edge g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zfins	python -W ignore zbank.py o.jsonl kind=fins g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zgate	python -W ignore zbank.py o.jsonl kind=gate g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_znook	python -W ignore zbank.py o.jsonl kind=nook g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zpair	python -W ignore zbank.py o.jsonl kind=pair g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zplates	python -W ignore zbank.py o.jsonl kind=plates g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zplug	python -W ignore zbank.py o.jsonl kind=plug g=.3,.1,.01,.001 h=2,1 NL=6
+r6l_zslot	python -W ignore zbank.py o.jsonl kind=slot g=.3,.1,.01,.001 h=2,1 NL=6
