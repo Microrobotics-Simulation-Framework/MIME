@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-27T21:08:37+00:00, committed before the probe ran: diag probe r6mv2-c3, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv2-c301": "python carry.py straight-thin-b 1 1 2 6 h.npz awbp 1",
+   "r6mv2-c302": "python carry.py straight-thin-b 1 2 2 6 h.npz awbp 1",
+   "r6mv2-c303": "python carry.py straight-thin-b 1 2 2 8 h.npz awbp 1",
+   "r6mv2-c304": "python carry.py straight-thin-b 1 3 2 6 h.npz awbp 1",
+   "r6mv2-c305": "python carry.py straight-thin-b 1 3 2 8 h.npz awbp 1",
+   "r6mv2-c306": "python carry.py straight-thin-b 0.5 2 2 6 h.npz awbp 1",
+   "r6mv2-c307": "python carry.py straight-thin-b 0.5 3 2 6 h.npz awbp 1",
+   "r6mv2-c308": "python carry.py straight-thin-b 1 2 2 6 h.npz ap 1",
+   "r6mv2-c309": "python carry.py straight-thin-b 1 2 2 6 h.npz awbp 1 3",
+   "r6mv2-c310": "python carry.py turned-thin-b 1 2 2 6 h.npz awbp 1",
+   "r6mv2-c311": "python carry.py turned-thin-b 1 2 3 8 h.npz awbp 1",
+   "r6mv2-c312": "python carry.py turned-thin-b 0.5 2 2 6 h.npz awbp 1",
+   "r6mv2-c313": "python carry.py straight-thin-b 0.33333333333 2 2 6 h.npz awbp 1",
+   "r6mv2-c314": "python carry.py straight-mid-b 0.5 1 2 6 h.npz awbp 2",
+   "r6mv2-c315": "python carry.py straight-thin-b 1 2 2 6 h.npz awbp 1 3 0,0,0 'dict(power=3)'"
+  },
+  "files": [
+   "carry.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "efcb597c157114ec9f9795ae9df6ba2788aeb9c7bfebc5adfed0c090465e515c",
+   "seat_commit": "f3f5d65cae333ceab89e3c453e92b861e96c3b3d",
+   "committed": "2026-12-27T21:08:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
