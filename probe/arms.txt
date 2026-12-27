@@ -1,0 +1,10 @@
+r6l_t256a
+r6l_t512a
+r6l_t256f
+r6l_t512f
+r6l_t256b
+r6l_t512b
+r6l_t256g
+r6l_t512g
+r6l_t128g
+r6l_tq
