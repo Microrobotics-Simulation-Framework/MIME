@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-27T21:11:44+00:00, committed before the probe ran: diag probe r6mov-a4, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "b0": "python go.py out/b0.json room=ball:3,3,3:3 c=3,3,3 org=0,0,0 k2=0,1,100,10000 n=6 look=8",
+   "b1": "python go.py out/b1.json room=ball:3,3,3:3 c=3.6,3,3.8 org=0,0,0 k2=0,1,100,10000 n=6 look=8",
+   "b2": "python go.py out/b2.json room=ball:3,3,3:3 c=4.14,3,4.52 org=0,0,0 k2=0,1,100,10000 n=6 look=8",
+   "b0t": "python go.py out/b0t.json room=ball:3,3,3:3 c=3,3,3 org=0,0,0 k2=1,100,10000,40000 n=6 nl=10 look=8",
+   "b2t": "python go.py out/b2t.json room=ball:3,3,3:3 c=4.14,3,4.52 org=0,0,0 k2=1,100,10000 n=6 nl=10 look=8",
+   "s0": "python scn.py straight-dense-c out steps=6 n=6 nl=0 tag=_nl0",
+   "s4": "python scn.py straight-dense-c out steps=6 n=6 nl=4 tag=_nl4",
+   "t4": "python scn.py turned-dense-c out steps=3 n=6 nl=4 tag=_nl4"
+  },
+  "files": [
+   "go.py",
+   "kern.py",
+   "mv3.py",
+   "scenes.py",
+   "scn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5d0661ea4396462be5535e7c48317205c91bc7528ed68715658210a1dbce7ddb",
+   "seat_commit": "d2b301313dfbefb3b597a5f599d164fc41ee1d03",
+   "committed": "2026-12-27T21:11:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
