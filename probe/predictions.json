@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-27T20:25:10+00:00, committed before the probe ran: diag probe r6qud-a2, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6g_box0": "FACS=room,long,rich python -W ignore bank.py o.jsonl box0 .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_box2": "FACS=room,long,rich python -W ignore bank.py o.jsonl box2 .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_box5": "FACS=room,long,rich python -W ignore bank.py o.jsonl box5 .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_box10": "FACS=room,long,rich python -W ignore bank.py o.jsonl box10 .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_box45": "FACS=room,long,rich python -W ignore bank.py o.jsonl box45 .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_edge": "FACS=room,long,rich python -W ignore bank.py o.jsonl edge .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_blade": "FACS=room,long,rich python -W ignore bank.py o.jsonl blade .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_chamber": "FACS=room,long,rich python -W ignore bank.py o.jsonl chamber .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_plug": "FACS=room,long,rich python -W ignore bank.py o.jsonl plug .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_nook": "FACS=room,long,rich python -W ignore bank.py o.jsonl nook .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_gate": "FACS=room,long,rich python -W ignore bank.py o.jsonl gate .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_pair": "FACS=room,long,rich python -W ignore bank.py o.jsonl pair .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_slot": "FACS=room,long,rich python -W ignore bank.py o.jsonl slot .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_comb": "FACS=room,long,rich python -W ignore bank.py o.jsonl comb .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_cee": "FACS=room,long,rich python -W ignore bank.py o.jsonl cee .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_fins": "FACS=room,long,rich python -W ignore bank.py o.jsonl fins .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_valve": "FACS=room,long,rich python -W ignore bank.py o.jsonl valve .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6g_plates": "FACS=room,long,rich python -W ignore bank.py o.jsonl plates .3,.1,.01,.001 1,.5,.25 2,3",
+   "r6h_0": "FACS=room,long,rich python -W ignore bank.py o.jsonl far 0,1,2,3 1,.5,.25,.125 2,3",
+   "r6h_4": "FACS=room,long,rich python -W ignore bank.py o.jsonl far 4,5,6,7 1,.5,.25,.125 2,3",
+   "r6h_8": "FACS=room,long,rich python -W ignore bank.py o.jsonl far 8,9,10,11 1,.5,.25,.125 2,3"
+  },
+  "files": [
+   "bank.py",
+   "dense.py",
+   "fresh.py",
+   "iface.py",
+   "jet.py",
+   "jets.py",
+   "ref.json",
+   "scene.py",
+   "scenes.py",
+   "seed.txt",
+   "slim.py",
+   "zl.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5a0140050eff2a54e6a3321dd6a139486401b6fb582f42910a02eb0900c04530",
+   "seat_commit": "7c1ac774e05b2a773f804dbb1476249da7afe4c0",
+   "committed": "2026-12-27T20:22:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
