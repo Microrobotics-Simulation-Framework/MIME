@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-27T23:51:53+00:00, committed before the probe ran: diag probe r6rf2-2, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "ex12b": "python fem2.py exact 12 12 .4 2.5",
+   "ex12c": "python fem2.py exact 12 12 .2 2",
+   "ex16": "python fem2.py exact 16 14 .4 2",
+   "ex16b": "python fem2.py exact 16 14 .2 2.5",
+   "cl12": "python fem2.py close-mid-b 12 12 cl12.npz",
+   "cl16": "python fem2.py close-mid-b 16 14 cl16.npz",
+   "gr12": "python fem2.py graze-mid-b 12 12 gr12.npz",
+   "gr12o": "python fem2.py graze-mid-b 12 12 gr12o.npz --old",
+   "gr16": "python fem2.py graze-mid-b 16 14 gr16.npz",
+   "dd12": "python fem2.py drift-dense-b 12 12 dd12.npz",
+   "fm12": "python fem2.py facem-mid-b 12 12 fm12.npz",
+   "sw12": "python fem2.py screwrun-mid-b 12 10 sw12.npz",
+   "sw16": "python fem2.py screwrun-mid-b 16 12 sw16.npz",
+   "sw12d": "python fem2.py screwrun-dense-b 12 12 sw12d.npz",
+   "sw16d": "python fem2.py screwrun-dense-b 16 14 sw16d.npz",
+   "sc24": "python fem2.py screw 24 12 4 0 sc24.npz",
+   "sc20t": "python fem2.py screw 20 12 4 33 sc20t.npz",
+   "sd24": "python fem2.py screw 24 12 16 0 sd24.npz",
+   "sd24t": "python fem2.py screw 24 12 16 33 sd24t.npz"
+  },
+  "files": [
+   "fem.py",
+   "fem2.py",
+   "scenes.py",
+   "scenes2.py",
+   "two_balls.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7942537e2ba0a9b0c04b0aa9df687707a0d5eb888ef9136de0c77ff59e75fd48",
+   "seat_commit": "77f3334b8a7454b9ad0e0000de97c6096929fd6c",
+   "committed": "2026-12-27T23:51:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
