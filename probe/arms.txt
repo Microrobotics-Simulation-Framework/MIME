@@ -1,0 +1,16 @@
+r6l_slevel
+r6l_ylevel
+r6l_sturn
+r6l_yturn
+r6l_sround
+r6l_yround
+r6l_sdisc
+r6l_ydisc
+r6l_splate
+r6l_yplate
+r6l_scorner3
+r6l_ycorner3
+r6l_snest
+r6l_ynest
+r6l_stwo
+r6l_ytwo
