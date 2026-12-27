@@ -1,0 +1,22 @@
+r6mv2-c101	python carry.py straight-thin-a 1 1 2 5 straight-thin-a.npz
+r6mv2-c102	python carry.py straight-thin-b 1 1 2 5 straight-thin-b.npz
+r6mv2-c103	python carry.py straight-thin-c 1 1 2 5 straight-thin-c.npz
+r6mv2-c104	python carry.py straight-mid-a 1 1 2 5 straight-mid-a.npz
+r6mv2-c105	python carry.py straight-mid-b 1 1 2 5 straight-mid-b.npz
+r6mv2-c106	python carry.py straight-mid-c 1 1 2 5 straight-mid-c.npz
+r6mv2-c107	python carry.py straight-dense-a 1 1 2 5 straight-dense-a.npz
+r6mv2-c108	python carry.py straight-dense-b 1 1 2 5 straight-dense-b.npz
+r6mv2-c109	python carry.py straight-dense-c 1 1 2 5 straight-dense-c.npz
+r6mv2-c110	python carry.py turned-thin-a 1 1 2 5 turned-thin-a.npz
+r6mv2-c111	python carry.py turned-thin-b 1 1 2 5 turned-thin-b.npz
+r6mv2-c112	python carry.py turned-thin-c 1 1 2 5 turned-thin-c.npz
+r6mv2-c113	python carry.py turned-mid-a 1 1 2 5 turned-mid-a.npz
+r6mv2-c114	python carry.py turned-mid-b 1 1 2 5 turned-mid-b.npz
+r6mv2-c115	python carry.py turned-mid-c 1 1 2 5 turned-mid-c.npz
+r6mv2-c116	python carry.py turned-dense-a 1 1 2 5 turned-dense-a.npz
+r6mv2-c117	python carry.py turned-dense-b 1 1 2 5 turned-dense-b.npz
+r6mv2-c118	python carry.py turned-dense-c 1 1 2 5 turned-dense-c.npz
+r6mv2-c119	python carry.py straight-mid-b 1 0 2 5 straight-mid-b-nolay.npz
+r6mv2-c120	python carry.py straight-dense-b 1 0 2 5 straight-dense-b-nolay.npz
+r6mv2-c121	python carry.py straight-dense-b 1 1 2 7 straight-dense-b-pts7.npz
+r6mv2-c122	python carry.py turned-mid-b 1 1 4 6 turned-mid-b-pts4.npz awbp 10
