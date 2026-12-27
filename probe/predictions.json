@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-27T21:35:37+00:00, committed before the probe ran: diag probe r6ref-5, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "straight-dense-a-1": "python tmac.py straight-dense-a 2 10 32 straight-dense-a_1.npz",
+   "straight-dense-a-2": "python tmac.py straight-dense-a 4 20 32 straight-dense-a_2.npz",
+   "straight-dense-b-1": "python tmac.py straight-dense-b 1 10 32 straight-dense-b_1.npz",
+   "straight-dense-b-2": "python tmac.py straight-dense-b 2 20 32 straight-dense-b_2.npz",
+   "straight-dense-c-1": "python tmac.py straight-dense-c 1 10 32 straight-dense-c_1.npz",
+   "straight-dense-c-2": "python tmac.py straight-dense-c 2 20 32 straight-dense-c_2.npz",
+   "slant-dense-a-1": "python tmac.py slant-dense-a 2 10 32 slant-dense-a_1.npz",
+   "slant-dense-a-2": "python tmac.py slant-dense-a 4 20 32 slant-dense-a_2.npz",
+   "slant-dense-b-1": "python tmac.py slant-dense-b 1 10 32 slant-dense-b_1.npz",
+   "slant-dense-b-2": "python tmac.py slant-dense-b 2 20 32 slant-dense-b_2.npz",
+   "slant-dense-c-1": "python tmac.py slant-dense-c 1 10 32 slant-dense-c_1.npz",
+   "slant-dense-c-2": "python tmac.py slant-dense-c 2 20 32 slant-dense-c_2.npz",
+   "straight-x1": "python tmac.py straight-dense-b 1 14 32 straight-x1.npz",
+   "straight-x2": "python tmac.py straight-dense-b 2 28 32 straight-x2.npz",
+   "slant-x1": "python tmac.py slant-dense-b 1 14 32 slant-x1.npz",
+   "slant-x2": "python tmac.py slant-dense-b 2 28 32 slant-x2.npz",
+   "ctl": "python tmac.py straight-dense-b 1 10 32 ctl.npz 1e-6 wrong",
+   "cts": "python tmac.py slant-dense-b 1 10 32 cts.npz 1e-6 wrong"
+  },
+  "files": [
+   "scenes.py",
+   "tmac.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dedf532e45cf09e57dbe170dcfb12a35a810313274b0bd97e0aafe0ff4898a41",
+   "seat_commit": "cd15040d8feec7a47775194bca0a4d787a512742",
+   "committed": "2026-12-27T21:35:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
