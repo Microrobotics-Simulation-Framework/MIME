@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-27T22:35:00+00:00, committed before the probe ran: diag probe r6sca-v2, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mv2",
+  "arms": {
+   "r6sca-latslm0": "python carry.py slant-mid-b 1 2 4 6 slant-mid-b_o0_h1.npz ap 0 2 0.17,0.43,0.71 && python carry.py slant-mid-b 1 2 4 6 slant-mid-b_o1_h1.npz ap 0 2 0.5,0.5,0.5 && python carry.py slant-mid-b 1 2 4 6 slant-mid-b_o2_h1.npz ap 0 2 0.83,0.29,0.11",
+   "r6sca-latslm3": "python carry.py slant-mid-b 1 2 4 6 slant-mid-b_o3_h1.npz ap 0 2 0.31,0.77,0.59 && python carry.py slant-mid-b 1 2 4 6 slant-mid-b_o4_h1.npz ap 0 2 0.07,0.13,0.91 && python carry.py slant-mid-b 1 2 4 6 slant-mid-b_o5_h1.npz ap 0 2 0.64,0.02,0.37",
+   "r6sca-latsld0": "python carry.py slant-dense-b 1 2 4 6 slant-dense-b_o0_h1.npz ap 0 2 0.17,0.43,0.71 && python carry.py slant-dense-b 1 2 4 6 slant-dense-b_o1_h1.npz ap 0 2 0.5,0.5,0.5 && python carry.py slant-dense-b 1 2 4 6 slant-dense-b_o2_h1.npz ap 0 2 0.83,0.29,0.11",
+   "r6sca-latsld3": "python carry.py slant-dense-b 1 2 4 6 slant-dense-b_o3_h1.npz ap 0 2 0.31,0.77,0.59 && python carry.py slant-dense-b 1 2 4 6 slant-dense-b_o4_h1.npz ap 0 2 0.07,0.13,0.91 && python carry.py slant-dense-b 1 2 4 6 slant-dense-b_o5_h1.npz ap 0 2 0.64,0.02,0.37",
+   "r6sca-latstd0": "python carry.py straight-dense-b 1 2 4 6 straight-dense-b_o0_h1.npz ap 0 2 0.17,0.43,0.71 && python carry.py straight-dense-b 1 2 4 6 straight-dense-b_o1_h1.npz ap 0 2 0.5,0.5,0.5 && python carry.py straight-dense-b 1 2 4 6 straight-dense-b_o2_h1.npz ap 0 2 0.83,0.29,0.11",
+   "r6sca-latstd3": "python carry.py straight-dense-b 1 2 4 6 straight-dense-b_o3_h1.npz ap 0 2 0.31,0.77,0.59 && python carry.py straight-dense-b 1 2 4 6 straight-dense-b_o4_h1.npz ap 0 2 0.07,0.13,0.91 && python carry.py straight-dense-b 1 2 4 6 straight-dense-b_o5_h1.npz ap 0 2 0.64,0.02,0.37",
+   "r6sca-ptsl": "python carry.py slant-dense-b 1 2 5 7 slant-dense-b_pts_h1.npz ap",
+   "r6sca-ptst": "python carry.py straight-mid-b 1 2 5 7 straight-mid-b_pts_h1.npz ap"
+  },
+  "files": [
+   "carry.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "07491104eaeefe2cab795460450378473a0bad188aec41b4fef1052e8598fbc5",
+   "seat_commit": "a8d199a21fd87adb3c7639fd5584120e35eccb91",
+   "committed": "2026-12-27T22:12:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
