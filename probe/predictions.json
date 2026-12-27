@@ -1,0 +1,89 @@
+{
+ "written": "2026-12-27T20:26:25+00:00, committed before the probe ran: diag probe r6lea-a, 36 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g8w0l1": "python l3.py n=8 L=1 win=0 arms=c,s",
+   "g8w0l2": "python l3.py n=8 L=2 win=0 arms=c,s",
+   "g8w1l1": "python l3.py n=8 L=1 win=1 arms=c,s",
+   "g8w1l2": "python l3.py n=8 L=2 win=1 arms=c,s",
+   "g8l0": "python l3.py n=8 L=0 arms=c,s",
+   "g12w0l1": "python l3.py n=12 L=1 win=0 arms=c,s",
+   "g12w0l2": "python l3.py n=12 L=2 win=0 arms=c,s",
+   "g12w1l1": "python l3.py n=12 L=1 win=1 arms=c,s",
+   "g12w1l2": "python l3.py n=12 L=2 win=1 arms=c,s",
+   "g12l0": "python l3.py n=12 L=0 arms=c,s",
+   "g16w0l1": "python l3.py n=16 L=1 win=0 arms=c,s",
+   "g16w0l2": "python l3.py n=16 L=2 win=0 arms=c,s",
+   "g16w1l1": "python l3.py n=16 L=1 win=1 arms=c,s",
+   "g16w1l2": "python l3.py n=16 L=2 win=1 arms=c,s",
+   "g16l0": "python l3.py n=16 L=0 arms=c,s",
+   "g24w0l1": "python l3.py n=24 L=1 win=0 arms=c,s",
+   "g24w0l2": "python l3.py n=24 L=2 win=0 arms=c,s",
+   "g24w1l1": "python l3.py n=24 L=1 win=1 arms=c,s",
+   "g24w1l2": "python l3.py n=24 L=2 win=1 arms=c,s",
+   "g24l0": "python l3.py n=24 L=0 arms=c,s",
+   "nt8w0": "python l3.py n=8 L=1 win=0 tr=0 arms=c",
+   "nt8w1": "python l3.py n=8 L=1 win=1 tr=0 arms=c",
+   "nt16w0": "python l3.py n=16 L=1 win=0 tr=0 arms=c",
+   "nt16w1": "python l3.py n=16 L=1 win=1 tr=0 arms=c",
+   "tp8": "python l3.py n=8 L=1 nb_=2 arms=c,s",
+   "tp8z": "python l3.py n=8 L=0 nb_=2 arms=c,s",
+   "tu8_26": "python l3.py n=8 L=1 ang=26.6 arms=c",
+   "tz8_26": "python l3.py n=8 L=0 ang=26.6 arms=c",
+   "tu8_45": "python l3.py n=8 L=1 ang=45 arms=c",
+   "tz8_45": "python l3.py n=8 L=0 ang=45 arms=c",
+   "tp16": "python l3.py n=16 L=1 nb_=2 arms=c,s",
+   "tp16z": "python l3.py n=16 L=0 nb_=2 arms=c,s",
+   "tu16_26": "python l3.py n=16 L=1 ang=26.6 arms=c",
+   "tz16_26": "python l3.py n=16 L=0 ang=26.6 arms=c",
+   "tu16_45": "python l3.py n=16 L=1 ang=45 arms=c",
+   "tz16_45": "python l3.py n=16 L=0 ang=45 arms=c"
+  },
+  "files": [
+   "geo.py",
+   "l3.py",
+   "qs.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c5805e94b31d96b3c232a651a6e64630162ca45ace29127d66b1682faa6f6d3e",
+   "seat_commit": "913b0d45b4db8dedfd5d363727a01ce0d9d99c35",
+   "committed": "2026-12-27T20:25:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
