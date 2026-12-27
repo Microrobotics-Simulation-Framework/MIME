@@ -1,0 +1,129 @@
+"""Null-space count and solver: film numbers exactly, overlapping patches forward and backward, half lattice exactly."""
+import numpy as np, numba as nb, scipy.sparse as sp, scipy.linalg as sl, scipy.sparse.linalg as spl
+import anc
+
+
+def listed(S, tol=1e-9):
+    """Predicted null vectors on the live unknowns; and which of them the matrix really sends to nought."""
+    Z = S.null()[S.act].tocsc(); Z.eliminate_zeros(); Z = Z[:, np.diff(Z.indptr) > 0]; d = S.K.diagonal()
+    n = np.sqrt(np.asarray(Z.multiply(Z.multiply(d[:, None])).sum(0)).ravel()); Z = (Z @ sp.diags(1 / n)).tocsc()
+    e = np.abs(np.asarray(Z.multiply(S.K @ Z).sum(0)).ravel())
+    return Z, e < tol, e
+
+
+def dense(S):
+    d = 1 / np.sqrt(S.K.diagonal()); A = S.K.toarray() * d[:, None] * d[None]; w = sl.eigvalsh(A, overwrite_a=True, driver="evd"); Z, ok, e = listed(S)
+    G = (Z.toarray() / d[:, None]); r = np.linalg.matrix_rank(G, tol=1e-9)
+    Zl = S.null()[S.act].tocsc()[:, :S.nf * S.M ** 3]; Zl.eliminate_zeros(); Zl = Zl[:, np.diff(Zl.indptr) > 0].toarray(); rl = np.linalg.matrix_rank(Zl / np.linalg.norm(Zl, axis=0), tol=1e-9)
+    return w, r, Z.shape[1], e.max(), int(rl)
+
+
+@nb.njit(cache=True, parallel=True)
+def patchinv(ptr, idx, dat, dg, pp, pd, zp, zi, zv, rp, ri, ok, ip, inv, bad):
+    n = len(dg); nz = len(zp) - 1
+    for th in nb.prange(nb.get_num_threads()):
+        pos = np.full(n, -1); seen = np.full(nz, -1)
+        for p in range(th, len(pp) - 1, nb.get_num_threads()):
+            d = pd[pp[p]:pp[p + 1]]; m = len(d); A = np.zeros((m, m)); s = np.empty(m)
+            for i in range(m): pos[d[i]] = i; s[i] = 1 / np.sqrt(dg[d[i]])
+            for i in range(m):
+                for q in range(ptr[d[i]], ptr[d[i] + 1]):
+                    j = pos[idx[q]]
+                    if j >= 0: A[i, j] = dat[q] * s[i] * s[j]
+            for i in range(m):
+                for q in range(rp[d[i]], rp[d[i] + 1]):
+                    z = ri[q]
+                    if seen[z] == p: continue
+                    seen[z] = p
+                    if not ok[z]: continue
+                    full = True
+                    for k in range(zp[z], zp[z + 1]):
+                        if pos[zi[k]] < 0: full = False; break
+                    if not full: continue
+                    for k in range(zp[z], zp[z + 1]):
+                        a = pos[zi[k]]
+                        for l in range(zp[z], zp[z + 1]):
+                            b = pos[zi[l]]; A[a, b] += zv[k] * zv[l] / s[a] / s[b]
+            for i in range(m): A[i, i] += 1e-11
+            B = np.linalg.inv(A); B = .5 * (B + B.T); o = ip[p]
+            for i in range(m):
+                if B[i, i] <= 0: bad[p] = 1
+                for j in range(m): inv[o + i * m + j] = B[i, j] * s[i] * s[j]
+            for i in range(m): pos[d[i]] = -1
+
+
+@nb.njit(cache=True)
+def sweep(ptr, idx, dat, b, x, pp, pd, ip, inv, back):
+    n = len(pp) - 1; r = np.empty(4000)
+    for q in range(n):
+        p = n - 1 - q if back else q; m = pp[p + 1] - pp[p]; d = pd[pp[p]:pp[p + 1]]; o = ip[p]
+        for i in range(m):
+            v = b[d[i]]
+            for k in range(ptr[d[i]], ptr[d[i] + 1]): v -= dat[k] * x[idx[k]]
+            r[i] = v
+        for i in range(m):
+            v = 0.
+            for j in range(m): v += inv[o + i * m + j] * r[j]
+            x[d[i]] += v
+
+
+class Fact:
+    """Exact solve of a symmetric matrix made definite by the penalties on its known null vectors."""
+    def __init__(s, A, Z=None):
+        s.s = 1 / np.sqrt(A.diagonal()); B = (sp.diags(s.s) @ A @ sp.diags(s.s)).tocsr()
+        if Z is not None: Y = (sp.diags(1 / s.s) @ Z).tocsr(); B = B + Y @ Y.T
+        B = (B + 1e-11 * sp.identity(B.shape[0])).toarray(order="F"); s.L = sl.cholesky(B, lower=True, overwrite_a=True, check_finite=False)
+    def __call__(s, b): t = s.s if b.ndim == 1 else s.s[:, None]; return t * sl.cho_solve((s.L, True), t * b, check_finite=False)
+
+
+class Solver:
+    def __init__(s, S, wide=3, stride=1, f4=False, coarse=True):
+        K = S.K; s.K, s.S = K, S; nf, nl, M = S.nf, S.nl, S.M; s.d = K.diagonal(); Z, ok, _ = listed(S); s.listed = (len(ok), int(ok.sum()))
+        ph = np.nonzero(S.act >= nf * nl)[0]; s.ph = ph; A = K[ph][:, ph].tocsr()
+        g = S.act[ph] - nf * nl; key = g // S.na * S.ns + S.asol[g % S.na]; pin = np.unique(key, return_index=True)[1]; dd = np.zeros(len(ph)); dd[pin] = A.diagonal()[pin]
+        s.F = spl.splu((A + sp.diags(dd) + sp.diags(1e-12 * A.diagonal())).tocsc(), permc_spec="MMD_AT_PLUS_A", options=dict(SymmetricMode=True), diag_pivot_thresh=0.)
+        # patches: unknowns of all fields met by the gradients of wide^3 neighbouring scalars
+        P = S.null()[S.act].tocsc()[:, :nf * M ** 3]; I = np.arange(M ** 3).reshape(M, M, M); lists = []; seenk = set()
+        for i in np.ndindex(*[len(range(1 - wide, M, stride))] * 3):
+            a = [np.arange(max(0, 1 - wide + k * stride), min(M, 1 + k * stride)) for k in i]; n = I[np.ix_(*a)].ravel(); n = (n[None] + np.arange(nf)[:, None] * M ** 3).ravel()
+            c = np.unique(np.concatenate([P.indices[P.indptr[q]:P.indptr[q + 1]] for q in n]))
+            if len(c) and c.tobytes() not in seenk: seenk.add(c.tobytes()); lists.append(c)
+        s.pp = np.r_[0, np.cumsum([len(c) for c in lists])]; s.pd = np.concatenate(lists); m = np.diff(s.pp); s.ip = np.r_[0, np.cumsum(m ** 2)]
+        s.inv = np.empty(s.ip[-1], np.float32 if f4 else np.float64); bad = np.zeros(len(m), np.int64); R = Z.tocsr()
+        patchinv(K.indptr, K.indices, K.data, s.d, s.pp, s.pd, Z.indptr, Z.indices, Z.data, R.indptr, R.indices, ok, s.ip, s.inv, bad); s.npatch, s.big, s.bad = len(m), int(m.max()), int(bad.sum())
+        s.C = None
+        if coarse:
+            Mc = M; idx = np.arange(Mc ** 3).reshape(Mc, Mc, Mc); Wb = sp.lil_matrix((M, Mc)); Wm = sp.lil_matrix((M, Mc))
+            for c in range(Mc):
+                for k, v in enumerate((.25, .75, .75, .25)):
+                    if 0 <= 2 * c - 2 + k < M: Wb[2 * c - 2 + k, c] = v
+                for k, v in enumerate((.5, 1., .5)):
+                    if 0 <= 2 * c - 2 + k < M: Wm[2 * c - 2 + k, c] = v
+            Wb, Wm = Wb.tocsr(), Wm.tocsr(); one = sp.block_diag([sp.kron(sp.kron(Wm if a == 0 else Wb, Wm if a == 1 else Wb), Wm if a == 2 else Wb) for a in range(3)])
+            Pc = sp.block_diag([one] * nf + [sp.identity(nf * S.na)]).tocsr()[S.act].tocsc(); keep = np.diff(Pc.indptr) > 0; s.P = Pc[:, keep].tocsr(); Kc = (s.P.T @ K @ s.P).tocsr()
+            Zc = S.null(2 * S.h)[keep].tocsc(); Zc.eliminate_zeros(); Zc = Zc[:, np.diff(Zc.indptr) > 0]; dc = Kc.diagonal(); lv = dc > 0; assert lv.all()
+            n = np.sqrt(np.asarray(Zc.multiply(Zc.multiply(dc[:, None])).sum(0)).ravel()); Zc = (Zc @ sp.diags(1 / n)).tocsc(); e = np.abs(np.asarray(Zc.multiply(Kc @ Zc).sum(0)).ravel())
+            s.cl = float(e.max()); s.nc = Kc.shape[0]; s.C = Fact(Kc, Zc[:, e < 1e-9])
+
+    def film(s, b, x): x[s.ph] += s.F.solve((b - s.K @ x)[s.ph])
+
+    def M(s, b):
+        K = s.K; x = np.zeros(len(b)); s.film(b, x); a = (K.indptr, K.indices, K.data, b, x, s.pp, s.pd, s.ip, s.inv); sweep(*a, False)
+        if s.C is not None: x += s.P @ s.C(s.P.T @ (b - K @ x))
+        sweep(*a, True); s.film(b, x); return x
+
+    def cg(s, b, tol=1e-8, most=300):
+        x = np.zeros(len(b)); r = b.copy(); z = s.M(r); p = z.copy(); rz = r @ z; r0 = rz; al, be = [], []; it = 0; hist = [1.]
+        while it < most:
+            q = s.K @ p; a = rz / (p @ q); x += a * p; r -= a * q; z = s.M(r); rn = r @ z; it += 1; al.append(a); be.append(rn / rz); hist.append(float(np.sqrt(abs(rn / r0))))
+            if hist[-1] < tol: break
+            p = z + rn / rz * p; rz = rn
+        al, be = np.array(al), np.array(be); T = np.diag(1 / al + np.r_[0, be[:-1] / al[:-1]]); k = np.arange(len(al) - 1); T[k, k + 1] = T[k + 1, k] = np.sqrt(np.abs(be[:-1])) / al[:-1]; w = np.linalg.eigvalsh(T)
+        return x, it, float(w[0]), float(w[-1]), hist
+
+
+def direct(S):
+    """Least energy of the six motions, all film and lattice numbers free, by a dense or sparse factor; checked by its residual."""
+    Z, ok, _ = listed(S); F = Fact(S.K, Z[:, ok]); x = F(S.b)
+    for _ in range(3): x += F(S.b - S.K @ x)
+    return S.E0 - S.b.T @ x, float(np.linalg.norm(S.K @ x - S.b) / np.linalg.norm(S.b))
