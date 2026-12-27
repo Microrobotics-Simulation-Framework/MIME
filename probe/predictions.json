@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-27T20:31:36+00:00, committed before the probe ran: diag probe r6lea-c, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub2",
+  "arms": {
+   "c_edge1": "python calm2.py out/c.jsonl kind=edge g=.1 h=1 L=1",
+   "c_edge2": "python calm2.py out/c.jsonl kind=edge g=.1 h=1 L=2",
+   "c_edge3": "python calm2.py out/c.jsonl kind=edge g=.1 h=1 L=3",
+   "c_gate1": "python calm2.py out/c.jsonl kind=gate g=.1 h=1 L=1",
+   "c_gate2": "python calm2.py out/c.jsonl kind=gate g=.1 h=1 L=2",
+   "c_gate3": "python calm2.py out/c.jsonl kind=gate g=.1 h=1 L=3",
+   "c_pair1": "python calm2.py out/c.jsonl kind=pair g=.1 h=1 L=1",
+   "c_pair2": "python calm2.py out/c.jsonl kind=pair g=.1 h=1 L=2",
+   "c_pair3": "python calm2.py out/c.jsonl kind=pair g=.1 h=1 L=3",
+   "c_chamber1": "python calm2.py out/c.jsonl kind=chamber g=.1 h=1 L=1",
+   "c_chamber2": "python calm2.py out/c.jsonl kind=chamber g=.1 h=1 L=2",
+   "c_chamber3": "python calm2.py out/c.jsonl kind=chamber g=.1 h=1 L=3"
+  },
+  "files": [
+   "calm2.py",
+   "jet.py",
+   "jets.py",
+   "lean2.py",
+   "ref.json",
+   "scene.py",
+   "zl.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9269c8a6fa7e5274fde01c36f2c54b49bc4e0ce61423092ba37d18426600f02c",
+   "seat_commit": "a99f7f2aec89b763c35118b746d646a9967408ed",
+   "committed": "2026-12-27T20:30:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
