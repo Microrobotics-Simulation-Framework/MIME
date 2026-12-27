@@ -1,0 +1,21 @@
+r6sca-stthin	python carry.py straight-thin-a 1 2 4 6 straight-thin-a_h1.npz ap && python carry.py straight-thin-b 1 2 4 6 straight-thin-b_h1.npz ap && python carry.py straight-thin-c 1 2 4 6 straight-thin-c_h1.npz ap
+r6sca-stmid	python carry.py straight-mid-a 1 2 4 6 straight-mid-a_h1.npz ap && python carry.py straight-mid-b 1 2 4 6 straight-mid-b_h1.npz ap && python carry.py straight-mid-c 1 2 4 6 straight-mid-c_h1.npz ap
+r6sca-stdense	python carry.py straight-dense-a 1 2 4 6 straight-dense-a_h1.npz ap && python carry.py straight-dense-b 1 2 4 6 straight-dense-b_h1.npz ap && python carry.py straight-dense-c 1 2 4 6 straight-dense-c_h1.npz ap
+r6sca-slthin	python carry.py slant-thin-a 1 2 4 6 slant-thin-a_h1.npz ap && python carry.py slant-thin-b 1 2 4 6 slant-thin-b_h1.npz ap && python carry.py slant-thin-c 1 2 4 6 slant-thin-c_h1.npz ap
+r6sca-slmid	python carry.py slant-mid-a 1 2 4 6 slant-mid-a_h1.npz ap && python carry.py slant-mid-b 1 2 4 6 slant-mid-b_h1.npz ap && python carry.py slant-mid-c 1 2 4 6 slant-mid-c_h1.npz ap
+r6sca-sldense	python carry.py slant-dense-a 1 2 4 6 slant-dense-a_h1.npz ap && python carry.py slant-dense-b 1 2 4 6 slant-dense-b_h1.npz ap && python carry.py slant-dense-c 1 2 4 6 slant-dense-c_h1.npz ap
+r6sca-tu	python carry.py turned-thin-b 1 2 4 6 turned-thin-b_h1.npz ap && python carry.py turned-mid-a 1 2 4 6 turned-mid-a_h1.npz ap && python carry.py turned-mid-b 1 2 4 6 turned-mid-b_h1.npz ap && python carry.py turned-mid-c 1 2 4 6 turned-mid-c_h1.npz ap
+r6sca-ti	python carry.py tilted-thin-b 1 2 4 6 tilted-thin-b_h1.npz ap && python carry.py tilted-mid-b 1 2 4 6 tilted-mid-b_h1.npz ap && python carry.py oblique-thin-b 1 2 4 6 oblique-thin-b_h1.npz ap && python carry.py oblique-mid-b 1 2 4 6 oblique-mid-b_h1.npz ap
+r6sca-tg	python carry.py turning-thin-b 1 2 4 6 turning-thin-b_h1.npz ap && python carry.py turning-mid-b 1 2 4 6 turning-mid-b_h1.npz ap
+r6sca-bc	python carry.py ballcar-dense-a 1 2 5 6 ballcar-dense-a_h1.npz ap && python carry.py ballcar-dense-b 1 2 5 6 ballcar-dense-b_h1.npz ap && python carry.py ballcar-dense-c 1 2 5 6 ballcar-dense-c_h1.npz ap && python carry.py ballcar-mid-a 1 2 5 6 ballcar-mid-a_h1.npz ap && python carry.py ballcar-mid-b 1 2 5 6 ballcar-mid-b_h1.npz ap && python carry.py ballcar-mid-c 1 2 5 6 ballcar-mid-c_h1.npz ap && python carry.py ballcar-thin-b 1 2 5 6 ballcar-thin-b_h1.npz ap
+r6sca-bs	python carry.py ballspin-dense-a 1 2 5 6 ballspin-dense-a_h1.npz ap && python carry.py ballspin-dense-b 1 2 5 6 ballspin-dense-b_h1.npz ap && python carry.py ballspin-dense-c 1 2 5 6 ballspin-dense-c_h1.npz ap && python carry.py ballspin-mid-b 1 2 5 6 ballspin-mid-b_h1.npz ap && python carry.py ballspin-thin-b 1 2 5 6 ballspin-thin-b_h1.npz ap
+r6sca-fr72544	python carry.py fresh72544-dense-b 1 2 4 6 fresh72544-dense-b_h1.npz ap && python carry.py fresh72544-dense-c 1 2 4 6 fresh72544-dense-c_h1.npz ap
+r6sca-fr424921	python carry.py fresh424921-dense-b 1 2 4 6 fresh424921-dense-b_h1.npz ap && python carry.py fresh424921-dense-c 1 2 4 6 fresh424921-dense-c_h1.npz ap
+r6sca-fr838100	python carry.py fresh838100-mid-b 1 2 4 6 fresh838100-mid-b_h1.npz ap && python carry.py fresh838100-mid-c 1 2 4 6 fresh838100-mid-c_h1.npz ap
+r6sca-fr872971	python carry.py fresh872971-mid-b 1 2 4 6 fresh872971-mid-b_h1.npz ap && python carry.py fresh872971-mid-c 1 2 4 6 fresh872971-mid-c_h1.npz ap
+r6sca-fr43911	python carry.py fresh43911-thin-b 1 2 4 6 fresh43911-thin-b_h1.npz ap && python carry.py fresh43911-thin-c 1 2 4 6 fresh43911-thin-c_h1.npz ap
+r6sca-fr655276	python carry.py fresh655276-thin-b 1 2 4 6 fresh655276-thin-b_h1.npz ap && python carry.py fresh655276-thin-c 1 2 4 6 fresh655276-thin-c_h1.npz ap
+r6sca-nu1	python nudge.py straight-mid-b 1 12 nudge-straight-mid-b.json && python nudge.py slant-mid-b 1 12 nudge-slant-mid-b.json
+r6sca-nu2	python nudge.py straight-dense-c 1 12 nudge-straight-dense-c.json && python nudge.py slant-dense-c 1 12 nudge-slant-dense-c.json
+r6sca-re	python rest3.py 1 0 64 6 rest_h1_g0.json && python rest3.py 1 1 64 6 rest_h1_g1.json && python rest3.py 1 2 64 6 rest_h1_g2.json
+r6sca-rh	python rest3.py 0.5 0 72 6 rest_h0.5_g0.json && python rest3.py 0.5 1 72 6 rest_h0.5_g1.json && python rest3.py 0.5 2 72 6 rest_h0.5_g2.json
