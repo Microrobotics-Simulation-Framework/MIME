@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-27T20:43:34+00:00, committed before the probe ran: diag probe r6lea-d, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "b8l1": "python l3b.py n=8 L=1 arms=c,s,n",
+   "b8l2": "python l3b.py n=8 L=2 arms=c,s,n",
+   "b12l1": "python l3b.py n=12 L=1 arms=c,s,n",
+   "b12l2": "python l3b.py n=12 L=2 arms=c,s,n",
+   "b16l1": "python l3b.py n=16 L=1 arms=c,s,n",
+   "b16l2": "python l3b.py n=16 L=2 arms=c,s,n",
+   "b24l1": "python l3b.py n=24 L=1 arms=c,s,n",
+   "b24l2": "python l3b.py n=24 L=2 arms=c,s,n",
+   "b8l3": "python l3b.py n=8 L=3 arms=c,s,n",
+   "b12l3": "python l3b.py n=12 L=3 arms=s,n",
+   "tp8": "python l3b.py n=8 L=1 nb_=2 arms=s,n",
+   "tu8_26": "python l3b.py n=8 L=1 ang=26.6 arms=s,n",
+   "tu8_45": "python l3b.py n=8 L=1 ang=45 arms=s,n",
+   "gx8": "python l3b.py n=8 L=1 ang=35 axis=[1,2,3] arms=s,n",
+   "fi8": "python l3b.py n=8 L=1 film_=1 arms=s,n",
+   "g018": "python l3b.py n=8 L=2 gap=.01 arms=s,n",
+   "nt8": "python l3b.py n=8 L=1 tr=0 arms=s,n",
+   "tp16": "python l3b.py n=16 L=1 nb_=2 arms=s,n",
+   "tu16_26": "python l3b.py n=16 L=1 ang=26.6 arms=s,n",
+   "tu16_45": "python l3b.py n=16 L=1 ang=45 arms=s,n",
+   "gx16": "python l3b.py n=16 L=1 ang=35 axis=[1,2,3] arms=s,n",
+   "fi16": "python l3b.py n=16 L=1 film_=1 arms=s,n",
+   "g0116": "python l3b.py n=16 L=2 gap=.01 arms=s,n",
+   "nt16": "python l3b.py n=16 L=1 tr=0 arms=s,n"
+  },
+  "files": [
+   "geo.py",
+   "l3b.py",
+   "qs.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7b657dbfb5e311b11ffdb46f5d3cbea1b7fbfa7751d8708a547688d57db3e607",
+   "seat_commit": "01a524111da132db429130bad0a433fd95beed03",
+   "committed": "2026-12-27T20:43:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
