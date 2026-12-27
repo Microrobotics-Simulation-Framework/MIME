@@ -1,0 +1,88 @@
+{
+ "written": "2026-12-27T22:28:53+00:00, committed before the probe ran: diag probe r6dop-m, 36 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "o0r2n8": "python ac2.py n=8 rot=0 plate=0 ws=2 gh=1e-6 set=open r=2 q=6 mx=400",
+   "o0r3n8": "python ac2.py n=8 rot=0 plate=0 ws=2 gh=1e-6 set=open r=3 q=6 mx=400",
+   "o0r2n12": "python ac2.py n=12 rot=0 plate=0 ws=2 gh=1e-6 set=open r=2 q=6 mx=400",
+   "o0r3n12": "python ac2.py n=12 rot=0 plate=0 ws=2 gh=1e-6 set=open r=3 q=6 mx=400",
+   "o0r2n16": "python ac2.py n=16 rot=0 plate=0 ws=2 gh=1e-6 set=open r=2 q=6 mx=400",
+   "o0r3n16": "python ac2.py n=16 rot=0 plate=0 ws=2 gh=1e-6 set=open r=3 q=6 mx=400",
+   "o0r2n24": "python ac2.py n=24 rot=0 plate=0 ws=2 gh=1e-6 set=open r=2 q=6 mx=400",
+   "o0Gn8": "python ac2.py n=8 rot=0 plate=0 ws=2 gh=1e-6 set=open shapes=cb q=6 mx=400",
+   "o0Gn12": "python ac2.py n=12 rot=0 plate=0 ws=2 gh=1e-6 set=open shapes=cb q=6 mx=400",
+   "a0r2n8": "python ac2.py n=8 rot=0 plate=0 ws=2 gh=1e-6 set=anch r=2 q=6 mx=400",
+   "a0r3n8": "python ac2.py n=8 rot=0 plate=0 ws=2 gh=1e-6 set=anch r=3 q=6 mx=400",
+   "a0r2n12": "python ac2.py n=12 rot=0 plate=0 ws=2 gh=1e-6 set=anch r=2 q=6 mx=400",
+   "a0r3n12": "python ac2.py n=12 rot=0 plate=0 ws=2 gh=1e-6 set=anch r=3 q=6 mx=400",
+   "a0r2n16": "python ac2.py n=16 rot=0 plate=0 ws=2 gh=1e-6 set=anch r=2 q=6 mx=400",
+   "a0r3n16": "python ac2.py n=16 rot=0 plate=0 ws=2 gh=1e-6 set=anch r=3 q=6 mx=400",
+   "a0r2n24": "python ac2.py n=24 rot=0 plate=0 ws=2 gh=1e-6 set=anch r=2 q=6 mx=400",
+   "a0Gn8": "python ac2.py n=8 rot=0 plate=0 ws=2 gh=1e-6 set=anch shapes=cb q=6 mx=400",
+   "a0Gn12": "python ac2.py n=12 rot=0 plate=0 ws=2 gh=1e-6 set=anch shapes=cb q=6 mx=400",
+   "o1r2n8": "python ac2.py n=8 rot=0 plate=1 ws=2 gh=1e-6 set=open r=2 q=6 mx=400",
+   "o1r3n8": "python ac2.py n=8 rot=0 plate=1 ws=2 gh=1e-6 set=open r=3 q=6 mx=400",
+   "o1r2n12": "python ac2.py n=12 rot=0 plate=1 ws=2 gh=1e-6 set=open r=2 q=6 mx=400",
+   "o1r3n12": "python ac2.py n=12 rot=0 plate=1 ws=2 gh=1e-6 set=open r=3 q=6 mx=400",
+   "o1r2n16": "python ac2.py n=16 rot=0 plate=1 ws=2 gh=1e-6 set=open r=2 q=6 mx=400",
+   "o1r3n16": "python ac2.py n=16 rot=0 plate=1 ws=2 gh=1e-6 set=open r=3 q=6 mx=400",
+   "o1r2n24": "python ac2.py n=24 rot=0 plate=1 ws=2 gh=1e-6 set=open r=2 q=6 mx=400",
+   "o1Gn8": "python ac2.py n=8 rot=0 plate=1 ws=2 gh=1e-6 set=open shapes=cb q=6 mx=400",
+   "o1Gn12": "python ac2.py n=12 rot=0 plate=1 ws=2 gh=1e-6 set=open shapes=cb q=6 mx=400",
+   "a1r2n8": "python ac2.py n=8 rot=0 plate=1 ws=2 gh=1e-6 set=anch r=2 q=6 mx=400",
+   "a1r3n8": "python ac2.py n=8 rot=0 plate=1 ws=2 gh=1e-6 set=anch r=3 q=6 mx=400",
+   "a1r2n12": "python ac2.py n=12 rot=0 plate=1 ws=2 gh=1e-6 set=anch r=2 q=6 mx=400",
+   "a1r3n12": "python ac2.py n=12 rot=0 plate=1 ws=2 gh=1e-6 set=anch r=3 q=6 mx=400",
+   "a1r2n16": "python ac2.py n=16 rot=0 plate=1 ws=2 gh=1e-6 set=anch r=2 q=6 mx=400",
+   "a1r3n16": "python ac2.py n=16 rot=0 plate=1 ws=2 gh=1e-6 set=anch r=3 q=6 mx=400",
+   "a1r2n24": "python ac2.py n=24 rot=0 plate=1 ws=2 gh=1e-6 set=anch r=2 q=6 mx=400",
+   "a1Gn8": "python ac2.py n=8 rot=0 plate=1 ws=2 gh=1e-6 set=anch shapes=cb q=6 mx=400",
+   "a1Gn12": "python ac2.py n=12 rot=0 plate=1 ws=2 gh=1e-6 set=anch shapes=cb q=6 mx=400"
+  },
+  "files": [
+   "ac2.py",
+   "path.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "751f0758017a657a3d62ad38d7d05e4702ea79c208169df90ffea531a331da6a",
+   "seat_commit": "d91452c00b439116e4cfea941182a20aa30d65ed",
+   "committed": "2026-12-27T22:28:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
