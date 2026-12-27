@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-27T23:09:56+00:00, committed before the probe ran: diag probe r6mov-c1, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "s4": "python scn.py ballspin-dense-c out steps=10 tag=_n4",
+   "s1": "python scn.py ballspin-dense-c out steps=10 nl=4,1 tag=_n1",
+   "b4": "python scn.py straight-dense-c out steps=8 tag=_n4",
+   "b1": "python scn.py straight-dense-c out steps=8 nl=4,1 tag=_n1",
+   "l4": "python scn.py slant-dense-c out steps=4 tag=_n4",
+   "c4": "python scn.py ballcar-dense-c out steps=6 tag=_n4",
+   "r4": "python go.py out/r4.json room=ball:3,3,3:3 c=4.14,3,4.52 org=0,0,0 k2=0,1,100,10000 look=8"
+  },
+  "files": [
+   "go.py",
+   "kern.py",
+   "mv3.py",
+   "scenes.py",
+   "scn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e326439bc280a899d00b8acb999ebf2c5ff06f6a7ab157e7213d723c5d17a765",
+   "seat_commit": "7dce2e3871a5829b9a3e9443eb700ffd9bccd460",
+   "committed": "2026-12-27T23:09:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
