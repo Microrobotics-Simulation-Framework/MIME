@@ -1,0 +1,17 @@
+[
+ {
+  "path": "fem.py",
+  "sha256_local": "8861dd815d7599a702db51364973a772d01c3a2261b7087c41376b487bab497b",
+  "sha256_copied": "8861dd815d7599a702db51364973a772d01c3a2261b7087c41376b487bab497b"
+ },
+ {
+  "path": "macm.py",
+  "sha256_local": "32e832918ad0b6c14fc8c935bdf2f39ad6c547f3c4e56a099a093edb643b0e2d",
+  "sha256_copied": "32e832918ad0b6c14fc8c935bdf2f39ad6c547f3c4e56a099a093edb643b0e2d"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "5e64ade56348ed6c56547ce927fc9c8c6ffeec2532bb5665c08d75f60ec4a2a4",
+  "sha256_copied": "5e64ade56348ed6c56547ce927fc9c8c6ffeec2532bb5665c08d75f60ec4a2a4"
+ }
+]
