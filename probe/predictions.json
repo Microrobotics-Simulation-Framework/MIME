@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-27T21:13:34+00:00, committed before the probe ran: diag probe r6qud-s1, 21 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "r6w_plate_s1": "python qs2.py n=8,12,16 'phys=[[[3,3,0.1],[5,5,0.6]]]' o=0.137 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_plate_s1": "python qs2.py n=24 'phys=[[[3,3,0.1],[5,5,0.6]]]' o=0.137 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_plate_s3": "python qs2.py n=8,12,16 'phys=[[[3,3,0.1],[5,5,0.6]]]' o=0.35 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_plate_s3": "python qs2.py n=24 'phys=[[[3,3,0.1],[5,5,0.6]]]' o=0.35 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_plate_s7": "python qs2.py n=8,12,16 'phys=[[[3,3,0.1],[5,5,0.6]]]' o=0.71 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_plate_s7": "python qs2.py n=24 'phys=[[[3,3,0.1],[5,5,0.6]]]' o=0.71 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_plate_t": "python qs2.py n=8,12,16 'phys=[[[3,3,0.1],[5,5,0.6]]]' ang=26.565 o=0.137 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_plate_t": "python qs2.py n=24 'phys=[[[3,3,0.1],[5,5,0.6]]]' ang=26.565 o=0.137 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_plate_g": "python qs2.py n=8,12,16 'phys=[[[3,3,0.1],[5,5,0.6]]]' ang=35 'axis=[1,2,3]' o=0.137 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_plate_g": "python qs2.py n=24 'phys=[[[3,3,0.1],[5,5,0.6]]]' ang=35 'axis=[1,2,3]' o=0.137 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_cube_s1": "python qs2.py n=8,12,16 'phys=[[[3,3,0.5],[5,5,2.5]]]' o=0.137 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_cube_s1": "python qs2.py n=24 'phys=[[[3,3,0.5],[5,5,2.5]]]' o=0.137 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_cube_s3": "python qs2.py n=8,12,16 'phys=[[[3,3,0.5],[5,5,2.5]]]' o=0.35 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_cube_s3": "python qs2.py n=24 'phys=[[[3,3,0.5],[5,5,2.5]]]' o=0.35 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_cube_s7": "python qs2.py n=8,12,16 'phys=[[[3,3,0.5],[5,5,2.5]]]' o=0.71 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_cube_s7": "python qs2.py n=24 'phys=[[[3,3,0.5],[5,5,2.5]]]' o=0.71 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_cube_t": "python qs2.py n=8,12,16 'phys=[[[3,3,0.5],[5,5,2.5]]]' ang=26.565 o=0.137 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_cube_t": "python qs2.py n=24 'phys=[[[3,3,0.5],[5,5,2.5]]]' ang=26.565 o=0.137 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_cube_g": "python qs2.py n=8,12,16 'phys=[[[3,3,0.5],[5,5,2.5]]]' ang=35 'axis=[1,2,3]' o=0.137 wall=cut D=1000 ds=3 film=none,elim mode=4 arms=n,c w=3 ws=3",
+   "r6x_cube_g": "python qs2.py n=24 'phys=[[[3,3,0.5],[5,5,2.5]]]' ang=35 'axis=[1,2,3]' o=0.137 wall=cut D=1000 ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300",
+   "r6w_plate_harm": "python qs2.py n=8,12,16,24 'phys=[[[3,3,0.1],[5,5,0.6]]]' o=0.137 wall=harm ds=3 film=elim mode=4 arms=c w=3 ws=3 mx=300"
+  },
+  "files": [
+   "geo2.py",
+   "q3.py",
+   "qs2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1f7f2f8d0bb118cc89d2664cfa3cc665e33f3d587c0356711b45d11729a30053",
+   "seat_commit": "c2d053619c18dc5db86877c38388a9174fbd280d",
+   "committed": "2026-12-27T21:13:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
