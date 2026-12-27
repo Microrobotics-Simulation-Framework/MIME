@@ -1,0 +1,12 @@
+c_edge1	python calm2.py out/c.jsonl kind=edge g=.1 h=1 L=1
+c_edge2	python calm2.py out/c.jsonl kind=edge g=.1 h=1 L=2
+c_edge3	python calm2.py out/c.jsonl kind=edge g=.1 h=1 L=3
+c_gate1	python calm2.py out/c.jsonl kind=gate g=.1 h=1 L=1
+c_gate2	python calm2.py out/c.jsonl kind=gate g=.1 h=1 L=2
+c_gate3	python calm2.py out/c.jsonl kind=gate g=.1 h=1 L=3
+c_pair1	python calm2.py out/c.jsonl kind=pair g=.1 h=1 L=1
+c_pair2	python calm2.py out/c.jsonl kind=pair g=.1 h=1 L=2
+c_pair3	python calm2.py out/c.jsonl kind=pair g=.1 h=1 L=3
+c_chamber1	python calm2.py out/c.jsonl kind=chamber g=.1 h=1 L=1
+c_chamber2	python calm2.py out/c.jsonl kind=chamber g=.1 h=1 L=2
+c_chamber3	python calm2.py out/c.jsonl kind=chamber g=.1 h=1 L=3
