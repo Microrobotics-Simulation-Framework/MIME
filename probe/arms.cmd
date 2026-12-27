@@ -1,0 +1,16 @@
+r6l_nbt32h1	python -W ignore dense.py path o.jsonl case=bt N=32 h=1 fac=lay nq=12 set=LayB
+r6l_nbt64h1	python -W ignore dense.py path o.jsonl case=bt N=64 h=1 fac=lay nq=12 set=LayB
+r6l_nbt128h1	python -W ignore dense.py path o.jsonl case=bt N=128 h=1 fac=lay nq=12 set=LayB
+r6l_nbt64h5	python -W ignore dense.py path o.jsonl case=bt N=64 h=.5 fac=lay nq=12 set=LayB
+r6l_nbx32h1	python -W ignore dense.py path o.jsonl case=bx N=32 h=1 fac=lay nq=12 set=LayB
+r6l_nbx64h1	python -W ignore dense.py path o.jsonl case=bx N=64 h=1 fac=lay nq=12 set=LayB
+r6l_nbx128h1	python -W ignore dense.py path o.jsonl case=bx N=128 h=1 fac=lay nq=12 set=LayB
+r6l_nbx64h5	python -W ignore dense.py path o.jsonl case=bx N=64 h=.5 fac=lay nq=12 set=LayB
+r6l_ndc32h1	python -W ignore dense.py path o.jsonl case=dc N=32 h=1 fac=lay nq=12 set=LayB
+r6l_ndc64h1	python -W ignore dense.py path o.jsonl case=dc N=64 h=1 fac=lay nq=12 set=LayB
+r6l_ndc128h1	python -W ignore dense.py path o.jsonl case=dc N=128 h=1 fac=lay nq=12 set=LayB
+r6l_ndc64h5	python -W ignore dense.py path o.jsonl case=dc N=64 h=.5 fac=lay nq=12 set=LayB
+r6l_ngp32h1	python -W ignore dense.py path o.jsonl case=gp N=32 h=1 fac=lay nq=12 set=LayB
+r6l_ngp64h1	python -W ignore dense.py path o.jsonl case=gp N=64 h=1 fac=lay nq=12 set=LayB
+r6l_ngp128h1	python -W ignore dense.py path o.jsonl case=gp N=128 h=1 fac=lay nq=12 set=LayB
+r6l_ngp64h5	python -W ignore dense.py path o.jsonl case=gp N=64 h=.5 fac=lay nq=12 set=LayB

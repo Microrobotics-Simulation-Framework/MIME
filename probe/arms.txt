@@ -1,0 +1,16 @@
+r6l_nbt32h1
+r6l_nbt64h1
+r6l_nbt128h1
+r6l_nbt64h5
+r6l_nbx32h1
+r6l_nbx64h1
+r6l_nbx128h1
+r6l_nbx64h5
+r6l_ndc32h1
+r6l_ndc64h1
+r6l_ndc128h1
+r6l_ndc64h5
+r6l_ngp32h1
+r6l_ngp64h1
+r6l_ngp128h1
+r6l_ngp64h5
