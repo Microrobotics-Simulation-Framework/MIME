@@ -1,0 +1,386 @@
+"""Kernels: truncated power series (order 3) of the wall potentials of a box, a ball and a room; integration points of a small box cut by a convex body; rows of the discrete problem; values of a solved field."""
+import itertools
+import numpy as np, numba as nb
+
+jit = nb.njit(cache=True, fastmath=True, nogil=True); fun = nb.njit(cache=True, fastmath=True, nogil=True, inline='never')
+EX = [e for o in range(4) for e in itertools.product(range(o, -1, -1), repeat=3) if sum(e) == o]; IM = {e: i for i, e in enumerate(EX)}; E2 = np.array(EX[:10])
+_P = np.array([(i, j, IM[tuple(np.add(a, b))]) for i, a in enumerate(EX) for j, b in enumerate(EX) if sum(a) + sum(b) < 4], np.int64); PR = {n: _P[_P[:, 2] < n] for n in (10, 20)}
+DEG = np.array([sum(e) for e in EX]); P11 = _P[(DEG[_P[:, 0]] > 0) & (DEG[_P[:, 1]] > 0)]; P12 = P11[DEG[P11[:, 1]] > 1]
+DX = [np.array([IM[tuple(np.add(EX[k], np.eye(3, dtype=int)[d]))] for k in range(10)]) for d in range(3)]; DF = [np.array([EX[k][d] + 1. for k in range(10)]) for d in range(3)]
+
+
+@fun
+def _mul(a, b, c, P):
+    for q in range(len(P)):
+        x = a[P[q, 0]]; y = b[P[q, 1]]; z = c[P[q, 2]]
+        for t in range(len(z)): z[t] += x[t] * y[t]
+
+
+def mul(a, b, n=20): c = np.zeros((n, a.shape[1])); _mul(a, b, c, PR[n]); return c
+def comp(a, d, n=20):
+    e = a[:n].copy(); e[0] = 0; r = d[1] * e; r[0] += d[0]; p = e
+    for q in d[2:]: p = mul(p, e, n); r += q * p
+    return r
+def rec(a, n=20): i = 1 / a[0]; return comp(a, [i, -i * i, i ** 3, -i ** 4][:4 if n == 20 else 3], n)
+def lin(X, d, p, sg=1., n=20): r = np.zeros((n, len(X))); r[0] = sg * (X[:, d] - p); r[1 + d] = sg; return r
+def grad(a): return [a[DX[d]] * DF[d][:, None] for d in range(3)]
+
+
+@fun
+def vmul(a, b, c, P, m):
+    c[:, :m] = 0
+    for q in range(len(P)):
+        x, y, z = a[P[q, 0]], b[P[q, 1]], c[P[q, 2]]
+        for t in range(m): z[t] += x[t] * y[t]
+
+
+@fun
+def vcomp(a, f, c, w1, w2, w3, P11, P12, m):
+    w1[0, :m] = 0
+    for k in range(1, 20):
+        for t in range(m): w1[k, t] = a[k, t]
+    vmul(w1, w1, w2, P11, m); vmul(w1, w2, w3, P12, m)
+    for k in range(20):
+        for t in range(m): c[k, t] = f[1, t] * w1[k, t] + f[2, t] * w2[k, t] + f[3, t] * w3[k, t]
+    for t in range(m): c[0, t] += f[0, t]
+
+
+@fun
+def vpow(v, f, m):
+    for t in range(m): i = 1 / v[t]; f[0, t] = i; f[1, t] = -i * i; f[2, t] = i * i * i; f[3, t] = -i * i * i * i
+
+
+@fun
+def boxpot(X, h, R, PR, P11, P12, B, out):
+    """(1 / 2 pi) x surface integral of 1 / distance^3 over the box |x| < h; X in the box's own frame (columns of R), series in room directions"""
+    W = np.zeros((14, 20, B)); x, y, z, r, c, q, u, e, w1, w2, w3, iz, tt, tot = W[0], W[1], W[2], W[3], W[4], W[5], W[6], W[7], W[8], W[9], W[10], W[11], W[12], W[13]; f = np.zeros((4, B)); sq = np.zeros((2, 2, 2, 20, B)); n = np.zeros(B); far = np.zeros(B, np.bool_)
+    for p0 in range(0, len(X), B):
+        m = min(B, len(X) - p0); tot[:] = 0
+        for a in range(2):
+            for b in range(2):
+                for d in range(2):
+                    r[:] = 0
+                    for t in range(m):
+                        for l, s in ((0, a), (1, b), (2, d)):
+                            v = X[p0 + t, l] - (2 * s - 1) * h[l]; r[0, t] += v * v
+                            for k in range(3): r[1 + k, t] += 2 * v * R[k, l]
+                    r[4] = 1; r[7] = 1; r[9] = 1
+                    for t in range(m): i = 1 / r[0, t]; s_ = np.sqrt(i); f[0, t] = s_; f[1, t] = -.5 * s_ * i; f[2, t] = .375 * s_ * i * i; f[3, t] = -.3125 * s_ * i * i * i
+                    vcomp(r, f, sq[a, b, d], w1, w2, w3, P11, P12, m)
+        for d in range(3):
+            a, b = (d + 1) % 3, (d + 2) % 3
+            for sd in range(2):
+                z[:] = 0
+                for t in range(m):
+                    z[0, t] = X[p0 + t, d] - (2 * sd - 1) * h[d]
+                    if abs(z[0, t]) < 1e-13: z[0, t] = 1e-13
+                    for k in range(3): z[1 + k, t] = R[k, d]
+                vpow(z[0], f, m); vcomp(z, f, iz, w1, w2, w3, P11, P12, m); n[:] = 0
+                for su in range(2):
+                    for sv in range(2):
+                        s, g = 2 * su - 1, 2 * sv - 1; x[:] = 0; I = (sd, su, sv) if d == 0 else (sv, sd, su) if d == 1 else (su, sv, sd)
+                        for t in range(m):
+                            v = s * (X[p0 + t, a] - s * h[a]); w = g * (X[p0 + t, b] - g * h[b]); x[0, t] = v * w
+                            for k in range(3): x[1 + k, t] = s * R[k, a] * w + v * g * R[k, b]
+                            j = 4
+                            for k in range(3):
+                                for l in range(k, 3): x[j, t] = s * g * (R[k, a] * R[l, b] + (R[l, a] * R[k, b] if l != k else 0.)); j += 1
+                        vmul(x, sq[I[0], I[1], I[2]], c, PR, m)
+                        for t in range(m):
+                            far[t] = abs(c[0, t]) >= abs(z[0, t]); n[t] += np.sign(c[0, t]) * np.sign(z[0, t]) if far[t] else 0.
+                        for k in range(20):
+                            for t in range(m): y[k, t] = c[k, t] if far[t] else z[k, t]; e[k, t] = z[k, t] if far[t] else c[k, t]
+                        vpow(y[0], f, m); vcomp(y, f, u, w1, w2, w3, P11, P12, m); vmul(e, u, q, PR, m)
+                        for t in range(m):
+                            v = q[0, t]; w = 1 / (1 + v * v)
+                            if not far[t]: f[0, t] = np.arctan(v); f[1, t] = w; f[2, t] = -v * w * w; f[3, t] = (3 * v * v - 1) / 3 * w ** 3
+                            elif abs(v) < .1:
+                                v2 = v * v; g0 = g1 = g2 = g3 = 0.; pw = 1.
+                                for k in range(10):
+                                    cc = (1. if k % 2 == 0 else -1.) / (2 * k + 1); mm = 2 * k; g0 += cc * pw
+                                    if k > 0: g1 += cc * mm * pw; g2 += cc * mm * (mm - 1) / 2 * pw
+                                    if k > 1: g3 += cc * mm * (mm - 1) * (mm - 2) / 6 * pw
+                                    pw *= v2
+                                if abs(v) > 1e-9: f[0, t] = g0; f[1, t] = g1 / v; f[2, t] = g2 / v2; f[3, t] = g3 / (v2 * v)
+                                else: f[0, t] = 1.; f[1, t] = -2 * v / 3; f[2, t] = -1 / 3; f[3, t] = 4 * v / 5
+                            else: a0 = np.arctan(v) / v; a1 = (w - a0) / v; a2 = (-v * w * w - a1) / v; f[0, t] = a0; f[1, t] = a1; f[2, t] = a2; f[3, t] = ((3 * v * v - 1) / 3 * w ** 3 - a2) / v
+                        vcomp(q, f, tt, w1, w2, w3, P11, P12, m); vmul(tt, u, e, PR, m)
+                        for k in range(20):
+                            for t in range(m): tot[k, t] += -e[k, t] if far[t] else e[k, t]
+                for k in range(20):
+                    for t in range(m): tot[k, t] += n[t] * np.pi / 2 * iz[k, t]
+        for k in range(20):
+            for t in range(m): out[k, p0 + t] = tot[k, t] / (2 * np.pi)
+
+
+# ---------------- integration points: nested lines with every break in closed form
+NG = 13
+GX = np.zeros((NG, NG)); GW = np.zeros((NG, NG))
+for _n in range(1, NG): _x, _w = np.polynomial.legendre.leggauss(_n); GX[_n, :_n] = (_x + 1) / 2; GW[_n, :_n] = _w / 2
+
+
+@jit
+def few(n, L, w):
+    """points on a piece of width w of a box of width L: n, less one for each halving, at least 3"""
+    k = n
+    while w < .75 * L and k > 3: w *= 2; k -= 1
+    return k
+
+
+@jit
+def brk(b, m, lo, hi):
+    """sort the breaks b[:m] inside (lo, hi); returns count incl. ends"""
+    k = 1; o = np.empty(m + 2); o[0] = lo
+    c = np.sort(b[:m])
+    for v in c:
+        if v > o[k - 1] + 1e-10 * (hi - lo) and v < hi - 1e-10 * (hi - lo): o[k] = v; k += 1
+    o[k] = hi; return o[:k + 1]
+
+
+@jit
+def cutbox(lo, hi, c, R, H, n, out):
+    """points of the box lo..hi outside the turned box (centre c, axes = columns of R, half widths H). Lines along the axis nearest the normal."""
+    m = (lo + hi) / 2 - c; q = np.zeros(3)
+    for l in range(3):
+        for k in range(3): q[l] += R[k, l] * m[k]
+    j = 0
+    for l in range(3):
+        if abs(q[l]) - H[l] > abs(q[j]) - H[j]: j = l
+    d = 0
+    for k in range(3):
+        if abs(R[k, j]) > abs(R[d, j]) + 1e-9: d = k
+    u = (d + 1) % 3; v = (d + 2) % 3; L = hi - lo; k = 0
+    V = np.empty((8, 3)); Ed = np.empty((12, 2), np.int64); ne = 0
+    for i in range(8):
+        s = (1. if i & 1 else -1., 1. if i & 2 else -1., 1. if i & 4 else -1.)
+        for a in range(3): V[i, a] = c[a] + R[a, 0] * H[0] * s[0] + R[a, 1] * H[1] * s[1] + R[a, 2] * H[2] * s[2]
+        for b in (1, 2, 4):
+            if not i & b: Ed[ne, 0] = i; Ed[ne, 1] = i | b; ne += 1
+    b = np.empty(100); nbk = 0
+    for i in range(8): b[nbk] = V[i, u]; nbk += 1
+    for e in range(12):                                   # edges through the box's faces
+        A = V[Ed[e, 0]]; B = V[Ed[e, 1]]
+        for a in (v, d):
+            for p in (lo[a], hi[a]):
+                if (A[a] - p) * (B[a] - p) < 0: b[nbk] = A[u] + (B[u] - A[u]) * (p - A[a]) / (B[a] - A[a]); nbk += 1
+    for l in range(3):                                    # faces through the box's edges along u
+        for s in (-1., 1.):
+            if abs(R[u, l]) > 1e-12:
+                for p in (lo[v], hi[v]):
+                    for w in (lo[d], hi[d]): b[nbk] = c[u] + (s * H[l] - R[v, l] * (p - c[v]) - R[d, l] * (w - c[d])) / R[u, l]; nbk += 1
+    U = brk(b, nbk, lo[u], hi[u]); x = np.empty(3); bv = np.empty(80)
+    for i in range(len(U) - 1):
+        wu = U[i + 1] - U[i]; nu = few(n, L[u], wu)
+        for iu in range(nu):
+            x[u] = U[i] + wu * GX[nu, iu]; w1 = wu * GW[nu, iu]; nv = 0
+            for e in range(12):
+                A = V[Ed[e, 0]]; B = V[Ed[e, 1]]
+                if (A[u] - x[u]) * (B[u] - x[u]) < 0: bv[nv] = A[v] + (B[v] - A[v]) * (x[u] - A[u]) / (B[u] - A[u]); nv += 1
+            for l in range(3):
+                for s in (-1., 1.):
+                    if abs(R[v, l]) > 1e-12:
+                        for w in (lo[d], hi[d]): bv[nv] = c[v] + (s * H[l] - R[u, l] * (x[u] - c[u]) - R[d, l] * (w - c[d])) / R[v, l]; nv += 1
+            Y = brk(bv, nv, lo[v], hi[v])
+            for j_ in range(len(Y) - 1):
+                wv = Y[j_ + 1] - Y[j_]; nn = few(n, L[v], wv)
+                for iv in range(nn):
+                    x[v] = Y[j_] + wv * GX[nn, iv]; w2 = w1 * wv * GW[nn, iv]; z0 = -1e300; z1 = 1e300        # the body's piece of the line
+                    for l in range(3):
+                        q0 = R[u, l] * (x[u] - c[u]) + R[v, l] * (x[v] - c[v]); r = R[d, l]
+                        if abs(r) < 1e-12:
+                            if abs(q0) >= H[l]: z0 = 1e300; z1 = -1e300
+                        else:
+                            a = (-H[l] - q0) / r; e_ = (H[l] - q0) / r
+                            z0 = max(z0, min(a, e_)); z1 = min(z1, max(a, e_))
+                    z0 += c[d]; z1 += c[d]
+                    if z0 >= z1: P = ((lo[d], hi[d]), (0., 0.))
+                    else: P = ((lo[d], min(hi[d], max(z0, lo[d]))), (max(lo[d], min(z1, hi[d])), hi[d]))
+                    for a, e_ in P:
+                        wd = e_ - a
+                        if wd <= 1e-13 * L[d]: continue
+                        nd = few(n, L[d], wd)
+                        for id_ in range(nd): out[k, u] = x[u]; out[k, v] = x[v]; out[k, d] = a + wd * GX[nd, id_]; out[k, 3] = w2 * wd * GW[nd, id_]; k += 1
+    return k
+
+
+@jit
+def edgedist(p, H):
+    """distance of a point (body frame) from the nearest edge of the box"""
+    m = 1e300
+    for l in range(3):
+        a = max(abs(p[l]) - H[l], 0.); s = a * a
+        for k in range(3):
+            if k != l: s += (abs(p[k]) - H[k]) ** 2
+        m = min(m, s)
+    return np.sqrt(m)
+
+
+@jit
+def boxrule(lo, hi, c, R, H, n, beta, eps, out):
+    """half cells near an edge are halved in each direction until not wider than beta x distance from it, or eps; then cut exactly"""
+    st = np.empty((600, 6)); st[0, :3] = lo; st[0, 3:] = hi; ns = 1; k = 0; W = (hi - lo).max(); rad = np.sqrt((H * H).sum())
+    while ns:
+        ns -= 1; a = st[ns, :3].copy(); b = st[ns, 3:].copy(); L = b - a; m = (a + b) / 2 - c; q = np.zeros(3)
+        for l in range(3):
+            for i in range(3): q[l] += R[i, l] * m[i]
+        Lm = L.max(); ed = edgedist(q, H)
+        if Lm > max(eps, beta * ed) * (1 + 1e-9):
+            sp = np.array([L[0] > .6 * Lm, L[1] > .6 * Lm, L[2] > .6 * Lm])
+            for i in range(8):
+                g = True
+                for l in range(3): st[ns, l] = a[l]; st[ns, 3 + l] = b[l]
+                for l in range(3):
+                    up = (i >> l) & 1
+                    if not sp[l]:
+                        if up: g = False
+                    elif up: st[ns, l] = (a[l] + b[l]) / 2
+                    else: st[ns, 3 + l] = (a[l] + b[l]) / 2
+                if g: ns += 1
+            continue
+        hd = np.sqrt((L * L).sum()) / 2; g = False; inn = True
+        for l in range(3): g = g or abs(q[l]) - H[l] >= hd; inn = inn and abs(q[l]) + hd <= H[l]
+        if inn: continue
+        nn = few(n, W, Lm)
+        if g:
+            for i in range(nn):
+                for j in range(nn):
+                    for l in range(nn): out[k, 0] = a[0] + L[0] * GX[nn, i]; out[k, 1] = a[1] + L[1] * GX[nn, j]; out[k, 2] = a[2] + L[2] * GX[nn, l]; out[k, 3] = L[0] * L[1] * L[2] * GW[nn, i] * GW[nn, j] * GW[nn, l]; k += 1
+        else: k += cutbox(a, b, c, R, H, nn, out[k:])
+    return k
+
+
+@jit
+def ballrule(lo, hi, S, n, out):
+    """points of the box lo..hi outside the ball S[0] and inside the ball S[1] (rows: centre, radius; radius 0 = not there). Lines along the axis nearest the normal of the closer sphere."""
+    m = (lo + hi) / 2; best = 1e300; j = 0; L = hi - lo
+    for s in range(len(S)):
+        if S[s, 3] > 0:
+            r = np.sqrt(((m - S[s, :3]) ** 2).sum())
+            if abs(r - S[s, 3]) < best: best = abs(r - S[s, 3]); j = s
+    d = 0
+    for l in range(3):
+        if abs(m[l] - S[j, l]) > abs(m[d] - S[j, d]) + 1e-9: d = l
+    u = (d + 1) % 3; v = (d + 2) % 3; b = np.empty(80); k = 0; nb_ = 0; x = np.empty(3)
+    for s in range(len(S)):
+        C = S[s]; r2 = C[3] ** 2
+        if C[3] <= 0: continue
+        for p in (lo[d] - C[d], hi[d] - C[d], 0.):
+            for q in (lo[v] - C[v], hi[v] - C[v], 0.):
+                t = r2 - p * p - q * q
+                if t > 0: b[nb_] = C[u] + np.sqrt(t); b[nb_ + 1] = C[u] - np.sqrt(t); nb_ += 2
+    U = brk(b, nb_, lo[u], hi[u]); bv = np.empty(40)
+    for i in range(len(U) - 1):
+        wu = U[i + 1] - U[i]; cu = len(U) > 2; nu = few(n, L[u], wu) + (1 if cu else 0)
+        for iu in range(nu):
+            t = GX[nu, iu]; g = GW[nu, iu]
+            if cu: g *= 6 * t * (1 - t); t = t * t * (3 - 2 * t)          # smooths roots at the breaks
+            x[u] = U[i] + wu * t; w1 = wu * g; nv = 0
+            for s in range(len(S)):
+                C = S[s]; r2 = C[3] ** 2 - (x[u] - C[u]) ** 2
+                if C[3] <= 0: continue
+                for p in (lo[d] - C[d], hi[d] - C[d], 0.):
+                    t = r2 - p * p
+                    if t > 0: bv[nv] = C[v] + np.sqrt(t); bv[nv + 1] = C[v] - np.sqrt(t); nv += 2
+            Y = brk(bv, nv, lo[v], hi[v])
+            for j_ in range(len(Y) - 1):
+                wv = Y[j_ + 1] - Y[j_]; cv = len(Y) > 2; nn = few(n, L[v], wv) + (1 if cv else 0)
+                for iv in range(nn):
+                    t = GX[nn, iv]; g = GW[nn, iv]
+                    if cv: g *= 6 * t * (1 - t); t = t * t * (3 - 2 * t)
+                    x[v] = Y[j_] + wv * t; w2 = w1 * wv * g; a0 = lo[d]; a1 = hi[d]; z0 = 1e300; z1 = -1e300
+                    if S[1, 3] > 0:
+                        t = S[1, 3] ** 2 - (x[u] - S[1, u]) ** 2 - (x[v] - S[1, v]) ** 2
+                        if t <= 0: continue
+                        a0 = max(a0, S[1, d] - np.sqrt(t)); a1 = min(a1, S[1, d] + np.sqrt(t))
+                        if a0 >= a1: continue
+                    if S[0, 3] > 0:
+                        t = S[0, 3] ** 2 - (x[u] - S[0, u]) ** 2 - (x[v] - S[0, v]) ** 2
+                        if t > 0: z0 = S[0, d] - np.sqrt(t); z1 = S[0, d] + np.sqrt(t)
+                    if z0 >= z1: P = ((a0, a1), (0., 0.))
+                    else: P = ((a0, min(a1, max(z0, a0))), (max(a0, min(z1, a1)), a1))
+                    for a, e_ in P:
+                        wd = e_ - a
+                        if wd <= 1e-13 * L[d]: continue
+                        nd = few(n, L[d], wd)
+                        for id_ in range(nd): out[k, u] = x[u]; out[k, v] = x[v]; out[k, d] = a + wd * GX[nd, id_]; out[k, 3] = w2 * wd * GW[nd, id_]; k += 1
+    return k
+
+
+# ---------------- rows
+@jit
+def one_d(x, c, h, T):
+    u = (x - c) / h; a = abs(u); t = min(max((.75 - a) * 2, 0.), 1.); s = -2 * np.sign(u) / h; i = 1. if .25 < a < .75 else 0.
+    T[0, 0] = 3 * t * t - 2 * t ** 3; T[0, 1] = (6 * t - 6 * t * t) * s * i; T[0, 2] = (3 - 6 * t) * 4 / (h * h) * i
+    for e in range(1, T.shape[0]): T[e, 0] = u * T[e - 1, 0]; T[e, 1] = u * T[e - 1, 1] + T[e - 1, 0] / h; T[e, 2] = u * T[e - 1, 2] + T[e - 1, 1] / h
+
+
+@jit
+def prod(f, m, H):
+    """second derivatives (xx xy xz yy yz zz) and gradient of a product"""
+    H[0] = 2 * (f[0] * m[4] + f[4] * m[0] + f[1] * m[1]); H[1] = f[0] * m[5] + f[5] * m[0] + f[1] * m[2] + f[2] * m[1]; H[2] = f[0] * m[6] + f[6] * m[0] + f[1] * m[3] + f[3] * m[1]
+    H[3] = 2 * (f[0] * m[7] + f[7] * m[0] + f[2] * m[2]); H[4] = f[0] * m[8] + f[8] * m[0] + f[2] * m[3] + f[3] * m[2]; H[5] = 2 * (f[0] * m[9] + f[9] * m[0] + f[3] * m[3])
+    H[6] = f[0] * m[1] + f[1] * m[0]; H[7] = f[0] * m[2] + f[2] * m[0]; H[8] = f[0] * m[3] + f[3] * m[0]
+
+
+@jit
+def add(D, c, k, H, w, y):
+    """five strain rows of curl(phi e_k) (2 e : e = sum of squares) and three velocity rows times y"""
+    xx, xy, xz, yy, yz, zz = H[0], H[1], H[2], H[3], H[4], H[5]; q = 1.7320508075688772 * w
+    if k == 0: D[0, c] -= w * yz; D[1, c] += q * yz; D[2, c] += w * xz; D[3, c] -= w * xy; D[4, c] += w * (zz - yy); D[6, c] += y * H[8]; D[7, c] -= y * H[7]
+    elif k == 1: D[0, c] -= w * xz; D[1, c] -= q * xz; D[2, c] -= w * yz; D[3, c] += w * (xx - zz); D[4, c] += w * xy; D[5, c] -= y * H[8]; D[7, c] += y * H[6]
+    else: D[0, c] += 2 * w * xy; D[2, c] += w * (yy - xx); D[3, c] += w * yz; D[4, c] -= w * xz; D[5, c] += y * H[7]; D[6, c] -= y * H[6]
+
+
+@jit
+def rows(X, r, vel, L, F, V, cen, h, sf, se, ve, D, D0):
+    """D (8 n, functions of the cells cen), D0 (8 n, motions of the body)"""
+    n = len(r); T = np.zeros((3, 4, 3)); M = np.empty((20, 10)); H = np.empty(9); f = np.empty(10); ONE = np.zeros(10); ONE[0] = 1.; ns = len(sf); m = 3 * ns + len(ve)
+    for p in range(n):
+        S = D0[8 * p:8 * p + 8]; Q = D[8 * p:8 * p + 8]; y = r[p] * vel
+        for k in range(3):
+            for j in range(L.shape[2]): f[:] = L[:, k, j, p]; prod(f, ONE, H); add(S, j, k, H, r[p], y)
+        for a in range(len(cen)):
+            for d in range(3): one_d(X[p, d], cen[a, d], h, T[d])
+            for e in range(20):
+                for q in range(10): M[e, q] = T[0, ve[e, 0], E2[q, 0]] * T[1, ve[e, 1], E2[q, 1]] * T[2, ve[e, 2], E2[q, 2]]
+            for i in range(ns):
+                for q in range(10): f[q] = F[q, sf[i], p]
+                prod(f, M[se[i]], H)
+                for k in range(3): add(Q, a * m + k * ns + i, k, H, r[p], y)
+            for k in range(3):
+                for q in range(10): f[q] = V[q, k, p]
+                for i in range(len(ve)): prod(f, M[i], H); add(Q, a * m + 3 * ns + i, k, H, r[p], y)
+
+
+@jit
+def values(X, L, F, V, cen, h, sf, se, ve, C, U, G):
+    """G[p] = curl and strain rows of the solved potential: C (cells, functions), U (motions); G (n, 8): velocity 3, strain rows 5"""
+    T = np.zeros((3, 4, 3)); M = np.empty((20, 10)); H = np.empty(9); f = np.empty(10); g = np.empty(10); ONE = np.zeros(10); ONE[0] = 1.; ns = len(sf); Q = np.zeros((8, 1)); nf = F.shape[1]; A = np.empty((nf, 10))
+    for p in range(len(X)):
+        Q[:] = 0
+        for k in range(3):
+            f[:] = 0
+            for j in range(L.shape[2]):
+                for q in range(10): f[q] += L[q, k, j, p] * U[j]
+            prod(f, ONE, H); add(Q, 0, k, H, 1., 1.)
+        for a in range(len(cen)):
+            for d in range(3): one_d(X[p, d], cen[a, d], h, T[d])
+            for e in range(20):
+                for q in range(10): M[e, q] = T[0, ve[e, 0], E2[q, 0]] * T[1, ve[e, 1], E2[q, 1]] * T[2, ve[e, 2], E2[q, 2]]
+            for k in range(3):
+                A[:] = 0
+                for i in range(ns):
+                    c = C[a, k * ns + i]
+                    for q in range(10): A[sf[i], q] += c * M[se[i], q]
+                for j in range(nf):
+                    for q in range(10): f[q] = F[q, j, p]
+                    prod(f, A[j], H); add(Q, 0, k, H, 1., 1.)
+            g[:] = 0
+            for i in range(len(ve)):
+                c = C[a, 3 * ns + i]
+                for q in range(10): g[q] += c * M[i, q]
+            for k in range(3):
+                for q in range(10): f[q] = V[q, k, p]
+                prod(f, g, H); add(Q, 0, k, H, 1., 1.)
+        for q in range(3): G[p, q] = Q[5 + q, 0]
+        for q in range(5): G[p, 3 + q] = Q[q, 0]
