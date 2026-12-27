@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-27T22:18:28+00:00, committed before the probe ran: diag probe r6dop-h, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "stn24": "python ac2.py n=24 rot=0 gh=1e-6 ws=2",
+   "halfn24": "python ac2.py n=24 rot=0 off=.5 gh=1e-6 ws=2",
+   "t45n24": "python ac2.py n=24 rot=45 gh=1e-6 ws=2",
+   "genn24": "python ac2.py n=24 rot=gen gh=1e-6 ws=2",
+   "pstn24": "python ac2.py n=24 rot=0 plate=1 gh=1e-6 ws=2",
+   "p71n24": "python ac2.py n=24 rot=0 off=.71 plate=1 gh=1e-6 ws=2",
+   "p45n24": "python ac2.py n=24 rot=45 plate=1 gh=1e-6 ws=2",
+   "stn32": "python ac2.py n=32 rot=0 gh=1e-6 ws=2",
+   "t26n32": "python ac2.py n=32 rot=26.6 gh=1e-6 ws=2 np=3",
+   "pstn32": "python ac2.py n=32 rot=0 plate=1 gh=1e-6 ws=2",
+   "s16": "python ac2.py n=16 rot=26.6 gh=1e-6 ws=2"
+  },
+  "files": [
+   "ac2.py",
+   "path.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "41c565c4967723759837f0f7c8cd77b8601a0ab39c20f2040b059fe4b2496058",
+   "seat_commit": "555944214b6a3aaf48e1082f895dba4bf14e6fcb",
+   "committed": "2026-12-27T22:17:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
