@@ -1,0 +1,95 @@
+{
+ "written": "2026-12-27T23:59:11+00:00, committed before the probe ran: diag probe r6win-a, 38 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "lf": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=F k2=0,200,40000",
+   "lb1": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1 k2=0,200,40000",
+   "lb15": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1.5 k2=0,200,40000",
+   "lb2": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:2 k2=0,200,40000",
+   "lc1": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=C:1 k2=0,200,40000",
+   "lc2": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=C:2 k2=0,200,40000",
+   "la1": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=A:1 k2=0,200,40000",
+   "la2": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=A:2 k2=0,200,40000",
+   "tf": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=F k2=0,200,40000",
+   "tb1": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1 k2=0,200,40000",
+   "tb15": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1.5 k2=0,200,40000",
+   "tb2": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:2 k2=0,200,40000",
+   "tc1": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=C:1 k2=0,200,40000",
+   "tc2": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=C:2 k2=0,200,40000",
+   "ta1": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=A:1 k2=0,200,40000",
+   "ta2": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=A:2 k2=0,200,40000",
+   "cb1": "python run.py out/r.json room=ball:3,3,3:3 c=3,3,3 kinds=B:1 k2=0,100,10000",
+   "cb2": "python run.py out/r.json room=ball:3,3,3:3 c=3,3,3 kinds=B:2 k2=0,100,10000",
+   "cc1": "python run.py out/r.json room=ball:3,3,3:3 c=3,3,3 kinds=C:1 k2=0,100,10000",
+   "cc2": "python run.py out/r.json room=ball:3,3,3:3 c=3,3,3 kinds=C:2 k2=0,100,10000",
+   "ca2": "python run.py out/r.json room=ball:3,3,3:3 c=3,3,3 kinds=A:2 k2=0,100,10000",
+   "gb1": "python run.py out/r.json room=ball:3,3,3:3 c=3.6,3,3.8 kinds=B:1 k2=0,100,10000",
+   "gb2": "python run.py out/r.json room=ball:3,3,3:3 c=3.6,3,3.8 kinds=B:2 k2=0,100,10000",
+   "gc1": "python run.py out/r.json room=ball:3,3,3:3 c=3.6,3,3.8 kinds=C:1 k2=0,100,10000",
+   "gc2": "python run.py out/r.json room=ball:3,3,3:3 c=3.6,3,3.8 kinds=C:2 k2=0,100,10000",
+   "ga2": "python run.py out/r.json room=ball:3,3,3:3 c=3.6,3,3.8 kinds=A:2 k2=0,100,10000",
+   "eb1": "python run.py out/r.json room=ball:3,3,3:3 c=4.14,3,4.52 kinds=B:1 k2=0,100,10000",
+   "eb2": "python run.py out/r.json room=ball:3,3,3:3 c=4.14,3,4.52 kinds=B:2 k2=0,100,10000",
+   "ec1": "python run.py out/r.json room=ball:3,3,3:3 c=4.14,3,4.52 kinds=C:1 k2=0,100,10000",
+   "ec2": "python run.py out/r.json room=ball:3,3,3:3 c=4.14,3,4.52 kinds=C:2 k2=0,100,10000",
+   "ea2": "python run.py out/r.json room=ball:3,3,3:3 c=4.14,3,4.52 kinds=A:2 k2=0,100,10000",
+   "wb1": "python run.py out/r.json room=ball:5,5,5:5 c=5,5,5 kinds=B:1 k2=0,100,10000",
+   "wb2": "python run.py out/r.json room=ball:5,5,5:5 c=5,5,5 kinds=B:2 k2=0,100,10000",
+   "wc1": "python run.py out/r.json room=ball:5,5,5:5 c=5,5,5 kinds=C:1 k2=0,100,10000",
+   "wc2": "python run.py out/r.json room=ball:5,5,5:5 c=5,5,5 kinds=C:2 k2=0,100,10000",
+   "lb2n9": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:2 k2=0 n=9",
+   "tb2n9": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:2 k2=0 n=9",
+   "lb2n4": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:2 k2=0 n=4"
+  },
+  "files": [
+   "kern.py",
+   "run.py",
+   "scenes.py",
+   "win3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8135f304d49a16d98b5b5d2f6e936e07e08a21a363e0ac8d54ee73abe80ad5f0",
+   "seat_commit": "2fe3b292dadcd792475eae95035da31d87fff8c4",
+   "committed": "2026-12-27T23:44:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
