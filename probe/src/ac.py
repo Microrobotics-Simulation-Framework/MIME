@@ -1,0 +1,299 @@
+"""Anchored chain: small 3-D matrix and solver test. Units: lattice cell = 1; room side n cells.
+A = chi a - sum_b psi_b grad H_b ; psi_b(x) = sum_k rho_k(x) [phi_k + line integral of a from y_k to x (along the axes)].
+set=anch (new), open (chi a and phi only), closed (psi_b = free lattice scalar)."""
+import sys,time,json,numpy as np,scipy.sparse as sp,scipy.linalg as sl
+from math import comb
+from multiprocessing import Pool
+np.seterr(all='ignore')
+# ---- jets: last axis 10 = value, d1 d2 d3, 11 22 33 12 13 23
+HI=np.array([[4,7,8],[7,5,9],[8,9,6]]); PA=[(0,0),(1,1),(2,2),(0,1),(0,2),(1,2)]
+def jm(a,b):
+    o=np.empty(np.broadcast_shapes(a.shape,b.shape)); a0=a[...,0];b0=b[...,0]
+    o[...,0]=a0*b0
+    for i in range(3): o[...,1+i]=a0*b[...,1+i]+a[...,1+i]*b0
+    for q,(i,j) in enumerate(PA): o[...,4+q]=a0*b[...,4+q]+b0*a[...,4+q]+a[...,1+i]*b[...,1+j]+a[...,1+j]*b[...,1+i]
+    return o
+def jc(f0,f1,f2,a):
+    o=np.empty(a.shape); o[...,0]=f0
+    for i in range(3): o[...,1+i]=f1*a[...,1+i]
+    for q,(i,j) in enumerate(PA): o[...,4+q]=f1*a[...,4+q]+f2*a[...,1+i]*a[...,1+j]
+    return o
+def j1(f,ax):  # f (...,3)=value,first,second of a function of one coordinate
+    o=np.zeros(f.shape[:-1]+(10,)); o[...,0]=f[...,0];o[...,1+ax]=f[...,1];o[...,4+ax]=f[...,2]; return o
+def jrot(a,Q):  # derivatives in xi -> in x = Q xi
+    o=np.empty(a.shape);o[...,0]=a[...,0]; o[...,1:4]=a[...,1:4]@Q.T
+    H=a[...,4:][...,[[0,3,4],[3,1,5],[4,5,2]]]; H=np.einsum('ia,...ab,jb->...ij',Q,H,Q)
+    for q,(i,j) in enumerate(PA): o[...,4+q]=H[...,i,j]
+    return o
+def bs(p,x):   # cardinal spline of degree p, support [0,p+1]
+    if p==0: return ((x>=0)&(x<1)).astype(float)
+    return (x*bs(p-1,x)+(p+1-x)*bs(p-1,x-1))/p
+def bs3(p,x):
+    d1=bs(p-1,x)-bs(p-1,x-1) if p>=1 else 0*x
+    d2=bs(p-2,x)-2*bs(p-2,x-1)+bs(p-2,x-2) if p>=2 else 0*x
+    return np.stack([bs(p,x),d1,d2],-1)
+class G: pass
+def setup(o):
+    g=G(); g.o=o; n=g.n=o['n']; g.r=o['r']; g.D=float(o['D'])
+    rot=o['rot']; c=np.cos;s=np.sin
+    Rz=lambda t:np.array([[c(t),-s(t),0],[s(t),c(t),0],[0,0,1.]])
+    if rot=='gen':
+        ax=np.array([1,2,3.])/14**.5;t=np.radians(35);K=np.array([[0,-ax[2],ax[1]],[ax[2],0,-ax[0]],[-ax[1],ax[0],0]]);g.Q=np.eye(3)+s(t)*K+(1-c(t))*K@K
+    else: g.Q=Rz(np.arctan(.5) if float(rot)==26.6 else np.radians(float(rot)))
+    g.off=np.array([1.,1.,1.])*float(o['off'])
+    u=n/4.; g.plates=[]
+    if o['plate']:
+        gp=float(o['gap']); g.plates=[(np.array([1.5,1.5,gp])*u,np.array([2.5,2.5,gp+.5])*u)]
+    # wall anchors: the room
+    k=np.arange(-1,n+2); K=np.stack(np.meshgrid(k,k,k,indexing='ij'),-1).reshape(-1,3)
+    F=np.clip(K,0,n); inside=((F>0)&(F<n)).all(1); d=np.concatenate([F,n-F],1).astype(float); m=d.argmin(1)
+    Fi=F.copy(); idx=np.arange(len(F)); Fi[idx,m%3]=np.where(m<3,0,n); F=np.where(inside[:,None],Fi,F)
+    uq,inv=np.unique(F,axis=0,return_inverse=True); g.ry=uq.astype(float); g.rmap=inv.reshape(n+3,n+3,n+3)
+    g.nr=len(uq); g.py=[]; g.pm=[]; tot=g.nr
+    for lo,hi in g.plates:
+        L=hi-lo; m=[max(1,int(round(L[0]))),max(1,int(round(L[1])))]; st=[L[0]/m[0],L[1]/m[1]]
+        a=lo[0]+st[0]*np.arange(m[0]+1);b=lo[1]+st[1]*np.arange(m[1]+1)
+        y=np.stack(np.meshgrid(a,b,[lo[2],hi[2]],indexing='ij'),-1).reshape(-1,3); g.py.append(y);g.pm.append((m,st,tot)); tot+=len(y)
+    g.nphi=tot; g.nb=1+len(g.plates)
+    # lattice index range
+    C=np.array([[a,b,c_] for a in(0,n) for b in(0,n) for c_ in(0,n)],float)@g.Q.T+g.off
+    g.lo=np.floor(C.min(0)).astype(int)-g.r-2; g.sh=np.ceil(C.max(0)).astype(int)+3-g.lo; g.na1=int(np.prod(g.sh))
+    return g
+def dist(g,xi):
+    n=g.n; J=np.zeros(xi.shape[:1]+(10,)); 
+    for i in range(3):
+        for s,f in((1,xi[:,i]),(-1,n-xi[:,i])):
+            J+=j1(np.stack([f**-2,-2*s*f**-3,6*f**-4],-1),i)
+    v=J[:,0]; out=[jc(v**-.5,-.5*v**-1.5,.75*v**-2.5,J)]
+    for lo,hi in g.plates:
+        q=np.where(xi>hi,xi-hi,np.where(xi<lo,xi-lo,0.)); d=np.sqrt((q**2).sum(1)); o=np.zeros_like(J); o[:,0]=d; o[:,1:4]=q/d[:,None]
+        for t,(i,j) in enumerate(PA): o[:,4+t]=((i==j)*(q[:,i]!=0)-q[:,i]*q[:,j]/d**2)/d
+        out.append(o)
+    return out
+def shares(g,xi):
+    D=g.D; ds=dist(g,xi); ws=[]
+    for d in ds:
+        v=d[:,0]
+        if D>1e5: f=(1/v,-v**-2,2*v**-3)
+        else:
+            on=v<D; f=(np.where(on,1/v-2/D+v/D**2,0),np.where(on,-v**-2+1/D**2,0),np.where(on,2*v**-3,0))
+        ws.append(jc(*f,d))
+    S=sum(ws).copy(); S[:,0]+=1/D; v=S[:,0]; I=jc(1/v,-v**-2,2*v**-3,S); Hs=[]
+    for w in ws:
+        s=jm(w,I); v=s[:,0]; Hs.append(jc(3*v**2-2*v**3,6*v-6*v**2,6-12*v,s))
+    chi=-sum(Hs); chi[:,0]+=1
+    return chi,Hs
+def rho(g,b,xi):   # -> ids, jets (Nq,K,10)
+    if b==0:
+        k0=np.floor(xi-1).astype(int); lo=k0.min(0);hi=k0.max(0)+3; lo=np.maximum(lo,-1);hi=np.minimum(hi,g.n+1)
+        f=[bs3(2,xi[:,i,None]-np.arange(lo[i],hi[i]+1)+1.5) for i in range(3)]
+        J=jm(jm(j1(f[0],0)[:,:,None,None],j1(f[1],1)[:,None,:,None]),j1(f[2],2)[:,None,None,:])
+        ids=g.rmap[lo[0]+1:hi[0]+2,lo[1]+1:hi[1]+2,lo[2]+1:hi[2]+2].ravel(); J=J.reshape(len(xi),-1,10); Y=g.ry
+        base=0
+    else:
+        (lo,hi),(m,st,base)=g.plates[b-1],g.pm[b-1]; fs=[];ix=[]
+        for i in range(2):
+            z=(xi[:,i]-lo[i])/st[i]; k=np.arange(int(np.floor(z.min()))-1,int(np.ceil(z.max()))+2)
+            f=bs3(2,z[:,None]-k+1.5); f[...,1]/=st[i];f[...,2]/=st[i]**2; fs.append(j1(f,i)); ix.append(np.clip(k,0,m[i]))
+        T=hi[2]-lo[2]; t=np.clip((xi[:,2]-lo[2])/T,0,1); q=np.stack([t**3*(10-15*t+6*t*t),30*t*t*(1-t)**2/T,60*t*(1-t)*(1-2*t)/T**2],-1); c=-q;c=c.copy();c[...,0]+=1
+        fs.append(j1(np.stack([c,q],1),2)); ix.append(np.array([0,1]))
+        J=jm(jm(fs[0][:,:,None,None],fs[1][:,None,:,None]),fs[2][:,None,None,:]).reshape(len(xi),-1,10)
+        I=np.meshgrid(*ix,indexing='ij'); ids=((I[0]*(m[1]+1)+I[1])*2+I[2]).ravel(); Y=g.py[b-1]
+    u,inv=np.unique(ids,return_inverse=True); O=np.zeros((len(xi),len(u),10)); 
+    for a in range(len(ids)): O[:,inv[a]]+=J[:,a]
+    keep=np.abs(O).max((0,2))>0; u=u[keep]
+    return base+u,O[:,keep],Y[u]
+EPS=np.zeros((3,3,3)); 
+for a,b,c in((0,1,2),(1,2,0),(2,0,1)): EPS[a,b,c]=1;EPS[a,c,b]=-1
+def loads(X,g):
+    n=g.n; xi=(X-g.off)@g.Q/n*np.pi; x,y,z=xi.T; f=[]
+    f.append([np.sin(y)*np.cos(z),0*x,0*x]);f.append([np.sin(2*z),np.cos(x)*np.sin(z),np.sin(y)]);f.append([y*z,-x*z*np.cos(y),x*x*y])
+    f.append([np.sin(3*y),np.sin(3*z),np.sin(2*x)])
+    return np.array(f)@g.Q.T if False else np.einsum('ij,fjq->fiq',g.Q,np.array(f))
+def prim(r,x,lo,hi): # P_i = sum_{j>=i} B_j over i in lo..hi ; value, first, second
+    c=int(np.floor(x.max()))+1; top=max(hi,c); j=np.arange(lo,top+1); B=bs3(r,x[...,None]-j); P=np.cumsum(B[...,::-1,:],-2)[...,::-1,:]; return P[...,:hi-lo+1,:]
+def cell(args):
+    g,c,X,W=args; r=g.r; kind=g.o['set']; xi=(X-g.off)@g.Q; Nq=len(X)
+    chi,Hs=shares(g,xi); chi=jrot(chi,g.Q); Hs=[jrot(h,g.Q) for h in Hs]
+    act=[b for b in range(g.nb) if np.abs(Hs[b][:,1:]).max()>0]; R=[]
+    lo=c-r;hi=c.copy()
+    for b in act:
+        ids,J,Y=rho(g,b,xi); Y=Y@g.Q.T+g.off; R.append((b,ids,jrot(J,g.Q),Y))
+        if kind=='anch': fy=np.floor(Y).astype(int); lo=np.minimum(lo,fy.min(0)-r); hi=np.maximum(hi,fy.max(0))
+    nw=hi-lo+1; I=[np.arange(lo[i],hi[i]+1) for i in range(3)]
+    B=[j1(bs3(r,X[:,i,None]-I[i]),i) for i in range(3)]; M=[j1(bs3(r-1,X[:,i,None]-I[i]),i) for i in range(3)]
+    nf=int(np.prod(nw)); V=np.zeros((Nq,3,3*nf));T=np.zeros((Nq,3,3,3*nf))   # v_i ; d_l v_i
+    for k in range(3):
+        f=[M[i] if i==k else B[i] for i in range(3)]
+        J=jm(jm(jm(chi[:,None,None,None],f[0][:,:,None,None]),f[1][:,None,:,None]),f[2][:,None,None,:]).reshape(Nq,nf,10)
+        s=slice(k*nf,(k+1)*nf)
+        for i in range(3):
+            for j in range(3):
+                e=EPS[i,j,k]
+                if e:
+                    V[:,i,s]+=e*J[...,1+j]
+                    for l in range(3): T[:,l,i,s]+=e*J[...,HI[l,j]]
+    def addpsi(P,H,V,T): # P (Nq,m,10)
+        for i in range(3):
+            for j in range(3):
+                for k in range(3):
+                    e=EPS[i,j,k]
+                    if e:
+                        V[:,i]-=e*P[...,1+j]*H[:,1+k,None]
+                        for l in range(3): T[:,l,i]-=e*(P[...,HI[l,j]]*H[:,1+k,None]+P[...,1+j]*H[:,HI[l,k],None])
+    phc=[];Vp=[];Tp=[]
+    for b,ids,J,Y in R:
+        H=Hs[b]
+        if kind=='anch':
+            By=[bs(r,Y[:,i,None]-I[i]) for i in range(3)]; Py=[prim(r,Y[:,i],lo[i],hi[i])[...,0] for i in range(3)]
+            Px=[j1(prim(r,X[:,i],lo[i],hi[i]),i) for i in range(3)]
+            ct=lambda t:np.einsum('qkj,k...->q...j',J,t,optimize=True)
+            P=np.zeros((Nq,3)+tuple(nw)+(10,))
+            U=ct(np.einsum('ka,kb,kc->kabc',Py[0],By[1],By[2])); U1=ct(np.einsum('kb,kc->kbc',By[1],By[2]))
+            P[:,0]=jm(Px[0][:,:,None,None],U1[:,None])-U
+            U=ct(np.einsum('kb,kc->kbc',Py[1],By[2])); U1=ct(By[2])
+            P[:,1]=jm(B[0][:,:,None,None],(jm(Px[1][:,:,None],U1[:,None])-U)[:,None])
+            U=ct(Py[2]); P[:,2]=jm(jm(B[0][:,:,None],B[1][:,None,:])[:,:,:,None],(Px[2]-U)[:,None,None])
+            addpsi(P.reshape(Nq,-1,10),H,V,T)
+        if kind!='closed':
+            m=len(ids);v=np.zeros((Nq,3,m));t=np.zeros((Nq,3,3,m)); addpsi(J,H,v,t); phc.append(ids);Vp.append(v);Tp.append(t)
+        else:
+            f=[j1(bs3(r,X[:,i,None]-I[i]),i) for i in range(3)]
+            P=jm(jm(f[0][:,:,None,None],f[1][:,None,:,None]),f[2][:,None,None,:]).reshape(Nq,nf,10)
+            v=np.zeros((Nq,3,nf));t=np.zeros((Nq,3,3,nf)); addpsi(P,H,v,t)
+            a=np.ravel_multi_index(np.meshgrid(*[I[i]-g.lo[i] for i in range(3)],indexing='ij'),g.sh).ravel(); phc.append(a);Vp.append(v);Tp.append(t)
+    a=np.ravel_multi_index(np.meshgrid(*[I[i]-g.lo[i] for i in range(3)],indexing='ij'),g.sh).ravel()
+    ga=np.concatenate([a+k*g.na1 for k in range(3)]); 
+    if phc: ga=np.concatenate([ga]+[3*g.na1+p for p in phc]); V=np.concatenate([V]+Vp,-1);T=np.concatenate([T]+Tp,-1)
+    T=T.reshape(9*Nq,-1); nz=np.abs(T).max(0)>0; ga=ga[nz]; T=T[:,nz]*np.repeat(np.sqrt(W),9)[:,None]
+    F=np.einsum('fiq,qim,q->mf',loads(X,g),V[:,:,nz],W)
+    return ga,T,F
+def job(a):
+    g,L=a; N=3*g.na1+(g.na1 if g.o['set']=='closed' else g.nphi); K=sp.csr_matrix((N,N)); b=np.zeros((N,4)); r=[];c=[];v=[];cnt=0
+    for x in L:
+        ga,T,F=cell((g,)+x); np.add.at(b,ga,F); m=len(ga); A=T.T@T; r.append(np.repeat(ga,m));c.append(np.tile(ga,m));v.append(A.ravel()); cnt+=m*m
+        if cnt>1.2e7: K=K+sp.csr_matrix((np.concatenate(v),(np.concatenate(r),np.concatenate(c))),shape=(N,N)); r=[];c=[];v=[];cnt=0
+    if cnt: K=K+sp.csr_matrix((np.concatenate(v),(np.concatenate(r),np.concatenate(c))),shape=(N,N))
+    return K,b
+def quad(g):
+    n=g.n; q=g.o['q']; x,w=np.polynomial.legendre.leggauss(q); ax=[]
+    for i in range(3):
+        br={0.,float(n)}; [br.update((lo[i],hi[i])) for lo,hi in g.plates]
+        if np.allclose(g.Q,np.eye(3)): br.update([k-g.off[i] for k in range(0,n+2) if 0<k-g.off[i]<n])
+        br=sorted(br); P=[];Wt=[]
+        for a,b in zip(br[:-1],br[1:]):
+            if b-a<1e-12: continue
+            m=max(1,int(np.ceil((b-a)-1e-9))); h=(b-a)/m
+            for j in range(m): P.append(a+h*(j+(x+1)/2));Wt.append(w*h/2)
+        ax.append((np.concatenate(P),np.concatenate(Wt)))
+    xi=np.stack(np.meshgrid(*[a[0] for a in ax],indexing='ij'),-1).reshape(-1,3); W=np.einsum('i,j,k->ijk',*[a[1] for a in ax]).ravel()
+    for lo,hi in g.plates: ok=~((xi>lo)&(xi<hi)).all(1); xi=xi[ok];W=W[ok]
+    X=xi@g.Q.T+g.off; c=np.floor(X).astype(int); u,inv=np.unique(c,axis=0,return_inverse=True); inv=inv.ravel(); od=np.argsort(inv,kind='stable'); sp_=np.split(od,np.cumsum(np.bincount(inv))[:-1])
+    return [(u[i],X[s],W[s]) for i,s in enumerate(sp_)],len(X)
+def assemble(g,np_):
+    L,nq=quad(g); rng=np.random.default_rng(0); od=rng.permutation(len(L)); ch=[(g,[L[i] for i in od[j::np_]]) for j in range(np_)]
+    if np_==1: res=[job(ch[0])]
+    else:
+        with Pool(np_) as p: res=p.map(job,ch)
+    return sum(r[0] for r in res).tocsr(),sum(r[1] for r in res),nq
+# ---- solver
+def prol(g,sh,lo,k):   # coarse -> fine for component k on box (lo,sh); returns P, new lo, sh
+    lc=np.floor_divide(lo-g.r-1,2); hc=np.floor_divide(lo+sh-1,2); sc=hc-lc+1; Ps=[]
+    for i in range(3):
+        p=g.r-1 if i==k else g.r; r=[];c=[];v=[]
+        for I in range(sc[i]):
+            for q in range(p+2):
+                f=2*(I+lc[i])+q-lo[i]
+                if 0<=f<sh[i]: r.append(f);c.append(I);v.append(2.**-p*comb(p+1,q))
+        Ps.append(sp.csr_matrix((v,(r,c)),shape=(sh[i],sc[i])))
+    return sp.kron(sp.kron(Ps[0],Ps[1]),Ps[2]).tocsr(),lc,sc
+def patches(sh,w,ok):  # list of index arrays (np,size), -1 = absent; w vertices wide, all edges of those vertices
+    na=int(np.prod(sh)); pos=np.stack(np.meshgrid(*[np.arange(-w+1,s) for s in sh],indexing='ij'),-1).reshape(-1,3); out=[]
+    for k in range(3):
+        o=np.stack(np.meshgrid(*[np.arange(w+(i==k)) for i in range(3)],indexing='ij'),-1).reshape(-1,3)
+        q=pos[:,None]+o[None]; good=((q>=0)&(q<sh)).all(-1); id_=np.where(good,((q[...,0]*sh[1]+q[...,1])*sh[2]+q[...,2])+k*na,-1); out.append(id_)
+    P=np.concatenate(out,1); P=np.where((P>=0)&ok[np.maximum(P,0)],P,-1); P=P[(P>=0).any(1)]; return P
+def schwarz(K,Y,P,cut):
+    n=K.shape[0]; s=P.shape[1]; K=K.tocsr(); K.sort_indices(); R=[];C=[];V=[]; bt=max(1,int(4e6//(s*s))); low=[]
+    for a in range(0,len(P),bt):
+        p=P[a:a+bt]; q=np.maximum(p,0); I=np.repeat(q[:,:,None],s,2);J=np.repeat(q[:,None,:],s,1); m=(p>=0); mm=m[:,:,None]&m[:,None,:]
+        A=np.asarray(K[I.ravel(),J.ravel()]).reshape(I.shape)*mm; dg0=np.einsum('pii->pi',A).copy()
+        if Y is not None: y=Y.get(q)*m[:,:,None]; A=A-y@y.transpose(0,2,1)
+        d=np.where(dg0>0,dg0,1)**-.5; A=A*d[:,:,None]*d[:,None,:]; e,U=np.linalg.eigh(A); em=e[:,-1:]; inv=np.where(e>cut*np.maximum(em,1e-3),1/np.where(e>0,e,1),0)
+        Z=(U*inv[:,None,:])@U.transpose(0,2,1)*d[:,:,None]*d[:,None,:]*mm
+        z=Z.ravel()!=0; R.append(I.ravel()[z]);C.append(J.ravel()[z]);V.append(Z.ravel()[z])
+        if sum(map(len,R))>2e7: M=sp.csr_matrix((np.concatenate(V),(np.concatenate(R),np.concatenate(C))),shape=(n,n)); M=M.tocoo(); R=[M.row];C=[M.col];V=[M.data]
+    return sp.csr_matrix((np.concatenate(V),(np.concatenate(R),np.concatenate(C))),shape=(n,n))
+class LR:  # tall matrix kept only where it is not zero
+    def __init__(s,n,rows,D): s.n=n;s.rows=rows;s.D=D;s.map=np.full(n+1,len(rows));s.map[rows]=np.arange(len(rows));s.E=np.vstack([D,np.zeros((1,D.shape[1]))])
+    def dot(s,v): o=np.zeros((s.n,)+v.shape[1:]);o[s.rows]=s.D@v;return o
+    def tdot(s,x): return s.D.T@x[s.rows]
+    def get(s,q): return s.E[s.map[q]]
+    def coarse(s,P): Q=P.T.tocsr()[:,s.rows]; r=np.where(np.diff(Q.indptr)>0)[0]; return LR(P.shape[1],r,Q[r]@s.D)
+def cg(A,M,b,tol,mx,hist=None):
+    x=0*b;r=b.copy();z=M(r);p=z;rz=r@z;E=[0.];al=[];be=[];r0=rz
+    for i in range(mx):
+        q=A(p);a=rz/(p@q);x=x+a*p;r=r-a*q;E.append(E[-1]+a*rz);z=M(r);rn=r@z;al.append(a)
+        if rn<tol*r0 or rn<=0 or not np.isfinite(rn): break
+        if a<0: E.pop();al.pop();break
+        if hist is not None: hist.append(rn/r0)
+        be.append(rn/rz);p=z+be[-1]*p;rz=rn
+    m=len(al);T=np.zeros((m,m))
+    for i in range(m):
+        T[i,i]=1/al[i]+(be[i-1]/al[i-1] if i else 0)
+        if i: T[i,i-1]=T[i-1,i]=np.sqrt(be[i-1])/al[i-1]
+    ev=np.linalg.eigvalsh(T); E=np.array(E); er=1-E/E[-1]; f=lambda t:int(np.argmax(er<t)); return x,(f(1e-2),f(1e-4),f(1e-8)),m,ev,E[-1]
+def run(o):
+    t0=time.time(); g=setup(o); K,b,nq=o['pre'] if 'pre' in o else assemble(g,o['np']); t1=time.time(); na=3*g.na1
+    dg=K.diagonal(); mx=dg.max(); ok=dg>1e-20*mx
+    # exact kernel check: random lattice scalar q -> (grad q, q(y))
+    rec=dict(o); 
+    if o['set'] in('anch','closed'):
+        rng=np.random.default_rng(1); S=g.sh; q=np.zeros(S); q[1:-2,1:-2,1:-2]=rng.standard_normal(tuple(S-3)); u=[]
+        for k in range(3): u.append((q-np.roll(q,1,k)).ravel())   # d B_i = M_i - M_{i+1}
+        if o['set']=='closed': u.append(q.ravel())
+        else:
+            Y=np.concatenate([g.ry]+g.py)@g.Q.T+g.off; f=[bs(g.r,Y[:,i,None]-np.arange(S[i])-g.lo[i]) for i in range(3)]; u.append(np.einsum('ka,kb,kc,abc->k',*f,q))
+        u=np.concatenate(u); w=rng.standard_normal(len(u)); rec['kernel']=float((u@(K@u))/(u**2@K.diagonal())); rec['kernel_ctl']=float((w@(K@w))/(w**2@K.diagonal()))
+    Kaa=K[:na,:na].tocsr(); Kpp=K[na:,na:]; Cc=K[:na,na:].tocsr(); b1=b[:na].copy()
+    if o['set']=='closed': raise SystemExit('closed: only the kernel check')
+    kp=np.where(Kpp.diagonal()>1e-20*mx)[0]; Kp=Kpp[kp][:,kp].toarray(); d=np.diag(Kp)**-.5; e,U=np.linalg.eigh(Kp*d[:,None]*d); z=e>o['pcut']; L=(d[:,None]*U[:,z])*e[z]**-.5
+    Cp=Cc[:,kp]; rw=np.where(np.diff(Cp.indptr)>0)[0]; Y=LR(na,rw,Cp[rw]@L); bp=L.T@b[na:][kp]; b1=b1-Y.dot(bp); rec.update(nphi=len(kp),phinull=int((~z).sum()),phimin=float(e[z][0]))
+    S=lambda x:Kaa@x-Y.dot(Y.tdot(x))
+    # levels
+    lev=[(Kaa,Y,np.array(g.sh),np.array(g.lo),None,ok[:na])]; cyc=[]
+    while len(lev[-1][5])and lev[-1][5].sum()>o['nc'] and len(lev)<6:
+        k,y,sh,lo,_,_=lev[-1]; r=[prol(g,sh,lo,i) for i in range(3)]; P=sp.block_diag([x[0] for x in r]).tocsr(); kc=(P.T@k@P).tocsr(); dd=kc.diagonal(); lev.append((kc,y.coarse(P),r[0][2],r[0][1],P,dd>1e-20*dd.max()))
+    Zs=[schwarz(l[0],l[1],patches(l[2],o['w'],l[5]),o['cut']) for l in lev[:-1]]
+    l=lev[-1]; id_=np.where(l[5])[0]; A=l[0][id_][:,id_].toarray()-(lambda t:t@t.T)(l[1].get(id_)); d=l[0].diagonal()[id_]**-.5; e,U=np.linalg.eigh(A*d[:,None]*d); z=e>o['cut']*e[-1]; Lc=(d[:,None]*U[:,z])*e[z]**-.5
+    rec['coarse']=[int(len(id_)),int((~z).sum()),float(e[z][0])]
+    def low(r,i):  # added levels from i on
+        if i==len(Zs): x=0*r; x[id_]=Lc@(Lc.T@r[id_]); return x
+        x=Zs[i]@r; P=lev[i+1][4]; return x+P@low(P.T@r,i+1)
+    add=lambda r:low(r,0)
+    P1=lev[1][4] if len(lev)>1 else None
+    # finest patches damped so that the cycle stays positive
+    def top(M):
+        x=np.random.default_rng(2).standard_normal(na)*ok[:na]; x=M(S(x))
+        for _ in range(12): x=M(S(x)); nr=np.linalg.norm(x); x/=nr
+        return nr
+    t2=time.time(); rec.update(na=int(ok[:na].sum()),nq=nq,nnz=int(Kaa.nnz),nnzpre=int(sum(z.nnz for z in Zs)),nnzC=int(Cc.nnz),levels=len(lev),t_asm=round(t1-t0,1),t_set=round(t2-t1,1))
+    if len(lev)>1:
+        om=1.0/top(lambda r:Zs[0]@r)
+        def cycle(r):
+            x=om*(Zs[0]@r); s=r-S(x); x=x+P1@low(P1.T@s,1); s=r-S(x); return x+om*(Zs[0]@s)
+    for nm,M in (('add',add),)+((('cyc',cycle),) if len(lev)>1 else ()):
+        out=[]
+        for f in range(4): x,st,m,ev,E=cg(S,M,b1[:,f],o['tol'],o['mx'],hist=o.get('hist')); out.append((st,m,[float(t) for t in ev[:3]],float(ev[-1]),float(E)))
+        rec[nm]=out; rec[nm+'_steps']=[max(q[0][j] for q in out) for j in range(3)]; rec[nm+'_min']=min(q[2][0] for q in out); rec[nm+'_max']=max(q[3] for q in out)
+    rec['t_sol']=round(time.time()-t2,1)
+    import resource; rec['gb']=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1e6,2)
+    return rec
+DEF=dict(set='anch',n=4,r=2,D=2.,rot='0',off=.137,plate=0,gap=.1,q=4,w=2,np=4,cut=1e-9,pcut=1e-11,nc=1200,mx=600,tol=1e-14,tag='')
+if __name__=='__main__':
+    o=dict(DEF)
+    for a in sys.argv[1:]:
+        k,v=a.split('=');o[k]=type(DEF[k])(v)
+    for n in (sys.argv and [o['n']]):
+        r=run(o); print({k:v for k,v in r.items() if k not in('add','cyc')},flush=True)
+        import os; os.makedirs('out',exist_ok=True); open('out/res.jsonl','a').write(json.dumps(r)+'\n')
