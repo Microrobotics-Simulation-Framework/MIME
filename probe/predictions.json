@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-27T21:58:42+00:00, committed before the probe ran: diag probe r6mv2-m4, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv2-m401": "python carry.py slant-thin-a 1 2 4 6 slant-thin-a.npz ap",
+   "r6mv2-m402": "python carry.py slant-thin-b 1 2 4 6 slant-thin-b.npz ap",
+   "r6mv2-m403": "python carry.py slant-thin-c 1 2 4 6 slant-thin-c.npz ap",
+   "r6mv2-m404": "python carry.py slant-mid-a 1 2 4 6 slant-mid-a.npz ap",
+   "r6mv2-m405": "python carry.py slant-mid-b 1 2 4 6 slant-mid-b.npz ap",
+   "r6mv2-m406": "python carry.py slant-mid-c 1 2 4 6 slant-mid-c.npz ap",
+   "r6mv2-m407": "python carry.py slant-dense-a 1 2 4 6 slant-dense-a.npz ap",
+   "r6mv2-m408": "python carry.py slant-dense-b 1 2 4 6 slant-dense-b.npz ap",
+   "r6mv2-m409": "python carry.py slant-dense-c 1 2 4 6 slant-dense-c.npz ap",
+   "r6mv2-m410": "python carry.py slant-mid-b 0.5 2 3 6 slant-mid-b-h2.npz ap",
+   "r6mv2-m411": "python carry.py fresh1-mid-b 1 2 4 6 fresh1-mid-b.npz ap",
+   "r6mv2-m412": "python carry.py fresh2-dense-c 1 2 4 6 fresh2-dense-c.npz ap",
+   "r6mv2-m413": "python carry.py fresh3-dense-b 1 2 4 6 fresh3-dense-b.npz ap",
+   "r6mv2-m414": "python carry.py slant-mid-b 1 0 4 6 slant-mid-b-nolay.npz awbp"
+  },
+  "files": [
+   "carry.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "506c3b2320b7bddb578be23d988318050c0deeeb50b26f65ef26efd178cf03bc",
+   "seat_commit": "0d15f892f959d164d9602cc5b6230ffd67be6604",
+   "committed": "2026-12-27T21:58:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
