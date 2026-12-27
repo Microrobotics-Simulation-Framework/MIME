@@ -1,0 +1,92 @@
+{
+ "written": "2026-12-27T22:35:32+00:00, committed before the probe ran: diag probe r6lay-b, 24 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6l_blevel": "python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1,.5 fac=lay lat=6 && python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=.25 fac=lay lat=2",
+   "r6l_clevel": "python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1,.5 fac=laylong lat=3",
+   "r6l_dlevel": "python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1 fac=lay lat=2 ratio=2 && python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1 fac=lay lat=2 least=0 && python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1 fac=lay lat=2 set=LayB && python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=12 && python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1 fac=lay lat=2 wk=1 && python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1 fac=lay lat=2 reach=3 && python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1 fac=lay lat=2 least=.015625 && python -W ignore dense.py acc o.jsonl key=level:.75,level:1,level:1.3,level:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=5",
+   "r6l_bturn": "python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1,.5 fac=lay lat=6 && python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=.25 fac=lay lat=2",
+   "r6l_cturn": "python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1,.5 fac=laylong lat=3",
+   "r6l_dturn": "python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1 fac=lay lat=2 ratio=2 && python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1 fac=lay lat=2 least=0 && python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1 fac=lay lat=2 set=LayB && python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=12 && python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1 fac=lay lat=2 wk=1 && python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1 fac=lay lat=2 reach=3 && python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1 fac=lay lat=2 least=.015625 && python -W ignore dense.py acc o.jsonl key=turn:.75,turn:1,turn:1.3,turn:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=5",
+   "r6l_bround": "python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1,.5 fac=lay lat=6 && python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=.25 fac=lay lat=2",
+   "r6l_cround": "python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1,.5 fac=laylong lat=3",
+   "r6l_dround": "python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1 fac=lay lat=2 ratio=2 && python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1 fac=lay lat=2 least=0 && python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1 fac=lay lat=2 set=LayB && python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=12 && python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1 fac=lay lat=2 wk=1 && python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1 fac=lay lat=2 reach=3 && python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1 fac=lay lat=2 least=.015625 && python -W ignore dense.py acc o.jsonl key=round:.75,round:1,round:1.3,round:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=5",
+   "r6l_bdisc": "python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1,.5 fac=lay lat=6 && python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=.25 fac=lay lat=2",
+   "r6l_cdisc": "python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1,.5 fac=laylong lat=3",
+   "r6l_ddisc": "python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1 fac=lay lat=2 ratio=2 && python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1 fac=lay lat=2 least=0 && python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1 fac=lay lat=2 set=LayB && python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=12 && python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1 fac=lay lat=2 wk=1 && python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1 fac=lay lat=2 reach=3 && python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1 fac=lay lat=2 least=.015625 && python -W ignore dense.py acc o.jsonl key=disc:.75,disc:1,disc:1.3,disc:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=5",
+   "r6l_bplate": "python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1,.5 fac=lay lat=6 && python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=.25 fac=lay lat=2",
+   "r6l_cplate": "python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1,.5 fac=laylong lat=3",
+   "r6l_dplate": "python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1 fac=lay lat=2 ratio=2 && python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1 fac=lay lat=2 least=0 && python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1 fac=lay lat=2 set=LayB && python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=12 && python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1 fac=lay lat=2 wk=1 && python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1 fac=lay lat=2 reach=3 && python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1 fac=lay lat=2 least=.015625 && python -W ignore dense.py acc o.jsonl key=plate:.75,plate:1,plate:1.3,plate:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=5",
+   "r6l_bcorner3": "python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1,.5 fac=lay lat=6 && python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=.25 fac=lay lat=2",
+   "r6l_ccorner3": "python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1,.5 fac=laylong lat=3",
+   "r6l_dcorner3": "python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1 fac=lay lat=2 ratio=2 && python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1 fac=lay lat=2 least=0 && python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1 fac=lay lat=2 set=LayB && python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=12 && python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1 fac=lay lat=2 wk=1 && python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1 fac=lay lat=2 reach=3 && python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1 fac=lay lat=2 least=.015625 && python -W ignore dense.py acc o.jsonl key=corner3:.75,corner3:1,corner3:1.3,corner3:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=5",
+   "r6l_bnest": "python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1,.5 fac=lay lat=6 && python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=.25 fac=lay lat=2",
+   "r6l_cnest": "python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1,.5 fac=laylong lat=3",
+   "r6l_dnest": "python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1 fac=lay lat=2 ratio=2 && python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1 fac=lay lat=2 least=0 && python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1 fac=lay lat=2 set=LayB && python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=12 && python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1 fac=lay lat=2 wk=1 && python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1 fac=lay lat=2 reach=3 && python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1 fac=lay lat=2 least=.015625 && python -W ignore dense.py acc o.jsonl key=nest:.75,nest:1,nest:1.3,nest:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=5",
+   "r6l_btwo": "python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1,.5 fac=lay lat=6 && python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=.25 fac=lay lat=2",
+   "r6l_ctwo": "python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1,.5 fac=laylong lat=3",
+   "r6l_dtwo": "python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1 fac=lay lat=2 ratio=2 && python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1 fac=lay lat=2 least=0 && python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1 fac=lay lat=2 set=LayB && python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=12 && python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1 fac=lay lat=2 wk=1 && python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1 fac=lay lat=2 reach=3 && python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1 fac=lay lat=2 least=.015625 && python -W ignore dense.py acc o.jsonl key=two:.75,two:1,two:1.3,two:2 a=0,100,1e4 h=1 fac=lay lat=2 nq=5"
+  },
+  "files": [
+   "bank.py",
+   "cost.py",
+   "dense.py",
+   "fresh.py",
+   "iface.py",
+   "jet.py",
+   "jets.py",
+   "lay.py",
+   "ref.json",
+   "scene.py",
+   "scenes.py",
+   "seed.txt",
+   "slim.py",
+   "zbank.py",
+   "zl.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "546664b1af531ae26acccaafd4e32edbd68124ebc8f2276b7d8b2e6aaa97c3a3",
+   "seat_commit": "0977839338f9ef11a69e5473b20ec210ead07b19",
+   "committed": "2026-12-27T22:29:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
