@@ -1,0 +1,6 @@
+r6sca-hstraightmidb
+r6sca-hslantmidb
+r6sca-hstraightdensec
+r6sca-hslantdenseb
+r6sca-hslantthinb
+r6sca-hturningthinb
