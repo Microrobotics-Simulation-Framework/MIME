@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-27T20:28:38+00:00, committed before the probe ran: diag probe r6mtf-q0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a2": "MTF_FINE=2 python mform_r6mtf.py 1 T1v_free_1"
+  },
+  "files": [
+   "mform_r6mtf.py",
+   "mscene.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8ec04e230be45576b7886d72ab79303c00977fa3309e637d4f977123ac98b091",
+   "seat_commit": "e81832bda8995aa0f54df4989e2d59bc99345819",
+   "committed": "2026-12-27T20:28:35+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
