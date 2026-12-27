@@ -1,0 +1,8 @@
+w00	python -W ignore two.py a.json scene=box h=1 s=0 steps=16 travel=.25 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3 ; python -W ignore two.py b.json scene=box h=1 s=0 steps=16 travel=.0625 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3
+w10	python -W ignore two.py a.json scene=box h=.5 s=0 steps=16 travel=.25 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3 ; python -W ignore two.py b.json scene=box h=.5 s=0 steps=16 travel=.0625 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3
+w20	python -W ignore two.py a.json scene=box h=.25 s=0 steps=10 travel=.156 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3
+w30	python -W ignore two.py a.json scene=box h=.25 s=0 steps=10 travel=.039 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3
+w012	python -W ignore two.py a.json scene=box h=1 s=1e2 steps=16 travel=.25 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3 ; python -W ignore two.py b.json scene=box h=1 s=1e2 steps=16 travel=.0625 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3
+w112	python -W ignore two.py a.json scene=box h=.5 s=1e2 steps=16 travel=.25 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3 ; python -W ignore two.py b.json scene=box h=.5 s=1e2 steps=16 travel=.0625 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3
+w212	python -W ignore two.py a.json scene=box h=.25 s=1e2 steps=10 travel=.156 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3
+w312	python -W ignore two.py a.json scene=box h=.25 s=1e2 steps=10 travel=.039 probes=0 vars=u:1e-2:0,u:1e-4:0,u:1e-2:1,u:1e-4:1,u:1e-4:2,u:1e-4:3
