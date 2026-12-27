@@ -1,0 +1,12 @@
+[
+ {
+  "path": "ac2.py",
+  "sha256_local": "8602b7cbf72afbc060b971ddfee5e413817466997b5711bd1c931680c61353d0",
+  "sha256_copied": "8602b7cbf72afbc060b971ddfee5e413817466997b5711bd1c931680c61353d0"
+ },
+ {
+  "path": "path.py",
+  "sha256_local": "1dfa38702073758581df2bbd4b857685a341ce934ecd180c2228336cc9522ef0",
+  "sha256_copied": "1dfa38702073758581df2bbd4b857685a341ce934ecd180c2228336cc9522ef0"
+ }
+]
