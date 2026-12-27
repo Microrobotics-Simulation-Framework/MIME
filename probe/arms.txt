@@ -1,0 +1,12 @@
+s8c
+s8t
+b8t
+b8c
+s1c
+s1t
+b1t
+b1c
+s0
+s2t
+s8tf
+s8tw
