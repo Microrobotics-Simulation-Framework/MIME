@@ -1,0 +1,1 @@
+w1	python -W ignore mjudge.py mform_fn 1 .37 .21 out.jsonl S3_disc_inward S6_bent_inward S7_pair_closed Q1_slot_p3 fresh:1798410503:S_egg_inward fresh:1798410503:S_tri_inward fresh:1798410503:S_resists fresh:1798410503:S_pair_closed
