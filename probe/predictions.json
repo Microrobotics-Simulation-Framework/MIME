@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-27T20:24:56+00:00, committed before the probe ran: diag probe r6dop-0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t8": "python ac.py n=8 rot=26.6",
+   "t16": "python ac.py n=16 rot=26.6"
+  },
+  "files": [
+   "ac.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "60dd3e6680dca743bd55543a6cfa88ba3802dad064c85f95be1fbc5d05a979a4",
+   "seat_commit": "75d6fe1233417ef77257a2a00304c4cb3956c1bc",
+   "committed": "2026-12-27T20:07:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
