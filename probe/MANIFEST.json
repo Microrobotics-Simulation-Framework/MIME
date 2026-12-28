@@ -1,0 +1,72 @@
+[
+ {
+  "path": "atcore.py",
+  "sha256_local": "3f19ec61b828863c985e03b731a5ab48b5d1a26502458753f55a7d19d2fa5b42",
+  "sha256_copied": "3f19ec61b828863c985e03b731a5ab48b5d1a26502458753f55a7d19d2fa5b42"
+ },
+ {
+  "path": "atfem.py",
+  "sha256_local": "d615d7657e163eaf556dd4176a3dc165ef50379b225f6e6f8aef00af29c25f3e",
+  "sha256_copied": "d615d7657e163eaf556dd4176a3dc165ef50379b225f6e6f8aef00af29c25f3e"
+ },
+ {
+  "path": "atgeo.py",
+  "sha256_local": "98814aecd0c0bcbdd69f08b99df43e911f0e7cfe495f9484a2eae411d43a7906",
+  "sha256_copied": "98814aecd0c0bcbdd69f08b99df43e911f0e7cfe495f9484a2eae411d43a7906"
+ },
+ {
+  "path": "atrun.py",
+  "sha256_local": "09902d19a2ed1ada9b21af70ce05d7c82d225334ae1ff8a108a56df80178e74e",
+  "sha256_copied": "09902d19a2ed1ada9b21af70ce05d7c82d225334ae1ff8a108a56df80178e74e"
+ },
+ {
+  "path": "atscene.py",
+  "sha256_local": "e0539e0bf47eff6af1acf123a00faa95e94e97b3374e85acde091bfd99210681",
+  "sha256_copied": "e0539e0bf47eff6af1acf123a00faa95e94e97b3374e85acde091bfd99210681"
+ },
+ {
+  "path": "facebase.py",
+  "sha256_local": "835668aa633b96e6117cfff353c4e77dfd26cf93db66402849432202443a9639",
+  "sha256_copied": "835668aa633b96e6117cfff353c4e77dfd26cf93db66402849432202443a9639"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "18388602fd84d8e0ee1dd7e8d0571d704f0132d192a9ea4809fb6e896732bdf9",
+  "sha256_copied": "18388602fd84d8e0ee1dd7e8d0571d704f0132d192a9ea4809fb6e896732bdf9"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f",
+  "sha256_copied": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f"
+ },
+ {
+  "path": "mform_r6arc.py",
+  "sha256_local": "4d549bbc25fe6004e81c3077cef519829e09aec871c36341ba60476410657b70",
+  "sha256_copied": "4d549bbc25fe6004e81c3077cef519829e09aec871c36341ba60476410657b70"
+ },
+ {
+  "path": "mref.py",
+  "sha256_local": "28e50589571957d96906ff6e0c7662c2e6611f69fc7b0c12b320de93bcbe6740",
+  "sha256_copied": "28e50589571957d96906ff6e0c7662c2e6611f69fc7b0c12b320de93bcbe6740"
+ },
+ {
+  "path": "mscene.py",
+  "sha256_local": "bab58961ab52cda4e4fa6a5ba072dd6d6b7ba56f0c6f32d1012384edb65de35c",
+  "sha256_copied": "bab58961ab52cda4e4fa6a5ba072dd6d6b7ba56f0c6f32d1012384edb65de35c"
+ },
+ {
+  "path": "t0.py",
+  "sha256_local": "83599e0b18da37d2b05e70701f675f85c43e0f476d4dee2d0402059fb40dbfcc",
+  "sha256_copied": "83599e0b18da37d2b05e70701f675f85c43e0f476d4dee2d0402059fb40dbfcc"
+ },
+ {
+  "path": "zpot_kern.py",
+  "sha256_local": "03b1db9764e2f0c93e1fc6699d84d3edadd3d1c2496099207f16b927e2d8d687",
+  "sha256_copied": "03b1db9764e2f0c93e1fc6699d84d3edadd3d1c2496099207f16b927e2d8d687"
+ },
+ {
+  "path": "zpot_space.py",
+  "sha256_local": "3d2d5a0079d876fdbfcc9e01b0112f702b5858de667310297c865f02fbd02169",
+  "sha256_copied": "3d2d5a0079d876fdbfcc9e01b0112f702b5858de667310297c865f02fbd02169"
+ }
+]
