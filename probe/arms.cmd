@@ -1,0 +1,9 @@
+r6mny_g02	python -W ignore refn.py 0 rnd873789,2 ; python -W ignore refn.py 1e4 rnd873789,2
+r6mny_g04	python -W ignore refn.py 0 rnd873789,4 ; python -W ignore refn.py 1e4 rnd873789,4
+r6mny_g06	python -W ignore refn.py 0 rnd873789,6 ; python -W ignore refn.py 1e4 rnd873789,6
+r6mny_g12	python -W ignore refn.py 0 rnd873790,2 ; python -W ignore refn.py 1e4 rnd873790,2
+r6mny_g14	python -W ignore refn.py 0 rnd873790,4 ; python -W ignore refn.py 1e4 rnd873790,4
+r6mny_g16	python -W ignore refn.py 0 rnd873790,6 ; python -W ignore refn.py 1e4 rnd873790,6
+r6mny_g22	python -W ignore refn.py 0 rnd873791,2 ; python -W ignore refn.py 1e4 rnd873791,2
+r6mny_g24	python -W ignore refn.py 0 rnd873791,4 ; python -W ignore refn.py 1e4 rnd873791,4
+r6mny_g26	python -W ignore refn.py 0 rnd873791,6 ; python -W ignore refn.py 1e4 rnd873791,6
