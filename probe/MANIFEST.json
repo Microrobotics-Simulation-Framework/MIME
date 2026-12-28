@@ -1,0 +1,62 @@
+[
+ {
+  "path": "alone.py",
+  "sha256_local": "ab8c0be502000692c4a5b06301765efe6c88ed92a660a5bd36519847773b0e4b",
+  "sha256_copied": "ab8c0be502000692c4a5b06301765efe6c88ed92a660a5bd36519847773b0e4b"
+ },
+ {
+  "path": "dist.py",
+  "sha256_local": "40f64ecdf341e559395614bc0d37ee079b6e063381d337b700b812cf5559d81e",
+  "sha256_copied": "40f64ecdf341e559395614bc0d37ee079b6e063381d337b700b812cf5559d81e"
+ },
+ {
+  "path": "distq.py",
+  "sha256_local": "2098d5415fcf36a8e00521ceb823b4cf1de4a1ce6c07df07b865d00e2e5f37ef",
+  "sha256_copied": "2098d5415fcf36a8e00521ceb823b4cf1de4a1ce6c07df07b865d00e2e5f37ef"
+ },
+ {
+  "path": "fast.py",
+  "sha256_local": "29514624a5c898e257e3dcaf2a46e0fb998e022aa83fb6bbad9f8c0d5404aa17",
+  "sha256_copied": "29514624a5c898e257e3dcaf2a46e0fb998e022aa83fb6bbad9f8c0d5404aa17"
+ },
+ {
+  "path": "lean.py",
+  "sha256_local": "e8428b300daf0646331f0888b1ebc630f79e804e44af7a9b88fe584379dd06a1",
+  "sha256_copied": "e8428b300daf0646331f0888b1ebc630f79e804e44af7a9b88fe584379dd06a1"
+ },
+ {
+  "path": "poses.py",
+  "sha256_local": "c8ee6f2c44ac2ceaf8a6875285590c9e0fc528844dcc3021fc3c3c0e54c5ff6d",
+  "sha256_copied": "c8ee6f2c44ac2ceaf8a6875285590c9e0fc528844dcc3021fc3c3c0e54c5ff6d"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "43d7eb6fdd4ad0aee45093cede5f546ad47d3a553e9d746064b8208514351cfb",
+  "sha256_copied": "43d7eb6fdd4ad0aee45093cede5f546ad47d3a553e9d746064b8208514351cfb"
+ },
+ {
+  "path": "quick.py",
+  "sha256_local": "30021c36689b4f5ebba8e08d31a8a0d0fa148f47fb75ea059b94ef11e4d84d81",
+  "sha256_copied": "30021c36689b4f5ebba8e08d31a8a0d0fa148f47fb75ea059b94ef11e4d84d81"
+ },
+ {
+  "path": "rule.py",
+  "sha256_local": "dcae14f873ac7064fc81eee69413c00efb168b40d74580b47ef0f0e5df103a80",
+  "sha256_copied": "dcae14f873ac7064fc81eee69413c00efb168b40d74580b47ef0f0e5df103a80"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "87423d1a7d2cc4dc86475ca1955496b7d9cacbf7f3e49d5675dd95b33bee328f",
+  "sha256_copied": "87423d1a7d2cc4dc86475ca1955496b7d9cacbf7f3e49d5675dd95b33bee328f"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "2e705352d8e77b98f1cd757685a2086c6f3121d6033019a0b8268cbb89048cf8",
+  "sha256_copied": "2e705352d8e77b98f1cd757685a2086c6f3121d6033019a0b8268cbb89048cf8"
+ },
+ {
+  "path": "travel.py",
+  "sha256_local": "97706c81c1c5a91166ca101c1df3d2b97b31f4a728f6f2b1df13b2b641c86a41",
+  "sha256_copied": "97706c81c1c5a91166ca101c1df3d2b97b31f4a728f6f2b1df13b2b641c86a41"
+ }
+]
