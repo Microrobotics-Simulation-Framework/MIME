@@ -1,0 +1,57 @@
+[
+ {
+  "path": "dense.py",
+  "sha256_local": "161fb7d27af6651c0c73139a882d729de170c3c35c9215bc529d2fc37f3cc3be",
+  "sha256_copied": "161fb7d27af6651c0c73139a882d729de170c3c35c9215bc529d2fc37f3cc3be"
+ },
+ {
+  "path": "encl.py",
+  "sha256_local": "324c1f4c49d154cd5ebd7463b87472d077179b7055795b41433a9e0e5ea74760",
+  "sha256_copied": "324c1f4c49d154cd5ebd7463b87472d077179b7055795b41433a9e0e5ea74760"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "36df29dce54e9090bd72923cbe474174f60a594f8dc736dbbebc698c4c9cbc7c",
+  "sha256_copied": "36df29dce54e9090bd72923cbe474174f60a594f8dc736dbbebc698c4c9cbc7c"
+ },
+ {
+  "path": "mform_r6mt2.py",
+  "sha256_local": "bd3e5ae0d88df2c892a3738a5ecf6e800d816a8f98a55ecea5ffae10c123ac47",
+  "sha256_copied": "bd3e5ae0d88df2c892a3738a5ecf6e800d816a8f98a55ecea5ffae10c123ac47"
+ },
+ {
+  "path": "mfresh.py",
+  "sha256_local": "4f2d6d9be33d0abe284c5c178252c54e0c8cb098e38268a5a7a410f90b4c5137",
+  "sha256_copied": "4f2d6d9be33d0abe284c5c178252c54e0c8cb098e38268a5a7a410f90b4c5137"
+ },
+ {
+  "path": "mjudge.py",
+  "sha256_local": "613414d0757365d424034730ddec8ab783de9ffe56c1eb45f5802cd8f7c1ed64",
+  "sha256_copied": "613414d0757365d424034730ddec8ab783de9ffe56c1eb45f5802cd8f7c1ed64"
+ },
+ {
+  "path": "mmarch.py",
+  "sha256_local": "fa9ee26b0284bf149278f7071fc01b66552d1cbb4dfa23393e79a71a57e78ec6",
+  "sha256_copied": "fa9ee26b0284bf149278f7071fc01b66552d1cbb4dfa23393e79a71a57e78ec6"
+ },
+ {
+  "path": "mref.py",
+  "sha256_local": "28e50589571957d96906ff6e0c7662c2e6611f69fc7b0c12b320de93bcbe6740",
+  "sha256_copied": "28e50589571957d96906ff6e0c7662c2e6611f69fc7b0c12b320de93bcbe6740"
+ },
+ {
+  "path": "mscene.py",
+  "sha256_local": "bab58961ab52cda4e4fa6a5ba072dd6d6b7ba56f0c6f32d1012384edb65de35c",
+  "sha256_copied": "bab58961ab52cda4e4fa6a5ba072dd6d6b7ba56f0c6f32d1012384edb65de35c"
+ },
+ {
+  "path": "t_conv.py",
+  "sha256_local": "c88ee710e5616f6cfdde5133c79c7cc48edbaed193f611f9a8b9515492ba8045",
+  "sha256_copied": "c88ee710e5616f6cfdde5133c79c7cc48edbaed193f611f9a8b9515492ba8045"
+ },
+ {
+  "path": "wscn.py",
+  "sha256_local": "f7ec59ef1d6e15a271c51a09f2d312fa4bb0ab6a969284de5f692dded3606757",
+  "sha256_copied": "f7ec59ef1d6e15a271c51a09f2d312fa4bb0ab6a969284de5f692dded3606757"
+ }
+]
