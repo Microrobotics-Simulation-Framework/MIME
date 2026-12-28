@@ -1,0 +1,5 @@
+wal1w
+wal2w
+stp0w
+stp1w
+stp2w
