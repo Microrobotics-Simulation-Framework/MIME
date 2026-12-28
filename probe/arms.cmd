@@ -1,0 +1,14 @@
+r6sce-xstraightdensea	timeout 9000 python carry.py straight-dense-a 1 2 4 4 straight-dense-a_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xstraightdensec	timeout 9000 python carry.py straight-dense-c 1 2 4 4 straight-dense-c_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xslantdensea	timeout 9000 python carry.py slant-dense-a 1 2 4 4 slant-dense-a_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xslantdensec	timeout 9000 python carry.py slant-dense-c 1 2 4 4 slant-dense-c_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xlat0	timeout 9000 python carry.py straight-dense-b 1 2 4 4 straight-dense-b_o0_h1.npz ap 0 3 0.17,0.43,0.71 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xlat1	timeout 9000 python carry.py straight-dense-b 1 2 4 4 straight-dense-b_o1_h1.npz ap 0 3 0.5,0.5,0.5 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xlat2	timeout 9000 python carry.py straight-dense-b 1 2 4 4 straight-dense-b_o2_h1.npz ap 0 3 0.83,0.29,0.11 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xlat3	timeout 9000 python carry.py straight-dense-b 1 2 4 4 straight-dense-b_o3_h1.npz ap 0 3 0.31,0.77,0.59 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xlat4	timeout 9000 python carry.py straight-dense-b 1 2 4 4 straight-dense-b_o4_h1.npz ap 0 3 0.07,0.13,0.91 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xlat5	timeout 9000 python carry.py straight-dense-b 1 2 4 4 straight-dense-b_o5_h1.npz ap 0 3 0.64,0.02,0.37 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xf633338b	timeout 9000 python carry.py fresh633338-dense-b 1 2 0 4 fresh633338-dense-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true
+r6sce-xf633338c	timeout 9000 python carry.py fresh633338-dense-c 1 2 0 4 fresh633338-dense-c_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true
+r6sce-xf787635b	timeout 9000 python carry.py fresh787635-dense-b 1 2 4 4 fresh787635-dense-b_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xf787635c	timeout 9000 python carry.py fresh787635-dense-c 1 2 4 4 fresh787635-dense-c_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
