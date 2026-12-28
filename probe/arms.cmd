@@ -1,0 +1,12 @@
+r6sce-xf635479c	timeout 9000 python carry.py fresh635479-thin-c 1 2 0 4 fresh635479-thin-c_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true
+r6sce-xf789636b	timeout 9000 python carry.py fresh789636-thin-b 1 2 4 4 fresh789636-thin-b_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xf789636c	timeout 9000 python carry.py fresh789636-thin-c 1 2 4 4 fresh789636-thin-c_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xstraightmida	timeout 9000 python carry.py straight-mid-a 1 2 4 4 straight-mid-a_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xstraightmidc	timeout 9000 python carry.py straight-mid-c 1 2 4 4 straight-mid-c_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xslantmida	timeout 9000 python carry.py slant-mid-a 1 2 4 4 slant-mid-a_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xslantmidc	timeout 9000 python carry.py slant-mid-c 1 2 4 4 slant-mid-c_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xstraightthina	timeout 9000 python carry.py straight-thin-a 1 2 4 4 straight-thin-a_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xstraightthinc	timeout 9000 python carry.py straight-thin-c 1 2 4 4 straight-thin-c_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xslantthina	timeout 9000 python carry.py slant-thin-a 1 2 4 4 slant-thin-a_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xslantthinb	timeout 9000 python carry.py slant-thin-b 1 2 4 4 slant-thin-b_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xslantthinc	timeout 9000 python carry.py slant-thin-c 1 2 4 4 slant-thin-c_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
