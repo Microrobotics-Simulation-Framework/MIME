@@ -1,0 +1,10 @@
+passw-mid-c	python tmac2.py passw-mid-c 1 12 32 passw-mid-c_1.npz && python tmac2.py passw-mid-c 2 24 32 passw-mid-c_2.npz
+passw-mid-a	python tmac2.py passw-mid-a 2 12 16 passw-mid-a_1.npz && python tmac2.py passw-mid-a 4 24 16 passw-mid-a_2.npz
+passw-thin-b	python tmac2.py passw-thin-b 1 12 32 passw-thin-b_1.npz && python tmac2.py passw-thin-b 2 24 32 passw-thin-b_2.npz
+passw-thin-c	python tmac2.py passw-thin-c 1 12 32 passw-thin-c_1.npz && python tmac2.py passw-thin-c 2 24 32 passw-thin-c_2.npz
+passw-thin-a	python tmac2.py passw-thin-a 2 12 16 passw-thin-a_1.npz && python tmac2.py passw-thin-a 4 24 16 passw-thin-a_2.npz
+passn-mid-c	python tmac2.py passn-mid-c 1 12 32 passn-mid-c_1.npz && python tmac2.py passn-mid-c 2 24 32 passn-mid-c_2.npz
+passn-mid-a	python tmac2.py passn-mid-a 2 12 16 passn-mid-a_1.npz && python tmac2.py passn-mid-a 4 24 16 passn-mid-a_2.npz
+passn-thin-b	python tmac2.py passn-thin-b 1 12 32 passn-thin-b_1.npz && python tmac2.py passn-thin-b 2 24 32 passn-thin-b_2.npz
+passn-thin-c	python tmac2.py passn-thin-c 1 12 32 passn-thin-c_1.npz && python tmac2.py passn-thin-c 2 24 32 passn-thin-c_2.npz
+passn-thin-a	python tmac2.py passn-thin-a 2 12 16 passn-thin-a_1.npz && python tmac2.py passn-thin-a 4 24 16 passn-thin-a_2.npz
