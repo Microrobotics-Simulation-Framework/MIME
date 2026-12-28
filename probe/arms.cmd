@@ -1,0 +1,12 @@
+drmb1	python fem2.py drop-mid-b 12 12 drop-mid-b_1.npz
+drmb2	python fem2.py drop-mid-b 16 14 drop-mid-b_2.npz
+drmc1	python fem2.py drop-mid-c 12 12 drop-mid-c_1.npz
+drmc2	python fem2.py drop-mid-c 16 14 drop-mid-c_2.npz
+drdb1	python fem2.py drop-dense-b 12 12 drop-dense-b_1.npz
+drdb2	python fem2.py drop-dense-b 16 14 drop-dense-b_2.npz
+drdc1	python fem2.py drop-dense-c 12 12 drop-dense-c_1.npz
+drdc2	python fem2.py drop-dense-c 16 14 drop-dense-c_2.npz
+drtb1	python fem2.py drop-thin-b 12 12 drop-thin-b_1.npz
+drtb2	python fem2.py drop-thin-b 16 14 drop-thin-b_2.npz
+drtc1	python fem2.py drop-thin-c 12 12 drop-thin-c_1.npz
+drtc2	python fem2.py drop-thin-c 16 14 drop-thin-c_2.npz
