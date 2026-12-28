@@ -1,0 +1,27 @@
+[
+ {
+  "path": "jump.py",
+  "sha256_local": "f9f8e588015e41f8d0fe17f8edb58e48dd956ea9685fdc32d1f1ecec4eec7332",
+  "sha256_copied": "f9f8e588015e41f8d0fe17f8edb58e48dd956ea9685fdc32d1f1ecec4eec7332"
+ },
+ {
+  "path": "leanb.py",
+  "sha256_local": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4",
+  "sha256_copied": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4"
+ },
+ {
+  "path": "pts.py",
+  "sha256_local": "0148e95da65666f64c0c1f7e518f062cef9cb7bc116bb75f9041017caa33041b",
+  "sha256_copied": "0148e95da65666f64c0c1f7e518f062cef9cb7bc116bb75f9041017caa33041b"
+ },
+ {
+  "path": "rest2.py",
+  "sha256_local": "8e11e44f89f65007fd9bbcfd2994426aaa1efc8425af1eaf243cf8b58ac71bdb",
+  "sha256_copied": "8e11e44f89f65007fd9bbcfd2994426aaa1efc8425af1eaf243cf8b58ac71bdb"
+ },
+ {
+  "path": "rscn.py",
+  "sha256_local": "fe521552185057542b33c82d236fe48f22fe620b7cd35bda1651188470dc5ac7",
+  "sha256_copied": "fe521552185057542b33c82d236fe48f22fe620b7cd35bda1651188470dc5ac7"
+ }
+]
