@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-28T19:44:17+00:00, committed before the probe ran: diag probe r7str-r, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "A": "python pool.py 4 fresh_dsc_995219:1000:c fresh_dsc_995219:1000:b fresh_dsc_995219:1000:a fresh_dsc_995219:100:c fresh_dsc_995219:100:b fresh_dsc_995219:100:a fresh_dsc_995219:10:c fresh_dsc_995219:10:b fresh_dsc_995219:10:a fresh_dsc_995219:1:c fresh_dsc_995219:1:b fresh_dsc_995219:1:a fresh_sdn_995219:1000:c fresh_sdn_995219:1000:b fresh_sdn_995219:1000:a fresh_sdn_995219:100:c fresh_sdn_995219:100:b fresh_sdn_995219:100:a fresh_sdn_995219:10:c fresh_sdn_995219:10:b fresh_sdn_995219:10:a fresh_sdn_995219:1:c fresh_sdn_995219:1:b fresh_sdn_995219:1:a",
+   "B": "python pool.py 4 fresh_mov_995219:1000:c fresh_mov_995219:1000:b fresh_mov_995219:1000:a fresh_mov_995219:100:c fresh_mov_995219:100:b fresh_mov_995219:100:a fresh_mov_995219:10:c fresh_mov_995219:10:b fresh_mov_995219:10:a fresh_mov_995219:1:c fresh_mov_995219:1:b fresh_mov_995219:1:a fresh_spb_995219:1000:c fresh_spb_995219:1000:b fresh_spb_995219:1000:a fresh_spb_995219:100:c fresh_spb_995219:100:b fresh_spb_995219:100:a fresh_spb_995219:10:c fresh_spb_995219:10:b fresh_spb_995219:10:a fresh_spb_995219:1:c fresh_spb_995219:1:b fresh_spb_995219:1:a",
+   "C": "python pool.py 4 fresh_frb_995219:1000:c fresh_frb_995219:1000:b fresh_frb_995219:1000:a fresh_frb_995219:100:c fresh_frb_995219:100:b fresh_frb_995219:100:a fresh_frb_995219:10:c fresh_frb_995219:10:b fresh_frb_995219:10:a fresh_frb_995219:1:c fresh_frb_995219:1:b fresh_frb_995219:1:a fresh_pla_995219:1000:c fresh_pla_995219:1000:b fresh_pla_995219:1000:a fresh_pla_995219:100:c fresh_pla_995219:100:b fresh_pla_995219:100:a fresh_pla_995219:10:c fresh_pla_995219:10:b fresh_pla_995219:10:a fresh_pla_995219:1:c fresh_pla_995219:1:b fresh_pla_995219:1:a",
+   "D": "python pool.py 4 fresh_frp_995219:1000:c fresh_frp_995219:1000:b fresh_frp_995219:1000:a fresh_frp_995219:100:c fresh_frp_995219:100:b fresh_frp_995219:100:a fresh_frp_995219:10:c fresh_frp_995219:10:b fresh_frp_995219:10:a fresh_frp_995219:1:c fresh_frp_995219:1:b fresh_frp_995219:1:a fresh_wal_995219:1000:c fresh_wal_995219:1000:b fresh_wal_995219:1000:a fresh_wal_995219:100:c fresh_wal_995219:100:b fresh_wal_995219:100:a fresh_wal_995219:10:c fresh_wal_995219:10:b fresh_wal_995219:10:a fresh_wal_995219:1:c fresh_wal_995219:1:b fresh_wal_995219:1:a",
+   "E": "python pool.py 4 fresh_stp_995219:1000:c fresh_stp_995219:1000:b fresh_stp_995219:1000:a fresh_stp_995219:100:c fresh_stp_995219:100:b fresh_stp_995219:100:a fresh_stp_995219:10:c fresh_stp_995219:10:b fresh_stp_995219:10:a fresh_stp_995219:1:c fresh_stp_995219:1:b fresh_stp_995219:1:a fresh_two_995219:1000:c fresh_two_995219:1000:b fresh_two_995219:1000:a fresh_two_995219:100:c fresh_two_995219:100:b fresh_two_995219:100:a fresh_two_995219:10:c fresh_two_995219:10:b fresh_two_995219:10:a fresh_two_995219:1:c fresh_two_995219:1:b fresh_two_995219:1:a"
+  },
+  "files": [
+   "ale.py",
+   "char.py",
+   "fem.py",
+   "iface.py",
+   "pool.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "49161ff9ac2d70c22a69ba082f8e0e680d4f84bf50a9c39877f1c1db35b1d29b",
+   "seat_commit": "315716b8053f3c3d794fb02c85e37a386ae29373",
+   "committed": "2026-12-28T19:27:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
