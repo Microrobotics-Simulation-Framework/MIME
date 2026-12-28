@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-28T01:49:09+00:00, committed before the probe ran: diag probe r6lf2-rf, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "r6lf2_u0": "FS=654067 python -W ignore refr.py 0 p0,p1,p2",
+   "r6lf2_u3": "FS=654067 python -W ignore refr.py 0 p3,p4,p5",
+   "r6lf2_u6": "FS=654067 python -W ignore refr.py 0 p6,p7,p8",
+   "r6lf2_u9": "FS=654067 python -W ignore refr.py 0 p9,p10,p11",
+   "r6lf2_u12": "FS=654067 python -W ignore refr.py 0 p12,p13,p14",
+   "r6lf2_u15": "FS=654067 python -W ignore refr.py 0 p15,p16,p17",
+   "r6lf2_vbx32": "FS=654067 python -W ignore refm.py bx .45 32 32",
+   "r6lf2_vbx64": "FS=654067 python -W ignore refm.py bx .45 64 64",
+   "r6lf2_vbx128": "FS=654067 python -W ignore refm.py bx .45 128 128",
+   "r6lf2_vbt32": "FS=654067 python -W ignore refm.py bt .45 32 32",
+   "r6lf2_vbt64": "FS=654067 python -W ignore refm.py bt .45 64 64",
+   "r6lf2_vbt128": "FS=654067 python -W ignore refm.py bt .45 128 128",
+   "r6lf2_vgp32": "FS=654067 python -W ignore refm.py gp .45 32 32",
+   "r6lf2_vgp64": "FS=654067 python -W ignore refm.py gp .45 64 64",
+   "r6lf2_vgp128": "FS=654067 python -W ignore refm.py gp .45 128 128",
+   "r6lf2_vpl32": "FS=654067 python -W ignore refm.py pl .45 32 32",
+   "r6lf2_vpl64": "FS=654067 python -W ignore refm.py pl .45 64 64",
+   "r6lf2_vpl128": "FS=654067 python -W ignore refm.py pl .45 128 128",
+   "r6lf2_wbx": "FS=654067 python -W ignore refm.py bx .35 64 64",
+   "r6lf2_wbt": "FS=654067 python -W ignore refm.py bt .35 64 64",
+   "r6lf2_wgp": "FS=654067 python -W ignore refm.py gp .35 64 64",
+   "r6lf2_wpl": "FS=654067 python -W ignore refm.py pl .35 64 64"
+  },
+  "files": [
+   "fem.py",
+   "fresh.py",
+   "iface.py",
+   "ref.py",
+   "refm.py",
+   "refr.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1407a6ac72cf7b9848d95086d041f5c32a441a9a9f8b9b480d6bcded0a672476",
+   "seat_commit": "dce6b59ce35e70d6bc12625b646045b8ea75a043",
+   "committed": "2026-12-28T01:44:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
