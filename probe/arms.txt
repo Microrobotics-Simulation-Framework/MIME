@@ -1,0 +1,6 @@
+r7mov-r1
+r7mov-r2
+r7mov-r3
+r7mov-r4
+r7mov-r5
+r7mov-r6
