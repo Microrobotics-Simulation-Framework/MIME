@@ -1,0 +1,5 @@
+turn-soft-100-pl
+turn-soft-100-bl
+turn-soft-10-bl
+turn-soft-10-cl
+straight-sudden-1000-ql
