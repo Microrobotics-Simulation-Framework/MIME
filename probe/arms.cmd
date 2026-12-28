@@ -1,0 +1,9 @@
+r6mny_f02	python -W ignore rest.py o.jsonl rnd873789 2 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873789 2 1 1e4 B w3
+r6mny_f04	python -W ignore rest.py o.jsonl rnd873789 4 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873789 4 1 1e4 B w3
+r6mny_f06	python -W ignore rest.py o.jsonl rnd873789 6 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873789 6 1 1e4 B w3
+r6mny_f12	python -W ignore rest.py o.jsonl rnd873790 2 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873790 2 1 1e4 B w3
+r6mny_f14	python -W ignore rest.py o.jsonl rnd873790 4 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873790 4 1 1e4 B w3
+r6mny_f16	python -W ignore rest.py o.jsonl rnd873790 6 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873790 6 1 1e4 B w3
+r6mny_f22	python -W ignore rest.py o.jsonl rnd873791 2 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873791 2 1 1e4 B w3
+r6mny_f24	python -W ignore rest.py o.jsonl rnd873791 4 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873791 4 1 1e4 B w3
+r6mny_f26	python -W ignore rest.py o.jsonl rnd873791 6 1 0 B w3 && python -W ignore rest.py o.jsonl rnd873791 6 1 1e4 B w3
