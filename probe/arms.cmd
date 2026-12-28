@@ -1,0 +1,11 @@
+mid660	python -W ignore atk3.py out.jsonl mid:660
+mid661	python -W ignore atk3.py out.jsonl mid:661
+mid662	python -W ignore atk3.py out.jsonl mid:662
+mid663	python -W ignore atk3.py out.jsonl mid:663
+mid664	python -W ignore atk3.py out.jsonl mid:664
+por660	python -W ignore atk3.py out.jsonl por:660
+por661	python -W ignore atk3.py out.jsonl por:661
+por662	python -W ignore atk3.py out.jsonl por:662
+tip662	python -W ignore atk3.py out.jsonl tip:662
+tip663	python -W ignore atk3.py out.jsonl tip:663
+tip666	python -W ignore atk3.py out.jsonl tip:666
