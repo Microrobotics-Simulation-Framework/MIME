@@ -1,0 +1,12 @@
+t1
+q1
+t2
+q2
+t3
+q3
+t1d
+q1d
+two
+ring
+rod
+turn
