@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-28T06:21:11+00:00, committed before the probe ran: diag probe r6ate-1, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "d2Rp1": "python sweep.py 2 .1",
+   "d2Rp3": "python sweep.py 2 .3",
+   "d2R1": "python sweep.py 2 1",
+   "d2R3": "python sweep.py 2 3",
+   "d2R10": "python sweep.py 2 10",
+   "d2R30": "python sweep.py 2 30",
+   "d2R100": "python sweep.py 2 100",
+   "d2R300": "python sweep.py 2 300",
+   "d2R1000": "python sweep.py 2 1000",
+   "d3Rp1": "python sweep.py 3 .1",
+   "d3Rp3": "python sweep.py 3 .3",
+   "d3R1": "python sweep.py 3 1",
+   "d3R3": "python sweep.py 3 3",
+   "d3R10": "python sweep.py 3 10",
+   "d3R30": "python sweep.py 3 30",
+   "d3R100": "python sweep.py 3 100",
+   "d3R300": "python sweep.py 3 300",
+   "d3R1000": "python sweep.py 3 1000"
+  },
+  "files": [
+   "ball.py",
+   "sweep.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4ac408fd10d4e8a92b61aeef754c8f157ebbc0415c3b91f2b41d3ea68a7e0a59",
+   "seat_commit": "1b8fd7d65e5613106980f6c412baa70287f3e3a0",
+   "committed": "2026-12-28T06:20:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
