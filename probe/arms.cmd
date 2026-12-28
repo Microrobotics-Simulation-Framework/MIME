@@ -1,0 +1,8 @@
+r6sce-6333381	python tmac.py fresh633338-dense-b 1 10 32 fresh633338-dense-b_1.npz && python tmac.py fresh633338-dense-c 1 10 32 fresh633338-dense-c_1.npz && python tmac.py fresh633338-dense-b 2 20 32 fresh633338-dense-b_2.npz
+r6sce-6333382	python tmac.py fresh633338-dense-c 2 20 32 fresh633338-dense-c_2.npz
+r6sce-7876351	python tmac.py fresh787635-dense-b 1 10 32 fresh787635-dense-b_1.npz && python tmac.py fresh787635-dense-c 1 10 32 fresh787635-dense-c_1.npz && python tmac.py fresh787635-dense-b 2 20 32 fresh787635-dense-b_2.npz
+r6sce-7876352	python tmac.py fresh787635-dense-c 2 20 32 fresh787635-dense-c_2.npz
+r6sce-291537	python tmac.py fresh291537-mid-b 1 12 32 fresh291537-mid-b_1.npz && python tmac.py fresh291537-mid-b 2 24 32 fresh291537-mid-b_2.npz && python tmac.py fresh291537-mid-c 1 12 32 fresh291537-mid-c_1.npz && python tmac.py fresh291537-mid-c 2 24 32 fresh291537-mid-c_2.npz
+r6sce-295941	python tmac.py fresh295941-mid-b 1 12 32 fresh295941-mid-b_1.npz && python tmac.py fresh295941-mid-b 2 24 32 fresh295941-mid-b_2.npz && python tmac.py fresh295941-mid-c 1 12 32 fresh295941-mid-c_1.npz && python tmac.py fresh295941-mid-c 2 24 32 fresh295941-mid-c_2.npz
+r6sce-635479	python tmac.py fresh635479-thin-b 1 12 32 fresh635479-thin-b_1.npz && python tmac.py fresh635479-thin-b 2 24 32 fresh635479-thin-b_2.npz && python tmac.py fresh635479-thin-c 1 12 32 fresh635479-thin-c_1.npz && python tmac.py fresh635479-thin-c 2 24 32 fresh635479-thin-c_2.npz
+r6sce-789636	python tmac.py fresh789636-thin-b 1 12 32 fresh789636-thin-b_1.npz && python tmac.py fresh789636-thin-b 2 24 32 fresh789636-thin-b_2.npz && python tmac.py fresh789636-thin-c 1 12 32 fresh789636-thin-c_1.npz && python tmac.py fresh789636-thin-c 2 24 32 fresh789636-thin-c_2.npz
