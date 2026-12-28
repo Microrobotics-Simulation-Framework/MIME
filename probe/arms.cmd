@@ -1,0 +1,10 @@
+r7m3d-d10st	python run.py ballopen-5-a d10st.json T=1 still=1 rule=stand
+r7m3d-d10e1	python run.py ballopen-5-a d10e1.json T=1 still=1 e=1
+r7m3d-d10e4	python run.py ballopen-5-a d10e4.json T=1 still=1 e=.25
+r7m3d-d10e16	python run.py ballopen-5-a d10e16.json T=1 still=1 e=.0625
+r7m3d-d10two	python run.py ballopen-5-a d10two.json T=1 still=1 e=0
+r7m3d-d100st	python run.py ballopen-50-a d100st.json T=1 still=1 rule=stand
+r7m3d-d100e1	python run.py ballopen-50-a d100e1.json T=1 still=1 e=1
+r7m3d-d100e4	python run.py ballopen-50-a d100e4.json T=1 still=1 e=.25
+r7m3d-d100e16	python run.py ballopen-50-a d100e16.json T=1 still=1 e=.0625
+r7m3d-d100two	python run.py ballopen-50-a d100two.json T=1 still=1 e=0

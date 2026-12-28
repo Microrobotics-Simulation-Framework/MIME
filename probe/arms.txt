@@ -1,0 +1,10 @@
+r7m3d-d10st
+r7m3d-d10e1
+r7m3d-d10e4
+r7m3d-d10e16
+r7m3d-d10two
+r7m3d-d100st
+r7m3d-d100e1
+r7m3d-d100e4
+r7m3d-d100e16
+r7m3d-d100two
