@@ -1,0 +1,3 @@
+spb0B	python pool.py 4 fresh_spb_446504:300:c fresh_spb_446504:300:b fresh_spb_446504:300:a fresh_spb_446504:100:c fresh_spb_446504:100:b fresh_spb_446504:100:a fresh_spb_446504:1:c fresh_spb_446504:1:b fresh_spb_446504:1:a
+frb0B	python pool.py 4 fresh_frb_446504:300:c fresh_frb_446504:300:b fresh_frb_446504:300:a fresh_frb_446504:100:c fresh_frb_446504:100:b fresh_frb_446504:100:a fresh_frb_446504:1:c fresh_frb_446504:1:b fresh_frb_446504:1:a
+frp0B	python pool.py 4 fresh_frp_446504:300:c fresh_frp_446504:300:b fresh_frp_446504:300:a fresh_frp_446504:100:c fresh_frp_446504:100:b fresh_frp_446504:100:a fresh_frp_446504:1:c fresh_frp_446504:1:b fresh_frp_446504:1:a
