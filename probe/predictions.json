@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-28T00:15:37+00:00, committed before the probe ran: diag probe r6win-c, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "lb1m2": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1 k2=0,200,40000 m=2",
+   "lb15m2": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1.5 k2=0,200,40000 m=2",
+   "lc1m2": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=C:1 k2=0,200,40000 m=2",
+   "lc15m2": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=C:1.5 k2=0,200,40000 m=2",
+   "tb1m2": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1 k2=0,200,40000 m=2",
+   "tb15m2": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1.5 k2=0,200,40000 m=2",
+   "tc1m2": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=C:1 k2=0,200,40000 m=2",
+   "tc15m2": "python run.py out/r.json scene=turned-mid-b t=.05 org=-.43,-.37,-.31 kinds=C:1.5 k2=0,200,40000 m=2",
+   "cb1m2": "python run.py out/r.json room=ball:3,3,3:3 c=3,3,3 kinds=B:1 k2=0,100,10000 m=2",
+   "gb1m2": "python run.py out/r.json room=ball:3,3,3:3 c=3.6,3,3.8 kinds=B:1 k2=0,100,10000 m=2",
+   "wb1m2": "python run.py out/r.json room=ball:5,5,5:5 c=5,5,5 kinds=B:1 k2=0,100,10000 m=2",
+   "lb1m2n9": "python run.py out/r.json scene=straight-mid-b t=.05 org=-.43,-.37,-.31 kinds=B:1 k2=0 m=2 n=9",
+   "mlb1m2": "python run.py out/r.json room=box:8,6,6 body=box:1,.8,.6 c=2.32,3.07,2.9 w=0,0,0 d=1,.3,.2 org=-.43,-.37,-.31 kinds=B:1 k2=200 m=2 shift=-0.04,-0.03,-0.02,-0.01,0.00,0.01,0.02,0.03,0.04",
+   "mlc1m2": "python run.py out/r.json room=box:8,6,6 body=box:1,.8,.6 c=2.32,3.07,2.9 w=0,0,0 d=1,.3,.2 org=-.43,-.37,-.31 kinds=C:1 k2=200 m=2 shift=-0.04,-0.03,-0.02,-0.01,0.00,0.01,0.02,0.03,0.04",
+   "mtb1m2": "python run.py out/r.json room=box:8,6,6 body=box:1,.8,.6 c=2.32,3.07,2.9 w=0,0,.5235987756 d=1,.3,.2 org=-.43,-.37,-.31 kinds=B:1 k2=200 m=2 shift=-0.04,-0.03,-0.02,-0.01,0.00,0.01,0.02,0.03,0.04",
+   "mtc1m2": "python run.py out/r.json room=box:8,6,6 body=box:1,.8,.6 c=2.32,3.07,2.9 w=0,0,.5235987756 d=1,.3,.2 org=-.43,-.37,-.31 kinds=C:1 k2=200 m=2 shift=-0.04,-0.03,-0.02,-0.01,0.00,0.01,0.02,0.03,0.04"
+  },
+  "files": [
+   "kern.py",
+   "run.py",
+   "scenes.py",
+   "win3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "918783a50dfd9736f8e7078c3617512299191f513a07ee4e2b3e6d8754b51f2e",
+   "seat_commit": "5233775eebde04e7ebcddd78293f52b7055d02e8",
+   "committed": "2026-12-28T00:15:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
