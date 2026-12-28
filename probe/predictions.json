@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T20:54:36+00:00, committed before the probe ran: diag probe r7t3d-1, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "1a": "python run.py round-10-a bs10.json T=.4 start=sudden",
+   "1b": "python run.py round-100-a bs100.json T=.4 start=sudden",
+   "1c": "python run.py round-1000-a bs1000.json T=.4 start=sudden",
+   "1d": "python run.py straight-10-a xs10.json T=.4 start=sudden",
+   "1e": "python run.py straight-100-a xs100.json T=.4 start=sudden",
+   "1f": "python run.py straight-1000-a xs1000.json T=.4 start=sudden",
+   "1g": "python run.py ballstopz-100-a st100.json T=.7 start=soft stop=.4",
+   "1h": "python run.py ballstopz-1000-a st1000.json T=.7 start=soft stop=.4",
+   "1i": "python run.py ac063-100-a ac063-100.json T=.8 start=soft",
+   "1j": "python run.py ac063-1000-a ac063-1000.json T=.5 start=soft",
+   "1k": "python run.py sp063-100-a sp063-100.json T=.5 start=soft",
+   "1l": "python run.py round-100-a so100.json T=.8 start=soft",
+   "1m": "python run.py ac063-0-a rz1.json steps=1 start=sudden && python run.py ac063-0-a rz0.json steps=1 start=sudden rule=stand",
+   "1n": "python run.py free-10-a fr10.json T=.6 start=soft push=1 ratio=2"
+  },
+  "files": [
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f13c5dfeb53be4ed08993c97f8bb72d2ff88ccd7f3b09f2f2535c6deb8b3e3c9",
+   "seat_commit": "8b0a1b206f62a67939f77499f2a0e1b342e3ee5d",
+   "committed": "2026-12-28T20:53:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
