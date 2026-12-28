@@ -1,0 +1,54 @@
+{
+ "written": "2026-12-28T18:35:06+00:00, committed before the probe ran: diag probe r7sce-q, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r7sce-q1": "python axi2.py pair-100s_a.npz room=pair R=2.8 z0=1.48 U=-.5 T=1.05 path=soft rho=100 n=32 m=20 dt=.005 d0=.05 out=.0125 && python axi2.py pair-100s_b.npz room=pair R=2.8 z0=1.48 U=-.5 T=1.05 path=soft rho=100 n=48 m=30 dt=.0033333 d0=.05 out=.0125 && python axi2.py pair-100s_c.npz room=pair R=2.8 z0=1.48 U=-.5 T=1.05 path=soft rho=100 n=72 m=45 dt=.0022222 d0=.05 out=.0125",
+   "r7sce-q2": "python hand2.py h-pair-100s-A.npz kind=pair R=2.8 rho=100 n=1.5 dt=.0125 && python hand2.py h-pair-100s-B.npz kind=pair R=2.8 rho=100 n=1.5 dt=.00625 && python hand2.py h-pair-100s-C.npz kind=pair R=2.8 rho=100 n=2.25 dt=.0125 && python hand2.py h-pair-100s-D.npz kind=pair R=2.8 rho=100 n=2.25 dt=.00625"
+  },
+  "files": [
+   "axi2.py",
+   "hand2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "183004c6efe984f77722bbf2bc65e661c2b3ae637f62fa03823c76883f0db6dd",
+   "seat_commit": "350e8e4130a29f2d6a667ebdfd997e55f42e6015",
+   "committed": "2026-12-28T18:34:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
