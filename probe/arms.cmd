@@ -1,0 +1,7 @@
+r6mv4-e101	python carry.py oblique-mid-b 1 2 4 4 oblique-mid-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'
+r6mv4-e102	python carry.py turned-mid-b 1 2 4 4 turned-mid-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'
+r6mv4-e103	python carry.py tilted-mid-b 1 2 0 4 tilted-mid-b.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)'
+r6mv4-e104	python carry.py ballcar-mid-b 1 2 6 6 ballcar-mid-b.npz ap 0 3 0,0,0 'dict(gs=2,nang=72)'
+r6mv4-e105	python carry.py ballcar-dense-b 1 2 6 6 ballcar-dense-b.npz ap 0 3 0,0,0 'dict(gs=2,nang=72)'
+r6mv4-e106	python carry.py straight-dense-c 1 2 4 3 straight-dense-c-n3.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'
+r6mv4-e107	python carry.py straight-mid-b 1 2 4 4 straight-mid-b-one.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True,nk=1)'
