@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-28T02:45:17+00:00, committed before the probe ran: diag probe r6mv4-a2, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv4-a201": "python rest.py c5.json 1 3 5 'dict(tensor=2,gs=2,reach=3.)' level",
+   "r6mv4-a202": "python rest.py c5f1.json 1 3 5 'dict(tensor=2,gs=2,reach=3.,fine=(.25,))' level",
+   "r6mv4-a203": "python rest.py c5f2.json 1 3 5 'dict(tensor=2,gs=2,reach=3.,fine=(.25,.06))' level",
+   "r6mv4-a204": "python rest.py c6f1.json 1 3 6 'dict(tensor=2,gs=2,reach=3.,fine=(.25,))' level",
+   "r6mv4-a205": "python rest.py c7.json 1 3 7 'dict(tensor=2,gs=2,reach=3.)' level slant",
+   "r6mv4-a206": "python rest.py c7f1.json 1 3 7 'dict(tensor=2,gs=2,reach=3.,fine=(.25,))' level slant",
+   "r6mv4-a207": "python rest.py c9.json 1 3 9 'dict(tensor=2,gs=2,reach=3.)' slant plate near",
+   "r6mv4-a208": "python rest.py t4.json 1 4 7 'dict(gs=2,reach=3.)' level tilted",
+   "r6mv4-a209": "python rest.py t0.json 1 0 7 'dict(gs=2,reach=3.)' level tilted plate2",
+   "r6mv4-a210": "python rest.py t7.json 1 7 9 'dict(gs=2,reach=3.)' level",
+   "r6mv4-a211": "python bref.py b94.json 9 4 near",
+   "r6mv4-a212": "python rest.py c5m.json 1 3 5 'dict(tensor=2,gs=2,reach=3.,fine=(4.,2.))' level",
+   "r6mv4-a213": "python rest.py half.json .5 3 5 'dict(tensor=2,gs=2,reach=3.)' level"
+  },
+  "files": [
+   "bi.py",
+   "bref.py",
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "poses.py",
+   "quad.py",
+   "rest.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "14da93aafeb62e524706d5f1cd70100e542956a9c117cfb4383e7d6abb795ecb",
+   "seat_commit": "25ba4820547378eaba7aba5ce6932d14351ef742",
+   "committed": "2026-12-28T02:45:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
