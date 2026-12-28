@@ -1,0 +1,7 @@
+barstiffX
+barstiffY
+blocksoftX
+blocksoftY
+pushr
+pushX
+pushY
