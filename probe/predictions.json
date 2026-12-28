@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T02:45:05+00:00, committed before the probe ran: diag probe r6atc-3, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q0": "python -W ignore atrun.py mform_r6arc 1 .07 .63 out.jsonl ngon_120_1@nq=40",
+   "q1": "python -W ignore atrun.py mform_r6arc 1 .07 .63 out.jsonl ngon_120_1@nqo=24",
+   "q2": "python -W ignore atrun.py mform_r6arc 1 .07 .63 out.jsonl ngon_120_1@nlow=22",
+   "q3": "python -W ignore atrun.py mform_r6arc 1 .07 .63 out.jsonl ngon_120_1@nq=36@nqo=24@nlow=20",
+   "q4": "python -W ignore atrun.py mform_r6arc 1 .07 .63 out.jsonl ngon_240_1",
+   "q5": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl ngon_480_1",
+   "q6": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl two_340_1_1e6 two_340_1000_1"
+  },
+  "files": [
+   "atcore.py",
+   "atfem.py",
+   "atgeo.py",
+   "atrun.py",
+   "atscene.py",
+   "atsq.py",
+   "atwhere.py",
+   "facebase.py",
+   "geom.py",
+   "iface.py",
+   "mform_r6arc.py",
+   "mref.py",
+   "mscene.py",
+   "t0.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "8591a8915305307d5d8e0597cd1e6c65ad9d03ea8174bcf3c084570b0686e6ce",
+   "seat_commit": "9dec1b63e501be3fe23913e1d20aa6f0537081b5",
+   "committed": "2026-12-28T02:45:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
