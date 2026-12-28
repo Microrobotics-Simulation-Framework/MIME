@@ -1,0 +1,5 @@
+dscA
+dscB
+sdn
+mov
+stp
