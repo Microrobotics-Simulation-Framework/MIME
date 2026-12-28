@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-28T11:24:23+00:00, committed before the probe ran: diag probe r7sfc-look3, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "restT0": "python -W ignore fresh.py rest restT0.json 447222 0:6 'rm=1;thin=1'",
+   "restT1": "python -W ignore fresh.py rest restT1.json 447222 6:12 'rm=1;thin=1'",
+   "restT2": "python -W ignore fresh.py rest restT2.json 447222 12:18 'rm=1;thin=1'",
+   "restT3": "python -W ignore fresh.py rest restT3.json 447222 18:24 'rm=1;thin=1'",
+   "stepT0a": "python -W ignore fresh.py step stepT0a.json 447222 0:4 'rm=1;thin=1'",
+   "stepT0b": "python -W ignore fresh.py step stepT0b.json 447222 4:8 'rm=1;thin=1'",
+   "stepT1a": "python -W ignore fresh.py step stepT1a.json 447223 0:4 'rm=1;thin=1'",
+   "stepT1b": "python -W ignore fresh.py step stepT1b.json 447223 4:8 'rm=1;thin=1'",
+   "stepT2a": "python -W ignore fresh.py step stepT2a.json 447224 0:4 'rm=1;thin=1'",
+   "stepT2b": "python -W ignore fresh.py step stepT2b.json 447224 4:8 'rm=1;thin=1'",
+   "soft3a": "python -W ignore vary.py thin=1,nt=10,nd=10,sub=.25/thin=1,ridge=1e-11/thin=1,ridge=1e-9 > soft3a.txt",
+   "soft3b": "python -W ignore vary.py thin=1,w0=1/thin=1,cort=8/thin=1,lev=0/thin=1,inner=0/thin=1,L=2 > soft3b.txt"
+  },
+  "files": [
+   "bench.py",
+   "cl.py",
+   "encl.py",
+   "fresh.py",
+   "geom.py",
+   "hole.py",
+   "leanb.py",
+   "mar.py",
+   "mform_r6uni.py",
+   "mref.py",
+   "mscene.py",
+   "t0.py",
+   "t_conv.py",
+   "uni.py",
+   "unik.py",
+   "vary.py",
+   "why.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "41062ff37ed2fe93d292a1b55715a78bbbd151938569eb4c532130639c96bb3d",
+   "seat_commit": "663e52f5399baef997bc8bccd88b48f89bf095e2",
+   "committed": "2026-12-28T11:24:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
