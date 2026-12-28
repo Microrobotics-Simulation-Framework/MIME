@@ -1,0 +1,10 @@
+mp12	python mac.py out/mp12.json half=1,.8,.1 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004
+mp10	python mac.py out/mp10.json half=1,.8,.1 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004
+mp22	python mac.py out/mp22.json half=1,.8,.03 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004
+mp20	python mac.py out/mp20.json half=1,.8,.03 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004
+mr12	python mac.py out/mr12.json half=1,.1,.1 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004
+mr10	python mac.py out/mr10.json half=1,.1,.1 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004
+mr22	python mac.py out/mr22.json half=1,.03,.03 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004
+mr20	python mac.py out/mr20.json half=1,.03,.03 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004
+mb2	python mac.py out/mb2.json half=.75,.6,.5 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004
+mb0	python mac.py out/mb0.json half=.75,.6,.5 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004

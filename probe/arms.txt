@@ -1,0 +1,10 @@
+mp12
+mp10
+mp22
+mp20
+mr12
+mr10
+mr22
+mr20
+mb2
+mb0
