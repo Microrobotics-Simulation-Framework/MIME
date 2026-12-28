@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-28T23:48:57+00:00, committed before the probe ran: diag probe r7tr2-b, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "block-1-035-0": "python -W ignore solve.py block-1-0.35-0 th 3 2 .2 .5; python -W ignore solve.py block-1-0.35-0 th 3 1.6 .1 .35; python -W ignore solve.py block-1-0.35-0 th 3 fit=16000",
+   "block-100-035-0": "python -W ignore solve.py block-100-0.35-0 th 3 2 .2 .5; python -W ignore solve.py block-100-0.35-0 th 3 1.6 .1 .35; python -W ignore solve.py block-100-0.35-0 th 3 fit=16000",
+   "block-10000-035-0": "python -W ignore solve.py block-10000-0.35-0 th 3 2 .2 .5; python -W ignore solve.py block-10000-0.35-0 th 3 1.6 .1 .35; python -W ignore solve.py block-10000-0.35-0 th 3 fit=16000",
+   "floor-1-01-0": "python -W ignore solve.py floor-1-0.1-0 th 3 2 .2 .5; python -W ignore solve.py floor-1-0.1-0 th 3 1.6 .1 .35; python -W ignore solve.py floor-1-0.1-0 th 3 fit=16000",
+   "floor-100-01-0": "python -W ignore solve.py floor-100-0.1-0 th 3 2 .2 .5; python -W ignore solve.py floor-100-0.1-0 th 3 1.6 .1 .35; python -W ignore solve.py floor-100-0.1-0 th 3 fit=16000",
+   "floor-10000-01-0": "python -W ignore solve.py floor-10000-0.1-0 th 3 2 .2 .5; python -W ignore solve.py floor-10000-0.1-0 th 3 1.6 .1 .35; python -W ignore solve.py floor-10000-0.1-0 th 3 fit=16000",
+   "tfloor-100-0-035-01-0": "python -W ignore solve.py tfloor-100-0-0.35-0.1-0 th 3 2 .2 .5; python -W ignore solve.py tfloor-100-0-0.35-0.1-0 th 3 1.6 .1 .35; python -W ignore solve.py tfloor-100-0-0.35-0.1-0 th 3 fit=16000",
+   "two-100-10-01-0": "python -W ignore solve.py two-100-10-0.1-0 th 3 2 .2 .5; python -W ignore solve.py two-100-10-0.1-0 th 3 1.6 .1 .35; python -W ignore solve.py two-100-10-0.1-0 th 3 fit=16000",
+   "sheet-1-01-30-none-0": "python -W ignore solve.py sheet-1-0.1-3.0-None-0 th 3 2 .2 .5; python -W ignore solve.py sheet-1-0.1-3.0-None-0 th 3 1.6 .1 .35; python -W ignore solve.py sheet-1-0.1-3.0-None-0 th 3 fit=16000",
+   "sheet-100-01-30-none-0": "python -W ignore solve.py sheet-100-0.1-3.0-None-0 th 3 2 .2 .5; python -W ignore solve.py sheet-100-0.1-3.0-None-0 th 3 1.6 .1 .35; python -W ignore solve.py sheet-100-0.1-3.0-None-0 th 3 fit=16000",
+   "sheet-10000-01-30-none-0": "python -W ignore solve.py sheet-10000-0.1-3.0-None-0 th 3 2 .2 .5; python -W ignore solve.py sheet-10000-0.1-3.0-None-0 th 3 1.6 .1 .35; python -W ignore solve.py sheet-10000-0.1-3.0-None-0 th 3 fit=16000",
+   "sheet-100-01-30-01-0": "python -W ignore solve.py sheet-100-0.1-3.0-0.1-0 th 3 2 .2 .5; python -W ignore solve.py sheet-100-0.1-3.0-0.1-0 th 3 1.6 .1 .35; python -W ignore solve.py sheet-100-0.1-3.0-0.1-0 th 3 fit=16000",
+   "sheet-100-01-0-none-0": "python -W ignore solve.py sheet-100-0.1-0-None-0 th 3 2 .2 .5; python -W ignore solve.py sheet-100-0.1-0-None-0 th 3 1.6 .1 .35; python -W ignore solve.py sheet-100-0.1-0-None-0 th 3 fit=16000",
+   "press-1-01-0": "python -W ignore solve.py press-1-0.1-0 th 3 2 .2 .5; python -W ignore solve.py press-1-0.1-0 th 3 1.7 .12 .38; python -W ignore solve.py press-1-0.1-0 th 3 fit=16000",
+   "press-100-01-0": "python -W ignore solve.py press-100-0.1-0 th 3 2 .2 .5; python -W ignore solve.py press-100-0.1-0 th 3 1.7 .12 .38; python -W ignore solve.py press-100-0.1-0 th 3 fit=16000",
+   "press-10000-01-0": "python -W ignore solve.py press-10000-0.1-0 th 3 2 .2 .5; python -W ignore solve.py press-10000-0.1-0 th 3 1.7 .12 .38; python -W ignore solve.py press-10000-0.1-0 th 3 fit=16000",
+   "cant-100-0": "python -W ignore solve.py cant-100-0 th 3 2 .2 .5; python -W ignore solve.py cant-100-0 th 3 1.7 .12 .38; python -W ignore solve.py cant-100-0 th 3 fit=16000",
+   "hblock-100-035-0": "python -W ignore solve.py block-100-0.35-0 hdg 2 2 .2 .5; python -W ignore solve.py block-100-0.35-0 hdg 2 1.6 .1 .35",
+   "hsheet-100-01-30-none-0": "python -W ignore solve.py sheet-100-0.1-3.0-None-0 hdg 2 2 .2 .5; python -W ignore solve.py sheet-100-0.1-3.0-None-0 hdg 2 1.6 .1 .35",
+   "hfloor-10000-01-0": "python -W ignore solve.py floor-10000-0.1-0 hdg 2 2 .2 .5; python -W ignore solve.py floor-10000-0.1-0 hdg 2 1.6 .1 .35"
+  },
+  "files": [
+   "ball.py",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "56342a23dfc7137aad9ba14e8e69c759fbeaf1a7e22e41419eb239d7b48aac71",
+   "seat_commit": "fe0513b2ba6d4f9aba5953df70be1b3691e1489e",
+   "committed": "2026-12-28T23:48:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
