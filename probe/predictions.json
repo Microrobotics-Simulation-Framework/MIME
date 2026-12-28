@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-28T04:44:46+00:00, committed before the probe ran: diag probe r6nrg-1a, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "epA1": "python fre.py epA1.json rule=A body=plate half=.8,.05 dt=.1 n=12 sub=2",
+   "epB1": "python fre.py epB1.json rule=B body=plate half=.8,.05 dt=.1 n=12 sub=2",
+   "epA03": "python fre.py epA03.json rule=A body=plate half=.8,.05 dt=.03 n=40 sub=1",
+   "epB03": "python fre.py epB03.json rule=B body=plate half=.8,.05 dt=.03 n=40 sub=1",
+   "epA01": "python fre.py epA01.json rule=A body=plate half=.8,.05 dt=.01 n=60 sub=1",
+   "epB01": "python fre.py epB01.json rule=B body=plate half=.8,.05 dt=.01 n=60 sub=1",
+   "epA003": "python fre.py epA003.json rule=A body=plate half=.8,.05 dt=.003 n=60 sub=1",
+   "epB003": "python fre.py epB003.json rule=B body=plate half=.8,.05 dt=.003 n=60 sub=1",
+   "epC1": "python fre.py epC1.json rule=C body=plate half=.8,.05 dt=.1 n=12",
+   "epC03": "python fre.py epC03.json rule=C body=plate half=.8,.05 dt=.03 n=30",
+   "ebA1": "python fre.py ebA1.json rule=A body=box half=.75,.5 dt=.1 n=12 sub=2",
+   "ebB1": "python fre.py ebB1.json rule=B body=box half=.75,.5 dt=.1 n=12 sub=2",
+   "ebA03": "python fre.py ebA03.json rule=A body=box half=.75,.5 dt=.03 n=40 sub=1",
+   "ebB03": "python fre.py ebB03.json rule=B body=box half=.75,.5 dt=.03 n=40 sub=1",
+   "ebA01": "python fre.py ebA01.json rule=A body=box half=.75,.5 dt=.01 n=60 sub=1",
+   "ebB01": "python fre.py ebB01.json rule=B body=box half=.75,.5 dt=.01 n=60 sub=1",
+   "ebA003": "python fre.py ebA003.json rule=A body=box half=.75,.5 dt=.003 n=60 sub=1",
+   "ebB003": "python fre.py ebB003.json rule=B body=box half=.75,.5 dt=.003 n=60 sub=1",
+   "ebC1": "python fre.py ebC1.json rule=C body=box half=.75,.5 dt=.1 n=12",
+   "ebC03": "python fre.py ebC03.json rule=C body=box half=.75,.5 dt=.03 n=30",
+   "lA03": "python fre.py lA03.json rule=A body=plate half=.8,.05 dt=.03 n=1000 U=0,0,2.4 nq=8 every=10",
+   "lA1": "python fre.py lA1.json rule=A body=plate half=.8,.05 dt=.1 n=1000 U=0,0,2.4 nq=8 every=10"
+  },
+  "files": [
+   "fre.py",
+   "leanb.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.5,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1fbc3a7e2b321f492c5695c98b3b7a3e09030a1f359cbc8064b48a03f6b147bd",
+   "seat_commit": "53641b7c1bf691ba75e77c848d06ae6555eda1e9",
+   "committed": "2026-12-28T04:40:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
