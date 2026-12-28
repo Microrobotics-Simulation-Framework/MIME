@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-28T05:06:39+00:00, committed before the probe ran: diag probe r6scu-t2, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "uni",
+  "arms": {
+   "t0": "python -W ignore truth2.py scy-0-side_.01_r_300 scy-0-off_.01_r_300 scy-0-side_.002_r_300"
+  },
+  "files": [
+   "atfem.py",
+   "atgeo.py",
+   "atrun.py",
+   "atscene.py",
+   "dense.py",
+   "encl.py",
+   "geom.py",
+   "leanb.py",
+   "mform_r6uni.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "polys.py",
+   "scu.py",
+   "scx.py",
+   "sown.py",
+   "t_conv.py",
+   "tcor.py",
+   "truth2.py",
+   "ujudge.py",
+   "unik.py",
+   "wscn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "054feda2740b2be554d617f83d698ef95110ffb322e31cab7789b8ac4cb62c9d",
+   "seat_commit": "49b5ce38c0861027f4d2f1c72fc18eaf13eab645",
+   "committed": "2026-12-28T05:06:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
