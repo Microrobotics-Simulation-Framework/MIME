@@ -1,0 +1,6 @@
+stiff_a	python -W ignore box3.py out.jsonl stiff_a "(2,1.6,1.2)" "(2.4,3.07,2.9)" 1e4 0 .5 4 "(.45,1.)" "()" && python -W ignore box3.py out.jsonl stiff_b "(2,1.6,1.2)" "(2.4,3.07,2.9)" 1e4 0 .5 4 "(.15,.45,1.)" "(.15,)" && python -W ignore box3.py out.jsonl stiff_b6 "(2,1.6,1.2)" "(2.4,3.07,2.9)" 1e4 0 .5 6 "(.15,.45,1.)" "(.15,)"
+stiff_c	python -W ignore box3.py out.jsonl stiff_c "(2,1.6,1.2)" "(2.4,3.07,2.9)" 1e4 0 .7 4 "(.05,.15,.45,1.)" "(.05,.15)"
+soft	python -W ignore box3.py out.jsonl soft_b "(2,1.6,1.2)" "(2.4,3.07,2.9)" 10 0 .5 4 "(.15,.45,1.)" "(.15,)" && python -W ignore box3.py out.jsonl soft_c "(2,1.6,1.2)" "(2.4,3.07,2.9)" 10 0 .7 4 "(.05,.15,.45,1.)" "(.05,.15)"
+dense	python -W ignore box3.py out.jsonl dense_b "(2,1.6,1.2)" "(2.4,3.07,2.9)" 10 1e3 .5 4 "(.15,.45,1.)" "(.15,)" && python -W ignore box3.py out.jsonl dense_c "(2,1.6,1.2)" "(2.4,3.07,2.9)" 10 1e3 .7 4 "(.05,.15,.45,1.)" "(.05,.15)"
+sheet	python -W ignore box3.py out.jsonl sheet_0 "(4,3,.05)" "(3.9,3.07,2.6)" 100 0 1. 4 "(.45,1.)" "()" && python -W ignore box3.py out.jsonl sheet_a "(4,3,.05)" "(3.9,3.07,2.6)" 100 0 .7 4 "(.45,1.)" "()" && python -W ignore box3.py out.jsonl sheet_b "(4,3,.05)" "(3.9,3.07,2.6)" 100 0 .7 4 "(.15,.45,1.)" "(.15,)"
+sheetc	python -W ignore box3.py out.jsonl sheet_c "(4,3,.05)" "(3.9,3.07,2.6)" 100 0 1. 4 "(.05,.15,.45,1.)" "(.05,.15)"

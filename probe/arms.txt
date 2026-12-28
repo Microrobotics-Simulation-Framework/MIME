@@ -1,0 +1,6 @@
+stiff_a
+stiff_c
+soft
+dense
+sheet
+sheetc
