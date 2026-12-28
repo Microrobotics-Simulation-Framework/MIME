@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T00:16:37+00:00, committed before the probe ran: diag probe r6win-e, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "lzb1m1": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1 m=1 k2=0",
+   "lzb1m2": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1 m=2 k2=0",
+   "lzb15m1": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1.5 m=1 k2=0",
+   "tzb1m1": "python itr.py out/r.json scene=turned-mid-b org=-.43,-.37,-.31 kind=B:1 m=1 k2=0",
+   "tzb1m2": "python itr.py out/r.json scene=turned-mid-b org=-.43,-.37,-.31 kind=B:1 m=2 k2=0",
+   "tzb15m1": "python itr.py out/r.json scene=turned-mid-b org=-.43,-.37,-.31 kind=B:1.5 m=1 k2=0",
+   "lzh66": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1 m=1 k2=0 h=.6666666667",
+   "wzb1m2": "python itr.py out/r.json scene=ballcar-mid-b room=ball:5,5,5:5 c=5,5,5 kind=B:1 m=2 k2=0 solvers=G,Gf",
+   "ldb1m1": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1 m=1 k2=10000",
+   "ldb1m2": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1 m=2 k2=10000",
+   "ldb15m1": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1.5 m=1 k2=10000",
+   "tdb1m1": "python itr.py out/r.json scene=turned-mid-b org=-.43,-.37,-.31 kind=B:1 m=1 k2=10000",
+   "tdb1m2": "python itr.py out/r.json scene=turned-mid-b org=-.43,-.37,-.31 kind=B:1 m=2 k2=10000",
+   "tdb15m1": "python itr.py out/r.json scene=turned-mid-b org=-.43,-.37,-.31 kind=B:1.5 m=1 k2=10000",
+   "ldh66": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1 m=1 k2=10000 h=.6666666667",
+   "wdb1m2": "python itr.py out/r.json scene=ballcar-mid-b room=ball:5,5,5:5 c=5,5,5 kind=B:1 m=2 k2=10000 solvers=G,Gf"
+  },
+  "files": [
+   "itr.py",
+   "kern.py",
+   "scenes.py",
+   "sol.py",
+   "win3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "918783a50dfd9736f8e7078c3617512299191f513a07ee4e2b3e6d8754b51f2e",
+   "seat_commit": "5233775eebde04e7ebcddd78293f52b7055d02e8",
+   "committed": "2026-12-28T00:15:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
