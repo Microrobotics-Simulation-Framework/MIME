@@ -1,0 +1,62 @@
+[
+ {
+  "path": "alone.py",
+  "sha256_local": "74ee70cf49c1237766ad889a362e529c4f0bc3179920452f1c9a7b97779039f5",
+  "sha256_copied": "74ee70cf49c1237766ad889a362e529c4f0bc3179920452f1c9a7b97779039f5"
+ },
+ {
+  "path": "dist.py",
+  "sha256_local": "40f64ecdf341e559395614bc0d37ee079b6e063381d337b700b812cf5559d81e",
+  "sha256_copied": "40f64ecdf341e559395614bc0d37ee079b6e063381d337b700b812cf5559d81e"
+ },
+ {
+  "path": "distq.py",
+  "sha256_local": "2098d5415fcf36a8e00521ceb823b4cf1de4a1ce6c07df07b865d00e2e5f37ef",
+  "sha256_copied": "2098d5415fcf36a8e00521ceb823b4cf1de4a1ce6c07df07b865d00e2e5f37ef"
+ },
+ {
+  "path": "fast.py",
+  "sha256_local": "58684f4ad453cde9ff604b388db40f061ffbfa60e2e18d4f67e69e42c5af29ed",
+  "sha256_copied": "58684f4ad453cde9ff604b388db40f061ffbfa60e2e18d4f67e69e42c5af29ed"
+ },
+ {
+  "path": "lean.py",
+  "sha256_local": "97b1179322f4591342f4c7fc5108451ef868bd2ed532c9db9ae2554a0c9abb67",
+  "sha256_copied": "97b1179322f4591342f4c7fc5108451ef868bd2ed532c9db9ae2554a0c9abb67"
+ },
+ {
+  "path": "poses.py",
+  "sha256_local": "c8ee6f2c44ac2ceaf8a6875285590c9e0fc528844dcc3021fc3c3c0e54c5ff6d",
+  "sha256_copied": "c8ee6f2c44ac2ceaf8a6875285590c9e0fc528844dcc3021fc3c3c0e54c5ff6d"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "43d7eb6fdd4ad0aee45093cede5f546ad47d3a553e9d746064b8208514351cfb",
+  "sha256_copied": "43d7eb6fdd4ad0aee45093cede5f546ad47d3a553e9d746064b8208514351cfb"
+ },
+ {
+  "path": "quick.py",
+  "sha256_local": "24c649719cef2ba3daf4782ee7411369dc531a74e44419d374bae61f60e80314",
+  "sha256_copied": "24c649719cef2ba3daf4782ee7411369dc531a74e44419d374bae61f60e80314"
+ },
+ {
+  "path": "rule.py",
+  "sha256_local": "a7e37f5de0309c10e019dc6837b3e529e7dfc0a8bcd4e35ff6c2e314577fdb62",
+  "sha256_copied": "a7e37f5de0309c10e019dc6837b3e529e7dfc0a8bcd4e35ff6c2e314577fdb62"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "65edaf2ecdc34d8cf3797d9139c05d4caccc03c61500e91bae7896b225bdba77",
+  "sha256_copied": "65edaf2ecdc34d8cf3797d9139c05d4caccc03c61500e91bae7896b225bdba77"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "b0bce40b62e038594a964bbfc7289921ead90eded6ec1296fb23f3f9c4bd8019",
+  "sha256_copied": "b0bce40b62e038594a964bbfc7289921ead90eded6ec1296fb23f3f9c4bd8019"
+ },
+ {
+  "path": "travel.py",
+  "sha256_local": "946a0167038b8896c8b1aadc5de6dc89efd8b90d473f036d9484aeaaa6b50afe",
+  "sha256_copied": "946a0167038b8896c8b1aadc5de6dc89efd8b90d473f036d9484aeaaa6b50afe"
+ }
+]
