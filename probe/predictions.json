@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-28T00:29:49+00:00, committed before the probe ran: diag probe r6rf2-9, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "srda3": "python fem2.py screwrun-dense-a 30 16 screwrun-dense-a_3.npz",
+   "srdb3": "python fem2.py screwrun-dense-b 30 16 screwrun-dense-b_3.npz",
+   "srdc3": "python fem2.py screwrun-dense-c 30 16 screwrun-dense-c_3.npz",
+   "srdbl": "python fem2.py screwrun-dense-b 18 22 screwrun-dense-b_l.npz",
+   "srmb3": "python fem2.py screwrun-mid-b 30 14 screwrun-mid-b_3.npz"
+  },
+  "files": [
+   "fem.py",
+   "fem2.py",
+   "scenes.py",
+   "scenes2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0891cdddd03e35081c96b7170f36ba9ca83ba8389427f2198b6f18c219192c20",
+   "seat_commit": "15a0181dacac82f5f811bd056ca4cb8638d6e304",
+   "committed": "2026-12-28T00:29:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
