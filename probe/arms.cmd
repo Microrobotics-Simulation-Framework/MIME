@@ -1,0 +1,13 @@
+m10	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:mar-1798422502-B_rigid_12
+m11	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:mar-1798422502-B_rigid_24
+m12	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:mar-1798422502-B_rigid_48
+m13	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:mar-1798422502-A_shrink_inward
+m14	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:mar-1798422502-T_sheet_wall
+m15	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:mar-1798422502-D1_left_alone
+m16	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:mar-1798422502-E1_soft
+m17	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:mar-1798422502-E1_rigid
+m18	python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl march:1798422502:B_soft_carried
+m50	python -W ignore sjudge.py mform_r6mt3 .5 .37 .21 out.jsonl march:mar-1798422502-B_rigid_12
+m51	python -W ignore sjudge.py mform_r6mt3 .5 .37 .21 out.jsonl march:mar-1798422502-B_rigid_24
+m52	python -W ignore sjudge.py mform_r6mt3 .5 .37 .21 out.jsonl march:mar-1798422502-B_rigid_48
+m54	python -W ignore sjudge.py mform_r6mt3 .5 .37 .21 out.jsonl march:mar-1798422502-T_sheet_wall
