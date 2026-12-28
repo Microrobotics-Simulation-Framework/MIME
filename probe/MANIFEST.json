@@ -1,0 +1,12 @@
+[
+ {
+  "path": "axi2.py",
+  "sha256_local": "c0709a35c86b8e22db083523d36f5d385d7d145b8d05ae71b49a2a4e0ae1eced",
+  "sha256_copied": "c0709a35c86b8e22db083523d36f5d385d7d145b8d05ae71b49a2a4e0ae1eced"
+ },
+ {
+  "path": "hand2.py",
+  "sha256_local": "75982b907cf2df88e76aee50faae8e19fbbf08a9ab0a8aafad5fb3c6d06bf175",
+  "sha256_copied": "75982b907cf2df88e76aee50faae8e19fbbf08a9ab0a8aafad5fb3c6d06bf175"
+ }
+]
