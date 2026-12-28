@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-28T20:42:12+00:00, committed before the probe ran: diag probe r7ca2-b, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "c1": "python gap.py out/a.json n=1 laws=quad,share && python gap.py out/b.json n=1 bal=0 laws=quad,share",
+   "c2": "python gap.py out/a.json n=2 && python gap.py out/b.json n=2 bal=0 laws=quad,share && python gap.py out/c.json n=2 laws=mix,share trace=1e-6",
+   "c4": "python gap.py out/a.json n=4 laws=quad,share && python gap.py out/b.json n=4 bal=1 laws=quad,share",
+   "c2f": "python gap.py out/a.json n=2 hc=.125 laws=quad,share && python gap.py out/b.json n=2 bal=0 hc=.125 laws=quad,share",
+   "c2g": "python gap.py out/a.json n=2 hc=.0625 laws=quad,share",
+   "c2q": "python gap.py out/a.json n=2 nq=10 laws=quad,share",
+   "c2t": "python gap.py out/a.json n=2 laws=quad tol=1e-3; python gap.py out/b.json n=2 laws=quad tol=1e-5; python gap.py out/c.json n=2 laws=quad tol=1e-6; true",
+   "g4": "python gap.py out/a.json n=4 g1=.002 laws=quad,share",
+   "t2": "python gap.py out/a.json scene=tilt n=2 laws=quad,share && python gap.py out/b.json scene=tilt n=1 laws=quad,share",
+   "p4": "python gap.py out/a.json scene=pass n=4 laws=quad,share && python gap.py out/b.json scene=pass n=4 map=M laws=quad,share",
+   "p8": "python gap.py out/a.json scene=pass n=8 hc=.125 laws=quad,share",
+   "s": "for m in 1 2 4 8 16 32; do python gap.py out/s$m.json n=2 map=S laws=quad start=smooth bal=0 sub=$m; done"
+  },
+  "files": [
+   "balance.py",
+   "carry.py",
+   "field.py",
+   "flow.py",
+   "flow2.py",
+   "gap.py",
+   "geom.py",
+   "laws.py",
+   "leanb.py",
+   "march.py",
+   "mform_r6uni.py",
+   "mine.py",
+   "path.py",
+   "pull.py",
+   "runm.py",
+   "runs.py",
+   "scenes.py",
+   "soft4.py",
+   "unik.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6c9a8ff9d885fe973a4f7f7698bd6858c64b7116548bc164f087cf2a88aa6e54",
+   "seat_commit": "51ff6c5f69af1ad44e8fe86951aaf2e935410889",
+   "committed": "2026-12-28T20:41:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
