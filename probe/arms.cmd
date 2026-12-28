@@ -1,0 +1,4 @@
+block-1-035-10000	python -W ignore solve.py block-1-0.35-10000 th 3 fit=16000; python -W ignore solve.py block-1-0.35-10000 th 3 3 .15 .3; python -W ignore solve.py block-1-0.35-10000 th 3 3 .1 .2; python -W ignore solve.py block-1-0.35-10000 th 3 skin=16000
+block-100-035-10000	python -W ignore solve.py block-100-0.35-10000 th 3 fit=16000; python -W ignore solve.py block-100-0.35-10000 th 3 3 .15 .3; python -W ignore solve.py block-100-0.35-10000 th 3 3 .1 .2; python -W ignore solve.py block-100-0.35-10000 th 3 skin=16000
+block-1-035-1000	python -W ignore solve.py block-1-0.35-1000 th 3 fit=16000; python -W ignore solve.py block-1-0.35-1000 th 3 3 .15 .3; python -W ignore solve.py block-1-0.35-1000 th 3 3 .1 .2; python -W ignore solve.py block-1-0.35-1000 th 3 skin=16000
+p4	python -W ignore solve.py block-1-0.35-10000 th 4 3 .15 .3; python -W ignore solve.py block-1-0.35-10000 th 4 3 .1 .2
