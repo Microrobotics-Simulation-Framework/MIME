@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-28T03:04:39+00:00, committed before the probe ran: diag probe r6scd-fr2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mt3",
+  "arms": {
+   "w0": "python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl fresh:1798422502:M_high fresh:1798422502:S_egg_inward fresh:1798422502:C_gap fresh:1798422502:T_bent",
+   "x0": "python -W ignore sjudge.py mform_r6mt3 .5 .37 .21 out.jsonl fresh:1798422502:M_mid",
+   "w1": "python -W ignore sjudge.py mform_r6mt3 1 .07 .63 out.jsonl fresh:1798422502:M_high fresh:1798422502:S_egg_inward fresh:1798422502:C_gap fresh:1798422502:T_bent",
+   "x1": "python -W ignore sjudge.py mform_r6mt3 .5 .07 .63 out.jsonl fresh:1798422502:M_mid",
+   "y0": "python -W ignore polys.py mform_r6mt3 out.jsonl 25:1 26:1 32:1 48:1 96:1 8:1",
+   "y1": "python -W ignore polys.py mform_r6mt3 out.jsonl 12:1 16:1"
+  },
+  "files": [
+   "dense.py",
+   "encl.py",
+   "facebase.py",
+   "geom.py",
+   "iface.py",
+   "mform_r6mt3.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "polys.py",
+   "sjudge.py",
+   "sown.py",
+   "t_conv.py",
+   "wscn.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "aa44f2195f5a50f3003effc567a41cfee6aed7bc30283f618bbaf083703b000a",
+   "seat_commit": "52600433eb8f315760993bbca1938209b183ac7e",
+   "committed": "2026-12-28T03:04:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
