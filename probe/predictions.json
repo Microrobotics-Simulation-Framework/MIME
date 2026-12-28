@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-28T03:31:58+00:00, committed before the probe ran: diag probe r6mny-g, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "r6mny_g02": "python -W ignore refn.py 0 rnd873789,2 ; python -W ignore refn.py 1e4 rnd873789,2",
+   "r6mny_g04": "python -W ignore refn.py 0 rnd873789,4 ; python -W ignore refn.py 1e4 rnd873789,4",
+   "r6mny_g06": "python -W ignore refn.py 0 rnd873789,6 ; python -W ignore refn.py 1e4 rnd873789,6",
+   "r6mny_g12": "python -W ignore refn.py 0 rnd873790,2 ; python -W ignore refn.py 1e4 rnd873790,2",
+   "r6mny_g14": "python -W ignore refn.py 0 rnd873790,4 ; python -W ignore refn.py 1e4 rnd873790,4",
+   "r6mny_g16": "python -W ignore refn.py 0 rnd873790,6 ; python -W ignore refn.py 1e4 rnd873790,6",
+   "r6mny_g22": "python -W ignore refn.py 0 rnd873791,2 ; python -W ignore refn.py 1e4 rnd873791,2",
+   "r6mny_g24": "python -W ignore refn.py 0 rnd873791,4 ; python -W ignore refn.py 1e4 rnd873791,4",
+   "r6mny_g26": "python -W ignore refn.py 0 rnd873791,6 ; python -W ignore refn.py 1e4 rnd873791,6"
+  },
+  "files": [
+   "fem.py",
+   "fresh.py",
+   "iface.py",
+   "many.py",
+   "ref.py",
+   "refm.py",
+   "refn.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d6302a1168190a7e162dd94e6710498c1f0d027b2934d856cc6b6782623fb520",
+   "seat_commit": "929473c7ed96ab8a37d010084072b71441c720fb",
+   "committed": "2026-12-28T03:24:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
