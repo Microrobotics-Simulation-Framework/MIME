@@ -1,0 +1,8 @@
+stpa
+stpb
+wala
+walb
+mova
+movb
+frba
+frbb
