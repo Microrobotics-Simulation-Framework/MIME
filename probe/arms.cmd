@@ -1,0 +1,9 @@
+p05_al	python sheet.py 1.8 .05 none 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8
+p05_p1	python sheet.py 1.8 .05 .1 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8
+p05_p03	python sheet.py 1.8 .05 .03 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8
+p01_al	python sheet.py 1.8 .01 none 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8
+p01_p03	python sheet.py 1.8 .01 .03 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8
+s05_al	python sheet.py 1.8 .05 none 1000 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8
+s05_p03	python sheet.py 1.8 .05 .03 1000 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8
+t2_al	python sheet.py 1.8 .2 none 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8
+chk	python sheet.py 1.8 .05 none 10 rich4,skin 0 1. .6
