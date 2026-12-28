@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-28T00:47:41+00:00, committed before the probe ran: diag probe r6atm-b3, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "mp12": "python mac.py out/mp12.json half=1,.8,.1 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004",
+   "mp10": "python mac.py out/mp10.json half=1,.8,.1 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004",
+   "mp22": "python mac.py out/mp22.json half=1,.8,.03 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004",
+   "mp20": "python mac.py out/mp20.json half=1,.8,.03 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004",
+   "mr12": "python mac.py out/mr12.json half=1,.1,.1 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004",
+   "mr10": "python mac.py out/mr10.json half=1,.1,.1 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004",
+   "mr22": "python mac.py out/mr22.json half=1,.03,.03 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004",
+   "mr20": "python mac.py out/mr20.json half=1,.03,.03 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004",
+   "mb2": "python mac.py out/mb2.json half=.75,.6,.5 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=8,12,16 d0=.004",
+   "mb0": "python mac.py out/mb0.json half=.75,.6,.5 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=8,12,16 d0=.004"
+  },
+  "files": [
+   "mac.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6a96b0222ba877ddf1016eacae1651f41d3cd9c0686a04c91dcc6d38a117eb7c",
+   "seat_commit": "e626dcd88d4b31524426f4e96667129118bdadc1",
+   "committed": "2026-12-28T00:47:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
