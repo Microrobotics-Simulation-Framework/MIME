@@ -1,0 +1,1 @@
+f	python pool.py 4 fresh_two_1:100:c fresh_stp_1:100:c fresh_wal_1:100:c fresh_frp_1:100:c fresh_two_1:100:b fresh_stp_1:100:b fresh_wal_1:100:b fresh_frp_1:100:b fresh_two_1:100:a fresh_stp_1:100:a fresh_wal_1:100:a fresh_frp_1:100:a
