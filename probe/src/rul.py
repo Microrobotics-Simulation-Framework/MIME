@@ -1,0 +1,53 @@
+"""Bodies in viscous fluid (viscosity 1), plane, lean form (leanb.py, unchanged); step rules that differ only in what the solve is told as old speed.
+python rul.py OUT scene=str rho=100 dt=.05 rule=E e=.0625 h=1 ...      (scenes: scenes.py of the reference seat)
+rule S: old flow stands (round 6). R: old speed read at x - dt u_old(x), old arrangement (r4tron). E: carried, share e of the step in a plain solve; e=1 one solve (rule B).
+corr=1: second share carried by 2 x middle - start (place right to second order); corr=0: by the middle flow."""
+import sys, json, time, math, copy, numpy as np, leanb as L, scenes as Z
+a = dict(scene='str', rho='100', dt='.05', rule='E', e='.0625', corr='1', h='1', nq='12', reach='2', sub='1', off='.37,.21', T='', n='', lm='', kink='0', shift='0,0', every='4')
+def run(out, kw):
+    a.update(kw); rho, dt, e, h = (float(a[k]) for k in ('rho', 'dt', 'e', 'h')); rule, corr, sub = a['rule'], a['corr'] == '1', int(a['sub']); off = np.array([float(v) for v in a['off'].split(',')]); sc = Z.scene(a['scene'], rho); B = sc['bodies']; nb = len(B)
+    e = 1. if rule != 'E' else e; g1, g2 = (1-e)*dt/2, e*dt; n = int(a['n'] or round(float(a['T'] or sc['T'])/dt)); room = np.array(sc['room'], float) if sc['room'][0] != 'disc' else L.ring(sc['room'][1:3], sc['room'][3])
+    sh = [np.array(b['shape'], float) if b['shape'][0] != 'disc' else L.ring((0, 0), b['shape'][1]) for b in B]; free = np.array([bool(b.get('free')) for b in B]); fr = np.repeat(free, 3); Mb = np.zeros((3*nb, 3*nb)); load = np.zeros(3*nb)
+    for i, b in enumerate(B):
+        if free[i]: Mb[3*i:3*i+3, 3*i:3*i+3] = Z.mass(b, rho); load[3*i:3*i+3] = b['load']
+    Ls = L.lengths(h, rho/float(a['lm'] or (g1 or g2))); opt = dict(nq=int(a['nq']), reach=float(a['reach']), Ls=Ls)
+    def poly(q): return [room]+[s@np.array([[math.cos(p[2]), math.sin(p[2])], [-math.sin(p[2]), math.cos(p[2])]])+p[:2] for s, p in zip(sh, q)]
+    def space(q, A, w): return L.Space(poly(q), q[:, :2], off, h, A, w=w, **opt)
+    def flow(S, C, q, U, V=None):
+        """speed at a time tau after the place q: same numbers, bodies moved on with speeds V (told exactly: the carrying flow must touch the bodies' real path)"""
+        V = U if V is None else V; D = C.copy(); D[:3*nb] = V.ravel()
+        def f(X, tau):
+            Y = copy.copy(S); p = q+tau*V; Y.P = poly(p); Y.ref = p[:, :2]; Y.seg, Y.cur, Y.sgn = L.sides(Y.P); return L.old(Y, D, V)(X)
+        return f
+    def back(X, f, tau):
+        g = tau/sub
+        for k in range(sub):
+            t = tau-k*g; k1 = f(X, t); k2 = f(X-g/2*k1, t-g/2); k3 = f(X-g/2*k2, t-g/2); k4 = f(X-g*k3, t-g); X = X-g/6*(k1+2*k2+2*k3+k4)
+        return X
+    def solve(S, g, ub, told):
+        """bodies' speeds told or free (ub = carried old speed of the free ones) -> speeds, numbers, force on the FLUID, sums"""
+        x, F = S.solve(np.eye(3*nb)); y, f0 = S.solve(np.zeros((3*nb, 1)), 1.); f0 = f0[:, 0]; U = told.copy()
+        if fr.any(): U[fr] = np.linalg.solve(F[np.ix_(fr, fr)]+Mb[np.ix_(fr, fr)]/g, (Mb@ub/g+load-f0-F[:, ~fr]@U[~fr])[fr])
+        C = x@U+y[:, 0]; q = dict(D=float(C@(S.K@C)), K=0., Kw=0., m=0.)
+        if S.M is not None: q.update(K=.5*g*float(C@(S.M@C)), Kw=g*S.c0, m=g*float(S.r@C))
+        return U, C, F@U+f0, q
+    q0 = np.array([Z.pose(b, 0.) if 'law' in b else [*b['c'], b['th']] for b in B]); q0[:, :2] += [float(v) for v in a['shift'].split(',')]; q00 = q0.copy(); tol = lambda t: np.array([Z.rate(b, t) if 'law' in b else [0, 0, 0] for b in B]).ravel(); sh0 = np.r_[[float(v) for v in a['shift'].split(',')], 0]
+    pos = lambda t, q: np.array([Z.pose(b, t)+sh0 if 'law' in b else p for b, p in zip(B, q)])
+    U0 = np.array([b['V'] for b in B], float).ravel() if sc['start'] == 'slow' else np.zeros(3*nb); t0 = time.time(); S = space(q0, 0., None); C0 = S.solve(U0.reshape(-1, 1))[0][:, 0]; S0 = space(q0, rho/dt, None) if rho else S; Kf = .5*dt*float(C0@(S0.M@C0)) if rho else 0.; Kb = .5*float(U0@Mb@U0); E0 = max(Kf+Kb, 1e-300); S = S0; res = dict(args=dict(a), rows=[], K0=Kf, Kb0=Kb, F0=(-(S.solve(U0.reshape(-1, 1))[1][:, 0]) if not rho else np.zeros(3*nb)).tolist(), Ls=Ls.tolist())
+    print('unknowns', S.n, 'points', S.npt, 'lengths', Ls, 'K0', Kf, Kb, flush=True); sel = lambda A, Bv: np.where(np.repeat(free, 3), A, Bv)
+    for i in range(1, n+1):
+        t = (i-1)*dt; r = dict(t=i*dt, tm=t+g1); rub = 0.; lost = 0.; work = 0.; T = []
+        if rule == 'S' or rule == 'R':
+            q2 = np.where(free[:, None], q0+dt*U0.reshape(-1, 3), pos(t+dt, q0)); f = L.old(S, C0, U0.reshape(-1, 3)); w2 = f if rule == 'S' else (lambda X: f(X-dt*f(X))); Kr = Kf; Ur = U0; F1 = None
+        elif g1 == 0:
+            q2 = np.where(free[:, None], q0+dt*U0.reshape(-1, 3), pos(t+dt, q0)); f0 = flow(S, C0, q0, U0.reshape(-1, 3), (q2-q0)/dt); fr0 = L.old(S, C0, U0.reshape(-1, 3)); w2 = lambda X: fr0(back(X, f0, dt)); Kr = Kf; Ur = U0; F1 = None
+        else:
+            q1 = np.where(free[:, None], q0+g1*U0.reshape(-1, 3), pos(t+g1, q0)); f0 = flow(S, C0, q0, U0.reshape(-1, 3), (q1-q0)/g1); u0 = L.old(S, C0, U0.reshape(-1, 3)); w1 = lambda X: u0(back(X, f0, g1)); S1 = space(q1, rho/g1, w1 if rho else None)
+            U1, C1, F1, s1 = solve(S1, g1, U0, tol(t+g1)); T.append(s1['Kw']-Kf); Ur = 2*U1-U0; Kr = 4*s1['K']-2*s1['m']+s1['Kw']; G = g1+g2; V = (Ur if corr else U1).reshape(-1, 3); q2 = np.where(free[:, None], q1+G*V, pos(t+dt, q1)); f1 = flow(S1, 2*C1-C0 if corr else C1, q1, V, (q2-q1)/G); u1 = L.old(S1, C1, U1.reshape(-1, 3)); rub += 2*g1*s1['D']; work += 2*g1*float(load@U1)+2*g1*float((F1*~fr)@U1)
+            def w2(X): Y = back(X, f1, G); return 2*u1(Y)-w1(Y)
+        S2 = space(q2, rho/g2, w2 if rho else None); U2, C2, F2, s2 = solve(S2, g2, Ur, tol(t+dt)); T.append(s2['Kw']-Kr); rub += g2*s2['D']; work += g2*float(load@U2)+g2*float((F2*~fr)@U2); du = (U2-Ur)*fr; lost = s2['K']+s2['Kw']-s2['m']+.5*float(du@Mb@du)
+        Fm = F2 if F1 is None else (2*g1*F1+g2*F2)/dt; F1 = F2 if F1 is None else F1; Kb2 = .5*float(U2@Mb@U2); dE = s2['K']+Kb2-Kf-Kb
+        r.update(q=q2.tolist(), U=U2.reshape(-1, 3).tolist(), F1=(-F1).tolist(), F2=(-F2).tolist(), Fm=(-Fm).tolist(), K=s2['K'], Kb=Kb2, dE=dE, T=T, rub=rub, lost=lost, work=work, gain=(dE-work+rub)/E0, n=S2.n, npt=S2.npt); res['rows'].append(r); S, C0, U0, q0, Kf, Kb = S2, C2, U2, q2, s2['K'], Kb2
+        if i % int(a['every']) == 0 or i in (1, n): print('%.4f' % r['t'], 'F1', np.round(-F1, 3), 'Fm', np.round(-Fm, 3), 'U', np.round(U2, 4), 'E %.5f gain %+.1e T %s lost %.1e' % ((Kf+Kb)/E0, r['gain'], ' '.join('%+.1e' % (v/E0) for v in T), lost/E0), round(time.time()-t0), 's', flush=True); json.dump(res, open(out, 'w'))
+    json.dump(res, open(out, 'w'))
+if __name__ == '__main__': run(sys.argv[1], dict(z.split('=') for z in sys.argv[2:]))
