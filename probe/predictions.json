@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-28T12:10:33+00:00, committed before the probe ran: diag probe r7sf2-7, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t1": "python -W ignore srun.py 1 out.jsonl sf_pair_0 sf_pair_0_c sf_pair_1e-2 sf_pair_1e-3 sf_floor_0 sf_floor_0_c sf_three_0 sf_floor_1e-2 -- mform_sf",
+   "t2": "python -W ignore srun.py .5 out.jsonl sf_pair_0 sf_pair_0_c K2_box_gap_p01 K2_box_gap_p001 Q1_slot_p3 -- mform_sf",
+   "t3": "python -W ignore srun.py .5 out.jsonl X_c_p01 -- mform_sf,chk=0",
+   "t4": "python -W ignore srun.py .5 out.jsonl wavy_60_c -- mform_sf,chk=0",
+   "t5": "python -W ignore srun.py 1 out.jsonl sf_lens_42_.07_1 sf_lens_56_.07_1 T2c_closed_p05 -- mform_sf",
+   "h1": "python -W ignore dense.py mform_sf out.jsonl hst:610",
+   "h2": "python -W ignore dense.py mform_sf out.jsonl hst:611",
+   "h3": "python -W ignore dense.py mform_sf out.jsonl hst:614"
+  },
+  "files": [
+   "arcsc.py",
+   "carry.py",
+   "dense.py",
+   "encl.py",
+   "field.py",
+   "front.py",
+   "geom.py",
+   "jets.py",
+   "laws.py",
+   "leanb.py",
+   "look.py",
+   "marun.py",
+   "mform_r6uni.py",
+   "mform_sf.py",
+   "mform_srf.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "scx.py",
+   "sfmarch.py",
+   "sfruns.py",
+   "sfsc.py",
+   "srun.py",
+   "t_conv.py",
+   "t_ref.py",
+   "touch.py",
+   "unic.py",
+   "unicf.py",
+   "unik.py",
+   "unimarch.py",
+   "wscn.py",
+   "xsc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a3d0aaba51f6a46b9cc598f8bc686d1d527d15ada8a1642ea45967ff92795cb9",
+   "seat_commit": "b2cea4ba6c118d14fa862b04213627dbe7f6abae",
+   "committed": "2026-12-28T12:10:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
