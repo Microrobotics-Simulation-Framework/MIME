@@ -1,0 +1,9 @@
+stilt	python still.py out.json tilt old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half
+sfloor	python still.py out.json floor old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half
+sfloor01	python still.py out.json floor01 old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half
+scorner	python still.py out.json corner old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half
+splate	python still.py out.json plate old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half
+srod	python still.py out.json rod old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half
+sdisc	python still.py out.json disc old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half
+stwo	python still.py out.json two old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half
+sell	python still.py out.json ell old,faces1,faces5,noreach,reach15,nocap,r16,nolay,share0,share2,nat0,nq8,half

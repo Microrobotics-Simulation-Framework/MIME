@@ -1,0 +1,9 @@
+stilt
+sfloor
+sfloor01
+scorner
+splate
+srod
+sdisc
+stwo
+sell
