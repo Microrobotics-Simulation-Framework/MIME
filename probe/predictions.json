@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-28T05:09:32+00:00, committed before the probe ran: diag probe r6atn-m2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "w20": "python atn.py out/w.json room=4,4,4 c=2,2,2 v=0,0,0 om=0,0,1 deg=20 dts=.025*5",
+   "w110": "python atn.py out/w.json room=4,4,4 c=2,2,2 v=0,0,0 om=0,0,1 deg=110 dts=.025*5",
+   "wm20": "python atn.py out/w.json room=4,4,4 c=2,2,2 v=0,0,0 om=0,0,-1 deg=-20 dts=.025*5",
+   "wm70": "python atn.py out/w.json room=4,4,4 c=2,2,2 v=0,0,0 om=0,0,-1 deg=70 dts=.025*5",
+   "q5h": "python atn.py out/q5h.json c=2.5,2,1 v=0,0,-3.84 rho=7.5 dts=.025*7 sch=1*5_0*2 h=.5",
+   "bi": "python bspin.py out/bi5.json 5 4 10 30 && python bspin.py out/bi6.json 5 5 10 30",
+   "r7": "python atn.py out/r7.json do=pose half=1,.03,.03 gaps=1 k2=0,10000 ns=7",
+   "rl": "python atn.py out/rl.json do=pose half=1,.03,.03 gaps=1 k2=0,10000 least=.015625",
+   "r2": "python atn.py out/r2.json do=pose half=1,.03,.03 gaps=1 k2=0,10000 ratio=2",
+   "rh": "python atn.py out/rh.json do=pose half=1,.03,.03 gaps=1 k2=0,10000 h=.5",
+   "r01": "python atn.py out/r01.json do=pose half=1,.01,.01 gaps=1 k2=0,10000 && python atn.py out/p01.json do=pose half=1,.8,.01 gaps=1 k2=0,10000",
+   "mr01": "python mac.py out/mr01.json half=1,.01,.01 gaps=1 k2=0,10000 axes=0,2 lev=8,12,16 d0=.001 && python mac.py out/mp01.json half=1,.8,.01 gaps=1 k2=0,10000 axes=0,2 lev=8,12,16 d0=.001"
+  },
+  "files": [
+   "atn.py",
+   "bi.py",
+   "bspin.py",
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "mac.py",
+   "quad.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "83bcb4f74c7497a9fbf90affb3a0779780ceefcc965a8409f654d743e7b624c5",
+   "seat_commit": "52fdbcef2159eecc622e120abb53fc895973478e",
+   "committed": "2026-12-28T05:09:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
