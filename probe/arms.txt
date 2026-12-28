@@ -1,0 +1,14 @@
+L_100_mid
+L_100_end
+L_1e4_mid
+L_1e4_end
+L_1e6_mid
+L_1e6_end
+S_1_mid_.05
+S_1_mid_.0125
+S_1_end_.05
+S_1_end_.0125
+S_100_mid_.05
+S_100_mid_.0125
+S_100_end_.05
+S_100_end_.0125
