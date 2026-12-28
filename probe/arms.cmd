@@ -1,0 +1,13 @@
+r6sce-xtga	timeout 9000 python carry.py turning-mid-b 1 2 4 4 turning-mid-b_o1_h1.npz ap 0 3 0.5,0.5,0.5 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xtgh	timeout 9000 python carry.py turning-mid-b 0.5 2 4 4 turning-mid-b_h0.5.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xsmh	timeout 9000 python carry.py straight-mid-b 0.5 2 4 4 straight-mid-b_h0.5.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xlmh	timeout 9000 python carry.py slant-mid-b 0.5 2 4 4 slant-mid-b_h0.5.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xsm2	timeout 9000 python carry.py straight-mid-b 0.6666666666666666 2 4 4 straight-mid-b_h0.667.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true
+r6sce-xtet	timeout 9000 python carry.py slant-mid-b 1 2 0 4 slant-mid-b_tet_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true
+r6sce-xe178067b	timeout 9000 python carry.py fresh178067-mid-b 1 2 0 4 fresh178067-mid-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true
+r6sce-xe511466b	timeout 9000 python carry.py fresh511466-dense-b 1 2 0 4 fresh511466-dense-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true
+r6sce-xpts	timeout 9000 python carry.py straight-mid-b 1 2 4 6 straight-mid-b_pts_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True,rise=8)' || true
+r6sce-xptd	timeout 9000 python carry.py slant-dense-b 1 2 4 5 slant-dense-b_pts_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True,rise=6)' || true
+r6sce-xb1	timeout 9000 python carry.py ballcar-dense-b 1 2 6 6 ballcar-dense-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,nang=72)' || true
+r6sce-xb2	timeout 9000 python carry.py ballcar-mid-b 1 2 6 6 ballcar-mid-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,nang=72)' || true
+r6sce-xb3	timeout 9000 python carry.py ballspin-dense-b 1 2 6 6 ballspin-dense-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,nang=72)' || true
