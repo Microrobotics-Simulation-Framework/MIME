@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T04:20:05+00:00, committed before the probe ran: diag probe r6sqz-1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6sqz_t1": "python -W ignore tf.py o.jsonl 300 0.02 0.01",
+   "r6sqz_t2": "python -W ignore tf.py o.jsonl 300 0.01 0.005",
+   "r6sqz_t3": "python -W ignore tf.py o.jsonl 300 0.004 0.002",
+   "r6sqz_t0": "python -W ignore tf.py o.jsonl 300 0.08 0.04",
+   "r6sqz_d1": "python -W ignore dia.py o.jsonl 300 0.02 0.01",
+   "r6sqz_d2": "python -W ignore dia.py o.jsonl 300 0.01 0.005"
+  },
+  "files": [
+   "atl.py",
+   "bank.py",
+   "dia.py",
+   "iface.py",
+   "leanb.py",
+   "leanc.py",
+   "mref.py",
+   "mscene.py",
+   "sc.py",
+   "scene.py",
+   "sq.py",
+   "tf.py",
+   "tru.py",
+   "turn.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "33ee90b6f79703deb28f0d59a5ff52ad2249c95ca8d0b4ddf073e2da12407149",
+   "seat_commit": "c15d06bc623cf3ce60cce6d2fc43fae1cb478d90",
+   "committed": "2026-12-28T04:19:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
