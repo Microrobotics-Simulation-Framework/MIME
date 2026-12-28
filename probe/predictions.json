@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-28T01:44:29+00:00, committed before the probe ran: diag probe r6atm-e2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "fp1a": "python att.py out/fp1a.json body=box:1,.8,.05 c=2.2,1.9,1.9 org=.13,.21,.34 v=.3,.15,.1 om=.7,1.3,1.9 free=320,68.533333,106.93333,174.93333 dts=0.3*20",
+   "fp1c": "python att.py out/fp1c.json body=box:1,.8,.05 c=2.2,1.9,1.9 org=.13,.21,.34 v=.3,.15,.1 om=.7,1.3,1.9 free=320,68.533333,106.93333,174.93333 dts=0.3*20"
+  },
+  "files": [
+   "att.py",
+   "kern.py",
+   "mv3.py",
+   "mv3b.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5a93737786a40546aaa900084982be51d703d34d78e6fbb7d3cfecf2c20ec9f6",
+   "seat_commit": "c5ca599f109b6e376705866639eb1b934b731a8d",
+   "committed": "2026-12-28T01:44:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
