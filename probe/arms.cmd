@@ -1,0 +1,1 @@
+s0	python run.py m2h1r.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=0 n=4 ; python eig.py eig0.json scene=q fields=chi+lay0+lay1c+film1c h=1 al=0 n=4 ; python refrest.py ref0.json t 6 6 1 rest+mid+dense
