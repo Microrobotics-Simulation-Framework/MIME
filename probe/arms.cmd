@@ -1,0 +1,16 @@
+r4-0	python -W ignore slot.py solve out.jsonl 1794046480 0 6 rf=4
+r4-6	python -W ignore slot.py solve out.jsonl 1794046480 6 12 rf=4
+r4-12	python -W ignore slot.py solve out.jsonl 1794046480 12 18 rf=4
+r4-18	python -W ignore slot.py solve out.jsonl 1794046480 18 24 rf=4
+r5-0	python -W ignore slot.py solve out.jsonl 1794046480 0 6 rf=5
+r5-6	python -W ignore slot.py solve out.jsonl 1794046480 6 12 rf=5
+r5-12	python -W ignore slot.py solve out.jsonl 1794046480 12 18 rf=5
+r5-18	python -W ignore slot.py solve out.jsonl 1794046480 18 24 rf=5
+r6-0	python -W ignore slot.py solve out.jsonl 1794046480 0 6 rf=6
+r6-6	python -W ignore slot.py solve out.jsonl 1794046480 6 12 rf=6
+r6-12	python -W ignore slot.py solve out.jsonl 1794046480 12 18 rf=6
+r6-18	python -W ignore slot.py solve out.jsonl 1794046480 18 24 rf=6
+p11g	python -W ignore slot.py ctl out.jsonl 1794046480 11 ng=10
+p21g	python -W ignore slot.py ctl out.jsonl 1794046480 21 ng=10
+p11k	python -W ignore slot.py ctl out.jsonl 1794046480 11 k=4
+p21k	python -W ignore slot.py ctl out.jsonl 1794046480 21 k=4
