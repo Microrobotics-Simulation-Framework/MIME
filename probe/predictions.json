@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-28T19:08:59+00:00, committed before the probe ran: diag probe r7box-f0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pref",
+  "arms": {
+   "r7box-f1": "python pool.py 2 tny:1000:c tny:1000:b tny:100:c tny:100:b",
+   "r7box-f2": "python pool.py 2 sec:1000:c sec:1000:b sec:100:c sec:100:b"
+  },
+  "files": [
+   "ale.py",
+   "char.py",
+   "fem.py",
+   "iface.py",
+   "pool.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f77a4e3bcdc45c290ee9b2995e74e43f691e0542b7c076186f7ab8a7aa886e28",
+   "seat_commit": "4fd4f782ac14cd8d0ce9b367358e659a4f36dbce",
+   "committed": "2026-12-28T19:06:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
