@@ -1,0 +1,14 @@
+T4v_p05_gap_p03
+X_v_p01
+T2c_closed_p05
+T6v_edge_p2
+S2_disc_corner
+S8_bar_resists
+J1_soft_stiff
+J2_soft_rigid
+C1_flat
+M_1e4
+disc_60_g005
+T7c_bent_gap_p1
+T3v_p2_gap_p03
+K2_box_gap_p1
