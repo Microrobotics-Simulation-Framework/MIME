@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-28T03:38:58+00:00, committed before the probe ran: diag probe r6mny-b, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mny_b0": "python -W ignore bank.py o.jsonl box0,box2 .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl box0,box2 .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl box0,box2 .3,.1,.01,.001 .5 win=3 lat=0-3",
+   "r6mny_b2": "python -W ignore bank.py o.jsonl box5,box10 .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl box5,box10 .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl box5,box10 .3,.1,.01,.001 .5 win=3 lat=0-3",
+   "r6mny_b4": "python -W ignore bank.py o.jsonl box45,edge .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl box45,edge .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl box45,edge .3,.1,.01,.001 .5 win=3 lat=0-3",
+   "r6mny_b6": "python -W ignore bank.py o.jsonl blade,chamber .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl blade,chamber .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl blade,chamber .3,.1,.01,.001 .5 win=3 lat=0-3",
+   "r6mny_b8": "python -W ignore bank.py o.jsonl plug,nook .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl plug,nook .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl plug,nook .3,.1,.01,.001 .5 win=3 lat=0-3",
+   "r6mny_b10": "python -W ignore bank.py o.jsonl gate,pair .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl gate,pair .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl gate,pair .3,.1,.01,.001 .5 win=3 lat=0-3",
+   "r6mny_b12": "python -W ignore bank.py o.jsonl slot,comb .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl slot,comb .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl slot,comb .3,.1,.01,.001 .5 win=3 lat=0-3",
+   "r6mny_b14": "python -W ignore bank.py o.jsonl cee,fins .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl cee,fins .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl cee,fins .3,.1,.01,.001 .5 win=3 lat=0-3",
+   "r6mny_b16": "python -W ignore bank.py o.jsonl valve,plates .3,.1,.01,.001 1 win=3 && python -W ignore bank.py o.jsonl valve,plates .3,.1,.01,.001 1 win=2 lat=0-3 && python -W ignore bank.py o.jsonl valve,plates .3,.1,.01,.001 .5 win=3 lat=0-3"
+  },
+  "files": [
+   "bank.py",
+   "fresh.py",
+   "iface.py",
+   "leanb.py",
+   "leanw.py",
+   "loc.py",
+   "many.py",
+   "mar.py",
+   "mscene.py",
+   "ref.json",
+   "rest.py",
+   "scene.py",
+   "tiny.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d6302a1168190a7e162dd94e6710498c1f0d027b2934d856cc6b6782623fb520",
+   "seat_commit": "929473c7ed96ab8a37d010084072b71441c720fb",
+   "committed": "2026-12-28T03:24:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
