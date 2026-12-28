@@ -1,0 +1,10 @@
+tmid
+ttilt
+tfloor
+tfloor01
+tcorner
+tplate
+trod
+tdisc
+ttwo
+tell

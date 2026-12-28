@@ -1,0 +1,12 @@
+[
+ {
+  "path": "leanb.py",
+  "sha256_local": "3d94acc2701172b9afb76fdef3603d9601d017b721398ff05ea9fd87999f9272",
+  "sha256_copied": "3d94acc2701172b9afb76fdef3603d9601d017b721398ff05ea9fd87999f9272"
+ },
+ {
+  "path": "still.py",
+  "sha256_local": "0e3a52ddb5c419171fb026b2962102f019ba54bffe8264c336b90243b77f3b64",
+  "sha256_copied": "0e3a52ddb5c419171fb026b2962102f019ba54bffe8264c336b90243b77f3b64"
+ }
+]

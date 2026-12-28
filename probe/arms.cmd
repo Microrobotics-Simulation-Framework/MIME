@@ -1,0 +1,10 @@
+tmid	python still.py out.json mid old,near,fam,one,short,one12
+ttilt	python still.py out.json tilt old,near,fam,one,short,one12
+tfloor	python still.py out.json floor old,near,fam,one,short,one12
+tfloor01	python still.py out.json floor01 old,near,fam,one,short,one12
+tcorner	python still.py out.json corner old,near,fam,one,short,one12
+tplate	python still.py out.json plate old,near,fam,one,short,one12
+trod	python still.py out.json rod old,near,fam,one,short,one12
+tdisc	python still.py out.json disc old,near,fam,one,short,one12
+ttwo	python still.py out.json two old,near,fam,one,short,one12
+tell	python still.py out.json ell old,near,fam,one,short,one12
