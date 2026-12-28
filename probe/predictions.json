@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T10:07:09+00:00, committed before the probe ran: diag probe r7jon-b1, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r7jon-b10": "python one.py a40.json small 1 200 most=40 wide=4",
+   "r7jon-b11": "python one.py a41.json small 1 20000 most=40 wide=4",
+   "r7jon-b12": "python one.py a42.json small .6666666667 200 most=40 wide=4",
+   "r7jon-b13": "python one.py a43.json small .6666666667 20000 most=40 wide=4",
+   "r7jon-b15": "python one.py a45.json small .5 200 most=30 wide=4",
+   "r7jon-b16": "python one.py a46.json plate 1 20000 most=60 wide=4 \"fine=(.25,)\"",
+   "r7jon-b17": "python one.py a47.json plate .5 0 most=40 wide=4 \"fine=(.25,)\"",
+   "r7jon-b19": "python one.py a49.json turned 1 20000 most=60 wide=4",
+   "r7jon-b20": "python one.py a50.json rod 1 20000 most=60 wide=4",
+   "r7jon-b21": "python one.py a51.json rod .5 0 most=40 wide=4",
+   "r7jon-b22": "python one.py a52.json sheet 1 20000 most=60 wide=4",
+   "r7jon-b23": "python one.py a53.json box 1 200 most=40 wide=4",
+   "r7jon-b24": "python one.py a54.json box 1 20000 most=40 wide=4",
+   "r7jon-b25": "python one.py a55.json small 1 200 most=60 wide=4 ridge=1e-7",
+   "r7jon-b26": "python one.py a56.json small 1 200 most=60 wide=4 ridge=1e-6",
+   "r7jon-b27": "python one.py a57.json small 1 20000 most=60 wide=4 ridge=1e-7",
+   "r7jon-b28": "python one.py a58.json small 1 20000 most=60 wide=4 ridge=1e-6"
+  },
+  "files": [
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "one.py",
+   "quad.py",
+   "quick.py",
+   "solver.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "504a7528afc083ad43d490536dd46a22fd7a14a23b9e146c1de6d7f9873bedf4",
+   "seat_commit": "a84c197434831fce20d449368e5d97c8d6da7c54",
+   "committed": "2026-12-28T10:07:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
