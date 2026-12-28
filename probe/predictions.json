@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-28T23:30:52+00:00, committed before the probe ran: diag probe r7tr2-a, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a": "python -W ignore ball.py th 3 .8 .27 100 0; python -W ignore ball.py th 3 .6 .2 100 100; python -W ignore solve.py block-100-0.35-0 th 3 1.6 .1 .35; python -W ignore solve.py sheet-100-0.1-3.0-None-0 th 3 1.6 .1 .35; python -W ignore solve.py block-100-0.35-0 th 3 1.3 .05 .25"
+  },
+  "files": [
+   "ball.py",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5f1e6bdd34988f0179c5e82ae894948fb55da239e57fd6ced5e622d1bc719cfe",
+   "seat_commit": "08fef44e1a5aa06198e10bc7688c6718ebe4ef91",
+   "committed": "2026-12-28T23:30:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
