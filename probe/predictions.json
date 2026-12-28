@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-28T00:26:51+00:00, committed before the probe ran: diag probe r6atm-b1, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p1": "python att.py out/p1.json do=rest body=box:1,.8,.1 org=.13,.21,.34 cs=2.5,2,1.1_2.5,2,0.2_2.5,2,0.13 k2=0,100,10000",
+   "p1n9": "python att.py out/p1n9.json do=rest body=box:1,.8,.1 org=.13,.21,.34 cs=2.5,2,1.1_2.5,2,0.2_2.5,2,0.13 k2=0,100,10000 ns=9",
+   "mp12": "python mac.py out/mp12.json half=1,.8,.1 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=6,8,12,16 d0=.004",
+   "mp10": "python mac.py out/mp10.json half=1,.8,.1 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=6,8,12,16 d0=.004",
+   "p2": "python att.py out/p2.json do=rest body=box:1,.8,.03 org=.13,.21,.34 cs=2.5,2,1.03_2.5,2,0.13_2.5,2,0.06 k2=0,100,10000",
+   "p2n9": "python att.py out/p2n9.json do=rest body=box:1,.8,.03 org=.13,.21,.34 cs=2.5,2,1.03_2.5,2,0.13_2.5,2,0.06 k2=0,100,10000 ns=9",
+   "mp22": "python mac.py out/mp22.json half=1,.8,.03 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=6,8,12,16 d0=.004",
+   "mp20": "python mac.py out/mp20.json half=1,.8,.03 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=6,8,12,16 d0=.004",
+   "r1": "python att.py out/r1.json do=rest body=box:1,.1,.1 org=.13,.21,.34 cs=2.5,2,1.1_2.5,2,0.2_2.5,2,0.13 k2=0,100,10000",
+   "r1n9": "python att.py out/r1n9.json do=rest body=box:1,.1,.1 org=.13,.21,.34 cs=2.5,2,1.1_2.5,2,0.2_2.5,2,0.13 k2=0,100,10000 ns=9",
+   "mr12": "python mac.py out/mr12.json half=1,.1,.1 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=6,8,12,16 d0=.004",
+   "mr10": "python mac.py out/mr10.json half=1,.1,.1 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=6,8,12,16 d0=.004",
+   "r2": "python att.py out/r2.json do=rest body=box:1,.03,.03 org=.13,.21,.34 cs=2.5,2,1.03_2.5,2,0.13_2.5,2,0.06 k2=0,100,10000",
+   "r2n9": "python att.py out/r2n9.json do=rest body=box:1,.03,.03 org=.13,.21,.34 cs=2.5,2,1.03_2.5,2,0.13_2.5,2,0.06 k2=0,100,10000 ns=9",
+   "mr22": "python mac.py out/mr22.json half=1,.03,.03 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=6,8,12,16 d0=.004",
+   "mr20": "python mac.py out/mr20.json half=1,.03,.03 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=6,8,12,16 d0=.004",
+   "b": "python att.py out/b.json do=rest body=box:.75,.6,.5 org=.13,.21,.34 cs=2.5,2,1.5_2.5,2,0.6_2.5,2,0.53 k2=0,100,10000",
+   "bn9": "python att.py out/bn9.json do=rest body=box:.75,.6,.5 org=.13,.21,.34 cs=2.5,2,1.5_2.5,2,0.6_2.5,2,0.53 k2=0,100,10000 ns=9",
+   "mb2": "python mac.py out/mb2.json half=.75,.6,.5 gaps=1,.1,.03 k2=0,100,10000 axes=2 lev=6,8,12,16 d0=.004",
+   "mb0": "python mac.py out/mb0.json half=.75,.6,.5 gaps=1,.1,.03 k2=0,100,10000 axes=0 lev=6,8,12,16 d0=.004"
+  },
+  "files": [
+   "att.py",
+   "kern.py",
+   "mac.py",
+   "mv3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "57f81850fb2291e6c04f6e01d02baa6f06d1a2e4d9044160203230485e15046c",
+   "seat_commit": "a704dee1877a5a123f260a020a1a10cb21b6a9d2",
+   "committed": "2026-12-28T00:26:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
