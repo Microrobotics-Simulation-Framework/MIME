@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-28T19:50:51+00:00, committed before the probe ran: diag probe r7str-f1, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "dscA": "python sw4.py scene=fresh_dsc_995219 rho=1000 T=.4 r=F@.05:X@.1:F@.025:X@.05",
+   "dscB": "python sw4.py scene=fresh_dsc_995219 rho=1,10,100 T=.4 r=F@.05:X@.1",
+   "sdn": "python sw4.py scene=fresh_sdn_995219 rho=1,10,100,1000 r=F@.05:X@.1:F@.025:X@.05",
+   "mov": "python sw4.py scene=fresh_mov_995219 rho=1,10,100,1000 r=F@.05:X@.1:F@.025:X@.05",
+   "stp": "python sw4.py scene=fresh_stp_995219 rho=1,10,100,1000 r=F@.05:X@.1:F@.025:X@.05"
+  },
+  "files": [
+   "leanb.py",
+   "pull.py",
+   "scenes.py",
+   "sw3.py",
+   "sw4.py",
+   "tri.py",
+   "triu.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "49161ff9ac2d70c22a69ba082f8e0e680d4f84bf50a9c39877f1c1db35b1d29b",
+   "seat_commit": "315716b8053f3c3d794fb02c85e37a386ae29373",
+   "committed": "2026-12-28T19:27:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
