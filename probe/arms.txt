@@ -1,0 +1,9 @@
+fm12
+fm16
+fmt2
+pn2
+pw2
+pwd1
+pwd2
+sd30
+sd30t
