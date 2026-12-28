@@ -1,0 +1,2 @@
+r4a	python tmac.py rz05-1000-b 4 24 8 rz05-1000_1.npz 1e-6 2 && python tmac.py rz05-1000-b 6 36 8 rz05-1000_2.npz 1e-6 2 && python tmac.py rz05-10-b 4 24 20 rz05-10_1.npz 1e-6 2 && python tmac.py rz05-10-b 6 36 20 rz05-10_2.npz 1e-6 2
+r4b	python tmac.py rz10-1000-b 4 24 8 rz10-1000_1.npz 1e-6 2 && python tmac.py rz10-1000-b 6 36 8 rz10-1000_2.npz 1e-6 2 && python tmac.py rx05-1000-b 4 24 8 rx05-1000_1.npz 1e-6 2 && python tmac.py rx05-1000-b 6 36 8 rx05-1000_2.npz 1e-6 2
