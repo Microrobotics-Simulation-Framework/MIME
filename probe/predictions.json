@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-28T05:06:22+00:00, committed before the probe ran: diag probe r6tbc-h, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "htr": "python eig.py eig-h-tr7.json scene=t fields=chi+lay0+lay1c+film1c al=0 n=5 sub=.5 eps=1e-7 lam=L edge=1 ; python eig.py eig-h-tr0.json scene=t fields=chi+lay0+lay1c+film1c al=0 n=5 sub=.5 eps=0 lam=L edge=1",
+   "hqr": "python eig.py eig-h-qr7.json scene=q fields=chi+lay0+lay1c+film1c al=0 n=5 sub=.5 eps=1e-7 lam=L edge=1 ; python eig.py eig-h-qr0.json scene=q fields=chi+lay0+lay1c+film1c al=0 n=5 sub=.5 eps=0 lam=L edge=1",
+   "htd": "python eig.py eig-h-td7.json scene=t fields=chi+lay0+lay1c+film1c al=4e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 ; python eig.py eig-h-td0.json scene=t fields=chi+lay0+lay1c+film1c al=4e4 n=4 sub=.5 eps=0 lam=L edge=1",
+   "ht0": "python run.py h-t2r0.json scene=t fields=chi+lay0+lay1c+film1c al=0 n=5 sub=.5 eps=0 lam=L edge=1 loads=0,3 ; python run.py h-t2r0g.json scene=t fields=chi+lay0+lay1c+film1c al=0 n=5 sub=.5 eps=1e-7 lam=L edge=1 loads=0,3 ridge=1e-7",
+   "hpA": "python run.py h-phA0.0.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.0/0/0 ; python run.py h-phA0.02.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.02/0/0 ; python run.py h-phA0.1.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.1/0/0 ; python run.py h-phA0.3.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.3/0/0",
+   "hqA": "python run.py h-phA0.5.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.5/0/0 ; python run.py h-phA0.75.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.75/0/0 ; python run.py h-phA0.9.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.9/0/0",
+   "hpC": "python run.py h-phC0.0.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.0/0/0 carry=1.46/1.54/1.42 ; python run.py h-phC0.02.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.02/0/0 carry=1.48/1.54/1.42 ; python run.py h-phC0.1.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.1/0/0 carry=1.56/1.54/1.42 ; python run.py h-phC0.3.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.3/0/0 carry=1.76/1.54/1.42",
+   "hqC": "python run.py h-phC0.5.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.5/0/0 carry=1.96/1.54/1.42 ; python run.py h-phC0.75.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.75/0/0 carry=2.21/1.54/1.42 ; python run.py h-phC0.9.json scene=t fields=chi+lay0+lay1c+film1c al=2e4 n=4 sub=.5 eps=1e-7 lam=L edge=1 steps=0 shift=0.9/0/0 carry=2.36/1.54/1.42"
+  },
+  "files": [
+   "eig.py",
+   "run.py",
+   "slv.py",
+   "tie.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c2b8c7f46016dc33a29add1cd2122f98435296f35122bde90b62a3a43f090535",
+   "seat_commit": "c12b24e03e646f1216e52e46ca6853fe598a047b",
+   "committed": "2026-12-28T05:06:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
