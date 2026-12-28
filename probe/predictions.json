@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-28T16:44:30+00:00, committed before the probe ran: diag probe r7tr3-s, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "soft",
+  "arms": {
+   "barstiffX": "UNI_NQ=8 timeout 9000 python soft4.py out.json case=barstiff dt=.1 share=B.05,M.45,M.45,B.05",
+   "barstiffY": "UNI_NQ=8 timeout 9000 python soft4.py out.json case=barstiff dt=.075 share=B.1,M.8,B.1",
+   "blocksoftX": "UNI_NQ=8 timeout 9000 python soft4.py out.json case=blocksoft dt=.1 share=B.05,M.45,M.45,B.05",
+   "blocksoftY": "UNI_NQ=8 timeout 9000 python soft4.py out.json case=blocksoft dt=.075 share=B.1,M.8,B.1",
+   "pushr": "UNI_NQ=8 python runs.py o_X.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.6 tol=1e-4 its=5 body=rigid dt=.1 share=B.05,M.45,M.45,B.05 && UNI_NQ=8 python runs.py o_Y.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.6 tol=1e-4 its=5 body=rigid dt=.075 share=B.1,M.8,B.1",
+   "pushX": "UNI_NQ=8 python runs.py o_X.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.6 tol=1e-4 its=5 m=1000 dt=.1 share=B.05,M.45,M.45,B.05",
+   "pushY": "UNI_NQ=8 python runs.py o_Y.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.6 tol=1e-4 its=5 m=1000 dt=.075 share=B.1,M.8,B.1"
+  },
+  "files": [
+   "carry.py",
+   "geom.py",
+   "laws.py",
+   "leanb.py",
+   "march.py",
+   "mform_r6uni.py",
+   "runs.py",
+   "soft4.py",
+   "unik.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2bc3e5299a24168496bdb93d9a650ab4e126239451f641a9b5f4e5d533c97536",
+   "seat_commit": "97a289c826a77f6212ce826321721d1a17ddca95",
+   "committed": "2026-12-28T16:44:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
