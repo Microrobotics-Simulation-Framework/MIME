@@ -1,0 +1,4 @@
+b-straight
+b-slant
+b-turn
+b-straight100
