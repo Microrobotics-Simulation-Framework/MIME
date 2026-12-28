@@ -1,0 +1,16 @@
+r6lf2_kchamfer0	python -W ignore brk.py o.jsonl chamfer 0
+r6lf2_kchamfer1e4	python -W ignore brk.py o.jsonl chamfer 1e4
+r6lf2_kthin0	python -W ignore brk.py o.jsonl thin 0
+r6lf2_kthin1e4	python -W ignore brk.py o.jsonl thin 1e4
+r6lf2_ktwo0	python -W ignore brk.py o.jsonl two 0
+r6lf2_ktwo1e4	python -W ignore brk.py o.jsonl two 1e4
+r6lf2_kcee0	python -W ignore brk.py o.jsonl cee 0
+r6lf2_kcee1e4	python -W ignore brk.py o.jsonl cee 1e4
+r6lf2_kgon0	python -W ignore brk.py o.jsonl gon 0
+r6lf2_kgon1e4	python -W ignore brk.py o.jsonl gon 1e4
+r6lf2_kshift0	python -W ignore brk.py o.jsonl shift 0
+r6lf2_kshift1e4	python -W ignore brk.py o.jsonl shift 1e4
+r6lf2_kknobs0	python -W ignore brk.py o.jsonl knobs 0
+r6lf2_kknobs1e4	python -W ignore brk.py o.jsonl knobs 1e4
+r6lf2_kborn0	python -W ignore brk.py o.jsonl born 0
+r6lf2_kborn1e4	python -W ignore brk.py o.jsonl born 1e4
