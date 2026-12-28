@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-28T03:09:15+00:00, committed before the probe ran: diag probe r6atc-4, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g0": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl ~step_grow2_3 ~step_grow2_4 ~step_bare_0",
+   "g1": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl ~step_grow2_5 ~step_grow2_6 ~step_grow2_7",
+   "g2": "python -W ignore atrun.py mform_r6arc .5 .37 .21 out.jsonl ~wall_165_1 ~wall_170_1 ~wall_172_1",
+   "g3": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl sheetc_.05_1_.1@dl=.125 sheet_.01_100@dl=.125",
+   "g4": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl ~onplate_1 ~onplate_1e4 ~onplate_1e6",
+   "g5": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl ~step_peel_10 ~step_peel_50 ~step_peel_200",
+   "g6": "python -W ignore atrun.py mform_r6arc .5 .37 .21 out.jsonl ~step_peel_1 ~step_peel_5 ~step_peel_50",
+   "g7": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl ~M_1e6 ~M_1e6@cut=0.00000000000001 ~sheet_.05_1e6 ~sheet_.05_1e6@cut=0.00000000000001 ~two_340_1_1e6@cut=0.00000000000001",
+   "g8": "python -W ignore atrun.py mform_r6arc .5 .37 .21 out.jsonl ~M_1e6 ~M_1e6@cut=0.00000000000001 ~sheet_.05_1e6 ~sheet_.05_1e6@cut=0.00000000000001 ~two_340_1e6_1",
+   "g9": "python -W ignore atrun.py mform_r6arc 1 .37 .21 out.jsonl ~fold_.02_.02_1 ~fold_.05_.01_100 ~roll_.02_.05_10"
+  },
+  "files": [
+   "atcore.py",
+   "atfem.py",
+   "atgeo.py",
+   "atrun.py",
+   "atscene.py",
+   "atsq.py",
+   "atwhere.py",
+   "facebase.py",
+   "geom.py",
+   "iface.py",
+   "mform_r6arc.py",
+   "mref.py",
+   "mscene.py",
+   "t0.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED3.md",
+   "sha256": "860b897db43ace791c4d532de5e46229f98e38bc331e49864faa3ad3af35a1e1",
+   "seat_commit": "b52b91a7f030fc79c43d2a9d7c7ce043dcc90d2e",
+   "committed": "2026-12-28T03:09:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
