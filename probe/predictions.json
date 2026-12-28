@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-28T02:01:32+00:00, committed before the probe ran: diag probe r6tie-s, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "sm": "python run.py s-m1.json scene=m h=1 n=4 loads=0,5 ; python run.py s-m2.json scene=m h=.66666666667 n=4 loads=0,5 ; python run.py s-m3.json scene=m h=.5 n=4 loads=0,5",
+   "sm4": "python run.py s-m4.json scene=m h=.33333333333 n=4 loads=0,5 direct=cg",
+   "sp": "python run.py s-p1.json scene=p h=1 n=4 loads=0,5 ; python run.py s-p2.json scene=p h=.66666666667 n=4 loads=0,5 ; python run.py s-p3.json scene=p h=.5 n=4 loads=0,5",
+   "sp4": "python run.py s-p4.json scene=p h=.33333333333 n=4 loads=0,5 direct=cg",
+   "sS": "python run.py s-S1.json scene=S n=4 loads=0,5 ; python run.py s-P1.json scene=P n=4 loads=0,5",
+   "sP2": "python run.py s-P2.json scene=P h=.66666666667 n=4 loads=0,5 direct=cg",
+   "UU": "python run.py s-US1-0.json scene=S h=1 al=0 tie=0 n=6 steps=0 big=9000 ; python run.py s-US1-4e4.json scene=S h=1 al=4e4 tie=0 n=6 steps=0 big=9000 ; python run.py s-US2-0.json scene=S h=.66666666667 al=0 tie=0 n=5 steps=0 big=9000 ; python run.py s-US2-4e4.json scene=S h=.66666666667 al=4e4 tie=0 n=5 steps=0 big=9000 ; python run.py s-US3-0.json scene=S h=.5 al=0 tie=0 n=5 steps=0 big=9000 ; python run.py s-US3-4e4.json scene=S h=.5 al=4e4 tie=0 n=5 steps=0 big=9000",
+   "Bt": "python run.py s-Ot1.json scene=O0 h=1 n=4 steps=0 ; python run.py s-Ot2.json scene=O0 h=.66666666667 n=4 steps=0 ; python run.py s-Ot3.json scene=O0 h=.5 n=4 steps=0",
+   "Btd": "python run.py s-Otd1.json scene=O0 h=1 al=1e4 n=4 steps=0 ; python run.py s-Otd2.json scene=O0 h=.66666666667 al=1e4 n=4 steps=0",
+   "Bu": "python run.py s-Ou1-0.json scene=O0 h=1 al=0 tie=0 n=4 steps=0 big=9000 ; python run.py s-Ou1-1e4.json scene=O0 h=1 al=1e4 tie=0 n=4 steps=0 big=9000 ; python run.py s-Ou2-0.json scene=O0 h=.66666666667 al=0 tie=0 n=4 steps=0 big=9000 ; python run.py s-Ou2-1e4.json scene=O0 h=.66666666667 al=1e4 tie=0 n=4 steps=0 big=9000 ; python run.py s-Ou3-0.json scene=O0 h=.5 al=0 tie=0 n=4 steps=0 big=9000 ; python run.py s-Ou3-1e4.json scene=O0 h=.5 al=1e4 tie=0 n=4 steps=0 big=9000"
+  },
+  "files": [
+   "run.py",
+   "slv.py",
+   "tie.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ad72ce29845ae9f43392739f5bbfb7b71e29d42dfb767429104228b997282838",
+   "seat_commit": "dabb51d5185785b6a926ea1d39f2d91794378ab1",
+   "committed": "2026-12-28T01:55:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
