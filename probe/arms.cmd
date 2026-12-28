@@ -1,0 +1,2 @@
+t1	mkdir -p ref; for f in block*.npz; do [ -f $f ] && mv $f ref/; done; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 MKL_THREADING_LAYER=INTEL python -W ignore run3.py block T=.15 tag=t1
+t2	mkdir -p ref; for f in block*.npz; do [ -f $f ] && mv $f ref/; done; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py lim 100 1000 spin_y,push_x,stretch_z && python -W ignore run3.py lim 100 0 stretch_z,spin_y
