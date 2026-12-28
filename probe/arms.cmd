@@ -1,0 +1,3 @@
+r7sce-h1	python hand2.py h-pair-100-C.npz kind=pair rho=100 n=2.25 dt=.0125 && python hand2.py h-pair-100-D.npz kind=pair rho=100 n=2.25 dt=.00625 && python hand2.py h-pair-100-E.npz kind=pair rho=100 n=2.25 dt=.003125
+r7sce-h2	python hand2.py h-pair-10-C.npz kind=pair rho=10 n=2.25 dt=.0125 && python hand2.py h-pair-10-D.npz kind=pair rho=10 n=2.25 dt=.00625 && python hand2.py h-pair-10-E.npz kind=pair rho=10 n=2.25 dt=.003125
+r7sce-h3	python hand2.py h-ball-100-C.npz kind=ball rho=100 n=2.25 dt=.0125 && python hand2.py h-ball-100-D.npz kind=ball rho=100 n=2.25 dt=.00625 && python hand2.py h-ball-100-E.npz kind=ball rho=100 n=2.25 dt=.003125
