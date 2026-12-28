@@ -1,0 +1,10 @@
+soft5
+heavy5
+stiff5
+turn5
+wallbar5
+kick5
+soft1
+kick1
+disc50
+disc5
