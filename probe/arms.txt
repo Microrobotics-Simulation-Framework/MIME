@@ -1,0 +1,14 @@
+straight1x10
+slant1x10
+turn1x10
+straight100
+slant100
+turn100
+free1
+free10
+free100
+straight1000
+slant1000
+turn1000
+free1000
+sudslow
