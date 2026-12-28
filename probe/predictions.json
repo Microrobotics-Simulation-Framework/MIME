@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-28T11:39:29+00:00, committed before the probe ran: diag probe r7pts-7, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "plater": "python rest3.py out/plate_0_plater.json plate 0 1 3 'r1e-1;r1e-2'",
+   "sheetr": "python rest3.py out/sheet_0_sheetr.json sheet 0 1 3 'r1e-1;r1e-2'",
+   "nearr": "python rest3.py out/near_0_nearr.json near 0 1 3 'r1e-1;r1e-2'",
+   "rod06r": "python rest3.py out/rod06_0_rod06r.json rod06 0 1 3 'r1e-1;r1e-2'",
+   "levelr": "python rest3.py out/level_0_levelr.json level 0 1 3 'r1e-1;r1e-2'",
+   "platet": "python rest3.py out/plate_0_platet.json plate 0 1 3 'r1e-3'",
+   "platef": "python rest3.py out/plate_0_platef.json plate 0 1 3 'f8s'",
+   "sheett": "python rest3.py out/sheet_0_sheett.json sheet 0 1 3 'r1e-3'",
+   "sheetf": "python rest3.py out/sheet_0_sheetf.json sheet 0 1 3 'f8s'",
+   "rod06t": "python rest3.py out/rod06_0_rod06t.json rod06 0 1 3 'r1e-3'",
+   "rod06f": "python rest3.py out/rod06_0_rod06f.json rod06 0 1 3 'f8s'"
+  },
+  "files": [
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "poses.py",
+   "pts3.py",
+   "quad.py",
+   "rest3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "962dbe60b5241f298592b9597b2a6d44c8908e97dd9faf6fe988e4cf815a915f",
+   "seat_commit": "3a2f0bd36c5c46fa33573cc70134c03d23f38fb5",
+   "committed": "2026-12-28T11:39:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
