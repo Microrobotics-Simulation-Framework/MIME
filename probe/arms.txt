@@ -1,0 +1,11 @@
+t6a1
+t4a1
+t6a3
+t4a3
+c1m25
+c1m12
+c5m25
+c5m12
+c1p10
+dt01
+t4dt
