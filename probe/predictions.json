@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-28T04:35:17+00:00, committed before the probe ran: diag probe r6sce-x3, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mv4",
+  "arms": {
+   "r6sce-xtga": "timeout 9000 python carry.py turning-mid-b 1 2 4 4 turning-mid-b_o1_h1.npz ap 0 3 0.5,0.5,0.5 'dict(tensor=2,gs=2,inward=True)' || true",
+   "r6sce-xtgh": "timeout 9000 python carry.py turning-mid-b 0.5 2 4 4 turning-mid-b_h0.5.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true",
+   "r6sce-xsmh": "timeout 9000 python carry.py straight-mid-b 0.5 2 4 4 straight-mid-b_h0.5.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true",
+   "r6sce-xlmh": "timeout 9000 python carry.py slant-mid-b 0.5 2 4 4 slant-mid-b_h0.5.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true",
+   "r6sce-xsm2": "timeout 9000 python carry.py straight-mid-b 0.6666666666666666 2 4 4 straight-mid-b_h0.667.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)' || true",
+   "r6sce-xtet": "timeout 9000 python carry.py slant-mid-b 1 2 0 4 slant-mid-b_tet_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true",
+   "r6sce-xe178067b": "timeout 9000 python carry.py fresh178067-mid-b 1 2 0 4 fresh178067-mid-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true",
+   "r6sce-xe511466b": "timeout 9000 python carry.py fresh511466-dense-b 1 2 0 4 fresh511466-dense-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,inward=True)' || true",
+   "r6sce-xpts": "timeout 9000 python carry.py straight-mid-b 1 2 4 6 straight-mid-b_pts_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True,rise=8)' || true",
+   "r6sce-xptd": "timeout 9000 python carry.py slant-dense-b 1 2 4 5 slant-dense-b_pts_h1.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True,rise=6)' || true",
+   "r6sce-xb1": "timeout 9000 python carry.py ballcar-dense-b 1 2 6 6 ballcar-dense-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,nang=72)' || true",
+   "r6sce-xb2": "timeout 9000 python carry.py ballcar-mid-b 1 2 6 6 ballcar-mid-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,nang=72)' || true",
+   "r6sce-xb3": "timeout 9000 python carry.py ballspin-dense-b 1 2 6 6 ballspin-dense-b_h1.npz ap 0 3 0,0,0 'dict(gs=2,nang=72)' || true"
+  },
+  "files": [
+   "carry.py",
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "238dfb045ed7630a756d532103ba5e8238dfac3f2974b712ac89b8ac58a663df",
+   "seat_commit": "a63aa89d8f33d11ef7f221232e2cf17c4777de06",
+   "committed": "2026-12-28T04:35:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
