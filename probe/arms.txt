@@ -1,0 +1,7 @@
+mov1
+spb1
+frb1
+frp1
+wal1
+stp1
+two1
