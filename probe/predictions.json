@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-28T10:49:25+00:00, committed before the probe ran: diag probe r7rf2-3, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "lea": "mkdir -p out && for r in 1000 100; do python box.py out/lea_${r}_e.json rho=$r x0=.85 dt=.0025 T=.6 d0=.0005 nl=120 nt=140 nyb=60 nyt=100; done",
+   "str": "mkdir -p out && for r in 1000 100; do python box.py out/str_${r}_e.json rho=$r x0=1.6 dt=.0025 T=.6 d0=.0005 nl=120 nt=140 nyb=60 nyt=100; done"
+  },
+  "files": [
+   "box.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f399d1d2c7a44c7a70c358e7e09a6f9b1ec1bfe4ca14fe0e7eb15aa95f9c9602",
+   "seat_commit": "9430054b6d529b213aaae4774572148b6fc381e1",
+   "committed": "2026-12-28T10:32:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
