@@ -1,0 +1,6 @@
+k0	python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl ~step_grow2_0 ~step_grow2_2 ~step_grow2_4 ~step_grow2_5 ~step_grow2_6 ~step_grow2_8 ~step_grow2_10 ~step_peel_0 ~step_peel_1 ~step_peel_2 ~step_peel_5 ~step_peel_10 ~step_peel_30 ~step_chip_5 ~step_chip_6 ~step_chip_10 ~step_slide_4 ~step_slide_5 ~step_slide_6 ~step_slide_10
+k1	python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl wall_150_1 wall_160_1 wall_170_1 ngon_120_1 ngon_120_100 ~onplate_r ~two_340_1_1e6 sheet_0.01_100 ; python -W ignore atrun.py mform_r6uni 1 .07 .63 out.jsonl ~ngon_120_1 ~ngon_120_100
+s0	python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl two_341_1_1 ~two_341_1_1e2 ~two_341_1_1e3 two_341_1_1e4 two_341_1_1e5 two_341_1_1e6 ~two_341_1e5_1
+s1	python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl ~two_341_1_1e5@ridge=1.e-11 ~two_341_1_1e5@ridge=1.e-12 ~two_341_1_1e5@ridge=1.e-14 ~two_341_1_1e5@ridge=1.e-15 ~two_341_1_1e5@nq=20 ~two_341_1_1e5@lv=3 ~two_341_1_1e5@lv=10
+s2	python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl ~two_341_1_1e5@dl=.125 ~two_341_1_1e5@deg=4 ~two_341_1_1e5@deg=2 ~two_341_1_1e5@nk=5 ~two_330_1_1e5 ~two_300_1_1e5 ~two_240_1_1e5 ~two_345_1_1e5
+s3	python -W ignore atrun.py mform_r6uni .5 .37 .21 out.jsonl ~two_341_1_1e2 ~two_341_1_1e4 ~two_341_1_1e5 ~two_341_1_1e5@ridge=1.e-15 ~two_341_1_1e5@ridge=1.e-11
