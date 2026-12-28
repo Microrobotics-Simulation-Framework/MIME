@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-28T10:42:25+00:00, committed before the probe ran: diag probe r7jon-c1, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r7jon-c1": "python carry.py straight-mid-b 1 2 4 4 c1.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='direct'))\"",
+   "r7jon-c2": "python carry.py straight-dense-b 1 2 4 4 c2.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='direct'))\"",
+   "r7jon-c3": "python carry.py slant-dense-b 1 2 4 4 c3.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='direct'))\"",
+   "r7jon-c4": "python carry.py straight-mid-b 1 2 4 4 c4.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='one',tol=1e-6,how=dict(wide=4)))\"",
+   "r7jon-c5": "python carry.py straight-mid-b 1 2 4 4 c5.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='one',tol=1e-8,how=dict(wide=4)))\"",
+   "r7jon-c6": "python carry.py straight-mid-b 1 2 4 4 c6.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='one',tol=1e-8,guess=2,how=dict(wide=4)))\"",
+   "r7jon-c7": "python carry.py straight-dense-b 1 2 4 4 c7.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='one',tol=1e-6,how=dict(wide=4)))\"",
+   "r7jon-c8": "python carry.py straight-dense-b 1 2 4 4 c8.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='one',tol=1e-8,how=dict(wide=4)))\"",
+   "r7jon-c9": "python carry.py slant-dense-b 1 2 4 4 c9.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='one',tol=1e-8,how=dict(wide=4)))\"",
+   "r7jon-c10": "python carry.py straight-mid-b 1 2 4 4 c10.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='one',tol=1e-8,how=dict(wide=4)),free=(3,(150,30,0,0,0,20)))\"",
+   "r7jon-c11": "python carry.py straight-mid-b 1 2 4 4 c11.npz ap 0 1.5 0,0,0 \"dict(tensor=2,gs=2,inward=True,workers=4,sol=dict(solver='direct'),free=(3,(150,30,0,0,0,20)))\""
+  },
+  "files": [
+   "carry.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "quick.py",
+   "scenes.py",
+   "solver.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c2086f60c09d6d02ae0988a7069137689117c732fc5d28ce90d1962a16187e67",
+   "seat_commit": "0cff2e80953e15464dae3610793bc463dc1b2e4f",
+   "committed": "2026-12-28T10:42:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
