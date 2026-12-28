@@ -1,0 +1,27 @@
+[
+ {
+  "path": "exact.py",
+  "sha256_local": "822ddaed1852875b408fe6354996a72754d2c3dabd492f763068cad5f1ba8a7d",
+  "sha256_copied": "822ddaed1852875b408fe6354996a72754d2c3dabd492f763068cad5f1ba8a7d"
+ },
+ {
+  "path": "mv.py",
+  "sha256_local": "b0e6f633e6a6fd8567c5732e4602f580c2deea4fc502355a2fb70e5a5da1d5ec",
+  "sha256_copied": "b0e6f633e6a6fd8567c5732e4602f580c2deea4fc502355a2fb70e5a5da1d5ec"
+ },
+ {
+  "path": "scn.py",
+  "sha256_local": "172a5859e7545a82b17c8a6ead52f43871bcca67b9c8e91120b041f284cb398d",
+  "sha256_copied": "172a5859e7545a82b17c8a6ead52f43871bcca67b9c8e91120b041f284cb398d"
+ },
+ {
+  "path": "softfe.py",
+  "sha256_local": "5cf23b42e6337a13257501e244cd49090df57c4af25164f9fe4555d4c42d6e90",
+  "sha256_copied": "5cf23b42e6337a13257501e244cd49090df57c4af25164f9fe4555d4c42d6e90"
+ },
+ {
+  "path": "softscene.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ }
+]

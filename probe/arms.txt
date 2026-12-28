@@ -1,0 +1,12 @@
+softa
+softb
+heavya
+heavyb
+stiffa
+stiffb
+turna
+turnb
+wallbara
+wallbarb
+kicka
+kickb
