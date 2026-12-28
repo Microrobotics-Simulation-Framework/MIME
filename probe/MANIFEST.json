@@ -1,0 +1,52 @@
+[
+ {
+  "path": "dist.py",
+  "sha256_local": "40f64ecdf341e559395614bc0d37ee079b6e063381d337b700b812cf5559d81e",
+  "sha256_copied": "40f64ecdf341e559395614bc0d37ee079b6e063381d337b700b812cf5559d81e"
+ },
+ {
+  "path": "distq.py",
+  "sha256_local": "2098d5415fcf36a8e00521ceb823b4cf1de4a1ce6c07df07b865d00e2e5f37ef",
+  "sha256_copied": "2098d5415fcf36a8e00521ceb823b4cf1de4a1ce6c07df07b865d00e2e5f37ef"
+ },
+ {
+  "path": "fast.py",
+  "sha256_local": "58684f4ad453cde9ff604b388db40f061ffbfa60e2e18d4f67e69e42c5af29ed",
+  "sha256_copied": "58684f4ad453cde9ff604b388db40f061ffbfa60e2e18d4f67e69e42c5af29ed"
+ },
+ {
+  "path": "lean.py",
+  "sha256_local": "d7cdcf2075dfdf45d72cedafa1e27270f347fb06a6c0e7d92d3b288870f030c0",
+  "sha256_copied": "d7cdcf2075dfdf45d72cedafa1e27270f347fb06a6c0e7d92d3b288870f030c0"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "089cdd476a2ff7329a4a6c29c8b1a74b117ab28abae5360b5dc30fc097ae220c",
+  "sha256_copied": "089cdd476a2ff7329a4a6c29c8b1a74b117ab28abae5360b5dc30fc097ae220c"
+ },
+ {
+  "path": "quick.py",
+  "sha256_local": "24c649719cef2ba3daf4782ee7411369dc531a74e44419d374bae61f60e80314",
+  "sha256_copied": "24c649719cef2ba3daf4782ee7411369dc531a74e44419d374bae61f60e80314"
+ },
+ {
+  "path": "rule.py",
+  "sha256_local": "c58eaeb9647ba77d4e69e66c17cfa61177f509d12fc20283b2d874af69688865",
+  "sha256_copied": "c58eaeb9647ba77d4e69e66c17cfa61177f509d12fc20283b2d874af69688865"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "65c24882716bf7cfeb8d4e49507ef49192670bb8f108853c431d1ef880fe64e0",
+  "sha256_copied": "65c24882716bf7cfeb8d4e49507ef49192670bb8f108853c431d1ef880fe64e0"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "082c69e56a1a47cb0a0abfa22f07571b3cf2a758f37f21d34cd7109eef700a50",
+  "sha256_copied": "082c69e56a1a47cb0a0abfa22f07571b3cf2a758f37f21d34cd7109eef700a50"
+ },
+ {
+  "path": "travel.py",
+  "sha256_local": "946a0167038b8896c8b1aadc5de6dc89efd8b90d473f036d9484aeaaa6b50afe",
+  "sha256_copied": "946a0167038b8896c8b1aadc5de6dc89efd8b90d473f036d9484aeaaa6b50afe"
+ }
+]
