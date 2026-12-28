@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-28T05:15:00+00:00, committed before the probe ran: diag probe r6st6-b1, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6st6-b101": "python screw.py rest p4-0.npz 0",
+   "r6st6-b102": "python screw.py rest p4-1.npz 1",
+   "r6st6-b103": "python screw.py rest p4-2.npz 2",
+   "r6st6-b104": "python screw.py rest p4-3.npz 3",
+   "r6st6-b105": "python screw.py rest p4-4.npz 4",
+   "r6st6-b106": "python screw.py rest p4-5.npz 5",
+   "r6st6-b107": "python screw.py rest p4-1-m32.npz 1 'dict(nt=32,nz=32)'",
+   "r6st6-b108": "python screw.py rest p4-1-m64.npz 1 'dict(nt=64,nz=64)'",
+   "r6st6-b109": "python screw.py rest p4-1-q3.npz 1 'dict(nt=32,nz=32,qt=3)'",
+   "r6st6-b110": "python screw.py rest p4-1-n6.npz 1 'dict(nt=32,nz=32,n=6)'",
+   "r6st6-b111": "python screw.py rest p4-1-h.npz 1 'dict(h=2/3)'",
+   "r6st6-b112": "python screw.py rest p16-1.npz 1 'dict(p=16,nt=64,nz=64)'",
+   "r6st6-b113": "python screw.py run screwrun-mid-b.npz screwrun-mid-b 'dict(nt=32,nz=32)' 2"
+  },
+  "files": [
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "many.py",
+   "quad.py",
+   "scenes.py",
+   "scenes2.py",
+   "screw.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9bf7017f185950bfee02abe19f2b00521ee543ee75a6af32a86a808e77f4c5d0",
+   "seat_commit": "bd324f1b34f3a95c10cb33d2ee4c8790d0266a0a",
+   "committed": "2026-12-28T05:14:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
