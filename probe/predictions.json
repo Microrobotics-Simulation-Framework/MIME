@@ -1,0 +1,78 @@
+{
+ "written": "2026-12-28T05:19:44+00:00, committed before the probe ran: diag probe r6atd-8, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6atd_k1": "python -W ignore d.py brk.py o.jsonl knob gon_.001_96",
+   "r6atd_k2": "python -W ignore d.py brk.py o.jsonl knob jam_.001",
+   "r6atd_q1d": "python -W ignore d.py brk.py o.jsonl step tip_.001_20,box_.005,needle_.01 1e4",
+   "r6atd_q1b": "python -W ignore brk.py o.jsonl step tip_.001_20,box_.005,needle_.01 1e4",
+   "r6atd_q2d": "python -W ignore d.py brk.py o.jsonl step stick_.01,star_.01,gon_.01_96 1e4",
+   "r6atd_q2b": "python -W ignore brk.py o.jsonl step stick_.01,star_.01,gon_.01_96 1e4",
+   "r6atd_q3d": "python -W ignore d.py brk.py o.jsonl step box_.03,tip_.03_20 1e6",
+   "r6atd_q3b": "python -W ignore brk.py o.jsonl step box_.03,tip_.03_20 1e6"
+  },
+  "files": [
+   "atl.py",
+   "bank.py",
+   "brk.py",
+   "d.py",
+   "free.py",
+   "iface.py",
+   "jump.py",
+   "leanb.py",
+   "leand.py",
+   "mar.py",
+   "mref.py",
+   "mscene.py",
+   "sc.py",
+   "scene.py",
+   "tru.py",
+   "turn2.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "54dc336b123e36260921fcb917cf375bc67f431c75bf38c6f52ba8adc2c24b5f",
+   "seat_commit": "c4e4d83dcd552afc1cf196836bf192bb0a68f864",
+   "committed": "2026-12-28T05:19:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
