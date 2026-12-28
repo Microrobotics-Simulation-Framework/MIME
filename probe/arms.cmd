@@ -1,0 +1,12 @@
+r7nom-b1	python ridetest.py b1.json 0 ride 7
+r7nom-b2	python ridetest.py b2.json 0 cut 4
+r7nom-b3	python ridetest.py b3.json 0 cut5 1
+r7nom-b4	python ridetest.py b4.json 0 frozen 1
+r7nom-b5	python ridetest.py b5.json 0 fresh 2
+r7nom-b6	python ridetest.py b6.json 0 ride6 7
+r7nom-b7	python ridetest.py b7.json 0 ride2 7
+r7nom-b8	python ridetest.py b8.json 40000 ride 7
+r7nom-b9	python ridetest.py b9.json 40000 cut 2
+r7nom-b10	python ridetest.py b10.json 40000 frozen 1
+r7nom-b11	python ridetest.py b11.json 40000 ride6 7
+r7nom-b12	python ridetest.py b12.json 40000 ride2 4
