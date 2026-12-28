@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-28T04:50:51+00:00, committed before the probe ran: diag probe r6nrg-1r, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "dA3": "python fre.py dA3.json rule=A body=plate half=.8,.05 dt=.1 n=12 rb=.3 sub=2",
+   "dB3": "python fre.py dB3.json rule=B body=plate half=.8,.05 dt=.1 n=12 rb=.3 sub=2",
+   "dA5": "python fre.py dA5.json rule=A body=plate half=.8,.05 dt=.1 n=12 rb=5 sub=2",
+   "dB5": "python fre.py dB5.json rule=B body=plate half=.8,.05 dt=.1 n=12 rb=5 sub=2",
+   "rA1": "python fre.py rA1.json rule=A body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.1 n=12 lm=.01 off=.3,.4",
+   "rA03": "python fre.py rA03.json rule=A body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.03 n=40 lm=.01 off=.3,.4",
+   "rA01": "python fre.py rA01.json rule=A body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.01 n=120 lm=.01 off=.3,.4",
+   "rB1": "python fre.py rB1.json rule=B body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.1 n=12 lm=.01 off=.3,.4",
+   "rB03": "python fre.py rB03.json rule=B body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.03 n=40 lm=.01 off=.3,.4",
+   "rB01": "python fre.py rB01.json rule=B body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.01 n=120 lm=.01 off=.3,.4",
+   "rC1": "python fre.py rC1.json rule=C body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.1 n=12 lm=.01 off=.3,.4",
+   "rC03": "python fre.py rC03.json rule=C body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.03 n=40 lm=.01 off=.3,.4",
+   "rC01": "python fre.py rC01.json rule=C body=disc half=.75,.75 room=2 c=2,2 U=0,0,2.4 dt=.01 n=120 lm=.01 off=.3,.4",
+   "tA1": "python fre.py tA1.json rule=A body=box half=.75,.5 dt=.03 n=20 rho=1",
+   "tB1": "python fre.py tB1.json rule=B body=box half=.75,.5 dt=.03 n=20 rho=1",
+   "tA10": "python fre.py tA10.json rule=A body=box half=.75,.5 dt=.03 n=20 rho=10",
+   "tB10": "python fre.py tB10.json rule=B body=box half=.75,.5 dt=.03 n=20 rho=10"
+  },
+  "files": [
+   "fre.py",
+   "leanb.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.5,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "89ddf78c94c187c41d426eac1552966450c8401b35ec0c1cc45d2081eec91292",
+   "seat_commit": "b5dcb929baeabc70dbaf065c621caa09c6ef565c",
+   "committed": "2026-12-28T04:50:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
