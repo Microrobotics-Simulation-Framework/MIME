@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-28T12:45:21+00:00, committed before the probe ran: diag probe r7rfs-8, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "bk": "python softfe.py out/block-1-0.35-0_6.npz block-1-0.35-0 2.95 2 y shell && python softfe.py out/block-100-0.35-0_6.npz block-100-0.35-0 2.95 2 y shell && python softfe.py out/block-10000-0.35-0_6.npz block-10000-0.35-0 2.95 2 y shell",
+   "t0": "python softfe.py out/sheet-10000-0.1-0-None-0_7.npz sheet-10000-0.1-0-None-0 1.16 3 y",
+   "t1": "python softfe.py out/sheet-10000-0.05-0-None-0_7.npz sheet-10000-0.05-0-None-0 1.16 3 y",
+   "t2": "python softfe.py out/sheet-100-0.1-0-0.1-0_7.npz sheet-100-0.1-0-0.1-0 1.29 3 y && python softfe.py out/sheet-10000-0.1-0-0.1-0_7.npz sheet-10000-0.1-0-0.1-0 1.29 3 y",
+   "t3": "python softfe.py out/sheet-100-0.1-3.0-None-0_7.npz sheet-100-0.1-3.0-None-0 1.16 3 y && python softfe.py out/sheet-10000-0.1-3.0-None-0_7.npz sheet-10000-0.1-3.0-None-0 1.16 3 y",
+   "t4": "python softfe.py out/sheet-100-0.1-3.0-0.1-0_7.npz sheet-100-0.1-3.0-0.1-0 1.29 3 y && python softfe.py out/sheet-10000-0.1-3.0-0.1-0_7.npz sheet-10000-0.1-3.0-0.1-0 1.29 3 y",
+   "t5": "python softfe.py out/sheet-100-0.05-3.0-0.1-0_7.npz sheet-100-0.05-3.0-0.1-0 1.3 3 y && python softfe.py out/sheet-10000-0.05-3.0-0.1-0_7.npz sheet-10000-0.05-3.0-0.1-0 1.3 3 y",
+   "dp": "python softfe.py out/press-1-0.1-10000_7.npz press-1-0.1-10000 0.73 3 y thin && python softfe.py out/press-1-0.1-10000_8.npz press-1-0.1-10000 0.97 3 y thin && python softfe.py out/press-100-0.1-10000_7.npz press-100-0.1-10000 0.73 3 y thin && python softfe.py out/press-100-0.1-10000_8.npz press-100-0.1-10000 0.97 3 y thin && python softfe.py out/press-10000-0.1-10000_7.npz press-10000-0.1-10000 0.73 3 y thin && python softfe.py out/press-10000-0.1-10000_8.npz press-10000-0.1-10000 0.97 3 y thin",
+   "ds": "python softfe.py out/sheet-1-0.1-3.0-0.1-10000_7.npz sheet-1-0.1-3.0-0.1-10000 1.16 3 y thin && python softfe.py out/sheet-1-0.1-3.0-0.1-10000_8.npz sheet-1-0.1-3.0-0.1-10000 1.48 3 y thin && python softfe.py out/sheet-100-0.1-3.0-0.1-10000_7.npz sheet-100-0.1-3.0-0.1-10000 1.16 3 y thin && python softfe.py out/sheet-100-0.1-3.0-0.1-10000_8.npz sheet-100-0.1-3.0-0.1-10000 1.48 3 y thin && python softfe.py out/sheet-10000-0.1-3.0-0.1-10000_7.npz sheet-10000-0.1-3.0-0.1-10000 1.16 3 y thin && python softfe.py out/sheet-10000-0.1-3.0-0.1-10000_8.npz sheet-10000-0.1-3.0-0.1-10000 1.48 3 y thin",
+   "db": "python softfe.py out/block-1-0.35-10000_7.npz block-1-0.35-10000 1.09 3 y thin && python softfe.py out/block-1-0.35-10000_8.npz block-1-0.35-10000 1.41 3 y thin && python softfe.py out/block-100-0.35-10000_7.npz block-100-0.35-10000 1.09 3 y thin && python softfe.py out/block-100-0.35-10000_8.npz block-100-0.35-10000 1.41 3 y thin && python softfe.py out/block-10000-0.35-10000_7.npz block-10000-0.35-10000 1.09 3 y thin && python softfe.py out/block-10000-0.35-10000_8.npz block-10000-0.35-10000 1.41 3 y thin",
+   "df": "python softfe.py out/frame-1-0.25-10000_7.npz frame-1-0.25-10000 0.88 3 y thin && python softfe.py out/frame-1-0.25-10000_8.npz frame-1-0.25-10000 1.17 3 y thin && python softfe.py out/frame-100-0.25-10000_7.npz frame-100-0.25-10000 0.88 3 y thin && python softfe.py out/frame-100-0.25-10000_8.npz frame-100-0.25-10000 1.17 3 y thin && python softfe.py out/frame-10000-0.25-10000_7.npz frame-10000-0.25-10000 0.88 3 y thin && python softfe.py out/frame-10000-0.25-10000_8.npz frame-10000-0.25-10000 1.17 3 y thin"
+  },
+  "files": [
+   "softfe.py",
+   "softscene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0e96a7c8f2a67a85d44357a082accb6d43308c8216a5e7388b8b1d5835a25d8c",
+   "seat_commit": "ca6246f9e235fb4b49effe1c5f0942590ba89f15",
+   "committed": "2026-12-28T12:45:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
