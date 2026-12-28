@@ -1,0 +1,17 @@
+[
+ {
+  "path": "run.py",
+  "sha256_local": "67a61651fb373ab9cc19813bac16a1e92b72f149acb2f76b84ce1152b6bb12f4",
+  "sha256_copied": "67a61651fb373ab9cc19813bac16a1e92b72f149acb2f76b84ce1152b6bb12f4"
+ },
+ {
+  "path": "slv.py",
+  "sha256_local": "5c6b2a059d888c3812aac9fac5e304750ff1ecf61844e0f05322fd0923d5cd82",
+  "sha256_copied": "5c6b2a059d888c3812aac9fac5e304750ff1ecf61844e0f05322fd0923d5cd82"
+ },
+ {
+  "path": "tie.py",
+  "sha256_local": "172a8fe4e3bce7b0c02458d968974f57731571a2e94b0e216d566326d9ec6377",
+  "sha256_copied": "172a8fe4e3bce7b0c02458d968974f57731571a2e94b0e216d566326d9ec6377"
+ }
+]
