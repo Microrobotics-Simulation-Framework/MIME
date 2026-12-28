@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-28T12:16:03+00:00, committed before the probe ran: diag probe r7rfs-5, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f1": "python softfe.py out/frame-1-0.25-0_0.npz frame-1-0.25-0 0.8 2 y && python softfe.py out/frame-1-0.25-0_1.npz frame-1-0.25-0 1.03 2 y && python softfe.py out/frame-1-0.25-0_2.npz frame-1-0.25-0 1.46 2 y && python softfe.py out/frame-1-0.25-0_3.npz frame-1-0.25-0 0.82 3 y && python softfe.py out/frame-100-0.25-0_0.npz frame-100-0.25-0 0.8 2 y && python softfe.py out/frame-100-0.25-0_1.npz frame-100-0.25-0 1.03 2 y && python softfe.py out/frame-100-0.25-0_2.npz frame-100-0.25-0 1.46 2 y && python softfe.py out/frame-100-0.25-0_3.npz frame-100-0.25-0 0.82 3 y && python softfe.py out/frame-10000-0.25-0_0.npz frame-10000-0.25-0 0.8 2 y && python softfe.py out/frame-10000-0.25-0_1.npz frame-10000-0.25-0 1.03 2 y && python softfe.py out/frame-10000-0.25-0_2.npz frame-10000-0.25-0 1.46 2 y && python softfe.py out/frame-10000-0.25-0_3.npz frame-10000-0.25-0 0.82 3 y",
+   "f2": "python softfe.py out/frame-1-0.25-10000_0.npz frame-1-0.25-10000 0.47 2 y && python softfe.py out/frame-1-0.25-10000_1.npz frame-1-0.25-10000 0.69 2 y && python softfe.py out/frame-1-0.25-10000_2.npz frame-1-0.25-10000 0.93 2 y && python softfe.py out/frame-1-0.25-10000_3.npz frame-1-0.25-10000 0.52 3 y && python softfe.py out/frame-100-0.25-10000_0.npz frame-100-0.25-10000 0.47 2 y && python softfe.py out/frame-100-0.25-10000_1.npz frame-100-0.25-10000 0.69 2 y && python softfe.py out/frame-100-0.25-10000_2.npz frame-100-0.25-10000 0.93 2 y && python softfe.py out/frame-100-0.25-10000_3.npz frame-100-0.25-10000 0.52 3 y && python softfe.py out/frame-10000-0.25-10000_0.npz frame-10000-0.25-10000 0.47 2 y && python softfe.py out/frame-10000-0.25-10000_1.npz frame-10000-0.25-10000 0.69 2 y && python softfe.py out/frame-10000-0.25-10000_2.npz frame-10000-0.25-10000 0.93 2 y && python softfe.py out/frame-10000-0.25-10000_3.npz frame-10000-0.25-10000 0.52 3 y",
+   "rg": "python softfe.py out/carried_0.npz carried-0 .7 2 - && python softfe.py out/carried_1.npz carried-0 1 2 - && python softfe.py out/carried_2.npz carried-0 1.4 2 - && python softfe.py out/carried_3.npz carried-0 .8 3 -",
+   "ct1": "python softfe.py out/cant-1-0_0.npz cant-1-0 1.06 2 - shell && python softfe.py out/cant-1-0_1.npz cant-1-0 1.57 2 - shell && python softfe.py out/cant-1-0_2.npz cant-1-0 2.08 2 - shell && python softfe.py out/cant-1-0_3.npz cant-1-0 1.06 3 - shell && python softfe.py out/cant-1-10000_0.npz cant-1-10000 0.75 2 - shell && python softfe.py out/cant-1-10000_1.npz cant-1-10000 1.1 2 - shell && python softfe.py out/cant-1-10000_2.npz cant-1-10000 1.3 2 - shell && python softfe.py out/cant-1-10000_3.npz cant-1-10000 0.75 3 - shell",
+   "ct100": "python softfe.py out/cant-100-0_0.npz cant-100-0 1.06 2 - shell && python softfe.py out/cant-100-0_1.npz cant-100-0 1.57 2 - shell && python softfe.py out/cant-100-0_2.npz cant-100-0 2.08 2 - shell && python softfe.py out/cant-100-0_3.npz cant-100-0 1.06 3 - shell && python softfe.py out/cant-100-10000_0.npz cant-100-10000 0.75 2 - shell && python softfe.py out/cant-100-10000_1.npz cant-100-10000 1.1 2 - shell && python softfe.py out/cant-100-10000_2.npz cant-100-10000 1.3 2 - shell && python softfe.py out/cant-100-10000_3.npz cant-100-10000 0.75 3 - shell",
+   "ct10000": "python softfe.py out/cant-10000-0_0.npz cant-10000-0 1.06 2 - shell && python softfe.py out/cant-10000-0_1.npz cant-10000-0 1.57 2 - shell && python softfe.py out/cant-10000-0_2.npz cant-10000-0 2.08 2 - shell && python softfe.py out/cant-10000-0_3.npz cant-10000-0 1.06 3 - shell && python softfe.py out/cant-10000-10000_0.npz cant-10000-10000 0.75 2 - shell && python softfe.py out/cant-10000-10000_1.npz cant-10000-10000 1.1 2 - shell && python softfe.py out/cant-10000-10000_2.npz cant-10000-10000 1.3 2 - shell && python softfe.py out/cant-10000-10000_3.npz cant-10000-10000 0.75 3 - shell"
+  },
+  "files": [
+   "softfe.py",
+   "softscene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "beba8794c471364b70bdbe8e59e9079cceee6e6c6d6a8b2dca2cd679c2465feb",
+   "seat_commit": "4ed0e6ca130d061ed6302eed0de8ec1604cf477a",
+   "committed": "2026-12-28T11:43:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
