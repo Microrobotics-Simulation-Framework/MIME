@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T17:03:33+00:00, committed before the probe ran: diag probe r7com-2, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "str": "python sw.py scene=str rho=1000,100,10 dt=.025,.05",
+   "lea": "python sw.py scene=lea rho=1000,100,10 dt=.025,.05",
+   "sud": "python sw.py scene=sud rho=1000,100,10 dt=.025,.05",
+   "sof": "python sw.py scene=sof rho=1000,100,10 dt=.025,.05",
+   "til": "python sw.py scene=til rho=1000,100,10 dt=.025,.05",
+   "mov": "python sw.py scene=mov rho=1000,100,10 dt=.025,.05",
+   "spb": "python sw.py scene=spb rho=1000,100,10 dt=.025,.05",
+   "frb": "python sw.py scene=frb rho=1000,100,10 dt=.025,.05",
+   "frp": "python sw.py scene=frp rho=1000,100,10 dt=.025,.05",
+   "gra": "python sw.py scene=gra rho=1000,100,10 dt=.025,.05",
+   "wa2": "python sw.py scene=wa2 rho=1000,100,10 dt=.025,.05",
+   "wa05": "python sw.py scene=wa05 rho=1000,100,10 dt=.025,.05",
+   "st2": "python sw.py scene=st2 rho=1000,100,10 dt=.025,.05",
+   "st05": "python sw.py scene=st05 rho=1000,100,10 dt=.025,.05",
+   "two": "python sw.py scene=two rho=1000,100,10 dt=.025,.05",
+   "twf": "python sw.py scene=twf rho=1000,100,10 dt=.025,.05"
+  },
+  "files": [
+   "coat.py",
+   "com.py",
+   "core.py",
+   "scenes.py",
+   "smap.py",
+   "soft.py",
+   "sw.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "73caf0776e08821976e6c2f71d9cf43685f2ac811e966dc9526c277e138a8153",
+   "seat_commit": "14b99f188ed32edb873aa03a4ebfd0f156fffef6",
+   "committed": "2026-12-28T17:03:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
