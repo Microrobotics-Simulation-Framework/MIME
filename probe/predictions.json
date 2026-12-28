@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-28T13:58:39+00:00, committed before the probe ran: diag probe r7car-16, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "ksa": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=blocksoft",
+   "kta": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=blockstiff",
+   "bsa": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=barsoft",
+   "bta": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=barstiff",
+   "ks1": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=blocksoft share=1",
+   "bt1": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=barstiff share=1",
+   "ksf": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=blocksoft dt=.025",
+   "btf": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=barstiff dt=.025",
+   "ksh": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=blocksoft h=.5 ns=.1",
+   "bsh": "UNI_NQ=8 timeout 7000 python soft4.py out.json case=barsoft h=.5 ns=.1"
+  },
+  "files": [
+   "carry.py",
+   "geom.py",
+   "laws.py",
+   "leanb.py",
+   "march.py",
+   "mform_r6uni.py",
+   "runs.py",
+   "soft4.py",
+   "unik.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bff79d8e80aa55bb36aad2a515755c50d9e498a64093bc7f18ce3b8d5c6baa20",
+   "seat_commit": "7db800b6a3cfefbe756bca650b4cbcd0162e8454",
+   "committed": "2026-12-28T13:58:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
