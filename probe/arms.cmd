@@ -1,0 +1,4 @@
+U	python run.py g-phU.6.json scene=S al=2e4 n=4 shift=.6/0/0 tie=0 steps=0 big=9000 ; python run.py g-phU.62.json scene=S al=2e4 n=4 shift=.62/0/0 tie=0 steps=0 big=9000 ; python run.py g-phU.7.json scene=S al=2e4 n=4 shift=.7/0/0 tie=0 steps=0 big=9000 ; python run.py g-phU.9.json scene=S al=2e4 n=4 shift=.9/0/0 tie=0 steps=0 big=9000 ; python run.py g-phU1.1.json scene=S al=2e4 n=4 shift=1.1/0/0 tie=0 steps=0 big=9000 ; python run.py g-phU1.35.json scene=S al=2e4 n=4 shift=1.35/0/0 tie=0 steps=0 big=9000
+m2	python march.py g-mid2.npz straight-mid-b h=.66666666667 nst=8 tight=1 stops=d
+t1	python run.py g-oner.json scene=S al=0 h=1 n=4 threads=1 loads=0 direct=cg ; python run.py g-oned.json scene=S al=2e4 h=1 n=4 threads=1 loads=0 direct=cg ; python run.py g-onem2.json scene=S al=0 h=.66666666667 n=4 threads=1 loads=0 direct=cg
+n6	python run.py g-A6d.json scene=S al=4e4 n=6 loads=0 ; python run.py g-U6d.json scene=S al=4e4 n=6 steps=0 tie=0 big=9000
