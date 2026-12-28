@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-28T20:37:53+00:00, committed before the probe ran: diag probe r7lng-r5, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "x1": "python refs.py 2 tb:100:d:dt=.05:h=1:lay=.15 td:100:d:dt=.05:h=1:lay=.15"
+  },
+  "files": [
+   "ale.py",
+   "aref.py",
+   "refs.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a783c0b4825093f75b2f86aeef97b86b00c079be65337bdb4747fc5a6032eb87",
+   "seat_commit": "2eced6777b98853307dddaa0f11e2500e89f11ab",
+   "committed": "2026-12-28T20:37:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
