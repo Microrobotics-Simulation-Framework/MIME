@@ -1,0 +1,17 @@
+[
+ {
+  "path": "att.py",
+  "sha256_local": "c04542728485a78717184c784f164738b49258673fc696e034019e1b67de5dd5",
+  "sha256_copied": "c04542728485a78717184c784f164738b49258673fc696e034019e1b67de5dd5"
+ },
+ {
+  "path": "kern.py",
+  "sha256_local": "ebbbd37ccf743daaad561cc81e3ee929536fe106b432525c1ff58b28f1b61ab5",
+  "sha256_copied": "ebbbd37ccf743daaad561cc81e3ee929536fe106b432525c1ff58b28f1b61ab5"
+ },
+ {
+  "path": "mv3.py",
+  "sha256_local": "e913cfa794a680677f262b1c528520e98e78cef56e20a2fdaf2258b8f45de341",
+  "sha256_copied": "e913cfa794a680677f262b1c528520e98e78cef56e20a2fdaf2258b8f45de341"
+ }
+]
