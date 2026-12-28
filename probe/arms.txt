@@ -1,0 +1,12 @@
+kick_flat_1
+kick_hair_1
+kick_boxt_1
+kick_discs_1
+kick_flat_1e2
+kick_hair_1e2
+kick_boxt_1e2
+kick_discs_1e2
+kick_flat_1e4
+kick_hair_1e4
+kick_boxt_1e4
+kick_discs_1e4
