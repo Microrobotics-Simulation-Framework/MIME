@@ -1,0 +1,3 @@
+stp0B	python pool.py 4 fresh_stp_446504:300:c fresh_stp_446504:300:b fresh_stp_446504:300:a fresh_stp_446504:100:c fresh_stp_446504:100:b fresh_stp_446504:100:a fresh_stp_446504:1:c fresh_stp_446504:1:b fresh_stp_446504:1:a
+stp1B	python pool.py 4 fresh_stp_446505:300:c fresh_stp_446505:300:b fresh_stp_446505:300:a fresh_stp_446505:100:c fresh_stp_446505:100:b fresh_stp_446505:100:a fresh_stp_446505:1:c fresh_stp_446505:1:b fresh_stp_446505:1:a
+stp2B	python pool.py 4 fresh_stp_446506:300:c fresh_stp_446506:300:b fresh_stp_446506:300:a fresh_stp_446506:100:c fresh_stp_446506:100:b fresh_stp_446506:100:a fresh_stp_446506:1:c fresh_stp_446506:1:b fresh_stp_446506:1:a
