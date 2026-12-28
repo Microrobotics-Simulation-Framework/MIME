@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-28T12:00:15+00:00, committed before the probe ran: diag probe r7aco-3, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "lev": "python -W ignore box3t.py out.jsonl lev \"(2,1.6,1.2)\" \"(2.4,3.07,2.9)\" 0,1,0,0 0 1e4 0 .5 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "lev6": "python -W ignore box3t.py out.jsonl lev6 \"(2,1.6,1.2)\" \"(2.4,3.07,2.9)\" 0,1,0,0 0 1e4 0 1. 6 \"(.15,.45,1.)\" \"(.15,)\" && python -W ignore box3t.py out.jsonl lev4 \"(2,1.6,1.2)\" \"(2.4,3.07,2.9)\" 0,1,0,0 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "quart": "python -W ignore box3t.py out.jsonl q90 \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 0,1,0,1.5707963267948966 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\" && python -W ignore box3t.py out.jsonl q0 \"(1.2,1.6,2)\" \"(4.2,3.07,2.9)\" 0,1,0,0 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "tilt0": "python -W ignore box3t.py out.jsonl tilt0 \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 0,1,0,0 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "tilt1": "python -W ignore box3t.py out.jsonl tilt.1 \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 0,1,0,.1 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "tilt2": "python -W ignore box3t.py out.jsonl tilt.2 \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 0,1,0,.2 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "tilt3": "python -W ignore box3t.py out.jsonl tilt.3 \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 0,1,0,.3 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "tilt5": "python -W ignore box3t.py out.jsonl tilt.5 \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 0,1,0,.5 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "tilt8": "python -W ignore box3t.py out.jsonl tilt.8 \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 0,1,0,.8 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "skew": "python -W ignore box3t.py out.jsonl skew \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 1,2,3,.6 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\" && python -W ignore box3t.py out.jsonl skew6 \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 1,2,3,.6 0 1e4 0 1. 6 \"(.15,.45,1.)\" \"(.15,)\"",
+   "shift": "python -W ignore box3t.py out.jsonl sh0 \"(2,1.6,1.2)\" \"(4.0,3.07,2.9)\" 1,2,3,.6 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\" && python -W ignore box3t.py out.jsonl sh1 \"(2,1.6,1.2)\" \"(4.33,3.07,2.9)\" 1,2,3,.6 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\" && python -W ignore box3t.py out.jsonl sh2 \"(2,1.6,1.2)\" \"(4.67,3.07,2.9)\" 1,2,3,.6 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\" && python -W ignore box3t.py out.jsonl sh3 \"(2,1.6,1.2)\" \"(5.0,3.07,2.9)\" 1,2,3,.6 0 1e4 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "tilt05": "python -W ignore box3t.py out.jsonl t3c \"(2,1.6,1.2)\" \"(4.2,3.07,2.9)\" 0,1,0,.3 0 1e4 0 1. 4 \"(.05,.15,.45,1.)\" \"(.05,.15)\"",
+   "sheetb0": "python -W ignore box3t.py out.jsonl sb0 \"(4,3,.05)\" \"(3.9,3.07,2.6)\" 0,1,0,.1 0 100 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "sheetc0": "python -W ignore box3t.py out.jsonl sc0 \"(4,3,.05)\" \"(3.9,3.07,2.6)\" 0,1,0,.1 0 100 0 1. 4 \"(.05,.15,.45,1.)\" \"(.05,.15)\"",
+   "sheetb25": "python -W ignore box3t.py out.jsonl sb.25 \"(4,3,.05)\" \"(3.9,3.07,2.6)\" 0,1,0,.1 .25 100 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "sheetc25": "python -W ignore box3t.py out.jsonl sc.25 \"(4,3,.05)\" \"(3.9,3.07,2.6)\" 0,1,0,.1 .25 100 0 1. 4 \"(.05,.15,.45,1.)\" \"(.05,.15)\"",
+   "sheetb5": "python -W ignore box3t.py out.jsonl sb.5 \"(4,3,.05)\" \"(3.9,3.07,2.6)\" 0,1,0,.1 .5 100 0 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "sheetc5": "python -W ignore box3t.py out.jsonl sc.5 \"(4,3,.05)\" \"(3.9,3.07,2.6)\" 0,1,0,.1 .5 100 0 1. 4 \"(.05,.15,.45,1.)\" \"(.05,.15)\"",
+   "sheetdb": "python -W ignore box3t.py out.jsonl sdb \"(4,3,.05)\" \"(3.9,3.07,2.6)\" 0,1,0,.1 .25 100 1e3 1. 4 \"(.15,.45,1.)\" \"(.15,)\"",
+   "sheetdc": "python -W ignore box3t.py out.jsonl sdc \"(4,3,.05)\" \"(3.9,3.07,2.6)\" 0,1,0,.1 .25 100 1e3 1. 4 \"(.05,.15,.45,1.)\" \"(.05,.15)\""
+  },
+  "files": [
+   "box3t.py",
+   "core.py",
+   "digits.py",
+   "film.py",
+   "five.py",
+   "kick.py",
+   "look1.py",
+   "march.py",
+   "one.py",
+   "pts.py",
+   "ring.py",
+   "shapes.py",
+   "share_table.py",
+   "steps.py",
+   "t0.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.5,
+  "card": {
+   "file": "CARD7.md",
+   "sha256": "b4020b01f37df743b2304422b7e12b1fa2b081c8f937c7b800f860b2da2f1136",
+   "seat_commit": "e4e3caea66f001c65cf09a65ded91fdde6c1a0ee",
+   "committed": "2026-12-28T11:56:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
