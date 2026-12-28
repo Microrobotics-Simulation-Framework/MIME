@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-28T16:58:25+00:00, committed before the probe ran: diag probe r7mov-s, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r7mov-s1": "python run.py rest box2 s1.npz gap=.3",
+   "r7mov-s2": "python run.py rest box2 s2.npz gap=.1",
+   "r7mov-s3": "python run.py rest screw s3.npz angle=0 nt=128",
+   "r7mov-s4": "python run.py rest screw s4.npz angle=29 nt=128",
+   "r7mov-s5": "python run.py rest screw s5.npz angle=41 nt=128",
+   "r7mov-s6": "python run.py rest screw s6.npz angle=58 nt=128",
+   "r7mov-s7": "python run.py rest screw s7.npz angle=77 nt=128",
+   "r7mov-s8": "python run.py rest screw s8.npz angle=13 nt=128 h=.5",
+   "r7mov-s9": "python run.py rest screw s9.npz angle=13 nt=160 p=16"
+  },
+  "files": [
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "kern.py",
+   "lean.py",
+   "many.py",
+   "quad.py",
+   "quick.py",
+   "run.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7c464ad367be94bcdc2f058f840343ea39097357c864ee48a25ecd4e2de8d477",
+   "seat_commit": "0b981c5f0643b8f3a0862d7d2c7cf0d6f6ef9ced",
+   "committed": "2026-12-28T16:58:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
