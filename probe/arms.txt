@@ -1,0 +1,6 @@
+soft2
+heavy2
+stiff2
+turn2
+wallbar2
+kick2
