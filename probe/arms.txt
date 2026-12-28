@@ -1,0 +1,15 @@
+hf
+hc
+tr75
+tr60
+tp75
+tp60
+kr
+kp
+np
+f2d
+f2x
+f2r
+f2p
+mkr
+mkp
