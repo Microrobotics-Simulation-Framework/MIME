@@ -1,0 +1,16 @@
+str	python sw.py scene=str rho=1000,100,10 dt=.025,.05
+lea	python sw.py scene=lea rho=1000,100,10 dt=.025,.05
+sud	python sw.py scene=sud rho=1000,100,10 dt=.025,.05
+sof	python sw.py scene=sof rho=1000,100,10 dt=.025,.05
+til	python sw.py scene=til rho=1000,100,10 dt=.025,.05
+mov	python sw.py scene=mov rho=1000,100,10 dt=.025,.05
+spb	python sw.py scene=spb rho=1000,100,10 dt=.025,.05
+frb	python sw.py scene=frb rho=1000,100,10 dt=.025,.05
+frp	python sw.py scene=frp rho=1000,100,10 dt=.025,.05
+gra	python sw.py scene=gra rho=1000,100,10 dt=.025,.05
+wa2	python sw.py scene=wa2 rho=1000,100,10 dt=.025,.05
+wa05	python sw.py scene=wa05 rho=1000,100,10 dt=.025,.05
+st2	python sw.py scene=st2 rho=1000,100,10 dt=.025,.05
+st05	python sw.py scene=st05 rho=1000,100,10 dt=.025,.05
+two	python sw.py scene=two rho=1000,100,10 dt=.025,.05
+twf	python sw.py scene=twf rho=1000,100,10 dt=.025,.05

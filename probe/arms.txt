@@ -1,0 +1,16 @@
+str
+lea
+sud
+sof
+til
+mov
+spb
+frb
+frp
+gra
+wa2
+wa05
+st2
+st05
+two
+twf
