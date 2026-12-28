@@ -1,0 +1,15 @@
+n32_mid_.05
+n32_mid_.025
+n32_mid_.0125
+n32_end_.05
+n32_end_.025
+n32_end_.0125
+n32_one_.05
+n32_one_.025
+n32_one_.0125
+n32_mid16_.05
+n48_mid_.05
+n64_mid_.05
+n64_mid_.025
+stiff_mid
+stiff_end
