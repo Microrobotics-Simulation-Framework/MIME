@@ -1,0 +1,1 @@
+p1	python softfe.py out/press-100-0.1-0_0.npz press-100-0.1-0 0.62 2 y && python softfe.py out/press-100-0.1-0_1.npz press-100-0.1-0 0.86 2 y && python softfe.py out/press-100-0.1-0_2.npz press-100-0.1-0 1.22 2 y && python softfe.py out/press-100-0.1-0_3.npz press-100-0.1-0 0.62 3 y

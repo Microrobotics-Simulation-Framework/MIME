@@ -1,0 +1,12 @@
+[
+ {
+  "path": "softfe.py",
+  "sha256_local": "f05f3d55057798d5f0e8f9f7ca9608a1259fc077c9e5b98d0c29123d2779ff3e",
+  "sha256_copied": "f05f3d55057798d5f0e8f9f7ca9608a1259fc077c9e5b98d0c29123d2779ff3e"
+ },
+ {
+  "path": "softscene.py",
+  "sha256_local": "3f83262ec471f15f6e43ee7179e3b5af84793d741396009318405e451a7cddbc",
+  "sha256_copied": "3f83262ec471f15f6e43ee7179e3b5af84793d741396009318405e451a7cddbc"
+ }
+]
