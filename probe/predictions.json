@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-28T06:12:10+00:00, committed before the probe ran: diag probe r6srf-4, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "B2_soft_carried_S": "python -W ignore mjudge.py mform_srf 1 .37 .21 out.jsonl march:B2_soft_carried",
+   "B2_soft_carried_W": "UNI_WIN=1 python -W ignore mjudge.py mform_srf 1 .37 .21 out.jsonl march:B2_soft_carried",
+   "B3_sheet_by_wall_S": "python -W ignore mjudge.py mform_srf 1 .37 .21 out.jsonl march:B3_sheet_by_wall",
+   "B3_sheet_by_wall_W": "UNI_WIN=1 python -W ignore mjudge.py mform_srf 1 .37 .21 out.jsonl march:B3_sheet_by_wall",
+   "D1_left_alone_S": "python -W ignore mjudge.py mform_srf 1 .37 .21 out.jsonl march:D1_left_alone",
+   "D1_left_alone_W": "UNI_WIN=1 python -W ignore mjudge.py mform_srf 1 .37 .21 out.jsonl march:D1_left_alone"
+  },
+  "files": [
+   "arcsc.py",
+   "diag.py",
+   "geom.py",
+   "jets.py",
+   "leanb.py",
+   "mform_r6uni.py",
+   "mform_srf.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "patch.py",
+   "srun.py",
+   "t_conv.py",
+   "t_part.py",
+   "t_rigid.py",
+   "unik.py",
+   "xsc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ab46cbfaaf2639389a7e78e6bf1803166e0b85bb4750b2ebd0448375cf8e4508",
+   "seat_commit": "e4a084f42d53e72272f59a84b0a1559d74de7d0c",
+   "committed": "2026-12-28T06:12:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
