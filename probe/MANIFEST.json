@@ -1,0 +1,52 @@
+[
+ {
+  "path": "kern.py",
+  "sha256_local": "843461e27aae237b0cb4420d59ab2b430330c282e76d6f945c295f5744383094",
+  "sha256_copied": "843461e27aae237b0cb4420d59ab2b430330c282e76d6f945c295f5744383094"
+ },
+ {
+  "path": "kern2.py",
+  "sha256_local": "362efe2a081c37ae5280e897093f4c77ff9b7661b4329793f253fc741d6b7724",
+  "sha256_copied": "362efe2a081c37ae5280e897093f4c77ff9b7661b4329793f253fc741d6b7724"
+ },
+ {
+  "path": "march3.py",
+  "sha256_local": "478787f4adf34e96c7fe1b149ae5f55fbaed183e94faa417cbfb9d9f31944118",
+  "sha256_copied": "478787f4adf34e96c7fe1b149ae5f55fbaed183e94faa417cbfb9d9f31944118"
+ },
+ {
+  "path": "ref/block-100-0.35-0.npz",
+  "sha256_local": "8cbbe529c782ef2134fa471dc5184602045d4590d46249db7d42253ecb687a5c",
+  "sha256_copied": "8cbbe529c782ef2134fa471dc5184602045d4590d46249db7d42253ecb687a5c"
+ },
+ {
+  "path": "ref/block-100-0.35-1000.npz",
+  "sha256_local": "5b3d6e979c02d7b0e9e2bb29517b7e3c0440980c1a3c56c4ba1c835cc9a9692b",
+  "sha256_copied": "5b3d6e979c02d7b0e9e2bb29517b7e3c0440980c1a3c56c4ba1c835cc9a9692b"
+ },
+ {
+  "path": "ref/press-100-0.3-0.npz",
+  "sha256_local": "5aed8d30d8622e8106c33fb106f844bd56111300fb68d1e2b8f74f22d45d9580",
+  "sha256_copied": "5aed8d30d8622e8106c33fb106f844bd56111300fb68d1e2b8f74f22d45d9580"
+ },
+ {
+  "path": "run3.py",
+  "sha256_local": "71f95325b50912b06fe4f9ad48b05e9032ed465f59387f1fa26fdfb9373ba787",
+  "sha256_copied": "71f95325b50912b06fe4f9ad48b05e9032ed465f59387f1fa26fdfb9373ba787"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ },
+ {
+  "path": "scenes3.py",
+  "sha256_local": "7ad3da2b80438b93d938fbd1e0c377f95d5d32412c514edd89feba88ddd557c0",
+  "sha256_copied": "7ad3da2b80438b93d938fbd1e0c377f95d5d32412c514edd89feba88ddd557c0"
+ },
+ {
+  "path": "soft3.py",
+  "sha256_local": "4e5cd1cc250de7b7c6c826904821539233652d0fd3f7e18b0a58e1d250b30a22",
+  "sha256_copied": "4e5cd1cc250de7b7c6c826904821539233652d0fd3f7e18b0a58e1d250b30a22"
+ }
+]
