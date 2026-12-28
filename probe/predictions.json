@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-28T19:36:24+00:00, committed before the probe ran: diag probe r7se2-5, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f0": "python -W ignore versus.py fresh 3846232122 0 1",
+   "f1": "python -W ignore versus.py fresh 3846232122 1 2",
+   "f2": "python -W ignore versus.py fresh 3846232122 2 3",
+   "f3": "python -W ignore versus.py fresh 3846232122 3 4",
+   "f4": "python -W ignore versus.py fresh 3846232122 4 5",
+   "f5": "python -W ignore versus.py fresh 3846232122 5 6",
+   "f6": "python -W ignore versus.py fresh 3846232122 6 7",
+   "f7": "python -W ignore versus.py fresh 3846232122 7 8",
+   "f8": "python -W ignore versus.py fresh 3846232122 8 9",
+   "f9": "python -W ignore versus.py fresh 3846232122 9 10",
+   "f10": "python -W ignore versus.py fresh 3846232122 10 11",
+   "f11": "python -W ignore versus.py fresh 3846232122 11 12",
+   "h0": "python -W ignore versus.py fresh2 3846232122 0 2",
+   "h2": "python -W ignore versus.py fresh2 3846232122 2 4",
+   "h4": "python -W ignore versus.py fresh2 3846232122 4 6",
+   "h6": "python -W ignore versus.py fresh2 3846232122 6 8",
+   "h8": "python -W ignore versus.py fresh2 3846232122 8 10",
+   "h10": "python -W ignore versus.py fresh2 3846232122 10 12",
+   "fia": "python -W ignore run.py dfloor-.03 dfloor-.01 dfloor-.003 discs-.03 discs-.003 bars-.02",
+   "fib": "python -W ignore run.py bars-.006 bars-.002 bars-.006,missed=0 rotor-1e4,nf=5 rotor-1e4,other=0"
+  },
+  "files": [
+   "calm.py",
+   "core.py",
+   "diag2.py",
+   "dist.py",
+   "film.py",
+   "foot.py",
+   "form.py",
+   "fresh.py",
+   "fresh2.py",
+   "kick.py",
+   "layer.py",
+   "look.py",
+   "march.py",
+   "mfoot.py",
+   "pieces.py",
+   "pts.py",
+   "run.py",
+   "scenes.py",
+   "shapes.py",
+   "tri.py",
+   "truth.py",
+   "versus.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e78df9d417964b1928361bcd833d0be5375a9fbccecee62014c88975b0093add",
+   "seat_commit": "e540d83ad3a2d3efa3984524e2573345ebdd7835",
+   "committed": "2026-12-28T19:36:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
