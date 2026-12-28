@@ -1,0 +1,4 @@
+a	mkdir -p ref; for f in press*.npz; do [ -f $f ] && mv $f ref/; done; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py lim 100 0 squeeze,slide,stretch_z scene=press-100-0.3-0 "near=(.15,)" reach=2.2
+b	mkdir -p ref; for f in press*.npz; do [ -f $f ] && mv $f ref/; done; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py lim 100 0 squeeze,slide,stretch_z scene=press-100-0.3-0 reach=2.2
+c	mkdir -p ref; for f in press*.npz; do [ -f $f ] && mv $f ref/; done; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py lim 100 0 squeeze,slide,stretch_z scene=press-100-0.3-0 "near=(.15,)" n=6 nr=6 reach=2.2
+d	mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 bash -c 'for p in 120 240 60; do python -W ignore run3.py press "near=(.15,)" n=4 P=$p reach=2.2 tag=press_$p every=5; done'
