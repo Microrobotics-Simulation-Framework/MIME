@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-28T16:43:05+00:00, committed before the probe ran: diag probe r7tr3-3, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "sud": "python sw3.py scene=sud rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "spd": "python sw3.py scene=spd rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "st2": "python sw3.py scene=st2 rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "st05": "python sw3.py scene=st05 rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "str": "python sw3.py scene=str rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "sof": "python sw3.py scene=sof rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "til": "python sw3.py scene=til rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "mov": "python sw3.py scene=mov rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "spb": "python sw3.py scene=spb rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "frb": "python sw3.py scene=frb rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "frp": "python sw3.py scene=frp rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "gra": "python sw3.py scene=gra rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "wa05": "python sw3.py scene=wa05 rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375",
+   "two": "python sw3.py scene=two rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375"
+  },
+  "files": [
+   "leanb.py",
+   "pull.py",
+   "scenes.py",
+   "sw3.py",
+   "tri.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1c001c29b5137da0ae35e549698a5c9860b14b9da6520636184db5f4cc67a9f2",
+   "seat_commit": "8117fc568e1f25b652d959a5277d9fb3a877fa0d",
+   "committed": "2026-12-28T16:43:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
