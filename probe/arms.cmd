@@ -1,0 +1,2 @@
+q1	python -W ignore look.py k.jsonl split=1,fine=6 fork:.02:1e4 && python -W ignore look.py k.jsonl split=1,loc=.5 fork:.02:1e4 && python -W ignore look.py k.jsonl split=1,Ls=.5/.1/.02 fork:.02:1e4 ; python -W ignore look.py k.jsonl "split=1,cuts=(0._)" fork:.02:1e4 ; python -W ignore look.py k.jsonl split=1,f=.5 fork:.02:1e4
+q2	python -W ignore look.py k.jsonl split=1,rf=6 fork:.02:1e4 ; python -W ignore look.py k.jsonl split=1,hb=.0625,loc=.25 fork:.02:1e4 ; python -W ignore look.py k.jsonl "split=1,hb=.125,loc=.25,Ls=.5/.1/.02,cuts=(0._)" fork:.02:1e4
