@@ -1,0 +1,15 @@
+lea1
+lea2
+lea3
+lea4
+num
+half
+frb2
+frb3
+frb4
+frp2
+frp3
+sud2
+st2
+spd2
+cor2
