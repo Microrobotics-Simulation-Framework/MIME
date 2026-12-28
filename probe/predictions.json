@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-28T01:39:18+00:00, committed before the probe ran: diag probe r6tie-f, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "Sr1": "python refrest.py f-S-rest1.json S 12 12 1 rest",
+   "Sr2": "python refrest.py f-S-rest2.json S 16 14 1 rest",
+   "Sd1": "python refrest.py f-S-dense1.json S 12 12 1 dense",
+   "Sd2": "python refrest.py f-S-dense2.json S 16 14 1 dense",
+   "Pr1": "python refrest.py f-P-rest1.json P 12 12 1 rest",
+   "Pr2": "python refrest.py f-P-rest2.json P 16 14 1 rest"
+  },
+  "files": [
+   "fem.py",
+   "refrest.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "437213c172d876130986062d55f26f71e2c922a5c66abd3397b9fc24e87bf2ab",
+   "seat_commit": "c625bf720f6231dcc1c727ab1a7b46253f01659f",
+   "committed": "2026-12-28T01:38:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
