@@ -1,0 +1,62 @@
+[
+ {
+  "path": "core.py",
+  "sha256_local": "2ed851a48da4a31b1d7a5e65778b9670a3fbec13c0fc7ba14affaf52629c9b4a",
+  "sha256_copied": "2ed851a48da4a31b1d7a5e65778b9670a3fbec13c0fc7ba14affaf52629c9b4a"
+ },
+ {
+  "path": "film.py",
+  "sha256_local": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06",
+  "sha256_copied": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06"
+ },
+ {
+  "path": "five.py",
+  "sha256_local": "e1b2546d63c7b9ac08b5ea5bf59599a9385821f7a53ab267b17e34cb901800bc",
+  "sha256_copied": "e1b2546d63c7b9ac08b5ea5bf59599a9385821f7a53ab267b17e34cb901800bc"
+ },
+ {
+  "path": "kick.py",
+  "sha256_local": "232e93e21cd7146f969923e6bc24b163bff9dfbbcde6a35e6843e0a472f56eea",
+  "sha256_copied": "232e93e21cd7146f969923e6bc24b163bff9dfbbcde6a35e6843e0a472f56eea"
+ },
+ {
+  "path": "look1.py",
+  "sha256_local": "2a0a4153deec0bc2d0fdb02eaeea0e2e887e851852360d1b91d52101a5600ef0",
+  "sha256_copied": "2a0a4153deec0bc2d0fdb02eaeea0e2e887e851852360d1b91d52101a5600ef0"
+ },
+ {
+  "path": "one.py",
+  "sha256_local": "6a0de0ccf1fe833e52cd56b42e2eeec4f27270d02f5beed52f5be8e5d18f226b",
+  "sha256_copied": "6a0de0ccf1fe833e52cd56b42e2eeec4f27270d02f5beed52f5be8e5d18f226b"
+ },
+ {
+  "path": "pts.py",
+  "sha256_local": "ac5a5475a698c861db1db9893e123b49f0192d5563376bf9b37331241c354306",
+  "sha256_copied": "ac5a5475a698c861db1db9893e123b49f0192d5563376bf9b37331241c354306"
+ },
+ {
+  "path": "ring.py",
+  "sha256_local": "576a916a41dfb6b5018407e58dfaf951b58232b908b452975c3ecc6d1fa340e2",
+  "sha256_copied": "576a916a41dfb6b5018407e58dfaf951b58232b908b452975c3ecc6d1fa340e2"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "97ab45902170ee28f0bf01a298a94bd5017e69a7c7ac05e2205c2bbc61b0ea71",
+  "sha256_copied": "97ab45902170ee28f0bf01a298a94bd5017e69a7c7ac05e2205c2bbc61b0ea71"
+ },
+ {
+  "path": "share_table.py",
+  "sha256_local": "acbbc50cd898e39755b3072655bb6fa48cdc56b609cef570af1350e21c3f612a",
+  "sha256_copied": "acbbc50cd898e39755b3072655bb6fa48cdc56b609cef570af1350e21c3f612a"
+ },
+ {
+  "path": "t0.py",
+  "sha256_local": "9db46583664d247892f66294424d62805c0b67809f07e979ae31fb670f58803e",
+  "sha256_copied": "9db46583664d247892f66294424d62805c0b67809f07e979ae31fb670f58803e"
+ },
+ {
+  "path": "truth.py",
+  "sha256_local": "474cc0f4fb49f42b2901f11fa483d1e577f75e726165661ed33a007934cafd37",
+  "sha256_copied": "474cc0f4fb49f42b2901f11fa483d1e577f75e726165661ed33a007934cafd37"
+ }
+]
