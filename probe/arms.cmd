@@ -1,0 +1,1 @@
+r7sc3-g3	mkdir -p out && python box3.py out/fresh697557-soft-1000_p.npz scene=fresh697557 start=soft rho=1000 d=0.01 g=1.16 hm=0.24 dt=0.003 T=0.8 out=.025 && python box3.py out/fresh697557-soft-1000_q.npz scene=fresh697557 start=soft rho=1000 d=0.006667 g=1.104 hm=0.16 dt=0.002 T=0.8 out=.025
