@@ -1,0 +1,15 @@
+vA1	python fre.py vA1.json rule=A body=box half=.75,.5 dt=.1 n=6 lm=.00625 sub=2
+vA05	python fre.py vA05.json rule=A body=box half=.75,.5 dt=.05 n=12 lm=.00625 sub=1
+vA025	python fre.py vA025.json rule=A body=box half=.75,.5 dt=.025 n=24 lm=.00625 sub=1
+vA0125	python fre.py vA0125.json rule=A body=box half=.75,.5 dt=.0125 n=48 lm=.00625 sub=1
+vA00625	python fre.py vA00625.json rule=A body=box half=.75,.5 dt=.00625 n=96 lm=.00625 sub=1
+vB1	python fre.py vB1.json rule=B body=box half=.75,.5 dt=.1 n=6 lm=.00625 sub=2
+vB05	python fre.py vB05.json rule=B body=box half=.75,.5 dt=.05 n=12 lm=.00625 sub=1
+vB025	python fre.py vB025.json rule=B body=box half=.75,.5 dt=.025 n=24 lm=.00625 sub=1
+vB0125	python fre.py vB0125.json rule=B body=box half=.75,.5 dt=.0125 n=48 lm=.00625 sub=1
+vB00625	python fre.py vB00625.json rule=B body=box half=.75,.5 dt=.00625 n=96 lm=.00625 sub=1
+vC1	python fre.py vC1.json rule=C body=box half=.75,.5 dt=.1 n=6 lm=.00625 sub=2
+vC05	python fre.py vC05.json rule=C body=box half=.75,.5 dt=.05 n=12 lm=.00625 sub=1
+vC025	python fre.py vC025.json rule=C body=box half=.75,.5 dt=.025 n=24 lm=.00625 sub=1
+vC0125	python fre.py vC0125.json rule=C body=box half=.75,.5 dt=.0125 n=48 lm=.00625 sub=1
+vC00625	python fre.py vC00625.json rule=C body=box half=.75,.5 dt=.00625 n=96 lm=.00625 sub=1
