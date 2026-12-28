@@ -1,0 +1,227 @@
+"""Plane flow of a viscous fluid round rigid bodies: own small code.
+speed = curl of psi; psi = sum over bodies of (rigid motion + free constant) x lift
+      + quadratic lattice splines x (for each closed curve c, each k: G s_c x m_k(n_c), G the wall factor; and for each length L: s_c^3 (d_c - L (1 - exp(-d_c/L))) cut(d_c) x m_k(n_c)).
+d_c = smooth distance to curve c = (half the integral of 1/r^3 over it)^(-1/2), exact at a flat wall; s_c = (1/d_c) / sum of all 1/d.
+n_c = slope of d_c: the direction away from the wall, so m_k = 1, nx, ny (nk = 3; with nx^2-ny^2, 2 nx ny: nk = 5) tells faces apart for corners, round bodies and polygons alike.
+Least a/2 int |u - w|^2 + int D:D. Dense solve. Integration: columns fitted to the outline and to the lattice."""
+import math, numpy as np, scipy.linalg as sl
+from numba import njit
+NK = 5
+@njit(cache=True)
+def _side(px, py, ax, ay, bx, by, o):
+    """adds the integral of 1/r^3 over one side, with all slopes up to the third: v x y xx xy yy xxx xxy xyy yyy (own frame: t along, d across)"""
+    L = math.sqrt((bx-ax)**2+(by-ay)**2); tx, ty = (bx-ax)/L, (by-ay)/L; nx, ny = -ty, tx; d = (px-ax)*nx+(py-ay)*ny; t1 = (px-bx)*tx+(py-by)*ty; t2 = (px-ax)*tx+(py-ay)*ty; d2 = d*d
+    f = fd = fdd = f3 = ft = ftt = fdt = fttt = fttd = ftdd = 0.; far = t1*t2 > 0 and abs(d) < .05*min(abs(t1), abs(t2))
+    for t, q in ((t2, 1.), (t1, -1.)):
+        r2 = t*t+d2; r1 = 1/math.sqrt(r2); i3 = r1/r2; i5 = i3/r2; i7 = i5/r2
+        ft += q*i3; ftt -= q*3*t*i5; fttt += q*(15*t*t*i7-3*i5); fdt -= q*3*d*i5; ftdd += q*(15*d2*i7-3*i5); fttd += q*15*t*d*i7
+        if not far: f += q*t*r1/d2; fd -= q*t*(2*r1/(d2*d)+i3/d); fdd += q*t*(6*r1/(d2*d2)+3*i3/d2+3*i5); f3 -= q*t*(24*r1/(d2*d2*d)+12*i3/(d2*d)+9*i5/d+15*d*i7)
+    if far:                                                                    # beyond the side's end: the same integral as a short series in d (no loss of digits)
+        u, v = (t1, t2) if t1 > 0 else (-t2, -t1); c = 1.
+        for k in range(8):
+            m = 2+2*k; z = c*(u**-m-v**-m)/m; e = 2*k; c *= -(1.5+k)/(k+1); f += z*d**e
+            if k: fd += z*e*d**(e-1); fdd += z*e*(e-1)*d**(e-2)
+            if k > 1: f3 += z*e*(e-1)*(e-2)*d**(e-3)
+    o[0] += f; o[1] += fd*nx+ft*tx; o[2] += fd*ny+ft*ty; o[3] += fdd*nx*nx+2*fdt*nx*tx+ftt*tx*tx; o[4] += fdd*nx*ny+fdt*(nx*ty+ny*tx)+ftt*tx*ty; o[5] += fdd*ny*ny+2*fdt*ny*ty+ftt*ty*ty
+    o[6] += f3*nx**3+3*ftdd*nx*nx*tx+3*fttd*nx*tx*tx+fttt*tx**3; o[9] += f3*ny**3+3*ftdd*ny*ny*ty+3*fttd*ny*ty*ty+fttt*ty**3
+    o[7] += f3*nx*nx*ny+ftdd*(nx*nx*ty+2*nx*ny*tx)+fttd*(tx*tx*ny+2*tx*ty*nx)+fttt*tx*tx*ty; o[8] += f3*nx*ny*ny+ftdd*(ny*ny*tx+2*nx*ny*ty)+fttd*(ty*ty*nx+2*tx*ty*ny)+fttt*tx*ty*ty
+@njit(cache=True)
+def _dist(W):
+    """(W/2)^(-1/2) with its slopes up to the third"""
+    a = W; f = (a[0]/2)**-.5; g = -.5*f/a[0]; h = -1.5*g/a[0]; k = -2.5*h/a[0]; x, y, xx, xy, yy = a[1], a[2], a[3], a[4], a[5]
+    return np.array([f, g*x, g*y, g*xx+h*x*x, g*xy+h*x*y, g*yy+h*y*y, g*a[6]+3*h*x*xx+k*x**3, g*a[7]+h*(xx*y+2*x*xy)+k*x*x*y, g*a[8]+h*(yy*x+2*y*xy)+k*x*y*y, g*a[9]+3*h*y*yy+k*y**3])
+@njit(cache=True)
+def _mul(a, b):
+    return np.array([a[0]*b[0], a[1]*b[0]+a[0]*b[1], a[2]*b[0]+a[0]*b[2], a[3]*b[0]+2*a[1]*b[1]+a[0]*b[3], a[4]*b[0]+a[1]*b[2]+a[2]*b[1]+a[0]*b[4], a[5]*b[0]+2*a[2]*b[2]+a[0]*b[5]])
+@njit(cache=True)
+def _fun(a, f, g, h): return np.array([f, g*a[1], g*a[2], g*a[3]+h*a[1]*a[1], g*a[4]+h*a[1]*a[2], g*a[5]+h*a[2]*a[2]])
+@njit(cache=True)
+def _inv(a): z = 1/a[0]; return _fun(a, z, -z*z, 2*z*z*z)
+@njit(cache=True)
+def shapes(X, seg, cur, nc, nk, Ls, D, gs, ct):
+    """-> lifts H (points, curves, 6), shapes S (points, 1 + curves x moments x lengths, 6)"""
+    n = len(X); nl = len(Ls); H = np.zeros((n, nc, 6)); no = nc*nk if gs else 1; S = np.zeros((n, no+nc*nk*nl, 6)); W = np.zeros((nc, 10)); d = np.zeros((nc, 10)); iv = np.zeros((nc, 6)); s = np.zeros((nc, 6)); m = np.zeros((NK, 6)); m[0, 0] = 1
+    for i in range(n):
+        W[:] = 0; T = np.zeros(6)
+        for e in range(len(seg)): _side(X[i, 0], X[i, 1], seg[e, 0], seg[e, 1], seg[e, 2], seg[e, 3], W[cur[e]])
+        for c in range(nc): d[c] = _dist(W[c]); iv[c] = _inv(d[c, :6]); T += iv[c]
+        dl = _inv(T); G = np.zeros(6)
+        for c in range(nc): s[c] = _mul(iv[c], dl); q = s[c, 0]; H[i, c] = _fun(s[c], q*q*(3-2*q), 6*q-6*q*q, 6-12*q)
+        for c in range(nc):
+            for b in range(c): G += 6*_mul(s[c], s[b])
+        G = _mul(G, dl); j = no
+        if not gs: S[i, 0] = G
+        for c in range(nc):
+            e = d[c]
+            if nk > 1: m[1] = (e[1], e[3], e[4], e[6], e[7], e[8]); m[2] = (e[2], e[4], e[5], e[7], e[8], e[9])
+            if nk > 3: m[3] = _mul(m[1], m[1])-_mul(m[2], m[2]); m[4] = 2*_mul(m[1], m[2])
+            if gs:                                                             # the wall factor itself, apart by curve (its share) and by face (n)
+                B = _mul(G, s[c])
+                if gs > 1: B = _mul(B, s[c])
+                for k in range(nk): S[i, c*nk+k] = _mul(B, m[k])
+            if e[0] >= D and ct < 2: j += nk*nl; continue
+            q = 1-(e[0]/D)**2; cu = _fun(e, q**3, -6*e[0]/D**2*q*q, -6/D**2*q*q+24*e[0]**2/D**4*q)
+            if ct == 1: q = e[0]/D; cu = _fun(e, 1-q**4*(35-84*q+70*q*q-20*q**3), -140*q**3*(1-q)**3/D, -420*q*q*(1-q)**2*(1-2*q)/D**2)
+            if ct == 2: cu = _fun(e, 1., 0., 0.)
+            B = _mul(_mul(_mul(s[c], s[c]), s[c]), cu)
+            for k in range(nk):
+                Bk = _mul(B, m[k]) if k else B
+                for l in range(nl):
+                    y = e[0]/Ls[l]; x = math.exp(-y); g = e[0]+Ls[l]*math.expm1(-y); S[i, j] = _mul(Bk, _fun(e, g, -math.expm1(-y), x/Ls[l])); j += 1
+    return H, S
+@njit(cache=True)
+def table(X, H, S, ref, cen, ox, oy, h, strain):
+    """rows of speeds (and strains) of all functions of one lattice cell at its points. Order: 3 motions a body, constants, 9 splines x shapes"""
+    n, nb, ns = len(X), len(ref), S.shape[1]; N = 4*nb+9*ns; T = np.zeros((4 if strain else 2, n, N)); f = np.zeros(6); bx = np.zeros((3, 3)); by = np.zeros((3, 3))
+    for i in range(n):
+        for b in range(nb):
+            x, y = X[i, 0]-ref[b, 0], X[i, 1]-ref[b, 1]
+            for j in range(4):
+                if j == 0: f[:] = (y, 0., 1., 0., 0., 0.)
+                elif j == 1: f[:] = (-x, -1., 0., 0., 0., 0.)
+                elif j == 2: f[:] = (-.5*(x*x+y*y), -x, -y, -1., 0., -1.)
+                else: f[:] = (1., 0., 0., 0., 0., 0.)
+                z = _mul(f, H[i, b+1]); c = 3*b+j if j < 3 else 3*nb+b; T[0, i, c] = z[2]; T[1, i, c] = -z[1]
+                if strain: T[2, i, c] = z[5]-z[3]; T[3, i, c] = 2*z[4]
+        for t, B in (((X[i, 0]-ox)/h, bx), ((X[i, 1]-oy)/h, by)):
+            B[0, 0] = .5*(1-t)**2; B[0, 1] = .5+t-t*t; B[0, 2] = .5*t*t; B[1, 0] = (t-1)/h; B[1, 1] = (1-2*t)/h; B[1, 2] = t/h; B[2, 0] = 1/h**2; B[2, 1] = -2/h**2; B[2, 2] = 1/h**2
+        for m in range(ns):
+            s0, s1, s2, s3, s4, s5 = S[i, m]
+            if s0 == 0 and s1 == 0 and s2 == 0: continue
+            for p in range(3):
+                for q in range(3):
+                    c = 4*nb+9*m+3*p+q; v = bx[0, p]*by[0, q]; vx = bx[1, p]*by[0, q]; vy = bx[0, p]*by[1, q]; T[0, i, c] = s2*v+s0*vy; T[1, i, c] = -(s1*v+s0*vx)
+                    if strain: T[2, i, c] = s5*v+2*s2*vy+s0*bx[0, p]*by[2, q]-s3*v-2*s1*vx-s0*bx[2, p]*by[0, q]; T[3, i, c] = 2*(s4*v+s1*vy+s2*vx+s0*bx[1, p]*by[1, q])
+    return T
+# ------------------------------------------------------------------ integration
+@njit(cache=True)
+def _pq(px, py, ax, ay, bx, by):
+    ex, ey = bx-ax, by-ay; q = ex*ex+ey*ey; t = 0. if q == 0 else min(1., max(0., ((px-ax)*ex+(py-ay)*ey)/q)); return math.hypot(px-ax-t*ex, py-ay-t*ey)
+@njit(cache=True)
+def _tile_v(x0, x1, a, b, c, d, px, py):
+    """distance of a point from the piece x0..x1 between y = a + b x and y = c + d x"""
+    if x0 <= px <= x1 and a+b*px <= py <= c+d*px: return 0.
+    r = _pq(px, py, x0, a+b*x0, x1, a+b*x1); r = min(r, _pq(px, py, x0, c+d*x0, x1, c+d*x1)); r = min(r, _pq(px, py, x0, a+b*x0, x0, c+d*x0)); return min(r, _pq(px, py, x1, a+b*x1, x1, c+d*x1))
+@njit(cache=True)
+def split(T0, V, lam, seg, sgn, lay, fac):
+    """halve pieces until each is small against its distance to every corner, and thin against its distance to every wall plus the thinnest layer"""
+    st = [T0[i].copy() for i in range(len(T0))]; out = []; tiny = 0
+    while len(st):
+        z = st.pop(); x0, x1, a, b, c, d = z[0], z[1], z[2], z[3], z[4], z[5]; xm = .5*(x0+x1); hy = (c+d*xm)-(a+b*xm); sx = (x1-x0)*math.sqrt(1+max(b*b, d*d)); sl = min(abs(b), abs(d)) if b*d > 0 else 0.; sy = hy/math.sqrt(1+sl*sl); wx = wy = 0.
+        for i in range(len(V)):
+            r = fac*max(_tile_v(x0, x1, a, b, c, d, V[i, 0], V[i, 1]), lam[i]); wx = max(wx, sx/r); wy = max(wy, sy/r)
+        P = ((x0, a+b*x0), (x1, a+b*x1), (x0, c+d*x0), (x1, c+d*x1))
+        for e in range(len(seg)):
+            ax, ay, bx, by = seg[e]; L = math.hypot(bx-ax, by-ay); nx, ny = -(by-ay)/L*sgn[e], (bx-ax)/L*sgn[e]; lo = 1e300; hi = -1e300; r = 1e300
+            for x, y in P: q = (x-ax)*nx+(y-ay)*ny; lo = min(lo, q); hi = max(hi, q); r = min(r, _pq(x, y, ax, ay, bx, by))
+            if hi <= 0: continue
+            r = min(r, _tile_v(x0, x1, a, b, c, d, ax, ay), _tile_v(x0, x1, a, b, c, d, bx, by))
+            if hi-lo > 3*lay+fac*r:
+                k = (hi-lo)/(3*lay+fac*r); ex = abs((x1-x0)*(nx+.5*(b+d)*ny)); ey = abs(hy*ny)
+                if ex > ey: wx = max(wx, k)
+                else: wy = max(wy, k)
+        if max(wx, wy) <= 1 or len(z) > 6 and z[6] > 60: out.append(z); continue
+        if wx > wy:
+            for p, q in ((x0, xm), (xm, x1)): w = z.copy(); w[0] = p; w[1] = q; w[6] += 1; st.append(w)
+        else: w = z.copy(); w[4] = .5*(a+c); w[5] = .5*(b+d); w[6] += 1; st.append(w); w = z.copy(); w[2] = .5*(a+c); w[3] = .5*(b+d); w[6] += 1; st.append(w)
+    o = np.zeros((len(out), 6))
+    for i in range(len(out)): o[i] = out[i][:6]
+    return o
+def area(P): q = np.roll(P, -1, 0); return .5*float((P[:, 0]*q[:, 1]-q[:, 0]*P[:, 1]).sum())
+def corners(P, h, small):
+    """corner points and the size down to which pieces shrink there: a share of the free width, for nearly straight corners (sides of a round body) half the shorter side"""
+    V, lam = [], []; S = [(a, b, i, k) for i, Q in enumerate(P) for k, (a, b) in enumerate(zip(Q, np.roll(Q, -1, 0)))]
+    for i, Q in enumerate(P):
+        n = len(Q)
+        for k in range(n):
+            u, w = Q[k]-Q[k-1], Q[(k+1) % n]-Q[k]; lu, lw = np.hypot(*u), np.hypot(*w); tu = abs(math.atan2(u[0]*w[1]-u[1]*w[0], u@w)); V.append(Q[k])
+            if tu < .3: lam.append(.5*min(lu, lw)); continue
+            g = min(_pq(*Q[k], *a, *b) for a, b, j, l in S if not (j == i and l in (k, (k-1) % n))); lam.append(small*min(g, h, lu, lw))
+    return np.array(V), np.array(lam)
+def quad(P, off, h, lay, nq=10, small=.05, fac=2.):
+    """points, weights, lattice cell of each"""
+    E = [(a, b) for Q in P for a, b in zip(Q, np.roll(Q, -1, 0))]; lo = np.min([p for Q in P for p in Q], 0); hi = np.max([p for Q in P for p in Q], 0); xs = [p[0] for Q in P for p in Q]; gx = [off[0]+h*i for i in range(math.floor((lo[0]-off[0])/h), math.ceil((hi[0]-off[0])/h)+1)]; gy = [off[1]+h*i for i in range(math.floor((lo[1]-off[1])/h), math.ceil((hi[1]-off[1])/h)+1)]; xs += [x for x in gx if lo[0] < x < hi[0]]; L = []
+    for a, b in E:
+        if a[0] > b[0]: a, b = b, a
+        if b[0]-a[0] < 1e-13: continue
+        s = (b[1]-a[1])/(b[0]-a[0]); L.append((a[0], b[0], a[1]-s*a[0], s))
+        for y in gy:
+            if min(a[1], b[1]) < y < max(a[1], b[1]): xs.append(a[0]+(y-a[1])/s)
+    xs = np.array(sorted(xs)); xs = xs[np.r_[True, np.diff(xs) > 1e-12]]; L = np.array(L); T = []
+    for x0, x1 in zip(xs[:-1], xs[1:]):
+        m = .5*(x0+x1); q = L[(L[:, 0] < m) & (L[:, 1] > m)]; y = q[:, 2]+q[:, 3]*m; o = np.argsort(y); q = q[o]; y = y[o]
+        for i in range(0, len(q)-1, 2):
+            c = [(y[i], q[i, 2], q[i, 3])]+[(g, g, 0.) for g in gy if y[i]+1e-12 < g < y[i+1]-1e-12]+[(y[i+1], q[i+1, 2], q[i+1, 3])]
+            for u, w in zip(c[:-1], c[1:]):
+                if w[0]-u[0] > 1e-13: T.append((x0, x1, u[1], u[2], w[1], w[2], 0.))
+    V, lam = corners(P, h, small); seg, cur, sgn = sides(P); T = split(np.array(T), V, lam, seg, sgn, lay, fac); g, w = np.polynomial.legendre.leggauss(nq); g = (g+1)/2; w = w/2
+    x = T[:, 0, None]+(T[:, 1]-T[:, 0])[:, None]*g; a = T[:, 2, None]+T[:, 3, None]*x; b = T[:, 4, None]+T[:, 5, None]*x; X = np.repeat(x[:, :, None], nq, 2); Y = a[:, :, None]+(b-a)[:, :, None]*g; W = (T[:, 1]-T[:, 0])[:, None, None]*w[:, None]*w*(b-a)[:, :, None]; X, Y, W = X.ravel(), Y.ravel(), W.ravel(); k = W > 0; X, Y, W = X[k], Y[k], W[k]
+    return np.stack([X, Y], 1), W, np.stack([np.floor((X-off[0])/h), np.floor((Y-off[1])/h)], 1).astype(int)
+def sides(P):
+    """sides, their curve, sign that turns the normal into the fluid (curve 0 is the room)"""
+    s, c, g = [], [], []
+    for i, Q in enumerate(P): z = (1. if area(Q) > 0 else -1.)*(1 if i == 0 else -1); s += [[*a, *b] for a, b in zip(Q, np.roll(Q, -1, 0))]; c += [i]*len(Q); g += [z]*len(Q)
+    return np.array(s, float), np.array(c), np.array(g)
+def ring(c, r, n=96): t = 2*np.pi*(np.arange(n)+.5)/n; r = r/math.sqrt(math.sin(2*math.pi/n)/(2*math.pi/n)); return np.stack([c[0]+r*np.cos(t), c[1]+r*np.sin(t)], 1)   # same area as the disc
+def lengths(h, a):
+    """from the step's own length by factors of 4 up to half a cell; the smallest never over 1/16 cell"""
+    l = min(a**-.5 if a else 9e9, h/16); o = []
+    while l <= h/2*(1+1e-9): o.append(l); l *= 4
+    return np.array(o)
+def groups(I):
+    k = I[:, 0]*100003+I[:, 1]; o = np.argsort(k, kind='stable'); b = np.flatnonzero(np.diff(k[o]))+1; return np.split(o, b)
+class Space:
+    """P: polygons, the room first; ref: reference points of the solids; a = density / step; w(X): old flow"""
+    def __init__(s, P, ref, off=(0., 0.), h=1., a=0., nk=3, nq=12, w=None, Ls=None, reach=2., small=.05, ridge=1e-13, fac=1., gs=1, nat=1, ct=0):
+        s.P = [np.array(q, float) for q in P]; s.ref = np.array(ref, float).reshape(-1, 2); s.off = np.array(off, float); s.h, s.a, s.nk, s.D = h, a, nk, reach*h; s.Ls = lengths(h, a) if Ls is None else np.array(Ls, float); s.nb = nb = len(P)-1; s.seg, s.cur, s.sgn = sides(s.P); s.ridge = ridge
+        lo = np.min(np.concatenate(s.P), 0); hi = np.max(np.concatenate(s.P), 0); s.lo = np.floor((lo-s.off)/h).astype(int); s.n1 = np.floor((hi-s.off)/h).astype(int)-s.lo+3; s.gs = gs; s.ct = ct; s.nat = nat; s.ns = ((nb+1)*nk if gs else 1)+(nb+1)*nk*len(s.Ls); s.N = 4*nb+s.ns*s.n1[0]*s.n1[1]
+        X, W, I = quad(s.P, s.off, h, s.Ls.min() if len(s.Ls) else h/16, nq, small, fac); s.npt = len(W); s.pts = (X, W); s.K = np.zeros((s.N, s.N)); s.M = np.zeros((s.N, s.N)) if a else None; s.r = np.zeros(s.N); s.c0 = 0.
+        for g in groups(I):
+            ij = I[g[0]]; ix = s.index(ij); K = 0.; M = 0.; r = 0.
+            for u in range(0, len(g), 4000):
+                q = g[u:u+4000]; v = np.sqrt(W[q]); T = s.rows(X[q], ij, True); A = np.concatenate([T[2], T[3]])*np.r_[v, v][:, None]; K = K+A.T@A
+                if a:
+                    B = np.concatenate([T[0], T[1]])*np.r_[v, v][:, None]; M = M+B.T@B
+                    if w is not None: z = w(X[q])*v[:, None]; r = r+a*(B.T@np.r_[z[:, 0], z[:, 1]]); s.c0 += .5*a*(z**2).sum()
+            s.K[np.ix_(ix, ix)] += K
+            if a: s.M[np.ix_(ix, ix)] += a*M; s.r[ix] += r
+        A = s.K+s.M if a else s.K; d = A.diagonal().copy(); s.i = i = np.flatnonzero(d > 1e-22*d.max()); s.q = 1/np.sqrt(d[i]); s.A = A[np.ix_(i, i)]*s.q*s.q[:, None]; n = 3*nb; assert (i[:n] == np.arange(n)).all(); s.n = len(i)-n; m = np.r_[np.zeros(4*nb, int), 1+np.repeat(np.arange(s.ns), s.n1[0]*s.n1[1])]; top = np.zeros(s.ns+1); np.maximum.at(top, m, d); top[0] = 0; s.rg = (ridge*np.maximum(1, top[m[i]]*s.q**2) if nat else ridge*np.ones(len(i)))[n:]; s.ch = sl.cho_factor(s.A[n:, n:]+np.diag(s.rg), check_finite=False)
+        s.nnz = int(np.count_nonzero(s.A)+len(i))//2                          # stored numbers: half the matrix
+    def index(s, ij):
+        b = 4*s.nb; c = ((ij[0]-s.lo[0]+np.arange(3))[:, None]*s.n1[1]+(ij[1]-s.lo[1]+np.arange(3))).ravel(); return np.r_[np.arange(b), (b+np.arange(s.ns)[:, None]*s.n1[0]*s.n1[1]+c).ravel()]
+    def rows(s, X, ij, strain): H, S = shapes(X, s.seg, s.cur, s.nb+1, s.nk, s.Ls, s.D, s.gs, s.ct); return table(X, H, S, s.ref, None, *(s.off+s.h*ij), s.h, strain)
+    def solve(s, U, load=0.):
+        """speeds of the bodies (columns) -> coefficients, force on the fluid"""
+        n = 3*s.nb; U = np.asarray(U, float).reshape(n, -1); r = (s.r[s.i]*s.q)[:, None]*load; z = np.zeros((len(s.i), U.shape[1])); z[:n] = U/s.q[:n, None]; r = np.broadcast_to(r, z.shape); b = r[n:]-s.A[n:, :n]@z[:n]; y = sl.cho_solve(s.ch, b)
+        for _ in range(0 if s.nat else 2): y += sl.cho_solve(s.ch, b-s.A[n:, n:]@y)
+        z[n:] = y; F = (s.A[:n]@z-r[:n])/s.q[:n, None]; C = np.zeros((s.N, U.shape[1])); C[s.i] = z*s.q[:, None]; return C, F
+    def R(s): return s.solve(np.eye(3*s.nb))[1]
+    def vel(s, X, C):
+        """speeds at points of the fluid"""
+        o = np.zeros((len(X), 2)); I = np.floor((X-s.off)/s.h).astype(int)
+        for g in groups(I):
+            c = C[s.index(I[g[0]])]
+            for u in range(0, len(g), 4000): q = g[u:u+4000]; T = s.rows(X[q], I[g[0]], False); o[q, 0] = T[0]@c; o[q, 1] = T[1]@c
+        return o
+def inpoly(X, P):
+    c = np.zeros(len(X), bool)
+    for a, b in zip(P, np.roll(P, -1, 0)):
+        m = (a[1] > X[:, 1]) != (b[1] > X[:, 1])
+        if m.any(): c[m] ^= X[m, 0] < (b[0]-a[0])*(X[m, 1]-a[1])/(b[1]-a[1])+a[0]
+    return c
+def old(S, C, q):
+    """the last flow, with the bodies' own speeds inside them"""
+    def w(X):
+        o = np.zeros((len(X), 2)); todo = inpoly(X, S.P[0])
+        for b in range(S.nb): m = inpoly(X, S.P[b+1]); y = X[m]-S.ref[b]; o[m] = np.stack([q[b, 0]-q[b, 2]*y[:, 1], q[b, 1]+q[b, 2]*y[:, 0]], 1); todo &= ~m
+        if todo.any(): o[todo] = S.vel(X[todo], C)
+        return o
+    return w
+def march(geo, rate, T, N, rho=100., off=(0., 0.), h=1., steps=None, **k):
+    """geo(t) -> polygons, reference points; rate(t) -> (bodies, 3). Backward Euler, start from the slow flow"""
+    dt = T/N; P, ref = geo(0.); q = np.array(rate(0.), float); S = Space(P, ref, off, h, 0., Ls=lengths(h, rho/dt), **k); C = S.solve(q.reshape(-1, 1))[0][:, 0]; o = {z: [] for z in ('t', 'F', 'K', 'Kw', 'Kd', 'D', 'P', 'n', 'pts')}
+    for i in range(1, (steps or N)+1):
+        t = i*dt; P, ref = geo(t); qn = np.array(rate(t), float); S1 = Space(P, ref, off, h, rho/dt, w=old(S, C, q), **k); x, F = S1.solve(qn.reshape(-1, 1), 1.); x, F = x[:, 0], F[:, 0]; K = .5*dt*x@(S1.M@x); Kw = dt*S1.c0
+        for z, v in zip(o, (t, F.tolist(), K, Kw, K+Kw-dt*float(S1.r@x), float(x@(S1.K@x)), float(F@qn.ravel()), S1.n, S1.npt)): o[z].append(v)
+        S, C, q = S1, x, qn
+    return o
