@@ -1,0 +1,17 @@
+[
+ {
+  "path": "octant.py",
+  "sha256_local": "d3d584caa149b4111a2dc664a5684a1fde757d41d55db3710a7ff861c2f3378b",
+  "sha256_copied": "d3d584caa149b4111a2dc664a5684a1fde757d41d55db3710a7ff861c2f3378b"
+ },
+ {
+  "path": "softfe.py",
+  "sha256_local": "7072819a9b6d1932b786b7b678061d4d57893e3d8b85b07ac392856faf8bcfa2",
+  "sha256_copied": "7072819a9b6d1932b786b7b678061d4d57893e3d8b85b07ac392856faf8bcfa2"
+ },
+ {
+  "path": "softscene.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ }
+]
