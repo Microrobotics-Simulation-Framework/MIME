@@ -1,0 +1,57 @@
+[
+ {
+  "path": "ale.py",
+  "sha256_local": "54b0050e1597c9809b27066d6b3f4efcc4ee9c67f9ef6a1a5d911d466312d3e8",
+  "sha256_copied": "54b0050e1597c9809b27066d6b3f4efcc4ee9c67f9ef6a1a5d911d466312d3e8"
+ },
+ {
+  "path": "box.py",
+  "sha256_local": "bc0a3e4ed3f0608f17d7721b1106ff6fa3df2802397f25f0c0e6f29a2e3365e5",
+  "sha256_copied": "bc0a3e4ed3f0608f17d7721b1106ff6fa3df2802397f25f0c0e6f29a2e3365e5"
+ },
+ {
+  "path": "char.py",
+  "sha256_local": "897066522a9ac1c73a9b9b5480c190b7084baa5abbbaecf0a0fe7c5df45409d4",
+  "sha256_copied": "897066522a9ac1c73a9b9b5480c190b7084baa5abbbaecf0a0fe7c5df45409d4"
+ },
+ {
+  "path": "exact.py",
+  "sha256_local": "ffbc2fd289c2888d9bd7fd33c0b3d2960e7d9a2c929b8fa82e062e9a2122f06a",
+  "sha256_copied": "ffbc2fd289c2888d9bd7fd33c0b3d2960e7d9a2c929b8fa82e062e9a2122f06a"
+ },
+ {
+  "path": "fem.py",
+  "sha256_local": "6a95503e68c6914feafe328dfc4f1012e3ec33284ec2d4c402997a291df1fc9f",
+  "sha256_copied": "6a95503e68c6914feafe328dfc4f1012e3ec33284ec2d4c402997a291df1fc9f"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f",
+  "sha256_copied": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f"
+ },
+ {
+  "path": "pool.py",
+  "sha256_local": "da045002a1b95dade02ce5749b078bd7d8cbc0305cce6f47f6f43ef52094ccac",
+  "sha256_copied": "da045002a1b95dade02ce5749b078bd7d8cbc0305cce6f47f6f43ef52094ccac"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "faf4a03718a1c4f5134de293c712cf3e159b39ff5c75f31b8e25916d3b5bba58",
+  "sha256_copied": "faf4a03718a1c4f5134de293c712cf3e159b39ff5c75f31b8e25916d3b5bba58"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "0822412fe3a74ad7837b06f358e24baf2840c472d37b24862e0fee840a2cc5c7",
+  "sha256_copied": "0822412fe3a74ad7837b06f358e24baf2840c472d37b24862e0fee840a2cc5c7"
+ },
+ {
+  "path": "score.py",
+  "sha256_local": "d4b5e5811da94261e9c63ad3d21acce38658821a6e6c0fb3df760108acb68c3d",
+  "sha256_copied": "d4b5e5811da94261e9c63ad3d21acce38658821a6e6c0fb3df760108acb68c3d"
+ },
+ {
+  "path": "shape.py",
+  "sha256_local": "3a7256e28127da3081b04fb2c91969b2ccd970822971a32662c39219df6c6f15",
+  "sha256_copied": "3a7256e28127da3081b04fb2c91969b2ccd970822971a32662c39219df6c6f15"
+ }
+]
