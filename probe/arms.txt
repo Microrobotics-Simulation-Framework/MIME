@@ -1,0 +1,12 @@
+mov0A
+spb0A
+frb0A
+frp0A
+sud0A
+two0A
+wal0A
+wal1A
+wal2A
+stp0A
+stp1A
+stp2A
