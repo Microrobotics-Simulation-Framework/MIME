@@ -1,0 +1,1 @@
+small	python move3.py out/layer_1_0.05_mb4.npz layer 1 0.05 mb4 && python move3.py out/layer_1_0.025_mb4.npz layer 1 0.025 mb4 && python move3.py out/layer_1_0.05_be.npz layer 1 0.05 be && python move3.py out/blocksoft_1.5_0.05_mb4.npz blocksoft 1.5 0.05 mb4
