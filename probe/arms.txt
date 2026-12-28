@@ -1,0 +1,14 @@
+six_ellf
+six_flat
+six_tilt
+six_uneq
+six_corn
+six_three
+six_half1
+six_half2
+hair_1
+hair_1e2
+hair_1e4
+pts_0.03
+pts_0.01
+pts_0.003
