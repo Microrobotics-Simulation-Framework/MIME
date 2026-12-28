@@ -1,0 +1,17 @@
+[
+ {
+  "path": "kern.py",
+  "sha256_local": "b44d7f11fdc584a0924e6be606c3427840a3f7cbfff4182cfcb30545df047ee7",
+  "sha256_copied": "b44d7f11fdc584a0924e6be606c3427840a3f7cbfff4182cfcb30545df047ee7"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ },
+ {
+  "path": "soft3.py",
+  "sha256_local": "977f3194a14c5de6cb94734cc3c1532d32e7f0dacf430adad2f11e6f7ae60d87",
+  "sha256_copied": "977f3194a14c5de6cb94734cc3c1532d32e7f0dacf430adad2f11e6f7ae60d87"
+ }
+]
