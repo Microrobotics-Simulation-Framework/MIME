@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-28T04:09:38+00:00, committed before the probe ran: diag probe r6scu-t, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "uni",
+  "arms": {
+   "h0": "python -W ignore truth2.py hst:326514 hst:165114 hst:270679 hst:292991",
+   "h1": "python -W ignore truth2.py hst:244854 hst:174982 hst:243955 hst:227463",
+   "h2": "python -W ignore truth2.py hst:293950 hst:318627 hst:145407 hst:261727",
+   "g0": "python -W ignore truth2.py mar-1798430445-B_rigid_12 mar-1798430445-B_rigid_24",
+   "g1": "python -W ignore truth2.py mar-1798430445-B_rigid_48",
+   "g2": "python -W ignore truth2.py scm-1798430445-R_back_p01_30 scm-1798430445-R_slide_p01_30 scm-1798430445-R_stop_p01_30 scm-1798430445-R_back_p04_30 scm-1798430445-R_slide_p04_30 scm-1798430445-R_stop_p04_30 scm-1798430445-R_back_p002_30 scm-1798430445-R_slide_p002_30 scm-1798430445-R_stop_p002_30",
+   "g3": "python -W ignore truth2.py scm-1798430445-R_back_p01_300 scm-1798430445-R_slide_p01_300 scm-1798430445-R_stop_p01_300 scm-1798430445-R_back_p04_300 scm-1798430445-R_slide_p04_300 scm-1798430445-R_stop_p04_300 scm-1798430445-R_back_p002_300 scm-1798430445-R_slide_p002_300 scm-1798430445-R_stop_p002_300",
+   "sC": "python -W ignore ujudge.py -t scu-1798430445-N_round0 scu-1798430445-N_round1 scu-1798430445-N_round2 scu-1798430445-N_round3 scu-1798430445-N_round4 scu-1798430445-N_oval0 scu-1798430445-N_oval1 scu-1798430445-W_lean0 scu-1798430445-W_lean1 scu-1798430445-W_lean2 scu-1798430445-W_cap scu-1798430445-W_sheet scu-1798430445-W_plate scu-1798430445-X_sliver scu-1798430445-X_pies scu-1798430445-X_sheet_on scu-1798430445-X_stand scu-1798430445-X_point",
+   "sD": "python -W ignore ujudge.py -t scu-1798441086-N_round0 scu-1798441086-N_round1 scu-1798441086-N_round2 scu-1798441086-N_round3 scu-1798441086-N_round4 scu-1798441086-N_oval0 scu-1798441086-N_oval1 scu-1798441086-W_lean0 scu-1798441086-W_lean1 scu-1798441086-W_lean2 scu-1798441086-W_cap scu-1798441086-W_sheet scu-1798441086-W_plate scu-1798441086-X_sliver scu-1798441086-X_pies scu-1798441086-X_sheet_on scu-1798441086-X_stand scu-1798441086-X_point"
+  },
+  "files": [
+   "atfem.py",
+   "atgeo.py",
+   "atrun.py",
+   "atscene.py",
+   "dense.py",
+   "encl.py",
+   "geom.py",
+   "leanb.py",
+   "mform_r6uni.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "polys.py",
+   "scu.py",
+   "sown.py",
+   "t_conv.py",
+   "truth2.py",
+   "ujudge.py",
+   "unik.py",
+   "wscn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "b166fbfc99a89c33d7902ca95540cf989c1754444529b90fe64179bbc4984fba",
+   "seat_commit": "a85e0ba7e6a70b985d24861f95e5bf107927ba6d",
+   "committed": "2026-12-28T04:01:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
