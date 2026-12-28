@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-28T04:46:42+00:00, committed before the probe ran: diag probe r6atn-t1, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t10": "python zmove.py out/t10.json z=1.3 rho=4000 dts=.1*3 lev=8,12,16 d0=.002",
+   "t05": "python zmove.py out/t05.json z=1.3 rho=4000 dts=.05*6 lev=8,12 d0=.0015",
+   "t02": "python zmove.py out/t02.json z=1.3 rho=4000 dts=.025*12 lev=8,12 d0=.001",
+   "t01": "python zmove.py out/t01.json z=1.3 rho=4000 dts=.0125*24 lev=6,9 d0=.0008",
+   "tdn": "python zmove.py out/tdn.json z=1.3 rho=4000 dts=.05*3_.0125*5 lev=8,12 d0=.001",
+   "tup": "python zmove.py out/tup.json z=1.3 rho=4000 dts=.0125*5_.05*3 lev=8,12 d0=.001",
+   "tx": "python zmove.py out/tx.json z=1.42 rho=1000 dts=.01*16 lev=6,9 d0=.0015",
+   "ts4": "python zmove.py out/ts4.json z=1 rho=1000 dts=.025*9 sch=1*5_0*4 v=-3.6 lev=8,12 d0=.002 && python zmove.py out/ts4b.json z=1 rho=7.5 dts=.025*9 sch=1*5_0*4 v=-3.6 lev=8,12 d0=.004",
+   "ts5": "python zmove.py out/ts5.json z=1 rho=1000 dts=.025*9 sch=1*5_0*4 v=-3.84 lev=8,12 d0=.002 && python zmove.py out/ts5b.json z=1 rho=7.5 dts=.025*9 sch=1*5_0*4 v=-3.84 lev=8,12 d0=.004",
+   "ts6": "python zmove.py out/ts6.json z=1 rho=1000 dts=.025*9 sch=1*5_0*4 v=-3.96 lev=8,12 d0=.002 && python zmove.py out/ts6b.json z=1 rho=7.5 dts=.025*9 sch=1*5_0*4 v=-3.96 lev=8,12 d0=.004",
+   "mthin": "python mac.py out/mthin1.json half=1,.8,.1 gaps=1 k2=100000 axes=0,2 lev=8,12,16 d0=.001 && python mac.py out/mthin2.json half=1,.8,.03 gaps=1 k2=100000 axes=0,2 lev=8,12,16 d0=.001 && python mac.py out/mthin3.json half=1,.1,.1 gaps=1 k2=100000 axes=0,2 lev=8,12,16 d0=.001 && python mac.py out/mthin4.json half=1,.03,.03 gaps=1 k2=100000 axes=0,2 lev=8,12,16 d0=.001",
+   "mgap": "python mac.py out/mgap.json gaps=1,.3,.2,.1,.05,.02 k2=0,40000 axes=2,0 lev=8,12,16 d0=.002",
+   "bi": "python bspin.py out/bi7.json 7 7 10 30 && python bspin.py out/bi9.json 7 9 10 30"
+  },
+  "files": [
+   "bi.py",
+   "bspin.py",
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "mac.py",
+   "quad.py",
+   "zmove.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "be0671e24da3f690bf196093728533c5e77de869430a3f7a0b687cf97c547d27",
+   "seat_commit": "a2d18b7e2863c6e233ce7f16dd8740e11d6a423e",
+   "committed": "2026-12-28T04:45:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
