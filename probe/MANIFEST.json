@@ -1,0 +1,22 @@
+[
+ {
+  "path": "leanb.py",
+  "sha256_local": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4",
+  "sha256_copied": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4"
+ },
+ {
+  "path": "pull.py",
+  "sha256_local": "bbbf33f147306355de8d90236f91cb961e6770f2071b6bbb446e138f57276e69",
+  "sha256_copied": "bbbf33f147306355de8d90236f91cb961e6770f2071b6bbb446e138f57276e69"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "7a4caef87df02b7bbc50fa52d641cd8bac1b5e9e6149c633ce12ac081be9855c",
+  "sha256_copied": "7a4caef87df02b7bbc50fa52d641cd8bac1b5e9e6149c633ce12ac081be9855c"
+ },
+ {
+  "path": "tri.py",
+  "sha256_local": "c307098155c1f977cc50ca70bdffe38a05a94bb8679256592d2671c1c0a5e47c",
+  "sha256_copied": "c307098155c1f977cc50ca70bdffe38a05a94bb8679256592d2671c1c0a5e47c"
+ }
+]
