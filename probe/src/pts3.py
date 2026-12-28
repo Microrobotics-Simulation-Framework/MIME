@@ -1,0 +1,166 @@
+"""Integration points in 3-D for level boxes, from the lengths the functions declare (the plane rule of pts.py, one direction at a time), and the second reading.
+A stretch of a piece along axis i sees: edges of the bodies not along i (way r); the far face of a body behind it (way r); faces square to i in front (layers exp(-b y), way r). It is no longer than r (or 3 layers + r in front of a face), and gets
+n = max(q/2, count) + ln(1/eps) / (2 asinh(2 r / L)), at least the layers' own need."""
+import math, time, numpy as np
+from numba import njit
+import lean, quad
+
+
+@njit(cache=True)
+def _gap(a, b):
+    """way between two level boxes (lo, hi); flat ones allowed"""
+    s = 0.
+    for i in range(3):
+        d = max(a[i]-b[3+i], b[i]-a[3+i], 0.); s += d*d
+    return math.sqrt(s)
+
+
+@njit(cache=True)
+def _sees(t, B, walls, lay, floor, r, y0, front):
+    """for each axis: shortest way r to a singular place; way y0 to the nearest face in front (1e300: none); room walls count as faces in front"""
+    e = np.empty(6)
+    for i in range(3): r[i] = 1e300; y0[i] = 1e300; front[i] = 1e300
+    for b in range(len(B)):
+        for a in range(3):                                          # edges along a
+            j, k = (a+1) % 3, (a+2) % 3
+            for u in (0, 3):
+                for v in (0, 3):
+                    e[a] = B[b, a]; e[3+a] = B[b, 3+a]; e[j] = e[3+j] = B[b, j+u]; e[k] = e[3+k] = B[b, k+v]; d = max(_gap(t, e), floor)
+                    r[j] = min(r[j], d); r[k] = min(r[k], d)
+        for i in range(3):                                          # faces square to i
+            for u in (0, 3):
+                for m in range(6): e[m] = B[b, m]
+                e[i] = e[3+i] = B[b, i+u]; d = _gap(t, e); y = B[b, i]-t[3+i] if u == 0 else t[i]-B[b, 3+i]
+                if y > -1e-12: front[i] = min(front[i], d); y0[i] = min(y0[i], max(y, 0.))
+                else: r[i] = min(r[i], max(d, floor))
+    for i in range(3):
+        y = max(min(t[i]-walls[i], walls[3+i]-t[3+i]), 0.); front[i] = min(front[i], y); y0[i] = min(y0[i], y)
+
+
+@njit(cache=True)
+def _split(T, B, walls, lay, floor, tmax):
+    st = np.empty((4000, 6)); out = np.empty((tmax, 6)); own = np.empty(tmax, np.int64); no = 0; r = np.empty(3); y0 = np.empty(3); fr = np.empty(3)
+    for c in range(len(T)):
+        st[0] = T[c]; ns = 1
+        while ns:
+            ns -= 1; t = st[ns].copy(); cut = False
+            for b in range(len(B)):                                 # cut at the faces of a body it straddles
+                if all_in(t, B[b]):
+                    for i in range(3):
+                        for u in (0, 3):
+                            v = B[b, i+u]
+                            if t[i]+1e-10 < v < t[3+i]-1e-10: st[ns] = t; st[ns, 3+i] = v; st[ns+1] = t; st[ns+1, i] = v; ns += 2; cut = True; break
+                        if cut: break
+                if cut: break
+            if cut: continue
+            _sees(t, B, walls, lay, floor, r, y0, fr); w = 1+1e-9; k = -1
+            for i in range(3):
+                l = t[3+i]-t[i]; z = max(l/r[i], l/(3*lay+fr[i]))
+                if z > w: w = z; k = i
+            if k >= 0: m = .5*(t[k]+t[3+k]); st[ns] = t; st[ns, 3+k] = m; st[ns+1] = t; st[ns+1, k] = m; ns += 2; continue
+            out[no] = t; own[no] = c; no += 1
+            if no == tmax: return out, own, -1
+    return out[:no], own[:no], no
+
+
+@njit(cache=True)
+def all_in(t, b):
+    for i in range(3):
+        if t[3+i] <= b[i]+1e-10 or t[i] >= b[3+i]-1e-10: return False
+    return True
+
+
+@njit(cache=True)
+def _need(T, B, walls, bs, lay, floor, le, b0, nmax):
+    N = np.empty((len(T), 3), np.int64); r = np.empty(3); y0 = np.empty(3); fr = np.empty(3); lg = np.zeros(4*nmax+4)
+    for i in range(2, len(lg)): lg[i] = lg[i-1]+math.log(i)
+    for t in range(len(T)):
+        _sees(T[t], B, walls, lay, floor, r, y0, fr)
+        for i in range(3):
+            l = T[t, 3+i]-T[t, i]; m = b0[t]+.5
+            if r[i] < 1e299: m = max(m, b0[t]+le/(2*math.asinh(2*r[i]/l)))
+            n = int(math.ceil(m-1e-9))
+            for b in bs:
+                if y0[i] < 1e299 and b*l > 1e-3:
+                    while n < nmax and (2*n+1)*math.log(b*l)+4*lg[n]-math.log(2*n+1)-3*lg[2*n]-b*y0[i] > -le: n += 1
+            N[t, i] = min(n, nmax)
+    return N
+
+
+def level(body):
+    return getattr(body, "half", None) is not None and np.abs(np.abs(body.R).max(1)-1).max() < 1e-14
+
+
+def spread(T, N):
+    """points and weights of one group of pieces with the same counts"""
+    x = []; w = []
+    for i in range(3): t, q = quad.gauss01(int(N[i])); l = (T[:, 3+i]-T[:, i])[:, None]; x.append(T[:, i, None]+l*t); w.append(l*q)
+    n = [len(q[0]) for q in x]; X = np.empty((len(T), *n, 3)); X[..., 0] = x[0][:, :, None, None]; X[..., 1] = x[1][:, None, :, None]; X[..., 2] = x[2][:, None, None, :]
+    return X.reshape(-1, 3), (w[0][:, :, None, None]*w[1][:, None, :, None]*w[2][:, None, None, :]).ravel()
+
+
+class March(lean.March):
+    """the lean form unchanged; only the points are chosen by the rule. eps: one number; q2: half the degree of the energy"""
+
+    def __init__(self, *a, eps=1e-2, q2=4., nmax=24, **k):
+        super().__init__(*a, **k); self.eps, self.q2, self.nmax = eps, q2, nmax
+
+    def alive(self, sp_, cells):
+        """functions alive in the cells: 54 a field on the room's lattice, 54 a carried field and carried cell, 64 film, 6 rigid (upper count)"""
+        n = 0; nw = sum(f[0] == "w" for f in sp_.fields); nb = sum(sp_.carried(f) for f in sp_.fields); o = []
+        for lo, hi in cells:
+            near = np.linalg.norm(np.maximum(np.maximum(lo-sp_.body.c-sp_.body.reach(), sp_.body.c-sp_.body.reach()-hi), 0)) < sp_.far
+            wall = np.minimum(lo-self.room.lo, self.room.hi-hi).min() < sp_.D
+            o.append(54*(1+nw*wall)+(54*nb+70)*near)
+        return np.array(o, float)
+
+    def pieces(self, new, old, tmax=400000):
+        room, h = self.room, self.h; bodies = [new.body]+([old.body] if old is not None else []); assert all(level(b) for b in bodies)
+        B = np.array([[*(b.c-b.reach()), *(b.c+b.reach())] for b in bodies]); walls = np.r_[room.lo, room.hi].astype(float); lay = min(self.arg["layers"], default=h/16)
+        gaps = [2*new.body.reach().min(), h]+[g for b in B for g in (*(b[:3]-room.lo), *(room.hi-b[3:]))]; floor = math.sqrt(self.eps)*max(min(gaps), 1e-6)
+        cells, boxes = [], []; own = [[q[3]/q[i] for q in new.cuts() if abs(q[i]) > .5] for i in range(3)]; C0 = []; T0 = []
+        for c in new.cells():
+            lo, hi = new.box(c)
+            if np.any(hi-lo < 1e-9*h): continue
+            near = min(np.linalg.norm(np.maximum(np.maximum(lo-s.c-s.reach(), s.c-s.reach()-hi), 0)) for s in bodies) < new.far
+            b = [quad.breaks(lo[i], hi[i], room.lo[i], room.hi[i], (), own[i] if near else ()) for i in range(3)]; k = len(cells); cells.append(c); boxes.append((lo, hi))
+            for x in range(len(b[0])-1):
+                for y in range(len(b[1])-1):
+                    for z in range(len(b[2])-1): T0.append([b[0][x], b[1][y], b[2][z], b[0][x+1], b[1][y+1], b[2][z+1]]); C0.append(k)
+        T, o, n = _split(np.array(T0), B, walls, lay, floor, tmax); assert n >= 0, "too many pieces"
+        o = np.array(C0)[o]; cnt = np.bincount(o, minlength=len(cells)); b0 = np.maximum(self.q2, (self.alive(new, boxes)/6/np.maximum(cnt, 1))[o]**(1/3))
+        N = _need(T, B, walls, 2/np.array(self.arg["layers"] or [h/16]), lay, floor, math.log(1/self.eps), b0, self.nmax); m = (T[:, :3]+T[:, 3:])/2; inb = np.all(np.abs(m-new.body.c) < new.body.reach(), 1)
+        return cells, T, o, N, inb
+
+    def points(self, new, old, add=0):
+        cells, T, o, N, inb = self.pieces(new, old); self.info.update(pieces=len(T)); s = np.argsort(o, kind="stable")
+        for q in np.split(s, np.nonzero(np.diff(o[s]))[0]+1):
+            if old is None and inb[q].all(): continue
+            X, W, I, J = [], [], [], []
+            for n in np.unique(N[q], axis=0):
+                p = q[(N[q] == n).all(1)]; x, w = spread(T[p], n+add); X.append(x); W.append(w); I.append(np.repeat(inb[p], len(w)//len(p))); J.append(np.repeat(p, len(w)//len(p)))
+            self.last = np.concatenate(J); yield cells[o[q[0]]], np.concatenate(X), np.concatenate(W), np.concatenate(I), False
+
+    def reading(self, sp_, x, al=0., add=0, old=None): return reading(self, self.points(sp_, old, add), sp_, x, al)
+
+
+def reading(self, points, sp_, x, al=0.):
+    """energy 2 D:D + al |u|^2 of the solved flows x (functions x k) at the solve's points (add=0) or at more: k x k, and by piece"""
+    import fast
+    k = x.shape[1]; E = np.zeros((k, k)); R = sp_.body.R; Q6 = lean.turn(R); by = {}; npt = 0
+    for c, X, w, inb, far in points:
+        if X is None: continue
+        f = ~inb; X, w, J = X[f], w[f], self.last[f] if hasattr(self, "last") and len(self.last) == len(inb) else np.zeros(f.sum(), int); npt += len(X)
+        for g in sp_.groups(X):
+            for a in range(0, len(g), 1500):
+                o = g[a:a+1500]; Y = X[o]; (S, Z), film, H, ids = sp_.fieldlists(c, Y); q = np.sqrt(w[o])
+                B, C = fast.rows((Y-sp_.o)/sp_.h-np.array(c), sp_.h, *S, film, H[1], H[2], q, 0); z = np.concatenate(ids[0]); y = B@x[z]; v = C@x[z]
+                if len(Z[0]): B, C = fast.rows(sp_.own(Y)[1], sp_.h, *Z, False, H[1], H[2], q, 0); z = np.concatenate(ids[1]); y = y+np.matmul(Q6, B@x[z]); v = v+np.matmul(R, C@x[z])
+                if np.any(H[0]):
+                    U, G = sp_.rigid(Y, H); z = x[-6:]
+                    for i in range(3):
+                        j, m = (i+1) % 3, (i+2) % 3; v[:, i] += U[i]*q[:, None]@z; y[:, i] += np.sqrt(2.)*G[i, i]*q[:, None]@z; y[:, 3+i] += (G[j, m]+G[m, j])*q[:, None]@z
+                e = np.einsum('pai,paj->ij', y, y)+al*np.einsum('pai,paj->ij', v, v); E += e; d = np.einsum('pai,pai->p', y, y)+al*np.einsum('pai,pai->p', v, v)
+                u, inv = np.unique(J[o], return_inverse=True); t = np.bincount(inv, d)
+                for p, s in zip(u, t): by[p] = by.get(p, 0.)+s
+    return E, by, npt
