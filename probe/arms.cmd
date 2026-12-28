@@ -1,0 +1,1 @@
+a	python -W ignore ball.py th 3 .8 .27 100 0; python -W ignore ball.py th 3 .6 .2 100 100; python -W ignore solve.py block-100-0.35-0 th 3 1.6 .1 .35; python -W ignore solve.py sheet-100-0.1-3.0-None-0 th 3 1.6 .1 .35; python -W ignore solve.py block-100-0.35-0 th 3 1.3 .05 .25
