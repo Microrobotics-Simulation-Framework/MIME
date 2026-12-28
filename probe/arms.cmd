@@ -1,0 +1,13 @@
+b_al	python run.py rest 1.6 .8 none 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+b_p5	python run.py rest 1.6 .8 .5 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+b_p1	python run.py rest 1.6 .8 .1 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+b_p02	python run.py rest 1.6 .8 .02 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+bt_p1	python run.py rest 1.6 .8 .1 .3 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+p05_al	python run.py rest 1.8 .05 none 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+p05_p1	python run.py rest 1.8 .05 .1 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+p05_p03	python run.py rest 1.8 .05 .03 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+p01_al	python run.py rest 1.8 .01 none 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+p01_p1	python run.py rest 1.8 .01 .1 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+p01_p03	python run.py rest 1.8 .01 .03 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+d_al	python run.py rest 1.2 0 none 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
+d_p1	python run.py rest 1.2 0 .1 0 0 sh1,sh1_h2,sh2,shl,shc,shcl1,lean,lean3,shc_h2 .8
