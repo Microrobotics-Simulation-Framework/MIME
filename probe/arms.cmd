@@ -1,0 +1,12 @@
+r6sca-h4fresh72544denseb	python carry.py fresh72544-dense-b 0.5 2 4 6 fresh72544-dense-b_h0.5.npz ap
+r6sca-h4fresh424921denseb	python carry.py fresh424921-dense-b 0.5 2 4 6 fresh424921-dense-b_h0.5.npz ap
+r6sca-h4fresh424921densec	python carry.py fresh424921-dense-c 0.5 2 4 6 fresh424921-dense-c_h0.5.npz ap
+r6sca-h4fresh43911thinb	python carry.py fresh43911-thin-b 0.5 2 4 6 fresh43911-thin-b_h0.5.npz ap
+r6sca-h4fresh43911thinc	python carry.py fresh43911-thin-c 0.5 2 4 6 fresh43911-thin-c_h0.5.npz ap
+r6sca-h4fresh655276thinc	python carry.py fresh655276-thin-c 0.5 2 4 6 fresh655276-thin-c_h0.5.npz ap
+r6sca-h4fresh838100midc	python carry.py fresh838100-mid-c 0.5 2 4 6 fresh838100-mid-c_h0.5.npz ap
+r6sca-h4fresh872971midb	python carry.py fresh872971-mid-b 0.5 2 4 6 fresh872971-mid-b_h0.5.npz ap
+r6sca-h4fresh872971midc	python carry.py fresh872971-mid-c 0.5 2 4 6 fresh872971-mid-c_h0.5.npz ap
+r6sca-h4straightthinb	python carry.py straight-thin-b 0.5 2 4 6 straight-thin-b_h0.5.npz ap
+r6sca-h4straightdensea	python carry.py straight-dense-a 0.5 2 4 6 straight-dense-a_h0.5.npz ap
+r6sca-h4slantdensea	python carry.py slant-dense-a 0.5 2 4 6 slant-dense-a_h0.5.npz ap
