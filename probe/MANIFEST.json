@@ -1,0 +1,57 @@
+[
+ {
+  "path": "dist.py",
+  "sha256_local": "40f64ecdf341e559395614bc0d37ee079b6e063381d337b700b812cf5559d81e",
+  "sha256_copied": "40f64ecdf341e559395614bc0d37ee079b6e063381d337b700b812cf5559d81e"
+ },
+ {
+  "path": "distq.py",
+  "sha256_local": "2098d5415fcf36a8e00521ceb823b4cf1de4a1ce6c07df07b865d00e2e5f37ef",
+  "sha256_copied": "2098d5415fcf36a8e00521ceb823b4cf1de4a1ce6c07df07b865d00e2e5f37ef"
+ },
+ {
+  "path": "fast.py",
+  "sha256_local": "58684f4ad453cde9ff604b388db40f061ffbfa60e2e18d4f67e69e42c5af29ed",
+  "sha256_copied": "58684f4ad453cde9ff604b388db40f061ffbfa60e2e18d4f67e69e42c5af29ed"
+ },
+ {
+  "path": "lean.py",
+  "sha256_local": "ab889ecc4839bea094aead6e9b3545ec7e21e9fae13b41afae028b42fab50016",
+  "sha256_copied": "ab889ecc4839bea094aead6e9b3545ec7e21e9fae13b41afae028b42fab50016"
+ },
+ {
+  "path": "ptest.py",
+  "sha256_local": "8c3cd2d9cb49484814696de7ae51efbfcda4d9f4becd02ea1975416224420aed",
+  "sha256_copied": "8c3cd2d9cb49484814696de7ae51efbfcda4d9f4becd02ea1975416224420aed"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "8133bd3455278b5fec1c698b7bf45e5d7f3818b6b51639433febc5413cd6172b",
+  "sha256_copied": "8133bd3455278b5fec1c698b7bf45e5d7f3818b6b51639433febc5413cd6172b"
+ },
+ {
+  "path": "quick.py",
+  "sha256_local": "24c649719cef2ba3daf4782ee7411369dc531a74e44419d374bae61f60e80314",
+  "sha256_copied": "24c649719cef2ba3daf4782ee7411369dc531a74e44419d374bae61f60e80314"
+ },
+ {
+  "path": "rule.py",
+  "sha256_local": "a7e37f5de0309c10e019dc6837b3e529e7dfc0a8bcd4e35ff6c2e314577fdb62",
+  "sha256_copied": "a7e37f5de0309c10e019dc6837b3e529e7dfc0a8bcd4e35ff6c2e314577fdb62"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "a0dccd67f2858e1ea181314f2fc4a9c435a9b8f9b4d40211bf0800d988c86ba0",
+  "sha256_copied": "a0dccd67f2858e1ea181314f2fc4a9c435a9b8f9b4d40211bf0800d988c86ba0"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "b0bce40b62e038594a964bbfc7289921ead90eded6ec1296fb23f3f9c4bd8019",
+  "sha256_copied": "b0bce40b62e038594a964bbfc7289921ead90eded6ec1296fb23f3f9c4bd8019"
+ },
+ {
+  "path": "travel.py",
+  "sha256_local": "946a0167038b8896c8b1aadc5de6dc89efd8b90d473f036d9484aeaaa6b50afe",
+  "sha256_copied": "946a0167038b8896c8b1aadc5de6dc89efd8b90d473f036d9484aeaaa6b50afe"
+ }
+]

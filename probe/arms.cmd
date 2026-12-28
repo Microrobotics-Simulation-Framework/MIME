@@ -1,0 +1,5 @@
+r7m3d-l1	python ptest.py straight-mid-b l1.json "3:4:1 4:4:1 5:4:1 6:4:1 4:8:1"
+r7m3d-l2	python ptest.py straight-100-b l2.json "4:4:1 5:4:1 3:8:1"
+r7m3d-l3	python ptest.py straight-100-a l3.json "4:4:1 5:4:1 6:4:1"
+r7m3d-l4	python ptest.py slant-100-b l4.json "4:4:1 5:4:1"
+r7m3d-l5	python ptest.py ballcar-100-b l5.json "4:4 5:4 4:4:1 6:4:1 8:4:1"
