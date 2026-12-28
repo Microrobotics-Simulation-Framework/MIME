@@ -1,0 +1,5 @@
+p0	UNI_NQ=20 UNI_WQ=2. UNI_SMALL=.025 python -W ignore ujudge.py mform_r6uni .5 .37 .21 out.jsonl scu-1798430445-W_lean0 scu-1798430445-W_cap scu-1798430445-X_sheet_on fresh:1798430445:T_c_gap ; UNI_NQ=20 UNI_WQ=2. UNI_SMALL=.025 python -W ignore ujudge.py mform_r6uni .5 .07 .63 out.jsonl scu-1798430445-W_lean0 scu-1798430445-W_cap scu-1798430445-X_sheet_on fresh:1798430445:T_c_gap
+p1	UNI_NQ=20 UNI_WQ=2. UNI_SMALL=.025 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798430445-L_lens_free thin-1798430445-L_lens_gap thin-1798430445-G_flat_3 fresh:1798430445:T_v_gap2 fresh:1798430445:T_c_free scu-1798430445-X_sliver ; UNI_NQ=20 UNI_WQ=2. UNI_SMALL=.025 python -W ignore ujudge.py mform_r6uni .5 .07 .63 out.jsonl fresh:1798430445:M_low fresh:1798430445:M_mid scu-1798430445-N_round4
+d0	python -W ignore dense.py mform_r6uni out.jsonl hst:326514 hst:165114 hst:270679 hst:292991
+d1	python -W ignore dense.py mform_r6uni out.jsonl hst:244854 hst:174982 hst:243955 hst:227463
+d2	python -W ignore dense.py mform_r6uni out.jsonl hst:293950 hst:318627 hst:145407 hst:261727
