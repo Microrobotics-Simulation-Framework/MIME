@@ -1,0 +1,9 @@
+turn_0.3_no	python -W ignore scenes.py out.jsonl discs:0.3:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2
+turn_0.3_one	python -W ignore scenes.py out.jsonl discs:0.3:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2:lay=0.01:fac=1000
+turn_0.3_lad	python -W ignore scenes.py out.jsonl discs:0.3:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2:lay=0.01
+turn_0.1_no	python -W ignore scenes.py out.jsonl discs:0.1:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2
+turn_0.1_one	python -W ignore scenes.py out.jsonl discs:0.1:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2:lay=0.01:fac=1000
+turn_0.1_lad	python -W ignore scenes.py out.jsonl discs:0.1:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2:lay=0.01
+turn_0.03_no	python -W ignore scenes.py out.jsonl discs:0.03:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2
+turn_0.03_one	python -W ignore scenes.py out.jsonl discs:0.03:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2:lay=0.01:fac=1000
+turn_0.03_lad	python -W ignore scenes.py out.jsonl discs:0.03:rule=B1:nq=4:rho=1e4:rhob=-9999:march=12:ml=2:lay=0.01
