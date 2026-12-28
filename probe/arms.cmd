@@ -1,0 +1,6 @@
+ballmid0	python rest3.py out/ballmid_0.json ballmid 0 1 3 'f16;f12;f6;f4;r1e-1;r1e-2' 'dict(nang=48)'
+ballmid1	python rest3.py out/ballmid_1.json ballmid 20000 1 3 'f16;f6' 'dict(nang=48)'
+ballmid2	python rest3.py out/ballmid_2.json ballmid 20000 1 3 'r1e-1;r1e-2' 'dict(nang=48)'
+ballcar0	python rest3.py out/ballcar_0.json ballcar 0 1 3 'f16;f12;f6;f4;r1e-1;r1e-2' 'dict(nang=48)'
+ballcar1	python rest3.py out/ballcar_1.json ballcar 20000 1 3 'f16;f6' 'dict(nang=48)'
+ballcar2	python rest3.py out/ballcar_2.json ballcar 20000 1 3 'r1e-1;r1e-2' 'dict(nang=48)'
