@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-28T04:50:15+00:00, committed before the probe ran: diag probe r6nrg-1v, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "vA1": "python fre.py vA1.json rule=A body=box half=.75,.5 dt=.1 n=6 lm=.00625 sub=2",
+   "vA05": "python fre.py vA05.json rule=A body=box half=.75,.5 dt=.05 n=12 lm=.00625 sub=1",
+   "vA025": "python fre.py vA025.json rule=A body=box half=.75,.5 dt=.025 n=24 lm=.00625 sub=1",
+   "vA0125": "python fre.py vA0125.json rule=A body=box half=.75,.5 dt=.0125 n=48 lm=.00625 sub=1",
+   "vA00625": "python fre.py vA00625.json rule=A body=box half=.75,.5 dt=.00625 n=96 lm=.00625 sub=1",
+   "vB1": "python fre.py vB1.json rule=B body=box half=.75,.5 dt=.1 n=6 lm=.00625 sub=2",
+   "vB05": "python fre.py vB05.json rule=B body=box half=.75,.5 dt=.05 n=12 lm=.00625 sub=1",
+   "vB025": "python fre.py vB025.json rule=B body=box half=.75,.5 dt=.025 n=24 lm=.00625 sub=1",
+   "vB0125": "python fre.py vB0125.json rule=B body=box half=.75,.5 dt=.0125 n=48 lm=.00625 sub=1",
+   "vB00625": "python fre.py vB00625.json rule=B body=box half=.75,.5 dt=.00625 n=96 lm=.00625 sub=1",
+   "vC1": "python fre.py vC1.json rule=C body=box half=.75,.5 dt=.1 n=6 lm=.00625 sub=2",
+   "vC05": "python fre.py vC05.json rule=C body=box half=.75,.5 dt=.05 n=12 lm=.00625 sub=1",
+   "vC025": "python fre.py vC025.json rule=C body=box half=.75,.5 dt=.025 n=24 lm=.00625 sub=1",
+   "vC0125": "python fre.py vC0125.json rule=C body=box half=.75,.5 dt=.0125 n=48 lm=.00625 sub=1",
+   "vC00625": "python fre.py vC00625.json rule=C body=box half=.75,.5 dt=.00625 n=96 lm=.00625 sub=1"
+  },
+  "files": [
+   "fre.py",
+   "leanb.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.5,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "89ddf78c94c187c41d426eac1552966450c8401b35ec0c1cc45d2081eec91292",
+   "seat_commit": "b5dcb929baeabc70dbaf065c621caa09c6ef565c",
+   "committed": "2026-12-28T04:50:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
