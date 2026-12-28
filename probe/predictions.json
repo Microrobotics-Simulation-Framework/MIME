@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-28T23:23:31+00:00, committed before the probe ran: diag probe r7s3m-10, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "s": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py straight G=1e6 rho=100 T=.6 ct=1e-7 wit=0 tag=told_straight",
+   "t": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py turn G=1e6 rho=100 T=.6 ct=1e-7 wit=0 tag=told_turn",
+   "s3": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py straight G=1e6 rho=100 T=.6 ct=1e-7 wit=0 \"near=(.0167,.05,.15)\" tag=told_straight_3lines",
+   "t3": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py turn G=1e6 rho=100 T=.6 ct=1e-7 wit=0 \"near=(.0167,.05,.15)\" tag=told_turn_3lines",
+   "sh": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py straight G=1e6 rho=100 T=.6 ct=1e-7 wit=0 h=.5 \"near=(.025,.075)\" n=4 tag=told_straight_halfcell",
+   "th": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py turn G=1e6 rho=100 T=.6 ct=1e-7 wit=0 h=.5 \"near=(.025,.075)\" n=4 tag=told_turn_halfcell",
+   "k": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py straight G=1e6 rho=100 T=.6 ct=1e-7 wit=0 \"near=(.15,)\" n=4 tag=told_straight_coarse",
+   "k4": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py straight G=1e6 rho=100 T=.6 ct=1e-7 wit=0 \"near=(.15,)\" n=4 kap=1e4 tag=told_straight_coarse_kap4",
+   "s0": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py straight G=1e6 rho=10 T=.6 ct=1e-7 wit=0 \"near=(.15,)\" n=4 tag=told_straight_rho10"
+  },
+  "files": [
+   "kern.py",
+   "kern2.py",
+   "march3.py",
+   "ref/block-100-0.35-0.npz",
+   "ref/block-100-0.35-1000.npz",
+   "ref/press-100-0.3-0.npz",
+   "ref/sheet-100-0.1-0-None-0.npz",
+   "run3.py",
+   "scene3.py",
+   "scenes3.py",
+   "soft3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ae27d371b42f49b58118283e2562dc1441f03648829784002eec672e45081b3c",
+   "seat_commit": "82de87b5ef6b5d8cb3aa3dc36f28391174f3a74d",
+   "committed": "2026-12-28T23:23:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
