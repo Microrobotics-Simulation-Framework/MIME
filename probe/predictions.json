@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-28T18:22:25+00:00, committed before the probe ran: diag probe r7ac3-5, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "u1": "SUF=turn python truth.py fresh-slanted-553872 - turn; python truth.py fresh-slanted-500034 - turn",
+   "u2": "python truth.py rtilt-10000 - turn; SUF=turn python truth.py cant-1-10000 - turn 3:330e3",
+   "u3": "SUF=shell python truth.py block-1-0.35-10000 y shell 3:60e3,3:143e3,3:330e3"
+  },
+  "files": [
+   "cost.py",
+   "kern.py",
+   "scene3.py",
+   "soft3.py",
+   "soft3m.py",
+   "softfe.py",
+   "softscene.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "CARD1.md",
+   "sha256": "b602c6377cc7e700f3083923bab47d50f6a564b84faa4e80a483434f95e29f81",
+   "seat_commit": "fdd79f1576676a933fc6803e617f61b283f9cc64",
+   "committed": "2026-12-28T18:19:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
