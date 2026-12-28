@@ -1,0 +1,32 @@
+[
+ {
+  "path": "geom.py",
+  "sha256_local": "18388602fd84d8e0ee1dd7e8d0571d704f0132d192a9ea4809fb6e896732bdf9",
+  "sha256_copied": "18388602fd84d8e0ee1dd7e8d0571d704f0132d192a9ea4809fb6e896732bdf9"
+ },
+ {
+  "path": "leanb.py",
+  "sha256_local": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4",
+  "sha256_copied": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4"
+ },
+ {
+  "path": "mform_r6uni.py",
+  "sha256_local": "c547d02986d3cbf02dbb90ae8a77ae4ca3b32aa3825ff5daccfe84fda87926e7",
+  "sha256_copied": "c547d02986d3cbf02dbb90ae8a77ae4ca3b32aa3825ff5daccfe84fda87926e7"
+ },
+ {
+  "path": "mscene.py",
+  "sha256_local": "bab58961ab52cda4e4fa6a5ba072dd6d6b7ba56f0c6f32d1012384edb65de35c",
+  "sha256_copied": "bab58961ab52cda4e4fa6a5ba072dd6d6b7ba56f0c6f32d1012384edb65de35c"
+ },
+ {
+  "path": "scal.py",
+  "sha256_local": "0384bea8bec779d050ccc368f2760daf9d4cb21118ea9efc061dad4cdb84bfed",
+  "sha256_copied": "0384bea8bec779d050ccc368f2760daf9d4cb21118ea9efc061dad4cdb84bfed"
+ },
+ {
+  "path": "unik.py",
+  "sha256_local": "b81f9bcb10dc3463303b8e5061bc1e825f0b830b37307c734edd62a34d3b0b6f",
+  "sha256_copied": "b81f9bcb10dc3463303b8e5061bc1e825f0b830b37307c734edd62a34d3b0b6f"
+ }
+]
