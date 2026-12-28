@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-28T00:49:35+00:00, committed before the probe ran: diag probe r6sca-v3, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mv2",
+  "arms": {
+   "r6sca-fr190330": "python carry.py fresh190330-dense-b 1 2 4 6 fresh190330-dense-b_h1.npz ap && python carry.py fresh190330-dense-c 1 2 4 6 fresh190330-dense-c_h1.npz ap",
+   "r6sca-fr619202": "python carry.py fresh619202-dense-b 1 2 4 6 fresh619202-dense-b_h1.npz ap && python carry.py fresh619202-dense-c 1 2 4 6 fresh619202-dense-c_h1.npz ap",
+   "r6sca-fr513190": "python carry.py fresh513190-mid-b 1 2 4 6 fresh513190-mid-b_h1.npz ap && python carry.py fresh513190-mid-c 1 2 4 6 fresh513190-mid-c_h1.npz ap",
+   "r6sca-fr542443": "python carry.py fresh542443-mid-b 1 2 4 6 fresh542443-mid-b_h1.npz ap && python carry.py fresh542443-mid-c 1 2 4 6 fresh542443-mid-c_h1.npz ap",
+   "r6sca-fr168203": "python carry.py fresh168203-thin-b 1 2 4 6 fresh168203-thin-b_h1.npz ap && python carry.py fresh168203-thin-c 1 2 4 6 fresh168203-thin-c_h1.npz ap",
+   "r6sca-fr348592": "python carry.py fresh348592-thin-b 1 2 4 6 fresh348592-thin-b_h1.npz ap && python carry.py fresh348592-thin-c 1 2 4 6 fresh348592-thin-c_h1.npz ap"
+  },
+  "files": [
+   "carry.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "949c705dc61c8a70b891283c60931a2a7f2788ddcb01eba4780e0c4de693c9c7",
+   "seat_commit": "53c088a4ad984737844d3282bfb00338b30f7bd9",
+   "committed": "2026-12-28T00:18:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
