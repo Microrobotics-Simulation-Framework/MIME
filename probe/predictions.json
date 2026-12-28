@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-28T04:33:34+00:00, committed before the probe ran: diag probe r6tbc-e, 23 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "et1": "python run.py e-t2h1r.json scene=t fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 eps=1e-8 sub=.5 ; python run.py e-t2h1m.json scene=t fields=chi+lay0+lay1c+film1c h=1 al=200 n=5 eps=1e-8 sub=.5 ; python run.py e-t2h1d.json scene=t fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 eps=1e-8 sub=.5",
+   "et2": "python run.py e-t2h2r.json scene=t fields=chi+lay0+lay1c+film1c h=.66666666667 al=0 n=5 eps=1e-8 sub=.5 direct=cg ; python run.py e-t2h2m.json scene=t fields=chi+lay0+lay1c+film1c h=.66666666667 al=200 n=4 eps=1e-8 sub=.5 direct=cg",
+   "et2d": "python run.py e-t2h2d.json scene=t fields=chi+lay0+lay1c+film1c h=.66666666667 al=4e4 n=3 eps=1e-8 sub=.5 direct=cg",
+   "et3": "python run.py e-t2h3r.json scene=t fields=chi+lay0+lay1c+film1c h=.5 al=0 n=4 eps=1e-8 sub=.5 direct=cg",
+   "et3d": "python run.py e-t2h3d.json scene=t fields=chi+lay0+lay1c+film1c h=.5 al=4e4 n=3 eps=1e-8 sub=.5 direct=cg",
+   "et4": "python run.py e-t2h4r.json scene=t fields=chi+lay0+lay1c+film1c h=.33333333333 al=0 n=3 eps=1e-8 sub=.5 direct=cg",
+   "eq1": "python run.py e-q2h1r.json scene=q fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 eps=1e-8 sub=.5 ; python run.py e-q2h1m.json scene=q fields=chi+lay0+lay1c+film1c h=1 al=200 n=5 eps=1e-8 sub=.5 ; python run.py e-q2h1d.json scene=q fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 eps=1e-8 sub=.5",
+   "eq2": "python run.py e-q2h2r.json scene=q fields=chi+lay0+lay1c+film1c h=.66666666667 al=0 n=5 eps=1e-8 sub=.5 direct=cg ; python run.py e-q2h2m.json scene=q fields=chi+lay0+lay1c+film1c h=.66666666667 al=200 n=4 eps=1e-8 sub=.5 direct=cg",
+   "eq2d": "python run.py e-q2h2d.json scene=q fields=chi+lay0+lay1c+film1c h=.66666666667 al=4e4 n=3 eps=1e-8 sub=.5 direct=cg",
+   "eq3": "python run.py e-q2h3r.json scene=q fields=chi+lay0+lay1c+film1c h=.5 al=0 n=4 eps=1e-8 sub=.5 direct=cg",
+   "eq3d": "python run.py e-q2h3d.json scene=q fields=chi+lay0+lay1c+film1c h=.5 al=4e4 n=3 eps=1e-8 sub=.5 direct=cg",
+   "eq4": "python run.py e-q2h4r.json scene=q fields=chi+lay0+lay1c+film1c h=.33333333333 al=0 n=3 eps=1e-8 sub=.5 direct=cg",
+   "em2": "python run.py e-m2h2r.json scene=m fields=chi+lay0+lay1c+film1c h=.66666666667 al=0 n=4 eps=1e-8 sub=.5 direct=cg",
+   "em3": "python run.py e-m2h3r.json scene=m fields=chi+lay0+lay1c+film1c h=.5 al=0 n=3 eps=1e-8 sub=.5 direct=cg",
+   "eR": "python run.py e-m2dR3.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 eps=1e-8 sub=.5 reach=3 loads=0,3 steps=0 big=16000",
+   "eR4": "python run.py e-m2dR4.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 eps=1e-8 sub=.5 reach=4 loads=0,3 steps=0 big=16000",
+   "e3": "python run.py e-m3dt.json scene=t fields=chi+lay0c+lay1c+film1c h=1 al=4e4 n=4 eps=1e-8 sub=.5 loads=0,3 big=16000",
+   "eU": "python run.py e-mU2r.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 eps=1e-8 sub=.5 tie=0 loads=0,3 ; python run.py e-mU2d.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 eps=1e-8 sub=.5 tie=0 steps=0 big=16000",
+   "eU0": "python run.py e-mU0r.json scene=m fields=chi+lay h=1 al=0 n=5 eps=1e-8 sub=.5 tie=0 loads=0,3 ; python run.py e-mU0d.json scene=m fields=chi+lay h=1 al=4e4 n=4 eps=1e-8 sub=.5 tie=0 loads=0,3 big=16000 ; python run.py e-mU2h2r.json scene=m fields=chi+lay0+lay1c+film1c h=.66666666667 al=0 n=4 eps=1e-8 sub=.5 tie=0 loads=0,3 direct=cg",
+   "eS": "python run.py e-S2r.json scene=S fields=chi+lay0+lay1c+film1c h=1 al=0 n=4 eps=1e-8 sub=.5 direct=cg",
+   "eP": "python run.py e-P2r.json scene=P fields=chi+lay0+lay1c+film1c h=1 al=0 n=4 eps=1e-8 sub=.5 direct=cg",
+   "eSm": "python run.py e-S2m.json scene=S fields=chi+lay0+lay1c+film1c h=1 al=200 n=4 eps=1e-8 sub=.5 direct=cg",
+   "eSd": "python run.py e-S2d.json scene=S fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=3 eps=1e-8 sub=.5 direct=cg loads=0,1,2,3"
+  },
+  "files": [
+   "run.py",
+   "slv.py",
+   "tie.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "459ee728e3f38f8e9b2339c3253ceee9a6eb526591b4f999b2b75dfc509ce121",
+   "seat_commit": "ea0ad5be2b3256e0d657c2fa5c26d180bdb2a851",
+   "committed": "2026-12-28T04:33:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
