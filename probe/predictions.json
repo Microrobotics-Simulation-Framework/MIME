@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-28T12:37:22+00:00, committed before the probe ran: diag probe r7car-15, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "gra": "UNI_NQ=8 python runs.py o_1.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=.25 ramp=0 dt=.1 && UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=.25 ramp=0 dt=.05 && UNI_NQ=8 python runs.py o_025.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=.25 ramp=0 dt=.025 && UNI_NQ=8 python runs.py o_0125.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=.25 ramp=0 dt=.0125",
+   "gsa": "UNI_NQ=8 python runs.py o_1.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=.25 ramp=0 dt=.1 && UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=.25 ramp=0 dt=.05",
+   "gfa": "UNI_NQ=8 python runs.py o_025.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=.25 ramp=0 dt=.025",
+   "hra": "UNI_NQ=8 python runs.py o_1.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=.25 ramp=.4 dt=.1 && UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=.25 ramp=.4 dt=.05 && UNI_NQ=8 python runs.py o_025.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=.25 ramp=.4 dt=.025 && UNI_NQ=8 python runs.py o_0125.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=.25 ramp=.4 dt=.0125",
+   "hsa": "UNI_NQ=8 python runs.py o_1.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=.25 ramp=.4 dt=.1 && UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=.25 ramp=.4 dt=.05",
+   "hfa": "UNI_NQ=8 python runs.py o_025.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=.25 ramp=.4 dt=.025",
+   "g4a": "UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1e4 share=.25 dt=.05",
+   "grb": "UNI_NQ=8 python runs.py o_1.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=1 ramp=0 dt=.1 && UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=1 ramp=0 dt=.05 && UNI_NQ=8 python runs.py o_025.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=1 ramp=0 dt=.025 && UNI_NQ=8 python runs.py o_0125.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=1 ramp=0 dt=.0125",
+   "gsb": "UNI_NQ=8 python runs.py o_1.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=1 ramp=0 dt=.1 && UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=1 ramp=0 dt=.05",
+   "gfb": "UNI_NQ=8 python runs.py o_025.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=1 ramp=0 dt=.025",
+   "hrb": "UNI_NQ=8 python runs.py o_1.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=1 ramp=.4 dt=.1 && UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=1 ramp=.4 dt=.05 && UNI_NQ=8 python runs.py o_025.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=1 ramp=.4 dt=.025 && UNI_NQ=8 python runs.py o_0125.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 body=rigid share=1 ramp=.4 dt=.0125",
+   "hsb": "UNI_NQ=8 python runs.py o_1.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=1 ramp=.4 dt=.1 && UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=1 ramp=.4 dt=.05",
+   "hfb": "UNI_NQ=8 python runs.py o_025.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1000 share=1 ramp=.4 dt=.025",
+   "g4b": "UNI_NQ=8 python runs.py o_05.json case=push half=.75,.5 th=.3 rb=2 load=266.6666667,80 torque=100 rho=100 T=.8 tol=1e-4 its=5 m=1e4 share=1 dt=.05"
+  },
+  "files": [
+   "carry.py",
+   "geom.py",
+   "laws.py",
+   "leanb.py",
+   "march.py",
+   "mform_r6uni.py",
+   "runs.py",
+   "unik.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e9c6aa0054d4fa5779056f56519b48934f0b54a1b78b1cc727d2faa5b8fe9069",
+   "seat_commit": "cdff62eae7724d02e2bc3d94987aacda3e2119e0",
+   "committed": "2026-12-28T12:37:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
