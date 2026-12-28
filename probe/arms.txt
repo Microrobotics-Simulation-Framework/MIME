@@ -1,0 +1,13 @@
+blocksofta
+blocksoftb
+blocksoftc
+blockstiffa
+blockstiffb
+blockstiffc
+barsofta
+barsoftb
+barsoftc
+barstiffa
+barstiffb
+barstiffc
+ctl
