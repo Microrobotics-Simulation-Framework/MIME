@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-28T12:33:42+00:00, committed before the probe ran: diag probe r7jon-j2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubm",
+  "arms": {
+   "r7jon-j5": "python runj.py \"dict(tol=1e-6)\" straight-100-b j5.json steps=8",
+   "r7jon-j6": "python runj.py \"dict(tol=1e-8,square=False)\" straight-100-b j6.json steps=8"
+  },
+  "files": [
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "join.py",
+   "lean.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "runj.py",
+   "scenes.py",
+   "solver.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b04c501f80b8d68d829f2244a7ac147b4741b70df8512d93e40793f24a63c1fe",
+   "seat_commit": "908210ae69cc5b6aad907d3d08affff433ef2168",
+   "committed": "2026-12-28T12:33:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
