@@ -1,0 +1,12 @@
+flea1	python fit.py lea 1
+flea10	python fit.py lea 10
+flea100	python fit.py lea 100
+flea1000	python fit.py lea 1000
+fstr1	python fit.py str 1
+fstr10	python fit.py str 10
+fstr100	python fit.py str 100
+fstr1000	python fit.py str 1000
+fsud1	python fit.py sud 1
+fsud10	python fit.py sud 10
+fsud100	python fit.py sud 100
+fsud1000	python fit.py sud 1000

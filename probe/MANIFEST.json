@@ -1,0 +1,17 @@
+[
+ {
+  "path": "box.py",
+  "sha256_local": "bc0a3e4ed3f0608f17d7721b1106ff6fa3df2802397f25f0c0e6f29a2e3365e5",
+  "sha256_copied": "bc0a3e4ed3f0608f17d7721b1106ff6fa3df2802397f25f0c0e6f29a2e3365e5"
+ },
+ {
+  "path": "fit.py",
+  "sha256_local": "9e0bae9895dfd75d406e7622813858d87995888a199bcc7eade786a03853e5e7",
+  "sha256_copied": "9e0bae9895dfd75d406e7622813858d87995888a199bcc7eade786a03853e5e7"
+ },
+ {
+  "path": "leanb.py",
+  "sha256_local": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4",
+  "sha256_copied": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4"
+ }
+]

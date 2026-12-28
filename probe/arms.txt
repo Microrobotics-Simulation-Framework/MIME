@@ -1,0 +1,12 @@
+flea1
+flea10
+flea100
+flea1000
+fstr1
+fstr10
+fstr100
+fstr1000
+fsud1
+fsud10
+fsud100
+fsud1000
