@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-28T01:38:59+00:00, committed before the probe ran: diag probe r6mv3-d1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv3-d104": "python phase.py aim40.json 1 4 20000 1 0,0.02,0.5 0 0",
+   "r6mv3-d105": "python phase.py aim50.json 1 5 20000 1 0 0 0",
+   "r6mv3-d106": "python phase.py aim60.json 1 6 20000 1 0 0 0",
+   "r6mv3-d107": "python phase.py aim70.json 1 7 20000 1 0 0 0",
+   "r6mv3-d115": "python phase.py non50.json 1 5 20000 1 0,0.5 0 0 'dict(aim=False)'",
+   "r6mv3-d117": "python phase.py non70.json 1 7 20000 1 0 0 0 'dict(aim=False)'"
+  },
+  "files": [
+   "fast.py",
+   "lean.py",
+   "phase.py",
+   "quad.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5aee3ac47037ba7caa28b1f463caec429dee2d65080a0338c1547a6781084535",
+   "seat_commit": "ada5ff3f1793e5f857fff7c0b998bcc32f51063b",
+   "committed": "2026-12-28T01:38:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
