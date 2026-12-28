@@ -1,0 +1,102 @@
+[
+ {
+  "path": "arcrun.py",
+  "sha256_local": "2aa7d135377d0a1e20f337d258817ce0aca988bb59869e4499c0c0787f484208",
+  "sha256_copied": "2aa7d135377d0a1e20f337d258817ce0aca988bb59869e4499c0c0787f484208"
+ },
+ {
+  "path": "arcsc.py",
+  "sha256_local": "178fe3c0d0ceccfd0f865f72c509523a88a71a425ef6bc5a5b2ff408f70995e0",
+  "sha256_copied": "178fe3c0d0ceccfd0f865f72c509523a88a71a425ef6bc5a5b2ff408f70995e0"
+ },
+ {
+  "path": "dbg.py",
+  "sha256_local": "72d869dc3cce97caa8acb98991184aabc27f12f9f63f7c401b6e3364c6dfe522",
+  "sha256_copied": "72d869dc3cce97caa8acb98991184aabc27f12f9f63f7c401b6e3364c6dfe522"
+ },
+ {
+  "path": "dq.py",
+  "sha256_local": "d62f236f121a0a51bf2300fa6bb50dc438b7c5a9bb5132f0d90b27c96a8ef3bd",
+  "sha256_copied": "d62f236f121a0a51bf2300fa6bb50dc438b7c5a9bb5132f0d90b27c96a8ef3bd"
+ },
+ {
+  "path": "facebase.py",
+  "sha256_local": "835668aa633b96e6117cfff353c4e77dfd26cf93db66402849432202443a9639",
+  "sha256_copied": "835668aa633b96e6117cfff353c4e77dfd26cf93db66402849432202443a9639"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "589868309ba90e9ed9d77c5e52ccf08d7e5b34f29feb959fc34ffdb68248bca5",
+  "sha256_copied": "589868309ba90e9ed9d77c5e52ccf08d7e5b34f29feb959fc34ffdb68248bca5"
+ },
+ {
+  "path": "iface.py",
+  "sha256_local": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f",
+  "sha256_copied": "c1b53cdaa62d9aca38cb5becb86508c85c0601d799cb32f78da75a425ea0188f"
+ },
+ {
+  "path": "look.py",
+  "sha256_local": "bf54ecb006be1fc6d3d563d28bf090fbf6bf386082e8c91f956c4692e3bb5dea",
+  "sha256_copied": "bf54ecb006be1fc6d3d563d28bf090fbf6bf386082e8c91f956c4692e3bb5dea"
+ },
+ {
+  "path": "mform_r6arc.py",
+  "sha256_local": "1ab5a942ddca90fe19695b850d8337911afe23a30f75d1b74f2c36e56de8449f",
+  "sha256_copied": "1ab5a942ddca90fe19695b850d8337911afe23a30f75d1b74f2c36e56de8449f"
+ },
+ {
+  "path": "mfresh.py",
+  "sha256_local": "4f2d6d9be33d0abe284c5c178252c54e0c8cb098e38268a5a7a410f90b4c5137",
+  "sha256_copied": "4f2d6d9be33d0abe284c5c178252c54e0c8cb098e38268a5a7a410f90b4c5137"
+ },
+ {
+  "path": "mjudge.py",
+  "sha256_local": "613414d0757365d424034730ddec8ab783de9ffe56c1eb45f5802cd8f7c1ed64",
+  "sha256_copied": "613414d0757365d424034730ddec8ab783de9ffe56c1eb45f5802cd8f7c1ed64"
+ },
+ {
+  "path": "mlook.py",
+  "sha256_local": "d68d4d8432ca045cc98afdc50cf0d34db710cd5d1613cb9b0f44768ab383c9f6",
+  "sha256_copied": "d68d4d8432ca045cc98afdc50cf0d34db710cd5d1613cb9b0f44768ab383c9f6"
+ },
+ {
+  "path": "mmarch.py",
+  "sha256_local": "fa9ee26b0284bf149278f7071fc01b66552d1cbb4dfa23393e79a71a57e78ec6",
+  "sha256_copied": "fa9ee26b0284bf149278f7071fc01b66552d1cbb4dfa23393e79a71a57e78ec6"
+ },
+ {
+  "path": "mref.py",
+  "sha256_local": "28e50589571957d96906ff6e0c7662c2e6611f69fc7b0c12b320de93bcbe6740",
+  "sha256_copied": "28e50589571957d96906ff6e0c7662c2e6611f69fc7b0c12b320de93bcbe6740"
+ },
+ {
+  "path": "mscene.py",
+  "sha256_local": "bab58961ab52cda4e4fa6a5ba072dd6d6b7ba56f0c6f32d1012384edb65de35c",
+  "sha256_copied": "bab58961ab52cda4e4fa6a5ba072dd6d6b7ba56f0c6f32d1012384edb65de35c"
+ },
+ {
+  "path": "sq.py",
+  "sha256_local": "79a9e930d728fdbfef0937f3f81e3517ca896e760a830296b2ec18db12dfa036",
+  "sha256_copied": "79a9e930d728fdbfef0937f3f81e3517ca896e760a830296b2ec18db12dfa036"
+ },
+ {
+  "path": "t_conv.py",
+  "sha256_local": "c88ee710e5616f6cfdde5133c79c7cc48edbaed193f611f9a8b9515492ba8045",
+  "sha256_copied": "c88ee710e5616f6cfdde5133c79c7cc48edbaed193f611f9a8b9515492ba8045"
+ },
+ {
+  "path": "where.py",
+  "sha256_local": "f5f83bb06d693dbe29a1ba591488cb8c2f8e9b1c75698e8a3b58e7b7c1808d5b",
+  "sha256_copied": "f5f83bb06d693dbe29a1ba591488cb8c2f8e9b1c75698e8a3b58e7b7c1808d5b"
+ },
+ {
+  "path": "zpot_kern.py",
+  "sha256_local": "03b1db9764e2f0c93e1fc6699d84d3edadd3d1c2496099207f16b927e2d8d687",
+  "sha256_copied": "03b1db9764e2f0c93e1fc6699d84d3edadd3d1c2496099207f16b927e2d8d687"
+ },
+ {
+  "path": "zpot_space.py",
+  "sha256_local": "3d2d5a0079d876fdbfcc9e01b0112f702b5858de667310297c865f02fbd02169",
+  "sha256_copied": "3d2d5a0079d876fdbfcc9e01b0112f702b5858de667310297c865f02fbd02169"
+ }
+]
