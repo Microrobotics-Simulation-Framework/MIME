@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-28T10:18:45+00:00, committed before the probe ran: diag probe r7sfb-2, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "gs0": "REP=1 python -W ignore run.py out.jsonl gap:sheet:100:0:0.3:0 gap:sheet:100:0:0.1:0 gap:sheet:100:0:0.03:0 gap:sheet:100:0:0.01:0 gap:sheet:100:0:0.003:0",
+   "gs03": "REP=1 python -W ignore run.py out.jsonl gap:sheet:100:.03:0.3:0 gap:sheet:100:.03:0.1:0 gap:sheet:100:.03:0.03:0 gap:sheet:100:.03:0.01:0 gap:sheet:100:.03:0.003:0",
+   "gsx": "REP=1 EXTRA='dict(hb=.25,px=5)' python -W ignore run.py out.jsonl gap:sheet:100:0:0.03:0 gap:sheet:100:0:0.003:0",
+   "gs4": "REP=1 python -W ignore run.py out.jsonl gap:sheet:1e4:0:0.1:0 gap:sheet:1e4:0:0.03:0 gap:sheet:1e4:0:0.01:0 gap:sheet:1e4:0:0.003:0",
+   "gb0": "REP=1 python -W ignore run.py out.jsonl gap:block:100:0:0.1:0 gap:block:100:0:0.03:0 gap:block:100:0:0.01:0 gap:block:100:0:0.003:0",
+   "gb03": "REP=1 python -W ignore run.py out.jsonl gap:block:100:.03:0.1:0 gap:block:100:.03:0.03:0 gap:block:100:.03:0.01:0 gap:block:100:.03:0.003:0",
+   "gsd": "python -W ignore run.py out.jsonl gap:sheet:100:0:0.3:1e3 gap:sheet:100:0:0.1:1e3 gap:sheet:100:0:0.03:1e3 gap:sheet:100:0:0.01:1e3",
+   "gst": "REP=1 python -W ignore run.py out.jsonl gap:thin:100:0:0.1:0 gap:thin:100:0:0.03:0 gap:thin:100:0:0.01:0",
+   "one_block": "REP=1 python -W ignore run.py out.jsonl one:block:1:0:0 one:block:100:0:0 one:block:1e4:0:0",
+   "one_bar": "REP=1 python -W ignore run.py out.jsonl one:bar:1:0:0 one:bar:1:0.5:0 one:bar:100:0:0 one:bar:100:0.5:0 one:bar:1e4:0:0 one:bar:1e4:0.5:0",
+   "one_sheet": "REP=1 python -W ignore run.py out.jsonl one:sheet:1:0:0 one:sheet:1:0.5:0 one:sheet:100:0:0 one:sheet:100:0.5:0 one:sheet:1e4:0:0 one:sheet:1e4:0.5:0",
+   "one_thin": "REP=1 python -W ignore run.py out.jsonl one:thin:1:0:0 one:thin:1:0.5:0 one:thin:100:0:0 one:thin:100:0.5:0 one:thin:1e4:0:0 one:thin:1e4:0.5:0",
+   "shift": "REP=1 python -W ignore run.py out.jsonl shift:block:100:0:0:6 shift:sheet:100:0.5:0:6 bend:100:0:6",
+   "hole": "REP=1 python -W ignore run.py out.jsonl hole:bar:0.3 hole:bar:0.1 hole:bar:0.03 hole:bar:0.01 hole:bar:0.003",
+   "solver": "python -W ignore run.py out.jsonl solver:block:100:0:0:0 solver:block:100:0:0:2 solver:block:100:0:1e3:0 solver:block:100:0:1e3:2 solver:sheet:1e4:0.5:0:0 solver:sheet:1e4:0.5:0:2 solver:sheet:1e4:0.5:1e3:0 solver:sheet:1e4:0.5:1e3:2"
+  },
+  "files": [
+   "coat.py",
+   "mref.py",
+   "mscene.py",
+   "run.py",
+   "scen.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2ad96b511b0e55d3446ce9e10632796b84514e933e57a83387315d6825634e60",
+   "seat_commit": "11726f7fe817c68cb7cbab1398df5e9249904768",
+   "committed": "2026-12-28T10:18:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
