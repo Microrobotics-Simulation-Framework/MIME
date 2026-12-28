@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-28T07:01:00+00:00, committed before the probe ran: diag probe r6mkl-a, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mkl_rest001": "python -W ignore run.py o.jsonl rest:.001",
+   "r6mkl_dense1": "python -W ignore run.py o.jsonl dense:.1",
+   "r6mkl_dense001": "python -W ignore run.py o.jsonl dense:.001",
+   "r6mkl_turn005": "python -W ignore run.py o.jsonl turn:.01:.005",
+   "r6mkl_corner": "python -W ignore run.py o.jsonl box45:.001"
+  },
+  "files": [
+   "bank.py",
+   "chk.py",
+   "encl.py",
+   "fem.py",
+   "iface.py",
+   "lean.py",
+   "mref.py",
+   "mscene.py",
+   "ref.json",
+   "run.py",
+   "sc.py",
+   "scene.py",
+   "tru.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "94e78d7f8cc9d04b8703bcc2a58c9f03a95b9929c39b94443927aac16594bd88",
+   "seat_commit": "3cb60d825fb9ef11fa22f27580cb71b057c521d4",
+   "committed": "2026-12-28T06:56:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
