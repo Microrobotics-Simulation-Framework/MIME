@@ -1,0 +1,6 @@
+B2_soft_carried_S
+B2_soft_carried_W
+B3_sheet_by_wall_S
+B3_sheet_by_wall_W
+D1_left_alone_S
+D1_left_alone_W
