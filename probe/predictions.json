@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-28T02:50:43+00:00, committed before the probe ran: diag probe r6atl-c, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6atl_c0": "python -W ignore brk.py o.jsonl rest tip_.1_5,tip_.01_5,tip_.001_5",
+   "r6atl_c1": "python -W ignore brk.py o.jsonl rest tip_.1_20,tip_.01_20,tip_.001_20,tip_.0003_20",
+   "r6atl_c2": "python -W ignore brk.py o.jsonl rest tip_.1_40,tip_.01_40,tip_.001_40,tip_.0003_40",
+   "r6atl_c3": "python -W ignore brk.py o.jsonl rest tip_.01_60,tip_.001_60,tip_.01_90,tip_.001_90",
+   "r6atl_c4": "python -W ignore brk.py o.jsonl rest box_.3,box_.1,box_.03,box_.01",
+   "r6atl_c5": "python -W ignore brk.py o.jsonl rest box_.003,box_.001",
+   "r6atl_c6": "python -W ignore brk.py o.jsonl rest chan_.1,chan_.03,chan_.003",
+   "r6atl_c7": "python -W ignore brk.py o.jsonl rest box_.0001",
+   "r6atl_c8": "python -W ignore brk.py o.jsonl rest gon_.0001_400",
+   "r6atl_ck2": "python -W ignore brk.py o.jsonl tipknob tips_.001",
+   "r6atl_c60": "python -W ignore brk.py o.jsonl step box_.03,gon_.1_40 1e6",
+   "r6atl_c61": "python -W ignore brk.py o.jsonl step spike_.03 1e6",
+   "r6atl_c62": "python -W ignore brk.py o.jsonl step lying_.03 1e6",
+   "r6atl_c63": "python -W ignore brk.py o.jsonl step cross_.05 1e6",
+   "r6atl_c64": "python -W ignore brk.py o.jsonl step needle_.05 1e6",
+   "r6atl_c65": "python -W ignore brk.py o.jsonl step slivers_.03 1e6",
+   "r6atl_c66": "python -W ignore brk.py o.jsonl step stick_.03 1e6",
+   "r6atl_c67": "python -W ignore brk.py o.jsonl step star_.03 1e6"
+  },
+  "files": [
+   "atl.py",
+   "brk.py",
+   "iface.py",
+   "leanb.py",
+   "mar.py",
+   "mref.py",
+   "mscene.py",
+   "sc.py",
+   "tru.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ca0448b0356dc2fa3fbf86355ba9189f2f369db82d3f45e7969c4aab4c6bea27",
+   "seat_commit": "e08f925d4ae54c10571cc000f349e9747d825a87",
+   "committed": "2026-12-28T02:50:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
