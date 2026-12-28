@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T02:26:06+00:00, committed before the probe ran: diag probe r6scd-fp3, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mt3",
+  "arms": {
+   "f00": "MT3_NQ=24 MT3_NQO=20 MT3_NLOW=20 MT3_CQ=.25 MT3_SMALL=.005 python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl fresh:1798422502:T_c_free fresh:1798422502:T_c_gap",
+   "f02": "MT3_NQ=24 MT3_NQO=20 MT3_NLOW=20 MT3_CQ=.25 MT3_SMALL=.005 python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl fresh:1798422502:S_resists fresh:1798422502:J_soft_rigid",
+   "f04": "MT3_NQ=24 MT3_NQO=20 MT3_NLOW=20 MT3_CQ=.25 MT3_SMALL=.005 python -W ignore sjudge.py mform_r6mt3 1 .37 .21 out.jsonl fresh:1798422502:C_flat",
+   "f10": "MT3_NQ=24 MT3_NQO=20 MT3_NLOW=20 MT3_CQ=.25 MT3_SMALL=.005 python -W ignore sjudge.py mform_r6mt3 .5 .37 .21 out.jsonl fresh:1798422502:T_c_free fresh:1798422502:T_c_gap",
+   "f12": "MT3_NQ=24 MT3_NQO=20 MT3_NLOW=20 MT3_CQ=.25 MT3_SMALL=.005 python -W ignore sjudge.py mform_r6mt3 .5 .37 .21 out.jsonl fresh:1798422502:C_flat fresh:1798422502:J_soft_stiff",
+   "f20": "MT3_NQ=24 MT3_NQO=20 MT3_NLOW=20 MT3_CQ=.25 MT3_SMALL=.005 python -W ignore sjudge.py mform_r6mt3 .5 .07 .63 out.jsonl fresh:1798422502:T_c_free"
+  },
+  "files": [
+   "dense.py",
+   "encl.py",
+   "facebase.py",
+   "geom.py",
+   "iface.py",
+   "mform_r6mt3.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "sjudge.py",
+   "sown.py",
+   "t_conv.py",
+   "wscn.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "9a95f8150ca78a5e9e17a138b0eb06203fec9e305f9828999dff79f33ce918e0",
+   "seat_commit": "32d8d17c771b46200eea06435c2b1fb653d36d67",
+   "committed": "2026-12-28T02:26:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
