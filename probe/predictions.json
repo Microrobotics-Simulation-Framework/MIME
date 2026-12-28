@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-28T00:57:58+00:00, committed before the probe ran: diag probe r6atm-c1, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "c2": "python att.py out/c2.json room=ball:2,2,2:2 body=ball:1 c=2,2,2 org=.13,.21,.34 v=0,0,0 om=0,0,1 start=rest dts=.1*8_.05*8",
+   "c4": "python att.py out/c4.json room=ball:2,2,2:2 body=ball:1 c=2,2,2 org=.13,.21,.34 v=0,0,0 om=0,0,1 start=rest dts=.1*8_.025*8",
+   "c10": "python att.py out/c10.json room=ball:2,2,2:2 body=ball:1 c=2,2,2 org=.13,.21,.34 v=0,0,0 om=0,0,1 start=rest dts=.1*8_.01*8",
+   "k7": "python att.py out/k7.json room=ball:2,2,2:2 body=ball:1 c=2,2,2 org=.13,.21,.34 v=0,0,0 om=0,0,1 start=rest dts=.0001*12",
+   "g25": "python att.py out/g25.json room=ball:2,2,2:2 body=ball:1 c=2,2,2 org=.13,.21,.34 v=0,0,0 om=0,0,1 start=rest dts=.001*12 ladder=2.5",
+   "g46": "python att.py out/g46.json room=ball:2,2,2:2 body=ball:1 c=2,2,2 org=.13,.21,.34 v=0,0,0 om=0,0,1 start=rest dts=.001*12 ladder=4.64",
+   "s0": "python att.py out/s0.json room=ball:2,2,2:2 body=ball:1 c=2,2,2 org=.13,.21,.34 v=0,0,0 om=0,0,1 start=rest dts=.1*8_.001*8 setk=.001",
+   "s25": "python att.py out/s25.json room=ball:2,2,2:2 body=ball:1 c=2,2,2 org=.13,.21,.34 v=0,0,0 om=0,0,1 start=rest dts=.1*8_.001*8 setk=.001 ladder=3",
+   "x4": "python att.py out/x4.json c=2.5,2,1.5 org=.13,.21,.34 fix=1 start=rest dts=.1*12",
+   "x5": "python att.py out/x5.json c=2.5,2,1.5 org=.13,.21,.34 fix=1 start=rest dts=.01*12",
+   "x6": "python att.py out/x6.json c=2.5,2,1.5 org=.13,.21,.34 fix=1 start=rest dts=.001*12",
+   "mx4": "python mac.py out/mx4.json half=.75,.6,.5 gaps=1 k2=10000 axes=0 lev=8,12,16 d0=.003 steps=12",
+   "mx5": "python mac.py out/mx5.json half=.75,.6,.5 gaps=1 k2=100000 axes=0 lev=8,12,16 d0=.001 steps=12",
+   "mx6": "python mac.py out/mx6.json half=.75,.6,.5 gaps=1 k2=1000000 axes=0 lev=8,12,16 d0=.0005 steps=12"
+  },
+  "files": [
+   "att.py",
+   "kern.py",
+   "mac.py",
+   "mv3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "56c56586c4d22e7723f4dc70c6913249fb6350a3058718c1ee6fc6eaad4dfba5",
+   "seat_commit": "2315dc6f9c792f9faf0b2215b42dae0c511702b5",
+   "committed": "2026-12-28T00:57:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
