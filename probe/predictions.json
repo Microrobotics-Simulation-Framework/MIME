@@ -1,0 +1,80 @@
+{
+ "written": "2026-12-28T11:09:38+00:00, committed before the probe ran: diag probe r7car-10, 20 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "sf1": "python sub.py out.json blur=.1 spread=.01",
+   "sf2": "python sub.py out.json blur=.1 spread=.001",
+   "sf3": "python sub.py out.json blur=.1 spread=.001 hc=.125 dt=.05",
+   "sm1": "python sub.py out.json blur=.1 spread=.01 rule=middle",
+   "sm2": "python sub.py out.json blur=.1 spread=.001 rule=middle",
+   "sm3": "python sub.py out.json blur=.1 spread=.001 hc=.125 dt=.05 rule=middle",
+   "sz": "python sub.py out.json blur=.1 spread=.01 rho=0",
+   "sz6": "python sub.py out.json blur=.1 spread=.01 rho=1e-6",
+   "ml1": "python flow2.py out.json scene=lea dt=.1 && cp out.json out1.json && python flow2.py out.json scene=lea dt=.05",
+   "ml2": "python flow2.py out.json scene=lea dt=.05 rho=1000",
+   "ms1": "python flow2.py out.json scene=str dt=.05",
+   "ms2": "python flow2.py out.json scene=str dt=.05 rho=1000",
+   "mu1": "python flow2.py out.json scene=sud dt=.05",
+   "mu2": "python flow2.py out.json scene=sud dt=.05 rho=1000",
+   "fl1": "python frul.py out.json scene=lea dt=.1 && cp out.json out1.json && python frul.py out.json scene=lea dt=.05",
+   "fl2": "python frul.py out.json scene=lea dt=.05 rho=1000",
+   "fs2": "python frul.py out.json scene=str dt=.05 rho=1000",
+   "fs1": "python frul.py out.json scene=str dt=.05",
+   "fu1": "python frul.py out.json scene=sud dt=.05",
+   "fu2": "python frul.py out.json scene=sud dt=.05 rho=1000"
+  },
+  "files": [
+   "carry.py",
+   "field.py",
+   "flow.py",
+   "flow2.py",
+   "frul.py",
+   "leanb.py",
+   "pull.py",
+   "scenes.py",
+   "sub.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "86567af517e8f299391f4ae8aa7e25e7cddbb5345df343089bd19c144e0c12ec",
+   "seat_commit": "dcfeeea7727969f17a64686e10086d71a5d9f56a",
+   "committed": "2026-12-28T11:09:35+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
