@@ -1,0 +1,14 @@
+cu0p5b
+cu10b
+cu20b
+cu50b
+cu0p5c
+cu10c
+cu20c
+cu50c
+cu100c
+st0p5b
+st10b
+st20b
+st50b
+st0p5w
