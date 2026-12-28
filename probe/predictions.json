@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-28T23:28:02+00:00, committed before the probe ran: diag probe r7acn-2, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "ju0": "python -W ignore jud.py out.jsonl pads:.001:100 floor:1e-4:1e6 disc:1e-6:100 discb:1e-5:100:1e4 short:.001:1e-6:100 post:1e-3:1e4 tilt:.01:1e-5:100 ring:1e-3:100",
+   "ju1": "python -W ignore jud.py out.jsonl pads:1e-6:100 disc:1e-3:1e6 discs:1e-4:100:1e4 short:.01:1e-4:100 corner:.5:1e-5:100:1e6 post:.0005:1.46e4 ring:.03:100 ring:1e-5:2.5e4",
+   "h7": "python -W ignore att.py out.jsonl q=1.6/1.1,f=.5,qp=.8 pass:0.00213:1.67e+03:1.41e+03:-0.0125 pass:8.88e-05:870:1e+06:0.000154",
+   "h8": "python -W ignore att.py out.jsonl q=1.6/1.1,f=.5,qp=.8 edge:0.096:99.7:778:-0.02 edge:0.000851:1.03e+03:332:-0.087",
+   "h9": "python -W ignore att.py out.jsonl q=1.6/1.1,f=.5,qp=.8 cup:0.00481:1e+06 cup:0.000154:3.44e+03",
+   "p0": "python -W ignore att.py out.jsonl q=1.6/1.1,qp=.8,nl=2,ng=6 duo:0.0157:3.78e+03:1e+06:0.815 rr:0.0526:4.91e+03:1e+06:0.876",
+   "p1": "python -W ignore att.py out.jsonl q=1.6/1.1,qp=.8,nl=2,ng=6 tee:5.43e-05:2.49e+03:42.4:198:5.11e-05 tri:0.00105:139:482:3.29e+03",
+   "p2": "python -W ignore att.py out.jsonl q=1.6/1.1,qp=.8,nl=2,ng=6 pass:2.24e-05:2.33e+03:116:-0.0407 edge:8.55e-06:1e+06:6.92e+03:0.0425",
+   "nm": "python -W ignore att.py out.jsonl q=1.6/1.1,marks=none rr:1e-4:100:1e4:.3 rr:1e-6:100:1e4:.3 wedge:1e-5:100:1e6:.1",
+   "l4": "python -W ignore att.py out.jsonl q=1.6/1.2,marks=.2/.04/.008/.0016 wedge:1e-3:100:1e4:.1 pass:1e-3:100:1e4:-1e-7 rr:1e-3:100:1e4:.3 wedge:1e-4:100:1e4:.1 pass:1e-4:100:1e4:-1e-7 rr:1e-4:100:1e4:.3 wedge:1e-5:100:1e4:.1 pass:1e-5:100:1e4:-1e-7 rr:1e-5:100:1e4:.3 wedge:1e-6:100:1e4:.1 pass:1e-6:100:1e4:-1e-7 rr:1e-6:100:1e4:.3 wedge:1e-7:100:1e4:.1 pass:1e-7:100:1e4:-1e-7 rr:1e-7:100:1e4:.3",
+   "l8": "python -W ignore att.py out.jsonl q=1.6/1.2,marks=.2/.04/.008/.0016/.00032/6.4e-5/1.28e-5/2.56e-6 wedge:1e-3:100:1e4:.1 pass:1e-3:100:1e4:-1e-7 rr:1e-3:100:1e4:.3 wedge:1e-4:100:1e4:.1 pass:1e-4:100:1e4:-1e-7 rr:1e-4:100:1e4:.3 wedge:1e-5:100:1e4:.1 pass:1e-5:100:1e4:-1e-7 rr:1e-5:100:1e4:.3 wedge:1e-6:100:1e4:.1 pass:1e-6:100:1e4:-1e-7 rr:1e-6:100:1e4:.3 wedge:1e-7:100:1e4:.1 pass:1e-7:100:1e4:-1e-7 rr:1e-7:100:1e4:.3",
+   "l10": "python -W ignore att.py out.jsonl q=1.6/1.2,marks=.2/.04/.008/.0016/.00032/6.4e-5/1.28e-5/2.56e-6/5.12e-7/1.02e-7 wedge:1e-6:100:1e4:.1 pass:1e-6:100:1e4:-1e-7 rr:1e-6:100:1e4:.3 wedge:1e-7:100:1e4:.1 pass:1e-7:100:1e4:-1e-7 rr:1e-7:100:1e4:.3 wedge:1e-8:100:1e4:.1 pass:1e-8:100:1e4:-1e-7 rr:1e-8:100:1e4:.3",
+   "fa": "python -W ignore att.py out.jsonl q=1.6/1.2,marks=.2/.04/.008/.0016/.00032/6.4e-5/1.28e-5/2.56e-6 duo:1.5:100:1e3:.2 rr:1:100:1e3:.3",
+   "fn": "python -W ignore att.py out.jsonl q=1.6/1.2,marks=none duo:1.5:100:1e3:.2 rr:1:100:1e3:.3",
+   "v0": "python -W ignore att.py out.jsonl q=1.6/1.1 tee:5.43e-05:2.49e+03:42.4:198:5.11e-05 edge:8.55e-06:1e+06:6.92e+03:0.0425",
+   "v1": "python -W ignore att.py out.jsonl q=1.6/1.1 tee:2.01e-06:5.01e+03:2.41e+03:1.03e+03:1.49e-06",
+   "v2": "python -W ignore att.py out.jsonl q=1.6/1.1,f=.5,qp=.8 tee:5.43e-05:2.49e+03:42.4:198:5.11e-05",
+   "q0": "python -W ignore att.py out.jsonl q=1.6/1.1,f=.5,qp=.5,ng=6,nl=2 tee:0.0813:1e+06:1e+06:53.3:0.238"
+  },
+  "files": [
+   "att.py",
+   "con.py",
+   "core.py",
+   "cup.py",
+   "dist.py",
+   "film.py",
+   "foot.py",
+   "gen.py",
+   "jud.py",
+   "mine.py",
+   "pieces.py",
+   "shapes.py",
+   "sol.py",
+   "t0.py",
+   "t1.py",
+   "t2.py",
+   "third.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2618c2107660a8253cff006c05d453dc731f163a8db4116f5a57545b61f87220",
+   "seat_commit": "62cfc728d4173deb633e701b53a7e5e3280269d1",
+   "committed": "2026-12-28T23:27:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
