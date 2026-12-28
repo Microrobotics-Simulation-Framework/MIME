@@ -1,0 +1,9 @@
+"""false energy of carrying, one share, box closing on the floor from a flow just started. python wit.py OUT gap rho dt sub trace nq : energy at home, ridden (same numbers at the new place), traced; area of the map"""
+import sys, json, time; import com
+from coat import *
+out, gap, rho, dt, sub, trace, nq = sys.argv[1], *map(float, sys.argv[2:5]), int(sys.argv[5]), sys.argv[6], int(sys.argv[7]); t0 = time.time()
+lay = (dt/4/rho)**.5; sh = [Shape(1.5, 1, lay=lay)]; room = (5, 4); V = np.array([0, -1., 0]); g1 = .375*dt; q0 = np.array([[2.4, .5+gap, 0]]); q1 = q0+g1*V
+S = Scene(sh, q0, room, A=rho/g1, w=lambda x: 0*x, nq=nq, wl=thirds(1, lay)); x, _ = S.solve(V[:, None], 1.); c = x[:, 0]; f = (lambda X, t: ride(S, c, V)(X, q0+t*V)) if trace == 'ride' else (lambda X, t: pull(S, c)(X, q0+t*V, V)); com.SUB = sub
+B = S.at(q1); B.points(); K = lambda P, u: float(P.wt@(u**2).sum(1)); i = np.array_split(np.arange(B.npt), max(1, B.npt//20000)); tr = lambda X: np.concatenate([com.back(X[k], f, g1) for k in i])
+Y = tr(B.x); u = S.vel(Y, c); Kh = K(S, S.vel(S.x, c)); Kt = K(B, u); Kr = K(B, f(B.x, g1)); e = 1e-5; J = np.stack([(tr(B.x+e*v)-tr(B.x-e*v))/(2*e) for v in np.eye(2)], 2) if sub < 20 else None; det = np.linalg.det(J) if J is not None else np.ones(B.npt); bad = abs(det-1) > .01; ex = B.wt*(u**2).sum(1)*(det-1); d = B.sh[0].way(*[r[0] for r in rest(q1[0], B.x)])[0]; k = np.argsort(-abs(ex))[:2000]
+r = dict(gap=gap, rho=rho, dt=dt, sub=sub, trace=trace, nq=nq, pts=B.npt, home=Kh, ridden=1e3*(Kr/Kh-1), traced=1e3*(Kt/Kh-1), umax=float(np.hypot(*S.vel(S.x, c).T).max()), bad_area=float(B.wt[bad].sum()), area_mean=float(B.wt@(det-1))/18.5, by_area=1e3*float(ex.sum())/Kh, where=[[round(float(v), 4) for v in (*np.average(B.x[k]-q1[0, :2], axis=0, weights=abs(ex[k])+1e-300), np.median(d[k]), np.median(B.x[k, 1]))]], sec=round(time.time()-t0)); print(json.dumps(r), flush=True); open(out, 'a').write(json.dumps(r)+'\n')
