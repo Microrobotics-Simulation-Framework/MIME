@@ -1,0 +1,13 @@
+t10
+t05
+t02
+t01
+tdn
+tup
+tx
+ts4
+ts5
+ts6
+mthin
+mgap
+bi
