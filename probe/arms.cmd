@@ -1,0 +1,11 @@
+flo	python -W ignore look.py out.jsonl f=1/.5 floor:.3:1e6 floor:.1:1e6 floor:.03:1e6 floor:.01:1e6 floor:.003:1e6 dfloor:.3:1e6 dfloor:.1:1e6 dfloor:.03:1e6 dfloor:.01:1e6 dfloor:.003:1e6
+prs	python -W ignore look.py out.jsonl f=1/.5 three:.03:1e6 boxt:.03:1e6 boxt:.003:1e6 bars:.002
+sht	python -W ignore look.py out.jsonl f=1/.5 sheets:.1:100 sheets:.03:100 sheets:.01:100 sheets:.003:100
+L	python -W ignore look.py out.jsonl f=1/.5 shape:L:1e6 shape:L:100 shape:L:10 shape:taper:100
+rot	python -W ignore look.py out.jsonl f=1/.5 shape:rotor:1e6 shape:rotor:1e3 shape:rotor:100
+ben	python -W ignore look.py out.jsonl f=1/.5 bent:0:1:1e4 bent:1:.5:1e4 bent:1:1:1e4 bent:1:1:1e6 bent:1:1.5:100
+rin	python -W ignore look.py out.jsonl f=1/.5 ring:4:.5:1.5:100 ring:4:.5:1.55:100 ring:4:.5:1.565:100 ring:4:.5:1.565:1e4 ring:4:.5:1.57:1
+mid	python -W ignore look.py out.jsonl f=1/.5 mid:0:.01:100 mid:0:.003:100 mid:1:.03:100 mid:1:.01:100 mid:1:.003:100
+den	python -W ignore look.py out.jsonl f=1 shape:L:100:r1e4 sheet:.05:100:r1e4 sheet:.02:1e6:r1e4 boxes:.1:1e6:r1e4 sheets:.1:100:r1e4
+de2	python -W ignore look.py out.jsonl f=1 dfloor:.03:1e6:r1e4 dfloor:.3:1e6:r1e4 discs:.1:1e6:r1e4 ring:4:.5:1.55:100:r1e3
+de3	python -W ignore look.py out.jsonl f=1 shape:rotor:1e6:r1e4 shape:rotor:100:r1e3
