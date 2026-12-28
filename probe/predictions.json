@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-28T11:00:19+00:00, committed before the probe ran: diag probe r7ask-3, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p05_al": "python sheet.py 1.8 .05 none 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8",
+   "p05_p1": "python sheet.py 1.8 .05 .1 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8",
+   "p05_p03": "python sheet.py 1.8 .05 .03 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8",
+   "p01_al": "python sheet.py 1.8 .01 none 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8",
+   "p01_p03": "python sheet.py 1.8 .01 .03 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8",
+   "s05_al": "python sheet.py 1.8 .05 none 1000 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8",
+   "s05_p03": "python sheet.py 1.8 .05 .03 1000 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8",
+   "t2_al": "python sheet.py 1.8 .2 none 10 skin,ne,strip.25,strip1,ns.25,nb3,skin2w,h2,h2nsnb,ne_h2nb,rich,rich4 0 1. .8",
+   "chk": "python sheet.py 1.8 .05 none 10 rich4,skin 0 1. .6"
+  },
+  "files": [
+   "crease.py",
+   "mref.py",
+   "mscene.py",
+   "run.py",
+   "sheet.py",
+   "skin.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9a19e7f54df4644cd6d8b3f32fc4c39f6c4233c9737fcd2572d96618150c27aa",
+   "seat_commit": "578e57219e4b22544ccb6e8fdd1fe34849a41d45",
+   "committed": "2026-12-28T11:00:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
