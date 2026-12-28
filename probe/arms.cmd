@@ -1,0 +1,11 @@
+r6mny_qa1	python -W ignore mar.py o.jsonl L pa2 32 1 pick=1
+r6mny_qa2	python -W ignore mar.py o.jsonl L pa2 32 1 pick=2
+r6mny_qa0	python -W ignore mar.py o.jsonl L pa2 32 1 pick=0.3
+r6mny_qb2	python -W ignore mar.py o.jsonl L pl 64 .5 pick=2
+r6mny_qb1	python -W ignore mar.py o.jsonl L pl 64 .5 pick=1
+r6mny_hr5	python -W ignore rest.py o.jsonl row 5 .5 0 w3
+r6mny_hr10	python -W ignore rest.py o.jsonl row 10 .5 0 w3
+r6mny_hc5	python -W ignore rest.py o.jsonl clus 5 .5 0 w3
+r6mny_hc10	python -W ignore rest.py o.jsonl clus 10 .5 0 w3
+r6mny_hs5	python -W ignore rest.py o.jsonl slot 5 .5 0 w3
+r6mny_hs10	python -W ignore rest.py o.jsonl slot 10 .5 0 w3
