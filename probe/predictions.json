@@ -1,0 +1,44 @@
+{
+ "written": "2026-12-28T15:12:49+00:00, committed before the probe ran: diag probe r7lng-r2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "q1": "python refs.py 4 b17L:0:b e25:0:b e25:0:a e25:0:c",
+   "q2": "python refs.py 4 td:100:a:dt=.1:lay=.06:h=.6 tb:100:a:dt=.1:lay=.06:h=.6 td:100:b:dt=.05:lay=.06:h=.6 tb:100:b:dt=.05:lay=.06:h=.6 td:100:c:dt=.05:lay=.04:h=.45 tb:100:c:dt=.05:lay=.04:h=.45"
+  },
+  "files": [
+   "ale.py",
+   "aref.py",
+   "refs.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "be0910f7485fe6d55a155df0d131f106c61c5e6e8aae968ebf28151b868f749e",
+   "seat_commit": "24129f636acd85391a8f6a6057dde628e6f5631e",
+   "committed": "2026-12-28T15:12:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
