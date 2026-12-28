@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-28T04:05:48+00:00, committed before the probe ran: diag probe r6tie-q, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r": "python run.py q-O0r.json scene=O0 n=5 sub=.5 f4=0 ; python run.py q-Or.json scene=O n=5 sub=.5 f4=0 ; python run.py q-O2r.json scene=O2 n=5 sub=.5 f4=0",
+   "d": "python run.py q-Od.json scene=O al=1e4 n=5 sub=.5 f4=0 ; python run.py q-O2d.json scene=O2 al=1e4 n=5 sub=.5 f4=0",
+   "r2": "python run.py q-Or2.json scene=O h=.66666666667 n=5 sub=.5 f4=0 big=9000 direct=cg loads=0,3",
+   "U": "python run.py q-Uor.json scene=O tie=0 n=5 sub=.5 f4=0 loads=0,3 ; python run.py q-Uod.json scene=O al=1e4 tie=0 n=5 sub=.5 f4=0 loads=0,3"
+  },
+  "files": [
+   "run.py",
+   "slv.py",
+   "tie.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6a6e9970cf9bef81d128777c4cdb4c8da0864f92b0c388a0256892044e0bc4a7",
+   "seat_commit": "b4e33e68b0d3cb9d79c59149fab42fef12391410",
+   "committed": "2026-12-28T04:05:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
