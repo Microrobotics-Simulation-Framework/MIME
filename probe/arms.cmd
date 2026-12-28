@@ -1,0 +1,19 @@
+o00	python -W ignore srun.py 1 out.jsonl S1_disc_flat S2_disc_corner S4_bar_flat -- mform_sf,chk=14
+o01	python -W ignore srun.py 1 out.jsonl S3_disc_inward S7_pair_closed -- mform_sf,chk=14
+o02	python -W ignore srun.py 1 out.jsonl S5_bent_flat S6_bent_inward S8_bar_resists -- mform_sf,chk=14
+o03	python -W ignore srun.py 1 out.jsonl T1v_free_1 T1c_free_1 T2v_free_p2 -- mform_sf,chk=14
+o04	python -W ignore srun.py 1 out.jsonl T2v_free_p05 T2c_free_p2 T2c_free_p05 T4c_p05_gap_p1 -- mform_sf,chk=14
+o05	python -W ignore srun.py 1 out.jsonl T3v_p2_gap_p3 T3v_p2_gap_p1 T3v_p2_gap_p03 T3v_p2_gap_p01 -- mform_sf,chk=14
+o06	python -W ignore srun.py 1 out.jsonl T5v_lies_p2 T6v_edge_p2 T7v_bent_free -- mform_sf,chk=14
+o07	python -W ignore srun.py 1 out.jsonl T7v_bent_gap_p03 T7c_bent_gap_p1 -- mform_sf,chk=14
+o08	python -W ignore srun.py 1 out.jsonl M_1e-2 M_1e-1 M_1e0 M_1e1 M_1e2 M_1e4 M_1e6 -- mform_sf,chk=14
+o09	python -W ignore srun.py 1 out.jsonl P1_gap_1e1 P1_gap_1e3 P1_gap_1e5 P2_lies J5_stands_on_wall -- mform_sf,chk=14
+o10	python -W ignore srun.py 1 out.jsonl Q1_slot_p3 Q1_slot_p05 Q2_disc_wall Q3_soft_wall K1_disc_gap_p1 K2_box_gap_p1 K1_disc_gap_p01 K2_box_gap_p01 K1_disc_gap_p001 K2_box_gap_p001 -- mform_sf,chk=14
+o11	python -W ignore srun.py 1 out.jsonl J3_soft_porous J4_squeezed_stiff -- mform_sf,chk=14
+o12	python -W ignore srun.py 1 out.jsonl C1_flat C2_corner -- mform_sf,chk=14
+mb1	UNI_CHK=0 python -W ignore marun.py mform_sf 1 out.jsonl B1_rigid_carried 0 48
+mb2	UNI_CHK=0 python -W ignore marun.py mform_sf 1 out.jsonl B2_soft_carried 0 14
+mb3	UNI_CHK=0 python -W ignore marun.py mform_sf 1 out.jsonl B3_sheet_by_wall 0 14
+md1	UNI_CHK=0 python -W ignore marun.py mform_sf 1 out.jsonl D1_left_alone 0 14
+me1	UNI_CHK=0 python -W ignore marun.py mform_sf 1 out.jsonl E1_small_moves 0 12
+w	python -W ignore srun.py 1 out.jsonl X_c_p01 sf_lens_28_.07_1 -- mform_sf,D=.25,chk=14 mform_sf,D=.25,chk=16 mform_sf,vb=0,chk=14
