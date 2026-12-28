@@ -1,0 +1,5 @@
+a-post	python -W ignore run.py out.jsonl plain:post:.01:1 plain:post:.01:.5 plain:post:1:1 plain:post:1:.5 plain:post:100:1 plain:post:100:.5 plain:post:10000:1 plain:post:10000:.5 plain:post:100:1:turned plain:post:100:.5:turned
+b-post	python -W ignore run.py out.jsonl plain:post.01:.01:1 plain:post.01:100:1 plain:post.01:10000:1 plain:post.01:100:.5 plain:post.003:.01:1 plain:post.003:100:1 plain:post.003:10000:1 plain:post.003:100:.5
+a-pair	python -W ignore run.py out.jsonl plain:pair:.01:1 plain:pair:.01:.5 plain:pair:1:1 plain:pair:1:.5 plain:pair:100:1 plain:pair:100:.5 plain:pair:10000:1 plain:pair:10000:.5 plain:pair:100:1:turned plain:pair:100:.5:turned
+b-pair	python -W ignore run.py out.jsonl plain:pair.01:.01:1 plain:pair.01:100:1 plain:pair.01:10000:1 plain:pair.01:100:.5 plain:pair.003:.01:1 plain:pair.003:100:1 plain:pair.003:10000:1 plain:pair.003:100:.5
+c	python -W ignore run.py out.jsonl plain:block:.01:1 plain:block:100:1 plain:block:100:.5 plain:block:10000:1 plain:block:10000:.5
