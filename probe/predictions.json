@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T19:12:01+00:00, committed before the probe ran: diag probe r7se2-4, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "dfa": "python -W ignore run.py dfloor-.3 dfloor-.1 dfloor-.03 dfloor-.01 dfloor-.003 dfloor-.01,cell=.5",
+   "dda": "python -W ignore run.py discs-.3 discs-.1 discs-.03",
+   "ddb": "python -W ignore run.py discs-.01 discs-.003 sdisc-.03-30 sdisc-.003-30",
+   "baa": "python -W ignore run.py bars-.02 bars-.006",
+   "bab": "python -W ignore run.py bars-.002 bars-.006,missed=0",
+   "roa": "python -W ignore run.py rotor-1e6 rotor-100 rotor-1e4",
+   "rob": "python -W ignore run.py rotor-100,hb=.25 rotor-1e4,hb=.25",
+   "roc": "python -W ignore run.py rotor-1e4,cell=.5",
+   "bea": "python -W ignore run.py bent-2-.3-100-1 bent-2-.3-1e4-1 bent-2-.3-1e6-1",
+   "beb": "python -W ignore run.py bent-4-.1-100-1 bent-4-.1-1e4-1 bent-4-.1-1e6-1",
+   "bec": "python -W ignore run.py bent-4-.1-1e4-1,cell=.5",
+   "bed": "python -W ignore run.py bent-5.6-.1-1e4-1 bent-5.6-.1-1e4-1,parts=5",
+   "bee": "python -W ignore run.py bent-5.6-.1-100-1 bent-5.6-.1-100-1,parts=5",
+   "haa": "python -W ignore run.py hair-.4-.2-1e4 hair-.4-.2-1e4,parts=3 hair-.4-.2-1e4,parts=5",
+   "hab": "python -W ignore run.py hair-.2-.2-1e4 hair-.2-.2-1e4,parts=3 hair-.2-.2-1e4,parts=5",
+   "hac": "python -W ignore run.py hair-.4-.2-100 hair-.4-.2-100,parts=3 hair-.2-.2-100 hair-.2-.2-100,parts=3",
+   "had": "python -W ignore run.py hair-.4-.2-1e4,cell=.5,parts=3",
+   "mia": "python -W ignore run.py mid-.03-30 mid-.01-30 mid-.003-30",
+   "mib": "python -W ignore run.py mid-.03-1000 mid-.01-1000 mid-.003-1000"
+  },
+  "files": [
+   "form.py",
+   "run.py",
+   "scenes.py",
+   "tri.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6b0dc34e854ff799684ac5264214d33cd46390269cab11d65afa5b64be7d861e",
+   "seat_commit": "45a255339eb44c2e687dc259627c031066637738",
+   "committed": "2026-12-28T19:11:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
