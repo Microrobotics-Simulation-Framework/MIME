@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-28T04:26:27+00:00, committed before the probe ran: diag probe r6scu-uk, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "uni",
+  "arms": {
+   "k0": "python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl ~step_grow2_0 ~step_grow2_2 ~step_grow2_4 ~step_grow2_5 ~step_grow2_6 ~step_grow2_8 ~step_grow2_10 ~step_peel_0 ~step_peel_1 ~step_peel_2 ~step_peel_5 ~step_peel_10 ~step_peel_30 ~step_chip_5 ~step_chip_6 ~step_chip_10 ~step_slide_4 ~step_slide_5 ~step_slide_6 ~step_slide_10",
+   "k1": "python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl wall_150_1 wall_160_1 wall_170_1 ngon_120_1 ngon_120_100 ~onplate_r ~two_340_1_1e6 sheet_0.01_100 ; python -W ignore atrun.py mform_r6uni 1 .07 .63 out.jsonl ~ngon_120_1 ~ngon_120_100",
+   "s0": "python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl two_341_1_1 ~two_341_1_1e2 ~two_341_1_1e3 two_341_1_1e4 two_341_1_1e5 two_341_1_1e6 ~two_341_1e5_1",
+   "s1": "python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl ~two_341_1_1e5@ridge=1.e-11 ~two_341_1_1e5@ridge=1.e-12 ~two_341_1_1e5@ridge=1.e-14 ~two_341_1_1e5@ridge=1.e-15 ~two_341_1_1e5@nq=20 ~two_341_1_1e5@lv=3 ~two_341_1_1e5@lv=10",
+   "s2": "python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl ~two_341_1_1e5@dl=.125 ~two_341_1_1e5@deg=4 ~two_341_1_1e5@deg=2 ~two_341_1_1e5@nk=5 ~two_330_1_1e5 ~two_300_1_1e5 ~two_240_1_1e5 ~two_345_1_1e5",
+   "s3": "python -W ignore atrun.py mform_r6uni .5 .37 .21 out.jsonl ~two_341_1_1e2 ~two_341_1_1e4 ~two_341_1_1e5 ~two_341_1_1e5@ridge=1.e-15 ~two_341_1_1e5@ridge=1.e-11"
+  },
+  "files": [
+   "atfem.py",
+   "atgeo.py",
+   "atrun.py",
+   "atscene.py",
+   "dense.py",
+   "encl.py",
+   "geom.py",
+   "leanb.py",
+   "mform_r6uni.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "polys.py",
+   "scu.py",
+   "sown.py",
+   "t_conv.py",
+   "truth2.py",
+   "ujudge.py",
+   "unik.py",
+   "wscn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "1e7b1ad6b8efd1c3c7508493e7a2e4dfcc8ac4068b502ed640bc40debf256c69",
+   "seat_commit": "567598cd2d637c8de0d7ccb29bdab18028a0ccd9",
+   "committed": "2026-12-28T04:25:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
