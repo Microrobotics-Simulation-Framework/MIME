@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-28T00:01:08+00:00, committed before the probe ran: diag probe r6sca-h4, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "mv2",
+  "arms": {
+   "r6sca-h4fresh72544denseb": "python carry.py fresh72544-dense-b 0.5 2 4 6 fresh72544-dense-b_h0.5.npz ap",
+   "r6sca-h4fresh424921denseb": "python carry.py fresh424921-dense-b 0.5 2 4 6 fresh424921-dense-b_h0.5.npz ap",
+   "r6sca-h4fresh424921densec": "python carry.py fresh424921-dense-c 0.5 2 4 6 fresh424921-dense-c_h0.5.npz ap",
+   "r6sca-h4fresh43911thinb": "python carry.py fresh43911-thin-b 0.5 2 4 6 fresh43911-thin-b_h0.5.npz ap",
+   "r6sca-h4fresh43911thinc": "python carry.py fresh43911-thin-c 0.5 2 4 6 fresh43911-thin-c_h0.5.npz ap",
+   "r6sca-h4fresh655276thinc": "python carry.py fresh655276-thin-c 0.5 2 4 6 fresh655276-thin-c_h0.5.npz ap",
+   "r6sca-h4fresh838100midc": "python carry.py fresh838100-mid-c 0.5 2 4 6 fresh838100-mid-c_h0.5.npz ap",
+   "r6sca-h4fresh872971midb": "python carry.py fresh872971-mid-b 0.5 2 4 6 fresh872971-mid-b_h0.5.npz ap",
+   "r6sca-h4fresh872971midc": "python carry.py fresh872971-mid-c 0.5 2 4 6 fresh872971-mid-c_h0.5.npz ap",
+   "r6sca-h4straightthinb": "python carry.py straight-thin-b 0.5 2 4 6 straight-thin-b_h0.5.npz ap",
+   "r6sca-h4straightdensea": "python carry.py straight-dense-a 0.5 2 4 6 straight-dense-a_h0.5.npz ap",
+   "r6sca-h4slantdensea": "python carry.py slant-dense-a 0.5 2 4 6 slant-dense-a_h0.5.npz ap"
+  },
+  "files": [
+   "carry.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "cc83c8c109dd527bed12e7492c04d7a1e40526060d5ac9ae58d8a25d55a3e9ca",
+   "seat_commit": "267c33f6a9994bf7845b46b6b29115296ff0c254",
+   "committed": "2026-12-28T00:00:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
