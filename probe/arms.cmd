@@ -1,0 +1,16 @@
+straight-soft-100-bl	mkdir -p out && python box3.py out/straight-soft-100_b.npz scene=straight start=soft rho=100 d=0.02 g=1.16 hm=0.24 dt=0.006 T=1.6 out=.025 && python box3.py out/straight-soft-100_c.npz scene=straight start=soft rho=100 d=0.01333 g=1.104 hm=0.16 dt=0.004 T=1.6 out=.025
+slant-soft-100-bl	mkdir -p out && python box3.py out/slant-soft-100_b.npz scene=slant start=soft rho=100 d=0.02 g=1.16 hm=0.24 dt=0.006 T=1.6 out=.025 && python box3.py out/slant-soft-100_c.npz scene=slant start=soft rho=100 d=0.01333 g=1.104 hm=0.16 dt=0.004 T=1.6 out=.025
+straight-soft-1000-pl	mkdir -p out && python box3.py out/straight-soft-1000_p.npz scene=straight start=soft rho=1000 d=0.01 g=1.16 hm=0.24 dt=0.003 T=1.6 out=.025
+slant-soft-1000-pl	mkdir -p out && python box3.py out/slant-soft-1000_p.npz scene=slant start=soft rho=1000 d=0.01 g=1.16 hm=0.24 dt=0.003 T=1.6 out=.025
+straight-soft-1000-ql	mkdir -p out && python box3.py out/straight-soft-1000_q.npz scene=straight start=soft rho=1000 d=0.006667 g=1.104 hm=0.16 dt=0.002 T=1.6 out=.025
+slant-soft-1000-ql	mkdir -p out && python box3.py out/slant-soft-1000_q.npz scene=slant start=soft rho=1000 d=0.006667 g=1.104 hm=0.16 dt=0.002 T=1.6 out=.025
+turn-soft-100-cl	mkdir -p out && python box3.py out/turn-soft-100_c.npz scene=turn start=soft rho=100 d=0.01333 g=1.104 hm=0.16 dt=0.001334 T=1.6 out=.025
+turn-soft-1000-pl	mkdir -p out && python box3.py out/turn-soft-1000_p.npz scene=turn start=soft rho=1000 d=0.01 g=1.16 hm=0.24 dt=0.001 T=1.6 out=.025
+turn-soft-1000-c	mkdir -p out && python box3.py out/turn-soft-1000_C.npz scene=turn start=soft rho=1000 d=0.01333 g=1.104 hm=0.16 dt=0.001334 T=1.6 out=.025
+turn-soft-1-c	mkdir -p out && python box3.py out/turn-soft-1_C.npz scene=turn start=soft rho=1 d=0.02667 g=1.104 hm=0.16 dt=0.00222 T=1.6 out=.025 && python box3.py out/turn-soft-10_C.npz scene=turn start=soft rho=10 d=0.02667 g=1.104 hm=0.16 dt=0.00222 T=1.6 out=.025
+free-soft-10-c	mkdir -p out && python box3.py out/free-soft-10_C.npz scene=free start=soft rho=10 d=0.02667 g=1.104 hm=0.16 dt=0.001067 T=1.6 out=.025
+free-soft-100-a	mkdir -p out && python box3.py out/free-soft-100_A.npz scene=free start=soft rho=100 d=0.06 g=1.25 hm=0.36 dt=0.0024 T=1.6 out=.025 && python box3.py out/free-soft-100_B.npz scene=free start=soft rho=100 d=0.04 g=1.16 hm=0.24 dt=0.0016 T=1.6 out=.025
+free-soft-100-c	mkdir -p out && python box3.py out/free-soft-100_C.npz scene=free start=soft rho=100 d=0.02667 g=1.104 hm=0.16 dt=0.001067 T=1.6 out=.025
+straight-sudden-1-c	mkdir -p out && python box3.py out/straight-sudden-1_C.npz scene=straight start=sudden rho=1 d=0.02667 g=1.104 hm=0.16 dt=0.00444 T=.8 out=.025 first=0.000444 && python box3.py out/straight-sudden-10_C.npz scene=straight start=sudden rho=10 d=0.02667 g=1.104 hm=0.16 dt=0.00444 T=.8 out=.025 first=0.000444
+straight-sudden-100-bl	mkdir -p out && python box3.py out/straight-sudden-100_b.npz scene=straight start=sudden rho=100 d=0.02 g=1.16 hm=0.24 dt=0.006 T=.8 out=.025 first=0.0006 && python box3.py out/straight-sudden-100_c.npz scene=straight start=sudden rho=100 d=0.01333 g=1.104 hm=0.16 dt=0.004 T=.8 out=.025 first=0.0004
+straight-sudden-1000-pl	mkdir -p out && python box3.py out/straight-sudden-1000_p.npz scene=straight start=sudden rho=1000 d=0.01 g=1.16 hm=0.24 dt=0.003 T=.8 out=.025 first=0.0003

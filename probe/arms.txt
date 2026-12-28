@@ -1,0 +1,16 @@
+straight-soft-100-bl
+slant-soft-100-bl
+straight-soft-1000-pl
+slant-soft-1000-pl
+straight-soft-1000-ql
+slant-soft-1000-ql
+turn-soft-100-cl
+turn-soft-1000-pl
+turn-soft-1000-c
+turn-soft-1-c
+free-soft-10-c
+free-soft-100-a
+free-soft-100-c
+straight-sudden-1-c
+straight-sudden-100-bl
+straight-sudden-1000-pl
