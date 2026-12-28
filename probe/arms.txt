@@ -1,0 +1,9 @@
+k_dense
+k_rest
+k_turn
+k_rotor
+k_bend
+k_slidet
+k_sheets
+k_land
+k_press

@@ -1,0 +1,9 @@
+k_dense	python -W ignore calm.py out.jsonl dense:41
+k_rest	python -W ignore calm.py out.jsonl rest:41
+k_turn	python -W ignore calm.py out.jsonl turn:41
+k_rotor	python -W ignore calm.py out.jsonl rotor:21
+k_bend	python -W ignore calm.py out.jsonl bend:31
+k_slidet	python -W ignore calm.py out.jsonl slidet:31
+k_sheets	python -W ignore calm.py out.jsonl sheets:31
+k_land	python -W ignore calm.py out.jsonl land:41
+k_press	python -W ignore calm.py out.jsonl press:41
