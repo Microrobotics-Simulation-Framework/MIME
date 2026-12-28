@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-28T15:35:53+00:00, committed before the probe ran: diag probe r7c3d-8, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "e1": "python -W ignore cost.py block 0 False",
+   "e2": "python -W ignore cost.py swimmer 0 False",
+   "e3": "python -W ignore cost.py sheet10 0 True",
+   "e4": "python -W ignore cost.py swimmer 1000 False"
+  },
+  "files": [
+   "cost.py",
+   "kern.py",
+   "scene3.py",
+   "soft3.py",
+   "steps.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "CARD4.md",
+   "sha256": "abb1bce31ab880f6466404d558b1e6d3f85f5cc765ff4b3b9d21da73c219ceb7",
+   "seat_commit": "3dcfde3fe27c58c4e6436898e1c4966f040bda0b",
+   "committed": "2026-12-28T15:35:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
