@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-28T04:49:34+00:00, committed before the probe ran: diag probe r6scu-ul, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "uni",
+  "arms": {
+   "l0": "UNI_NQ=16 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_NQ=20 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_NQ=24 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_NQ=20 UNI_WQ=2. UNI_SMALL=.025 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_FAC=.5 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_THIN=0 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_THIN=0 UNI_NQ=20 UNI_FAC=.5 UNI_SMALL=.0125 UNI_NLAM=.125 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed",
+   "l1": "UNI_TOL=1e-5 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_RIDGE=1e-11 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_RIDGE=1e-15 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_DL=.125 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_NK=5 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_WEAK=.5 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_WEAK=.1 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed ; UNI_NLAM=.05 python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl thin-1798441086-L_lens_squeezed",
+   "l2": "python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl  scx-0-lens_16_.07_1 scx-0-lens_20_.07_1 scx-0-lens_24_.07_1 scx-0-lens_28_.07_1 scx-0-lens_32_.07_1 scx-0-lens_40_.07_1 scx-0-lens_60_.07_1 scx-0-lens_28_.14_1 scx-0-lens_28_.04_1 scx-0-lens_28_.07_10 scx-0-lens_28_.07_.3"
+  },
+  "files": [
+   "atfem.py",
+   "atgeo.py",
+   "atrun.py",
+   "atscene.py",
+   "dense.py",
+   "encl.py",
+   "geom.py",
+   "leanb.py",
+   "mform_r6uni.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "polys.py",
+   "scu.py",
+   "scx.py",
+   "sown.py",
+   "t_conv.py",
+   "truth2.py",
+   "ujudge.py",
+   "unik.py",
+   "wscn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "5d53fff67c4267aff76d84f37f2ae6d99065cc8891e3aaf189f9098bcfbd9aca",
+   "seat_commit": "3bf8803bd861105ff8148511e5cea3ace7ed8022",
+   "committed": "2026-12-28T04:48:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
