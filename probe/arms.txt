@@ -1,0 +1,9 @@
+straight-soft-1-c
+straight-soft-100-c
+slant-soft-1-c
+slant-soft-100-c
+straight-soft-1000-c
+slant-soft-1000-c
+turn-soft-100-c
+straight-soft-10-d
+straight-soft-1000-d
