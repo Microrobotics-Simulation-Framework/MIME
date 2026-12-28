@@ -1,0 +1,11 @@
+told-f5
+told-r7
+toldc-f1
+toldc-f5
+toldc-r7
+press0-f1
+press0-f5
+press0-r7
+press300-f1
+press300-f5
+press300-r7
