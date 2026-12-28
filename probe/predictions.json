@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-28T23:59:37+00:00, committed before the probe ran: diag probe r7scc-s, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "run",
+  "arms": {
+   "close": "python pl.py gs.py 'laws=share start=disc scene=close n=4 seed=568651 spread=1e-4 hc=.25 / laws=share start=disc scene=close n=4 seed=568651 spread=1e-4 hc=.125 / laws=share start=disc scene=close n=4 seed=568651 spread=1e-3 hc=.25 / laws=share start=disc scene=close n=4 seed=568651 spread=1e-3 hc=.125 / laws=share start=disc scene=close n=4 seed=568651 spread=1e-2 hc=.25 / laws=share start=disc scene=close n=4 seed=568651 spread=1e-2 hc=.125 / laws=share start=disc scene=close n=4 seed=1 spread=1e-4 hc=.25 / laws=share start=disc scene=close n=4 seed=1 spread=1e-4 hc=.125 / laws=share start=disc scene=close n=4 seed=1 spread=1e-3 hc=.25 / laws=share start=disc scene=close n=4 seed=1 spread=1e-3 hc=.125 / laws=share start=disc scene=close n=4 seed=1 spread=1e-2 hc=.25 / laws=share start=disc scene=close n=4 seed=1 spread=1e-2 hc=.125 / laws=share start=disc scene=close n=4 seed=2 spread=1e-4 hc=.25 / laws=share start=disc scene=close n=4 seed=2 spread=1e-4 hc=.125 / laws=share start=disc scene=close n=4 seed=2 spread=1e-3 hc=.25 / laws=share start=disc scene=close n=4 seed=2 spread=1e-3 hc=.125 / laws=share start=disc scene=close n=4 seed=2 spread=1e-2 hc=.25 / laws=share start=disc scene=close n=4 seed=2 spread=1e-2 hc=.125'",
+   "open": "python pl.py gs.py 'laws=share start=disc scene=open n=4 seed=568651 spread=1e-4 hc=.25 / laws=share start=disc scene=open n=4 seed=568651 spread=1e-4 hc=.125 / laws=share start=disc scene=open n=4 seed=568651 spread=1e-3 hc=.25 / laws=share start=disc scene=open n=4 seed=568651 spread=1e-3 hc=.125 / laws=share start=disc scene=open n=4 seed=568651 spread=1e-2 hc=.25 / laws=share start=disc scene=open n=4 seed=568651 spread=1e-2 hc=.125 / laws=share start=disc scene=open n=4 seed=1 spread=1e-4 hc=.25 / laws=share start=disc scene=open n=4 seed=1 spread=1e-4 hc=.125 / laws=share start=disc scene=open n=4 seed=1 spread=1e-3 hc=.25 / laws=share start=disc scene=open n=4 seed=1 spread=1e-3 hc=.125 / laws=share start=disc scene=open n=4 seed=1 spread=1e-2 hc=.25 / laws=share start=disc scene=open n=4 seed=1 spread=1e-2 hc=.125 / laws=share start=disc scene=open n=4 seed=2 spread=1e-4 hc=.25 / laws=share start=disc scene=open n=4 seed=2 spread=1e-4 hc=.125 / laws=share start=disc scene=open n=4 seed=2 spread=1e-3 hc=.25 / laws=share start=disc scene=open n=4 seed=2 spread=1e-3 hc=.125 / laws=share start=disc scene=open n=4 seed=2 spread=1e-2 hc=.25 / laws=share start=disc scene=open n=4 seed=2 spread=1e-2 hc=.125'",
+   "touch": "python pl.py gs.py 'laws=share start=disc scene=touch n=4 seed=568651 spread=1e-4 hc=.25 / laws=share start=disc scene=touch n=4 seed=568651 spread=1e-4 hc=.125 / laws=share start=disc scene=touch n=4 seed=568651 spread=1e-3 hc=.25 / laws=share start=disc scene=touch n=4 seed=568651 spread=1e-3 hc=.125 / laws=share start=disc scene=touch n=4 seed=568651 spread=1e-2 hc=.25 / laws=share start=disc scene=touch n=4 seed=568651 spread=1e-2 hc=.125 / laws=share start=disc scene=touch n=4 seed=1 spread=1e-4 hc=.25 / laws=share start=disc scene=touch n=4 seed=1 spread=1e-4 hc=.125 / laws=share start=disc scene=touch n=4 seed=1 spread=1e-3 hc=.25 / laws=share start=disc scene=touch n=4 seed=1 spread=1e-3 hc=.125 / laws=share start=disc scene=touch n=4 seed=1 spread=1e-2 hc=.25 / laws=share start=disc scene=touch n=4 seed=1 spread=1e-2 hc=.125 / laws=share start=disc scene=touch n=4 seed=2 spread=1e-4 hc=.25 / laws=share start=disc scene=touch n=4 seed=2 spread=1e-4 hc=.125 / laws=share start=disc scene=touch n=4 seed=2 spread=1e-3 hc=.25 / laws=share start=disc scene=touch n=4 seed=2 spread=1e-3 hc=.125 / laws=share start=disc scene=touch n=4 seed=2 spread=1e-2 hc=.25 / laws=share start=disc scene=touch n=4 seed=2 spread=1e-2 hc=.125'",
+   "nq": "python pl.py gs.py 'laws=share start=disc scene=close n=4 spread=1e-4 nq=12 / laws=share start=disc scene=close n=4 spread=1e-3 nq=12 / laws=share start=disc scene=open n=4 spread=1e-4 nq=12 / laws=share start=disc scene=open n=4 spread=1e-3 nq=12 / laws=share start=disc scene=touch n=4 spread=1e-4 nq=12 / laws=share start=disc scene=touch n=4 spread=1e-3 nq=12'"
+  },
+  "files": [
+   "balance.py",
+   "carry.py",
+   "cs.py",
+   "field.py",
+   "flow.py",
+   "flow2.py",
+   "flow3.py",
+   "flow3x.py",
+   "gap.py",
+   "geom.py",
+   "gs.py",
+   "heatrun.py",
+   "laws.py",
+   "layer.py",
+   "leanb.py",
+   "march.py",
+   "mform_r6uni.py",
+   "mine.py",
+   "newstuff.py",
+   "path.py",
+   "pl.py",
+   "plant.py",
+   "pull.py",
+   "rul.py",
+   "runs.py",
+   "scenes.py",
+   "sw3.py",
+   "sw5.py",
+   "tri.py",
+   "tri5.py",
+   "two.py",
+   "unik.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "598e505337bdfa045565c6ab9735d6f8dbbb3ddebf0d916bff10fdbe8a7bddc0",
+   "seat_commit": "0145e3ff5c6c5b3aae13ce000e32e8544b30cdeb",
+   "committed": "2026-12-28T23:59:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
