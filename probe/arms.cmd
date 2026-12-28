@@ -1,0 +1,1 @@
+u	python -W ignore ujudge.py mform_r6uni 1 .37 .21 out.jsonl scu-1798430445-W_lean1 scu-1798430445-N_round1 scu-1798430445-X_point march:scm-1798430445-R_slide_p01_300 ; python -W ignore ujudge.py -t scu-1798430445-W_lean1 scu-1798430445-X_point
