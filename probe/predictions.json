@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-28T14:05:51+00:00, committed before the probe ran: diag probe r7rod-r1, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r1a": "python tmac.py ac063-10-b 5 12 30 ac063-10_1.npz 1e-6 2 && python tmac.py ac063-10-b 10 18 30 ac063-10_2.npz 1e-6 2",
+   "r1b": "python tmac.py ac063-1000-b 5 12 30 ac063-1000_1.npz 1e-6 2 && python tmac.py ac063-1000-b 10 18 30 ac063-1000_2.npz 1e-6 2",
+   "r1c": "python tmac.py al063-10-b 2 12 30 al063-10_1.npz 1e-6 2 && python tmac.py al063-10-b 4 24 30 al063-10_2.npz 1e-6 2",
+   "r1d": "python tmac.py al063-1000-b 2 12 30 al063-1000_1.npz 1e-6 2 && python tmac.py al063-1000-b 4 24 30 al063-1000_2.npz 1e-6 2"
+  },
+  "files": [
+   "scenes.py",
+   "tmac.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f4d01b0cbc14649908f9416cded899e4c3f5c5c5e37050ebb92bd6c548edf284",
+   "seat_commit": "9f143112f939ef61f0052e6a495f8d6b3c1bbc5e",
+   "committed": "2026-12-28T14:05:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
