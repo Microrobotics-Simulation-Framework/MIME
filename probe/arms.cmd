@@ -1,0 +1,17 @@
+d07	python run.py d-m0d1e-7.json scene=m fields=chi+lay h=1 al=4e4 n=4 loads=0,3 eps=1e-7 sub=.5 big=16000 ; python run.py d-m0r1e-7.json scene=m fields=chi+lay h=1 al=0 n=5 loads=0,3 eps=1e-7 sub=.5
+d08	python run.py d-m0d1e-8.json scene=m fields=chi+lay h=1 al=4e4 n=4 loads=0,3 eps=1e-8 sub=.5 big=16000 ; python run.py d-m0r1e-8.json scene=m fields=chi+lay h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.5
+d09	python run.py d-m0d1e-9.json scene=m fields=chi+lay h=1 al=4e4 n=4 loads=0,3 eps=1e-9 sub=.5 big=16000 ; python run.py d-m0r1e-9.json scene=m fields=chi+lay h=1 al=0 n=5 loads=0,3 eps=1e-9 sub=.5
+d010	python run.py d-m0d1e-10.json scene=m fields=chi+lay h=1 al=4e4 n=4 loads=0,3 eps=1e-10 sub=.5 big=16000 ; python run.py d-m0r1e-10.json scene=m fields=chi+lay h=1 al=0 n=5 loads=0,3 eps=1e-10 sub=.5
+d27	python run.py d-m2d1e-7.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 loads=0,3 eps=1e-7 sub=.5 big=16000 ; python run.py d-m2r1e-7.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 loads=0,3 eps=1e-7 sub=.5
+d28	python run.py d-m2d1e-8.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 loads=0,3 eps=1e-8 sub=.5 big=16000 ; python run.py d-m2r1e-8.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.5
+d29	python run.py d-m2d1e-9.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 loads=0,3 eps=1e-9 sub=.5 big=16000 ; python run.py d-m2r1e-9.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 loads=0,3 eps=1e-9 sub=.5
+d210	python run.py d-m2d1e-10.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 loads=0,3 eps=1e-10 sub=.5 big=16000 ; python run.py d-m2r1e-10.json scene=m fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 loads=0,3 eps=1e-10 sub=.5
+d1	python run.py d-m1d1e-6.json scene=m fields=chi+lay0+lay1c h=1 al=4e4 n=4 loads=0,3 eps=1e-6 sub=.5 big=16000 ; python run.py d-m1d1e-8.json scene=m fields=chi+lay0+lay1c h=1 al=4e4 n=4 loads=0,3 eps=1e-8 sub=.5 big=16000
+dqa	python run.py d-q2r-a.json scene=q fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.5 ; python run.py d-q0r-a.json scene=q fields=chi+lay h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.5
+dqb	python run.py d-q2r-b.json scene=q fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.5 gr=.5/.125 ; python run.py d-q0r-b.json scene=q fields=chi+lay h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.5 gr=.5/.125
+dqc	python run.py d-q2r-c.json scene=q fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.5 gr=.5/.125/.0625 ; python run.py d-q0r-c.json scene=q fields=chi+lay h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.5 gr=.5/.125/.0625
+dqd	python run.py d-q2r-d.json scene=q fields=chi+lay0+lay1c+film1c h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.33333333333 gr=.5/.125 ; python run.py d-q0r-d.json scene=q fields=chi+lay h=1 al=0 n=5 loads=0,3 eps=1e-8 sub=.33333333333 gr=.5/.125
+dt	python run.py d-t2d-8.json scene=t fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 loads=0,3 eps=1e-8 sub=.5 ; python run.py d-t2d-9.json scene=t fields=chi+lay0+lay1c+film1c h=1 al=4e4 n=4 loads=0,3 eps=1e-9 sub=.5
+dt2	python run.py d-t2r2.json scene=t fields=chi+lay0+lay1c+film1c h=.66666666667 al=0 n=5 loads=0,3 eps=1e-8 sub=.5 ; python run.py d-t2r3.json scene=t fields=chi+lay0+lay1c+film1c h=.5 al=0 n=4 loads=0,3 eps=1e-8 sub=.5
+dS0d	python run.py d-S0d.json scene=S fields=chi+lay h=1 al=4e4 n=4 loads=0,3 eps=1e-8 sub=.5
+dS0r	python run.py d-S0r.json scene=S fields=chi+lay h=1 al=0 n=4 loads=0,3 eps=1e-8 sub=.5 ; python run.py d-S0r6.json scene=S fields=chi+lay h=1 al=0 n=4 loads=0,3 eps=1e-6 sub=.5
