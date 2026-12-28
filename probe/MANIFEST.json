@@ -1,0 +1,17 @@
+[
+ {
+  "path": "form.py",
+  "sha256_local": "3d9dc2f6d4d84785eb4c4f6d797c6cee3b043507802ba4eae9a744a566e17790",
+  "sha256_copied": "3d9dc2f6d4d84785eb4c4f6d797c6cee3b043507802ba4eae9a744a566e17790"
+ },
+ {
+  "path": "kern.cpp",
+  "sha256_local": "186e562ea1daff32fd3e2bcd36857070bf9bbcb3e2384483f7473a66698e23b2",
+  "sha256_copied": "186e562ea1daff32fd3e2bcd36857070bf9bbcb3e2384483f7473a66698e23b2"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "b424d51defa7f503a2824e9c940b107c8e934ad51e56ec2bcbaf18e5b5ad3d0e",
+  "sha256_copied": "b424d51defa7f503a2824e9c940b107c8e934ad51e56ec2bcbaf18e5b5ad3d0e"
+ }
+]
