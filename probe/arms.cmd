@@ -1,0 +1,14 @@
+gs100t0	REP=1 python -W ignore run.py out.jsonl gap:sheet:100:0:0.3:0 gap:sheet:100:0:0.1:0 gap:sheet:100:0:0.03:0 gap:sheet:100:0:0.01:0 gap:sheet:100:0:0.003:0
+gs100t03	REP=1 python -W ignore run.py out.jsonl gap:sheet:100:.03:0.3:0 gap:sheet:100:.03:0.1:0 gap:sheet:100:.03:0.03:0 gap:sheet:100:.03:0.01:0 gap:sheet:100:.03:0.003:0
+gs100t3	REP=1 python -W ignore run.py out.jsonl gap:sheet:100:.3:0.3:0 gap:sheet:100:.3:0.1:0 gap:sheet:100:.3:0.03:0 gap:sheet:100:.3:0.01:0 gap:sheet:100:.3:0.003:0
+gs1e4t0	REP=1 python -W ignore run.py out.jsonl gap:sheet:1e4:0:0.3:0 gap:sheet:1e4:0:0.1:0 gap:sheet:1e4:0:0.03:0 gap:sheet:1e4:0:0.01:0 gap:sheet:1e4:0:0.003:0
+gs1e4t03	REP=1 python -W ignore run.py out.jsonl gap:sheet:1e4:.03:0.3:0 gap:sheet:1e4:.03:0.1:0 gap:sheet:1e4:.03:0.03:0 gap:sheet:1e4:.03:0.01:0 gap:sheet:1e4:.03:0.003:0
+gs1e4t3	REP=1 python -W ignore run.py out.jsonl gap:sheet:1e4:.3:0.3:0 gap:sheet:1e4:.3:0.1:0 gap:sheet:1e4:.3:0.03:0 gap:sheet:1e4:.3:0.01:0 gap:sheet:1e4:.3:0.003:0
+gb100t0	REP=1 python -W ignore run.py out.jsonl gap:block:100:0:0.3:0 gap:block:100:0:0.1:0 gap:block:100:0:0.03:0 gap:block:100:0:0.01:0 gap:block:100:0:0.003:0
+gb100t03	REP=1 python -W ignore run.py out.jsonl gap:block:100:.03:0.3:0 gap:block:100:.03:0.1:0 gap:block:100:.03:0.03:0 gap:block:100:.03:0.01:0 gap:block:100:.03:0.003:0
+gb100t3	REP=1 python -W ignore run.py out.jsonl gap:block:100:.3:0.3:0 gap:block:100:.3:0.1:0 gap:block:100:.3:0.03:0 gap:block:100:.3:0.01:0 gap:block:100:.3:0.003:0
+gd	REP=1 python -W ignore run.py out.jsonl gap:block:100:0:0.3:1e3 gap:block:100:0:0.03:1e3 gap:block:100:0:0.003:1e3 gap:block:100:0.03:0.3:1e3 gap:block:100:0.03:0.03:1e3 gap:block:100:0.03:0.003:1e3 gap:sheet:100:0:0.3:1e3 gap:sheet:100:0:0.03:1e3 gap:sheet:100:0:0.003:1e3 gap:sheet:100:0.03:0.3:1e3 gap:sheet:100:0.03:0.03:1e3 gap:sheet:100:0.03:0.003:1e3
+hole	REP=1 python -W ignore run.py out.jsonl hole:block:0.4 hole:block:0.3 hole:block:0.1 hole:block:0.03 hole:block:0.01 hole:block:0.003 hole:bar:0.4 hole:bar:0.3 hole:bar:0.1 hole:bar:0.03 hole:bar:0.01 hole:bar:0.003
+land6	REP=1 python -W ignore run.py out.jsonl land:block:.03:0:6 land:sheet:.03:0:6 land:block:.03:1e3:6
+land10	REP=1 python -W ignore run.py out.jsonl land:block:.03:0:10 land:sheet:.03:0:10 land:block:.03:1e3:10
+rest	REP=1 python -W ignore run.py out.jsonl one:sheet:1e4:.5:0 one:sheet:100:.5:1e3 one:block:100:0:0 shift:sheet:100:.5:0:6 bend:100:1e3:6

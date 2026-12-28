@@ -1,0 +1,14 @@
+gs100t0
+gs100t03
+gs100t3
+gs1e4t0
+gs1e4t03
+gs1e4t3
+gb100t0
+gb100t03
+gb100t3
+gd
+hole
+land6
+land10
+rest
