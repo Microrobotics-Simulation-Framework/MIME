@@ -1,0 +1,2 @@
+k0	UNI_BOTH=0 UNI_D=.7 UNI_VB=0 python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:H_c_alone_thin scs:1798468177:H_c_near scs:1798468177:H_c_alone_mid scs:1798468177:H_pair -- mform_sf
+k1	python -W ignore scrun.py 1 .07,.63 out.jsonl scs:1798468177:H_c_lies scs:1798468177:H_c_wave scs:1798468177:H_v_near scs:1798468177:M_near_c scs:1798468177:J_cross scs:1798468177:V_tip_inward scs:1798468177:G_wedge scs:1798468177:G_near -- mform_sf
