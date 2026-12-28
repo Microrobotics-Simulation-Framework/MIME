@@ -1,0 +1,22 @@
+[
+ {
+  "path": "fast.py",
+  "sha256_local": "29514624a5c898e257e3dcaf2a46e0fb998e022aa83fb6bbad9f8c0d5404aa17",
+  "sha256_copied": "29514624a5c898e257e3dcaf2a46e0fb998e022aa83fb6bbad9f8c0d5404aa17"
+ },
+ {
+  "path": "lean.py",
+  "sha256_local": "7e045b0de17b487a40355417d3c171e7080aadb036d0357715166b19a86e16ce",
+  "sha256_copied": "7e045b0de17b487a40355417d3c171e7080aadb036d0357715166b19a86e16ce"
+ },
+ {
+  "path": "phase.py",
+  "sha256_local": "d0b811310ddb0983bba2fcf7f7f6a53f13b8cb0ff18f052147abb31872c53d06",
+  "sha256_copied": "d0b811310ddb0983bba2fcf7f7f6a53f13b8cb0ff18f052147abb31872c53d06"
+ },
+ {
+  "path": "quad.py",
+  "sha256_local": "46cedddfad27587b4037d299ce1e66c6501977a2d02b8fa6e3a4d363f8b971d7",
+  "sha256_copied": "46cedddfad27587b4037d299ce1e66c6501977a2d02b8fa6e3a4d363f8b971d7"
+ }
+]
