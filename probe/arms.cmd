@@ -1,0 +1,5 @@
+sud0B	python pool.py 4 fresh_sud_446504:300:c fresh_sud_446504:300:b fresh_sud_446504:300:a fresh_sud_446504:100:c fresh_sud_446504:100:b fresh_sud_446504:100:a fresh_sud_446504:1:c fresh_sud_446504:1:b fresh_sud_446504:1:a
+two0B	python pool.py 4 fresh_two_446504:300:c fresh_two_446504:300:b fresh_two_446504:300:a fresh_two_446504:100:c fresh_two_446504:100:b fresh_two_446504:100:a fresh_two_446504:1:c fresh_two_446504:1:b fresh_two_446504:1:a
+wal0B	python pool.py 4 fresh_wal_446504:300:c fresh_wal_446504:300:b fresh_wal_446504:300:a fresh_wal_446504:100:c fresh_wal_446504:100:b fresh_wal_446504:100:a fresh_wal_446504:1:c fresh_wal_446504:1:b fresh_wal_446504:1:a
+wal1B	python pool.py 4 fresh_wal_446505:300:c fresh_wal_446505:300:b fresh_wal_446505:300:a fresh_wal_446505:100:c fresh_wal_446505:100:b fresh_wal_446505:100:a fresh_wal_446505:1:c fresh_wal_446505:1:b fresh_wal_446505:1:a
+wal2B	python pool.py 4 fresh_wal_446506:300:c fresh_wal_446506:300:b fresh_wal_446506:300:a fresh_wal_446506:100:c fresh_wal_446506:100:b fresh_wal_446506:100:a fresh_wal_446506:1:c fresh_wal_446506:1:b fresh_wal_446506:1:a
