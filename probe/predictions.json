@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-28T11:47:12+00:00, committed before the probe ran: diag probe r7rfs-1, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "b1": "python softfe.py out/ball_1_0_4_2.npz ball 1 0 4 && python softfe.py out/ball_1_0_6_2.npz ball 1 0 6 && python softfe.py out/ball_1_0_8_2.npz ball 1 0 8 && python softfe.py out/ball_1_0_10_2.npz ball 1 0 10 && python softfe.py out/ball_1_0_6_3.npz ball 1 0 6 3 && python softfe.py out/ball_1_1000_4_2.npz ball 1 1000 4 && python softfe.py out/ball_1_1000_6_2.npz ball 1 1000 6 && python softfe.py out/ball_1_1000_8_2.npz ball 1 1000 8 && python softfe.py out/ball_1_1000_10_2.npz ball 1 1000 10 && python softfe.py out/ball_1_1000_6_3.npz ball 1 1000 6 3 && python softfe.py out/ball_1_10000_4_2.npz ball 1 10000 4 && python softfe.py out/ball_1_10000_6_2.npz ball 1 10000 6 && python softfe.py out/ball_1_10000_8_2.npz ball 1 10000 8 && python softfe.py out/ball_1_10000_10_2.npz ball 1 10000 10 && python softfe.py out/ball_1_10000_6_3.npz ball 1 10000 6 3",
+   "b100": "python softfe.py out/ball_100_0_4_2.npz ball 100 0 4 && python softfe.py out/ball_100_0_6_2.npz ball 100 0 6 && python softfe.py out/ball_100_0_8_2.npz ball 100 0 8 && python softfe.py out/ball_100_0_10_2.npz ball 100 0 10 && python softfe.py out/ball_100_0_6_3.npz ball 100 0 6 3 && python softfe.py out/ball_100_1000_4_2.npz ball 100 1000 4 && python softfe.py out/ball_100_1000_6_2.npz ball 100 1000 6 && python softfe.py out/ball_100_1000_8_2.npz ball 100 1000 8 && python softfe.py out/ball_100_1000_10_2.npz ball 100 1000 10 && python softfe.py out/ball_100_1000_6_3.npz ball 100 1000 6 3 && python softfe.py out/ball_100_10000_4_2.npz ball 100 10000 4 && python softfe.py out/ball_100_10000_6_2.npz ball 100 10000 6 && python softfe.py out/ball_100_10000_8_2.npz ball 100 10000 8 && python softfe.py out/ball_100_10000_10_2.npz ball 100 10000 10 && python softfe.py out/ball_100_10000_6_3.npz ball 100 10000 6 3",
+   "b10000": "python softfe.py out/ball_10000_0_4_2.npz ball 10000 0 4 && python softfe.py out/ball_10000_0_6_2.npz ball 10000 0 6 && python softfe.py out/ball_10000_0_8_2.npz ball 10000 0 8 && python softfe.py out/ball_10000_0_10_2.npz ball 10000 0 10 && python softfe.py out/ball_10000_0_6_3.npz ball 10000 0 6 3 && python softfe.py out/ball_10000_1000_4_2.npz ball 10000 1000 4 && python softfe.py out/ball_10000_1000_6_2.npz ball 10000 1000 6 && python softfe.py out/ball_10000_1000_8_2.npz ball 10000 1000 8 && python softfe.py out/ball_10000_1000_10_2.npz ball 10000 1000 10 && python softfe.py out/ball_10000_1000_6_3.npz ball 10000 1000 6 3 && python softfe.py out/ball_10000_10000_4_2.npz ball 10000 10000 4 && python softfe.py out/ball_10000_10000_6_2.npz ball 10000 10000 6 && python softfe.py out/ball_10000_10000_8_2.npz ball 10000 10000 8 && python softfe.py out/ball_10000_10000_10_2.npz ball 10000 10000 10 && python softfe.py out/ball_10000_10000_6_3.npz ball 10000 10000 6 3",
+   "bctl": "python softfe.py out/ballctl_0_6_2.npz ball 103 0 6 && python softfe.py out/ballctl_0_8_2.npz ball 103 0 8 && python softfe.py out/ballctl_1000_6_2.npz ball 103 1000 6 && python softfe.py out/ballctl_1000_8_2.npz ball 103 1000 8 && python softfe.py out/ballctl_10000_6_2.npz ball 103 10000 6 && python softfe.py out/ballctl_10000_8_2.npz ball 103 10000 8"
+  },
+  "files": [
+   "softfe.py",
+   "softscene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "beba8794c471364b70bdbe8e59e9079cceee6e6c6d6a8b2dca2cd679c2465feb",
+   "seat_commit": "4ed0e6ca130d061ed6302eed0de8ec1604cf477a",
+   "committed": "2026-12-28T11:43:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
