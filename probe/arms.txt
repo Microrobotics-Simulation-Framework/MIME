@@ -1,0 +1,12 @@
+linbox
+linplate
+linnear
+quadbox
+quadplate
+quadnear
+lenbox
+lenplate
+lennear
+bothbox
+bothplate
+bothnear
