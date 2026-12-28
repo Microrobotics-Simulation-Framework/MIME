@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-28T23:56:16+00:00, committed before the probe ran: diag probe r7out-b4, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "cub": "python box3.py out/cubb-100_b.npz scene=cubb rho=100 d=.05 g=1.16 hm=.4 dt=.02 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-50_b.npz scene=cubb rho=50 d=.05 g=1.16 hm=.4 dt=.02 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-20_b.npz scene=cubb rho=20 d=.05 g=1.16 hm=.4 dt=.02 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-10_b.npz scene=cubb rho=10 d=.05 g=1.16 hm=.4 dt=.02 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-0.5_b.npz scene=cubb rho=0.5 d=.05 g=1.16 hm=.4 dt=.02 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-100_c.npz scene=cubb rho=100 d=.0333 g=1.104 hm=.267 dt=.0133 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-50_c.npz scene=cubb rho=50 d=.0333 g=1.104 hm=.267 dt=.0133 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-20_c.npz scene=cubb rho=20 d=.0333 g=1.104 hm=.267 dt=.0133 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-10_c.npz scene=cubb rho=10 d=.0333 g=1.104 hm=.267 dt=.0133 start=sudden T=7 out=.125 first=.0005 ; python box3.py out/cubb-0.5_c.npz scene=cubb rho=0.5 d=.0333 g=1.104 hm=.267 dt=.0133 start=sudden T=7 out=.125 first=.0005"
+  },
+  "files": [
+   "axi.py",
+   "box3.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "scenes3.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e4110011c884663435ce29d18e808ba32e56d6d2da65dfb13587350c936a123e",
+   "seat_commit": "ff8a25e461a4b2beaa9267050e84faefd335d85e",
+   "committed": "2026-12-28T23:55:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
