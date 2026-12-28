@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-28T23:28:41+00:00, committed before the probe ran: diag probe r7in2-1, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "s0": "python -W ignore slot.py solve out.jsonl 1794046480 0 3",
+   "s3": "python -W ignore slot.py solve out.jsonl 1794046480 3 6",
+   "s6": "python -W ignore slot.py solve out.jsonl 1794046480 6 9",
+   "s9": "python -W ignore slot.py solve out.jsonl 1794046480 9 12",
+   "s12": "python -W ignore slot.py solve out.jsonl 1794046480 12 15",
+   "s15": "python -W ignore slot.py solve out.jsonl 1794046480 15 18",
+   "s18": "python -W ignore slot.py solve out.jsonl 1794046480 18 21",
+   "s21": "python -W ignore slot.py solve out.jsonl 1794046480 21 24",
+   "c3": "python -W ignore slot.py ctl out.jsonl 1794046480 3",
+   "c10": "python -W ignore slot.py ctl out.jsonl 1794046480 10",
+   "c11": "python -W ignore slot.py ctl out.jsonl 1794046480 11",
+   "c13": "python -W ignore slot.py ctl out.jsonl 1794046480 13",
+   "c17": "python -W ignore slot.py ctl out.jsonl 1794046480 17",
+   "c20": "python -W ignore slot.py ctl out.jsonl 1794046480 20",
+   "c21": "python -W ignore slot.py ctl out.jsonl 1794046480 21",
+   "h11": "python -W ignore slot.py ctl out.jsonl 1794046480 11 f=.5",
+   "h15": "python -W ignore slot.py ctl out.jsonl 1794046480 15 f=.5"
+  },
+  "files": [
+   "core.py",
+   "dist.py",
+   "film.py",
+   "foot.py",
+   "fresh.py",
+   "fresh2.py",
+   "layer.py",
+   "look.py",
+   "own.py",
+   "pieces.py",
+   "shapes.py",
+   "slot.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f4d1e2ed7142612a7328b3c8d101e3bf05c9e347e1660cdc988ea9aae2b0c561",
+   "seat_commit": "447c1bdf4a38af1f427edf3cb75093f2a292903d",
+   "committed": "2026-12-28T23:22:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
