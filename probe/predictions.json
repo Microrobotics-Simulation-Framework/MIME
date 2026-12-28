@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-28T19:22:23+00:00, committed before the probe ran: diag probe r7s3m-2, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a": "mkdir -p ref; for f in press*.npz; do [ -f $f ] && mv $f ref/; done; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py lim 100 0 squeeze,slide,stretch_z scene=press-100-0.3-0 \"near=(.15,)\" reach=2.2",
+   "b": "mkdir -p ref; for f in press*.npz; do [ -f $f ] && mv $f ref/; done; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py lim 100 0 squeeze,slide,stretch_z scene=press-100-0.3-0 reach=2.2",
+   "c": "mkdir -p ref; for f in press*.npz; do [ -f $f ] && mv $f ref/; done; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py lim 100 0 squeeze,slide,stretch_z scene=press-100-0.3-0 \"near=(.15,)\" n=6 nr=6 reach=2.2",
+   "d": "mkdir -p ref; env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 bash -c 'for p in 120 240 60; do python -W ignore run3.py press \"near=(.15,)\" n=4 P=$p reach=2.2 tag=press_$p every=5; done'"
+  },
+  "files": [
+   "kern.py",
+   "kern2.py",
+   "march3.py",
+   "ref/block-100-0.35-0.npz",
+   "ref/block-100-0.35-1000.npz",
+   "ref/press-100-0.3-0.npz",
+   "run3.py",
+   "scene3.py",
+   "scenes3.py",
+   "soft3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5f651f11178f4416195f6ca44c6fd5cc6d10248a6624d85d1dd951659610a65b",
+   "seat_commit": "f5659308da3c3374f7f711fd67f23e748890d613",
+   "committed": "2026-12-28T19:13:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
