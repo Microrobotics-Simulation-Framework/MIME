@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-28T15:04:17+00:00, committed before the probe ran: diag probe r7scs-4b, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r1": "python -W ignore scpath.py mform_sf 1 out.jsonl path:1798468177:close_rr path:1798468177:slide_rr path:1798468177:tilt_rr path:1798468177:calm_rr",
+   "r2": "python -W ignore scpath.py mform_sf 0.5 out.jsonl path:1798468177:close_rr path:1798468177:slide_rr path:1798468177:tilt_rr",
+   "x3": "python -W ignore scpath.py mform_sf .25 out.jsonl scx:side_.01_r_300 scx:side_.005_r_600",
+   "x4": "python -W ignore scpath.py mform_sf 1 out.jsonl scx:side_.005_r_600 scx:side_.02_r_600 ; python -W ignore scpath.py mform_sf .5 out.jsonl scx:side_.005_r_600 scx:side_.02_r_600"
+  },
+  "files": [
+   "arcsc.py",
+   "atfem.py",
+   "atgeo.py",
+   "carry.py",
+   "front.py",
+   "geom.py",
+   "jets.py",
+   "laws.py",
+   "leanb.py",
+   "mform_sf.py",
+   "mform_sf0.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "scpath.py",
+   "scrun.py",
+   "scs.py",
+   "scx.py",
+   "sfmarch.py",
+   "sfsc.py",
+   "smarch.py",
+   "t_conv.py",
+   "touch.py",
+   "two.py",
+   "unic.py",
+   "unicf.py",
+   "xsc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "dff7463f6118176b3d598e819ca248d1f41ef9cddbf2f2e32786abf5407516ae",
+   "seat_commit": "4f931cf13375c19b7772e7504a6206c11089a1ff",
+   "committed": "2026-12-28T15:03:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
