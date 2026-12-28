@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-28T12:49:15+00:00, committed before the probe ran: diag probe r7sc2-r2, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "spbB": "python pool.py 4 fresh_spb_198494:300:c fresh_spb_198494:300:b fresh_spb_198494:300:a fresh_spb_198494:100:c fresh_spb_198494:100:b fresh_spb_198494:100:a fresh_spb_198494:1:c fresh_spb_198494:1:b fresh_spb_198494:1:a",
+   "frbA": "python pool.py 4 fresh_frb_198494:1000:c fresh_frb_198494:1000:b fresh_frb_198494:1000:a fresh_frb_198494:10:c fresh_frb_198494:10:b fresh_frb_198494:10:a",
+   "frbB": "python pool.py 4 fresh_frb_198494:300:c fresh_frb_198494:300:b fresh_frb_198494:300:a fresh_frb_198494:100:c fresh_frb_198494:100:b fresh_frb_198494:100:a fresh_frb_198494:1:c fresh_frb_198494:1:b fresh_frb_198494:1:a",
+   "frpA": "python pool.py 4 fresh_frp_198494:1000:c fresh_frp_198494:1000:b fresh_frp_198494:1000:a fresh_frp_198494:10:c fresh_frp_198494:10:b fresh_frp_198494:10:a",
+   "frpB": "python pool.py 4 fresh_frp_198494:300:c fresh_frp_198494:300:b fresh_frp_198494:300:a fresh_frp_198494:100:c fresh_frp_198494:100:b fresh_frp_198494:100:a fresh_frp_198494:1:c fresh_frp_198494:1:b fresh_frp_198494:1:a",
+   "walA": "python pool.py 4 fresh_wal_198494:1000:c fresh_wal_198494:1000:b fresh_wal_198494:1000:a fresh_wal_198494:10:c fresh_wal_198494:10:b fresh_wal_198494:10:a",
+   "walB": "python pool.py 4 fresh_wal_198494:300:c fresh_wal_198494:300:b fresh_wal_198494:300:a fresh_wal_198494:100:c fresh_wal_198494:100:b fresh_wal_198494:100:a fresh_wal_198494:1:c fresh_wal_198494:1:b fresh_wal_198494:1:a",
+   "stpA": "python pool.py 4 fresh_stp_198494:1000:c fresh_stp_198494:1000:b fresh_stp_198494:1000:a fresh_stp_198494:10:c fresh_stp_198494:10:b fresh_stp_198494:10:a",
+   "stpB": "python pool.py 4 fresh_stp_198494:300:c fresh_stp_198494:300:b fresh_stp_198494:300:a fresh_stp_198494:100:c fresh_stp_198494:100:b fresh_stp_198494:100:a fresh_stp_198494:1:c fresh_stp_198494:1:b fresh_stp_198494:1:a",
+   "twoA": "python pool.py 4 fresh_two_198494:1000:c fresh_two_198494:1000:b fresh_two_198494:1000:a fresh_two_198494:10:c fresh_two_198494:10:b fresh_two_198494:10:a",
+   "twoB": "python pool.py 4 fresh_two_198494:300:c fresh_two_198494:300:b fresh_two_198494:300:a fresh_two_198494:100:c fresh_two_198494:100:b fresh_two_198494:100:a fresh_two_198494:1:c fresh_two_198494:1:b fresh_two_198494:1:a"
+  },
+  "files": [
+   "ale.py",
+   "char.py",
+   "fem.py",
+   "iface.py",
+   "pool.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "562d6c36a689a5e96daf2c25d26c5dd53f199c776c797cb28de32d05f1035c27",
+   "seat_commit": "5d81e0ec58fe53d84635d0efde513180d8e16501",
+   "committed": "2026-12-28T12:38:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
