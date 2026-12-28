@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-28T06:15:08+00:00, committed before the probe ran: diag probe r6b2c-b1, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r4": "python run.py rest out.json 4 4 4",
+   "r5": "python run.py rest out.json 5 4 4",
+   "r48": "python run.py rest out.json 4 8 4",
+   "r6": "python run.py rest out.json 6 6 4",
+   "r1": "python run.py rest out.json 5 4 1",
+   "m3": "python run.py march out.json mid 0 3 3 3 4",
+   "m4": "python run.py march out.json mid 0 3 4 4 4",
+   "m5": "python run.py march out.json mid 0 1 5 5 4",
+   "d3": "python run.py march out.json dense 0 2 3 3 4",
+   "d4": "python run.py march out.json dense 0 1 4 4 4"
+  },
+  "files": [
+   "form.py",
+   "kern.cpp",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "60c2fdea080db8069569d0aecc266fb60e5c8cde946b977db589a8bb244acbb6",
+   "seat_commit": "5f3d78737dcd68258ba274bb149ab911fd6f5cad",
+   "committed": "2026-12-28T06:15:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
