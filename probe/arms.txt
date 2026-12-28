@@ -1,0 +1,16 @@
+r6lf2_kchamfer0
+r6lf2_kchamfer1e4
+r6lf2_kthin0
+r6lf2_kthin1e4
+r6lf2_ktwo0
+r6lf2_ktwo1e4
+r6lf2_kcee0
+r6lf2_kcee1e4
+r6lf2_kgon0
+r6lf2_kgon1e4
+r6lf2_kshift0
+r6lf2_kshift1e4
+r6lf2_kborn0
+r6lf2_kborn1e4
+r6lf2_kknobs0
+r6lf2_kknobs1e3
