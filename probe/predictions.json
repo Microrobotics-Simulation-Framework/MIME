@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-28T12:08:59+00:00, committed before the probe ran: diag probe r7pts-9, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "sheetdf": "python rest3.py out/sheet_40000_sheetdf.json sheet 40000 1 3 'f3;f4;f4s'",
+   "sheetdt": "python rest3.py out/sheet_40000_sheetdt.json sheet 40000 1 3 'f7s'",
+   "sheetd1": "python rest3.py out/sheet_40000_sheetd1.json sheet 40000 1 3 'r1e-1'",
+   "sheetd2": "python rest3.py out/sheet_40000_sheetd2.json sheet 40000 1 3 'r1e-2'",
+   "leveldf": "python rest3.py out/level_20000_leveldf.json level 20000 1 3 'f3;f4;f4s'",
+   "leveldt": "python rest3.py out/level_20000_leveldt.json level 20000 1 3 'f6s'",
+   "leveld1": "python rest3.py out/level_20000_leveld1.json level 20000 1 3 'r1e-1'",
+   "leveld2": "python rest3.py out/level_20000_leveld2.json level 20000 1 3 'r1e-2'",
+   "rod02f": "python rest3.py out/rod02_0_rod02f.json rod02 0 1 3 'f4;f8s'",
+   "rod02r": "python rest3.py out/rod02_0_rod02r.json rod02 0 1 3 'r1e-1;r1e-2'",
+   "cornerf": "python rest3.py out/corner_0_cornerf.json corner 0 1 3 'f4;f8s'",
+   "cornerr": "python rest3.py out/corner_0_cornerr.json corner 0 1 3 'r1e-1;r1e-2'"
+  },
+  "files": [
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "poses.py",
+   "pts3.py",
+   "quad.py",
+   "rest3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2cf327d8a95192dd5aaa713bd48ba08532943c868f5928ab655b60c10c546236",
+   "seat_commit": "a41887dffb8c098593468a0ff5f1eec7788586cc",
+   "committed": "2026-12-28T12:08:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
