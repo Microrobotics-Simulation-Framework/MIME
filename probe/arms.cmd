@@ -1,0 +1,9 @@
+press0-f1	python -W ignore touch.py form 1 press_0 out.jsonl tip=0,nk=5,chk=0
+press0-f5	python -W ignore touch.py form .5 press_0 out.jsonl tip=0,nk=5,chk=0
+press0-r7	python -W ignore touch.py ref .7 press_0 out.jsonl x
+press300-f1	python -W ignore touch.py form 1 press_300 out.jsonl tip=0,nk=5,chk=0
+press300-f5	python -W ignore touch.py form .5 press_300 out.jsonl tip=0,nk=5,chk=0
+press300-r7	python -W ignore touch.py ref .7 press_300 out.jsonl x
+press0deep-f1	python -W ignore touch.py form 1 press_0_deep out.jsonl tip=0,nk=5,chk=0
+press0deep-f5	python -W ignore touch.py form .5 press_0_deep out.jsonl tip=0,nk=5,chk=0
+press0deep-r7	python -W ignore touch.py ref .7 press_0_deep out.jsonl x
