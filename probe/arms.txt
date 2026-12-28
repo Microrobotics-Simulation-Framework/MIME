@@ -1,0 +1,4 @@
+wal2p
+wal2q
+stp0p
+stp0q
