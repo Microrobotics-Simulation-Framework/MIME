@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-28T07:18:48+00:00, committed before the probe ran: diag probe r6atn-m6, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p7a": "python atn.py out/p7a.json do=pose gaps=.1 k2=0 fine=no",
+   "p7b": "python atn.py out/p7b.json do=pose gaps=.05 deg=1 ax=1,2,3 tensor=0 k2=0 ns=4",
+   "p7c": "python atn.py out/p7c.json do=pose gaps=.05 deg=1 ax=1,2,3 tensor=0 k2=0 ns=5",
+   "rg5": "python atn.py out/rg5.json do=pose half=1,.03,.03 gaps=1 k2=0 reach=9 least=.0075 ratio=2 ns=5",
+   "rg6": "python atn.py out/rg6.json do=pose half=1,.01,.01 gaps=1 k2=0 reach=27 least=.0025 ratio=2 ns=5"
+  },
+  "files": [
+   "atn.py",
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "quad.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7714b56648141ad95b07a8a010974f9aaa30ecd5fbcc2736cea326e39709cf9b",
+   "seat_commit": "dabcbc7acf9780f27265d8aeeefe276afb37fcb9",
+   "committed": "2026-12-28T07:18:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
