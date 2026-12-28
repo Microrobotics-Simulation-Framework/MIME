@@ -1,0 +1,10 @@
+gA1	python fre.py gA1.json rule=A body=box half=.75,.5 dt=.1 n=6 lm=.00625 sub=4 given=1 U=1,0,0 c=1.6,2 th=0
+gA05	python fre.py gA05.json rule=A body=box half=.75,.5 dt=.05 n=12 lm=.00625 sub=1 given=1 U=1,0,0 c=1.6,2 th=0
+gA025	python fre.py gA025.json rule=A body=box half=.75,.5 dt=.025 n=24 lm=.00625 sub=1 given=1 U=1,0,0 c=1.6,2 th=0
+gA0125	python fre.py gA0125.json rule=A body=box half=.75,.5 dt=.0125 n=48 lm=.00625 sub=1 given=1 U=1,0,0 c=1.6,2 th=0
+gA00625	python fre.py gA00625.json rule=A body=box half=.75,.5 dt=.00625 n=96 lm=.00625 sub=1 given=1 U=1,0,0 c=1.6,2 th=0
+gB1	python fre.py gB1.json rule=B body=box half=.75,.5 dt=.1 n=6 lm=.00625 sub=4 given=1 U=1,0,0 c=1.6,2 th=0
+gB05	python fre.py gB05.json rule=B body=box half=.75,.5 dt=.05 n=12 lm=.00625 sub=1 given=1 U=1,0,0 c=1.6,2 th=0
+gB025	python fre.py gB025.json rule=B body=box half=.75,.5 dt=.025 n=24 lm=.00625 sub=1 given=1 U=1,0,0 c=1.6,2 th=0
+gB0125	python fre.py gB0125.json rule=B body=box half=.75,.5 dt=.0125 n=48 lm=.00625 sub=1 given=1 U=1,0,0 c=1.6,2 th=0
+gB00625	python fre.py gB00625.json rule=B body=box half=.75,.5 dt=.00625 n=96 lm=.00625 sub=1 given=1 U=1,0,0 c=1.6,2 th=0
