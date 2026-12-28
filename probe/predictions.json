@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-28T14:16:14+00:00, committed before the probe ran: diag probe r7co2-2, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "k_dense": "python -W ignore calm.py out.jsonl dense:41",
+   "k_rest": "python -W ignore calm.py out.jsonl rest:41",
+   "k_turn": "python -W ignore calm.py out.jsonl turn:41",
+   "k_rotor": "python -W ignore calm.py out.jsonl rotor:21",
+   "k_bend": "python -W ignore calm.py out.jsonl bend:31",
+   "k_slidet": "python -W ignore calm.py out.jsonl slidet:31",
+   "k_sheets": "python -W ignore calm.py out.jsonl sheets:31",
+   "k_land": "python -W ignore calm.py out.jsonl land:41",
+   "k_press": "python -W ignore calm.py out.jsonl press:41"
+  },
+  "files": [
+   "calm.py",
+   "core.py",
+   "diag2.py",
+   "dist.py",
+   "film.py",
+   "five.py",
+   "foot.py",
+   "layer.py",
+   "look.py",
+   "pts.py",
+   "shapes.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b27bf8aba98a6e8600df27a9d825354aac937acb9f7d8366ec1492b0c143138b",
+   "seat_commit": "1821d7fd000d4c547be4997ec82238a2fcdaf87e",
+   "committed": "2026-12-28T14:07:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
