@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-28T06:24:00+00:00, committed before the probe ran: diag probe r6tb2-b, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t2d": "python run.py b-t2d.json scene=t h=.66666666667 n=4 al=4e4",
+   "q2d": "python run.py b-q2d.json scene=q h=.66666666667 n=4 al=4e4",
+   "q3d": "python run.py b-q3d.json scene=q h=.5 n=4 al=4e4",
+   "long": "python run.py b-long1r.json scene=long h=1 n=4",
+   "longd": "python run.py b-long1d.json scene=long h=1 n=3 al=4e4",
+   "rodd": "python run.py b-rod1d.json scene=rod h=1 n=3 al=4e4",
+   "rod2": "python run.py b-rod2r.json scene=rod h=.66666666667 n=4",
+   "rod3": "python run.py b-rod3r.json scene=rod h=.5 n=4",
+   "rodx": "python run.py b-rod1x5.json scene=rod h=1 n=6 ; python run.py b-rod1x11.json scene=rod h=1 n=4 ridge=1e-11 ; python run.py b-rod1x7.json scene=rod h=1 n=4 ridge=1e-7 ; python run.py b-rod1e6.json scene=rod h=1 n=4 eps=1e-6",
+   "ringd": "python run.py b-ring1d.json scene=ring h=1 n=3 al=4e4",
+   "turnd": "python run.py b-turn1d.json scene=t h=1 n=3 al=4e4 turn=35",
+   "t1m": "python run.py b-t1m.json scene=t h=1 n=3 al=1e6",
+   "t2c": "python run.py b-t2ru.json scene=t h=.66666666667 n=4 tie=0 ; python run.py b-t2rf.json scene=t h=.66666666667 n=4 by=field",
+   "two2": "python run.py b-two2r.json scene=two h=.66666666667 n=4",
+   "twod": "python run.py b-two1d.json scene=two h=1 n=3 al=4e4"
+  },
+  "files": [
+   "form.py",
+   "pre.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "cb34b61e334ba016a516aa7a91cdddd192c2b93559d75f6926df123ad9ec96ec",
+   "seat_commit": "865e33d1d8f4be92875d5dcb46e74995256776bf",
+   "committed": "2026-12-28T06:23:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
