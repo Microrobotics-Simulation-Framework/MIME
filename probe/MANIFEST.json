@@ -1,0 +1,52 @@
+[
+ {
+  "path": "con.py",
+  "sha256_local": "eee37ab1742b44fe54b455cbecc45499db5cedf260267ceab358311d8aa0ea6c",
+  "sha256_copied": "eee37ab1742b44fe54b455cbecc45499db5cedf260267ceab358311d8aa0ea6c"
+ },
+ {
+  "path": "core.py",
+  "sha256_local": "31f58c9db5b35fa1d17c68a35af2d6c7bea46acb013fd3a98f08be7122cf65fa",
+  "sha256_copied": "31f58c9db5b35fa1d17c68a35af2d6c7bea46acb013fd3a98f08be7122cf65fa"
+ },
+ {
+  "path": "dist.py",
+  "sha256_local": "672d93eb3c87021a673c3828ca71aa25d66a41845e5c183d3609af0bfda8cb34",
+  "sha256_copied": "672d93eb3c87021a673c3828ca71aa25d66a41845e5c183d3609af0bfda8cb34"
+ },
+ {
+  "path": "film.py",
+  "sha256_local": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06",
+  "sha256_copied": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06"
+ },
+ {
+  "path": "foot.py",
+  "sha256_local": "39af3031aca6c932c694e1962eb3ab16b15508ffd53289e005449c2f011dd55c",
+  "sha256_copied": "39af3031aca6c932c694e1962eb3ab16b15508ffd53289e005449c2f011dd55c"
+ },
+ {
+  "path": "pieces.py",
+  "sha256_local": "be8d73444abbd937a5959ac101e9a52235ea946bdc3bde600f52bbecff7dacc7",
+  "sha256_copied": "be8d73444abbd937a5959ac101e9a52235ea946bdc3bde600f52bbecff7dacc7"
+ },
+ {
+  "path": "pts.py",
+  "sha256_local": "ac5a5475a698c861db1db9893e123b49f0192d5563376bf9b37331241c354306",
+  "sha256_copied": "ac5a5475a698c861db1db9893e123b49f0192d5563376bf9b37331241c354306"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "7839a6426b28e0eff3ad389bbbd2beaf0aaafba73efc4c6e1efe7ec1e1c70d61",
+  "sha256_copied": "7839a6426b28e0eff3ad389bbbd2beaf0aaafba73efc4c6e1efe7ec1e1c70d61"
+ },
+ {
+  "path": "tr.py",
+  "sha256_local": "086b0e19f5eda7247210a688a68ec0fc96cac76160e65b2e2d0e332fdd64d48f",
+  "sha256_copied": "086b0e19f5eda7247210a688a68ec0fc96cac76160e65b2e2d0e332fdd64d48f"
+ },
+ {
+  "path": "truth.py",
+  "sha256_local": "474cc0f4fb49f42b2901f11fa483d1e577f75e726165661ed33a007934cafd37",
+  "sha256_copied": "474cc0f4fb49f42b2901f11fa483d1e577f75e726165661ed33a007934cafd37"
+ }
+]
