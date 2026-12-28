@@ -1,0 +1,9 @@
+d_b_al	python run.py dense 1.6 .8 none 0 24000 shl4,mixG,shcl4 1.5
+d_bt_p1	python run.py dense 1.6 .8 .1 .3 24000 shl4,mixG,shcl4 1.5
+d_p05_al	python run.py dense 1.8 .05 none 0 24000 shl4,mixG,shcl4 1.5
+d_p01_p1	python run.py dense 1.8 .01 .1 0 24000 shl4,mixG,shcl4 1.5
+d_L	python run.py dense 1.4 -.4 .1 .4 24000 shl4,mixG,shcl4 1.5
+r_p05_al	python run.py rest 1.8 .05 none 0 0 shl,mixG2,lean .5
+r_p01_p1	python run.py rest 1.8 .01 .1 0 0 shl,mixG2,lean .5
+r_L	python run.py rest 1.4 -.4 .1 .4 0 shl,mixG2,lean .5
+r_b_p02	python run.py rest 1.6 .8 .02 0 0 shl,mixG2,lean .5
