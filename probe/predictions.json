@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-28T01:45:27+00:00, committed before the probe ran: diag probe r6scd-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "arc",
+  "arms": {
+   "t0": "python -W ignore sjudge.py mform_r6arc 1 .37 .21 out.jsonl K2_box_gap_p1 T2c_free_p05 thin-1798422319-L_lens_gap && python -W ignore dense.py mform_r6arc out.jsonl hst:610 && python -W ignore sjudge.py -t thin-1798422319-L_lens_free thin-1798422319-L_lens_gap thin-1798422319-L_lens_squeezed thin-1798422319-L_wave_free thin-1798422319-L_wave_gap thin-1798422319-L_leaf_gap thin-1798422319-L_roll_free thin-1798422319-G_flat_3 thin-1798422319-G_corner_3 thin-1798422319-G_flat_0"
+  },
+  "files": [
+   "dense.py",
+   "encl.py",
+   "facebase.py",
+   "geom.py",
+   "mform_r6arc.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "sjudge.py",
+   "sown.py",
+   "wscn.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "655280872e83f9f80c25d37d06586e4e6239b8a4faeaf5592d8535485c29ce69",
+   "seat_commit": "2e0e7fd400d982125d00bb0130e63490444a13e1",
+   "committed": "2026-12-28T01:45:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
