@@ -1,0 +1,9 @@
+h0	python -W ignore truth2.py hst:326514 hst:165114 hst:270679 hst:292991
+h1	python -W ignore truth2.py hst:244854 hst:174982 hst:243955 hst:227463
+h2	python -W ignore truth2.py hst:293950 hst:318627 hst:145407 hst:261727
+g0	python -W ignore truth2.py mar-1798430445-B_rigid_12 mar-1798430445-B_rigid_24
+g1	python -W ignore truth2.py mar-1798430445-B_rigid_48
+g2	python -W ignore truth2.py scm-1798430445-R_back_p01_30 scm-1798430445-R_slide_p01_30 scm-1798430445-R_stop_p01_30 scm-1798430445-R_back_p04_30 scm-1798430445-R_slide_p04_30 scm-1798430445-R_stop_p04_30 scm-1798430445-R_back_p002_30 scm-1798430445-R_slide_p002_30 scm-1798430445-R_stop_p002_30
+g3	python -W ignore truth2.py scm-1798430445-R_back_p01_300 scm-1798430445-R_slide_p01_300 scm-1798430445-R_stop_p01_300 scm-1798430445-R_back_p04_300 scm-1798430445-R_slide_p04_300 scm-1798430445-R_stop_p04_300 scm-1798430445-R_back_p002_300 scm-1798430445-R_slide_p002_300 scm-1798430445-R_stop_p002_300
+sC	python -W ignore ujudge.py -t scu-1798430445-N_round0 scu-1798430445-N_round1 scu-1798430445-N_round2 scu-1798430445-N_round3 scu-1798430445-N_round4 scu-1798430445-N_oval0 scu-1798430445-N_oval1 scu-1798430445-W_lean0 scu-1798430445-W_lean1 scu-1798430445-W_lean2 scu-1798430445-W_cap scu-1798430445-W_sheet scu-1798430445-W_plate scu-1798430445-X_sliver scu-1798430445-X_pies scu-1798430445-X_sheet_on scu-1798430445-X_stand scu-1798430445-X_point
+sD	python -W ignore ujudge.py -t scu-1798441086-N_round0 scu-1798441086-N_round1 scu-1798441086-N_round2 scu-1798441086-N_round3 scu-1798441086-N_round4 scu-1798441086-N_oval0 scu-1798441086-N_oval1 scu-1798441086-W_lean0 scu-1798441086-W_lean1 scu-1798441086-W_lean2 scu-1798441086-W_cap scu-1798441086-W_sheet scu-1798441086-W_plate scu-1798441086-X_sliver scu-1798441086-X_pies scu-1798441086-X_sheet_on scu-1798441086-X_stand scu-1798441086-X_point
