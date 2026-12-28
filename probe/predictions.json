@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-28T00:07:14+00:00, committed before the probe ran: diag probe r6rf2-4, 23 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g00": "python fem2.py graze-mid-b 12 12 graze-mid-b_1.npz && python fem2.py graze-mid-b 16 14 graze-mid-b_2.npz && python fem2.py close-mid-b 12 12 close-mid-b_1.npz && python fem2.py close-mid-b 16 14 close-mid-b_2.npz",
+   "g01": "python fem2.py slide-mid-b 12 12 slide-mid-b_1.npz && python fem2.py slide-mid-b 16 14 slide-mid-b_2.npz && python fem2.py fall-mid-b 12 12 fall-mid-b_1.npz && python fem2.py fall-mid-b 16 14 fall-mid-b_2.npz",
+   "g02": "python fem2.py drift-mid-b 12 12 drift-mid-b_1.npz && python fem2.py drift-mid-b 16 14 drift-mid-b_2.npz && python fem2.py graze-mid-c 12 12 graze-mid-c_1.npz && python fem2.py graze-mid-c 16 14 graze-mid-c_2.npz",
+   "g03": "python fem2.py close-mid-c 12 12 close-mid-c_1.npz && python fem2.py close-mid-c 16 14 close-mid-c_2.npz && python fem2.py slide-mid-c 12 12 slide-mid-c_1.npz && python fem2.py slide-mid-c 16 14 slide-mid-c_2.npz",
+   "g04": "python fem2.py fall-mid-c 12 12 fall-mid-c_1.npz && python fem2.py fall-mid-c 16 14 fall-mid-c_2.npz && python fem2.py drift-mid-c 12 12 drift-mid-c_1.npz && python fem2.py drift-mid-c 16 14 drift-mid-c_2.npz",
+   "g05": "python fem2.py graze-mid-a 12 12 graze-mid-a_1.npz && python fem2.py graze-mid-a 16 14 graze-mid-a_2.npz && python fem2.py close-mid-a 12 12 close-mid-a_1.npz && python fem2.py close-mid-a 16 14 close-mid-a_2.npz",
+   "g06": "python fem2.py slide-mid-a 12 12 slide-mid-a_1.npz && python fem2.py slide-mid-a 16 14 slide-mid-a_2.npz && python fem2.py fall-mid-a 12 12 fall-mid-a_1.npz && python fem2.py fall-mid-a 16 14 fall-mid-a_2.npz",
+   "g07": "python fem2.py drift-mid-a 12 12 drift-mid-a_1.npz && python fem2.py drift-mid-a 16 14 drift-mid-a_2.npz && python fem2.py graze-dense-b 12 12 graze-dense-b_1.npz && python fem2.py graze-dense-b 16 14 graze-dense-b_2.npz",
+   "g08": "python fem2.py close-dense-b 12 12 close-dense-b_1.npz && python fem2.py close-dense-b 16 14 close-dense-b_2.npz && python fem2.py slide-dense-b 12 12 slide-dense-b_1.npz && python fem2.py slide-dense-b 16 14 slide-dense-b_2.npz",
+   "g09": "python fem2.py fall-dense-b 12 12 fall-dense-b_1.npz && python fem2.py fall-dense-b 16 14 fall-dense-b_2.npz && python fem2.py drift-dense-b 12 12 drift-dense-b_1.npz && python fem2.py drift-dense-b 16 14 drift-dense-b_2.npz",
+   "g10": "python fem2.py graze-dense-c 12 12 graze-dense-c_1.npz && python fem2.py graze-dense-c 16 14 graze-dense-c_2.npz && python fem2.py close-dense-c 12 12 close-dense-c_1.npz && python fem2.py close-dense-c 16 14 close-dense-c_2.npz",
+   "g11": "python fem2.py slide-dense-c 12 12 slide-dense-c_1.npz && python fem2.py slide-dense-c 16 14 slide-dense-c_2.npz && python fem2.py fall-dense-c 12 12 fall-dense-c_1.npz && python fem2.py fall-dense-c 16 14 fall-dense-c_2.npz",
+   "g12": "python fem2.py drift-dense-c 12 12 drift-dense-c_1.npz && python fem2.py drift-dense-c 16 14 drift-dense-c_2.npz && python fem2.py graze-dense-a 12 12 graze-dense-a_1.npz && python fem2.py graze-dense-a 16 14 graze-dense-a_2.npz",
+   "g13": "python fem2.py close-dense-a 12 12 close-dense-a_1.npz && python fem2.py close-dense-a 16 14 close-dense-a_2.npz && python fem2.py slide-dense-a 12 12 slide-dense-a_1.npz && python fem2.py slide-dense-a 16 14 slide-dense-a_2.npz",
+   "g14": "python fem2.py fall-dense-a 12 12 fall-dense-a_1.npz && python fem2.py fall-dense-a 16 14 fall-dense-a_2.npz && python fem2.py drift-dense-a 12 12 drift-dense-a_1.npz && python fem2.py drift-dense-a 16 14 drift-dense-a_2.npz",
+   "g15": "python fem2.py graze-thin-b 12 12 graze-thin-b_1.npz && python fem2.py graze-thin-b 16 14 graze-thin-b_2.npz && python fem2.py close-thin-b 12 12 close-thin-b_1.npz && python fem2.py close-thin-b 16 14 close-thin-b_2.npz",
+   "g16": "python fem2.py slide-thin-b 12 12 slide-thin-b_1.npz && python fem2.py slide-thin-b 16 14 slide-thin-b_2.npz && python fem2.py fall-thin-b 12 12 fall-thin-b_1.npz && python fem2.py fall-thin-b 16 14 fall-thin-b_2.npz",
+   "g17": "python fem2.py drift-thin-b 12 12 drift-thin-b_1.npz && python fem2.py drift-thin-b 16 14 drift-thin-b_2.npz && python fem2.py graze-thin-c 12 12 graze-thin-c_1.npz && python fem2.py graze-thin-c 16 14 graze-thin-c_2.npz",
+   "g18": "python fem2.py close-thin-c 12 12 close-thin-c_1.npz && python fem2.py close-thin-c 16 14 close-thin-c_2.npz && python fem2.py slide-thin-c 12 12 slide-thin-c_1.npz && python fem2.py slide-thin-c 16 14 slide-thin-c_2.npz",
+   "g19": "python fem2.py fall-thin-c 12 12 fall-thin-c_1.npz && python fem2.py fall-thin-c 16 14 fall-thin-c_2.npz && python fem2.py drift-thin-c 12 12 drift-thin-c_1.npz && python fem2.py drift-thin-c 16 14 drift-thin-c_2.npz",
+   "g20": "python fem2.py graze-thin-a 12 12 graze-thin-a_1.npz && python fem2.py graze-thin-a 16 14 graze-thin-a_2.npz && python fem2.py close-thin-a 12 12 close-thin-a_1.npz && python fem2.py close-thin-a 16 14 close-thin-a_2.npz",
+   "g21": "python fem2.py slide-thin-a 12 12 slide-thin-a_1.npz && python fem2.py slide-thin-a 16 14 slide-thin-a_2.npz && python fem2.py fall-thin-a 12 12 fall-thin-a_1.npz && python fem2.py fall-thin-a 16 14 fall-thin-a_2.npz",
+   "g22": "python fem2.py drift-thin-a 12 12 drift-thin-a_1.npz && python fem2.py drift-thin-a 16 14 drift-thin-a_2.npz"
+  },
+  "files": [
+   "fem.py",
+   "fem2.py",
+   "scenes.py",
+   "scenes2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "eb2e0c016017bddee12c01aa6ed74199f65169ad2e3bf94404cd8bffb2b47739",
+   "seat_commit": "7fdf4d45441a7d40fa6f8b1d16b364d70918f77c",
+   "committed": "2026-12-28T00:07:07+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
