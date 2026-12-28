@@ -1,0 +1,15 @@
+frb100
+frb1000
+frp100
+frp1000
+lea100
+lea1000
+wa05100
+wa051000
+mov100
+mov1000
+two100
+two1000
+st2100
+st21000
+hi1

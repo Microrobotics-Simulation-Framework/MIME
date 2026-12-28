@@ -1,0 +1,15 @@
+frb100	python swp.py scene=frb rho=100 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+frb1000	python swp.py scene=frb rho=1000 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+frp100	python swp.py scene=frp rho=100 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+frp1000	python swp.py scene=frp rho=1000 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+lea100	python swp.py scene=lea rho=100 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+lea1000	python swp.py scene=lea rho=1000 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+wa05100	python swp.py scene=wa05 rho=100 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+wa051000	python swp.py scene=wa05 rho=1000 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+mov100	python swp.py scene=mov rho=100 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+mov1000	python swp.py scene=mov rho=1000 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+two100	python swp.py scene=two rho=100 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+two1000	python swp.py scene=two rho=1000 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+st2100	python swp.py scene=st2 rho=100 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+st21000	python swp.py scene=st2 rho=1000 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
+hi1	python swp.py scene=frb,lea rho=5000 dt=.05 wit=1 p=q16,q12,q4,q3,e.1,e.01
