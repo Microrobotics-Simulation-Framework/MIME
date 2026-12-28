@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-28T12:28:02+00:00, committed before the probe ran: diag probe r7m3d-j, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r7m3d-j1": "python run.py tilted-0.001-a wob4.json steps=3 ratio=1e10 V=0,0,0,1.7,2.3,-.9 load=0,0,0,0,0,0",
+   "r7m3d-j2": "python run.py tilted-100-b tl2.json steps=2",
+   "r7m3d-j3": "python run.py tilted-100-b tl3.json steps=1 ntet=3",
+   "r7m3d-j4": "python run.py free-100-b free100.json T=.6 start=soft push=1 ratio=2",
+   "r7m3d-j5": "python run.py free-10-b free10.json T=.6 start=soft push=1 ratio=2"
+  },
+  "files": [
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3a2196213fb775eb12c07182f821e4d1a22eca7e50bac21edefa735256f3699c",
+   "seat_commit": "31f584320f7d987495f9e1be3a249b6420d72e1b",
+   "committed": "2026-12-28T12:27:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
