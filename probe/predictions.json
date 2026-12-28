@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-28T18:05:49+00:00, committed before the probe ran: diag probe r7ac3-1, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t1": "for s in 500034 553872 971161; do python truth.py fresh-press-$s; done",
+   "t2": "for s in 553872 971161 500034; do python truth.py fresh-block-$s; done",
+   "t3": "for s in 553872 971161 500034; do python truth.py fresh-sheet-$s; done",
+   "t4": "for s in 553872 971161 500034; do python truth.py fresh-bent-$s; done",
+   "t5": "for s in 553872 971161 500034; do python truth.py fresh-slanted-$s - shell; done",
+   "t6": "for s in two-100-10-0.1-0 two-100-10-0.01-0 two-100-10-0.1-10000; do python truth.py $s; done",
+   "t7": "for s in press-100-0.01-0 sheet-100-0.1-0-0.01-0 sheet-100-0.1-3.0-0.01-0; do python truth.py $s; done",
+   "t8": "for s in tfloor-100-0-0.35-0.1-0 tfloor-100-0.1-0.1-0.1-0 tfloor-100-0-0.35-0.5-0; do python truth.py $s y low; done",
+   "t9": "for s in floor-100-0.1-0 side-100-0.1-0 side-100-0.5-0; do python truth.py $s; done",
+   "t10": "for s in curl-100-0.1-0.9-0 curl-100-0.1-0.6-0; do python truth.py $s; done",
+   "t11": "for s in rplate-0.1-0.03-0 rplate-0.1-0.3-0; do python truth.py $s; done; for s in carried-0 carried-10000; do python truth.py $s -; done",
+   "t12": "python truth.py cant-1-10000 - shell; python truth.py rtilt-10000 - shell",
+   "c1": "for s in fresh-slanted-553872 fresh-block-553872 fresh-block-971161 fresh-block-500034; do python -W ignore soft3.py $s; done",
+   "c1d": "for s in fresh-slanted-971161 fresh-slanted-500034; do python -W ignore soft3m.py $s; done",
+   "c2": "python -W ignore soft3.py fresh-press-553872 pl=.75",
+   "c3": "python -W ignore soft3.py fresh-press-971161 pl=.75",
+   "c4": "for s in 553872 971161 500034; do python -W ignore soft3.py fresh-sheet-$s; done",
+   "c5": "for s in 553872 971161 500034; do python -W ignore soft3.py fresh-bent-$s; done"
+  },
+  "files": [
+   "cost.py",
+   "kern.py",
+   "scene3.py",
+   "soft3.py",
+   "soft3m.py",
+   "softfe.py",
+   "softscene.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "CARD1.md",
+   "sha256": "0454e2442a5e0c7e42511c365ff1b6ece64756d7f43d6cfac0b32bbe7e47980f",
+   "seat_commit": "a31f83c9a896eacb8306c060516b0d63ad1f32f1",
+   "committed": "2026-12-28T18:05:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
