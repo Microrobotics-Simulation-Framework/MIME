@@ -1,0 +1,37 @@
+{
+ "written": "2026-12-28T06:31:08+00:00, committed before the probe ran: diag probe r6b2c-c1, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "x4": "python run.py march out.json mid 10 4 4 4 4",
+   "xd3": "python run.py march out.json dense 10 3 4 4 4"
+  },
+  "files": [
+   "form.py",
+   "kern.cpp",
+   "run.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "36836a371bf7ba251c058403c99d9cd21719a9470ab582482a0b535b5f75dac2",
+   "seat_commit": "bdab25aaba5c9abec85abd67c9473fbf32f1d083",
+   "committed": "2026-12-28T06:30:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
