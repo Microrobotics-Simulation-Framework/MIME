@@ -1,0 +1,42 @@
+[
+ {
+  "path": "carry.py",
+  "sha256_local": "90842f6d7913440058be5e4a4ea2f750b357da3b2983edf8a4c360fd58dde3a2",
+  "sha256_copied": "90842f6d7913440058be5e4a4ea2f750b357da3b2983edf8a4c360fd58dde3a2"
+ },
+ {
+  "path": "geom.py",
+  "sha256_local": "18388602fd84d8e0ee1dd7e8d0571d704f0132d192a9ea4809fb6e896732bdf9",
+  "sha256_copied": "18388602fd84d8e0ee1dd7e8d0571d704f0132d192a9ea4809fb6e896732bdf9"
+ },
+ {
+  "path": "laws.py",
+  "sha256_local": "ee544291b9989cc345aa0d43e82f5bd14b22e61c3d54185eb7316250141e2ab8",
+  "sha256_copied": "ee544291b9989cc345aa0d43e82f5bd14b22e61c3d54185eb7316250141e2ab8"
+ },
+ {
+  "path": "leanb.py",
+  "sha256_local": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4",
+  "sha256_copied": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4"
+ },
+ {
+  "path": "march.py",
+  "sha256_local": "967c6a4ed84b6b071479aa44a3ba04063833e5144f3569480ba501b239fcf1a2",
+  "sha256_copied": "967c6a4ed84b6b071479aa44a3ba04063833e5144f3569480ba501b239fcf1a2"
+ },
+ {
+  "path": "mform_r6uni.py",
+  "sha256_local": "c547d02986d3cbf02dbb90ae8a77ae4ca3b32aa3825ff5daccfe84fda87926e7",
+  "sha256_copied": "c547d02986d3cbf02dbb90ae8a77ae4ca3b32aa3825ff5daccfe84fda87926e7"
+ },
+ {
+  "path": "runs.py",
+  "sha256_local": "656528b960610d162181fcb26533da148b35b93500612e3eff5fe439d939d62d",
+  "sha256_copied": "656528b960610d162181fcb26533da148b35b93500612e3eff5fe439d939d62d"
+ },
+ {
+  "path": "unik.py",
+  "sha256_local": "b81f9bcb10dc3463303b8e5061bc1e825f0b830b37307c734edd62a34d3b0b6f",
+  "sha256_copied": "b81f9bcb10dc3463303b8e5061bc1e825f0b830b37307c734edd62a34d3b0b6f"
+ }
+]
