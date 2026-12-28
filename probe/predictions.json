@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-28T00:33:15+00:00, committed before the probe ran: diag probe r6win-h, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "mstmb": "python run.py out/r.json do=march steps=6 scene=straight-mid-b org=-.43,-.37,-.31 kinds=B:1.5 m=2",
+   "mstmc": "python run.py out/r.json do=march steps=6 scene=straight-mid-b org=-.43,-.37,-.31 kinds=C:1.5 m=2",
+   "mtumb": "python run.py out/r.json do=march steps=6 scene=turned-mid-b org=-.43,-.37,-.31 kinds=B:1.5 m=2",
+   "mtumc": "python run.py out/r.json do=march steps=6 scene=turned-mid-b org=-.43,-.37,-.31 kinds=C:1.5 m=2",
+   "mstdb": "python run.py out/r.json do=march steps=6 scene=straight-dense-c org=-.43,-.37,-.31 kinds=B:1.5 m=2",
+   "mstdc": "python run.py out/r.json do=march steps=6 scene=straight-dense-c org=-.43,-.37,-.31 kinds=C:1.5 m=2",
+   "msldb": "python run.py out/r.json do=march steps=6 scene=slant-dense-c org=-.43,-.37,-.31 kinds=B:1.5 m=2",
+   "msldc": "python run.py out/r.json do=march steps=6 scene=slant-dense-c org=-.43,-.37,-.31 kinds=C:1.5 m=2",
+   "slz": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1.5 m=2 k2=0 solvers=G,Gf",
+   "stz": "python itr.py out/r.json scene=turned-mid-b org=-.43,-.37,-.31 kind=B:1.5 m=2 k2=0 solvers=G,Gf",
+   "szh5": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1 m=1 k2=0 h=.5 solvers=Gf",
+   "sld": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1.5 m=2 k2=10000 solvers=G,Gf",
+   "std": "python itr.py out/r.json scene=turned-mid-b org=-.43,-.37,-.31 kind=B:1.5 m=2 k2=10000 solvers=G,Gf",
+   "sdh5": "python itr.py out/r.json scene=straight-mid-b org=-.43,-.37,-.31 kind=B:1 m=1 k2=10000 h=.5 solvers=Gf"
+  },
+  "files": [
+   "itr.py",
+   "kern.py",
+   "run.py",
+   "scenes.py",
+   "sol.py",
+   "win3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4",
+   "OPENBLAS_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "23920411994be1d029460a3126ff49cd243caa6a95c379ea4c4dc2a19bfb427d",
+   "seat_commit": "e252328c6303be8e1757f1a2f949227d72d8b569",
+   "committed": "2026-12-28T00:33:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
