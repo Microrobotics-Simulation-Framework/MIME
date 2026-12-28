@@ -1,0 +1,9 @@
+f4a	for s in tfloor-100-0.1-0.1-0.1-0 floor-100-0.1-0; do python -W ignore run.py $s fade=.4; done
+f4b	python -W ignore run.py two-100-10-0.01-0 fade=.4
+f4c	for s in ghost-100-0-0.1 sheet-100-0.1-3.0-0.01-0; do python -W ignore run.py $s fade=.4; done
+f25a	for s in tfloor-100-0.1-0.1-0.1-0 floor-100-0.1-0; do python -W ignore run.py $s fade=.25; done
+f25b	python -W ignore run.py two-100-10-0.01-0 fade=.25
+f25c	for s in ghost-100-0-0.1 sheet-100-0.1-3.0-0.01-0; do python -W ignore run.py $s fade=.25; done
+f15a	for s in tfloor-100-0.1-0.1-0.1-0 floor-100-0.1-0; do python -W ignore run.py $s fade=.15; done
+f15b	python -W ignore run.py two-100-10-0.01-0 fade=.15
+f15c	for s in ghost-100-0-0.1 sheet-100-0.1-3.0-0.01-0; do python -W ignore run.py $s fade=.15; done
