@@ -1,0 +1,16 @@
+r6atd_w1
+r6atd_w2
+r6atd_w3
+r6atd_w4
+r6atd_g1d
+r6atd_g2d
+r6atd_g3d
+r6atd_g1b
+r6atd_g2b
+r6atd_g3b
+r6atd_g4d
+r6atd_g4b
+r6atd_i0
+r6atd_i1
+r6atd_i2
+r6atd_i3
