@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-28T22:45:53+00:00, committed before the probe ran: diag probe r7scc-r1, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "close": "python sref.py out/close_a.npz scene=close m=1 & python sref.py out/close_b.npz scene=close m=2 & python sref.py out/close_c.npz scene=close m=2 h=.25 p=5 eps=.005 & wait",
+   "touch": "python sref.py out/touch_a.npz scene=touch m=1 & python sref.py out/touch_b.npz scene=touch m=2 low=3e-3 & python sref.py out/touch_c.npz scene=touch m=2 h=.25 p=5 eps=.005 & wait",
+   "open": "python sref.py out/open_a.npz scene=open m=1 & python sref.py out/open_b.npz scene=open m=2 & python sref.py out/open_c.npz scene=open m=2 h=.25 p=5 eps=.005 & wait",
+   "pass": "python sref.py out/pass_a.npz scene=pass m=1 & python sref.py out/pass_b.npz scene=pass m=2 & python sref.py out/pass_c.npz scene=pass m=2 h=.25 p=5 eps=.005 & wait",
+   "spin": "python sref.py out/spin_a.npz scene=spin m=1 & python sref.py out/spin_b.npz scene=spin m=2 & python sref.py out/spin_c.npz scene=spin m=2 h=.25 p=5 eps=.005 & wait"
+  },
+  "files": [
+   "cs.py",
+   "fem.py",
+   "shape.py",
+   "sref.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c062d5449e7aa168784b536f41e3a8e5e5da3de997b8886ac80e68cf26eb47ad",
+   "seat_commit": "3afde70b9ea156590009b31d6e5d4d5a4d9903f4",
+   "committed": "2026-12-28T22:45:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
