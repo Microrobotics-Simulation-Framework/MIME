@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-28T00:21:58+00:00, committed before the probe ran: diag probe r6arc-1a, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t0": "ARC_TURN=0 python -W ignore arcrun.py mform_r6arc 1 .37 .21 out.jsonl lens_16"
+  },
+  "files": [
+   "arcrun.py",
+   "arcsc.py",
+   "dbg.py",
+   "dq.py",
+   "facebase.py",
+   "geom.py",
+   "iface.py",
+   "look.py",
+   "mform_r6arc.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mlook.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "sq.py",
+   "t_conv.py",
+   "where.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7d72e99f9b7e31261483033d69cdeecf866951d99a96caf6d4e63f3865e21fd8",
+   "seat_commit": "27d9cf382ab27bc54bcf0e6e28e1a0bf229f39d9",
+   "committed": "2026-12-28T00:21:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
