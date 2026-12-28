@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-28T17:38:07+00:00, committed before the probe ran: diag probe r7sim-5, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "pfrp": "python sw.py scene=frp rho=100,1000 dt=.05,.025 v=old,plain,nat0",
+   "ptwo": "python sw.py scene=two rho=100,1000 dt=.05,.025 v=old,plain,nat0",
+   "pspb": "python sw.py scene=spb rho=100,1000 dt=.05,.025 v=old,plain,nat0",
+   "pwa05": "python sw.py scene=wa05 rho=100,1000 dt=.05,.025 v=old,plain,nat0",
+   "pfrph100": "python sw.py scene=frp rho=100 dt=.05,.025 h=.5 v=old,plain,nat0",
+   "pfrph1000": "python sw.py scene=frp rho=1000 dt=.05,.025 h=.5 v=old,plain,nat0"
+  },
+  "files": [
+   "leanb.py",
+   "pull.py",
+   "rul.py",
+   "scenes.py",
+   "sw.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a0b88638d6af5b76b459c24f7744d9715b5bbeb7be466d5d85a2f2a039c6c541",
+   "seat_commit": "188152ea0dfbe0e8283816676bc11ed8da11eb31",
+   "committed": "2026-12-28T17:38:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
