@@ -1,0 +1,74 @@
+{
+ "written": "2026-12-28T03:56:42+00:00, committed before the probe ran: diag probe r6mv4-c1, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6mv4-c101": "python carry.py straight-dense-b 1 2 4 4 straight-dense-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c102": "python carry.py straight-dense-b 1 2 4 3 straight-dense-b-n3.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c103": "python carry.py slant-dense-b 1 2 4 3 slant-dense-b-n3.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c104": "python carry.py slant-dense-b 1 2 4 4 slant-dense-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c105": "python carry.py straight-mid-b 1 2 4 4 straight-mid-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c106": "python carry.py slant-mid-b 1 2 4 4 slant-mid-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c107": "python carry.py turning-mid-b 1 2 4 4 turning-mid-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c108": "python rest.py f4.json 1 3 4 'dict(tensor=2,gs=2,reach=3.,inward=True)' level slant plate near",
+   "r6mv4-c109": "python rest.py f7.json 1 3 7 'dict(tensor=2,gs=2,reach=3.,inward=True)' level slant plate near",
+   "r6mv4-c110": "python rest.py f9.json 1 3 9 'dict(tensor=2,gs=2,reach=3.,inward=True)' near",
+   "r6mv4-c111": "python rest.py ft.json 1 3 4 'dict(gs=2,reach=3.,inward=True)' tilted plate2",
+   "r6mv4-c112": "python carry.py straight-thin-b 1 2 4 4 straight-thin-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c113": "python carry.py turning-thin-b 1 2 4 4 turning-thin-b.npz ap 0 3 0,0,0 'dict(tensor=2,gs=2,inward=True)'",
+   "r6mv4-c114": "python bref.py b95.json 8 5 near"
+  },
+  "files": [
+   "bi.py",
+   "bref.py",
+   "carry.py",
+   "dist.py",
+   "fast.py",
+   "lean.py",
+   "poses.py",
+   "quad.py",
+   "rest.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "92814ebeea0f79baf8e0f96a4a52d9a1ba3257c713b58c79d5c530a7215ae097",
+   "seat_commit": "f0f8031aa2e0878b3d2a9d3fdf5f209f6b1a270c",
+   "committed": "2026-12-28T03:56:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
