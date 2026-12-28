@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-28T02:57:41+00:00, committed before the probe ran: diag probe r6atl-k, 18 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6atl_k0box": "python -W ignore brk.py o.jsonl knob box_.03",
+   "r6atl_k4box": "python -W ignore brk.py o.jsonl knobstep box_.03 1e4",
+   "r6atl_k0lyi": "python -W ignore brk.py o.jsonl knob lying_.01",
+   "r6atl_k4lyi": "python -W ignore brk.py o.jsonl knobstep lying_.01 1e4",
+   "r6atl_k0cro": "python -W ignore brk.py o.jsonl knob crosst_.05",
+   "r6atl_k4cro": "python -W ignore brk.py o.jsonl knobstep crosst_.05 1e4",
+   "r6atl_k0sti": "python -W ignore brk.py o.jsonl knob stick_.03",
+   "r6atl_k4sti": "python -W ignore brk.py o.jsonl knobstep stick_.03 1e4",
+   "r6atl_k0jam": "python -W ignore brk.py o.jsonl knob jam_.01",
+   "r6atl_k4jam": "python -W ignore brk.py o.jsonl knobstep jam_.01 1e4",
+   "r6atl_shbox": "python -W ignore brk.py o.jsonl shift box_.03 1e4",
+   "r6atl_shlyi": "python -W ignore brk.py o.jsonl shift lying_.03 1e4",
+   "r6atl_shcro": "python -W ignore brk.py o.jsonl shift crosst_.05 1e4",
+   "r6atl_shgon": "python -W ignore brk.py o.jsonl shift gon_.1_40 1e4",
+   "r6atl_shbo0": "python -W ignore brk.py o.jsonl shift box_.01,lying_.01 0",
+   "r6atl_libox": "python -W ignore brk.py o.jsonl list box_.03",
+   "r6atl_licro": "python -W ignore brk.py o.jsonl list crosst_.05",
+   "r6atl_linee": "python -W ignore brk.py o.jsonl list needle_.3"
+  },
+  "files": [
+   "atl.py",
+   "brk.py",
+   "iface.py",
+   "leanb.py",
+   "mar.py",
+   "mref.py",
+   "mscene.py",
+   "sc.py",
+   "tru.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ca0448b0356dc2fa3fbf86355ba9189f2f369db82d3f45e7969c4aab4c6bea27",
+   "seat_commit": "e08f925d4ae54c10571cc000f349e9747d825a87",
+   "committed": "2026-12-28T02:50:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
