@@ -1,0 +1,93 @@
+{
+ "written": "2026-12-28T00:45:30+00:00, committed before the probe ran: diag probe r6mt3-c, 22 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "s100": "python -W ignore mjudge.py mform_r6mt3 1 .37 .21 out.jsonl S1_disc_flat S4_bar_flat S7_pair_closed T1c_free_1 T2v_free_p05 T3v_p2_gap_p3 T3v_p2_gap_p01 T5v_lies_p2 T7v_bent_free M_1e-2 M_1e1 M_1e6 P1_gap_1e5 Q1_slot_p05 J1_soft_stiff J4_squeezed_stiff C2_corner K2_box_gap_p1 K1_disc_gap_p001",
+   "s101": "python -W ignore mjudge.py mform_r6mt3 1 .37 .21 out.jsonl S2_disc_corner S5_bent_flat S8_bar_resists T2v_free_p2 T2c_free_p05 T3v_p2_gap_p1 T4v_p05_gap_p03 T5c_lies_p05 T7v_bent_gap_p03 M_1e-1 M_1e2 P1_gap_1e1 P2_lies Q2_disc_wall J2_soft_rigid J5_stands_on_wall C3_gap_p01 K1_disc_gap_p01 K2_box_gap_p001",
+   "s102": "python -W ignore mjudge.py mform_r6mt3 1 .37 .21 out.jsonl S3_disc_inward S6_bent_inward T1v_free_1 T2c_free_p2 T2c_closed_p05 T3v_p2_gap_p03 T4c_p05_gap_p1 T6v_edge_p2 T7c_bent_gap_p1 M_1e0 M_1e4 P1_gap_1e3 Q1_slot_p3 Q3_soft_wall J3_soft_porous C1_flat K1_disc_gap_p1 K2_box_gap_p01",
+   "s110": "python -W ignore mjudge.py mform_r6mt3 1 .07 .63 out.jsonl S1_disc_flat S4_bar_flat S7_pair_closed T1c_free_1 T2v_free_p05 T3v_p2_gap_p3 T3v_p2_gap_p01 T5v_lies_p2 T7v_bent_free M_1e-2 M_1e1 M_1e6 P1_gap_1e5 Q1_slot_p05 J1_soft_stiff J4_squeezed_stiff C2_corner K2_box_gap_p1 K1_disc_gap_p001",
+   "s111": "python -W ignore mjudge.py mform_r6mt3 1 .07 .63 out.jsonl S2_disc_corner S5_bent_flat S8_bar_resists T2v_free_p2 T2c_free_p05 T3v_p2_gap_p1 T4v_p05_gap_p03 T5c_lies_p05 T7v_bent_gap_p03 M_1e-1 M_1e2 P1_gap_1e1 P2_lies Q2_disc_wall J2_soft_rigid J5_stands_on_wall C3_gap_p01 K1_disc_gap_p01 K2_box_gap_p001",
+   "s112": "python -W ignore mjudge.py mform_r6mt3 1 .07 .63 out.jsonl S3_disc_inward S6_bent_inward T1v_free_1 T2c_free_p2 T2c_closed_p05 T3v_p2_gap_p03 T4c_p05_gap_p1 T6v_edge_p2 T7c_bent_gap_p1 M_1e0 M_1e4 P1_gap_1e3 Q1_slot_p3 Q3_soft_wall J3_soft_porous C1_flat K1_disc_gap_p1 K2_box_gap_p01",
+   "w1": "python -W ignore mjudge.py mform_r6mt3 1 .37 .21 out.jsonl fresh:11:M_low fresh:11:M_mid fresh:11:M_high fresh:12:M_low fresh:12:M_mid fresh:12:M_high fresh:13:M_low fresh:13:M_mid fresh:13:M_high fresh:14:M_low fresh:14:M_mid fresh:14:M_high fresh:15:M_low fresh:15:M_mid fresh:15:M_high fresh:16:M_low fresh:16:M_mid fresh:16:M_high",
+   "s500": "python -W ignore mjudge.py mform_r6mt3 .5 .37 .21 out.jsonl S1_disc_flat S8_bar_resists T2c_closed_p05 T5v_lies_p2 M_1e-1 P1_gap_1e3 J1_soft_stiff C3_gap_p01",
+   "s501": "python -W ignore mjudge.py mform_r6mt3 .5 .37 .21 out.jsonl S2_disc_corner T1v_free_1 T3v_p2_gap_p3 T5c_lies_p05 M_1e0 P1_gap_1e5 J2_soft_rigid K1_disc_gap_p1",
+   "s502": "python -W ignore mjudge.py mform_r6mt3 .5 .37 .21 out.jsonl S3_disc_inward T1c_free_1 T3v_p2_gap_p1 T6v_edge_p2 M_1e1 P2_lies J3_soft_porous K2_box_gap_p1",
+   "s503": "python -W ignore mjudge.py mform_r6mt3 .5 .37 .21 out.jsonl S4_bar_flat T2v_free_p2 T3v_p2_gap_p03 T7v_bent_free M_1e2 Q1_slot_p3 J4_squeezed_stiff K1_disc_gap_p01",
+   "s504": "python -W ignore mjudge.py mform_r6mt3 .5 .37 .21 out.jsonl S5_bent_flat T2c_free_p2 T3v_p2_gap_p01 T7v_bent_gap_p03 M_1e4 Q1_slot_p05 J5_stands_on_wall K2_box_gap_p01",
+   "s505": "python -W ignore mjudge.py mform_r6mt3 .5 .37 .21 out.jsonl S6_bent_inward T2v_free_p05 T4v_p05_gap_p03 T7c_bent_gap_p1 M_1e6 Q2_disc_wall C1_flat K1_disc_gap_p001",
+   "s506": "python -W ignore mjudge.py mform_r6mt3 .5 .37 .21 out.jsonl S7_pair_closed T2c_free_p05 T4c_p05_gap_p1 M_1e-2 P1_gap_1e1 Q3_soft_wall C2_corner K2_box_gap_p001",
+   "s510": "python -W ignore mjudge.py mform_r6mt3 .5 .07 .63 out.jsonl S1_disc_flat S8_bar_resists T2c_closed_p05 T5v_lies_p2 M_1e-1 P1_gap_1e3 J1_soft_stiff C3_gap_p01",
+   "s511": "python -W ignore mjudge.py mform_r6mt3 .5 .07 .63 out.jsonl S2_disc_corner T1v_free_1 T3v_p2_gap_p3 T5c_lies_p05 M_1e0 P1_gap_1e5 J2_soft_rigid K1_disc_gap_p1",
+   "s512": "python -W ignore mjudge.py mform_r6mt3 .5 .07 .63 out.jsonl S3_disc_inward T1c_free_1 T3v_p2_gap_p1 T6v_edge_p2 M_1e1 P2_lies J3_soft_porous K2_box_gap_p1",
+   "s513": "python -W ignore mjudge.py mform_r6mt3 .5 .07 .63 out.jsonl S4_bar_flat T2v_free_p2 T3v_p2_gap_p03 T7v_bent_free M_1e2 Q1_slot_p3 J4_squeezed_stiff K1_disc_gap_p01",
+   "s514": "python -W ignore mjudge.py mform_r6mt3 .5 .07 .63 out.jsonl S5_bent_flat T2c_free_p2 T3v_p2_gap_p01 T7v_bent_gap_p03 M_1e4 Q1_slot_p05 J5_stands_on_wall K2_box_gap_p01",
+   "s515": "python -W ignore mjudge.py mform_r6mt3 .5 .07 .63 out.jsonl S6_bent_inward T2v_free_p05 T4v_p05_gap_p03 T7c_bent_gap_p1 M_1e6 Q2_disc_wall C1_flat K1_disc_gap_p001",
+   "s516": "python -W ignore mjudge.py mform_r6mt3 .5 .07 .63 out.jsonl S7_pair_closed T2c_free_p05 T4c_p05_gap_p1 M_1e-2 P1_gap_1e1 Q3_soft_wall C2_corner K2_box_gap_p001",
+   "w5": "python -W ignore mjudge.py mform_r6mt3 .5 .37 .21 out.jsonl fresh:11:M_low fresh:11:M_mid fresh:11:M_high fresh:12:M_low fresh:12:M_mid fresh:12:M_high fresh:13:M_low fresh:13:M_mid fresh:13:M_high fresh:14:M_low fresh:14:M_mid fresh:14:M_high fresh:15:M_low fresh:15:M_mid fresh:15:M_high fresh:16:M_low fresh:16:M_mid fresh:16:M_high"
+  },
+  "files": [
+   "dbg.py",
+   "dq.py",
+   "facebase.py",
+   "geom.py",
+   "iface.py",
+   "look.py",
+   "mform_r6mt3.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mlook.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "prof.py",
+   "sq.py",
+   "steps.py",
+   "t_conv.py",
+   "where.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5eb5454c70ebf3541d56c4e8473ef50306fc131143570d6a6604db5a6a056fa3",
+   "seat_commit": "6a77fab89015220caf0e7d7b34d2b04e9199f5a4",
+   "committed": "2026-12-28T00:44:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
