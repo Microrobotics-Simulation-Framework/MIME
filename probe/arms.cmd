@@ -1,0 +1,12 @@
+b_p1_1000	python run.py dense 1.6 .8 .1 0 1000 one,sh1,shl4,shcl1,lean 1.5
+b_p1_24000	python run.py dense 1.6 .8 .1 0 24000 one,sh1,shl4,shcl1,lean 1.5
+b_p5_1000	python run.py dense 1.6 .8 .5 0 1000 one,sh1,shl4,shcl1,lean 1.5
+b_p5_24000	python run.py dense 1.6 .8 .5 0 24000 one,sh1,shl4,shcl1,lean 1.5
+b_al_1000	python run.py dense 1.6 .8 none 0 1000 one,sh1,shl4,shcl1,lean 1.5
+b_al_24000	python run.py dense 1.6 .8 none 0 24000 one,sh1,shl4,shcl1,lean 1.5
+p05_p1_1000	python run.py dense 1.8 .05 .1 0 1000 one,sh1,shl4,shcl1,lean 1.5
+p05_p1_24000	python run.py dense 1.8 .05 .1 0 24000 one,sh1,shl4,shcl1,lean 1.5
+bt_p1_1000	python run.py dense 1.6 .8 .1 .3 1000 one,sh1,shl4,shcl1,lean 1.5
+bt_p1_24000	python run.py dense 1.6 .8 .1 .3 24000 one,sh1,shl4,shcl1,lean 1.5
+sh_rest	python run.py shift 1.6 .8 .1 .1 0 one,sh1,shl 1.2
+sh_dense	python run.py shift 1.6 .8 .1 .1 24000 one,sh1,shl4 1.5
