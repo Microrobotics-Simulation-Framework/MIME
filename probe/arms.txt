@@ -1,0 +1,17 @@
+rest0
+rest1
+rest2
+flap2_2_r7
+flap2_2_r5
+flap2_2_L2
+flap2_2_x2
+flap2_100_r7
+flap2_100_r5
+flap2_100_L2
+flap2_100_x2
+flap2_1000_r7
+flap2_1000_r5
+flap2_1000_L2
+flap2_1000_x2
+hole_rigid
+hole_soft
