@@ -1,0 +1,15 @@
+sud	python sw.py scene=sud rho=1,10,100,1000 dt=.05,.025
+sof	python sw.py scene=sof rho=1,10,100,1000 dt=.05,.025
+til	python sw.py scene=til rho=1,10,100,1000 dt=.05,.025
+mov	python sw.py scene=mov rho=1,10,100,1000 dt=.05,.025
+spb	python sw.py scene=spb rho=1,10,100,1000 dt=.05,.025
+spd	python sw.py scene=spd rho=1,10,100,1000 dt=.05,.025
+wa2	python sw.py scene=wa2 rho=1,10,100,1000 dt=.05,.025
+wa05	python sw.py scene=wa05 rho=1,10,100,1000 dt=.05,.025
+st2	python sw.py scene=st2 rho=1,10,100,1000 dt=.05,.025
+st05	python sw.py scene=st05 rho=1,10,100,1000 dt=.05,.025
+two	python sw.py scene=two rho=1,10,100,1000 dt=.05,.025
+twf	python sw.py scene=twf rho=1,10,100,1000 dt=.05,.025
+frb	python sw.py scene=frb rho=1,10,100,1000 dt=.05,.025
+frp	python sw.py scene=frp rho=1,10,100,1000 dt=.05,.025
+gra	python sw.py scene=gra rho=1,10,100,1000 dt=.05,.025
