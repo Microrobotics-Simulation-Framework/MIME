@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-28T10:45:30+00:00, committed before the probe ran: diag probe r7sfc-fresh1, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "restS0": "python -W ignore fresh.py rest restS0.json 447222 0:6 ''",
+   "restR0": "python -W ignore fresh.py rest restR0.json 447222 0:6 'rm=1'",
+   "restS1": "python -W ignore fresh.py rest restS1.json 447222 6:12 ''",
+   "restR1": "python -W ignore fresh.py rest restR1.json 447222 6:12 'rm=1'",
+   "restS2": "python -W ignore fresh.py rest restS2.json 447222 12:18 ''",
+   "restR2": "python -W ignore fresh.py rest restR2.json 447222 12:18 'rm=1'",
+   "restS3": "python -W ignore fresh.py rest restS3.json 447222 18:24 ''",
+   "restR3": "python -W ignore fresh.py rest restR3.json 447222 18:24 'rm=1'",
+   "restH0": "python -W ignore fresh.py rest restH0.json 447222 0:3 'h=.5'",
+   "restH1": "python -W ignore fresh.py rest restH1.json 447222 3:6 'h=.5'",
+   "step0a": "python -W ignore fresh.py step step0a.json 447222 0:4 ''",
+   "step0b": "python -W ignore fresh.py step step0b.json 447222 4:8 ''",
+   "step1a": "python -W ignore fresh.py step step1a.json 447223 0:4 ''",
+   "step1b": "python -W ignore fresh.py step step1b.json 447223 4:8 ''",
+   "step2a": "python -W ignore fresh.py step step2a.json 447224 0:4 ''",
+   "step2b": "python -W ignore fresh.py step step2b.json 447224 4:8 ''"
+  },
+  "files": [
+   "bench.py",
+   "cl.py",
+   "encl.py",
+   "fresh.py",
+   "geom.py",
+   "hole.py",
+   "leanb.py",
+   "mar.py",
+   "mform_r6uni.py",
+   "mref.py",
+   "mscene.py",
+   "t0.py",
+   "t_conv.py",
+   "uni.py",
+   "unik.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3f3f7883c9ba9bbd84a5dee80d425e2f79ead1a538665d40f7f4659f88e8a41e",
+   "seat_commit": "8ff2048a2909f39605d3672a388b47b6b86e4a25",
+   "committed": "2026-12-28T10:45:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
