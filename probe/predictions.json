@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-28T00:26:34+00:00, committed before the probe ran: diag probe r6rf2-7, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "rt1": "python tmac2.py facem-mid-b1 1 12 1 rt1.npz",
+   "rt2": "python tmac2.py facem-mid-b1 2 24 1 rt2.npz",
+   "rt3": "python tmac2.py facem-mid-b1 3 36 1 rt3.npz",
+   "rt2b": "python tmac2.py facem-mid-b1 3 24 1 rt2b.npz",
+   "rf16": "python fem2.py facem-mid-b1 16 12 rf16.npz",
+   "rf24": "python fem2.py facem-mid-b1 24 12 rf24.npz",
+   "rf24b": "python fem2.py facem-mid-b1 24 16 rf24b.npz",
+   "rf30": "python fem2.py facem-mid-b1 30 10 rf30.npz"
+  },
+  "files": [
+   "fem.py",
+   "fem2.py",
+   "scenes.py",
+   "scenes2.py",
+   "tmac2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e289bccc6e3dc0ca1d185faa06e1c530f8af8af2bdead5a7cf4d1e5eb789a66a",
+   "seat_commit": "9d472cca9c98ac3c3bb2ffc0df7cd7bc7c3dd4fa",
+   "committed": "2026-12-28T00:26:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
