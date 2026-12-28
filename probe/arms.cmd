@@ -1,0 +1,4 @@
+h0	python -W ignore scrun.py 0.5 .37,.21 out.jsonl scs:1798468177:V_hull_inward scs:1798468177:H_c_alone_mid scs:1798468177:J_cross scs:1798468177:Q_near fresh:1798468177:T_bent scs:1798468177:G_face scs:1798468177:G_corner scs:1798468177:G_wedge scs:1798468177:G_bridge scs:1798468177:G_on_soft scs:1798468177:G_leans scs:1798468177:G_near scs:1798468177:G_one_near -- mform_sf
+h1	python -W ignore scrun.py 0.5 .37,.21 out.jsonl scs:1798468177:V_tip_inward scs:1798468177:H_v_near scs:1798468177:J_cross_rigid scs:1798468177:Q_thick fresh:1798468177:C_gap -- mform_sf
+h2	python -W ignore scrun.py 0.5 .37,.21 out.jsonl scs:1798468177:V_oval_corner scs:1798468177:H_c_near scs:1798468177:J_tee scs:1798468177:Q_body fresh:1798468177:M_high -- mform_sf
+h3	python -W ignore scrun.py 0.5 .37,.21 out.jsonl scs:1798468177:V_lies scs:1798468177:H_v_lies scs:1798468177:J_sliver scs:1798468177:M_near_a -- mform_sf
