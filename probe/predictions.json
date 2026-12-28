@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-28T11:23:43+00:00, committed before the probe ran: diag probe r7car-12, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "i1": "python flow2.py out.json scene=lea dt=.05 it=1",
+   "i2": "python flow2.py out.json scene=lea dt=.05 it=2",
+   "i3": "python flow2.py out.json scene=lea dt=.05 it=3",
+   "mtil": "python flow2.py out.json scene=til dt=.05 && cp out.json out1.json && python flow2.py out.json scene=til dt=.025 it=4",
+   "ftil": "python frul.py out.json scene=til dt=.05 && cp out.json out1.json && python frul.py out.json scene=til dt=.025",
+   "mwa05": "python flow2.py out.json scene=wa05 dt=.05 && cp out.json out1.json && python flow2.py out.json scene=wa05 dt=.025 it=4",
+   "fwa05": "python frul.py out.json scene=wa05 dt=.05 && cp out.json out1.json && python frul.py out.json scene=wa05 dt=.025",
+   "mst05": "python flow2.py out.json scene=st05 dt=.05 && cp out.json out1.json && python flow2.py out.json scene=st05 dt=.025 it=4",
+   "fst05": "python frul.py out.json scene=st05 dt=.05 && cp out.json out1.json && python frul.py out.json scene=st05 dt=.025",
+   "mfrb": "python flow2.py out.json scene=frb dt=.05 && cp out.json out1.json && python flow2.py out.json scene=frb dt=.025 it=4",
+   "ffrb": "python frul.py out.json scene=frb dt=.05 && cp out.json out1.json && python frul.py out.json scene=frb dt=.025",
+   "mfrp": "python flow2.py out.json scene=frp dt=.05 && cp out.json out1.json && python flow2.py out.json scene=frp dt=.025 it=4",
+   "ffrp": "python frul.py out.json scene=frp dt=.05 && cp out.json out1.json && python frul.py out.json scene=frp dt=.025"
+  },
+  "files": [
+   "carry.py",
+   "flow.py",
+   "flow2.py",
+   "frul.py",
+   "leanb.py",
+   "pull.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "99c6050beac762cd75716465357005ace70921a85413e768f9fd153bf33bb41a",
+   "seat_commit": "3aa74044caa1890cc9f6db06b260ad179fb41355",
+   "committed": "2026-12-28T11:23:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
