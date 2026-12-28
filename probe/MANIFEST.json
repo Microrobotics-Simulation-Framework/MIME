@@ -1,0 +1,17 @@
+[
+ {
+  "path": "anc.py",
+  "sha256_local": "75d5353d958a35a8e8a91cf73f211e9e774229f926d11ebc6a75109390b4f3c2",
+  "sha256_copied": "75d5353d958a35a8e8a91cf73f211e9e774229f926d11ebc6a75109390b4f3c2"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "612db993d43e492385783516d58d6a716b81c3a09db8abc9affb840d8a2cd953",
+  "sha256_copied": "612db993d43e492385783516d58d6a716b81c3a09db8abc9affb840d8a2cd953"
+ },
+ {
+  "path": "slv.py",
+  "sha256_local": "286519bc406cf2d5a50fa8e5bec93b3b547e69f7f9acef43d1f255e52c327d30",
+  "sha256_copied": "286519bc406cf2d5a50fa8e5bec93b3b547e69f7f9acef43d1f255e52c327d30"
+ }
+]
