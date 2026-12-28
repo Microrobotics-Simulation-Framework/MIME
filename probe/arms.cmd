@@ -1,0 +1,2 @@
+t0	python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:H_v_alone_thin scs:1798468177:H_v_near scs:1798468177:J_cross scs:1798468177:J_sliver scs:1798468177:M_near_b scs:1798468177:V_hull_inward scs:1798468177:G_wedge scs:1798468177:G_near fresh:1798468177:T_v_lies -- two
+t1	python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:H_v_lies scs:1798468177:H_pair scs:1798468177:J_on_wall scs:1798468177:J_tee scs:1798468177:M_near_c scs:1798468177:V_on_stiff scs:1798468177:J_squeezed fresh:1798468177:M_high fresh:1798468177:T_v_gap1 -- two
