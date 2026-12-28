@@ -1,0 +1,5 @@
+stp100
+wal100
+mov100
+frb100
+ru1
