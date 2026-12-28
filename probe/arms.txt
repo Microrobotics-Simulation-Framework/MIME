@@ -1,0 +1,15 @@
+gs0
+gs03
+gsx
+gs4
+gb0
+gb03
+gsd
+gst
+one_block
+one_bar
+one_sheet
+one_thin
+shift
+hole
+solver
