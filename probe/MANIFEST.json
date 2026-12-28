@@ -1,0 +1,17 @@
+[
+ {
+  "path": "bi.py",
+  "sha256_local": "fbd1344995c235b845cdd6128fe9b9b23acb9591b2ccb85a0b3baf62809b1af8",
+  "sha256_copied": "fbd1344995c235b845cdd6128fe9b9b23acb9591b2ccb85a0b3baf62809b1af8"
+ },
+ {
+  "path": "bir.py",
+  "sha256_local": "aee93cadbdce5a8a63dbd0cb92379fa9192fbfa97dec3ce0f28beb30b8466fe7",
+  "sha256_copied": "aee93cadbdce5a8a63dbd0cb92379fa9192fbfa97dec3ce0f28beb30b8466fe7"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "b31da3745ab2bad2a927f0d8bb11e6d699ac12c606f603ccf2f038bba714a407",
+  "sha256_copied": "b31da3745ab2bad2a927f0d8bb11e6d699ac12c606f603ccf2f038bba714a407"
+ }
+]
