@@ -1,0 +1,12 @@
+[
+ {
+  "path": "box.py",
+  "sha256_local": "bc0a3e4ed3f0608f17d7721b1106ff6fa3df2802397f25f0c0e6f29a2e3365e5",
+  "sha256_copied": "bc0a3e4ed3f0608f17d7721b1106ff6fa3df2802397f25f0c0e6f29a2e3365e5"
+ },
+ {
+  "path": "sweepbox.py",
+  "sha256_local": "cb01479a5f16c26673fb8d300b3d7bee46d2ec366d72d4e72c3e8b2113e1da6f",
+  "sha256_copied": "cb01479a5f16c26673fb8d300b3d7bee46d2ec366d72d4e72c3e8b2113e1da6f"
+ }
+]
