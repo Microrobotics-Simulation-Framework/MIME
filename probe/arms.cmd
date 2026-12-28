@@ -1,0 +1,12 @@
+r6sca-m2straightdensec	timeout 18000 python scn.py straight-dense-c out || true
+r6sca-m2slantdensec	timeout 18000 python scn.py slant-dense-c out || true
+r6sca-m2straightdenseb	timeout 18000 python scn.py straight-dense-b out || true
+r6sca-m2slantdenseb	timeout 18000 python scn.py slant-dense-b out || true
+r6sca-m2f190330densec	timeout 18000 python scn.py fresh190330-dense-c out || true
+r6sca-m2f190330denseb	timeout 18000 python scn.py fresh190330-dense-b out || true
+r6sca-m2f619202densec	timeout 18000 python scn.py fresh619202-dense-c out || true
+r6sca-m2f619202denseb	timeout 18000 python scn.py fresh619202-dense-b out || true
+r6sca-m2f513190midb	timeout 18000 python scn.py fresh513190-mid-b out || true
+r6sca-m2f542443midb	timeout 18000 python scn.py fresh542443-mid-b out || true
+r6sca-m2f168203thinb	timeout 18000 python scn.py fresh168203-thin-b out || true
+r6sca-m2f348592thinb	timeout 18000 python scn.py fresh348592-thin-b out || true

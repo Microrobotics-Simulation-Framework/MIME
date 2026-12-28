@@ -1,0 +1,12 @@
+r6sca-m2straightdensec
+r6sca-m2slantdensec
+r6sca-m2straightdenseb
+r6sca-m2slantdenseb
+r6sca-m2f190330densec
+r6sca-m2f190330denseb
+r6sca-m2f619202densec
+r6sca-m2f619202denseb
+r6sca-m2f513190midb
+r6sca-m2f542443midb
+r6sca-m2f168203thinb
+r6sca-m2f348592thinb
