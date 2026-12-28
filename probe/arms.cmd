@@ -1,0 +1,14 @@
+sud	python sw3.py scene=sud rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+spd	python sw3.py scene=spd rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+st2	python sw3.py scene=st2 rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+st05	python sw3.py scene=st05 rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+str	python sw3.py scene=str rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+sof	python sw3.py scene=sof rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+til	python sw3.py scene=til rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+mov	python sw3.py scene=mov rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+spb	python sw3.py scene=spb rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+frb	python sw3.py scene=frb rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+frp	python sw3.py scene=frp rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+gra	python sw3.py scene=gra rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+wa05	python sw3.py scene=wa05 rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
+two	python sw3.py scene=two rho=1,10,100,1000 r=F@.05:X@.1:Y@.075:F@.025:X@.05:Y@.0375
