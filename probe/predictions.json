@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-28T14:39:07+00:00, committed before the probe ran: diag probe r7scs-0, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t0": "python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:V_hull_inward scs:1798468177:V_side_by_side scs:1798468177:H_v_near scs:1798468177:H_c_wave scs:1798468177:G_wedge scs:1798468177:G_one_near scs:1798468177:J_on_wall scs:1798468177:Q_near scs:1798468177:M_near_c -- two",
+   "t1": "python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:V_tip_inward scs:1798468177:H_v_alone_thin scs:1798468177:H_c_near scs:1798468177:H_edge scs:1798468177:G_bridge scs:1798468177:J_cross scs:1798468177:J_squeezed scs:1798468177:Q_thick scs:1798468177:M_two -- two",
+   "t2": "python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:V_oval_corner scs:1798468177:H_c_alone_thin scs:1798468177:H_v_lies scs:1798468177:H_pair scs:1798468177:G_on_soft scs:1798468177:J_cross_rigid scs:1798468177:P_near scs:1798468177:Q_body -- two",
+   "t3": "python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:V_lies scs:1798468177:H_v_alone_mid scs:1798468177:H_c_lies scs:1798468177:G_face scs:1798468177:G_leans scs:1798468177:J_tee scs:1798468177:P_on_soft scs:1798468177:M_near_a -- two",
+   "t4": "python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:V_on_stiff scs:1798468177:H_c_alone_mid scs:1798468177:H_wave scs:1798468177:G_corner scs:1798468177:G_near scs:1798468177:J_sliver scs:1798468177:P_sheet scs:1798468177:M_near_b -- two",
+   "t5": "python -W ignore scrun.py 1 .37,.21 out.jsonl fresh:1798468177:S_egg_flat fresh:1798468177:S_egg_inward fresh:1798468177:S_bent_flat fresh:1798468177:S_pair_closed fresh:1798468177:T_c_free fresh:1798468177:T_v_gap2 fresh:1798468177:T_v_lies fresh:1798468177:T_bent fresh:1798468177:M_mid fresh:1798468177:P_gap fresh:1798468177:Q_slot fresh:1798468177:J_soft_stiff fresh:1798468177:J_soft_porous fresh:1798468177:C_flat fresh:1798468177:K_tri_gap -- two",
+   "t6": "python -W ignore scrun.py 1 .37,.21 out.jsonl fresh:1798468177:S_bar_corner fresh:1798468177:S_tri_inward fresh:1798468177:S_resists fresh:1798468177:T_v_free fresh:1798468177:T_v_gap1 fresh:1798468177:T_c_gap fresh:1798468177:T_c_lies fresh:1798468177:M_low fresh:1798468177:M_high fresh:1798468177:P_lies fresh:1798468177:Q_soft fresh:1798468177:J_soft_rigid fresh:1798468177:J_on_wall fresh:1798468177:C_gap fresh:1798468177:K_box_gap -- two",
+   "s0": "python -W ignore scrun.py 1 .37,.21 out.jsonl scs:1798468177:G_face scs:1798468177:G_corner scs:1798468177:G_wedge scs:1798468177:G_bridge scs:1798468177:G_on_soft scs:1798468177:G_leans scs:1798468177:G_near scs:1798468177:G_one_near -- mform_sf"
+  },
+  "files": [
+   "arcsc.py",
+   "atfem.py",
+   "atgeo.py",
+   "front.py",
+   "geom.py",
+   "jets.py",
+   "leanb.py",
+   "mform_sf.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "scpath.py",
+   "scrun.py",
+   "scs.py",
+   "scx.py",
+   "sfsc.py",
+   "t_conv.py",
+   "touch.py",
+   "two.py",
+   "unic.py",
+   "unicf.py",
+   "xsc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "CARD.md",
+   "sha256": "e08492af0024c3c941e2df9a74aa05528504ffc026b11164758c00326fe5c206",
+   "seat_commit": "98825508a2d55418c7198f31ca8f517b78e10942",
+   "committed": "2026-12-28T14:39:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
