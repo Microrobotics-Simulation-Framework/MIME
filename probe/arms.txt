@@ -1,0 +1,17 @@
+se0
+se1
+se2
+sp0
+gt0
+gr0
+gw0
+gt1
+gr1
+gw1
+p3
+ck0
+ck1
+cs0
+cs1
+jf0
+jf1
