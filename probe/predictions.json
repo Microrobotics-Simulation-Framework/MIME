@@ -1,0 +1,92 @@
+{
+ "written": "2026-12-28T03:56:54+00:00, committed before the probe ran: diag probe r6uni-6, 19 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g0": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl S4_bar_flat T2c_free_p05 T5c_lies_p05 P1_gap_1e1 C1_flat ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl S8_bar_resists T2v_free_p05 T3v_p2_gap_p03 T5c_lies_p05 M_1e1 P1_gap_1e3 J3_soft_porous C3_gap_p01 ; python -W ignore atrun.py mform_r6uni .5 .37 .21 out.jsonl sheet_0.01_100 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:S_egg_flat fresh:12:T_v_gap2 fresh:12:P_lies fresh:12:K_box_gap ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:S_egg_inward fresh:12:T_v_lies fresh:12:Q_soft ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:T_v_free fresh:13:M_high fresh:13:C_flat ; python -W ignore dense.py mform_r6uni out.jsonl hst:619 ; python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl sheet_0.01_100",
+   "g1": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl S5_bent_flat T2c_closed_p05 T6v_edge_p2 P1_gap_1e3 C2_corner ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl T1v_free_1 T2c_free_p05 T3v_p2_gap_p01 T6v_edge_p2 M_1e2 P1_gap_1e5 J4_squeezed_stiff K2_box_gap_p1 ; python -W ignore atrun.py mform_r6uni .5 .37 .21 out.jsonl sheet_0.01_100_0.1 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:S_egg_flat fresh:13:T_v_gap2 fresh:13:P_lies fresh:13:K_box_gap ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:S_tri_inward fresh:12:T_c_lies fresh:12:J_soft_stiff ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:T_c_free fresh:13:M_drop fresh:13:C_gap ; python -W ignore dense.py mform_r6uni out.jsonl hst:622 ; python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl sheet_0.01_100_0.1",
+   "g2": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl S6_bent_inward T3v_p2_gap_p3 M_1e-2 P1_gap_1e5 C3_gap_p01 ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl S6_bent_inward T2c_free_p2 T3v_p2_gap_p1 T5v_lies_p2 M_1e0 P1_gap_1e1 J2_soft_rigid C2_corner ; python -W ignore look.py .5 disc_32_g0.05_m1 disc_120_g0.05_m1 >> out.txt ; python -W ignore look.py 1 X_v_p01 X_v_p01_gap X_c_p01 X_thin_n3 >> out.txt ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:S_bent_flat fresh:12:T_bent fresh:12:J_soft_rigid ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:T_v_gap1 fresh:13:P_gap fresh:13:K_tri_gap ; python -W ignore dense.py mform_r6uni out.jsonl hst:623",
+   "g3": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl S8_bar_resists T3v_p2_gap_p1 M_1e-1 P2_lies K2_box_gap_p1 ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl S8_bar_resists T2v_free_p05 T3v_p2_gap_p03 T5c_lies_p05 M_1e1 P1_gap_1e3 J3_soft_porous C3_gap_p01 ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl S1_disc_flat ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl T7v_bent_free ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl S1_disc_flat T7v_bent_gap_p03 Q3_soft_wall ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:S_bent_flat fresh:11:T_bent fresh:11:J_soft_rigid ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:T_v_gap1 fresh:12:P_gap fresh:12:K_tri_gap ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl T7v_bent_free Q2_disc_wall ; python -W ignore look.py 1 disc_48_g0.05_m1 egg_100_g0.03 >> out.txt",
+   "g4": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl T1v_free_1 T3v_p2_gap_p03 M_1e0 J1_soft_stiff K2_box_gap_p01 ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl T1v_free_1 T2c_free_p05 T3v_p2_gap_p01 T6v_edge_p2 M_1e2 P1_gap_1e5 J4_squeezed_stiff K2_box_gap_p1 ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl S2_disc_corner ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl T7v_bent_gap_p03 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl S2_disc_corner T7c_bent_gap_p1 K1_disc_gap_p1 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:S_resists fresh:11:M_low fresh:11:J_soft_porous ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:S_bar_corner fresh:13:T_c_gap fresh:13:Q_slot ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl T7v_bent_free Q2_disc_wall ; python -W ignore look.py 1 disc_96_g0.05_m1 wavy_16_c >> out.txt",
+   "g5": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl T1c_free_1 T3v_p2_gap_p01 M_1e1 J2_soft_rigid K2_box_gap_p001 ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:T_v_free fresh:11:P_gap ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl S3_disc_inward ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl T7c_bent_gap_p1 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl S3_disc_inward Q1_slot_p3 K1_disc_gap_p01 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:S_pair_closed fresh:11:M_mid fresh:11:J_on_wall ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:S_egg_inward fresh:13:T_v_lies fresh:13:Q_soft ; python -W ignore dense.py mform_r6uni out.jsonl hst:610 ; python -W ignore look.py 1 oval_20_g0.03_m1 wavy_32_g0.05 >> out.txt",
+   "g6": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl T2v_free_p2 T4v_p05_gap_p03 M_1e2 J3_soft_porous ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl S5_bent_flat T2v_free_p2 T3v_p2_gap_p3 T4c_p05_gap_p1 M_1e-1 M_1e6 J1_soft_stiff C1_flat K2_box_gap_p001 ; python -W ignore atrun.py mform_r6uni .5 .37 .21 out.jsonl wall_160_1 ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl K1_disc_gap_p1 ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl S7_pair_closed Q1_slot_p05 K1_disc_gap_p001 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:S_resists fresh:12:M_low fresh:12:J_soft_porous ; python -W ignore look.py 1 disc_16_g0.05_m1 oval_32_g0.03_m1 rolled_32 >> out.txt ; python -W ignore dense.py mform_r6uni out.jsonl hst:626",
+   "g7": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl T2c_free_p2 T4c_p05_gap_p1 M_1e4 J4_squeezed_stiff ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl S4_bar_flat T1c_free_1 T2c_closed_p05 T4v_p05_gap_p03 M_1e-2 M_1e4 P2_lies J5_stands_on_wall K2_box_gap_p01 ; python -W ignore atrun.py mform_r6uni .5 .37 .21 out.jsonl wall_170_1 ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl K1_disc_gap_p01 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:S_bar_corner fresh:11:T_c_gap fresh:11:Q_slot ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:S_pair_closed fresh:12:M_mid fresh:12:J_on_wall ; python -W ignore look.py 1 disc_20_g0.05_m1 oval_100_g0.03_m1 lens_32_c >> out.txt ; python -W ignore dense.py mform_r6uni out.jsonl hst:627",
+   "g8": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl T2v_free_p05 T5v_lies_p2 M_1e6 J5_stands_on_wall ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl S5_bent_flat T2v_free_p2 T3v_p2_gap_p3 T4c_p05_gap_p1 M_1e-1 M_1e6 J1_soft_stiff C1_flat K2_box_gap_p001 ; python -W ignore atrun.py mform_r6uni .5 .37 .21 out.jsonl two_340_1_1e6 ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl K1_disc_gap_p001 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:S_egg_inward fresh:11:T_v_lies fresh:11:Q_soft ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:T_v_free fresh:12:M_high fresh:12:C_flat ; python -W ignore look.py 1 disc_25_g0.05_m1 lens_32 cut_0.003 >> out.txt ; python -W ignore look.py 1 disc_32_g0.05_m1 lens_32_g0.05 >> out.txt",
+   "g9": "python -W ignore look.py .5 X_v_p01 X_v_p01_gap X_c_p01 X_thin_n3 >> out.txt ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl S6_bent_inward T2c_free_p2 T3v_p2_gap_p1 T5v_lies_p2 M_1e0 P1_gap_1e1 J2_soft_rigid C2_corner ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:T_v_gap1 fresh:11:Q_slot ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl Q1_slot_p3 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl S7_pair_closed Q1_slot_p05 K1_disc_gap_p001 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:T_v_free fresh:11:M_high fresh:11:C_flat ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:S_tri_inward fresh:13:T_c_lies fresh:13:J_soft_stiff ; python -W ignore dense.py mform_r6uni out.jsonl hst:611 ; python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl wall_150_1",
+   "g10": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:S_egg_flat fresh:11:T_v_lies fresh:11:J_soft_rigid ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:S_bent_flat fresh:11:M_mid fresh:11:C_gap ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:T_v_gap2 fresh:11:Q_soft ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl Q1_slot_p05 ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl S1_disc_flat T7v_bent_gap_p03 Q3_soft_wall ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:T_c_free fresh:11:M_drop fresh:11:C_gap ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:S_bent_flat fresh:13:T_bent fresh:13:J_soft_rigid ; python -W ignore dense.py mform_r6uni out.jsonl hst:614 ; python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl wall_160_1",
+   "g11": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:S_bar_corner fresh:11:T_c_lies fresh:11:J_soft_porous ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:S_resists fresh:11:M_high fresh:11:K_tri_gap ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:T_c_gap fresh:11:J_soft_stiff ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl Q2_disc_wall ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl S2_disc_corner T7c_bent_gap_p1 K1_disc_gap_p1 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:T_v_gap1 fresh:11:P_gap fresh:11:K_tri_gap ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:S_resists fresh:13:M_low fresh:13:J_soft_porous ; python -W ignore dense.py mform_r6uni out.jsonl hst:615 ; python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl wall_170_1",
+   "g12": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:S_egg_inward fresh:11:T_bent fresh:11:J_on_wall ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:S_pair_closed fresh:11:M_drop fresh:11:K_box_gap ; python -W ignore atrun.py mform_r6uni .5 .37 .21 out.jsonl wall_150_1 ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl Q3_soft_wall ; python -W ignore mjudge.py mform_r6uni 1 .07 .63 out.jsonl S3_disc_inward Q1_slot_p3 K1_disc_gap_p01 ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:S_bar_corner fresh:12:T_c_gap fresh:12:Q_slot ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:13:S_pair_closed fresh:13:M_mid fresh:13:J_on_wall ; python -W ignore dense.py mform_r6uni out.jsonl hst:618 ; python -W ignore atrun.py mform_r6uni 1 .37 .21 out.jsonl two_340_1_1e6",
+   "g13": "python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:S_tri_inward fresh:11:M_low fresh:11:C_flat ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl S4_bar_flat T1c_free_1 T2c_closed_p05 T4v_p05_gap_p03 M_1e-2 M_1e4 P2_lies J5_stands_on_wall K2_box_gap_p01 ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl fresh:11:T_c_free fresh:11:P_lies ; python -W ignore mjudge.py mform_r6uni .5 .37 .21 out.jsonl S7_pair_closed ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:S_egg_flat fresh:11:T_v_gap2 fresh:11:P_lies fresh:11:K_box_gap ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:11:S_tri_inward fresh:11:T_c_lies fresh:11:J_soft_stiff ; python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl fresh:12:T_c_free fresh:12:M_drop fresh:12:C_gap ; python -W ignore look.py 1 disc_64_g0.05_m1 disc_120_g0.05_m1 disc_120_g0.05_m100 >> out.txt ; python -W ignore look.py 1 disc_40_g0.05_m1 egg_32 >> out.txt",
+   "m0": "python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl march:B1_rigid_carried",
+   "m1": "python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl march:B2_soft_carried",
+   "m2": "python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl march:B3_sheet_by_wall",
+   "m3": "python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl march:D1_left_alone",
+   "m4": "python -W ignore mjudge.py mform_r6uni 1 .37 .21 out.jsonl march:E1_small_moves"
+  },
+  "files": [
+   "arcsc.py",
+   "atfem.py",
+   "atgeo.py",
+   "atrun.py",
+   "atscene.py",
+   "dense.py",
+   "encl.py",
+   "geom.py",
+   "leanb.py",
+   "look.py",
+   "mform_r6uni.py",
+   "mfresh.py",
+   "mjudge.py",
+   "mmarch.py",
+   "mref.py",
+   "mscene.py",
+   "t_conv.py",
+   "t_k.py",
+   "t_rig.py",
+   "unik.py",
+   "wscn.py",
+   "xsc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4fcef6e53598749cb8e2b16bfb942d896abd7b6c048fbb9a87deaa564c1bd3fd",
+   "seat_commit": "f4890a7d8bcc6bfeec6a0ef7d57008238dfe4b65",
+   "committed": "2026-12-28T03:56:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
