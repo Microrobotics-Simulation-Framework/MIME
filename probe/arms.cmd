@@ -1,0 +1,10 @@
+d610	python -W ignore dense.py mform_zfrozen out.jsonl hst:610
+d611	python -W ignore dense.py mform_zfrozen out.jsonl hst:611
+d614	python -W ignore dense.py mform_zfrozen out.jsonl hst:614
+d615	python -W ignore dense.py mform_zfrozen out.jsonl hst:615
+d618	python -W ignore dense.py mform_zfrozen out.jsonl hst:618
+d619	python -W ignore dense.py mform_zfrozen out.jsonl hst:619
+d622	python -W ignore dense.py mform_zfrozen out.jsonl hst:622
+d623	python -W ignore dense.py mform_zfrozen out.jsonl hst:623
+d626	python -W ignore dense.py mform_zfrozen out.jsonl hst:626
+d627	python -W ignore dense.py mform_zfrozen out.jsonl hst:627
