@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-28T03:26:32+00:00, committed before the probe ran: diag probe r6atl-x, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r6atl_x6t": "python -W ignore mar.py o.json T 6 64 .8",
+   "r6atl_x6b0": "python -W ignore mar.py o.json B 6 64 .5 lat=0",
+   "r6atl_x6b1": "python -W ignore mar.py o.json B 6 64 .5 lat=1",
+   "r6atl_x6b2": "python -W ignore mar.py o.json B 6 64 .5 lat=2",
+   "r6atl_x6b3": "python -W ignore mar.py o.json B 6 64 .5 lat=3",
+   "r6atl_x6c": "python -W ignore mar.py o.json B 6 64 1",
+   "r6atl_x6n": "python -W ignore mar.py o.json B 6 64 .5 nq=18",
+   "r6atl_x6r": "python -W ignore mar.py o.json B 6 64 .5 reach=3",
+   "r6atl_x7t": "python -W ignore mar.py o.json T 7 64 .8",
+   "r6atl_x7b0": "python -W ignore mar.py o.json B 7 64 .5 lat=0",
+   "r6atl_x7b1": "python -W ignore mar.py o.json B 7 64 .5 lat=1",
+   "r6atl_x7b2": "python -W ignore mar.py o.json B 7 64 .5 lat=2",
+   "r6atl_x7b3": "python -W ignore mar.py o.json B 7 64 .5 lat=3",
+   "r6atl_x7c": "python -W ignore mar.py o.json B 7 64 1",
+   "r6atl_x7n": "python -W ignore mar.py o.json B 7 64 .5 nq=18",
+   "r6atl_x7r": "python -W ignore mar.py o.json B 7 64 .5 reach=3"
+  },
+  "files": [
+   "atl.py",
+   "brk.py",
+   "iface.py",
+   "leanb.py",
+   "mar.py",
+   "mref.py",
+   "mscene.py",
+   "near.py",
+   "sc.py",
+   "tru.py",
+   "turn.py",
+   "zpot.py",
+   "zpot_kern.py",
+   "zpot_space.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "93321b3c951705c18e9ed4a73e54b609e88f88e129502ea08078beafcff3839e",
+   "seat_commit": "099679641534b57ce2bebafb5b7cf3a01da1be05",
+   "committed": "2026-12-28T03:26:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
