@@ -1,0 +1,6 @@
+frb
+frp
+mov
+st2
+two
+lea
