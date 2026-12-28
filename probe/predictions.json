@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-28T16:07:48+00:00, committed before the probe ran: diag probe r7scl-r1, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "refc",
+  "arms": {
+   "softa": "python mv.py out/soft_1.5_0.05_be.npz soft 1.5 .05 be && python mv.py out/soft_1.5_0.025.npz soft 1.5 .025 && python mv.py out/soft_1.5_0.0125.npz soft 1.5 .0125 && python mv.py out/soft_1.5_0.00625.npz soft 1.5 .00625",
+   "softb": "python mv.py out/soft_2.2_0.00625.npz soft 2.2 .00625",
+   "heavya": "python mv.py out/heavy_1.5_0.05_be.npz heavy 1.5 .05 be && python mv.py out/heavy_1.5_0.025.npz heavy 1.5 .025 && python mv.py out/heavy_1.5_0.0125.npz heavy 1.5 .0125 && python mv.py out/heavy_1.5_0.00625.npz heavy 1.5 .00625",
+   "heavyb": "python mv.py out/heavy_2.2_0.00625.npz heavy 2.2 .00625",
+   "stiffa": "python mv.py out/stiff_1.5_0.05_be.npz stiff 1.5 .05 be && python mv.py out/stiff_1.5_0.025.npz stiff 1.5 .025 && python mv.py out/stiff_1.5_0.0125.npz stiff 1.5 .0125 && python mv.py out/stiff_1.5_0.00625.npz stiff 1.5 .00625",
+   "stiffb": "python mv.py out/stiff_2.2_0.00625.npz stiff 2.2 .00625",
+   "turna": "python mv.py out/turn_1.5_0.05_be.npz turn 1.5 .05 be && python mv.py out/turn_1.5_0.025.npz turn 1.5 .025 && python mv.py out/turn_1.5_0.0125.npz turn 1.5 .0125 && python mv.py out/turn_1.5_0.00625.npz turn 1.5 .00625",
+   "turnb": "python mv.py out/turn_2.2_0.00625.npz turn 2.2 .00625",
+   "wallbara": "python mv.py out/wallbar_1.5_0.05_be.npz wallbar 1.5 .05 be && python mv.py out/wallbar_1.5_0.025.npz wallbar 1.5 .025 && python mv.py out/wallbar_1.5_0.0125.npz wallbar 1.5 .0125 && python mv.py out/wallbar_1.5_0.00625.npz wallbar 1.5 .00625",
+   "wallbarb": "python mv.py out/wallbar_2.2_0.00625.npz wallbar 2.2 .00625",
+   "kicka": "python mv.py out/kick_1.5_0.05_be.npz kick 1.5 .05 be && python mv.py out/kick_1.5_0.025.npz kick 1.5 .025 && python mv.py out/kick_1.5_0.0125.npz kick 1.5 .0125 && python mv.py out/kick_1.5_0.00625.npz kick 1.5 .00625",
+   "kickb": "python mv.py out/kick_2.2_0.00625.npz kick 2.2 .00625"
+  },
+  "files": [
+   "exact.py",
+   "mv.py",
+   "scn.py",
+   "softfe.py",
+   "softscene.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bf4cbe122d41041b6cd48d096a220357ca6888bba3406436c42ce7cb1bfc20df",
+   "seat_commit": "bde0dbe9b86b8aeda7de2317c87a0795ef7dbf4f",
+   "committed": "2026-12-28T16:07:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
