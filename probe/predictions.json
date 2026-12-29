@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-29T23:57:24+00:00, committed before the probe ran: diag probe r8wrn-1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8wrn-box-go-1000-05": "python wrn.py out/box-go_1000_05_m.json scene=box-go rho=1000 dt=.05 T=.5 at=.2,.3,.4 m=6 tau=.05,.15,.5,1 'br=h:.5/h:.5;dt:.5/look:least' && python wrn.py out/box-go_1000_05_hl.json scene=box-go rho=1000 dt=.05 T=.5 h=.5 look=least && python wrn.py out/box-go_1000_05_wl.json scene=box-go rho=1000 dt=.05 T=.5 look=least",
+   "r8wrn-box-turn-1000-05": "python wrn.py out/box-turn_1000_05_m.json scene=box-turn rho=1000 dt=.05 T=.5 at=.2,.3,.4 m=6 tau=.05,.15,.5,1 'br=h:.5/h:.5;dt:.5/look:least' && python wrn.py out/box-turn_1000_05_hl.json scene=box-turn rho=1000 dt=.05 T=.5 h=.5 look=least && python wrn.py out/box-turn_1000_05_wl.json scene=box-turn rho=1000 dt=.05 T=.5 look=least",
+   "r8wrn-box-go-100-05": "python wrn.py out/box-go_100_05_m.json scene=box-go rho=100 dt=.05 T=.5 at=.2,.3,.4 m=6 tau=.05,.15,.5,1 'br=h:.5/h:.5;dt:.5/look:least' && python wrn.py out/box-go_100_05_hl.json scene=box-go rho=100 dt=.05 T=.5 h=.5 look=least && python wrn.py out/box-go_100_05_wl.json scene=box-go rho=100 dt=.05 T=.5 look=least",
+   "r8wrn-box-turn-100-05": "python wrn.py out/box-turn_100_05_m.json scene=box-turn rho=100 dt=.05 T=.5 at=.2,.3,.4 m=6 tau=.05,.15,.5,1 'br=h:.5/h:.5;dt:.5/look:least' && python wrn.py out/box-turn_100_05_hl.json scene=box-turn rho=100 dt=.05 T=.5 h=.5 look=least && python wrn.py out/box-turn_100_05_wl.json scene=box-turn rho=100 dt=.05 T=.5 look=least",
+   "r8wrn-dsc-go-1000-05": "python wrn.py out/dsc-go_1000_05_m.json scene=dsc-go rho=1000 dt=.05 T=.5 at=.2,.3,.4 m=6 tau=.05,.15,.5,1 'br=h:.5/h:.5;dt:.5/look:least' && python wrn.py out/dsc-go_1000_05_hl.json scene=dsc-go rho=1000 dt=.05 T=.5 h=.5 look=least && python wrn.py out/dsc-go_1000_05_wl.json scene=dsc-go rho=1000 dt=.05 T=.5 look=least",
+   "r8wrn-box-go-1000-025": "python wrn.py out/box-go_1000_025_m.json scene=box-go rho=1000 dt=.025 T=.5 at=.2,.3,.4 m=12 tau=.025,.15,.5,1 br=h:.5 && python wrn.py out/box-go_1000_025_hl.json scene=box-go rho=1000 dt=.025 T=.5 h=.5 look=least && python wrn.py out/box-go_1000_025_wl.json scene=box-go rho=1000 dt=.025 T=.5 look=least"
+  },
+  "files": [
+   "leanb.py",
+   "pull.py",
+   "scenes.py",
+   "shp.py",
+   "wrn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "70346206f656b9eaa752e2791688a75cfd310f8e7c9cedfd528b133b928de369",
+   "seat_commit": "b04a8082e69f496dca0e2d5b6509e82d03ebb4d8",
+   "committed": "2026-12-29T23:53:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
