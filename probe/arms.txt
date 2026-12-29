@@ -1,0 +1,5 @@
+push1100
+push10100
+push100100
+push1e4100
+push110
