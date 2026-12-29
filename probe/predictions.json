@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-29T02:29:01+00:00, committed before the probe ran: diag probe r7clw-7, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "CF": "python -W ignore slow.py out.jsonl case=corner who=form G=100/1000 N=3 N2=.5 T=100/200/300/310",
+   "CS": "python -W ignore slow.py out.jsonl case=corner who=form G=100/1000 N=3 N2=.5 T=100/200/300/310 hot=7 hb=0",
+   "CR": "python -W ignore slow.py out.jsonl case=corner who=ref G=100/1000 N=3 N2=.5 T=100/200/300/310",
+   "CQ": "python -W ignore slow.py out.jsonl case=corner who=ref G=100/1000 N=3 N2=.5 T=100/200/300/310 q=.7"
+  },
+  "files": [
+   "att.py",
+   "clw.py",
+   "con.py",
+   "core.py",
+   "dist.py",
+   "film.py",
+   "foot.py",
+   "gen.py",
+   "law.py",
+   "mine.py",
+   "pieces.py",
+   "shapes.py",
+   "slow.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "473fecd3083343c53c3c312e434de978b11d9cfa160fea0863f83ee0f3340280",
+   "seat_commit": "1c54e906c99d7dc1e32f0a6ad0d8b2080ccf422b",
+   "committed": "2026-12-29T02:28:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
