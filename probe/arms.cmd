@@ -1,0 +1,12 @@
+push1100	python ref.py out/push_1_100_1.5_.0125.npz push_1_100 1.5 .0125 && python ref.py out/push_1_100_1.5_.00625.npz push_1_100 1.5 .00625 && python ref.py out/push_1_100_2.2_.00625.npz push_1_100 2.2 .00625
+push10100	python ref.py out/push_10_100_1.5_.0125.npz push_10_100 1.5 .0125 && python ref.py out/push_10_100_1.5_.00625.npz push_10_100 1.5 .00625 && python ref.py out/push_10_100_2.2_.00625.npz push_10_100 2.2 .00625
+push100100	python ref.py out/push_100_100_1.5_.0125.npz push_100_100 1.5 .0125 && python ref.py out/push_100_100_1.5_.00625.npz push_100_100 1.5 .00625 && python ref.py out/push_100_100_2.2_.00625.npz push_100_100 2.2 .00625
+push1e4100	python ref.py out/push_1e4_100_1.5_.0125.npz push_1e4_100 1.5 .0125 && python ref.py out/push_1e4_100_1.5_.00625.npz push_1e4_100 1.5 .00625 && python ref.py out/push_1e4_100_2.2_.00625.npz push_1e4_100 2.2 .00625
+push110	python ref.py out/push_1_10_1.5_.0125.npz push_1_10 1.5 .0125 && python ref.py out/push_1_10_1.5_.00625.npz push_1_10 1.5 .00625 && python ref.py out/push_1_10_2.2_.00625.npz push_1_10 2.2 .00625
+push1010	python ref.py out/push_10_10_1.5_.0125.npz push_10_10 1.5 .0125 && python ref.py out/push_10_10_1.5_.00625.npz push_10_10 1.5 .00625 && python ref.py out/push_10_10_2.2_.00625.npz push_10_10 2.2 .00625
+push10010	python ref.py out/push_100_10_1.5_.0125.npz push_100_10 1.5 .0125 && python ref.py out/push_100_10_1.5_.00625.npz push_100_10 1.5 .00625 && python ref.py out/push_100_10_2.2_.00625.npz push_100_10 2.2 .00625
+push1e410	python ref.py out/push_1e4_10_1.5_.0125.npz push_1e4_10 1.5 .0125 && python ref.py out/push_1e4_10_1.5_.00625.npz push_1e4_10 1.5 .00625 && python ref.py out/push_1e4_10_2.2_.00625.npz push_1e4_10 2.2 .00625
+push11	python ref.py out/push_1_1_1.5_.0125.npz push_1_1 1.5 .0125 && python ref.py out/push_1_1_1.5_.00625.npz push_1_1 1.5 .00625 && python ref.py out/push_1_1_2.2_.00625.npz push_1_1 2.2 .00625
+push101	python ref.py out/push_10_1_1.5_.0125.npz push_10_1 1.5 .0125 && python ref.py out/push_10_1_1.5_.00625.npz push_10_1 1.5 .00625 && python ref.py out/push_10_1_2.2_.00625.npz push_10_1 2.2 .00625
+push1001	python ref.py out/push_100_1_1.5_.0125.npz push_100_1 1.5 .0125 && python ref.py out/push_100_1_1.5_.00625.npz push_100_1 1.5 .00625 && python ref.py out/push_100_1_2.2_.00625.npz push_100_1 2.2 .00625
+push1e41	python ref.py out/push_1e4_1_1.5_.0125.npz push_1e4_1 1.5 .0125 && python ref.py out/push_1e4_1_1.5_.00625.npz push_1e4_1 1.5 .00625 && python ref.py out/push_1e4_1_2.2_.00625.npz push_1e4_1 2.2 .00625

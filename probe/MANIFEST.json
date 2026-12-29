@@ -1,0 +1,52 @@
+[
+ {
+  "path": "coat.py",
+  "sha256_local": "801b9664bcdfaa02910426394a4cca2a9a1d76985643036b54c32658a0a94b2e",
+  "sha256_copied": "801b9664bcdfaa02910426394a4cca2a9a1d76985643036b54c32658a0a94b2e"
+ },
+ {
+  "path": "core.py",
+  "sha256_local": "ac5a8f073ce27eae322a7d3b909ae9b16351fbb8decd2da8c9abfff90c97d15d",
+  "sha256_copied": "ac5a8f073ce27eae322a7d3b909ae9b16351fbb8decd2da8c9abfff90c97d15d"
+ },
+ {
+  "path": "laws.py",
+  "sha256_local": "5069292ceda021172942d4e3dc105c8d54290957ba7e1006b3eb06cc954bfee2",
+  "sha256_copied": "5069292ceda021172942d4e3dc105c8d54290957ba7e1006b3eb06cc954bfee2"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "d0c4b95b5a28e94739bb6b72056f768d713ad74c586bf5c84d4ad0e587f96b07",
+  "sha256_copied": "d0c4b95b5a28e94739bb6b72056f768d713ad74c586bf5c84d4ad0e587f96b07"
+ },
+ {
+  "path": "ref0.py",
+  "sha256_local": "3e82073ee7224b3fe69259e4287629b606b2f57bf8665bb850c40a1536f22295",
+  "sha256_copied": "3e82073ee7224b3fe69259e4287629b606b2f57bf8665bb850c40a1536f22295"
+ },
+ {
+  "path": "scn.py",
+  "sha256_local": "94b940d279d85a2548c6233c3c8f8ecf601129e7a2c672a9c3b86da98e505bff",
+  "sha256_copied": "94b940d279d85a2548c6233c3c8f8ecf601129e7a2c672a9c3b86da98e505bff"
+ },
+ {
+  "path": "smap.py",
+  "sha256_local": "0276b332ca7266b2b9d468ac73e1f02f7bcef15603c4f93c37c5554d9ce2b082",
+  "sha256_copied": "0276b332ca7266b2b9d468ac73e1f02f7bcef15603c4f93c37c5554d9ce2b082"
+ },
+ {
+  "path": "softfe.py",
+  "sha256_local": "5cf23b42e6337a13257501e244cd49090df57c4af25164f9fe4555d4c42d6e90",
+  "sha256_copied": "5cf23b42e6337a13257501e244cd49090df57c4af25164f9fe4555d4c42d6e90"
+ },
+ {
+  "path": "softscene.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ },
+ {
+  "path": "vm.py",
+  "sha256_local": "47ceee7254543937660f30438246c083b12f58090f0bbada526419e69d5df5dd",
+  "sha256_copied": "47ceee7254543937660f30438246c083b12f58090f0bbada526419e69d5df5dd"
+ }
+]
