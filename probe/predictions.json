@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-29T06:25:30+00:00, committed before the probe ran: diag probe r7fol-4, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "s3_1e4_p0": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py sheet-10000-0.1-3.0-None-0 pay=0 ct=1e-7 tag=s3_1e4_p0",
+   "s3_1e4_p6": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py sheet-10000-0.1-3.0-None-0 pay=1e-6 ct=1e-7 tag=s3_1e4_p6",
+   "h1_1e4_m": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py roll-1e4-0.1-1-None-0 pay=0 h=.5 \"near=(.025,.075)\" mh=.36 ct=1e-7 tag=h1_1e4_m"
+  },
+  "files": [
+   "bend.py",
+   "kern.py",
+   "kern2.py",
+   "march3.py",
+   "run3.py",
+   "scan.py",
+   "scene3.py",
+   "scenes3.py",
+   "selftest.py",
+   "soft3.py",
+   "still.py",
+   "truth/roll-1-0.1-0.7-None-0.npz",
+   "truth/roll-1-0.1-1-None-0.npz",
+   "truth/roll-100-0.1-0.7-None-0.npz",
+   "truth/roll-100-0.1-1-None-0.npz",
+   "truth/roll-1e4-0.1-0.7-None-0.npz",
+   "truth/roll-1e4-0.1-1-None-0.npz",
+   "truth/sheet-100-0.1-3.0-None-0.npz",
+   "truth/sheet-10000-0.1-3.0-None-0.npz"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5c4e582632c98d69634091f2ec414a2dd2d1f62f56b9df04e7b9ec0f153d8d40",
+   "seat_commit": "3ab9322c98f2d9d29ac79b6d719472a84ca32e11",
+   "committed": "2026-12-29T06:25:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
