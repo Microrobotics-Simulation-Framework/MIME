@@ -1,0 +1,11 @@
+se0
+se1
+se2
+ed
+cp
+cd
+ch
+cq
+jp
+jh
+jr
