@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-29T00:52:26+00:00, committed before the probe ran: diag probe r7asm-1b, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "bL": "python -W ignore truth.py base 3 1.5 .1 .28 .0125 tag=base_L",
+   "bK": "python -W ignore truth.py base 4 2 .3 .6 .0125 tag=base_S4",
+   "bM2": "python -W ignore truth.py base 3 1.6 .12 .4 .025 tag=base_M_t2"
+  },
+  "files": [
+   "cases.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e233f9e012f93c2fd77a140ce0903bf626149208de1f64fb66bf1c15a09cbb3b",
+   "seat_commit": "c92c26e98db021acd4f131aa9798282d2d9934b7",
+   "committed": "2026-12-29T00:51:53+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
