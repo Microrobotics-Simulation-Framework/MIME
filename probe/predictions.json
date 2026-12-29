@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-29T03:35:06+00:00, committed before the probe ran: diag probe r7sr3-7, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "P3": "python -W ignore runo.py P3 h=2/3 lev=1.9 n=5 drop=1e-4 tag=P3_b23d",
+   "P1": "python -W ignore rung.py P1 drop=1e-4 tag=P1_kd",
+   "P1b": "python -W ignore runo.py P1 lev=1.3 n=5 drop=1e-4 tag=P1_bd",
+   "S2": "python -W ignore rung.py S2 drop=1e-4 tag=S2_kd",
+   "U1": "python -W ignore rung.py U1 drop=1e-4 tag=U1_kd",
+   "T2": "python -W ignore rung.py T2 h=.8 drop=1e-4 tag=T2_k08d"
+  },
+  "files": [
+   "draw.py",
+   "draw4.py",
+   "draw6.py",
+   "form3.py",
+   "form3m.py",
+   "geo.py",
+   "lay.py",
+   "meshes.py",
+   "run3.py",
+   "rung.py",
+   "runo.py",
+   "scene3.py",
+   "scenes.json",
+   "softfe.py",
+   "softscene.py",
+   "sr.py",
+   "truth2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "CARD1.md",
+   "sha256": "2af9769e8d2e48ac7253b2a90c06be6658f34a94f2752c81a4d8c2d8b6d1a5af",
+   "seat_commit": "14bb572e6044b8822a6d45e2ad23b9df8be47e31",
+   "committed": "2026-12-29T03:35:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
