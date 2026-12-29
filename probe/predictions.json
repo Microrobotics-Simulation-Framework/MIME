@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-29T01:09:11+00:00, committed before the probe ran: diag probe r7shp-6, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "k": "for r in 1e4 1e6; do for s in \"2 .4\" \"1.4 .25\"; do CORE=.5,$r python -W ignore refr.py round-100-1-1-0-0-0 th 3 $s; for f in out/*_core.npz; do mv $f ${f%_core.npz}_c$r.npz; done; done; done"
+  },
+  "files": [
+   "ball.py",
+   "refr.py",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "CARD2.md",
+   "sha256": "1ba8d21baed8eec96e4757bcbcc41ba8c5118b2d22ec0c6968782128c9b0d26e",
+   "seat_commit": "0a6bd95e116318a9d47173cd258712c372258e8e",
+   "committed": "2026-12-29T01:08:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
