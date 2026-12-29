@@ -1,0 +1,22 @@
+[
+ {
+  "path": "arcs.py",
+  "sha256_local": "1f3131bfb50cfb7b37079ff6b210431dd02936760172a190cd469238641c5b41",
+  "sha256_copied": "1f3131bfb50cfb7b37079ff6b210431dd02936760172a190cd469238641c5b41"
+ },
+ {
+  "path": "go2.py",
+  "sha256_local": "7333ea185566e25ee665e01b0146a04b711efe8556b4ed05140d6866becd8cdc",
+  "sha256_copied": "7333ea185566e25ee665e01b0146a04b711efe8556b4ed05140d6866becd8cdc"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "bbaae531e1db63ce51764efc081959f77e6b03991789d691493993b33742f83b",
+  "sha256_copied": "bbaae531e1db63ce51764efc081959f77e6b03991789d691493993b33742f83b"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "36ddff50f9b2e632b6446b75ff6d1bd061244af4f50ab1f849de311a9afd2e83",
+  "sha256_copied": "36ddff50f9b2e632b6446b75ff6d1bd061244af4f50ab1f849de311a9afd2e83"
+ }
+]
