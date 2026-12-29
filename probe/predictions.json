@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-29T01:22:30+00:00, committed before the probe ran: diag probe r7asm-2, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "push40": "python -W ignore truth.py push40 3 2 .3 .6 .0125 tag=push40_S; python -W ignore truth.py push40 3 1.6 .2 .4 .0125 tag=push40_M",
+   "push60": "python -W ignore truth.py push60 3 2 .3 .6 .0125 tag=push60_S; python -W ignore truth.py push60 3 1.6 .2 .4 .0125 tag=push60_M",
+   "soft10": "python -W ignore truth.py soft10 3 2 .3 .6 .0125 tag=soft10_S; python -W ignore truth.py soft10 3 1.6 .2 .4 .0125 tag=soft10_M",
+   "soft10b": "python -W ignore truth.py soft10b 3 2 .3 .6 .0125 tag=soft10b_S; python -W ignore truth.py soft10b 3 1.6 .2 .4 .0125 tag=soft10b_M",
+   "dense": "python -W ignore truth.py dense 3 2 .3 .6 .0125 tag=dense_S; python -W ignore truth.py dense 3 1.6 .2 .4 .0125 tag=dense_M",
+   "densesoft": "python -W ignore truth.py dense_soft 3 2 .3 .6 .0125 tag=dense_soft_S; python -W ignore truth.py dense_soft 3 1.6 .2 .4 .0125 tag=dense_soft_M",
+   "bar": "python -W ignore truth.py bar 3 2 .3 .6 .0125 tag=bar_S; python -W ignore truth.py bar 3 1.6 .2 .4 .0125 tag=bar_M",
+   "wall": "python -W ignore truth.py wall 3 2 .3 .6 .0125 tag=wall_S; python -W ignore truth.py wall 3 1.6 .2 .4 .0125 tag=wall_M",
+   "f0": "python -W ignore truth.py fresh-8466-0-32.0 3 2 .3 .6 .0125 tag=fresh0_S; python -W ignore truth.py fresh-8466-0-32.0 3 1.6 .2 .4 .0125 tag=fresh0_M",
+   "f1": "python -W ignore truth.py fresh-8466-1-22.6274 3 2 .3 .6 .0125 tag=fresh1_S; python -W ignore truth.py fresh-8466-1-22.6274 3 1.6 .2 .4 .0125 tag=fresh1_M",
+   "f2": "python -W ignore truth.py fresh-8466-2-32.0 3 2 .3 .6 .0125 tag=fresh2_S; python -W ignore truth.py fresh-8466-2-32.0 3 1.6 .2 .4 .0125 tag=fresh2_M",
+   "f3": "python -W ignore truth.py fresh-8466-3-32.0 3 2 .3 .6 .0125 tag=fresh3_S; python -W ignore truth.py fresh-8466-3-32.0 3 1.6 .2 .4 .0125 tag=fresh3_M",
+   "f4": "python -W ignore truth.py fresh-8466-4-90.5097 3 2 .3 .6 .0125 tag=fresh4_S; python -W ignore truth.py fresh-8466-4-90.5097 3 1.6 .2 .4 .0125 tag=fresh4_M",
+   "bM": "python -W ignore truth.py base 3 1.6 .2 .4 .0125 tag=base_M; python -W ignore truth.py base 3 2 .3 .6 .0125 tag=base_S"
+  },
+  "files": [
+   "cases.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e693518c8090722602efa6a38bc2845ab0b0d12c379fbc90bf8de9e1b6e24b77",
+   "seat_commit": "ea9afd0c941ba46918879279c421a767b37574c1",
+   "committed": "2026-12-29T01:22:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
