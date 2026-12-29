@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-29T05:15:10+00:00, committed before the probe ran: diag probe r7out-j0, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "plane",
+  "arms": {
+   "jls20": "python refs.py 3 ls:20:b:dt=.05:h=.8:lay=.08:T=24 ls:20:a:dt=.1:h=.8:lay=.08:T=24 ls:20:d:dt=.1:h=1.1:lay=.12:T=24",
+   "jls10": "python refs.py 3 ls:10:b:dt=.05:h=.8:lay=.08:T=24 ls:10:a:dt=.1:h=.8:lay=.08:T=24 ls:10:d:dt=.1:h=1.1:lay=.12:T=24",
+   "jld20": "python refs.py 3 ld:20:b:dt=.05:h=.8:lay=.08:T=24 ld:20:a:dt=.1:h=.8:lay=.08:T=24 ld:20:d:dt=.1:h=1.1:lay=.12:T=24",
+   "jld10": "python refs.py 3 ld:10:b:dt=.05:h=.8:lay=.08:T=24 ld:10:a:dt=.1:h=.8:lay=.08:T=24 ld:10:d:dt=.1:h=1.1:lay=.12:T=24"
+  },
+  "files": [
+   "ale.py",
+   "aref.py",
+   "fast.py",
+   "leanb.py",
+   "pull.py",
+   "refs.py",
+   "rul.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "de89d3671b686065c709405576b4bd17121731074476be93c6a81ca92cb584bf",
+   "seat_commit": "a76492b02df4ccd1780c8e4b16dc1b6e5f5814f3",
+   "committed": "2026-12-29T05:14:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
