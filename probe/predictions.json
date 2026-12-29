@@ -1,0 +1,88 @@
+{
+ "written": "2026-12-29T04:13:27+00:00, committed before the probe ran: diag probe r7lad-7, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "S0": "python -W ignore two.py out.jsonl 3519945249 s0/s5/s10/s16/s23 k=.1",
+   "S1": "python -W ignore two.py out.jsonl 3519945249 s1/s6/s11/s17 k=.1",
+   "S2": "python -W ignore two.py out.jsonl 3519945249 s2/s7/s12/s18 k=.1",
+   "S3": "python -W ignore two.py out.jsonl 3519945249 s3/s8/s13/s19 k=.1",
+   "S4": "python -W ignore two.py out.jsonl 3519945249 s4/s9/s15/s21 k=.1",
+   "B0": "python -W ignore two.py out.jsonl 3519945249 b0/b7/c0 k=.1",
+   "B1": "python -W ignore two.py out.jsonl 3519945249 b1/b8/c1 k=.1",
+   "B2": "python -W ignore two.py out.jsonl 3519945249 b2/b10/c3 k=.1",
+   "B3": "python -W ignore two.py out.jsonl 3519945249 b5/b11/c5 k=.1",
+   "O0": "python -W ignore two.py out.jsonl 3519945249 o0/o6/o12/r1/r4 k=.1",
+   "O1": "python -W ignore two.py out.jsonl 3519945249 o2/o7/o14/r2 k=.1",
+   "O2": "python -W ignore two.py out.jsonl 3519945249 o4/o11/r0/r3 k=.1"
+  },
+  "files": [
+   "att.py",
+   "con.py",
+   "core.py",
+   "count.py",
+   "dist.py",
+   "film.py",
+   "films.py",
+   "foot.py",
+   "fresh.py",
+   "fresh2.py",
+   "judge.py",
+   "lad.py",
+   "layer.py",
+   "lev.py",
+   "look.py",
+   "mine.py",
+   "own.py",
+   "pieces.py",
+   "scenes7.py",
+   "score.py",
+   "shapes.py",
+   "slot.py",
+   "tri.py",
+   "truth.py",
+   "two.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "936c1ec033c27569a34f4c4ddca638f6600ceaabab79566ef69377c8fc8f3141",
+   "seat_commit": "858ed6fcca36910b26df887215be4142a37b87fe",
+   "committed": "2026-12-29T04:13:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
