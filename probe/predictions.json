@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-29T23:57:55+00:00, committed before the probe ran: diag probe r8wrn-r1, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "r8wrn-ref-box": "python ale.py out/box-turn_1000_a.json scene=box-turn rho=1000 dt=.01 q=1.15 t1=1e-4 lay=0.015 h=.35 eps=.01 T=.5 && python ale.py out/box-turn_1000_b.json scene=box-turn rho=1000 dt=.005 q=1.072381 t1=5e-5 lay=0.015 h=.35 eps=.01 T=.5 && python ale.py out/box-turn_100_a.json scene=box-turn rho=100 dt=.01 q=1.15 t1=1e-4 lay=0.03 h=.35 eps=.01 T=.5 && python ale.py out/box-turn_100_b.json scene=box-turn rho=100 dt=.005 q=1.072381 t1=5e-5 lay=0.03 h=.35 eps=.01 T=.5",
+   "r8wrn-ref-dsc": "python ale.py out/dsc-go_1000_a.json scene=dsc-go rho=1000 dt=.01 q=1.15 t1=1e-4 lay=0.015 h=.35 eps=.01 T=.5 && python ale.py out/dsc-go_1000_b.json scene=dsc-go rho=1000 dt=.005 q=1.072381 t1=5e-5 lay=0.015 h=.35 eps=.01 T=.5 && python ale.py out/dsc-go_100_a.json scene=dsc-go rho=100 dt=.01 q=1.15 t1=1e-4 lay=0.03 h=.35 eps=.01 T=.5 && python ale.py out/dsc-go_100_b.json scene=dsc-go rho=100 dt=.005 q=1.072381 t1=5e-5 lay=0.03 h=.35 eps=.01 T=.5",
+   "r8wrn-ref-rb5": "python ale.py out/rb5-go_1000_a.json scene=rb.5-go rho=1000 dt=.01 q=1.15 t1=1e-4 lay=0.015 h=.35 eps=.01 T=.5 && python ale.py out/rb5-go_1000_b.json scene=rb.5-go rho=1000 dt=.005 q=1.072381 t1=5e-5 lay=0.015 h=.35 eps=.01 T=.5",
+   "r8wrn-ref-sq4": "python ale.py out/sq4-go_1000_a.json scene=sq4-go rho=1000 dt=.01 q=1.15 t1=1e-4 lay=0.015 h=.35 eps=.01 T=.5 && python ale.py out/sq4-go_1000_b.json scene=sq4-go rho=1000 dt=.005 q=1.072381 t1=5e-5 lay=0.015 h=.35 eps=.01 T=.5"
+  },
+  "files": [
+   "ale.py",
+   "char.py",
+   "fem.py",
+   "iface.py",
+   "pool.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py",
+   "shp.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "70346206f656b9eaa752e2791688a75cfd310f8e7c9cedfd528b133b928de369",
+   "seat_commit": "b04a8082e69f496dca0e2d5b6509e82d03ebb4d8",
+   "committed": "2026-12-29T23:53:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
