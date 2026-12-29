@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-29T01:05:05+00:00, committed before the probe ran: diag probe r7swm-t, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "judge",
+  "arms": {
+   "s24": "env NT=4 python truth.py s10 space 3 2 .3 .4 24 tag=s24",
+   "s48": "env NT=4 python truth.py s10 space 3 2 .3 .4 48 tag=s48",
+   "s96": "env NT=4 python truth.py s10 space 3 2 .3 .4 96 tag=s96",
+   "m48": "env NT=4 python truth.py s10 space 3 1.6 .15 .3 48 tag=m48",
+   "d48": "env NT=4 python truth.py s01 space 3 2 .3 .4 48 tag=d48",
+   "w48": "env NT=4 python truth.py stand10 space 3 2 .3 .4 48 tag=w48"
+  },
+  "files": [
+   "scene.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e6e27de69023a2ab88f51baede5e20f8aada5865436918f4a604d8c0756574a3",
+   "seat_commit": "79e57a00fb5abd63fbf71ef9c20fe5bd432f0070",
+   "committed": "2026-12-29T01:05:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
