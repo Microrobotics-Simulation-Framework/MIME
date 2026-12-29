@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-29T04:10:23+00:00, committed before the probe ran: diag probe r7rna-1, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f1": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore fork.py wall at=8 more=2 \"ways=asis:deep0;order:order;still:still\" tag=f_fork1",
+   "f2": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore fork.py wall at=8 more=2 \"ways=cut:deep5;lift12:lift1e-12;lift8:lift1e-8;price:price1e-5\" tag=f_fork2",
+   "cd1": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore fork.py wall \"near=(.15,)\" n=4 at=20 look=0 deep=5 tag=c_cut1",
+   "cd2": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore fork.py wall \"near=(.15,)\" n=4 at=20 look=0 deep=5 tag=c_cut2",
+   "fd1": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore fork.py wall at=20 look=0 deep=5 tag=f_cut1",
+   "fd2": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore fork.py wall at=20 look=0 deep=5 tag=f_cut2",
+   "b": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore fork.py base \"near=(.15,)\" n=4 at=6 more=2 \"ways=asis:deep0;tip:blind.49;gone:blind.45\" tag=c_blind",
+   "s": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py \"z=[1.24,1.23,1.22,1.215,1.21,1.205,1.2,1.195,1.19,1.18]\" tag=f_still",
+   "sc": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py \"near=(.15,)\" n=4 \"z=[1.24,1.23,1.22,1.215,1.21,1.205,1.2,1.195,1.19,1.18]\" tag=c_still",
+   "sl": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py \"near=(.15,)\" n=4 tilt=0. \"z=[.95,.94,.93,.92,.91]\" tag=c_level",
+   "so": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py \"near=(.15,)\" n=4 \"z=[3.,3.13,3.31]\" tag=c_open"
+  },
+  "files": [
+   "cases.py",
+   "fork.py",
+   "form.py",
+   "kern.py",
+   "kern2.py",
+   "march3.py",
+   "scene3.py",
+   "scenes3.py",
+   "soft3.py",
+   "still.py",
+   "unseen.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "cd5c9ee0edce314778a09cb6bb52e802e415e3086f7f46af7c248774199e682f",
+   "seat_commit": "ddce681852e4a1624a9d97a9d4deffa37f1e11b0",
+   "committed": "2026-12-29T04:10:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
