@@ -1,0 +1,15 @@
+push1100
+push10100
+push100100
+push1e4100
+push110
+push1010
+push10010
+push1e410
+push11
+push101
+push1001
+push1e41
+cham1100100
+cham110100
+cham11100
