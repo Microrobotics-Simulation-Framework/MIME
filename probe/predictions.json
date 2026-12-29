@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-29T04:35:35+00:00, committed before the probe ran: diag probe r7vol-f1, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f0": "python ref.py out/f0_1.5_.0125.npz f0 1.5 .0125 && python ref.py out/f0_1.5_.00625.npz f0 1.5 .00625 && python ref.py out/f0_2.2_.00625.npz f0 2.2 .00625",
+   "f1": "python ref.py out/f1_1.5_.0125.npz f1 1.5 .0125 && python ref.py out/f1_1.5_.00625.npz f1 1.5 .00625 && python ref.py out/f1_2.2_.00625.npz f1 2.2 .00625",
+   "f2": "python ref.py out/f2_1.5_.0125.npz f2 1.5 .0125 && python ref.py out/f2_1.5_.00625.npz f2 1.5 .00625 && python ref.py out/f2_2.2_.00625.npz f2 2.2 .00625",
+   "f3": "python ref.py out/f3_1.5_.0125.npz f3 1.5 .0125 && python ref.py out/f3_1.5_.00625.npz f3 1.5 .00625 && python ref.py out/f3_2.2_.00625.npz f3 2.2 .00625",
+   "f4": "python ref.py out/f4_1.5_.0125.npz f4 1.5 .0125 && python ref.py out/f4_1.5_.00625.npz f4 1.5 .00625 && python ref.py out/f4_2.2_.00625.npz f4 2.2 .00625",
+   "f5": "python ref.py out/f5_1.5_.0125.npz f5 1.5 .0125 && python ref.py out/f5_1.5_.00625.npz f5 1.5 .00625 && python ref.py out/f5_2.2_.00625.npz f5 2.2 .00625",
+   "f6": "python ref.py out/f6_1.5_.0125.npz f6 1.5 .0125 && python ref.py out/f6_1.5_.00625.npz f6 1.5 .00625 && python ref.py out/f6_2.2_.00625.npz f6 2.2 .00625",
+   "f7": "python ref.py out/f7_1.5_.0125.npz f7 1.5 .0125 && python ref.py out/f7_1.5_.00625.npz f7 1.5 .00625 && python ref.py out/f7_2.2_.00625.npz f7 2.2 .00625"
+  },
+  "files": [
+   "coat.py",
+   "core.py",
+   "laws.py",
+   "ref.py",
+   "ref0.py",
+   "scn.py",
+   "smap.py",
+   "softfe.py",
+   "softscene.py",
+   "vm.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "29e270351d493a76a225b3e72edefdda4ca68c861e18565653069cec67c134d3",
+   "seat_commit": "5b266f6dcca21512978263ef2fb008ba61a6fbc2",
+   "committed": "2026-12-29T03:59:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
