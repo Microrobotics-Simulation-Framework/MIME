@@ -1,0 +1,13 @@
+ba
+hsoft10
+hdense
+hfresh0
+hfresh2
+hfresh4
+hwall
+w6
+wx
+w15
+sl
+slc
+wc
