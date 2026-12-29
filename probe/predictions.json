@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-29T02:13:50+00:00, committed before the probe ran: diag probe r7ssh-1, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "k1": "for s in kball1 kball1e4 kblock; do python -W ignore run.py $s n=6 top=8; done; mv out/kball1_h1_hb0.5.npz out/kball1.npz; python -W ignore run.py kball n=7 top=7 tag=kball-n7"
+  },
+  "files": [
+   "kern.py",
+   "lay.py",
+   "more.py",
+   "round3.py",
+   "run.py",
+   "scene3.py",
+   "scenes.json",
+   "soft3.py",
+   "spec.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "CARD1.md",
+   "sha256": "40fbfa3f99cb2a198d81faeb32223d47f8ea1237cb09dcf4cc7a3128d8aab288",
+   "seat_commit": "88504be7efd28020842534895684c1180576af08",
+   "committed": "2026-12-29T02:13:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
