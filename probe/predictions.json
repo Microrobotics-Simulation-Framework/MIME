@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-29T00:08:23+00:00, committed before the probe ran: diag probe r7tr2-d, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "press-1-01-10000": "python -W ignore solve.py press-1-0.1-10000 th 3 2 .2 .5; python -W ignore solve.py press-1-0.1-10000 th 3 2.4 .13 .27; python -W ignore solve.py press-1-0.1-10000 th 3 fit=15000",
+   "sheet-1-01-30-01-10000": "python -W ignore solve.py sheet-1-0.1-3.0-0.1-10000 th 3 2 .2 .5; python -W ignore solve.py sheet-1-0.1-3.0-0.1-10000 th 3 2.4 .13 .27; python -W ignore solve.py sheet-1-0.1-3.0-0.1-10000 th 3 fit=15000",
+   "press-100-01-10000": "python -W ignore solve.py press-100-0.1-10000 th 3 2 .2 .5; python -W ignore solve.py press-100-0.1-10000 th 3 2.4 .13 .27; python -W ignore solve.py press-100-0.1-10000 th 3 fit=15000",
+   "sheet-100-01-30-01-10000": "python -W ignore solve.py sheet-100-0.1-3.0-0.1-10000 th 3 2 .2 .5; python -W ignore solve.py sheet-100-0.1-3.0-0.1-10000 th 3 2.4 .13 .27; python -W ignore solve.py sheet-100-0.1-3.0-0.1-10000 th 3 fit=15000",
+   "press-10000-01-10000": "python -W ignore solve.py press-10000-0.1-10000 th 3 2 .2 .5; python -W ignore solve.py press-10000-0.1-10000 th 3 2.4 .13 .27; python -W ignore solve.py press-10000-0.1-10000 th 3 fit=15000",
+   "sheet-10000-01-30-01-10000": "python -W ignore solve.py sheet-10000-0.1-3.0-0.1-10000 th 3 2 .2 .5; python -W ignore solve.py sheet-10000-0.1-3.0-0.1-10000 th 3 2.4 .13 .27; python -W ignore solve.py sheet-10000-0.1-3.0-0.1-10000 th 3 fit=15000",
+   "block-10000-035-10000": "python -W ignore solve.py block-10000-0.35-10000 th 3 3 .15 .3; python -W ignore solve.py block-10000-0.35-10000 th 3 3 .1 .2; python -W ignore solve.py block-10000-0.35-10000 th 3 fit=16000",
+   "sheet-1-01-30-01-0": "python -W ignore solve.py sheet-1-0.1-3.0-0.1-0 th 3 2 .2 .5; python -W ignore solve.py sheet-1-0.1-3.0-0.1-0 th 3 1.7 .12 .38; python -W ignore solve.py sheet-1-0.1-3.0-0.1-0 th 3 fit=15000",
+   "sheet-10000-01-30-01-0": "python -W ignore solve.py sheet-10000-0.1-3.0-0.1-0 th 3 2 .2 .5; python -W ignore solve.py sheet-10000-0.1-3.0-0.1-0 th 3 1.7 .12 .38; python -W ignore solve.py sheet-10000-0.1-3.0-0.1-0 th 3 fit=15000",
+   "press-100-003-0": "python -W ignore solve.py press-100-0.03-0 th 3 2 .2 .5; python -W ignore solve.py press-100-0.03-0 th 3 1.7 .12 .38; python -W ignore solve.py press-100-0.03-0 th 3 fit=15000",
+   "sheet-100-005-30-01-0": "python -W ignore solve.py sheet-100-0.05-3.0-0.1-0 th 3 2 .2 .5; python -W ignore solve.py sheet-100-0.05-3.0-0.1-0 th 3 1.7 .12 .38; python -W ignore solve.py sheet-100-0.05-3.0-0.1-0 th 3 fit=15000",
+   "p4rest": "python -W ignore solve.py floor-10000-0.1-0 th 4 2 .2 .5; python -W ignore solve.py press-100-0.1-0 th 4 2.6 .25 .6; python -W ignore solve.py block-100-0.35-0 th 4 2 .2 .5; python -W ignore solve.py sheet-100-0.1-3.0-0.1-0 th 4 2.4 .25 .6"
+  },
+  "files": [
+   "ball.py",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e7e5d35ba9e9c77f62bf11cacef36112153a87f8c0d274df1b9703e20c05e788",
+   "seat_commit": "adab1e545d87c37956a87eb583f4519ab1fad173",
+   "committed": "2026-12-29T00:08:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
