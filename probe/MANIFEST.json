@@ -1,0 +1,22 @@
+[
+ {
+  "path": "ball.py",
+  "sha256_local": "95a0c8aa1253ca25e2780769a37f88ada04ddc7bd576648ee47d1840987a1b5d",
+  "sha256_copied": "95a0c8aa1253ca25e2780769a37f88ada04ddc7bd576648ee47d1840987a1b5d"
+ },
+ {
+  "path": "refr.py",
+  "sha256_local": "96ff334d49739e8fefdaaf1000a952d7abb06dcad804a69c3638b382864960fe",
+  "sha256_copied": "96ff334d49739e8fefdaaf1000a952d7abb06dcad804a69c3638b382864960fe"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "c0ff5471c07745a39be3a1e68fd70396512d8c4b24909455d5ba271be78dbbe6",
+  "sha256_copied": "c0ff5471c07745a39be3a1e68fd70396512d8c4b24909455d5ba271be78dbbe6"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "b2ab578998c79818943995bdd5c6dde14c85e45fee10bf02553f3954b39f832c",
+  "sha256_copied": "b2ab578998c79818943995bdd5c6dde14c85e45fee10bf02553f3954b39f832c"
+ }
+]
