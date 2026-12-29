@@ -1,0 +1,9 @@
+w1000	python sw.py scene=tny,bal,elp,spb rho=1000 dt=.05 strike=1 look=0:0:0,least every=1
+v1000	python sw.py scene=tny,spb rho=1000 dt=.05 look=least h=.5 every=1
+u1000	python sw.py scene=bal,elp rho=1000 dt=.05 look=least h=.5 every=1
+w100	python sw.py scene=tny,bal,elp,spb rho=100 dt=.05 strike=1 look=0:0:0,least every=1
+v100	python sw.py scene=tny,spb rho=100 dt=.05 look=least h=.5 every=1
+u100	python sw.py scene=bal,elp rho=100 dt=.05 look=least h=.5 every=1
+w10	python sw.py scene=tny,bal,elp,spb rho=10 dt=.05 strike=1 look=0:0:0,least every=1
+v10	python sw.py scene=tny,spb rho=10 dt=.05 look=least h=.5 every=1
+u10	python sw.py scene=bal,elp rho=10 dt=.05 look=least h=.5 every=1
