@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-29T01:29:14+00:00, committed before the probe ran: diag probe r7hlf-a, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r7hlf-a1": "python run.py spin-100-b two.json steps=2 start=soft again=0 && python run.py spin-100-b one.json steps=1 start=soft again=0 save=st.npz && python run.py spin-100-b go.json steps=1 start=soft again=0 load0=st.npz",
+   "r7hlf-a2": "python run.py spin-100-b a2.json steps=1 start=soft again=0 h=.5",
+   "r7hlf-a3": "python run.py spin-100-b a3.json steps=1 start=soft again=0 h=.6666666667",
+   "r7hlf-a4": "python run.py lane-100-b a4.json steps=2 start=soft again=0 h=.5"
+  },
+  "files": [
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "MKL_DISABLE_FAST_MM=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "82e5fda7052f6de1d131c625f389f8623ab816f7b31f2cde9433d91ab5eb5d35",
+   "seat_commit": "e84a4ebb857c3308efea24ac330dec7affde6678",
+   "committed": "2026-12-29T01:28:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
