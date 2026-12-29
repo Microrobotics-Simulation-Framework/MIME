@@ -1,0 +1,10 @@
+K2	python -W ignore clw.py out.jsonl q=1.6,hot=0,hb=0,law=.003/0+.003/1e4 rr:1e-2:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=3,hb=0,law=.003/0+.003/1e4 rr:1e-2:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=4,hb=0,law=.003/0+.003/1e4 rr:1e-2:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=6,hb=0,law=.003/0+.003/1e4 rr:1e-2:100:1e4:0
+K3	python -W ignore clw.py out.jsonl q=1.6,hot=0,hb=0,law=.003/0+.003/1e4 rr:1e-3:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=4,hb=0,law=.003/0+.003/1e4 rr:1e-3:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=6,hb=0,law=.003/0+.003/1e4 rr:1e-3:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=8,hb=0,law=.003/0+.003/1e4 rr:1e-3:100:1e4:0
+K4	python -W ignore clw.py out.jsonl q=1.6,hot=0,hb=0,law=.003/0+.003/1e4 rr:1e-4:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=6,hb=0,law=.003/0+.003/1e4 rr:1e-4:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=8,hb=0,law=.003/0+.003/1e4 rr:1e-4:100:1e4:0 ; python -W ignore clw.py out.jsonl q=1.6,hot=9,hb=0,law=.003/0+.003/1e4 rr:1e-4:100:1e4:0
+M10	python -W ignore clw.py out.jsonl q=1.6/1.2,law=.003/0+.003/100+.003/1e4+.001/100+.001/1e4 duo:1e-3:100:1e3:.5
+M11	python -W ignore clw.py out.jsonl q=1.6/1.2,law=.003/0+.003/100+.003/1e4+.001/100+.001/1e4 duo:1e-5:100:1e3:.5
+M20	python -W ignore clw.py out.jsonl q=1.6/1.2,law=.003/0+.003/100+.003/1e4+.001/100+.001/1e4 wave:1e-3:100:1e3:.05
+M21	python -W ignore clw.py out.jsonl q=1.6/1.2,law=.003/0+.003/100+.003/1e4+.001/100+.001/1e4 wave:1e-5:100:1e3:.05
+M30	python -W ignore clw.py out.jsonl q=1.6/1.2,law=.003/0+.003/100+.003/1e4+.001/100+.001/1e4 wedge:1e-3:100:1e4:.1
+M31	python -W ignore clw.py out.jsonl q=1.6/1.2,law=.003/0+.003/100+.003/1e4+.001/100+.001/1e4 wedge:1e-5:100:1e4:.1
+Mh	python -W ignore clw.py out.jsonl q=1.6,hot=7,hb=01,law=.003/0+.003/1e4+.001/1e4 wedge:1e-3:100:1e4:.1 ; python -W ignore clw.py out.jsonl q=1.6,hot=7,hb=0,law=.003/1e4 wedge:1e-3:100:1e4:.1 ; python -W ignore clw.py out.jsonl q=1.6,hot=7,hb=1,law=.003/1e4 wedge:1e-3:100:1e4:.1
