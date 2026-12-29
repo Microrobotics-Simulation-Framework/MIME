@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-29T02:21:39+00:00, committed before the probe ran: diag probe r7fac-r, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pref",
+  "arms": {
+   "r7fac-mov": "python pool.py 4 fresh_mov_290602:1000:c fresh_mov_290602:1000:b fresh_mov_290602:1000:a",
+   "r7fac-spb": "python pool.py 4 fresh_spb_290602:1000:c fresh_spb_290602:1000:b fresh_spb_290602:1000:a fresh_spb_290602:100:c fresh_spb_290602:100:b fresh_spb_290602:100:a",
+   "r7fac-frb": "python pool.py 4 fresh_frb_290602:1000:c fresh_frb_290602:1000:b fresh_frb_290602:1000:a",
+   "r7fac-wal": "python pool.py 4 fresh_wal_290602:1000:c fresh_wal_290602:1000:b fresh_wal_290602:1000:a"
+  },
+  "files": [
+   "ale.py",
+   "char.py",
+   "fem.py",
+   "iface.py",
+   "pool.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c81eba1a66ff083d1bb06cc586e98de6de9aae53c7d45e4e6b7d7daeeb020a95",
+   "seat_commit": "0bb3d718bdc2ab1f1954c9eec5389d7305dde3da",
+   "committed": "2026-12-29T02:21:35+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
