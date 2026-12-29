@@ -1,0 +1,6 @@
+bs	env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -W ignore ssw.py case=blocksoft,dt=.05,pay=0 case=blocksoft,dt=.05,pay=1e-7 case=blocksoft,dt=.05,pay=1e-6 case=blocksoft,dt=.05,pay=1e-5
+bn	env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -W ignore ssw.py case=blocksoft,dt=.05,pay=1e-6,rig=now case=blocksoft,dt=.05,pay=1e-7,rig=now case=blocksoft,dt=.05,pay=1e-5,rig=now case=blocksoft,dt=.05,pay=1e-6,off=.12/.71
+bf	env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -W ignore ssw.py case=blocksoft,dt=.025,pay=1e-6 case=blocksoft,dt=.05,pay=1e-6,f=.5
+ss	env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -W ignore ssw.py case=barsoft,dt=.05,pay=1e-7 case=barsoft,dt=.05,pay=1e-6 case=barsoft,dt=.05,pay=1e-5 case=barsoft,dt=.05,pay=1e-6,rig=now
+ts	env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -W ignore ssw.py case=barstiff,dt=.05,pay=1e-7 case=barstiff,dt=.05,pay=1e-6 case=barstiff,dt=.05,pay=1e-5 case=blockstiff,dt=.05,pay=1e-6
+hs	env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -W ignore ssw.py case=barsoft,dt=.025,pay=1e-6 case=barstiff,dt=.025,pay=1e-6 case=blockstiff,dt=.05,pay=1e-7 case=blockstiff,dt=.05,pay=1e-5
