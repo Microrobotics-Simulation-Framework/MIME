@@ -1,0 +1,14 @@
+push40
+push60
+soft10
+soft10b
+dense
+densesoft
+bar
+wall
+f0
+f1
+f2
+f3
+f4
+bM

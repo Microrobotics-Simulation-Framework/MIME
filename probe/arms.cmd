@@ -1,0 +1,14 @@
+push40	python -W ignore truth.py push40 3 2 .3 .6 .0125 tag=push40_S; python -W ignore truth.py push40 3 1.6 .2 .4 .0125 tag=push40_M
+push60	python -W ignore truth.py push60 3 2 .3 .6 .0125 tag=push60_S; python -W ignore truth.py push60 3 1.6 .2 .4 .0125 tag=push60_M
+soft10	python -W ignore truth.py soft10 3 2 .3 .6 .0125 tag=soft10_S; python -W ignore truth.py soft10 3 1.6 .2 .4 .0125 tag=soft10_M
+soft10b	python -W ignore truth.py soft10b 3 2 .3 .6 .0125 tag=soft10b_S; python -W ignore truth.py soft10b 3 1.6 .2 .4 .0125 tag=soft10b_M
+dense	python -W ignore truth.py dense 3 2 .3 .6 .0125 tag=dense_S; python -W ignore truth.py dense 3 1.6 .2 .4 .0125 tag=dense_M
+densesoft	python -W ignore truth.py dense_soft 3 2 .3 .6 .0125 tag=dense_soft_S; python -W ignore truth.py dense_soft 3 1.6 .2 .4 .0125 tag=dense_soft_M
+bar	python -W ignore truth.py bar 3 2 .3 .6 .0125 tag=bar_S; python -W ignore truth.py bar 3 1.6 .2 .4 .0125 tag=bar_M
+wall	python -W ignore truth.py wall 3 2 .3 .6 .0125 tag=wall_S; python -W ignore truth.py wall 3 1.6 .2 .4 .0125 tag=wall_M
+f0	python -W ignore truth.py fresh-8466-0-32.0 3 2 .3 .6 .0125 tag=fresh0_S; python -W ignore truth.py fresh-8466-0-32.0 3 1.6 .2 .4 .0125 tag=fresh0_M
+f1	python -W ignore truth.py fresh-8466-1-22.6274 3 2 .3 .6 .0125 tag=fresh1_S; python -W ignore truth.py fresh-8466-1-22.6274 3 1.6 .2 .4 .0125 tag=fresh1_M
+f2	python -W ignore truth.py fresh-8466-2-32.0 3 2 .3 .6 .0125 tag=fresh2_S; python -W ignore truth.py fresh-8466-2-32.0 3 1.6 .2 .4 .0125 tag=fresh2_M
+f3	python -W ignore truth.py fresh-8466-3-32.0 3 2 .3 .6 .0125 tag=fresh3_S; python -W ignore truth.py fresh-8466-3-32.0 3 1.6 .2 .4 .0125 tag=fresh3_M
+f4	python -W ignore truth.py fresh-8466-4-90.5097 3 2 .3 .6 .0125 tag=fresh4_S; python -W ignore truth.py fresh-8466-4-90.5097 3 1.6 .2 .4 .0125 tag=fresh4_M
+bM	python -W ignore truth.py base 3 1.6 .2 .4 .0125 tag=base_M; python -W ignore truth.py base 3 2 .3 .6 .0125 tag=base_S

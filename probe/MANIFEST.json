@@ -1,0 +1,12 @@
+[
+ {
+  "path": "cases.py",
+  "sha256_local": "b132fdf6577476a0d45b2f35d524714ee220f3424ddba7677670fc74f73100be",
+  "sha256_copied": "b132fdf6577476a0d45b2f35d524714ee220f3424ddba7677670fc74f73100be"
+ },
+ {
+  "path": "truth.py",
+  "sha256_local": "6f221a967f399fcff028d6e044ecb2b82a9dc7d5c08e7d9b2fb74a549f25d1b8",
+  "sha256_copied": "6f221a967f399fcff028d6e044ecb2b82a9dc7d5c08e7d9b2fb74a549f25d1b8"
+ }
+]
