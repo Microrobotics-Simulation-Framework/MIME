@@ -1,0 +1,8 @@
+r7hlf-r30-bc	mkdir -p out && python box3.py out/spin-soft-30_b.npz scene=spin start=soft rho=30 d=.02 g=1.16 hm=.24 dt=.0025 T=1.2 out=.025 && mkdir -p out && python box3.py out/spin-soft-30_c.npz scene=spin start=soft rho=30 d=.013333 g=1.104 hm=.16 dt=.0016667 T=1.2 out=.025
+r7hlf-r30-d	mkdir -p out && python box3.py out/spin-soft-30_d.npz scene=spin start=soft rho=30 d=.008889 g=1.068 hm=.1067 dt=.0011111 T=1.0 out=.025
+r7hlf-l30-bc	mkdir -p out && python box3.py out/lane-soft-30_b.npz scene=lane start=soft rho=30 d=.02 g=1.16 hm=.24 dt=.005 T=3.4 out=.025 && mkdir -p out && python box3.py out/lane-soft-30_c.npz scene=lane start=soft rho=30 d=.013333 g=1.104 hm=.16 dt=.0033333 T=3.4 out=.025
+r7hlf-l30-d	mkdir -p out && python box3.py out/lane-soft-30_d.npz scene=lane start=soft rho=30 d=.008889 g=1.068 hm=.1067 dt=.0025 T=3.4 out=.025
+r7hlf-r100-bc	mkdir -p out && python box3.py out/spin-soft-100_b.npz scene=spin start=soft rho=100 d=.02 g=1.16 hm=.24 dt=.0025 T=1.2 out=.025 && mkdir -p out && python box3.py out/spin-soft-100_c.npz scene=spin start=soft rho=100 d=.013333 g=1.104 hm=.16 dt=.0016667 T=1.2 out=.025
+r7hlf-r100-d	mkdir -p out && python box3.py out/spin-soft-100_d.npz scene=spin start=soft rho=100 d=.008889 g=1.068 hm=.1067 dt=.0011111 T=1.0 out=.025
+r7hlf-l100-bc	mkdir -p out && python box3.py out/lane-soft-100_b.npz scene=lane start=soft rho=100 d=.02 g=1.16 hm=.24 dt=.005 T=3.4 out=.025 && mkdir -p out && python box3.py out/lane-soft-100_c.npz scene=lane start=soft rho=100 d=.013333 g=1.104 hm=.16 dt=.0033333 T=3.4 out=.025
+r7hlf-l100-d	mkdir -p out && python box3.py out/lane-soft-100_d.npz scene=lane start=soft rho=100 d=.008889 g=1.068 hm=.1067 dt=.0025 T=3.4 out=.025

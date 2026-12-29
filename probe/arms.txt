@@ -1,0 +1,8 @@
+r7hlf-r30-bc
+r7hlf-r30-d
+r7hlf-l30-bc
+r7hlf-l30-d
+r7hlf-r100-bc
+r7hlf-r100-d
+r7hlf-l100-bc
+r7hlf-l100-d
