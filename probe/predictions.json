@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-29T05:25:34+00:00, committed before the probe ran: diag probe r7wrn-6b2, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "truthb",
+  "arms": {
+   "t": "for s in two-30-300-0.06-0 two-30-300-0.02-0; do python -W ignore truth2.py $s; done"
+  },
+  "files": [
+   "fscene.py",
+   "kern.py",
+   "scene3.py",
+   "soft3.py",
+   "softfe.py",
+   "softscene.py",
+   "truth2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "CARD7.md",
+   "sha256": "65e6b8a6c3ff8564fa8149713dab5bef106659a0a151af09518b895bad4a0a8a",
+   "seat_commit": "d1fff81b9d6db30935d73d854891d9042821fe7b",
+   "committed": "2026-12-29T05:24:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
