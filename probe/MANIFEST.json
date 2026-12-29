@@ -1,0 +1,57 @@
+[
+ {
+  "path": "att.py",
+  "sha256_local": "7b2fed2907ef6425c410414a86b92daddcbd4ffb3de842fde82a92628d1ca2ab",
+  "sha256_copied": "7b2fed2907ef6425c410414a86b92daddcbd4ffb3de842fde82a92628d1ca2ab"
+ },
+ {
+  "path": "clo.py",
+  "sha256_local": "6937d20c4e1634047a0b4c4ae2d4f0cf02c17fdc305de2d59e31f1a2c0dc3526",
+  "sha256_copied": "6937d20c4e1634047a0b4c4ae2d4f0cf02c17fdc305de2d59e31f1a2c0dc3526"
+ },
+ {
+  "path": "con.py",
+  "sha256_local": "cd9be597af9b63463e61769aa0463f9d59b5718b69837e6d8683f76333ed29fe",
+  "sha256_copied": "cd9be597af9b63463e61769aa0463f9d59b5718b69837e6d8683f76333ed29fe"
+ },
+ {
+  "path": "core.py",
+  "sha256_local": "31f58c9db5b35fa1d17c68a35af2d6c7bea46acb013fd3a98f08be7122cf65fa",
+  "sha256_copied": "31f58c9db5b35fa1d17c68a35af2d6c7bea46acb013fd3a98f08be7122cf65fa"
+ },
+ {
+  "path": "dist.py",
+  "sha256_local": "672d93eb3c87021a673c3828ca71aa25d66a41845e5c183d3609af0bfda8cb34",
+  "sha256_copied": "672d93eb3c87021a673c3828ca71aa25d66a41845e5c183d3609af0bfda8cb34"
+ },
+ {
+  "path": "film.py",
+  "sha256_local": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06",
+  "sha256_copied": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06"
+ },
+ {
+  "path": "foot.py",
+  "sha256_local": "6583bf26eabafd7aa2c1370d16f3ddd89d6023ab8e10f24b82661845c902a858",
+  "sha256_copied": "6583bf26eabafd7aa2c1370d16f3ddd89d6023ab8e10f24b82661845c902a858"
+ },
+ {
+  "path": "mine.py",
+  "sha256_local": "d5eaa5b1803b16249fb66e2477456c33d73bad705542201d368b5e3d48ea8eb2",
+  "sha256_copied": "d5eaa5b1803b16249fb66e2477456c33d73bad705542201d368b5e3d48ea8eb2"
+ },
+ {
+  "path": "pieces.py",
+  "sha256_local": "be8d73444abbd937a5959ac101e9a52235ea946bdc3bde600f52bbecff7dacc7",
+  "sha256_copied": "be8d73444abbd937a5959ac101e9a52235ea946bdc3bde600f52bbecff7dacc7"
+ },
+ {
+  "path": "pl.py",
+  "sha256_local": "4674fd8900e37dd0066219451ab714a325c886749812a14c6a0ce8b519100d39",
+  "sha256_copied": "4674fd8900e37dd0066219451ab714a325c886749812a14c6a0ce8b519100d39"
+ },
+ {
+  "path": "strike.py",
+  "sha256_local": "9401334ed7f9efa8e09c06d1df3f45730b007b018450ba6bcf307ccf113e88cf",
+  "sha256_copied": "9401334ed7f9efa8e09c06d1df3f45730b007b018450ba6bcf307ccf113e88cf"
+ }
+]
