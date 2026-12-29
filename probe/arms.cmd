@@ -1,0 +1,12 @@
+S0	python -W ignore two.py out.jsonl 3519945249 s0/s5/s10/s16/s23 k=.1
+S1	python -W ignore two.py out.jsonl 3519945249 s1/s6/s11/s17 k=.1
+S2	python -W ignore two.py out.jsonl 3519945249 s2/s7/s12/s18 k=.1
+S3	python -W ignore two.py out.jsonl 3519945249 s3/s8/s13/s19 k=.1
+S4	python -W ignore two.py out.jsonl 3519945249 s4/s9/s15/s21 k=.1
+B0	python -W ignore two.py out.jsonl 3519945249 b0/b7/c0 k=.1
+B1	python -W ignore two.py out.jsonl 3519945249 b1/b8/c1 k=.1
+B2	python -W ignore two.py out.jsonl 3519945249 b2/b10/c3 k=.1
+B3	python -W ignore two.py out.jsonl 3519945249 b5/b11/c5 k=.1
+O0	python -W ignore two.py out.jsonl 3519945249 o0/o6/o12/r1/r4 k=.1
+O1	python -W ignore two.py out.jsonl 3519945249 o2/o7/o14/r2 k=.1
+O2	python -W ignore two.py out.jsonl 3519945249 o4/o11/r0/r3 k=.1
