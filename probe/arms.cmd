@@ -1,0 +1,1 @@
+st3	python box3.py out/cstream-20_c.npz scene=cstream rho=20 d=.0333 g=1.104 hm=.667 dt=.0133 start=soft T=70 out=1 ; python box3.py out/cstream-0.5_c.npz scene=cstream rho=0.5 d=.0333 g=1.104 hm=.667 dt=.0133 start=soft T=20 out=1
