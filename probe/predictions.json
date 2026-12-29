@@ -1,0 +1,47 @@
+{
+ "written": "2026-12-29T03:26:39+00:00, committed before the probe ran: diag probe r7out-i6, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "plane",
+  "arms": {
+   "i6": "python refs.py 4 ls:20:b:dt=.05:h=.8:lay=.08 ld:20:b:dt=.05:h=.8:lay=.08 ls:20:a:dt=.1:h=.8:lay=.08 ld:20:a:dt=.1:h=.8:lay=.08"
+  },
+  "files": [
+   "ale.py",
+   "aref.py",
+   "fast.py",
+   "leanb.py",
+   "pull.py",
+   "refs.py",
+   "rul.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dcaacfba290547fc83bdba8d214700ed670b5a05ffc68ea20c772842f5703b3e",
+   "seat_commit": "6efcc86c087b0036a45fbded62fe825d6de5e92c",
+   "committed": "2026-12-29T03:22:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
