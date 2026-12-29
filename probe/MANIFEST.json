@@ -1,0 +1,62 @@
+[
+ {
+  "path": "bend.py",
+  "sha256_local": "1338d51aad426be40f81dc1665ce443e160eb96d3c4c81ae13252622f22a04f8",
+  "sha256_copied": "1338d51aad426be40f81dc1665ce443e160eb96d3c4c81ae13252622f22a04f8"
+ },
+ {
+  "path": "chk.py",
+  "sha256_local": "fa471bfa6a629576d9176f0cd76dd72044bc0b37323466a17dffb792ee39da1f",
+  "sha256_copied": "fa471bfa6a629576d9176f0cd76dd72044bc0b37323466a17dffb792ee39da1f"
+ },
+ {
+  "path": "kern.py",
+  "sha256_local": "843461e27aae237b0cb4420d59ab2b430330c282e76d6f945c295f5744383094",
+  "sha256_copied": "843461e27aae237b0cb4420d59ab2b430330c282e76d6f945c295f5744383094"
+ },
+ {
+  "path": "kern2.py",
+  "sha256_local": "362efe2a081c37ae5280e897093f4c77ff9b7661b4329793f253fc741d6b7724",
+  "sha256_copied": "362efe2a081c37ae5280e897093f4c77ff9b7661b4329793f253fc741d6b7724"
+ },
+ {
+  "path": "limit.py",
+  "sha256_local": "605e04706a1556d1201d1a30852b8813df5fff3e53b1e9fa0d36e6e3f9bdeda5",
+  "sha256_copied": "605e04706a1556d1201d1a30852b8813df5fff3e53b1e9fa0d36e6e3f9bdeda5"
+ },
+ {
+  "path": "march3.py",
+  "sha256_local": "9c6b0f81c0496f253eb50c3f1a48899c2d71d510f5b866539b643dc180a3b138",
+  "sha256_copied": "9c6b0f81c0496f253eb50c3f1a48899c2d71d510f5b866539b643dc180a3b138"
+ },
+ {
+  "path": "push.py",
+  "sha256_local": "32975a86d820542d84924488cc23bf5f4a8eeb2de4fc823098102757b4e419bd",
+  "sha256_copied": "32975a86d820542d84924488cc23bf5f4a8eeb2de4fc823098102757b4e419bd"
+ },
+ {
+  "path": "rig.py",
+  "sha256_local": "2c54cb4127a02c55b26cd249eadace08e2affff9227ff9d8974f197865796c26",
+  "sha256_copied": "2c54cb4127a02c55b26cd249eadace08e2affff9227ff9d8974f197865796c26"
+ },
+ {
+  "path": "scene.py",
+  "sha256_local": "4280e1dcc2610b1f1ca6adb358ccadae3f719129640b92b9c431bc95f4c30305",
+  "sha256_copied": "4280e1dcc2610b1f1ca6adb358ccadae3f719129640b92b9c431bc95f4c30305"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ },
+ {
+  "path": "soft3.py",
+  "sha256_local": "c9f4262ca307fe4f38426362e48fb183925c3f3cda2d145a8f33b47c48224729",
+  "sha256_copied": "c9f4262ca307fe4f38426362e48fb183925c3f3cda2d145a8f33b47c48224729"
+ },
+ {
+  "path": "swim.py",
+  "sha256_local": "915401f16768b69fa20c10bf501c51aca11914f390076e2a278a2deb3b853d2a",
+  "sha256_copied": "915401f16768b69fa20c10bf501c51aca11914f390076e2a278a2deb3b853d2a"
+ }
+]
