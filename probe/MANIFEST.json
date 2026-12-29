@@ -1,0 +1,27 @@
+[
+ {
+  "path": "scenes.json",
+  "sha256_local": "8f4f836aea286cf3cc695e26ce2ecafacd61f86a63ffadcfdc92af0acb8a50bf",
+  "sha256_copied": "8f4f836aea286cf3cc695e26ce2ecafacd61f86a63ffadcfdc92af0acb8a50bf"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "c0ff5471c07745a39be3a1e68fd70396512d8c4b24909455d5ba271be78dbbe6",
+  "sha256_copied": "c0ff5471c07745a39be3a1e68fd70396512d8c4b24909455d5ba271be78dbbe6"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "b2ab578998c79818943995bdd5c6dde14c85e45fee10bf02553f3954b39f832c",
+  "sha256_copied": "b2ab578998c79818943995bdd5c6dde14c85e45fee10bf02553f3954b39f832c"
+ },
+ {
+  "path": "spec.py",
+  "sha256_local": "98c5c6feb6081ea0d5c917d482900d055bcde8d8bcc3efe0afb6c7abf95abece",
+  "sha256_copied": "98c5c6feb6081ea0d5c917d482900d055bcde8d8bcc3efe0afb6c7abf95abece"
+ },
+ {
+  "path": "truth.py",
+  "sha256_local": "d001470e5435976eae5b235c4308f97b7dec74647771d351cdf3bd6b9f69ce89",
+  "sha256_copied": "d001470e5435976eae5b235c4308f97b7dec74647771d351cdf3bd6b9f69ce89"
+ }
+]
