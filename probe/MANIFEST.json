@@ -1,0 +1,62 @@
+[
+ {
+  "path": "cases.py",
+  "sha256_local": "7684de2ef37f032e889919d00e2d1ac004f20d65f692e29a2471aedc070f1292",
+  "sha256_copied": "7684de2ef37f032e889919d00e2d1ac004f20d65f692e29a2471aedc070f1292"
+ },
+ {
+  "path": "fork.py",
+  "sha256_local": "7589b65750d5e33a3d56b61b4e6de1701d2daf621b9290d634f7862f5849ac07",
+  "sha256_copied": "7589b65750d5e33a3d56b61b4e6de1701d2daf621b9290d634f7862f5849ac07"
+ },
+ {
+  "path": "form.py",
+  "sha256_local": "d564acec5c80ddcdb17aebc8e2d86af008dd373ba6cfb1f27b3de0473fa83570",
+  "sha256_copied": "d564acec5c80ddcdb17aebc8e2d86af008dd373ba6cfb1f27b3de0473fa83570"
+ },
+ {
+  "path": "kern.py",
+  "sha256_local": "843461e27aae237b0cb4420d59ab2b430330c282e76d6f945c295f5744383094",
+  "sha256_copied": "843461e27aae237b0cb4420d59ab2b430330c282e76d6f945c295f5744383094"
+ },
+ {
+  "path": "kern2.py",
+  "sha256_local": "362efe2a081c37ae5280e897093f4c77ff9b7661b4329793f253fc741d6b7724",
+  "sha256_copied": "362efe2a081c37ae5280e897093f4c77ff9b7661b4329793f253fc741d6b7724"
+ },
+ {
+  "path": "lay.py",
+  "sha256_local": "076a69e685680df916b5a07215e79bb9a062d237b7a2302a1c2c0ef7c703a045",
+  "sha256_copied": "076a69e685680df916b5a07215e79bb9a062d237b7a2302a1c2c0ef7c703a045"
+ },
+ {
+  "path": "march3.py",
+  "sha256_local": "964324810eae0594a796d40651521ac35c289ac68db15b88bba8c61e0f774c1b",
+  "sha256_copied": "964324810eae0594a796d40651521ac35c289ac68db15b88bba8c61e0f774c1b"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ },
+ {
+  "path": "scenes3.py",
+  "sha256_local": "7ad3da2b80438b93d938fbd1e0c377f95d5d32412c514edd89feba88ddd557c0",
+  "sha256_copied": "7ad3da2b80438b93d938fbd1e0c377f95d5d32412c514edd89feba88ddd557c0"
+ },
+ {
+  "path": "soft3.py",
+  "sha256_local": "4e5cd1cc250de7b7c6c826904821539233652d0fd3f7e18b0a58e1d250b30a22",
+  "sha256_copied": "4e5cd1cc250de7b7c6c826904821539233652d0fd3f7e18b0a58e1d250b30a22"
+ },
+ {
+  "path": "still.py",
+  "sha256_local": "048b6194c497b90fc9f5abdb89bc25b6e90c58622f027fe35cbabb8a745a2002",
+  "sha256_copied": "048b6194c497b90fc9f5abdb89bc25b6e90c58622f027fe35cbabb8a745a2002"
+ },
+ {
+  "path": "unseen.py",
+  "sha256_local": "868e2cd7ddfb81d37d9658d376e557192a13869b01a073b3d57d2757f0b8fc60",
+  "sha256_copied": "868e2cd7ddfb81d37d9658d376e557192a13869b01a073b3d57d2757f0b8fc60"
+ }
+]
