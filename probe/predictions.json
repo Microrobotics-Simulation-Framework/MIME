@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-29T04:36:35+00:00, committed before the probe ran: diag probe r7vol-f2, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f0": "python vm.py out/f0_.05.json scene=f0 dt=.05 && python vm.py out/f0_.025.json scene=f0 dt=.025",
+   "f1": "python vm.py out/f1_.05.json scene=f1 dt=.05 && python vm.py out/f1_.025.json scene=f1 dt=.025",
+   "f2": "python vm.py out/f2_.05.json scene=f2 dt=.05 && python vm.py out/f2_.025.json scene=f2 dt=.025",
+   "f3": "python vm.py out/f3_.05.json scene=f3 dt=.05 && python vm.py out/f3_.025.json scene=f3 dt=.025",
+   "f4": "python vm.py out/f4_.05.json scene=f4 dt=.05 && python vm.py out/f4_.025.json scene=f4 dt=.025",
+   "f5": "python vm.py out/f5_.05.json scene=f5 dt=.05 && python vm.py out/f5_.025.json scene=f5 dt=.025",
+   "f6": "python vm.py out/f6_.05.json scene=f6 dt=.05 && python vm.py out/f6_.025.json scene=f6 dt=.025",
+   "f7": "python vm.py out/f7_.05.json scene=f7 dt=.05 && python vm.py out/f7_.025.json scene=f7 dt=.025"
+  },
+  "files": [
+   "coat.py",
+   "core.py",
+   "laws.py",
+   "ref.py",
+   "ref0.py",
+   "scn.py",
+   "smap.py",
+   "softfe.py",
+   "softscene.py",
+   "vm.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "29e270351d493a76a225b3e72edefdda4ca68c861e18565653069cec67c134d3",
+   "seat_commit": "5b266f6dcca21512978263ef2fb008ba61a6fbc2",
+   "committed": "2026-12-29T03:59:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
