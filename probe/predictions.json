@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-29T00:57:25+00:00, committed before the probe ran: diag probe r7tr2-g, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "fresh-sheet-553872": "LAY=.008,.016,.03 python -W ignore solve.py fresh-sheet-553872 th 3 2.4 .25 .45; LAY=.008,.016,.03 python -W ignore solve.py fresh-sheet-553872 th 3 2 .2 .35; LAY=.008,.016,.03 CUT=.12 python -W ignore solve.py fresh-sheet-553872 th 3 2.4 .25 .45; LAY=.008,.016,.03 CUT=.08 python -W ignore solve.py fresh-sheet-553872 th 3 2.4 .25 .45",
+   "fresh-sheet-971161": "LAY=.008,.016,.03 python -W ignore solve.py fresh-sheet-971161 th 3 2.4 .25 .45; LAY=.008,.016,.03 python -W ignore solve.py fresh-sheet-971161 th 3 2 .2 .35; LAY=.008,.016,.03 CUT=.12 python -W ignore solve.py fresh-sheet-971161 th 3 2.4 .25 .45; LAY=.008,.016,.03 CUT=.06 python -W ignore solve.py fresh-sheet-971161 th 3 2.4 .25 .45",
+   "fresh-bent-500034": "LAY=.008,.016,.03 python -W ignore solve.py fresh-bent-500034 th 3 2.4 .25 .45; LAY=.008,.016,.03 python -W ignore solve.py fresh-bent-500034 th 3 2 .2 .35; LAY=.008,.016,.03 CUT=.12 python -W ignore solve.py fresh-bent-500034 th 3 2.4 .25 .45; LAY=.008,.016,.03 CUT=.06 python -W ignore solve.py fresh-bent-500034 th 3 2.4 .25 .45",
+   "sheet-1-01-30-01-10000": "LAY=.008,.016,.03 CUT=.12 python -W ignore solve.py sheet-1-0.1-3.0-0.1-10000 th 3 2.4 .25 .45; LAY=.008,.016,.03 CUT=.08 python -W ignore solve.py sheet-1-0.1-3.0-0.1-10000 th 3 2.4 .25 .45",
+   "cant-1-10000": "LAY=.008,.016,.03 python -W ignore solve.py cant-1-10000 th 3 2.8 .35 .6; LAY=.008,.016,.03 python -W ignore solve.py cant-1-10000 th 3 2.4 .25 .45; LAY=.008,.016,.03 python -W ignore solve.py cant-1-10000 th 3 2 .2 .35",
+   "cant-100-10000": "LAY=.008,.016,.03 python -W ignore solve.py cant-100-10000 th 3 2.8 .35 .6; LAY=.008,.016,.03 python -W ignore solve.py cant-100-10000 th 3 2.4 .25 .45; LAY=.008,.016,.03 python -W ignore solve.py cant-100-10000 th 3 2 .2 .35"
+  },
+  "files": [
+   "ball.py",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5b0c0530985bff2151abf9c436eaae20bf3ac5df5f88fac5e5686100e468aae0",
+   "seat_commit": "04bc53849805c598297209a097c3e085cd0b7a2e",
+   "committed": "2026-12-29T00:56:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
