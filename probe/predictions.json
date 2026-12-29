@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-29T04:07:08+00:00, committed before the probe ran: diag probe r7chp-p2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p16b": "python pair.py roomc-10-b p16b steps=3 start=soft again=0 -- lots=0 -- lots=1 order=2",
+   "p22b": "python pair.py roomd-10-b p22b steps=2 start=soft again=0 -- lots=0 -- lots=1 order=2"
+  },
+  "files": [
+   "cloud.py",
+   "cnt.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "gather.py",
+   "lean.py",
+   "one.py",
+   "pair.py",
+   "prof.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "t1.py",
+   "t2.py",
+   "t3.py",
+   "t4.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fbee5693ce05db0ba872e249b1bccd4698dcc49f24e32680704bd16d4d0b08bd",
+   "seat_commit": "907e49cbe9dc5b3efca38bf9eed96af31f07a935",
+   "committed": "2026-12-29T04:07:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
