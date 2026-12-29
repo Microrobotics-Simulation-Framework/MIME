@@ -1,0 +1,9 @@
+ha0	python -W ignore clw.py out.jsonl q=1.6,hot=7,hb=0,law=.003/0+.003/1e4 rr:1e-3:100:1e4:0
+ha1	python -W ignore clw.py out.jsonl q=1.6,hot=7,hb=1,law=.003/0+.003/1e4 rr:1e-3:100:1e4:0
+ha01	python -W ignore clw.py out.jsonl q=1.6,hot=7,hb=01,law=.003/0+.003/1e4 rr:1e-3:100:1e4:0
+hb0	python -W ignore clw.py out.jsonl q=1.6,hot=10,hb=0,law=.003/0+.003/1e4 rr:1e-5:100:1e4:0
+hb1	python -W ignore clw.py out.jsonl q=1.6,hot=10,hb=1,law=.003/0+.003/1e4 rr:1e-5:100:1e4:0
+hb01	python -W ignore clw.py out.jsonl q=1.6,hot=10,hb=01,law=.003/0+.003/1e4 rr:1e-5:100:1e4:0
+hc0	python -W ignore clw.py out.jsonl q=1.6,hot=12,hb=0,law=.003/0+.003/1e4 rr:1e-6:100:1e4:0
+hc1	python -W ignore clw.py out.jsonl q=1.6,hot=12,hb=1,law=.003/0+.003/1e4 rr:1e-6:100:1e4:0
+hc01	python -W ignore clw.py out.jsonl q=1.6,hot=12,hb=01,law=.003/0+.003/1e4 rr:1e-6:100:1e4:0

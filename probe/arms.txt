@@ -1,0 +1,9 @@
+ha0
+ha1
+ha01
+hb0
+hb1
+hb01
+hc0
+hc1
+hc01
