@@ -1,0 +1,6 @@
+stp1000
+stp10
+wal1000
+mov1000
+frb1000
+half
