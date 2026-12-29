@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-29T02:13:34+00:00, committed before the probe ran: diag probe r7sr3-t2, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tpub",
+  "arms": {
+   "F1": "python -W ignore go2.py F1 2 .2 .35; python -W ignore go2.py F1 1.6 .14 .25; python -W ignore go2.py F1 1.3 .1 .2",
+   "F2": "python -W ignore go2.py F2 2 .2 .35; python -W ignore go2.py F2 1.6 .14 .25; python -W ignore go2.py F2 1.3 .1 .2",
+   "R1": "python -W ignore go2.py R1 2 .2 .35; python -W ignore go2.py R1 1.6 .14 .25; python -W ignore go2.py R1 1.3 .1 .2",
+   "H1": "python -W ignore go2.py H1 2 .2 .35; python -W ignore go2.py H1 1.6 .14 .25; python -W ignore go2.py H1 1.3 .1 .2"
+  },
+  "files": [
+   "arcs.py",
+   "go2.py",
+   "scenes.json",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "CARD1.md",
+   "sha256": "488cc3705948275ae4d4cee05c84fbdd91cded01c5f6c8013a91fcc3c5ba8b16",
+   "seat_commit": "7db55b39f59bab733e1bcbf53a25fee7f76a474d",
+   "committed": "2026-12-29T02:13:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
