@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-29T02:47:53+00:00, committed before the probe ran: diag probe r7fac-m, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r7fac-spb": "python sw.py scene=spb rho=1000,100 dt=.025 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-mov": "python sw.py scene=mov rho=1000 dt=.025 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-frb": "python sw.py scene=frb rho=1000 dt=.025 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-sof": "python sw.py scene=sof rho=1000 dt=.025 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-fspb": "python sw.py scene=fresh_spb_290602 rho=1000,100 dt=.025 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-fmov": "python sw.py scene=fresh_mov_290602 rho=1000 dt=.025 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-ffrb": "python sw.py scene=fresh_frb_290602 rho=1000 dt=.025 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-fwal": "python sw.py scene=fresh_wal_290602 rho=1000 dt=.025 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-base": "python sw.py scene=fresh_spb_290602,fresh_mov_290602,fresh_frb_290602,fresh_wal_290602 rho=1000 dt=.025",
+   "r7fac-abase": "python sw.py scene=spb,sof,fresh_spb_290602,fresh_mov_290602 rho=1000 dt=.025 nq=10 look=0:0:0",
+   "r7fac-a1": "python sw.py scene=spb,sof rho=1000 dt=.025 look=0:0:0 nq=10 fac=.7 lad=2,2_4_8",
+   "r7fac-a2": "python sw.py scene=fresh_spb_290602,fresh_mov_290602 rho=1000 dt=.025 look=0:0:0 nq=10 fac=.7 lad=2,2_4_8"
+  },
+  "files": [
+   "leanb.py",
+   "pull.py",
+   "rul.py",
+   "scenes.py",
+   "sw.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1c8429b3924767920332d7df5415cb0d4cd00d692c9744893dd01da61f2308c3",
+   "seat_commit": "f38f5fc1bfd707492cbcea89731067196aa3421b",
+   "committed": "2026-12-29T02:46:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
