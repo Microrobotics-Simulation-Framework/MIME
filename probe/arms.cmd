@@ -1,0 +1,1 @@
+c	env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore fork.py wall "near=(.15,)" n=4 at=7 more=2 "ways=asis:deep0;order:order;still:still;cut:deep5;lift12:lift1e-12;lift8:lift1e-8" tag=c_fork
