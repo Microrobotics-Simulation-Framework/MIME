@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-29T02:28:55+00:00, committed before the probe ran: diag probe r7sr3-t3, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tpub",
+  "arms": {
+   "P1": "python -W ignore go2.py P1 2 .2 .35; python -W ignore go2.py P1 1.6 .14 .25; python -W ignore go2.py P1 1.3 .1 .2",
+   "P2": "python -W ignore go2.py P2 2 .2 .35; python -W ignore go2.py P2 1.6 .14 .25; python -W ignore go2.py P2 1.3 .1 .2",
+   "P3": "python -W ignore go2.py P3 2 .2 .35; python -W ignore go2.py P3 1.6 .14 .25; python -W ignore go2.py P3 1.3 .1 .2",
+   "S1": "python -W ignore go2.py S1 2 .2 .35; python -W ignore go2.py S1 1.6 .14 .25; python -W ignore go2.py S1 1.3 .1 .2",
+   "S2": "python -W ignore go2.py S2 2 .2 .35; python -W ignore go2.py S2 1.6 .14 .25; python -W ignore go2.py S2 1.3 .1 .2",
+   "T1": "python -W ignore go2.py T1 2 .2 .35; python -W ignore go2.py T1 1.6 .14 .25; python -W ignore go2.py T1 1.3 .1 .2",
+   "T2": "python -W ignore go2.py T2 2 .2 .35; python -W ignore go2.py T2 1.6 .14 .25; python -W ignore go2.py T2 1.3 .1 .2",
+   "U1": "python -W ignore go2.py U1 2 .2 .35; python -W ignore go2.py U1 1.6 .14 .25; python -W ignore go2.py U1 1.3 .1 .2",
+   "D1": "LAY=.008,.016,.03 LAYIN=.008,.016,.03 python -W ignore go2.py D1 2.4 .25 .45; LAY=.008,.016,.03 LAYIN=.008,.016,.03 python -W ignore go2.py D1 2 .2 .35",
+   "D2": "LAY=.008,.016,.03 LAYIN=.01,.02 python -W ignore go2.py D2 2.4 .25 .45; LAY=.008,.016,.03 LAYIN=.01,.02 python -W ignore go2.py D2 2 .2 .35"
+  },
+  "files": [
+   "arcs.py",
+   "go2.py",
+   "scenes.json",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "CARD1.md",
+   "sha256": "72380b47e98ac05086af749c1c78b3ac90ce93afb8f4ea4e7e03183b08916d06",
+   "seat_commit": "e38c8d3dd298754df1c8a7fad7ba25926d92e00f",
+   "committed": "2026-12-29T02:28:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
