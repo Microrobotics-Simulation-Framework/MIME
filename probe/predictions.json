@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-29T03:36:35+00:00, committed before the probe ran: diag probe r7swm-y, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "judge",
+  "arms": {
+   "k4": "env NT=4 WE=3 python truth.py s10 space 4 2 .3 .4 48 tag=k4",
+   "l2": "env NT=4 WE=3 python truth.py s10 space 3 2 .1 .35 48 tag=l2",
+   "k4d": "env NT=4 WE=3 python truth.py s01 space 4 2 .3 .4 48 G=1e5 T=1.5 tag=k4d",
+   "l2d": "env NT=4 WE=3 python truth.py s01 space 3 2 .1 .35 48 G=1e5 T=1.5 tag=l2d",
+   "t3": "env NT=4 WE=3 python truth.py thin10 space 3 2 .3 .4 48 tag=t3",
+   "t4": "env NT=4 WE=3 python truth.py thin10 space 3 1.6 .15 .3 48 T=1.5 tag=t4"
+  },
+  "files": [
+   "scene.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fde32ac3174e1888960b463d81d8539e18421d8146a3582ff0063a8ef4f341a2",
+   "seat_commit": "27fb473b1906e3c4eb3816fe653467b7055bbeb8",
+   "committed": "2026-12-29T03:36:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
