@@ -1,0 +1,11 @@
+f1
+f2
+cd1
+cd2
+fd1
+fd2
+b
+s
+sc
+sl
+so
