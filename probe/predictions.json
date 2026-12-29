@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-29T05:52:01+00:00, committed before the probe ran: diag probe r7fol-2, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "r1_100_p0": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py roll-100-0.1-1-None-0 pay=0 ct=1e-7 tag=r1_100_p0",
+   "r1_100_p6": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py roll-100-0.1-1-None-0 pay=1e-6 ct=1e-7 tag=r1_100_p6",
+   "r1_1e4_p0": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py roll-1e4-0.1-1-None-0 pay=0 ct=1e-7 tag=r1_1e4_p0",
+   "r1_1e4_p6": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py roll-1e4-0.1-1-None-0 pay=1e-6 ct=1e-7 tag=r1_1e4_p6",
+   "r07_100_p0": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py roll-100-0.1-0.7-None-0 pay=0 ct=1e-7 tag=r07_100_p0",
+   "r07_100_p6": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py roll-100-0.1-0.7-None-0 pay=1e-6 ct=1e-7 tag=r07_100_p6",
+   "r3_p6": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore still.py sheet-100-0.1-3.0-None-0 pay=1e-6 ct=1e-7 tag=r3_p6",
+   "m60_p6": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py block \"near=(.15,)\" n=4 f0=60 pay=1e-6 every=4 T=1.2 tag=m60_p6",
+   "m100_p6": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py block \"near=(.15,)\" n=4 f0=100 pay=1e-6 every=4 T=1.2 tag=m100_p6",
+   "m60_p5": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py block \"near=(.15,)\" n=4 f0=60 pay=1e-5 every=4 T=1.2 tag=m60_p5",
+   "m60_p0": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py block \"near=(.15,)\" n=4 f0=60 pay=0 every=4 T=1.2 tag=m60_p0",
+   "m25_p0": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py block \"near=(.15,)\" n=4 f0=25 pay=0 every=4 T=1.2 tag=m25_p0",
+   "m25_p6": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py block \"near=(.15,)\" n=4 f0=25 pay=1e-6 every=4 T=1.2 tag=m25_p6",
+   "m60_half": "env NP=4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=4 python -W ignore run3.py block \"near=(.15,)\" n=4 f0=60 pay=1e-6 dt=.025 every=4 T=1. tag=m60_half"
+  },
+  "files": [
+   "bend.py",
+   "kern.py",
+   "kern2.py",
+   "march3.py",
+   "run3.py",
+   "scan.py",
+   "scene3.py",
+   "scenes3.py",
+   "selftest.py",
+   "soft3.py",
+   "still.py",
+   "truth/roll-1-0.1-0.7-None-0.npz",
+   "truth/roll-1-0.1-1-None-0.npz",
+   "truth/roll-100-0.1-0.7-None-0.npz",
+   "truth/roll-100-0.1-1-None-0.npz",
+   "truth/roll-1e4-0.1-0.7-None-0.npz",
+   "truth/roll-1e4-0.1-1-None-0.npz",
+   "truth/sheet-100-0.1-3.0-None-0.npz"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9de5402818f1ee14e114a136120f6c1cf96ad4a9ad1d6ac1f440898f3627db07",
+   "seat_commit": "438fd2aae5fcf541ea2638b505529dc82ceccb93",
+   "committed": "2026-12-29T05:51:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
