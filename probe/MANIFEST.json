@@ -1,0 +1,57 @@
+[
+ {
+  "path": "cases.py",
+  "sha256_local": "7684de2ef37f032e889919d00e2d1ac004f20d65f692e29a2471aedc070f1292",
+  "sha256_copied": "7684de2ef37f032e889919d00e2d1ac004f20d65f692e29a2471aedc070f1292"
+ },
+ {
+  "path": "fork.py",
+  "sha256_local": "86445940863e2a730a5a1e1b1da1bcc25653262d082c167d475e0837107f4092",
+  "sha256_copied": "86445940863e2a730a5a1e1b1da1bcc25653262d082c167d475e0837107f4092"
+ },
+ {
+  "path": "form.py",
+  "sha256_local": "d564acec5c80ddcdb17aebc8e2d86af008dd373ba6cfb1f27b3de0473fa83570",
+  "sha256_copied": "d564acec5c80ddcdb17aebc8e2d86af008dd373ba6cfb1f27b3de0473fa83570"
+ },
+ {
+  "path": "kern.py",
+  "sha256_local": "843461e27aae237b0cb4420d59ab2b430330c282e76d6f945c295f5744383094",
+  "sha256_copied": "843461e27aae237b0cb4420d59ab2b430330c282e76d6f945c295f5744383094"
+ },
+ {
+  "path": "kern2.py",
+  "sha256_local": "362efe2a081c37ae5280e897093f4c77ff9b7661b4329793f253fc741d6b7724",
+  "sha256_copied": "362efe2a081c37ae5280e897093f4c77ff9b7661b4329793f253fc741d6b7724"
+ },
+ {
+  "path": "march3.py",
+  "sha256_local": "83f7ff6b0265dbea132f500fa1ae35ce85cbfd639b07cc963b29737455fc9509",
+  "sha256_copied": "83f7ff6b0265dbea132f500fa1ae35ce85cbfd639b07cc963b29737455fc9509"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ },
+ {
+  "path": "scenes3.py",
+  "sha256_local": "7ad3da2b80438b93d938fbd1e0c377f95d5d32412c514edd89feba88ddd557c0",
+  "sha256_copied": "7ad3da2b80438b93d938fbd1e0c377f95d5d32412c514edd89feba88ddd557c0"
+ },
+ {
+  "path": "soft3.py",
+  "sha256_local": "4e5cd1cc250de7b7c6c826904821539233652d0fd3f7e18b0a58e1d250b30a22",
+  "sha256_copied": "4e5cd1cc250de7b7c6c826904821539233652d0fd3f7e18b0a58e1d250b30a22"
+ },
+ {
+  "path": "still.py",
+  "sha256_local": "3ed310868fc6062abe99775f03ed4948c20f7bbd4df63f4a3f03591315640043",
+  "sha256_copied": "3ed310868fc6062abe99775f03ed4948c20f7bbd4df63f4a3f03591315640043"
+ },
+ {
+  "path": "unseen.py",
+  "sha256_local": "868e2cd7ddfb81d37d9658d376e557192a13869b01a073b3d57d2757f0b8fc60",
+  "sha256_copied": "868e2cd7ddfb81d37d9658d376e557192a13869b01a073b3d57d2757f0b8fc60"
+ }
+]
