@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-29T02:22:10+00:00, committed before the probe ran: diag probe r7clw-5, 17 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "F1": "python -W ignore slow.py out.jsonl case=floor who=form half=1",
+   "F2": "python -W ignore slow.py out.jsonl case=floor who=form half=2",
+   "R1": "python -W ignore slow.py out.jsonl case=floor who=ref half=1",
+   "R2": "python -W ignore slow.py out.jsonl case=floor who=ref half=2",
+   "P0": "python -W ignore slow.py out.jsonl case=pair who=form G=100/1000",
+   "P1": "python -W ignore slow.py out.jsonl case=pair who=form G=100/1000 half=1",
+   "Q0": "python -W ignore slow.py out.jsonl case=pair who=ref G=100/1000",
+   "Q1": "python -W ignore slow.py out.jsonl case=pair who=ref G=100/1000 half=1",
+   "Fh": "python -W ignore slow.py out.jsonl case=floor who=form f=.5",
+   "Fs": "python -W ignore slow.py out.jsonl case=floor who=form hot=6",
+   "Ps": "python -W ignore slow.py out.jsonl case=pair who=form G=100/1000 hot=6",
+   "Rq": "python -W ignore slow.py out.jsonl case=floor who=ref q=.6",
+   "Rk": "python -W ignore slow.py out.jsonl case=floor who=ref k=3",
+   "N0": "python -W ignore slow.py out.jsonl case=floor who=form p0=1e-9 tau=0 T=3000 d0=.2 dm=300",
+   "N1": "python -W ignore slow.py out.jsonl case=floor who=ref p0=1e-9 tau=0 T=3000 d0=.2 dm=300",
+   "S0": "python -W ignore slow.py out.jsonl case=floor who=form s=.001 T=3000/6000/9000/9030 dm=600/600/600/2",
+   "S1": "python -W ignore slow.py out.jsonl case=floor who=ref s=.001 T=3000/6000/9000/9030 dm=600/600/600/2"
+  },
+  "files": [
+   "att.py",
+   "clw.py",
+   "con.py",
+   "core.py",
+   "dist.py",
+   "film.py",
+   "foot.py",
+   "gen.py",
+   "law.py",
+   "mine.py",
+   "pieces.py",
+   "shapes.py",
+   "slow.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "617483d9691aac4dffffea4b18bc64c41a5da76d8cf2aff381e9ba5280a66ffa",
+   "seat_commit": "3c59be1dea9ee0cf12215754e97348c90b836f0b",
+   "committed": "2026-12-29T01:52:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
