@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-29T01:38:56+00:00, committed before the probe ran: diag probe r7asm-3, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "w15": "python -W ignore truth.py wall15 3 2 .3 .6 .0125 tag=wall15_S; python -W ignore truth.py wall15 3 1.6 .2 .4 .0125 tag=wall15_M",
+   "sl": "python -W ignore truth.py slant 3 2 .3 .6 .0125 tag=slant_S; python -W ignore truth.py slant 3 1.6 .2 .4 .0125 tag=slant_M",
+   "wK": "python -W ignore truth.py wall 4 2 .3 .6 .0125 tag=wall_S4",
+   "sK": "python -W ignore truth.py soft10 4 2 .3 .6 .0125 tag=soft10_S4; python -W ignore truth.py soft10 3 1.6 .2 .4 .00625 tag=soft10_M_th",
+   "f4K": "python -W ignore truth.py fresh-8466-4-90.5097 4 2 .3 .6 .0125 tag=fresh4_S4"
+  },
+  "files": [
+   "cases.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6cdd378f3ace62ee18b4687aef7b83e909119de29ea59d9cdefd6a4b0d3639f6",
+   "seat_commit": "d599df799a81580d8854ac6ea8e3cacd0bd1913f",
+   "committed": "2026-12-29T01:37:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
