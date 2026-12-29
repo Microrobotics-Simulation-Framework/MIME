@@ -1,0 +1,12 @@
+push1100
+push110
+push11
+push10100
+push1e4100
+cham1100100
+cham110100
+cham11100
+ctl
+hp
+hc
+con
