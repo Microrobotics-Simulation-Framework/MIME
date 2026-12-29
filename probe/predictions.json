@@ -1,0 +1,88 @@
+{
+ "written": "2026-12-29T03:41:27+00:00, committed before the probe ran: diag probe r7lad-6, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "roll": "python -W ignore films.py out.jsonl k=.1,q=1.4 rr:1e-4:100:1e4:0 rr:1e-4:100:1e4:0.01 rr:1e-4:100:1e4:0.02 rr:1e-4:100:1e4:0.03 rr:1e-4:100:1e4:0.04 rr:1e-4:100:1e4:0.05 rr:1e-4:100:1e4:0.06 rr:1e-4:100:1e4:0.07 rr:1e-4:100:1e4:0.08 rr:1e-4:100:1e4:0.09 rr:1e-4:100:1e4:0.1",
+   "shut": "python -W ignore films.py out.jsonl k=.1,q=1.4 rr:0.01:100:1e4:0 rr:0.007499:100:1e4:0 rr:0.005623:100:1e4:0 rr:0.004217:100:1e4:0 rr:0.003162:100:1e4:0 rr:0.002371:100:1e4:0 rr:0.001778:100:1e4:0 rr:0.001334:100:1e4:0 rr:0.001:100:1e4:0 rr:0.0007499:100:1e4:0 rr:0.0005623:100:1e4:0 rr:0.0004217:100:1e4:0 rr:0.0003162:100:1e4:0 rr:0.0002371:100:1e4:0 rr:0.0001778:100:1e4:0 rr:0.0001334:100:1e4:0 rr:0.0001:100:1e4:0",
+   "shift": "python -W ignore films.py out.jsonl k=.1,q=1.4 duo:1e-3:100:1e3:0.5 duo:1e-3:100:1e3:0.505 duo:1e-3:100:1e3:0.51 duo:1e-3:100:1e3:0.515 duo:1e-3:100:1e3:0.52 duo:1e-3:100:1e3:0.525 duo:1e-3:100:1e3:0.53 duo:1e-3:100:1e3:0.535 duo:1e-3:100:1e3:0.54 duo:1e-3:100:1e3:0.545 duo:1e-3:100:1e3:0.55",
+   "past": "python -W ignore films.py out.jsonl k=.1,q=1.4 pass:1e-5:100:1e3:0.03162 pass:1e-5:100:1e3:0.01778 pass:1e-5:100:1e3:0.01 pass:1e-5:100:1e3:0.005623 pass:1e-5:100:1e3:0.003162 pass:1e-5:100:1e3:0.001778 pass:1e-5:100:1e3:0.001 pass:1e-5:100:1e3:0.0005623 pass:1e-5:100:1e3:0.0003162 pass:1e-5:100:1e3:0.0001778 pass:1e-5:100:1e3:0.0001 pass:1e-5:100:1e3:5.623e-05 pass:1e-5:100:1e3:3.162e-05 pass:1e-5:100:1e3:1.778e-05 pass:1e-5:100:1e3:1e-05",
+   "rolln": "python -W ignore films.py out.jsonl k=.1,lad=0,q=1.4 rr:1e-4:100:1e4:0 rr:1e-4:100:1e4:0.01 rr:1e-4:100:1e4:0.02 rr:1e-4:100:1e4:0.03 rr:1e-4:100:1e4:0.04 rr:1e-4:100:1e4:0.05 rr:1e-4:100:1e4:0.06 rr:1e-4:100:1e4:0.07 rr:1e-4:100:1e4:0.08 rr:1e-4:100:1e4:0.09 rr:1e-4:100:1e4:0.1",
+   "shutn": "python -W ignore films.py out.jsonl k=.1,lad=0,q=1.4 rr:0.01:100:1e4:0 rr:0.007499:100:1e4:0 rr:0.005623:100:1e4:0 rr:0.004217:100:1e4:0 rr:0.003162:100:1e4:0 rr:0.002371:100:1e4:0 rr:0.001778:100:1e4:0 rr:0.001334:100:1e4:0 rr:0.001:100:1e4:0 rr:0.0007499:100:1e4:0 rr:0.0005623:100:1e4:0 rr:0.0004217:100:1e4:0 rr:0.0003162:100:1e4:0 rr:0.0002371:100:1e4:0 rr:0.0001778:100:1e4:0 rr:0.0001334:100:1e4:0 rr:0.0001:100:1e4:0",
+   "fr0": "python -W ignore films.py out.jsonl k=.1 duo:0.0157:3.78e+03:1e+06:0.815 edge:0.096:99.7:778:-0.02 wave:0.000479:2.34e+03:250:0.134 wedge:3.45e-05:861:114:-0.0222 cup:1.23e-06:178",
+   "fr1": "python -W ignore films.py out.jsonl k=.1 rr:0.0526:4.91e+03:1e+06:0.876 cup:0.00481:1e+06 lean:0.000709:767:4.97e+03:0.00106 tee:2.01e-06:5.01e+03:2.41e+03:1.03e+03:1.49e-06",
+   "fr2": "python -W ignore films.py out.jsonl k=.1 wedge:0.0134:3.24e+03:486:0.136 duo:0.00174:113:319:-0.045 pass:8.88e-05:870:1e+06:0.000154 tri:1.06e-06:177:6.03e+03:194",
+   "fr3": "python -W ignore films.py out.jsonl k=.1 tee:0.0813:1e+06:1e+06:53.3:0.238 rr:0.000153:9.61e+03:38.1:-0.332 edge:0.000851:1.03e+03:332:-0.087 wave:5.84e-06:84.6:4.69e+03:0.0154",
+   "fr4": "python -W ignore films.py out.jsonl k=.1 tri:0.0152:3.28e+03:201:154 wedge:0.000338:246:3.3e+03:0.172 cup:0.000154:3.44e+03 lean:1.46e-06:60.9:9.25e+03:0.00366",
+   "fr5": "python -W ignore films.py out.jsonl k=.1 wave:0.00338:612:120:0.033 tee:5.43e-05:2.49e+03:42.4:198:5.11e-05 duo:3.55e-05:32.7:120:-0.429 pass:2.24e-05:2.33e+03:116:-0.0407",
+   "fr6": "python -W ignore films.py out.jsonl k=.1 lean:0.00352:832:1e+06:0.00474 tri:0.00105:139:482:3.29e+03 rr:4.47e-06:1e+06:5.42e+03:-0.458 edge:8.55e-06:1e+06:6.92e+03:0.0425"
+  },
+  "files": [
+   "att.py",
+   "con.py",
+   "core.py",
+   "count.py",
+   "dist.py",
+   "film.py",
+   "films.py",
+   "foot.py",
+   "fresh.py",
+   "fresh2.py",
+   "judge.py",
+   "lad.py",
+   "layer.py",
+   "look.py",
+   "mine.py",
+   "own.py",
+   "pieces.py",
+   "scenes7.py",
+   "score.py",
+   "shapes.py",
+   "slot.py",
+   "tri.py",
+   "truth.py",
+   "two.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "570b2b1e1a88ed67601e5a7a8bfacd9a3408122739cb3f2cd5bdc55ab3093f76",
+   "seat_commit": "426cc381ef3f88ecd544b588641c267ad323bd49",
+   "committed": "2026-12-29T03:41:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
