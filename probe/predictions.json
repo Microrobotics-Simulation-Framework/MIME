@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-29T04:25:00+00:00, committed before the probe ran: diag probe r7wrn-5, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "e0": "python -W ignore rich.py ring n=5 && python -W ignore rich.py ball1 n=5 && python -W ignore rich.py caps1 n=5",
+   "e1": "python -W ignore rich.py caps2 n=5 && python -W ignore rich.py headon n=5 && python -W ignore rich.py headoff n=5",
+   "e2": "python -W ignore rich.py magball n=5 && python -W ignore rich.py twosoft n=5",
+   "e3": "python -W ignore rich.py magrod n=5 && python -W ignore rich.py tail1 n=5",
+   "e4": "python -W ignore rich.py ball2 n=5 && python -W ignore rich.py blob2 n=5",
+   "e5": "python -W ignore rich.py blob1 n=5",
+   "e6": "python -W ignore rich.py tail2 n=5",
+   "e7": "python -W ignore rich.py tail3 n=5",
+   "e8": "python -W ignore rich.py helix n=5",
+   "e9": "python -W ignore rich.py lawblock n=5 && python -W ignore rich.py lawtail n=5"
+  },
+  "files": [
+   "fscene.py",
+   "kern.py",
+   "lay.py",
+   "more.py",
+   "rich.py",
+   "round3.py",
+   "run.py",
+   "scene3.py",
+   "scenes.json",
+   "soft3.py",
+   "spec.py",
+   "strike.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "CARD5.md",
+   "sha256": "1ef3815ceada45cd142d2c2e54b9c875bedd7a5fbe7b32322194f05b8d20d1bc",
+   "seat_commit": "731a24560cca4df2ae879823aada7f8ac93b70f9",
+   "committed": "2026-12-29T04:19:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
