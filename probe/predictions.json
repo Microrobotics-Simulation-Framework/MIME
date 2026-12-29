@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-29T02:20:31+00:00, committed before the probe ran: diag probe r7fac-b, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r7fac-b0r": "python rul.py b0r.json scene=tny rho=1000 dt=.05 T=.5 h=.25 every=1 tw=.45 \"twin=1/1;lad:2;nq:10;fac:.7/1;lad:2_4;nq:10;fac:.7/1;lad:2_4_8;nq:10;fac:.7/1;lad:2_4_8_16;nq:10;fac:.7/1;lad:2_4_8_16_32;nq:10;fac:.7/1;lad:2_4_8_16_32_64_128;nq:10;fac:.7/1;lad:4_8;nq:10;fac:.7/1;lad:8;nq:10;fac:.7/1;lad:2_4_8;lr:3;nq:10;fac:.7/1;lad:2_4_8;lr:5;nq:10;fac:.7/1;lad:2_4_8;at:quarter;lr:6;nq:10;fac:.7\"",
+   "r7fac-b0c": "python rul.py b0c.json scene=tny rho=1000 dt=.05 T=.5 h=.25 every=1 tw=.45 \"twin=1;car:0;nq:10/1;car:0;lad:2;nq:10;fac:.7/1;car:0;lad:2_4;nq:10;fac:.7/1;car:0;lad:2_4_8;nq:10;fac:.7/1;car:0;lad:2_4_8_16_32;nq:10;fac:.7/1;car:0;lad:2_4_8;at:quarter;lr:6;nq:10;fac:.7/1;car:.785;nq:10/1;car:0;bh:.5;nq:10/.5\"",
+   "r7fac-b1r": "python rul.py b1r.json scene=spb rho=1000 dt=.05 T=.5 h=.25 every=1 tw=.45 \"twin=1/1;lad:2;nq:10;fac:.7/1;lad:2_4;nq:10;fac:.7/1;lad:2_4_8;nq:10;fac:.7/1;lad:2_4_8_16;nq:10;fac:.7/1;lad:2_4_8_16_32;nq:10;fac:.7/1;lad:2_4_8_16_32_64_128;nq:10;fac:.7/1;lad:4_8;nq:10;fac:.7/1;lad:8;nq:10;fac:.7/1;lad:2_4_8;lr:3;nq:10;fac:.7/1;lad:2_4_8;lr:5;nq:10;fac:.7/1;lad:2_4_8;at:quarter;lr:6;nq:10;fac:.7\"",
+   "r7fac-b1c": "python rul.py b1c.json scene=spb rho=1000 dt=.05 T=.5 h=.25 every=1 tw=.45 \"twin=1;car:0;nq:10/1;car:0;lad:2;nq:10;fac:.7/1;car:0;lad:2_4;nq:10;fac:.7/1;car:0;lad:2_4_8;nq:10;fac:.7/1;car:0;lad:2_4_8_16_32;nq:10;fac:.7/1;car:0;lad:2_4_8;at:quarter;lr:6;nq:10;fac:.7/1;car:.785;nq:10/1;car:0;bh:.5;nq:10/.5\"",
+   "r7fac-b2r": "python rul.py b2r.json scene=tny rho=100 dt=.05 T=.5 h=.25 every=1 tw=.45 \"twin=1/1;lad:2;nq:10;fac:.7/1;lad:2_4;nq:10;fac:.7/1;lad:2_4_8;nq:10;fac:.7/1;lad:2_4_8_16;nq:10;fac:.7/1;lad:2_4_8_16_32;nq:10;fac:.7/1;lad:2_4_8_16_32_64_128;nq:10;fac:.7/1;lad:4_8;nq:10;fac:.7/1;lad:8;nq:10;fac:.7/1;lad:2_4_8;lr:3;nq:10;fac:.7/1;lad:2_4_8;lr:5;nq:10;fac:.7/1;lad:2_4_8;at:quarter;lr:6;nq:10;fac:.7\"",
+   "r7fac-b2c": "python rul.py b2c.json scene=tny rho=100 dt=.05 T=.5 h=.25 every=1 tw=.45 \"twin=1;car:0;nq:10/1;car:0;lad:2;nq:10;fac:.7/1;car:0;lad:2_4;nq:10;fac:.7/1;car:0;lad:2_4_8;nq:10;fac:.7/1;car:0;lad:2_4_8_16_32;nq:10;fac:.7/1;car:0;lad:2_4_8;at:quarter;lr:6;nq:10;fac:.7/1;car:.785;nq:10/1;car:0;bh:.5;nq:10/.5\"",
+   "r7fac-b3r": "python rul.py b3r.json scene=spb rho=100 dt=.05 T=.5 h=.25 every=1 tw=.45 \"twin=1/1;lad:2;nq:10;fac:.7/1;lad:2_4;nq:10;fac:.7/1;lad:2_4_8;nq:10;fac:.7/1;lad:2_4_8_16;nq:10;fac:.7/1;lad:2_4_8_16_32;nq:10;fac:.7/1;lad:2_4_8_16_32_64_128;nq:10;fac:.7/1;lad:4_8;nq:10;fac:.7/1;lad:8;nq:10;fac:.7/1;lad:2_4_8;lr:3;nq:10;fac:.7/1;lad:2_4_8;lr:5;nq:10;fac:.7/1;lad:2_4_8;at:quarter;lr:6;nq:10;fac:.7\"",
+   "r7fac-b3c": "python rul.py b3c.json scene=spb rho=100 dt=.05 T=.5 h=.25 every=1 tw=.45 \"twin=1;car:0;nq:10/1;car:0;lad:2;nq:10;fac:.7/1;car:0;lad:2_4;nq:10;fac:.7/1;car:0;lad:2_4_8;nq:10;fac:.7/1;car:0;lad:2_4_8_16_32;nq:10;fac:.7/1;car:0;lad:2_4_8;at:quarter;lr:6;nq:10;fac:.7/1;car:.785;nq:10/1;car:0;bh:.5;nq:10/.5\""
+  },
+  "files": [
+   "leanb.py",
+   "pull.py",
+   "rul.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "623c76d5c3e45c67d2d401aebe9af21ea0a6eac7bf11cb80aa23690f97242417",
+   "seat_commit": "c2dcc233a120f92ccbbff7a0e4b16d6f0fd519cf",
+   "committed": "2026-12-29T02:13:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
