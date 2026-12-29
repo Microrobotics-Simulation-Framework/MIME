@@ -1,0 +1,3 @@
+block-1-035-10000	LAY=.008,.016,.03 LAYIN=.008,.016,.03 python -W ignore solve.py block-1-0.35-10000 th 3 2.4 .25 .45; LAY=.008,.016,.03 LAYIN=.008,.016,.03 python -W ignore solve.py block-1-0.35-10000 th 3 2 .2 .35; LAY=.008,.016,.03 LAYIN=.008,.016,.03 python -W ignore solve.py block-1-0.35-10000 th 3 2 .17 .3
+cant-1-10000	LAY=.008,.016,.03 LAYIN=.008,.016,.03 python -W ignore solve.py cant-1-10000 th 3 2.8 .35 .6; LAY=.008,.016,.03 LAYIN=.008,.016,.03 python -W ignore solve.py cant-1-10000 th 3 2.4 .25 .45
+sheet-1-01-30-01-10000	LAY=.008,.016,.03 LAYIN=.01,.02 python -W ignore solve.py sheet-1-0.1-3.0-0.1-10000 th 3 2.4 .25 .45; LAY=.008,.016,.03 LAYIN=.01,.02 python -W ignore solve.py sheet-1-0.1-3.0-0.1-10000 th 3 2 .2 .35
