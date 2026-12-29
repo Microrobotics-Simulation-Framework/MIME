@@ -1,0 +1,55 @@
+{
+ "written": "2026-12-29T01:02:42+00:00, committed before the probe ran: diag probe r7shp-4, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "b": "for r in 1 100 1e4 1e6; do for s in \"2 .45\" \"1.4 .3\"; do python -W ignore refr.py round-$r-1-1-0-0-0 th 3 $s; done; done",
+   "c": "for r in 100 1e4 1e6; do for s in \"2 .25\" \"1.6 .18\"; do python -W ignore refr.py round-$r-.3-.3-3-0-0 th 3 $s; done; done",
+   "t": "for r in 1 100 1e4 1e6; do for s in \"2 .25\" \"1.6 .18\"; do python -W ignore refr.py round-$r-.4-.1-3-.35-0 th 3 $s; done; done",
+   "u": "for r in 100 1e4; do for s in \"2 .25\" \"1.6 .18\"; do python -W ignore refr.py round-$r-.3-.03-3-.35-0 th 3 $s; done; done",
+   "r": "for r in 100 1e4 1e6; do for s in \"2 .3\" \"1.6 .24\"; do python -W ignore refr.py ring-$r-1-.3-0-.35-0 th 3 $s; done; done",
+   "d": "for r in 1 100; do for a in 1000 1e4; do for l in .008,.016,.03 .005,.01,.02,.04; do LAY=$l python -W ignore refr.py round-$r-1-1-0-0-$a th 3 2 .4; mv out/round-$r-1-1-0-0-${a}_th3_2_0.4.npz out/round-$r-1-1-0-0-${a}_L$l.npz; done; done; done",
+   "e": "LAY=.01,.02,.04 python -W ignore refr.py round-100-.4-.1-3-.35-1000 th 3 2 .25; LAY=.008,.016,.032 python -W ignore refr.py round-100-.4-.1-3-.35-1000 th 3 1.7 .2"
+  },
+  "files": [
+   "ball.py",
+   "refr.py",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "CARD1.md",
+   "sha256": "a19fedf2f1640e73ce15755a97c5436fe2ffad0cd05f16341b375f0308ce98ca",
+   "seat_commit": "c0874b2e996d054cf01e009553309fadf302049c",
+   "committed": "2026-12-29T00:54:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
