@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-29T01:49:29+00:00, committed before the probe ran: diag probe r7sr3-t1, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tpub",
+  "arms": {
+   "C1": "python -W ignore go2.py C1 2 .2 .35; python -W ignore go2.py C1 1.6 .14 .25; python -W ignore go2.py C1 1.3 .1 .2",
+   "C7": "python -W ignore go2.py C7 2 .2 .35; python -W ignore go2.py C7 1.6 .14 .25; python -W ignore go2.py C7 1.3 .1 .2"
+  },
+  "files": [
+   "arcs.py",
+   "go2.py",
+   "scenes.json",
+   "shapes.py",
+   "solve.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "CARD1.md",
+   "sha256": "dce29e2799d30af55885dc1678c47c29953258e892df80834b80b6e8028be77d",
+   "seat_commit": "fecc672c2194471d03b2f3780bf5359ae8b170c4",
+   "committed": "2026-12-29T01:41:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
