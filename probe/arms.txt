@@ -1,0 +1,12 @@
+r7fac-spb
+r7fac-mov
+r7fac-frb
+r7fac-sof
+r7fac-fspb
+r7fac-fmov
+r7fac-ffrb
+r7fac-fwal
+r7fac-base
+r7fac-abase
+r7fac-a1
+r7fac-a2
