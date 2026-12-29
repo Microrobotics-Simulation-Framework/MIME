@@ -1,0 +1,12 @@
+[
+ {
+  "path": "scene.py",
+  "sha256_local": "4280e1dcc2610b1f1ca6adb358ccadae3f719129640b92b9c431bc95f4c30305",
+  "sha256_copied": "4280e1dcc2610b1f1ca6adb358ccadae3f719129640b92b9c431bc95f4c30305"
+ },
+ {
+  "path": "truth.py",
+  "sha256_local": "815c9e3be1a9c8bb87cde7c880dca13a76ff59c42a2f57905c4a7615d6861963",
+  "sha256_copied": "815c9e3be1a9c8bb87cde7c880dca13a76ff59c42a2f57905c4a7615d6861963"
+ }
+]
