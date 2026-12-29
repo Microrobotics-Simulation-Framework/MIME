@@ -1,0 +1,15 @@
+b10	python -W ignore two.py out.jsonl 3519945249 b3/b4/b6/b9 k=.1
+b3	python -W ignore two.py out.jsonl 3519945249 b3/b4/b6/b9 k=.333
+drop	python -W ignore two.py out.jsonl 3519945249 s22/r5/c2/b4 k=.1,drop=3
+inner	python -W ignore two.py out.jsonl 3519945249 s22/r5/c2/b4/b3 k=.1,inner=1
+o10	python -W ignore two.py out.jsonl 3519945249 o3/o8/o10/o15 k=.1
+o30	python -W ignore two.py out.jsonl 3519945249 o3/o8/o10/o15 k=.0333
+o3	python -W ignore two.py out.jsonl 3519945249 o3/o8/o10/o15 k=.333
+r10	python -W ignore two.py out.jsonl 3519945249 r5 k=.1
+r30	python -W ignore two.py out.jsonl 3519945249 r5 k=.0333
+r3	python -W ignore two.py out.jsonl 3519945249 r5 k=.333
+re3	python -W ignore two.py out.jsonl 3519945249 s22/r5/c2/b4 k=.1,r=3
+re7	python -W ignore two.py out.jsonl 3519945249 s22/r5/c2/b4 k=.1,r=7
+s10	python -W ignore two.py out.jsonl 3519945249 s22/s14/s20/c2/c4 k=.1
+s30	python -W ignore two.py out.jsonl 3519945249 s22/s14/s20/c2/c4 k=.0333
+s3	python -W ignore two.py out.jsonl 3519945249 s22/s14/s20/c2/c4 k=.333

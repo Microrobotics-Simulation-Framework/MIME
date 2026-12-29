@@ -1,0 +1,15 @@
+b10
+b3
+drop
+inner
+o10
+o30
+o3
+r10
+r30
+r3
+re3
+re7
+s10
+s30
+s3
