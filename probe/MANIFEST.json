@@ -1,0 +1,52 @@
+[
+ {
+  "path": "coat.py",
+  "sha256_local": "801b9664bcdfaa02910426394a4cca2a9a1d76985643036b54c32658a0a94b2e",
+  "sha256_copied": "801b9664bcdfaa02910426394a4cca2a9a1d76985643036b54c32658a0a94b2e"
+ },
+ {
+  "path": "core.py",
+  "sha256_local": "ac5a8f073ce27eae322a7d3b909ae9b16351fbb8decd2da8c9abfff90c97d15d",
+  "sha256_copied": "ac5a8f073ce27eae322a7d3b909ae9b16351fbb8decd2da8c9abfff90c97d15d"
+ },
+ {
+  "path": "laws.py",
+  "sha256_local": "5069292ceda021172942d4e3dc105c8d54290957ba7e1006b3eb06cc954bfee2",
+  "sha256_copied": "5069292ceda021172942d4e3dc105c8d54290957ba7e1006b3eb06cc954bfee2"
+ },
+ {
+  "path": "ref.py",
+  "sha256_local": "b05a91c88d598587103869d9062e0672d4cbb7dcedd6d16235c9fd4db787f28e",
+  "sha256_copied": "b05a91c88d598587103869d9062e0672d4cbb7dcedd6d16235c9fd4db787f28e"
+ },
+ {
+  "path": "ref0.py",
+  "sha256_local": "3e82073ee7224b3fe69259e4287629b606b2f57bf8665bb850c40a1536f22295",
+  "sha256_copied": "3e82073ee7224b3fe69259e4287629b606b2f57bf8665bb850c40a1536f22295"
+ },
+ {
+  "path": "scn.py",
+  "sha256_local": "d770128f1bd71a18da6033b9f46e802f5176a1a296257b7e5160b16259631e47",
+  "sha256_copied": "d770128f1bd71a18da6033b9f46e802f5176a1a296257b7e5160b16259631e47"
+ },
+ {
+  "path": "smap.py",
+  "sha256_local": "0276b332ca7266b2b9d468ac73e1f02f7bcef15603c4f93c37c5554d9ce2b082",
+  "sha256_copied": "0276b332ca7266b2b9d468ac73e1f02f7bcef15603c4f93c37c5554d9ce2b082"
+ },
+ {
+  "path": "softfe.py",
+  "sha256_local": "5cf23b42e6337a13257501e244cd49090df57c4af25164f9fe4555d4c42d6e90",
+  "sha256_copied": "5cf23b42e6337a13257501e244cd49090df57c4af25164f9fe4555d4c42d6e90"
+ },
+ {
+  "path": "softscene.py",
+  "sha256_local": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3",
+  "sha256_copied": "e39deaa420fc5e26ee3b6561eafbf42cea609afe4a28fd473bd818441ca6dde3"
+ },
+ {
+  "path": "vm.py",
+  "sha256_local": "c8bf79e8506d9cb6f0e3620ba1b2fa0da9efded92307c76126c1e3a78a8f8ff7",
+  "sha256_copied": "c8bf79e8506d9cb6f0e3620ba1b2fa0da9efded92307c76126c1e3a78a8f8ff7"
+ }
+]
