@@ -1,0 +1,12 @@
+w0	python -W ignore mform.py out.jsonl fr_325982986_0:30:.02:1:1
+w1	python -W ignore mform.py out.jsonl fr_325982986_1:30:.02:1:1
+w2	python -W ignore mform.py out.jsonl fr_325982986_2:30:.02:1:1
+w3	python -W ignore mform.py out.jsonl fr_325982986_3:30:.02:1:1
+w4	python -W ignore mform.py out.jsonl fr_325982986_4:30:.02:1:1
+w5	python -W ignore mform.py out.jsonl fr_325982986_5:30:.02:1:1
+w6	python -W ignore mform.py out.jsonl fr_325982986_6:30:.02:1:1
+w7	python -W ignore mform.py out.jsonl fr_325982986_7:30:.02:1:1
+h0	python -W ignore mform.py out.jsonl fr_325982986_0:30:.02:.5:1
+h1	python -W ignore mform.py out.jsonl fr_325982986_1:30:.02:.5:1
+h2	python -W ignore mform.py out.jsonl fr_325982986_2:30:.02:.5:1
+h3	python -W ignore mform.py out.jsonl fr_325982986_3:30:.02:.5:1
