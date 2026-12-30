@@ -1,0 +1,5 @@
+"""One step from rest: forces per unit speed and turning on all bodies. python one.py OUT test=pair rho=100 dt=.05 q=-.4,0,.4 f=1"""
+import sys, json, time, numpy as np, run, scn, rm
+k = dict(z.split('=') for z in sys.argv[2:]); rho, dt = float(k.pop('rho')), float(k.pop('dt', .05)); Q = [float(v) for v in k.pop('q').split(',')]; t = k.pop('test'); f = float(k.pop('f', 1)); geo = {z[2:]: float(k.pop(z)) for z in list(k) if z.startswith('g_')}; o = []
+for q in Q:
+    t0 = time.time(); sh, q0 = scn.film(t, q, lambda z, d: float(k.get(z, d))); S = dict(room=scn.rect(8, 6), rho=rho, mu=1., shapes=sh, q0=q0, told=lambda t: np.zeros((2, 3)), pose=lambda t: q0); m = run.March(S, dt, order=1, f=f, geo=geo); r = m.step(commit=False); J = m.J[:, 1:]; o.append(dict(q=q, J=J.tolist(), n=r['n'], ns=r['ns'], its=r['its'], sym=float(abs(J-J.T).max()/abs(J).max()))); print(q, r['ns'], r['its'], 'sym %.1e' % o[-1]['sym'], np.diag(J).round(5).tolist(), round(time.time()-t0, 1), 's', flush=True); json.dump(o, open(sys.argv[1], 'w'))
