@@ -1,0 +1,10 @@
+r9ref-2-glidebox-100
+r9ref-2-glidebox-1000
+r9ref-2-glidedisc-100
+r9ref-2-glidedisc-1000
+r9ref-2-spinbox-100
+r9ref-2-spinbox-1000
+r9ref-2-spindisc-100
+r9ref-2-spindisc-1000
+r9ref-2-glideboxfloor-100
+r9ref-2-glideboxfloor-1000
