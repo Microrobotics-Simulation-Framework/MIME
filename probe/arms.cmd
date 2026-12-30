@@ -1,0 +1,3 @@
+h1	python -W ignore mine.py && python -W ignore ref8.py scenes/w-two.json && FORM=form1b python -W ignore sc.py w-two cell=1/.5 out=out2.jsonl && FORM=form1c python -W ignore sc.py w-two cell=1/.5 out=out.jsonl
+h2	python -W ignore mine.py && python -W ignore ref8.py scenes/w-two-other.json && FORM=form1b python -W ignore sc.py w-two-other cell=1/.5 out=out2.jsonl && FORM=form1c python -W ignore sc.py w-two-other cell=1/.5 out=out.jsonl
+h3	python -W ignore mine.py && python -W ignore ref8.py scenes/w-two-unlike.json && FORM=form1b python -W ignore sc.py w-two-unlike cell=1/.5 out=out2.jsonl && FORM=form1c python -W ignore sc.py w-two-unlike cell=1/.5 out=out.jsonl
