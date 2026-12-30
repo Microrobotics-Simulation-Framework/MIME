@@ -1,0 +1,57 @@
+[
+ {
+  "path": "brick.py",
+  "sha256_local": "718f315d4589d8312429fcda9683aeb8002bbb87377633c18e022838f2dfedb1",
+  "sha256_copied": "718f315d4589d8312429fcda9683aeb8002bbb87377633c18e022838f2dfedb1"
+ },
+ {
+  "path": "control3.py",
+  "sha256_local": "8dc22a079ee28a077d134b06488ccf589501d2816db71e6c9e95c0c110d07e24",
+  "sha256_copied": "8dc22a079ee28a077d134b06488ccf589501d2816db71e6c9e95c0c110d07e24"
+ },
+ {
+  "path": "gen3s.py",
+  "sha256_local": "19a888f782125ee7563454fb8eb2e130caef73ec8969b1567fb5c98f9fc50d1b",
+  "sha256_copied": "19a888f782125ee7563454fb8eb2e130caef73ec8969b1567fb5c98f9fc50d1b"
+ },
+ {
+  "path": "mkcut.py",
+  "sha256_local": "2989e17d1752a77d0b605f95ca4ea6369d2556238ecb1fe3271f5a0f57eccd72",
+  "sha256_copied": "2989e17d1752a77d0b605f95ca4ea6369d2556238ecb1fe3271f5a0f57eccd72"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "fc9790c852998d2d9c67ca06929a319e5c6d0273966b60b75663ab4a42221969",
+  "sha256_copied": "fc9790c852998d2d9c67ca06929a319e5c6d0273966b60b75663ab4a42221969"
+ },
+ {
+  "path": "scenes3/block-7961.json",
+  "sha256_local": "bcd789a7b53f730952f2b3fd8cb38ed23caf5f87a91c0b07dcb056299df80895",
+  "sha256_copied": "bcd789a7b53f730952f2b3fd8cb38ed23caf5f87a91c0b07dcb056299df80895"
+ },
+ {
+  "path": "scenes3/joined-7657.json",
+  "sha256_local": "7854ccc5b3335f37c3c9af522b2a54b1ed51e9d745f30f9a30f459074ffedd3a",
+  "sha256_copied": "7854ccc5b3335f37c3c9af522b2a54b1ed51e9d745f30f9a30f459074ffedd3a"
+ },
+ {
+  "path": "scenes3/press-5861.json",
+  "sha256_local": "41189521bf1afe110d12028bc66b3eba54838a7885b63794c1ccbc58f42614eb",
+  "sha256_copied": "41189521bf1afe110d12028bc66b3eba54838a7885b63794c1ccbc58f42614eb"
+ },
+ {
+  "path": "scenes3/sheet-7117.json",
+  "sha256_local": "af1b6e903c9929138f1805697ec7466ae924e6bcde1ad27f6a98e4c55737c70f",
+  "sha256_copied": "af1b6e903c9929138f1805697ec7466ae924e6bcde1ad27f6a98e4c55737c70f"
+ },
+ {
+  "path": "score3.py",
+  "sha256_local": "ff29be54175a17f4951f73b464ef208b850c9793692687e70e4ffeee0f07ecb2",
+  "sha256_copied": "ff29be54175a17f4951f73b464ef208b850c9793692687e70e4ffeee0f07ecb2"
+ },
+ {
+  "path": "soft3.py",
+  "sha256_local": "f79534b3a2b0a5b5215c473b2d4382252b63a359605b5d11ff49f8bf887e73e8",
+  "sha256_copied": "f79534b3a2b0a5b5215c473b2d4382252b63a359605b5d11ff49f8bf887e73e8"
+ }
+]
