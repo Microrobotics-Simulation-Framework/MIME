@@ -1,0 +1,10 @@
+r9ga2-l1	python t6.py F3s 128 12 .5 .025 dg 100 4,10,8
+r9ga2-l2	python t6.py F3s 128 12 .5 .025 dgr 100 4,10,8
+r9ga2-l3	python t6.py F3s 128 12 .5 .025 dgb 100 4,10,8
+r9ga2-l4	python t6.py F3 128 12 .5 .025 dgr 100 4,10,8
+r9ga2-l5	python t6.py F3s 128 12 .5 .025 fullr 100 4,10,8
+r9ga2-l6	python t6.py F3s 128 12 .5 .05 dgb 100 4,10,8
+r9ga2-l7	python t6.py F3s 48 8 .5 .025 dg 100 4,12,8
+r9ga2-l8	python t6.py F3s 48 8 .5 .025 full 100 4,12,8
+r9ga2-l9	python t6.py F2 128 8 .05 .05 dg 100 6,7,1
+r9ga2-l0	python t6.py F3 48 8 .5 .025 dg 100 4,12,8
