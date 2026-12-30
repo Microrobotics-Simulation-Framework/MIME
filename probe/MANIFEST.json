@@ -1,0 +1,62 @@
+[
+ {
+  "path": "form1b3.py",
+  "sha256_local": "6f8d4be137b0d415c8fc222ee8df3ac28d7ffa429a8b63d0148f8cc26f2ca828",
+  "sha256_copied": "6f8d4be137b0d415c8fc222ee8df3ac28d7ffa429a8b63d0148f8cc26f2ca828"
+ },
+ {
+  "path": "form3j.py",
+  "sha256_local": "521daa88c6671fa68c41b3a16c79742396cc7c6ff8bac8931a0d262193e31a5b",
+  "sha256_copied": "521daa88c6671fa68c41b3a16c79742396cc7c6ff8bac8931a0d262193e31a5b"
+ },
+ {
+  "path": "gen3s.py",
+  "sha256_local": "19a888f782125ee7563454fb8eb2e130caef73ec8969b1567fb5c98f9fc50d1b",
+  "sha256_copied": "19a888f782125ee7563454fb8eb2e130caef73ec8969b1567fb5c98f9fc50d1b"
+ },
+ {
+  "path": "gensc.py",
+  "sha256_local": "b13ebc65eb1ea342d5a2fc3e441419ef4b91a0a5042d41eb1a95a3c367c53447",
+  "sha256_copied": "b13ebc65eb1ea342d5a2fc3e441419ef4b91a0a5042d41eb1a95a3c367c53447"
+ },
+ {
+  "path": "ladder.py",
+  "sha256_local": "75b5070aabcaeae7e09863258bb473eb9c8ce5a5cae1e43a876d67ba7bee0773",
+  "sha256_copied": "75b5070aabcaeae7e09863258bb473eb9c8ce5a5cae1e43a876d67ba7bee0773"
+ },
+ {
+  "path": "ref3.py",
+  "sha256_local": "1d7b19bb13bfb33daa8d91f04c87c4cc441faf88e1cceb88fc6c7ea16a90b495",
+  "sha256_copied": "1d7b19bb13bfb33daa8d91f04c87c4cc441faf88e1cceb88fc6c7ea16a90b495"
+ },
+ {
+  "path": "refsmall.py",
+  "sha256_local": "e0df98a43ac2ce83bcf6ff2054504c5b38a2b619517b70dc80561edc058c6940",
+  "sha256_copied": "e0df98a43ac2ce83bcf6ff2054504c5b38a2b619517b70dc80561edc058c6940"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "7929aa79234b56fdddac69b623ff396a2897799b21625b2f7c7e8e665c4c7162",
+  "sha256_copied": "7929aa79234b56fdddac69b623ff396a2897799b21625b2f7c7e8e665c4c7162"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "3c1803d3274314e00f1256072e3bcefb25a301c3060d02690edbd2176397c226",
+  "sha256_copied": "3c1803d3274314e00f1256072e3bcefb25a301c3060d02690edbd2176397c226"
+ },
+ {
+  "path": "scenes3/plus-14269one.json",
+  "sha256_local": "36463bd0ccb852c06475d8ec4898d20edcee216356aebd2640cf8b574f0ec305",
+  "sha256_copied": "36463bd0ccb852c06475d8ec4898d20edcee216356aebd2640cf8b574f0ec305"
+ },
+ {
+  "path": "score3.py",
+  "sha256_local": "ff29be54175a17f4951f73b464ef208b850c9793692687e70e4ffeee0f07ecb2",
+  "sha256_copied": "ff29be54175a17f4951f73b464ef208b850c9793692687e70e4ffeee0f07ecb2"
+ },
+ {
+  "path": "soft3.py",
+  "sha256_local": "f79534b3a2b0a5b5215c473b2d4382252b63a359605b5d11ff49f8bf887e73e8",
+  "sha256_copied": "f79534b3a2b0a5b5215c473b2d4382252b63a359605b5d11ff49f8bf887e73e8"
+ }
+]
