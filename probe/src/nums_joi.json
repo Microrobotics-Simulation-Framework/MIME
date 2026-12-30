@@ -1,0 +1,220 @@
+{
+"entry": "joi8.py",
+"files": [
+"core.py",
+"dist.py",
+"pieces.py",
+"form.py",
+"joi8.py"
+],
+"nums": [
+[
+"tau",
+"form.py",
+"tau=.2,",
+"tau={v},",
+0.2,
+0
+],
+[
+"reach",
+"form.py",
+"reach=4.5,",
+"reach={v},",
+4.5,
+0
+],
+[
+"deep",
+"form.py",
+"deep=6,",
+"deep={v},",
+6.0,
+1
+],
+[
+"w",
+"form.py",
+"w=1.,",
+"w={v},",
+1.0,
+0
+],
+[
+"D",
+"form.py",
+"D=2.,",
+"D={v},",
+2.0,
+0
+],
+[
+"ratio",
+"form.py",
+"ratio=5.,",
+"ratio={v},",
+5.0,
+0
+],
+[
+"lift",
+"form.py",
+"lift=1e-6,",
+"lift={v},",
+1e-06,
+0
+],
+[
+"part",
+"form.py",
+"part=2.,",
+"part={v},",
+2.0,
+0
+],
+[
+"coarse",
+"form.py",
+"coarse=.35,",
+"coarse={v},",
+0.35,
+0
+],
+[
+"grow",
+"form.py",
+"grow=.2,",
+"grow={v},",
+0.2,
+0
+],
+[
+"piece",
+"form.py",
+"piece=.7,",
+"piece={v},",
+0.7,
+0
+],
+[
+"across",
+"form.py",
+"across=1.5,",
+"across={v},",
+1.5,
+0
+],
+[
+"ng",
+"form.py",
+"ng=6)",
+"ng={v})",
+6.0,
+1
+],
+[
+"inner corner .3 rad",
+"form.py",
+"< -.3)",
+"< -{v})",
+0.3,
+0
+],
+[
+"layers stop at .11 cell",
+"form.py",
+"> .11*h",
+"> {v}*h",
+0.11,
+0
+],
+[
+"layers stop at 1.5 step layers",
+"form.py",
+"> 1.5*short",
+"> {v}*short",
+1.5,
+0
+],
+[
+"first layer .5 cell",
+"form.py",
+"s.Ls = [.5*h]",
+"s.Ls = [{v}*h]",
+0.5,
+0
+],
+[
+"body lattice .5 of room",
+"form.py",
+"s.hb = f/2*own",
+"s.hb = f*{v}*own",
+0.5,
+0
+],
+[
+"place 1+2s",
+"form.py",
+"g = jfun(v, 1/a, -2/a**2, 8/a**3)",
+"c_ = {v}; a = 1+c_*e; g = jfun(v, 1/a, -c_/a**2, 2*c_*c_/a**3)",
+2.0,
+0
+],
+[
+"nearest way power 4",
+"form.py",
+"        d = ds[k][:, m]; S = jone(d.shape[1], w**-4.); d4 = jfun(d, d[0]**4, 4*d[0]**3, 12*d[0]**2)\n        for j in range(len(ds)):\n            if j != k: q = d+ds[j][:, m]; a = q[0]; q = jfun(q, a**-4, -4*a**-5, 20*a**-6); S = S+q-jmul(d4, jmul(S, q))\n        a = S[0]; return jmul(d, jfun(S, a**.25, .25*a**-.75, -.1875*a**-1.75))",
+"        p_ = {v}; d = ds[k][:, m]; S = jone(d.shape[1], w**-p_); d4 = jfun(d, d[0]**p_, p_*d[0]**(p_-1), p_*(p_-1)*d[0]**(p_-2))\n        for j in range(len(ds)):\n            if j != k: q = d+ds[j][:, m]; a = q[0]; q = jfun(q, a**-p_, -p_*a**(-p_-1), p_*(p_+1)*a**(-p_-2)); S = S+q-jmul(d4, jmul(S, q))\n        a = S[0]; return jmul(d, jfun(S, a**(1/p_), a**(1/p_-1)/p_, (1/p_)*(1/p_-1)*a**(1/p_-2)))",
+4.0,
+0
+],
+[
+"layer share power 3",
+"form.py",
+"jmul(z, jmul(z, z))",
+"jfun(z, z[0]**{v}, {v}*z[0]**({v}-1), {v}*({v}-1)*z[0]**({v}-2))",
+3.0,
+0
+],
+[
+"layer fade power 3",
+"form.py",
+"fade = jfun(d, q**3, -6*e/D**2*q*q, -6/D**2*q*q+24*e*e/D**4*q)",
+"p_ = {v}; q = np.maximum(q, 1e-12); fade = jfun(d, q**p_, -2*p_*e/D**2*q**(p_-1), -2*p_/D**2*q**(p_-1)+4*p_*(p_-1)*e*e/D**4*q**(p_-2))",
+3.0,
+0
+],
+[
+"window h/2 of sizes",
+"form.py",
+"int(round(h/2/q))",
+"int(round({v}*h/q))",
+0.5,
+0
+],
+[
+"nodes 1.2",
+"form.py",
+"> 1.2*size",
+"> {v}*size",
+1.2,
+0
+],
+[
+"edges 1.5",
+"form.py",
+"bad = L/(1.5*size",
+"bad = L/({v}*size",
+1.5,
+0
+],
+[
+"area .3",
+"form.py",
+"(.3*h*h)",
+"({v}*h*h)",
+0.3,
+0
+]
+]
+}

@@ -1,0 +1,10 @@
+t0	python -W ignore tune.py nums_joi.json res.jsonl 0 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t1	python -W ignore tune.py nums_joi.json res.jsonl 1 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t2	python -W ignore tune.py nums_joi.json res.jsonl 2 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t3	python -W ignore tune.py nums_joi.json res.jsonl 3 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t4	python -W ignore tune.py nums_joi.json res.jsonl 4 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t5	python -W ignore tune.py nums_joi.json res.jsonl 5 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t6	python -W ignore tune.py nums_joi.json res.jsonl 6 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t7	python -W ignore tune.py nums_joi.json res.jsonl 7 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t8	python -W ignore tune.py nums_joi.json res.jsonl 8 10 box-1000 floor-tilt block-soft joined flats-1e-3
+t9	python -W ignore tune.py nums_joi.json res.jsonl 9 10 box-1000 floor-tilt block-soft joined flats-1e-3
