@@ -1,0 +1,97 @@
+{
+ "written": "2026-12-30T17:11:11+00:00, committed before the probe ran: diag probe r9sca-c1, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9sca-c1-r1": "python -W ignore jref.py rm niB rm_niB_0.025.npz dt=0.025 order=2 w=0.012 && python -W ignore jref.py rm niB rm_niB_0.0125.npz dt=0.0125 order=2 w=0.012 && python -W ignore jref.py rm niB rm_niB_0.05_o1.npz dt=0.05 order=1 w=0.012 && python -W ignore jref.py rm ndB rm_ndB_0.025.npz dt=0.025 order=2 w=0.012 && python -W ignore jref.py rm ndB rm_ndB_0.0125.npz dt=0.0125 order=2 w=0.012 && python -W ignore jref.py rm ndB rm_ndB_0.05_o1.npz dt=0.05 order=1 w=0.012",
+   "r9sca-c1-r2": "python -W ignore jref.py rm ntB rm_ntB_0.025.npz dt=0.025 order=2 w=0.012 && python -W ignore jref.py rm ntB rm_ntB_0.0125.npz dt=0.0125 order=2 w=0.012 && python -W ignore jref.py rm ntB rm_ntB_0.05_o1.npz dt=0.05 order=1 w=0.012 && python -W ignore jsw.py ref nwb r_nwb.json q=0,.25,.5,.75,.9375 && python -W ignore jsw.py ref nwd r_nwd.json q=0,.25,.5,.75,.9375",
+   "r9sca-c1-b": "python -W ignore jnw.py march N ntB m_N_ntB_1_.05.json cell=1 dt=.05 ; python -W ignore jnw.py march N ntB m_N_ntB_1_.025.json cell=1 dt=.025 ; python -W ignore jnw.py march N ntB m_N_ntB_.5_.05.json cell=.5 dt=.05 ; python -W ignore jnw.py march N ntB m_N_ntB_.5_.025.json cell=.5 dt=.025 ; python -W ignore jnw.py march N ntB m_N_ntB_.25_.05.json cell=.25 dt=.05 ; python -W ignore jnw.py march N ntB m_N_ntB_.25_.025.json cell=.25 dt=.025 ; python -W ignore jnw.py march N ndB m_N_ndB_1_.05.json cell=1 dt=.05 ; python -W ignore jnw.py march N ndB m_N_ndB_1_.025.json cell=1 dt=.025 ; python -W ignore jnw.py march N ndB m_N_ndB_.5_.05.json cell=.5 dt=.05 ; python -W ignore jnw.py march N ndB m_N_ndB_.5_.025.json cell=.5 dt=.025 ; python -W ignore jnw.py march N ndB m_N_ndB_.25_.05.json cell=.25 dt=.05 ; python -W ignore jnw.py march N ndB m_N_ndB_.25_.025.json cell=.25 dt=.025",
+   "r9sca-c1-l": "python -W ignore jnw.py march N nsL m_N_nsL_1_.05.json cell=1 dt=.05 ; python -W ignore jnw.py march N nsL m_N_nsL_1_.025.json cell=1 dt=.025 ; python -W ignore jnw.py march N ngL m_N_ngL_1_.05.json cell=1 dt=.05 ; python -W ignore jnw.py march N ngL m_N_ngL_1_.025.json cell=1 dt=.025 ; python -W ignore jnw.py march N nbL m_N_nbL_1_.05.json cell=1 dt=.05 ; python -W ignore jnw.py march N nbL m_N_nbL_1_.025.json cell=1 dt=.025 ; python -W ignore jnw.py march N nsL m_N_nsL_.5_.05.json cell=.5 dt=.05 ; python -W ignore jnw.py march N nsL m_N_nsL_.5_.025.json cell=.5 dt=.025 ; python -W ignore jnw.py march N ngL m_N_ngL_.5_.05.json cell=.5 dt=.05 ; python -W ignore jnw.py march N ngL m_N_ngL_.5_.025.json cell=.5 dt=.025 ; python -W ignore jnw.py march N nbL m_N_nbL_.5_.05.json cell=.5 dt=.05 ; python -W ignore jnw.py march N nbL m_N_nbL_.5_.025.json cell=.5 dt=.025 ; python -W ignore jnw.py march W ngL m_W_ngL_1_.05.json cell=1 dt=.05"
+  },
+  "files": [
+   "ale9.py",
+   "bend.py",
+   "core.py",
+   "dist.py",
+   "drawn.json",
+   "drawn2.json",
+   "fade9.py",
+   "fem8.py",
+   "film8.py",
+   "form.py",
+   "form1b.py",
+   "form1c.py",
+   "gen8.py",
+   "jm.py",
+   "jnw.py",
+   "joi8.py",
+   "jref.py",
+   "jscn.py",
+   "jsw.py",
+   "march.py",
+   "old/nwb.npz",
+   "old/nwd.npz",
+   "old/wb.npz",
+   "old/wd.npz",
+   "pieces.py",
+   "rec.py",
+   "ref8.py",
+   "rm.py",
+   "rmrun.py",
+   "run9.py",
+   "scene8.py",
+   "scene9.py",
+   "score8.py",
+   "strform.py",
+   "truth9.py",
+   "two.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4",
+   "OMP_NUM_THREADS=2",
+   "OPENBLAS_NUM_THREADS=2",
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "662da8f23ea6ea6be45c21dfeca48f9647b39be378de307ec8502847b4fb620d",
+   "seat_commit": "a7f7c1c325fb30f39a8798af98aa93f19fdc44a0",
+   "committed": "2026-12-30T16:49:28+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
