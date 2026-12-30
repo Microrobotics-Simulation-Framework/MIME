@@ -1,0 +1,6 @@
+r9scb-8-1c-box	python glref.py sc/glide-box.json FLAGSHIP dt=.0125 f=1.5 T=.4 save=.4 && python -W ignore mar.py 1c sc/glide-box.json FLAGSHIP dt=.05 ; python -W ignore mar.py 1c sc/glide-box.json FLAGSHIP dt=.025
+r9scb-8-1c-disc	python glref.py sc/glide-disc.json FLAGSHIP dt=.0125 f=1.5 T=.4 save=.4 && python -W ignore mar.py 1c sc/glide-disc.json FLAGSHIP dt=.05 ; python -W ignore mar.py 1c sc/glide-disc.json FLAGSHIP dt=.025
+r9scb-8-str-box	python glref.py sc/glide-box.json FLAGSHIP dt=.0125 f=1.5 T=.4 save=.4 && python -W ignore mar.py str sc/glide-box.json FLAGSHIP dt=.05 ; python -W ignore mar.py str sc/glide-box.json FLAGSHIP dt=.025
+r9scb-8-str-disc	python glref.py sc/glide-disc.json FLAGSHIP dt=.0125 f=1.5 T=.4 save=.4 && python -W ignore mar.py str sc/glide-disc.json FLAGSHIP dt=.05 ; python -W ignore mar.py str sc/glide-disc.json FLAGSHIP dt=.025
+r9scb-8-1b-box	python glref.py sc/glide-box.json FLAGSHIP dt=.0125 f=1.5 T=.4 save=.4 && python -W ignore mar.py 1b sc/glide-box.json FLAGSHIP dt=.05 ; python -W ignore mar.py 1b sc/glide-box.json FLAGSHIP dt=.025
+r9scb-8-1b-disc	python glref.py sc/glide-disc.json FLAGSHIP dt=.0125 f=1.5 T=.4 save=.4 && python -W ignore mar.py 1b sc/glide-disc.json FLAGSHIP dt=.05 ; python -W ignore mar.py 1b sc/glide-disc.json FLAGSHIP dt=.025
