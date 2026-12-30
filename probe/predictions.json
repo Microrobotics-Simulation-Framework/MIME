@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-30T00:07:51+00:00, committed before the probe ran: diag probe r8one-2, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "d1": "python -W ignore run.py out.jsonl discs:0.1 discs:0.1:gs=3:mult=2 discs:0.1:h=.5 discs:0.1:gs=3:mult=2:h=.5 discs:0.1discs:0.1:mode=medial discs:0.1discs:0.1:mode=medial:h=.5",
+   "d2": "python -W ignore run.py out.jsonl discs:0.01 discs:0.01:gs=3:mult=2 discs:0.01:h=.5 discs:0.01:gs=3:mult=2:h=.5 discs:0.01discs:0.01:mode=medial discs:0.01discs:0.01:mode=medial:h=.5",
+   "d3": "python -W ignore run.py out.jsonl discs:0.003 discs:0.003:gs=3:mult=2 discs:0.003:h=.5 discs:0.003:gs=3:mult=2:h=.5 discs:0.003discs:0.003:mode=medial discs:0.003discs:0.003:mode=medial:h=.5",
+   "dl": "python -W ignore run.py out.jsonl discs:1e-2:tru=0 discs:1e-2:h=.5:tru=0 discs:1e-2:reg=1e-12:tru=0 discs:1e-2:reg=1e-14:tru=0 discs:1e-2:nf=4:tru=0 discs:1e-3:tru=0 discs:1e-3:h=.5:tru=0 discs:1e-3:reg=1e-12:tru=0 discs:1e-3:reg=1e-14:tru=0 discs:1e-3:nf=4:tru=0 discs:1e-4:tru=0 discs:1e-4:h=.5:tru=0 discs:1e-4:reg=1e-12:tru=0 discs:1e-4:reg=1e-14:tru=0 discs:1e-4:nf=4:tru=0 discs:1e-5:tru=0 discs:1e-5:h=.5:tru=0 discs:1e-5:reg=1e-12:tru=0 discs:1e-5:reg=1e-14:tru=0 discs:1e-5:nf=4:tru=0",
+   "t1": "python -W ignore run.py out.jsonl three:0.03 three:0.03:gs=3:mult=2 three:0.03:h=.5 three:0.03:gs=3:mult=2:h=.5",
+   "t2": "python -W ignore run.py out.jsonl three:0.003 three:0.003:gs=3:mult=2 three:0.003:h=.5 three:0.003:gs=3:mult=2:h=.5",
+   "f1": "python -W ignore run.py out.jsonl flat:0.03 flat:0.03:gs=3:mult=2 flat:0.03:h=.5 flat:0.03:gs=3:mult=2:h=.5 flat:0.03flat:0.03:m=0:gs=3:mult=2 flat:0.03flat:0.03:gs=3:mult=2:h=.25",
+   "b1": "python -W ignore run.py out.jsonl lbox:0 lbox:0:gs=3:mult=2 lbox:0:h=.5 lbox:0:gs=3:mult=2:h=.5 lbox:0lbox:0:m=0:gs=3:mult=2 lbox:0lbox:0:gs=3 lbox:0lbox:0:gs=3:mult=2:h=.25 lbox:0lbox:0:gs=5:m=5:mult=2",
+   "r0": "python -W ignore run.py out.jsonl round:0 round:0:gs=3:mult=2 round:0:h=.5 round:0:gs=3:mult=2:h=.5",
+   "v0": "python -W ignore run.py out.jsonl vee:0 vee:0:gs=3:mult=2 vee:0:h=.5 vee:0:gs=3:mult=2:h=.5",
+   "r1": "python -W ignore run.py out.jsonl roundd:0 roundd:0:gs=3:mult=2 roundd:0:h=.5 roundd:0:gs=3:mult=2:h=.5 roundd:0roundd:0:m=0:gs=3:mult=2 roundd:0roundd:0:gs=3:mult=2:h=.25",
+   "r2": "python -W ignore run.py out.jsonl roundd:0.1 roundd:0.1:gs=3:mult=2 roundd:0.1:h=.5 roundd:0.1:gs=3:mult=2:h=.5 roundd:0.1roundd:0.1:gs=3:mult=2:h=.25",
+   "v1": "python -W ignore run.py out.jsonl veed:-0.1 veed:-0.1:gs=3:mult=2 veed:-0.1:h=.5 veed:-0.1:gs=3:mult=2:h=.5 veed:-0.1veed:-0.1:m=0:gs=3:mult=2 veed:-0.1veed:-0.1:gs=3:mult=2:h=.25",
+   "v2": "python -W ignore run.py out.jsonl veed:-0.15 veed:-0.15:gs=3:mult=2 veed:-0.15:h=.5 veed:-0.15:gs=3:mult=2:h=.5"
+  },
+  "files": [
+   "lib7.py",
+   "one.py",
+   "run.py",
+   "truthlib/core.py",
+   "truthlib/film.py",
+   "truthlib/shapes.py",
+   "truthlib/truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7b841843bf920dc3b0ab2bbb17ceb303922ee6845cb42734a6b38045a6bf0c0b",
+   "seat_commit": "5ca4bfbec32ac32a60b4d22bba18ba262cd99a60",
+   "committed": "2026-12-30T00:07:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
