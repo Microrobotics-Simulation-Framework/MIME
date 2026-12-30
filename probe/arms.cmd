@@ -1,0 +1,2 @@
+r8trn-pf	python one.py plate_1000_0_f.json half=1,.8,.1 c=2.1,2.07,1.9 rho=1000 turn=0 more=0 h=.6666666666666666 && python one.py plate_1000_.4_f.json half=1,.8,.1 c=2.1,2.07,1.9 rho=1000 turn=.4 more=0 h=.6666666666666666
+r8trn-ff	python one.py floor_1000_0_f.json half=1,.8,.6 c=1.9,2.07,.7 rho=1000 turn=0 more=0 h=.6666666666666666 && python one.py floor_1000_.4_f.json half=1,.8,.6 c=1.9,2.07,.7 rho=1000 turn=.4 more=0 h=.6666666666666666
