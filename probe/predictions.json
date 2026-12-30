@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-30T17:22:04+00:00, committed before the probe ran: diag probe r9ga2-11, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9ga2-l1": "python t6.py F3s 128 12 .5 .025 dg 100 4,10,8",
+   "r9ga2-l2": "python t6.py F3s 128 12 .5 .025 dgr 100 4,10,8",
+   "r9ga2-l3": "python t6.py F3s 128 12 .5 .025 dgb 100 4,10,8",
+   "r9ga2-l4": "python t6.py F3 128 12 .5 .025 dgr 100 4,10,8",
+   "r9ga2-l5": "python t6.py F3s 128 12 .5 .025 fullr 100 4,10,8",
+   "r9ga2-l6": "python t6.py F3s 128 12 .5 .05 dgb 100 4,10,8",
+   "r9ga2-l7": "python t6.py F3s 48 8 .5 .025 dg 100 4,12,8",
+   "r9ga2-l8": "python t6.py F3s 48 8 .5 .025 full 100 4,12,8",
+   "r9ga2-l9": "python t6.py F2 128 8 .05 .05 dg 100 6,7,1",
+   "r9ga2-l0": "python t6.py F3 48 8 .5 .025 dg 100 4,12,8"
+  },
+  "files": [
+   "g2.py",
+   "t2.py",
+   "t6.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "f2f6941e6f89b5a9f441c6b198c15fcf5aeac59f58fdfcd993c738424c9357e6",
+   "seat_commit": "b9def2b7ec8f99b6ec0ccaaba7625c66a5432a08",
+   "committed": "2026-12-30T17:21:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
