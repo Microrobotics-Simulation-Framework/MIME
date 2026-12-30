@@ -1,0 +1,7 @@
+ngsolve==6.2.2608
+netgen-mesher==6.2.2608
+netgen-occt==7.8.1
+ngsolve-openblas==0.3.33
+numpy==2.6.0
+scipy==1.18.1
+mpmath==1.4.1
