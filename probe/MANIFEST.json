@@ -1,0 +1,17 @@
+[
+ {
+  "path": "pts1.npy",
+  "sha256_local": "8bdf825a8c085e6e4174ed8b312058e26878591493782a63165c14d79f64def8",
+  "sha256_copied": "8bdf825a8c085e6e4174ed8b312058e26878591493782a63165c14d79f64def8"
+ },
+ {
+  "path": "soft_scenes.py",
+  "sha256_local": "3a198cdb6afee0ad384065398caec11852033d9ca3a2d797f6e5abea4d5abc6c",
+  "sha256_copied": "3a198cdb6afee0ad384065398caec11852033d9ca3a2d797f6e5abea4d5abc6c"
+ },
+ {
+  "path": "truth9s.py",
+  "sha256_local": "6fedfb52e68160e6acb875d0bc5465ad873b170079d19a9d60b97dc2bd6acc90",
+  "sha256_copied": "6fedfb52e68160e6acb875d0bc5465ad873b170079d19a9d60b97dc2bd6acc90"
+ }
+]
