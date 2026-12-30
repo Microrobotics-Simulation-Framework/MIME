@@ -1,0 +1,1 @@
+r9los-p0	python -W ignore los.py pl_.05.json scene=rnd_r0_tu rho=1000 dt=.05 t0=.3 start=flow/rnd_r0_tu_1000.npz look=.785 plant=.01 pd=.05 && python -W ignore los.py pl_.025.json scene=rnd_r0_tu rho=1000 dt=.025 t0=.3 start=flow/rnd_r0_tu_1000.npz look=.785 plant=.01 pd=.05
