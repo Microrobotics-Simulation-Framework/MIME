@@ -1,0 +1,8 @@
+ct
+bt
+st
+dup
+lift
+rest
+str1
+str2
