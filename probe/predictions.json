@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-30T14:52:07+00:00, committed before the probe ran: diag probe r9vel-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r9vel",
+  "arms": {
+   "r9vel-small": "python r9vel_poses.py box FADE-th 4,8,16 1 7"
+  },
+  "files": [
+   "r9vel_core.py",
+   "r9vel_poses.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f6cc3ed455722b86dfda9286d10013c7221aa3e1498b5d848cddd1f86144a470",
+   "seat_commit": "bbed817c617a79b2393828e739460657949b45ae",
+   "committed": "2026-12-30T14:52:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
