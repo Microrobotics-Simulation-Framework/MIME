@@ -1,0 +1,2 @@
+c1	python -W ignore ref8.py scenes/L0.json scenes/L1.json scenes/L-round.json scenes/tee-1e3.json && python -W ignore score8.py two.py scenes/ball.json scenes/box.json scenes/box-100.json scenes/turn-100.json scenes/pair.json scenes/joined.json scenes/L0.json scenes/L1.json scenes/L-round.json scenes/tee-1e3.json cell=1/.5 tri=5 ng=6 out=out.jsonl
+c2	python -W ignore score8.py two.py scenes/slot.json scenes/hairpin.json scenes/round.json scenes/slot-1.json cell=1/.5 tri=8 ng=6 out=out.jsonl
