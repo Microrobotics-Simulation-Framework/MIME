@@ -1,0 +1,8 @@
+r8trn-rod-c
+r8trn-plate-c
+r8trn-box-c
+r8trn-floor-c
+r8trn-ball-c
+r8trn-rod-h
+r8trn-plate-h
+r8trn-floor-h
