@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-30T15:55:51+00:00, committed before the probe ran: diag probe r9sld-10, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "n-f": "python -W ignore slide.py near form=1c kind=along al=flag at=.065/.565 h=1e-6",
+   "n-h": "python -W ignore slide.py near form=1c kind=along al=hard at=.065/.565 h=1e-6",
+   "n-low-f": "python -W ignore slide.py near form=1c kind=along gap=.02 al=flag at=.565 h=1e-6",
+   "n-half": "python -W ignore slide.py near form=1c kind=along cell=.5 at=.0325/.5325 h=1e-6 && python -W ignore slide.py near form=1c kind=along cell=.5 al=flag at=.0325/.5325 h=1e-6",
+   "n-quart": "python -W ignore slide.py near form=1c kind=along cell=.25 at=.01625/.51625 h=1e-6"
+  },
+  "files": [
+   "bend.py",
+   "fem8.py",
+   "film8.py",
+   "form.py",
+   "form1b.py",
+   "form1c.py",
+   "gen8.py",
+   "old/across-2000-0.2.npz",
+   "old/across-20000-0.2.npz",
+   "old/along-2000-0.02.npz",
+   "old/along-2000-0.2.npz",
+   "old/along-20000-0.02.npz",
+   "old/along-20000-0.2.npz",
+   "old/disc-2000-0.2.npz",
+   "old/disc-20000-0.2.npz",
+   "old/tilt-2000-0.2.npz",
+   "old/tilt-20000-0.2.npz",
+   "ref8.py",
+   "scene8.py",
+   "score8.py",
+   "slide.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "79263ca3ab13e5c4613aebfdf21612de8f61abdb30e15e3f542c9e82ebfdf33c",
+   "seat_commit": "5a5515dbd517ebd25a413cbc4ed5d77a2dbe100d",
+   "committed": "2026-12-30T15:55:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
