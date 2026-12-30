@@ -1,0 +1,42 @@
+[
+ {
+  "path": "fade9.py",
+  "sha256_local": "c428ccaafe90a4a5b1d6b3a2d3c51fc40c0897c859bcd7a2f525daa296348ba3",
+  "sha256_copied": "c428ccaafe90a4a5b1d6b3a2d3c51fc40c0897c859bcd7a2f525daa296348ba3"
+ },
+ {
+  "path": "fadrun.py",
+  "sha256_local": "7b1fa72cb8a7d43cc9f505f10a9d9997788ff57ac0a3b0e7f5786ec852cb95a8",
+  "sha256_copied": "7b1fa72cb8a7d43cc9f505f10a9d9997788ff57ac0a3b0e7f5786ec852cb95a8"
+ },
+ {
+  "path": "rec.py",
+  "sha256_local": "4cdfe1d0183a6d7f23faa8bf42a041d401ca54d7a8582e0f6e8929d3b47a1c66",
+  "sha256_copied": "4cdfe1d0183a6d7f23faa8bf42a041d401ca54d7a8582e0f6e8929d3b47a1c66"
+ },
+ {
+  "path": "sc/glide-box.json",
+  "sha256_local": "b2c669568830e597ad3a50e200e8f78f8bcb91f926255bcddfce06731f60a1da",
+  "sha256_copied": "b2c669568830e597ad3a50e200e8f78f8bcb91f926255bcddfce06731f60a1da"
+ },
+ {
+  "path": "sc/glide-disc.json",
+  "sha256_local": "87c3bd28efbc06cef9d6aeca2beb0be14e6a2b44c906f9e536c71067385ab005",
+  "sha256_copied": "87c3bd28efbc06cef9d6aeca2beb0be14e6a2b44c906f9e536c71067385ab005"
+ },
+ {
+  "path": "scene8.py",
+  "sha256_local": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a",
+  "sha256_copied": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a"
+ },
+ {
+  "path": "scene9.py",
+  "sha256_local": "7af089ca766b9c23dbdb434a637e629c28df683b09a1111b1b7d9380fc19e8e7",
+  "sha256_copied": "7af089ca766b9c23dbdb434a637e629c28df683b09a1111b1b7d9380fc19e8e7"
+ },
+ {
+  "path": "score8.py",
+  "sha256_local": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79",
+  "sha256_copied": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79"
+ }
+]

@@ -1,0 +1,5 @@
+"""fadrun.py SCENE POINT dt c [T=.7] [fault=1]: FADE-W1 (frozen file fade9.py) on a judge's glide scene, from rest"""
+import sys, os, json, math, time, numpy as np, fade9, scene9
+n, p, dt, c = sys.argv[1], sys.argv[2], float(sys.argv[3]), float(sys.argv[4]); o = dict(v.split('=') for v in sys.argv[5:]); d = json.load(open('sc/%s.json' % n)); P = np.array(d['rest']); q0, V = np.array(d['q0']), np.array(d['V']); ra = scene9.ramp; rho = scene9.POINT[p]
+b = dict(R=float(np.hypot(*P[0]))) if 'disc' in n else dict(box=tuple(np.ptp(P, 0))); t = time.time(); F = fade9.Form(b, (8., 6.), rho/scene9.DT, c=c); L = fade9.march(F, dict(pose=lambda t: q0+ra(t)[0]*V, rate=lambda t: ra(t)[1]*V), dt, rho, float(o.get('T', .7)), plain='fault' in o); os.makedirs('out', exist_ok=True)
+np.save('out/fad-%s-%s-%g-%g%s.npy' % (n, p, dt, c, '-fault' if 'fault' in o else ''), L); print(n, p, dt, c, 'F at end', L[-1, 4:7], 'unknowns', L[:, 12:].astype(int)[:, 1:3].min(0), L[-1], round(time.time()-t), 's', flush=True)

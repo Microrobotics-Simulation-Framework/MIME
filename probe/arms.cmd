@@ -1,0 +1,2 @@
+r9scb-9-a	python -W ignore fadrun.py glide-box FLAGSHIP .025 .5 ; python -W ignore fadrun.py glide-box HARD .05 1 ; python -W ignore fadrun.py glide-box HARD .05 .5
+r9scb-9-b	python -W ignore fadrun.py glide-box HARD .025 1 ; python -W ignore fadrun.py glide-box HARD .025 .5 ; python -W ignore fadrun.py glide-disc FLAGSHIP .0125 .5 ; python -W ignore fadrun.py glide-disc FLAGSHIP .05 1 fault=1 ; python -W ignore fadrun.py glide-box FLAGSHIP .05 1 fault=1
