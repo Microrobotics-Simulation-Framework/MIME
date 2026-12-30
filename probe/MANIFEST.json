@@ -1,0 +1,47 @@
+[
+ {
+  "path": "lat.py",
+  "sha256_local": "a6ec4bf1272688a437647132d3de704902f8307cea39cce956a6d9e16c0f327e",
+  "sha256_copied": "a6ec4bf1272688a437647132d3de704902f8307cea39cce956a6d9e16c0f327e"
+ },
+ {
+  "path": "lib7.py",
+  "sha256_local": "1826bb798de2116cf5d3f9e6d515b1f922a3bdaa2f3de66ab956bde41e1358c2",
+  "sha256_copied": "1826bb798de2116cf5d3f9e6d515b1f922a3bdaa2f3de66ab956bde41e1358c2"
+ },
+ {
+  "path": "mktruth.py",
+  "sha256_local": "8c7de460f2e8635e12b6ad02639d459669a1a54bffbcece61a17b8a45b938132",
+  "sha256_copied": "8c7de460f2e8635e12b6ad02639d459669a1a54bffbcece61a17b8a45b938132"
+ },
+ {
+  "path": "one.py",
+  "sha256_local": "d99fd1e1426e68fe1dc9369bcb9d5306c39c8346aa395b81d3f9283cde1ce4ff",
+  "sha256_copied": "d99fd1e1426e68fe1dc9369bcb9d5306c39c8346aa395b81d3f9283cde1ce4ff"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "7f0a1760f3603189cd359a8e7557d589bc613fed9d311026dca5fed86ea4e415",
+  "sha256_copied": "7f0a1760f3603189cd359a8e7557d589bc613fed9d311026dca5fed86ea4e415"
+ },
+ {
+  "path": "truthlib/core.py",
+  "sha256_local": "ebf3814c140fe8c9e9ac0b6db15aa74a66c53e90bb56de5fc26e690e738e9bea",
+  "sha256_copied": "ebf3814c140fe8c9e9ac0b6db15aa74a66c53e90bb56de5fc26e690e738e9bea"
+ },
+ {
+  "path": "truthlib/film.py",
+  "sha256_local": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06",
+  "sha256_copied": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06"
+ },
+ {
+  "path": "truthlib/shapes.py",
+  "sha256_local": "7839a6426b28e0eff3ad389bbbd2beaf0aaafba73efc4c6e1efe7ec1e1c70d61",
+  "sha256_copied": "7839a6426b28e0eff3ad389bbbd2beaf0aaafba73efc4c6e1efe7ec1e1c70d61"
+ },
+ {
+  "path": "truthlib/truth.py",
+  "sha256_local": "474cc0f4fb49f42b2901f11fa483d1e577f75e726165661ed33a007934cafd37",
+  "sha256_copied": "474cc0f4fb49f42b2901f11fa483d1e577f75e726165661ed33a007934cafd37"
+ }
+]
