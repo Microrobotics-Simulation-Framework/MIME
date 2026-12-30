@@ -1,0 +1,1 @@
+r9sca-r4-a	python -W ignore jref.py rm ngL rm_ngL_0.0125.npz dt=0.0125 order=2 && python -W ignore jref.py rm ngL rm_ngL_0.05_o1.npz dt=0.05 order=1 && python -W ignore jref.py rm nbL rm_nbL_0.0125.npz dt=0.0125 order=2 && python -W ignore jref.py rm nbL rm_nbL_0.05_o1.npz dt=0.05 order=1
