@@ -1,0 +1,5 @@
+g-1c-zero
+t-1c-zero
+g-1c-flag
+c-1c-half
+d-str-z

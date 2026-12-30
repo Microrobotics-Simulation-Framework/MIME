@@ -1,0 +1,102 @@
+[
+ {
+  "path": "bend.py",
+  "sha256_local": "afbf397a35ad545f5221cc6c77b711010cdb45bf969c0c15db7f0956819db7a3",
+  "sha256_copied": "afbf397a35ad545f5221cc6c77b711010cdb45bf969c0c15db7f0956819db7a3"
+ },
+ {
+  "path": "fem8.py",
+  "sha256_local": "6203c5b8d4a76c210f4e824f23f1c6d63383e32cf50fe4220d9be35085dc9a80",
+  "sha256_copied": "6203c5b8d4a76c210f4e824f23f1c6d63383e32cf50fe4220d9be35085dc9a80"
+ },
+ {
+  "path": "film8.py",
+  "sha256_local": "758a7debf9a4104c276416413e61b52e87fa2df87b10160c4a7db071253f220e",
+  "sha256_copied": "758a7debf9a4104c276416413e61b52e87fa2df87b10160c4a7db071253f220e"
+ },
+ {
+  "path": "form.py",
+  "sha256_local": "3a779964245b6786aaa66ac5a49d759ec4e43ca304df5a9eab224e7578f668db",
+  "sha256_copied": "3a779964245b6786aaa66ac5a49d759ec4e43ca304df5a9eab224e7578f668db"
+ },
+ {
+  "path": "form1c.py",
+  "sha256_local": "782194106b6667ef981e077cfa9bca5849af4511217c7fbff79b18e9531c0357",
+  "sha256_copied": "782194106b6667ef981e077cfa9bca5849af4511217c7fbff79b18e9531c0357"
+ },
+ {
+  "path": "gen8.py",
+  "sha256_local": "1e881201b1e71f770ea13af6218b191803772f34e4e13fe3e1b092713fb12f41",
+  "sha256_copied": "1e881201b1e71f770ea13af6218b191803772f34e4e13fe3e1b092713fb12f41"
+ },
+ {
+  "path": "old/across-2000-0.2.npz",
+  "sha256_local": "e6a611aa2540a0c7447c68d5b31b65af542428c5be1f6860423c4967223c7e12",
+  "sha256_copied": "e6a611aa2540a0c7447c68d5b31b65af542428c5be1f6860423c4967223c7e12"
+ },
+ {
+  "path": "old/across-20000-0.2.npz",
+  "sha256_local": "6b0c4103ba8f7041e7095dc3b4303417c5305d16a7101770fad4c7ecf59414e3",
+  "sha256_copied": "6b0c4103ba8f7041e7095dc3b4303417c5305d16a7101770fad4c7ecf59414e3"
+ },
+ {
+  "path": "old/along-2000-0.02.npz",
+  "sha256_local": "ec3b0bbcf1b78f092d150000a09dd5149e50bc28807542b4e97054929249c00a",
+  "sha256_copied": "ec3b0bbcf1b78f092d150000a09dd5149e50bc28807542b4e97054929249c00a"
+ },
+ {
+  "path": "old/along-2000-0.2.npz",
+  "sha256_local": "59ea7bb30f6aefa2b28d0b0e3e0049778f304df7ef55f19d7084aeccab403771",
+  "sha256_copied": "59ea7bb30f6aefa2b28d0b0e3e0049778f304df7ef55f19d7084aeccab403771"
+ },
+ {
+  "path": "old/along-20000-0.02.npz",
+  "sha256_local": "6498d23489d9dfd862b1c4019a3a7eed05e397434a87de328efd16d2276ca5f7",
+  "sha256_copied": "6498d23489d9dfd862b1c4019a3a7eed05e397434a87de328efd16d2276ca5f7"
+ },
+ {
+  "path": "old/along-20000-0.2.npz",
+  "sha256_local": "a227e0efc51d23b01b3757b48b29b460e00021f5030ea09747c5448a0dc58ae5",
+  "sha256_copied": "a227e0efc51d23b01b3757b48b29b460e00021f5030ea09747c5448a0dc58ae5"
+ },
+ {
+  "path": "old/disc-2000-0.2.npz",
+  "sha256_local": "a643f25c5ebd995e86f126431465e4745892f9ae20e57936f49ee1cffc39d4de",
+  "sha256_copied": "a643f25c5ebd995e86f126431465e4745892f9ae20e57936f49ee1cffc39d4de"
+ },
+ {
+  "path": "old/disc-20000-0.2.npz",
+  "sha256_local": "7daa66e1a63ac9e533f99460382b8a55295de166132f9c6cc7dd94dfefdb96d4",
+  "sha256_copied": "7daa66e1a63ac9e533f99460382b8a55295de166132f9c6cc7dd94dfefdb96d4"
+ },
+ {
+  "path": "old/tilt-2000-0.2.npz",
+  "sha256_local": "a156fd1414bd97c8422c985ea80008e02d7eaa859d1d471e3c4b3ec865854e52",
+  "sha256_copied": "a156fd1414bd97c8422c985ea80008e02d7eaa859d1d471e3c4b3ec865854e52"
+ },
+ {
+  "path": "old/tilt-20000-0.2.npz",
+  "sha256_local": "9ab38131b784ad44883a5bd4c2a527474a076601206115477b41693dc73f471f",
+  "sha256_copied": "9ab38131b784ad44883a5bd4c2a527474a076601206115477b41693dc73f471f"
+ },
+ {
+  "path": "ref8.py",
+  "sha256_local": "101789d08590f4e6bfa6b7355c3b4ea21de09dacc477c7bbd5d5b59ac103a122",
+  "sha256_copied": "101789d08590f4e6bfa6b7355c3b4ea21de09dacc477c7bbd5d5b59ac103a122"
+ },
+ {
+  "path": "scene8.py",
+  "sha256_local": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a",
+  "sha256_copied": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a"
+ },
+ {
+  "path": "score8.py",
+  "sha256_local": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79",
+  "sha256_copied": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79"
+ },
+ {
+  "path": "slide.py",
+  "sha256_local": "db06485f8a3ce0a63ba5950b82f8b76a4ebccdc96076d451315293239bf13ef8",
+  "sha256_copied": "db06485f8a3ce0a63ba5950b82f8b76a4ebccdc96076d451315293239bf13ef8"
+ }
+]
