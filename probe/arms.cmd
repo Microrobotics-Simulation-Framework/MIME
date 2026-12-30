@@ -1,0 +1,12 @@
+e-1c-along-2-flag	python -W ignore slide.py sweep form=1c kind=along gap=.2 al=flag n=16
+e-str-along-2-flag	python -W ignore slide.py sweep form=str kind=along gap=.2 al=flag n=16
+e-1c-tilt-2-flag	python -W ignore slide.py sweep form=1c kind=tilt gap=.2 al=flag n=16
+e-str-tilt-2-flag	python -W ignore slide.py sweep form=str kind=tilt gap=.2 al=flag n=16
+e-1c-along-02-flag	python -W ignore slide.py sweep form=1c kind=along gap=.02 al=flag n=16
+e-str-along-02-flag	python -W ignore slide.py sweep form=str kind=along gap=.02 al=flag n=16
+e-1c-along-2-hard	python -W ignore slide.py sweep form=1c kind=along gap=.2 al=hard n=16
+e-str-along-2-hard	python -W ignore slide.py sweep form=str kind=along gap=.2 al=hard n=16
+e-1c-tilt-2-hard	python -W ignore slide.py sweep form=1c kind=tilt gap=.2 al=hard n=16
+e-str-tilt-2-hard	python -W ignore slide.py sweep form=str kind=tilt gap=.2 al=hard n=16
+e-1c-along-02-hard	python -W ignore slide.py sweep form=1c kind=along gap=.02 al=hard n=16
+e-str-along-02-hard	python -W ignore slide.py sweep form=str kind=along gap=.02 al=hard n=16

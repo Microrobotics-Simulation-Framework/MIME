@@ -1,0 +1,12 @@
+e-1c-along-2-flag
+e-str-along-2-flag
+e-1c-tilt-2-flag
+e-str-tilt-2-flag
+e-1c-along-02-flag
+e-str-along-02-flag
+e-1c-along-2-hard
+e-str-along-2-hard
+e-1c-tilt-2-hard
+e-str-tilt-2-hard
+e-1c-along-02-hard
+e-str-along-02-hard
