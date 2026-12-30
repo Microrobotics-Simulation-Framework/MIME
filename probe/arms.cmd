@@ -1,0 +1,1 @@
+jt1c1	python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=0.45 >box.txt && python mv3.py tinyturn-1000-c L.json form=jo3 start=put from=0.45 n=1 map=1 && python imp.py 0.45 0.025 1 5 o.npz && rm -f *_full*.npz V.npy
