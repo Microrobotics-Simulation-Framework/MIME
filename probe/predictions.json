@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-30T02:32:01+00:00, committed before the probe ran: diag probe r8ref-4, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "w0": "for r in 12 24 48 ; do python -W ignore brick.py cube=$r p=3 first=2 ratio=5 far=1 grow=1 ; done"
+  },
+  "files": [
+   "brick.py",
+   "control3.py",
+   "gen3s.py",
+   "mkcut.py",
+   "scene3.py",
+   "score3.py",
+   "soft3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a8406470fb6d901c024d6697f8fb9128c5e1ba4d56f12a78380daccaeb6e13f0",
+   "seat_commit": "842bbca6794e23dadc3f6a217b92b9f2d1400c18",
+   "committed": "2026-12-30T02:31:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
