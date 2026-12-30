@@ -1,0 +1,2 @@
+r8cub-w8	python lin.py w8.json cube h=1,.6666666667 room=8,8,8 c=4,4,4 beta=0,.25 ; python lin.py w12.json cube h=1 room=12,12,12 c=6,6,6 beta=0,.25 ; python lin.py w16.json cube h=1 room=16,16,16 c=8,8,8 beta=0 ; true
+r8cub-w24	python lin.py w24.json cube h=1 room=24,24,24 c=12,12,12 beta=0 ; python lin.py b8.json ball h=1,.6666666667 room=8,8,8 c=4,4,4 beta=0 ; python lin.py b16.json ball h=1 room=16,16,16 c=8,8,8 beta=0 ; true
