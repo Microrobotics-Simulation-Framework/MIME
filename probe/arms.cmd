@@ -1,0 +1,6 @@
+a0	python -W ignore score8.py form.py scenes/L-corner.json scenes/L0.json scenes/L1.json scenes/L2.json scenes/L3.json scenes/L-round.json scenes/tee-1e3.json scenes/big-small-box.json scenes/sq-sheet.json scenes/slot-1.json cell=1/.5/.25 out=out.jsonl
+a1	python -W ignore ref8.py scenes/vee30.json scenes/vee60.json scenes/vee120.json && python -W ignore score8.py form.py scenes/vee30.json scenes/vee60.json scenes/vee120.json cell=1/.5/.25 out=out.jsonl
+a2	python -W ignore ref8.py scenes/vee150.json scenes/vee170.json scenes/star5.json scenes/L-1e6.json && python -W ignore score8.py form.py scenes/vee150.json scenes/vee170.json scenes/star5.json scenes/L-1e6.json cell=1/.5/.25 out=out.jsonl
+a3	python -W ignore ref8.py scenes/L-weld.json scenes/L-foot.json scenes/L-arm.json scenes/L-foot3.json scenes/T-weld.json && python -W ignore score8.py form.py scenes/L-weld.json scenes/L-foot.json scenes/L-arm.json scenes/L-foot3.json scenes/T-weld.json cell=1/.5/.25 out=out.jsonl
+a4	python -W ignore ref8.py scenes/L-tuck.json scenes/L-ball.json scenes/stair.json && python -W ignore score8.py form.py scenes/L-tuck.json scenes/L-ball.json scenes/stair.json cell=1/.5 out=out.jsonl
+a5	python -W ignore score8.py two.py scenes/L-corner.json scenes/L1.json scenes/L-round.json scenes/tee-1e3.json scenes/slot-1.json cell=1/.5 water=1 tri=5 ng=6 out=out.jsonl
