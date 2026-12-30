@@ -1,0 +1,14 @@
+r9vel-disc-FADE-th	python r9vel_poses.py disc FADE-th 4,8,16 50 7
+r9vel-disc-FADE-fade	python r9vel_poses.py disc FADE-fade 4,8,16 50 7
+r9vel-disc-FADE-sum	python r9vel_poses.py disc FADE-sum 4,8,16 50 7
+r9vel-disc-FADE-own	python r9vel_poses.py disc FADE-own 4,8,16 50 7
+r9vel-disc-ADD-sum	python r9vel_poses.py disc ADD-sum 4,8,16 50 7
+r9vel-disc-ADD-th	python r9vel_poses.py disc ADD-th 4,8,16 50 7
+r9vel-disc-ADD-each	python r9vel_poses.py disc ADD-each 4,8,16 50 7
+r9vel-box-FADE-th	python r9vel_poses.py box FADE-th 4,8,16 50 7
+r9vel-box-FADE-fade	python r9vel_poses.py box FADE-fade 4,8,16 50 7
+r9vel-box-FADE-sum	python r9vel_poses.py box FADE-sum 4,8,16 50 7
+r9vel-box-FADE-own	python r9vel_poses.py box FADE-own 4,8,16 50 7
+r9vel-box-ADD-sum	python r9vel_poses.py box ADD-sum 4,8,16 50 7
+r9vel-box-ADD-th	python r9vel_poses.py box ADD-th 4,8,16 50 7
+r9vel-box-ADD-each	python r9vel_poses.py box ADD-each 4,8,16 50 7

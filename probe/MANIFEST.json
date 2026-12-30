@@ -1,0 +1,12 @@
+[
+ {
+  "path": "r9vel_core.py",
+  "sha256_local": "a5b667e633d61a70e75f75882c6109b24b6484480a2ba756932e9e61e73ee72e",
+  "sha256_copied": "a5b667e633d61a70e75f75882c6109b24b6484480a2ba756932e9e61e73ee72e"
+ },
+ {
+  "path": "r9vel_poses.py",
+  "sha256_local": "a0ba43d6204b185777e5354725ad0da82a0cf3e3b3365d4bf23a2df3dfcabce3",
+  "sha256_copied": "a0ba43d6204b185777e5354725ad0da82a0cf3e3b3365d4bf23a2df3dfcabce3"
+ }
+]
