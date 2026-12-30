@@ -1,0 +1,22 @@
+[
+ {
+  "path": "r9vel_core.py",
+  "sha256_local": "6539348fefdf5a7f2209e8d3a81fc441b6afeecb3518641e7ca5bcde9e0871c2",
+  "sha256_copied": "6539348fefdf5a7f2209e8d3a81fc441b6afeecb3518641e7ca5bcde9e0871c2"
+ },
+ {
+  "path": "r9vel_poses.py",
+  "sha256_local": "32b180330673b73499cb82907ef0e24b4fe8596d646a5a82c9175d1e19e4b1e9",
+  "sha256_copied": "32b180330673b73499cb82907ef0e24b4fe8596d646a5a82c9175d1e19e4b1e9"
+ },
+ {
+  "path": "r9vel_run2.py",
+  "sha256_local": "95722f24dd62075f8cd8f8ea93f2cc7721e14dab96d306853257986fd8e13b12",
+  "sha256_copied": "95722f24dd62075f8cd8f8ea93f2cc7721e14dab96d306853257986fd8e13b12"
+ },
+ {
+  "path": "r9vel_step.py",
+  "sha256_local": "22c4b22290cec070d7c1a3944d2b85396ed0b3a095e59596740e10e796ba1c78",
+  "sha256_copied": "22c4b22290cec070d7c1a3944d2b85396ed0b3a095e59596740e10e796ba1c78"
+ }
+]

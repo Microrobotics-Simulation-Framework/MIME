@@ -1,0 +1,9 @@
+r9vel-poses
+r9vel-poses16
+r9vel-cross
+r9vel-box
+r9vel-tri
+r9vel-move
+r9vel-bad
+r9vel-tri-th
+r9vel-tri-fade
