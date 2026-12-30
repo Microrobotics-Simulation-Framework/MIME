@@ -1,0 +1,5 @@
+h0	python -W ignore mine.py && python -W ignore ref8.py scenes/w-one.json scenes/w-two.json scenes/w-two-other.json scenes/w-two-unlike.json && FORM=form1c python -W ignore sc.py w-one,w-two,w-two-other,w-two-unlike cell=1/.5 out=out.jsonl && FORM=form1b python -W ignore sc.py w-one,w-two,w-two-other,w-two-unlike cell=1/.5 out=out2.jsonl
+h1	python -W ignore mine.py && python -W ignore ref8.py scenes/w-row.json scenes/w-row-thin.json scenes/w-row-stiff.json && FORM=form1c python -W ignore sc.py w-row,w-row-thin,w-row-stiff cell=1/.5 out=out.jsonl && FORM=form1b python -W ignore sc.py w-row,w-row-thin,w-row-stiff cell=1/.5 out=out2.jsonl
+h2	python -W ignore mine.py && python -W ignore ref8.py scenes/b-05.json scenes/b-05-soft.json scenes/b-15.json && FORM=form1c python -W ignore sc.py b-05,b-05-soft,b-15 cell=1/.5 out=out.jsonl && FORM=form1b python -W ignore sc.py b-05,b-05-soft,b-15 cell=1/.5 out=out2.jsonl
+h3	FORM=form1c python -W ignore sc.py joined,joined-1,joined-2 cell=1/.5 out=out.jsonl
+h4	FORM=form1c python -W ignore sc.py squeeze-halves,squeeze-1,squeeze-2,joined-dense cell=1/.5 out=out.jsonl
