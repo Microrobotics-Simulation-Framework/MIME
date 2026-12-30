@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-30T14:51:58+00:00, committed before the probe ran: diag probe r9add-a0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "v0": "python sweep.py ADD own .125 .75 1 0 4 2; python sweep.py ADD inner .125 3 1 2000 2 1"
+  },
+  "files": [
+   "sweep.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "23fe603d6b4a3136500a2f946946c2184cff510242d896e8baaa593cfff6b848",
+   "seat_commit": "18cc0576913889f0825a83610164b883bfd267db",
+   "committed": "2026-12-30T14:51:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
