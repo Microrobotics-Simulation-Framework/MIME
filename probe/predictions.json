@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-30T15:51:45+00:00, committed before the probe ran: diag probe r9edg-4, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9edg-4-t1": "mkdir -p out && for n in psq@0.7853981634 psq ptri pchev pfin; do python sweep.py tab $n .1,.01,.001 0,1 > out/t_$n.txt; done",
+   "r9edg-4-t2": "mkdir -p out && export TIP=1 && for n in psq@0.7853981634 psq; do python sweep.py tab $n .1,.01,.001 0,1 > out/t_$n.txt; done",
+   "r9edg-4-t3": "mkdir -p out && export TIP=1 && for n in ptri pchev; do python sweep.py tab $n .1,.01,.001 0,1 > out/t_$n.txt; done",
+   "r9edg-4-s1": "mkdir -p out && for n in 0 1; do python sweep.py slide ptri .01 $n 20 .013 > out/s_tri_$n.txt; done && python sweep.py refslide ptri .01 20 .013 > out/s_tri_r.txt",
+   "r9edg-4-s2": "mkdir -p out && for n in 0 1; do python sweep.py slide psq@0.7853981634 .01 $n 20 .013 > out/s_psq_$n.txt; done",
+   "r9edg-4-s3": "mkdir -p out && python sweep.py slide psq@0.7853981634 .01 1 40 .001 .03 > out/f_psq_1.txt && python sweep.py slide d0.05 .001 1 40 .001 .03 > out/f_d0.05_1.txt",
+   "r9edg-4-s4": "mkdir -p out && for n in 0 1; do python sweep.py slide pchev .01 $n 5 .0013 > out/s_chev_$n.txt; done",
+   "r9edg-4-g1": "mkdir -p out && for z in \"psq@0.7853981634 .01 1\" \"d0.05 .001 1\"; do python sweep.py grad $z; done > out/g.txt"
+  },
+  "files": [
+   "fit.py",
+   "polys.py",
+   "rule.py",
+   "shapes.py",
+   "sweep.py",
+   "taylor.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7c5d13a8e6efb7033c9c0c9004acbc2d9a57de012ba4b5c1c4cd7397cb09dbd1",
+   "seat_commit": "664a5b8906a83f7d61828583c589416b46f5b9f9",
+   "committed": "2026-12-30T15:51:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
