@@ -1,0 +1,1 @@
+kx	python -W ignore score8.py l1c/form1c.py scenes/squeeze-2725.json scenes/joined-3105.json scenes/joined-7497.json scenes/pair-2635.json scenes/disc-6311.json scenes/dense-4437.json scenes/film-6031.json cell=1/.5 out=res.jsonl
