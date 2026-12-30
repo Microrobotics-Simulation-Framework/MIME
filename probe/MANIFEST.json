@@ -1,0 +1,77 @@
+[
+ {
+  "path": "form3j.py",
+  "sha256_local": "521daa88c6671fa68c41b3a16c79742396cc7c6ff8bac8931a0d262193e31a5b",
+  "sha256_copied": "521daa88c6671fa68c41b3a16c79742396cc7c6ff8bac8931a0d262193e31a5b"
+ },
+ {
+  "path": "refs3/block-3622.npz",
+  "sha256_local": "00a5e31b4a7d7862bc712521897134394e3c80b87dbda6f74fccb6e0f1786261",
+  "sha256_copied": "00a5e31b4a7d7862bc712521897134394e3c80b87dbda6f74fccb6e0f1786261"
+ },
+ {
+  "path": "refs3/joined-12542.npz",
+  "sha256_local": "4ee8b39120989940d907d939fa17d6f1eccf8da225a005610ebc9d9221b77ce9",
+  "sha256_copied": "4ee8b39120989940d907d939fa17d6f1eccf8da225a005610ebc9d9221b77ce9"
+ },
+ {
+  "path": "refs3/joined-56870.npz",
+  "sha256_local": "0cd2a446d5c96fcacdc041612cadf15d6f06f415c884fcefb7bcde9d10d84534",
+  "sha256_copied": "0cd2a446d5c96fcacdc041612cadf15d6f06f415c884fcefb7bcde9d10d84534"
+ },
+ {
+  "path": "refs3/low-61324.npz",
+  "sha256_local": "6036ec6801228c1d247eed7c99e8c5042d6bc39373f50c0ec25d0aa6f8d84983",
+  "sha256_copied": "6036ec6801228c1d247eed7c99e8c5042d6bc39373f50c0ec25d0aa6f8d84983"
+ },
+ {
+  "path": "refs3/low-74344.npz",
+  "sha256_local": "c701c1e5819a17c9d4be7a5c3abeb0e4e7d1a2cc5fd5f411f3acd1d81b6f7a9b",
+  "sha256_copied": "c701c1e5819a17c9d4be7a5c3abeb0e4e7d1a2cc5fd5f411f3acd1d81b6f7a9b"
+ },
+ {
+  "path": "refs3/sheet-76298.npz",
+  "sha256_local": "4af86174a24036d33b47d59f108858888886300fb81a0d35861649685a82fc14",
+  "sha256_copied": "4af86174a24036d33b47d59f108858888886300fb81a0d35861649685a82fc14"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "fc9790c852998d2d9c67ca06929a319e5c6d0273966b60b75663ab4a42221969",
+  "sha256_copied": "fc9790c852998d2d9c67ca06929a319e5c6d0273966b60b75663ab4a42221969"
+ },
+ {
+  "path": "scenes3/block-3622.json",
+  "sha256_local": "7a74d5d09711f129cdb55b5a0695415ba178c799aab07f394c8121157209e4f1",
+  "sha256_copied": "7a74d5d09711f129cdb55b5a0695415ba178c799aab07f394c8121157209e4f1"
+ },
+ {
+  "path": "scenes3/joined-12542.json",
+  "sha256_local": "f1bb768e44dde1bc407397c5098a94ed2d136f6326503c4dc59114631d558aec",
+  "sha256_copied": "f1bb768e44dde1bc407397c5098a94ed2d136f6326503c4dc59114631d558aec"
+ },
+ {
+  "path": "scenes3/joined-56870.json",
+  "sha256_local": "c2934948c2510b2e3346d2d166e0241004502582921bf80fc5c3b79002149246",
+  "sha256_copied": "c2934948c2510b2e3346d2d166e0241004502582921bf80fc5c3b79002149246"
+ },
+ {
+  "path": "scenes3/low-61324.json",
+  "sha256_local": "6968691eca8e40cfefeae969fb6a52c8467588a61034d8859f874e26e92fdb64",
+  "sha256_copied": "6968691eca8e40cfefeae969fb6a52c8467588a61034d8859f874e26e92fdb64"
+ },
+ {
+  "path": "scenes3/low-74344.json",
+  "sha256_local": "56cce32a6d421050b8a7b569bfda1054b2066f98e6da59e4be84b6bcf69ccdfe",
+  "sha256_copied": "56cce32a6d421050b8a7b569bfda1054b2066f98e6da59e4be84b6bcf69ccdfe"
+ },
+ {
+  "path": "scenes3/sheet-76298.json",
+  "sha256_local": "8fbd46daeb23f496d7ab665a24eb5e122f313a69637966ee620e4812111d1344",
+  "sha256_copied": "8fbd46daeb23f496d7ab665a24eb5e122f313a69637966ee620e4812111d1344"
+ },
+ {
+  "path": "score3.py",
+  "sha256_local": "ff29be54175a17f4951f73b464ef208b850c9793692687e70e4ffeee0f07ecb2",
+  "sha256_copied": "ff29be54175a17f4951f73b464ef208b850c9793692687e70e4ffeee0f07ecb2"
+ }
+]
