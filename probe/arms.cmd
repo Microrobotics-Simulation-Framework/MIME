@@ -1,0 +1,11 @@
+d1	python -W ignore ref8.py scenes/ball-100.json scenes/box-1000.json second=1
+d2	python -W ignore ref8.py scenes/turn-100.json scenes/turn-1000.json second=1
+d3	python -W ignore ref8.py scenes/ball-1000.json scenes/sheet.json scenes/sheet-dense.json scenes/hairpin.json scenes/hairpin-stiff.json second=1
+a1	python -W ignore ref8.py scenes/ball.json scenes/box.json scenes/block-soft.json scenes/slot.json scenes/round.json scenes/round-thin.json scenes/notch.json second=1
+f1	python -W ignore ref8.py scenes/rounds-1e-2.json scenes/rounds-1e-4.json scenes/rounds-1e-5.json second=1
+f2	python -W ignore ref8.py scenes/flats-1e-3.json scenes/flats-1e-5.json scenes/post.json second=1
+f3	python -W ignore ref8.py scenes/three.json scenes/three-soft.json scenes/end.json second=1
+f4	python -W ignore ref8.py scenes/corners.json scenes/rounds3.json second=1
+b1	python -W ignore ref8.py scenes/floor-level.json scenes/floor-tilt.json scenes/floor-soft.json scenes/floor-ball.json second=1
+b2	python -W ignore ref8.py scenes/pair.json scenes/joined.json scenes/joined-dense.json scenes/squeeze-1.json scenes/squeeze-100.json scenes/squeeze-2.json second=1
+b3	python -W ignore ref8.py scenes/law-fibre.json scenes/law-pores.json scenes/swim.json scenes/swim-thin.json second=1
