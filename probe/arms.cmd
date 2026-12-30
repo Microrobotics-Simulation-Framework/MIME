@@ -1,0 +1,2 @@
+r9scb-19-a	mkdir -p out ; REL=rel-soft python relx.py ref out/ref_rel-soft_.00625_1.json dt=.00625 T=1 f=1 ; REL=rel-stiff python relx.py ref out/ref_rel-stiff_.00625_1.json dt=.00625 T=1 f=1
+r9scb-19-b	mkdir -p out ; REL=rel-heavy python relx.py ref out/ref_rel-heavy_.00625_1.json dt=.00625 T=1 f=1 ; REL=rel-soft python relx.py ref out/ref_rel-soft_.00625_1.4.json dt=.00625 T=1 f=1.4 ; REL=rel-stiff python relx.py ref out/ref_rel-stiff_.00625_1.4.json dt=.00625 T=1 f=1.4
