@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-30T06:12:20+00:00, committed before the probe ran: diag probe r8l3b-0, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "rell": "python -W ignore soft3.py scenes3/ell3.json",
+   "rplus": "python -W ignore soft3.py scenes3/plus3.json",
+   "rell4": "python -W ignore soft3.py scenes3/ell3.json k=4 ne=2500/5000",
+   "rplus4": "python -W ignore soft3.py scenes3/plus3.json k=4 ne=2500/5000"
+  },
+  "files": [
+   "form3j.py",
+   "gen3s.py",
+   "genlp.py",
+   "run.py",
+   "scene3.py",
+   "scenes3/ball3.json",
+   "scenes3/block-100-0.35-0.json",
+   "scenes3/box3-1000.json",
+   "scenes3/box3.json",
+   "scenes3/ell3.json",
+   "scenes3/floor3.json",
+   "scenes3/joined-12.json",
+   "scenes3/joined-14.json",
+   "scenes3/joined-16.json",
+   "scenes3/joined-18.json",
+   "scenes3/plus3.json",
+   "scenes3/sheet-100-0.1-3.0-None-0.json",
+   "score3.py",
+   "soft3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "372dcbbf55ad532ea8f0f0d558ae2c0411f54d55b90ddbaf0b697e2da10ccf3d",
+   "seat_commit": "12c9d188230aa48d52f90250246936d5c2dbd96f",
+   "committed": "2026-12-30T06:11:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
