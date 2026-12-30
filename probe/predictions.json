@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-30T04:01:36+00:00, committed before the probe ran: diag probe r8wrn-fr3, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "r8wrn-fr3": "(python ale.py out/f9650003-both_3000_a.json scene=f9650003-both rho=3000 dt=0.01 q=1.15 t1=0.0001 lay=0.015 h=.35 eps=.01 T=0.5 ; python ale.py out/f9650003-both_3000_b.json scene=f9650003-both rho=3000 dt=0.005 q=1.07238 t1=5e-05 lay=0.015 h=.35 eps=.01 T=0.5) ; (python ale.py out/f9650007-turn_30_a.json scene=f9650007-turn rho=30 dt=0.01 q=1.15 t1=0.0001 lay=0.06 h=.35 eps=.01 T=0.5 ; python ale.py out/f9650007-turn_30_b.json scene=f9650007-turn rho=30 dt=0.005 q=1.07238 t1=5e-05 lay=0.06 h=.35 eps=.01 T=0.5) ; (python ale.py out/f9650011-go_1000_a.json scene=f9650011-go rho=1000 dt=0.01 q=1.15 t1=0.0001 lay=0.015 h=.35 eps=.01 T=0.5 ; python ale.py out/f9650011-go_1000_b.json scene=f9650011-go rho=1000 dt=0.005 q=1.07238 t1=5e-05 lay=0.015 h=.35 eps=.01 T=0.5) ; (python ale.py out/f9650015-turn_100_a.json scene=f9650015-turn rho=100 dt=0.01 q=1.15 t1=0.0001 lay=0.03 h=.35 eps=.01 T=0.8 ; python ale.py out/f9650015-turn_100_b.json scene=f9650015-turn rho=100 dt=0.005 q=1.07238 t1=5e-05 lay=0.03 h=.35 eps=.01 T=0.8)"
+  },
+  "files": [
+   "ale.py",
+   "char.py",
+   "fem.py",
+   "iface.py",
+   "pool.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py",
+   "shp.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "65389452fcb9df34808217a6da96cbda9953e7ebe0cc7cb781c112364e2a2306",
+   "seat_commit": "85a1f760c898d588758a7d59c5d7af5e6b4ab5c9",
+   "committed": "2026-12-30T03:56:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
