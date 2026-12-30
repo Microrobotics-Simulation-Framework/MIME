@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-30T02:07:38+00:00, committed before the probe ran: diag probe r8cub-gr, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8cub-gr": "python ref3.py gra.json 4,4,4 4 3 .2 0,25,443 ; python ref3.py grb.json 4,4,4 3 4 .3 0,25,443 ; true"
+  },
+  "files": [
+   "axi.py",
+   "box3.py",
+   "cube3.py",
+   "dist.py",
+   "distq.py",
+   "exact.py",
+   "fast.py",
+   "lean.py",
+   "lin.py",
+   "mar3.py",
+   "quad.py",
+   "quick.py",
+   "ref3.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "scenes3.py",
+   "thrift.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "MKL_DISABLE_FAST_MM=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e3244142be75aa6ed470cbb6461fb318fc2c5743d32514dd391c32b116a76813",
+   "seat_commit": "5602184e8d2a4750a46422307ebd443b4eb7acab",
+   "committed": "2026-12-30T02:07:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
