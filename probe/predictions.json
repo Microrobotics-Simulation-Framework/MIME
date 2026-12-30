@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-30T14:13:30+00:00, committed before the probe ran: diag probe r9los-f2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "r9los-f2g": "python fit.py rnd_r0_tu 1000 g3a_.05 at=9 dt=.05 k=3 hout=.6 hface=.3 hedge=.05 ; python fit.py rnd_r0_tu 1000 g3a_.025 at=9 dt=.025 k=3 hout=.6 hface=.3 hedge=.05 ; python fit.py rnd_r0_tu 1000 g3a_.0125 at=9 dt=.0125 k=3 hout=.6 hface=.3 hedge=.05 ; python fit.py rnd_r0_tu 1000 g3b_.05 at=9 dt=.05 k=3 hout=1 hface=.2 hedge=.02 grading=.4 ; python fit.py rnd_r0_tu 1000 g3b_.025 at=9 dt=.025 k=3 hout=1 hface=.2 hedge=.02 grading=.4 ; python fit.py rnd_r0_tu 1000 g3b_.0125 at=9 dt=.0125 k=3 hout=1 hface=.2 hedge=.02 grading=.4 ; python fit.py rnd_r0_tu 1000 g2_.05 at=9 dt=.05 k=2 hout=.8 hface=.12 hedge=.01 ; python fit.py rnd_r0_tu 1000 g2_.025 at=9 dt=.025 k=2 hout=.8 hface=.12 hedge=.01 ; python fit.py rnd_r0_tu 1000 g2_.0125 at=9 dt=.0125 k=2 hout=.8 hface=.12 hedge=.01",
+   "r9los-f2u": "python fit.py rnd_r0_tu 1000 u3a_.05 at=9 dt=.05 k=3 hout=.27 hface=.27 hedge=.27 grading=1 ; python fit.py rnd_r0_tu 1000 u3a_.025 at=9 dt=.025 k=3 hout=.27 hface=.27 hedge=.27 grading=1 ; python fit.py rnd_r0_tu 1000 u3a_.0125 at=9 dt=.0125 k=3 hout=.27 hface=.27 hedge=.27 grading=1 ; python fit.py rnd_r0_tu 1000 u3b_.05 at=9 dt=.05 k=3 hout=.3 hface=.3 hedge=.3 grading=1 ; python fit.py rnd_r0_tu 1000 u3b_.025 at=9 dt=.025 k=3 hout=.3 hface=.3 hedge=.3 grading=1 ; python fit.py rnd_r0_tu 1000 u3b_.0125 at=9 dt=.0125 k=3 hout=.3 hface=.3 hedge=.3 grading=1 ; python fit.py rnd_r0_tu 1000 u2_.05 at=9 dt=.05 k=2 hout=.19 hface=.19 hedge=.19 grading=1 ; python fit.py rnd_r0_tu 1000 u2_.025 at=9 dt=.025 k=2 hout=.19 hface=.19 hedge=.19 grading=1 ; python fit.py rnd_r0_tu 1000 u2_.0125 at=9 dt=.0125 k=2 hout=.19 hface=.19 hedge=.19 grading=1"
+  },
+  "files": [
+   "fit.py",
+   "scenes.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "INV=umfpack"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e04051c3ac84f14a7f01f6562cfb44b2d078d9ac5d8c4d1141e810889ab2e3cf",
+   "seat_commit": "0fd6b652e4d0c129509cc5692edc6626e52d46a1",
+   "committed": "2026-12-30T13:55:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
