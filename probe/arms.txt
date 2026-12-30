@@ -1,0 +1,11 @@
+free23
+floor23
+soft23
+ball100t
+box100t
+ball1000
+lift
+steps
+fault
+nogrd
+pressg0
