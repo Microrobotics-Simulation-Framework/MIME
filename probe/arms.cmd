@@ -1,0 +1,2 @@
+r8cub-o1	python ref3.py o1a.json 10,10,10 3 2 .2 0,.0001 far=2 ; python ref3.py o1b.json 30,30,30 3 2 .2 0 far=2.5 ; python ref3.py o1c.json 100,100,100 3 2 .2 0 far=2.5 ; python ref3.py o1d.json 300,300,300 3 2 .2 0 far=3 ; python ref3.py o1e.json 10,10,10 3 3 .2 0 far=2 ; python ref3.py o1f.json 10,10,10 4 2 .2 0 far=2.5 ; true
+r8cub-o2	for r in 4 6 8 12 ; do python ref3.py o2_$r.json $r,$r,$r 3 2 .2 0,.25 far=2 ; python ref3.py o2n_$r.json $r,$r,$r 3 3 .2 0,.25 far=2 ; done ; true
