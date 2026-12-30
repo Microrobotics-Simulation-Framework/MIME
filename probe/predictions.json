@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-30T07:31:17+00:00, committed before the probe ran: diag probe r8sca-strl, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "str",
+  "arms": {
+   "u1": "python -W ignore score8.py form.py scenes/block-soft.json scenes/box-1000.json scenes/joined.json scenes/flats-1e-4.json scenes/slot-thin.json out=res.jsonl cell=1 lift=1/10/.1"
+  },
+  "files": [
+   "form.py",
+   "refs/block-soft.npz",
+   "refs/box-1000.npz",
+   "refs/flats-1e-4.npz",
+   "refs/joined.npz",
+   "refs/slot-thin.npz",
+   "scene8.py",
+   "scenes/block-soft.json",
+   "scenes/box-1000.json",
+   "scenes/flats-1e-4.json",
+   "scenes/joined.json",
+   "scenes/old/box-1000.npz",
+   "scenes/slot-thin.json",
+   "score8.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7957a569ec42b58a7923b8bd6bff9ffbbfb93705ff63680d4c411feb84405be8",
+   "seat_commit": "0d31b26038cd8b4443ebf451fe6ff0839442c553",
+   "committed": "2026-12-30T07:21:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
