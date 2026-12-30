@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-30T16:07:35+00:00, committed before the probe ran: diag probe r9sft-10, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "k0": "MIX=6 python -W ignore sft.py dense lat_midf_x.json form=lat store=mid dt=.05 T=.8 fine=1",
+   "k1": "DROP=1e-11 MIX=6 python -W ignore sft.py tail tail_str_midx.json form=str store=mid dt=.05",
+   "k2": "DROP=1e-11 MIX=6 python -W ignore sft.py tail tail_str_midx_h.json form=str store=mid dt=.025",
+   "k3": "MIX=6 python -W ignore sft.py tail tail_lat_midx.json form=lat store=mid dt=.05 fine=1"
+  },
+  "files": [
+   "latform.py",
+   "march.py",
+   "mov.py",
+   "scene8.py",
+   "sft.py",
+   "soft_scenes.py",
+   "strform.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4",
+   "OMP_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=1",
+   "NUMBA_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "478673758e0333cf74e2c4457936063fa768d6ff6c730b1afc52be277c5883e3",
+   "seat_commit": "b5eb7b5ecc94a1a796b81d4e8c26d5a5e266efea",
+   "committed": "2026-12-30T16:07:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
