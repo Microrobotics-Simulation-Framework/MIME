@@ -1,0 +1,6 @@
+box1000
+turn1000
+ball1000
+box100t
+turn100t
+bar
