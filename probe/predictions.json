@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-30T18:10:47+00:00, committed before the probe ran: diag probe r9scb-31, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubm",
+  "arms": {
+   "r9scb-31-a": "mkdir -p out ; for s in glide-disc1 glide-box1 glide-nearbox ; do for d in .05 .025 ; do python fit/fmref.py $s out/coarse-$s-$d.json dt=$d twin=2 g_lay=.05 g_laywall=.1 g_hc=.005 side=.03 ; done ; done ; for s in m-pair m-nip ; do python fit/fmref.py $s out/coarse-$s-.05.json dt=.05 twin=2 g_lay=.05 g_laywall=.1 g_hc=.005 side=.02 ; done"
+  },
+  "files": [
+   "fatk.py",
+   "fit/fmref.py",
+   "fit/rm.py",
+   "fit/run.py",
+   "fit/scn.py",
+   "flmrun.py",
+   "go.py",
+   "multi.py",
+   "sc/big-line.json",
+   "sc/f-corner0.json",
+   "sc/f-corner1.json",
+   "sc/f-pair0.json",
+   "sc/f-pair1.json",
+   "sc/f-strand0.json",
+   "sc/f-strand1.json",
+   "sc/f-wall-box.json",
+   "sc/f-wall-disc.json",
+   "sc/f-wall-tilt.json",
+   "sc/glide-box.json",
+   "sc/glide-box1.json",
+   "sc/glide-box2.json",
+   "sc/glide-disc.json",
+   "sc/glide-disc1.json",
+   "sc/glide-disc2.json",
+   "sc/glide-nearbox.json",
+   "sc/glide-neardisc.json",
+   "sc/glide-tiltbox.json",
+   "sc/m-corner.json",
+   "sc/m-nip.json",
+   "sc/m-pair.json",
+   "sc/m-thin.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fc269e94f4821cf6d90a356641e1a81d54e620eb64e9b307bba0e9329d52e3b2",
+   "seat_commit": "32ffb005296593fd4362f2b563252455edc60111",
+   "committed": "2026-12-30T18:09:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
