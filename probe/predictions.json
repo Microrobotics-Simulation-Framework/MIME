@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-30T02:47:22+00:00, committed before the probe ran: diag probe r8rnd-t5, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "space",
+  "arms": {
+   "r8rnd-tstp5": "python ref3.py tiny_1000_p50_3_p.npz scene=tiny start=soft rho=1000 d=.0133 g=1.16 hm=.24 dt=.0025 T=.55 out=.025 shape=p50_3 rz=.5 && python ref3.py tiny_1000_p50_3_q.npz scene=tiny start=soft rho=1000 d=.0095 g=1.12 hm=.2 dt=.00156250 T=.55 out=.025 shape=p50_3 rz=.5",
+   "r8rnd-tstq4": "python ref3.py tiny_1000_q4_16_p.npz scene=tiny start=soft rho=1000 d=.0133 g=1.16 hm=.24 dt=.0025 T=.55 out=.025 shape=q4_16 rz=.5 && python ref3.py tiny_1000_q4_16_q.npz scene=tiny start=soft rho=1000 d=.0095 g=1.12 hm=.2 dt=.00156250 T=.55 out=.025 shape=q4_16 rz=.5"
+  },
+  "files": [
+   "prism.py",
+   "ref3.py",
+   "scenes.py",
+   "scenes3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b04d20b200b53754c158b0d22385b8271b34c0c2d74eb5380772b366186aa4ec",
+   "seat_commit": "ba1b1008f5c53f552c618daa3785d16885a0f82f",
+   "committed": "2026-12-30T02:46:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
