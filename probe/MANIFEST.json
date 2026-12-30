@@ -1,0 +1,27 @@
+[
+ {
+  "path": "lean_yardstick.py",
+  "sha256_local": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4",
+  "sha256_copied": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4"
+ },
+ {
+  "path": "lost8.py",
+  "sha256_local": "825f72a0b01dd4b061ad2d87a10a2b0515c0e4ad848083ea7098b8364f95d6b0",
+  "sha256_copied": "825f72a0b01dd4b061ad2d87a10a2b0515c0e4ad848083ea7098b8364f95d6b0"
+ },
+ {
+  "path": "points8.py",
+  "sha256_local": "19c971ad25537fe4f7b94db1b301bce12714f5964cccd65c5cb0d2111d8457d1",
+  "sha256_copied": "19c971ad25537fe4f7b94db1b301bce12714f5964cccd65c5cb0d2111d8457d1"
+ },
+ {
+  "path": "scene8.py",
+  "sha256_local": "d97707bfe2251f788877dcdcfc00f01c25c332f622524a2f8816008323a50c80",
+  "sha256_copied": "d97707bfe2251f788877dcdcfc00f01c25c332f622524a2f8816008323a50c80"
+ },
+ {
+  "path": "sheet.json",
+  "sha256_local": "a2d89c7eb610b0cef1b2341b9df5669250da1e8930eb2ce03e0b565e662f3f86",
+  "sha256_copied": "a2d89c7eb610b0cef1b2341b9df5669250da1e8930eb2ce03e0b565e662f3f86"
+ }
+]
