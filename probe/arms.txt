@@ -1,0 +1,12 @@
+f1
+f6
+f1g
+box
+ball1000
+est
+bar
+nfree
+nbox23
+nturn
+nblock
+nogrd
