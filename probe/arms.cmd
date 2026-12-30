@@ -1,0 +1,8 @@
+k3	python -W ignore score8.py l1c/form1c.py scenes/law-68593.json scenes/law-82065.json scenes/slot-54765.json scenes/slot-49085.json scenes/round-42655.json scenes/dense-32211.json scenes/law-82741.json scenes/law-89075.json cell=1/.5 out=res.jsonl
+k4	python -W ignore score8.py l1c/form1c.py scenes/notch-65861.json scenes/notch-65967.json scenes/squeeze-10661.json scenes/squeeze-68167.json scenes/squeeze-63853.json scenes/squeeze-58780.json scenes/joined-14832.json scenes/joined-50350.json cell=1/.5 out=res.jsonl
+k5	python -W ignore score8.py l1c/form1c.py scenes/joined-81307.json scenes/joined-12215.json scenes/joined-65541.json scenes/ell-73453.json scenes/tee-63013.json scenes/plus-30757.json scenes/stair-18843.json scenes/small-87153.json scenes/small-47869.json cell=1/.5 out=res.jsonl
+k6	python -W ignore score8.py l1c/form1c.py scenes/swim-41707.json scenes/hairpin-59591.json cell=1/.5 out=res.jsonl
+k7	python -W ignore score8.py l1c/form1c.py scenes/film-48157.json cell=1/.5 out=res.jsonl
+k8	python -W ignore score8.py l1c/form1c.py scenes/film-47645.json cell=1/.5 out=res.jsonl
+k9	python -W ignore score8.py l1c/form1c.py scenes/three-37991.json cell=1/.5 out=res.jsonl
+m0	python -W ignore score8.py l1b/form.py scenes/notch-65861.json scenes/notch-65967.json scenes/squeeze-10661.json scenes/squeeze-68167.json scenes/squeeze-63853.json scenes/joined-81307.json scenes/joined-12215.json scenes/joined-65541.json scenes/squeeze-58780.json scenes/joined-14832.json scenes/joined-50350.json scenes/ell-73453.json scenes/tee-63013.json scenes/plus-30757.json scenes/stair-18843.json scenes/small-87153.json scenes/small-47869.json cell=1/.5 out=res.jsonl
