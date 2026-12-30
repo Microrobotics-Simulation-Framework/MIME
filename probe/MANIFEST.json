@@ -1,0 +1,12 @@
+[
+ {
+  "path": "fit.py",
+  "sha256_local": "38504db0633b0acb86e39c7386fcddae291c3b2e4d4d49863a9e9a30ba0d94d0",
+  "sha256_copied": "38504db0633b0acb86e39c7386fcddae291c3b2e4d4d49863a9e9a30ba0d94d0"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "fd10d56c95ab3099cf4074975cdb2cda0288a25575f66c55c745402d679937c7",
+  "sha256_copied": "fd10d56c95ab3099cf4074975cdb2cda0288a25575f66c55c745402d679937c7"
+ }
+]
