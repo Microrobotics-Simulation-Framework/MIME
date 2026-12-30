@@ -1,0 +1,1 @@
+r8rnd-s0	python run.py tinyturn-100-a a0.json steps=1 start=soft again=1 && python run.py tinyturn-100-a a1.json steps=1 start=soft again=1 shape=p0_0 && python run.py tinyturn-100-a a2.json steps=1 start=soft again=1 shape=p50_3 skew=.4
