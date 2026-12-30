@@ -1,0 +1,1 @@
+r9scb-12-a	python -W ignore one.py ref:new-wall-box:REST/FLAGSHIP/HARD:1 ref:new-wall-disc:REST/FLAGSHIP/HARD:1 ref:new-wall-tilt:REST/FLAGSHIP/HARD:1 ref:new-wall-box:REST/FLAGSHIP/HARD:1:f=1.45:corner=.004 ref:new-wall-disc:REST/FLAGSHIP/HARD:1:f=1.45 ref:new-wall-tilt:REST/FLAGSHIP/HARD:1:f=1.45:corner=.004
