@@ -1,0 +1,1 @@
+r8cub-v1	for r in 4 6 8 12 40 ; do python box3.py out/v_$r.b.npz scene=cubr$r start=soft rho=.001 carry=0 d=.05 g=1.16 hm=1 dt=.05 T=1.6 out=.2 stop=1e-6 tol=1e-8 it=60 ; python box3.py out/v_$r.c.npz scene=cubr$r start=soft rho=.001 carry=0 d=.0333 g=1.104 hm=.667 dt=.05 T=1.6 out=.2 stop=1e-6 tol=1e-8 it=60 ; done ; true
