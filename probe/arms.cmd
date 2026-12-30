@@ -1,0 +1,14 @@
+a0	python -W ignore sc.py ball,box,ball-soft,block-soft,box-tilt,ball-100,box-100,turn-100,ball-1000,box-1000,turn-1000,floor-level,floor-tilt,floor-ball cell=1/.5 c=2 stop=1 out=out.jsonl
+a1	python -W ignore sc.py floor-soft,pair,rounds-1e-2,rounds-1e-4,rounds-1e-5,rounds-rigid-1e-5,flats-1e-3 cell=1/.5 c=2 stop=1 out=out.jsonl
+a2	python -W ignore sc.py end,corners,rounds3,sheet,sheet-dense,swim,swim-thin cell=1/.5 c=2 stop=1 out=out.jsonl
+a3	python -W ignore sc.py hairpin,hairpin-stiff,round,notch cell=1/.5 c=2 stop=1 out=out.jsonl
+a4	python -W ignore sc.py law-fibre,law-pores,law-skin,squeeze-soft,squeeze-mid,squeeze-halves,law-1,law-2,squeeze-1,squeeze-2,slot-1,slot-2 cell=1/.5 c=2 stop=1 out=out.jsonl
+a5	python -W ignore sc.py joined,joined-dense,three,three-soft cell=1/.5 c=2 stop=1 out=out.jsonl
+a6	python -W ignore sc.py post,flats-1e-4 cell=1/.5 c=2 stop=1 out=out.jsonl
+a7	python -W ignore sc.py slot,slot-thin cell=1/.5 c=2 stop=1 out=out.jsonl
+a8	python -W ignore sc.py round-thin cell=1/.5 c=2 stop=1 out=out.jsonl
+a9	python -W ignore sc.py disc-1,disc-2,box-1,box-2,dense-1,dense-2,floor-1,floor-2,sheet-1,sheet-2,joined-1,joined-2 cell=1/.5 c=2 stop=1 out=out.jsonl
+a10	python -W ignore sc.py swim-1,swim-2,pair-1,pair-2,hairpin-1,hairpin-2 cell=1/.5 c=2 stop=1 out=out.jsonl
+a11	python -W ignore sc.py round-1,round-2,notch-1,notch-2 cell=1/.5 c=2 stop=1 out=out.jsonl
+a12	python -W ignore sc.py film-1,film-2,film-3 cell=1/.5 c=2 stop=1 out=out.jsonl
+a13	python -W ignore sc.py film-4,film-5,film-6 cell=1/.5 c=2 stop=1 out=out.jsonl
