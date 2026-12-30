@@ -1,0 +1,12 @@
+z-along-0	python -W ignore slide.py sweep form=1c kind=along n=64 part=0/4 && python -W ignore slide.py sweep form=str kind=along n=64 part=0/4
+z-along-1	python -W ignore slide.py sweep form=1c kind=along n=64 part=1/4 && python -W ignore slide.py sweep form=str kind=along n=64 part=1/4
+z-along-2	python -W ignore slide.py sweep form=1c kind=along n=64 part=2/4 && python -W ignore slide.py sweep form=str kind=along n=64 part=2/4
+z-along-3	python -W ignore slide.py sweep form=1c kind=along n=64 part=3/4 && python -W ignore slide.py sweep form=str kind=along n=64 part=3/4
+z-tilt-0	python -W ignore slide.py sweep form=1c kind=tilt n=64 part=0/4 && python -W ignore slide.py sweep form=str kind=tilt n=64 part=0/4
+z-tilt-1	python -W ignore slide.py sweep form=1c kind=tilt n=64 part=1/4 && python -W ignore slide.py sweep form=str kind=tilt n=64 part=1/4
+z-tilt-2	python -W ignore slide.py sweep form=1c kind=tilt n=64 part=2/4 && python -W ignore slide.py sweep form=str kind=tilt n=64 part=2/4
+z-tilt-3	python -W ignore slide.py sweep form=1c kind=tilt n=64 part=3/4 && python -W ignore slide.py sweep form=str kind=tilt n=64 part=3/4
+z-across-0	python -W ignore slide.py sweep form=1c kind=across n=64 part=0/4 && python -W ignore slide.py sweep form=str kind=across n=64 part=0/4
+z-across-1	python -W ignore slide.py sweep form=1c kind=across n=64 part=1/4 && python -W ignore slide.py sweep form=str kind=across n=64 part=1/4
+z-across-2	python -W ignore slide.py sweep form=1c kind=across n=64 part=2/4 && python -W ignore slide.py sweep form=str kind=across n=64 part=2/4
+z-across-3	python -W ignore slide.py sweep form=1c kind=across n=64 part=3/4 && python -W ignore slide.py sweep form=str kind=across n=64 part=3/4
