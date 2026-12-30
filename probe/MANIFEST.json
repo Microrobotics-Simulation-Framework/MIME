@@ -1,0 +1,37 @@
+[
+ {
+  "path": "form.py",
+  "sha256_local": "488fe155ad4a3c82766c442446693e6d0e515016338f2f2bd79600aa2350b87f",
+  "sha256_copied": "488fe155ad4a3c82766c442446693e6d0e515016338f2f2bd79600aa2350b87f"
+ },
+ {
+  "path": "refs/swim-thin.npz",
+  "sha256_local": "8b544ca796b2d3947098b67a03c33078a5faa1e31d45c8f9666d77106e42046e",
+  "sha256_copied": "8b544ca796b2d3947098b67a03c33078a5faa1e31d45c8f9666d77106e42046e"
+ },
+ {
+  "path": "refs/swim.npz",
+  "sha256_local": "bd3ab0bfd2dbe90dfd1f980e04ccbf6eb19f625494b7779217925095931239d2",
+  "sha256_copied": "bd3ab0bfd2dbe90dfd1f980e04ccbf6eb19f625494b7779217925095931239d2"
+ },
+ {
+  "path": "scene8.py",
+  "sha256_local": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a",
+  "sha256_copied": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a"
+ },
+ {
+  "path": "scenes/swim-thin.json",
+  "sha256_local": "aad841b30b5c430c5956642ddb5f84cb24908db0df2c750df22896c44c5fe8c7",
+  "sha256_copied": "aad841b30b5c430c5956642ddb5f84cb24908db0df2c750df22896c44c5fe8c7"
+ },
+ {
+  "path": "scenes/swim.json",
+  "sha256_local": "d983c8c47a4a17738c6648fa28dc3e11e892e409e7975ce051c80acb9959b44b",
+  "sha256_copied": "d983c8c47a4a17738c6648fa28dc3e11e892e409e7975ce051c80acb9959b44b"
+ },
+ {
+  "path": "score8.py",
+  "sha256_local": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79",
+  "sha256_copied": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79"
+ }
+]
