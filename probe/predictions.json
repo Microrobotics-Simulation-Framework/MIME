@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-30T01:08:29+00:00, committed before the probe ran: diag probe r8tst-11, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "z0": "python -W ignore ref3.py scenes3/ball3-1.json scenes3/box3-1.json q=2.1/1.7",
+   "z1": "python -W ignore ref3.py scenes3/box3-2.json q=2.1/1.7",
+   "z2": "python -W ignore ref3.py scenes3/floor3-1.json scenes3/floor3-2.json q=1.4/1"
+  },
+  "files": [
+   "control3.py",
+   "gen3.py",
+   "ref3.py",
+   "scene3.py",
+   "scenes3/ball3-1.json",
+   "scenes3/ball3-100.json",
+   "scenes3/ball3-1000.json",
+   "scenes3/ball3-dense.json",
+   "scenes3/ball3.json",
+   "scenes3/block-100-0.35-0.json",
+   "scenes3/block-100-0.35-1000.json",
+   "scenes3/box3-1.json",
+   "scenes3/box3-100.json",
+   "scenes3/box3-1000.json",
+   "scenes3/box3-2.json",
+   "scenes3/box3-dense.json",
+   "scenes3/box3.json",
+   "scenes3/cant-10000-0.json",
+   "scenes3/floor3-1.json",
+   "scenes3/floor3-2.json",
+   "scenes3/floor3-ball.json",
+   "scenes3/floor3-tilt.json",
+   "scenes3/floor3.json",
+   "scenes3/old/ball3-100.npz",
+   "scenes3/old/ball3-1000.npz",
+   "scenes3/old/box3-100.npz",
+   "scenes3/old/box3-1000.npz",
+   "scenes3/old/turn3-100.npz",
+   "scenes3/old/turn3-1000.npz",
+   "scenes3/press-1-0.1-1000.json",
+   "scenes3/press-100-0.03-0.json",
+   "scenes3/press-100-0.1-0.json",
+   "scenes3/sheet-100-0.1-3.0-0.1-0.json",
+   "scenes3/sheet-100-0.1-3.0-None-0.json",
+   "scenes3/sheet-10000-0.1-3.0-0.1-0.json",
+   "scenes3/tilt3-dense.json",
+   "scenes3/tilt3.json",
+   "scenes3/turn3-100.json",
+   "scenes3/turn3-1000.json",
+   "score3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e5939a6bb949c73167054b2f6091f4a8724796355b556cba9c0d5b449a50e79a",
+   "seat_commit": "24279d144d4ba7c725740f58cfc2bbd0526629f9",
+   "committed": "2026-12-30T01:08:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
