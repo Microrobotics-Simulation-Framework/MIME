@@ -1,0 +1,77 @@
+{
+ "written": "2026-12-30T15:02:27+00:00, committed before the probe ran: diag probe r9tst-10, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "h0": "python ale9.py glide-disc HARD dt=.025 f=1",
+   "h1": "python ale9.py glide-disc HARD dt=.0125 f=1.5",
+   "h2": "python ale9.py glide-box HARD dt=.025 f=1",
+   "h3": "python ale9.py glide-box HARD dt=.0125 f=1.5",
+   "h4": "python ale9.py spin-box HARD dt=.025 f=1",
+   "h5": "python ale9.py spin-box HARD dt=.0125 f=1.5",
+   "h6": "python ale9.py glide-disc HARD dt=.05 f=1.5 order=1; python ale9.py glide-disc HARD dt=.025 f=1.5 order=1",
+   "h7": "python ale9.py spin-box HARD dt=.05 f=1.5 order=1; python ale9.py spin-box HARD dt=.025 f=1.5 order=1"
+  },
+  "files": [
+   "ale9.py",
+   "example8.py",
+   "faults.py",
+   "fem8.py",
+   "film8.py",
+   "gen8.py",
+   "old/ball-100.npz",
+   "old/ball-1000.npz",
+   "old/box-100.npz",
+   "old/box-1000.npz",
+   "old/tilt-100.npz",
+   "old/tilt-1000.npz",
+   "rec.py",
+   "ref8.py",
+   "scene8.py",
+   "scene9.py",
+   "score8.py",
+   "truth9.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a3c172e94520d7d8d7bb2dbbe2da0df1ead90f86e56d43c1dd034d1af016ab57",
+   "seat_commit": "22c667bde3d3020dfe6bed2a168b4a7b2d23a5d5",
+   "committed": "2026-12-30T15:02:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
