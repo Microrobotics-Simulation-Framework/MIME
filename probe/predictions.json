@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-30T14:59:23+00:00, committed before the probe ran: diag probe r9add-a2, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "f0b": "python sweep.py FADE x .5 1.5 1 0 200; python sweep.py FADE x .25 .75 1 0 200; python sweep.py FADE x .125 .4 1 0 100",
+   "f2b": "python sweep.py FADE x .5 1.5 1 2000 200; python sweep.py FADE x .25 .75 1 2000 200; python sweep.py FADE x .125 .4 1 2000 100"
+  },
+  "files": [
+   "sweep.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "26f573c20f4cf36dcccabfe676cad15e5d53693f383e01ae03731aaedfef61ed",
+   "seat_commit": "6d3572a5c16c05a85229bd384ae836dad31c0deb",
+   "committed": "2026-12-30T14:58:46+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
