@@ -1,0 +1,102 @@
+[
+ {
+  "path": "all1.py",
+  "sha256_local": "5829c0bbb0483f8f5d28956ba8e33d997fd46a4e9727c2b7f5fe4b49fad7496b",
+  "sha256_copied": "5829c0bbb0483f8f5d28956ba8e33d997fd46a4e9727c2b7f5fe4b49fad7496b"
+ },
+ {
+  "path": "be.py",
+  "sha256_local": "5b706afb9a9624500292b30f0c92cf53cf52b5094fb6ea24e7ff747ad1bc081e",
+  "sha256_copied": "5b706afb9a9624500292b30f0c92cf53cf52b5094fb6ea24e7ff747ad1bc081e"
+ },
+ {
+  "path": "ctl.json",
+  "sha256_local": "56b8cc64115b6f2afd989a15f982b1e5e3cb8c9683671d6da78912e894e7530b",
+  "sha256_copied": "56b8cc64115b6f2afd989a15f982b1e5e3cb8c9683671d6da78912e894e7530b"
+ },
+ {
+  "path": "fm.py",
+  "sha256_local": "3e416594310b3fe2b9a3c38bfbb458150aab26af29abc203b28f325b7d6ccc04",
+  "sha256_copied": "3e416594310b3fe2b9a3c38bfbb458150aab26af29abc203b28f325b7d6ccc04"
+ },
+ {
+  "path": "form.py",
+  "sha256_local": "550d55df09d36bec34748eb39122f833cbb66322a3b56282e903239bbbb52988",
+  "sha256_copied": "550d55df09d36bec34748eb39122f833cbb66322a3b56282e903239bbbb52988"
+ },
+ {
+  "path": "g2.py",
+  "sha256_local": "a2e437a2a90d3f7696b78a643a0cde24f0cdd25f421efef8dda65ff13510e59b",
+  "sha256_copied": "a2e437a2a90d3f7696b78a643a0cde24f0cdd25f421efef8dda65ff13510e59b"
+ },
+ {
+  "path": "ga.py",
+  "sha256_local": "105a512d77ac837aae31db31de48309eb1faac062c825cc39329a5fafe799e2c",
+  "sha256_copied": "105a512d77ac837aae31db31de48309eb1faac062c825cc39329a5fafe799e2c"
+ },
+ {
+  "path": "go.py",
+  "sha256_local": "84547bc222396d24f62ad7110296cfb0b849c401351b20d488ea36d2a858c2af",
+  "sha256_copied": "84547bc222396d24f62ad7110296cfb0b849c401351b20d488ea36d2a858c2af"
+ },
+ {
+  "path": "gr.py",
+  "sha256_local": "d8bf04ad1f1cf1a4b5f67f37f6facebb13212e82322f8cbced7485de4ed38a72",
+  "sha256_copied": "d8bf04ad1f1cf1a4b5f67f37f6facebb13212e82322f8cbced7485de4ed38a72"
+ },
+ {
+  "path": "js.py",
+  "sha256_local": "b3ab40d5e3e02327ea7303cd0009e8250b230379ca9eb995dabeda738f61f319",
+  "sha256_copied": "b3ab40d5e3e02327ea7303cd0009e8250b230379ca9eb995dabeda738f61f319"
+ },
+ {
+  "path": "multi.py",
+  "sha256_local": "c2dd23a7a9ce1d576c5b67beeec698d6346e0d57285a2d44877d84437b56b80a",
+  "sha256_copied": "c2dd23a7a9ce1d576c5b67beeec698d6346e0d57285a2d44877d84437b56b80a"
+ },
+ {
+  "path": "oj.py",
+  "sha256_local": "3380f5d9358e51fc90c4667963ce77177bd3aac572cc9f4cecf78c69e146884c",
+  "sha256_copied": "3380f5d9358e51fc90c4667963ce77177bd3aac572cc9f4cecf78c69e146884c"
+ },
+ {
+  "path": "own.py",
+  "sha256_local": "19541c273eb04737c875e5dbfa48338f277b9fc6c646be707658cc660dc169a2",
+  "sha256_copied": "19541c273eb04737c875e5dbfa48338f277b9fc6c646be707658cc660dc169a2"
+ },
+ {
+  "path": "props.py",
+  "sha256_local": "d9de612cac741d173fae833391686f5840495fb3482e9c25a08644a10c29be8d",
+  "sha256_copied": "d9de612cac741d173fae833391686f5840495fb3482e9c25a08644a10c29be8d"
+ },
+ {
+  "path": "rf.py",
+  "sha256_local": "8127dbb125681df528532a07761167e2f469e8c59df3843072f60a942d031651",
+  "sha256_copied": "8127dbb125681df528532a07761167e2f469e8c59df3843072f60a942d031651"
+ },
+ {
+  "path": "rm.py",
+  "sha256_local": "31760a9be44a53105fb86a521a79b2894d26e208fbd43373233b2f2c73dbf2ad",
+  "sha256_copied": "31760a9be44a53105fb86a521a79b2894d26e208fbd43373233b2f2c73dbf2ad"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "d001918be3810c130b6af22a8bf9cb3bc07d6126fee164f872899b923f54449f",
+  "sha256_copied": "d001918be3810c130b6af22a8bf9cb3bc07d6126fee164f872899b923f54449f"
+ },
+ {
+  "path": "sc.py",
+  "sha256_local": "065b7b951871415dd009f8d272d3b73b3083eaeac7ab434c2ba05fb65d3327dd",
+  "sha256_copied": "065b7b951871415dd009f8d272d3b73b3083eaeac7ab434c2ba05fb65d3327dd"
+ },
+ {
+  "path": "sh.py",
+  "sha256_local": "83f69e3b0de421bfd8eb7e77c90fbcfbfe8bbe91386c4dc79bc6dd0901cf79e2",
+  "sha256_copied": "83f69e3b0de421bfd8eb7e77c90fbcfbfe8bbe91386c4dc79bc6dd0901cf79e2"
+ },
+ {
+  "path": "sp.json",
+  "sha256_local": "2b917ed97de084b01a2f1f671cccad772d1952d04e2f1fc37a648b85c0c4dfee",
+  "sha256_copied": "2b917ed97de084b01a2f1f671cccad772d1952d04e2f1fc37a648b85c0c4dfee"
+ }
+]
