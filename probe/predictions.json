@@ -1,0 +1,89 @@
+{
+ "written": "2026-12-30T07:54:53+00:00, committed before the probe ran: diag probe r8mv3-f, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "ft1": "python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=.45 >box.txt && python box3.py T.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=o_full45000.npz >>box.txt && python nodes.py tinyturn-1000-b o_full45000.npz t1m_state.npz nt1m && python box3.py t1m.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=nt1m.npz >>box.txt && python box3.py t1m_near.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=nt1m_near.npz >>box.txt && python nodes.py tinyturn-1000-b o_full45000.npz t1p_state.npz nt1p && python box3.py t1p.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=nt1p.npz >>box.txt && python box3.py t1p_near.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=nt1p_near.npz >>box.txt && python imp.py .45 .05 1 5 o.npz T.npz t1m.npz t1m_near.npz t1p.npz t1p_near.npz ; rm -f *_full*.npz n*.npz",
+   "fs1": "python box3.py o.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=.45 >box.txt && python box3.py T.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=o_full45000.npz >>box.txt && python nodes.py tiny-1000-b o_full45000.npz s1m_state.npz ns1m && python box3.py s1m.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=ns1m.npz >>box.txt && python box3.py s1m_near.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=ns1m_near.npz >>box.txt && python nodes.py tiny-1000-b o_full45000.npz s1p_state.npz ns1p && python box3.py s1p.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=ns1p.npz >>box.txt && python box3.py s1p_near.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 first=.0003 init=ns1p_near.npz >>box.txt && python imp.py .45 .05 1 0 o.npz T.npz s1m.npz s1m_near.npz s1p.npz s1p_near.npz ; rm -f *_full*.npz n*.npz",
+   "ft2": "python box3.py o.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 full=.45 >box.txt && python box3.py T.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=o_full45000.npz >>box.txt && python nodes.py tinyturn-100-b o_full45000.npz t2m_state.npz nt2m && python box3.py t2m.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=nt2m.npz >>box.txt && python box3.py t2m_near.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=nt2m_near.npz >>box.txt && python nodes.py tinyturn-100-b o_full45000.npz t2p_state.npz nt2p && python box3.py t2p.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=nt2p.npz >>box.txt && python box3.py t2p_near.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=nt2p_near.npz >>box.txt && python imp.py .45 .05 1 5 o.npz T.npz t2m.npz t2m_near.npz t2p.npz t2p_near.npz ; rm -f *_full*.npz n*.npz",
+   "fs2": "python box3.py o.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 full=.45 >box.txt && python box3.py T.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=o_full45000.npz >>box.txt && python nodes.py tiny-100-b o_full45000.npz s2m_state.npz ns2m && python box3.py s2m.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=ns2m.npz >>box.txt && python box3.py s2m_near.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=ns2m_near.npz >>box.txt && python imp.py .45 .05 1 0 o.npz T.npz s2m.npz s2m_near.npz ; rm -f *_full*.npz n*.npz"
+  },
+  "files": [
+   "avg3.py",
+   "axi.py",
+   "box3.py",
+   "chk.py",
+   "chkput.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "imp.py",
+   "jo3.py",
+   "jo3ad.py",
+   "lean.py",
+   "link.py",
+   "lt3.py",
+   "mkref.py",
+   "mv3.py",
+   "nodes.py",
+   "points3.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "s1m_state.npz",
+   "s1p_state.npz",
+   "s2m_state.npz",
+   "s3.py",
+   "scenes.py",
+   "scenes3.py",
+   "t1m_state.npz",
+   "t1p_state.npz",
+   "t2m_state.npz",
+   "t2p_state.npz",
+   "travel.py",
+   "twin3.py",
+   "wide.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "51b43df06f5e188cff8cc19ece18e928ca102463d3287bcd93da6dcca41ac2fe",
+   "seat_commit": "5ece0e15b43f3d003322f80db243ae44efe4a489",
+   "committed": "2026-12-30T07:54:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
