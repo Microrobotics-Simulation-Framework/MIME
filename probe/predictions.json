@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-30T05:13:13+00:00, committed before the probe ran: diag probe r8mv3-0, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "t2p": "python box3.py o.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 full=0.45 && python mv3.py tinyturn-100-b L.json form=lt3 start=put from=0.45 n=1 map=1  && python imp.py 0.45 0.05 1 5 o.npz && rm -f *_full*.npz",
+   "lctl": "python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=.2 && python mv3.py tinyturn-1000-b L.json form=lean start=put from=.2 n=1 && rm -f *_full*.npz",
+   "t1p": "python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=0.45 && python mv3.py tinyturn-1000-b L.json form=lt3 start=put from=0.45 n=1 map=1  && python imp.py 0.45 0.05 1 5 o.npz && rm -f *_full*.npz"
+  },
+  "files": [
+   "axi.py",
+   "box3.py",
+   "chk.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "imp.py",
+   "lean.py",
+   "link.py",
+   "lt3.py",
+   "mkref.py",
+   "mv3.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "s3.py",
+   "scenes.py",
+   "scenes3.py",
+   "travel.py",
+   "twin3.py",
+   "wide.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c065004f1df7e61bd32d9bf0f8e8822910bb7d29ccc23500ab4c5f37307c67bf",
+   "seat_commit": "c5d6118b0a86bb8b250d78e3a6c90e36e1619ca3",
+   "committed": "2026-12-30T05:13:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
