@@ -1,0 +1,57 @@
+{
+ "written": "2026-12-30T03:07:43+00:00, committed before the probe ran: diag probe r8ref-5, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "x0": "python -W ignore soft3.py scenes3/joined-12.json half=0 ne=11000",
+   "x1": "python -W ignore soft3.py scenes3/low-12.json half=0 ne=11000",
+   "x2": "python -W ignore soft3.py scenes3/press-12.json half=0 ne=11000"
+  },
+  "files": [
+   "brick.py",
+   "control3.py",
+   "gen3s.py",
+   "mkcut.py",
+   "scene3.py",
+   "scenes3/joined-12.json",
+   "scenes3/low-12.json",
+   "scenes3/press-12.json",
+   "score3.py",
+   "soft3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9bf0583e76a923cf1d31f27c262b9fb5b3947d6ebc9f615b3496fe665b1eeef1",
+   "seat_commit": "aefa41288a130b130c000a1446cce5fb90ad10a1",
+   "committed": "2026-12-30T03:07:39+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
