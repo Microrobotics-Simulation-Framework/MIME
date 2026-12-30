@@ -1,0 +1,37 @@
+[
+ {
+  "path": "lean_yardstick.py",
+  "sha256_local": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4",
+  "sha256_copied": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4"
+ },
+ {
+  "path": "leanf.py",
+  "sha256_local": "8f1595307be501a721c507eea86071b82c0a998d430a0102fd65d5dc380b646b",
+  "sha256_copied": "8f1595307be501a721c507eea86071b82c0a998d430a0102fd65d5dc380b646b"
+ },
+ {
+  "path": "refs/ell-dense.npz",
+  "sha256_local": "d52d411870e6b3fd1841a4a8ca35f1541f8dd338ac5b0d9c00ca21f7ed6690c6",
+  "sha256_copied": "d52d411870e6b3fd1841a4a8ca35f1541f8dd338ac5b0d9c00ca21f7ed6690c6"
+ },
+ {
+  "path": "scene8.py",
+  "sha256_local": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a",
+  "sha256_copied": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a"
+ },
+ {
+  "path": "scenes/ell-dense.json",
+  "sha256_local": "e0efba705ee9f73e3525bf19ef3ebcc392384c178170a112e337ff3f4559c09e",
+  "sha256_copied": "e0efba705ee9f73e3525bf19ef3ebcc392384c178170a112e337ff3f4559c09e"
+ },
+ {
+  "path": "scenes/old/ell-dense.npz",
+  "sha256_local": "5132cea7696d178ad0640bf0aac7a0d7f4175248d5912a8559cba1306df97302",
+  "sha256_copied": "5132cea7696d178ad0640bf0aac7a0d7f4175248d5912a8559cba1306df97302"
+ },
+ {
+  "path": "score8.py",
+  "sha256_local": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79",
+  "sha256_copied": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79"
+ }
+]
