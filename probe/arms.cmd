@@ -1,0 +1,10 @@
+d	python run.py form3d.py scenes3/plus-14269.json
+z	python run.py form3z.py scenes3/plus-14269.json
+u7o	python run.py form3j.py scenes3/plus3u7.json
+u6o	python run.py form3j.py scenes3/plus3u6.json
+u7w	python run.py form3w.py scenes3/plus3u7.json
+pj	python run.py form3w.py scenes3/plus3.json
+te	python run.py form3w.py scenes3/tee-86486.json
+el	python run.py form3w.py scenes3/ell-42962.json
+bw	python run.py form3w.py scenes3/bar-64856.json
+bo	python run.py form3j.py scenes3/bar-64856.json
