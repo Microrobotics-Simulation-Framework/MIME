@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-30T02:50:56+00:00, committed before the probe ran: diag probe r8cub-p, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8cub-p1": "timeout 142m python run.py cubl-50-.03125 h50c2.json T=.8125 start=soft h=.5 again=0 load0=h50c_state.npz save=h50c2_state.npz ; true",
+   "r8cub-p2": "timeout 142m python run.py cubl-50-.03125 t50c2.json T=.8125 start=soft h=.6666666667 again=0 load0=t50c_state.npz ; true",
+   "r8cub-p3": "timeout 142m python run.py cubl-50-.03125 t50c4.json T=.8125 start=soft h=.6666666667 again=0 n=4 load0=t50c_state.npz ; true",
+   "r8cub-p4": "timeout 142m python run.py cubl-50-.03125 w50c4.json T=.8125 start=soft again=0 n=4 ; true",
+   "r8cub-p5": "timeout 142m python run.py cubl-50-.015625 t50d2.json T=.75 start=soft h=.6666666667 again=0 load0=t50d_state.npz ; true"
+  },
+  "files": [
+   "axi.py",
+   "box3.py",
+   "cube3.py",
+   "dist.py",
+   "distq.py",
+   "exact.py",
+   "fast.py",
+   "h50c_state.npz",
+   "lean.py",
+   "lin.py",
+   "mar3.py",
+   "quad.py",
+   "quick.py",
+   "ref3.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "scenes3.py",
+   "t50c_state.npz",
+   "t50d_state.npz",
+   "thrift.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "MKL_DISABLE_FAST_MM=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6bc7f4cdada883413c06bbfa731abbc1b099f2a075532081d04f8b05b5c03dec",
+   "seat_commit": "a42f1d87bb1b3d8d374d7f65f5b8d7abfa44219a",
+   "committed": "2026-12-30T02:50:53+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
