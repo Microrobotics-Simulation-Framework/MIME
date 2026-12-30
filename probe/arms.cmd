@@ -1,0 +1,1 @@
+sm	timeout 400 python -W ignore refsmall.py scenes3/balls-76948.json q=2.6/1.9 ; timeout 400 python -W ignore refsmall.py scenes3/boxs-77740.json q=2.6/1.9 ; timeout 400 python -W ignore refsmall.py scenes3/ballm-13743.json q=2.4/1.7 ; timeout 400 python -W ignore refsmall.py scenes3/boxm-39295.json q=2.4/1.7
