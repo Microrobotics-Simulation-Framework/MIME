@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-30T01:47:02+00:00, committed before the probe ran: diag probe r8lnk-0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8lnk-a0": "python box3.py o.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 full=.2,.45 && python link.py tiny-100-b L.json o=o do=put,true && python box3.py T.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=o_full45000.npz && python box3.py put.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=L_put.npz && python box3.py put_near.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=L_put_near.npz && python box3.py put_back.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=L_put_back.npz && python box3.py put_lead.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 first=.0003 init=L_put_lead.npz && python imp.py .45 .05 1 0 o.npz T.npz put.npz put_near.npz put_back.npz put_lead.npz",
+   "r8lnk-k0": "python axi.py o.npz room=ball R=3 z0=-.8 rho=1000 path=soft T=.5 out=.0125 n=60 m=36 dt=.0044 d0=.0133 full=.2,.45 && python link.py round-1000-b L.json o=o do=put,true && python axi.py T.npz room=ball R=3 z0=-.8 rho=1000 path=soft T=.5 out=.0125 n=60 m=36 dt=.0044 d0=.0133 init=o_full45000.npz && python axi.py put.npz room=ball R=3 z0=-.8 rho=1000 path=soft T=.5 out=.0125 n=60 m=36 dt=.0044 d0=.0133 init=L_put.npz && python axi.py near.npz room=ball R=3 z0=-.8 rho=1000 path=soft T=.5 out=.0125 n=60 m=36 dt=.0044 d0=.0133 init=L_put_near.npz && python imp.py .45 .05 1 2 o.npz T.npz put.npz near.npz"
+  },
+  "files": [
+   "axi.py",
+   "box3.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "imp.py",
+   "lean.py",
+   "link.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "scenes3.py",
+   "travel.py",
+   "twin3.py",
+   "wide.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ec650bc3a901d42b4495eff3d68e18c397e3476637b40bbb267803aca6dc5aed",
+   "seat_commit": "44cf891933f2b7ad0118051177d6af5b1d8f0382",
+   "committed": "2026-12-30T01:46:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
