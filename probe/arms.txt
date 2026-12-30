@@ -1,0 +1,8 @@
+r9sca-n1-f-gd
+r9sca-n1-f-gb
+r9sca-n1-f-tb
+r9sca-n1-f-sb
+r9sca-n1-b-gd
+r9sca-n1-b-gb
+r9sca-n1-b-tb
+r9sca-n1-b-sb
