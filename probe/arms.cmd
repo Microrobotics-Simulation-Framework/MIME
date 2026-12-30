@@ -1,0 +1,1 @@
+z	python -W ignore score8.py form.py scenes/ball.json scenes/box.json scenes/turn-100.json scenes/pair.json scenes/joined.json scenes/round.json scenes/post.json scenes/law-fibre.json scenes/squeeze-halves.json scenes/hairpin.json  cell=1 out=out.jsonl
