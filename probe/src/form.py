@@ -1,0 +1,213 @@
+"""R8LAT: one measure, unknowns on plain lattices of place. solve(scene, cell, own=, lift=) -> dict (interface of the round's test seat).
+flow = curl of  psi = sum_b H(s_b) [R_b(x) + soft: sum c_i phi_i(x)] + (1 - sum_b H(s_b)) room(x) + sum_b sum_j P_bj(x) q_bj(x)
+  s_b   0 on body b, 1 at whatever comes first (the coat's depth W, a wall, another body): 1 - s^4 = product over the limits of (1 - (d/(d+e))^4), for W: 1 - (d/W)^4
+  H     = 1 - 3 s^2 + 2 s^3;  P_bj = d s_j (1-s)^2, s_j = s with one more limit L_j, a layer length;  R_b the rigid motions
+  d     smooth mean distance of the outline: 1/d^3 = (2/pi) sum over sides of the integral of ds / r^4
+A jet is (6, n): f, x, y, xx, xy, yy."""
+import time, math, numpy as np, scipy.sparse as sp, scipy.linalg as la
+from scipy.interpolate import BSpline
+SET = dict(W=1e3, hb=.5, lays=1, l1=.25, lift=1e-7, ng=8, rs=.25, lev=8, slot=4., wall=1., pl=1, anc=1, ex=1)
+def mul(a, b):
+    if a.ndim == 2 and b.ndim == 3: a = a[..., None]
+    return np.stack([a[0]*b[0], a[1]*b[0]+a[0]*b[1], a[2]*b[0]+a[0]*b[2], a[3]*b[0]+2*a[1]*b[1]+a[0]*b[3], a[4]*b[0]+a[1]*b[2]+a[2]*b[1]+a[0]*b[4], a[5]*b[0]+2*a[2]*b[2]+a[0]*b[5]])
+def comp(a, f, g, h): return np.stack([f, g*a[1], g*a[2], h*a[1]**2+g*a[3], h*a[1]*a[2]+g*a[4], h*a[2]**2+g*a[5]])
+def inv(a): v = 1/a[0]; return comp(a, v, -v*v, 2*v**3)
+def rest(a): b = -a; b[0] = 1-a[0]; return b          # 1 - a
+class Line:
+    def __init__(s, t, p=3): s.t, s.p, s.n = np.asarray(t, float), p, len(t)-p-1; s.B = [BSpline(s.t, np.eye(s.n), p)]; s.B += [s.B[0].derivative(1), s.B[0].derivative(2)]
+    def __call__(s, x): i = np.clip(np.searchsorted(s.t, x, 'right')-1, s.p, s.n-1)-s.p; I = i[:, None]+np.arange(s.p+1); return I, [np.take_along_axis(b(x), I, 1) for b in s.B]
+def lattice(lx, ly, x): I, A = lx(x[:, 0]); J, B = ly(x[:, 1]); m = lambda a, b: (A[a][:, :, None]*B[b][:, None]).reshape(len(x), -1); return (I[:, :, None]*ly.n+J[:, None]).reshape(len(x), -1), np.stack([m(0, 0), m(1, 0), m(0, 1), m(2, 0), m(1, 1), m(0, 2)])
+def tail(u, p):                                      # T = integral of dv / (v^2 + p^2)^2 from u > 0 to infinity, T_p, T_pp
+    z = p/u; z2 = z*z; near = z2 < .04; zz = np.where(near, z2, 0); T = np.full_like(u, 1/3); g1 = np.zeros_like(u); g2 = np.zeros_like(u); pw = np.ones_like(u)
+    for k in range(1, 13): c = (-1)**k*(k+1)/(2*k+3); g1 += c*2*k*pw; g2 += c*2*k*(2*k-1)*pw; pw = pw*zz; T += c*pw
+    q = np.where(near, 1., np.abs(p)); P = np.where(near, 1., p); D = u*u+p*p; F = np.arctan2(q, u)/(2*q**3)-u/(2*q*q*D); Fp = (-3*F+u/D**2)/P; Fpp = (-4*Fp-u*4*p/D**3)/P
+    return np.where(near, T/u**3, F), np.where(near, g1*z/u**4, Fp), np.where(near, g2/u**5, Fpp)
+def distance(P, x):                                  # jets of the smooth mean distance, x outside or on the outline
+    e = np.roll(P, -1, 0)-P; L = np.hypot(*e.T); e = e/L[:, None]; m = np.stack([e[:, 1], -e[:, 0]], 1); r = x[:, None]-P[None]; p = (r*m).sum(2); u0 = (r*e).sum(2); u1 = u0-L; s1, s0 = u1 > 0, u0 < 0; big = lambda v: np.maximum(np.abs(v), 1e-290)
+    pp = np.where(~s1 & ~s0, np.maximum(np.abs(p), 1e-14), 1.); sg = np.where(p >= 0, 1., -1.); A, B = tail(np.maximum(np.abs(u1), 1e-14), p), tail(np.maximum(np.abs(u0), 1e-14), p); full = (math.pi/2/pp**3, -1.5*math.pi/pp**4*sg, 6*math.pi/pp**5)
+    f = [np.where(s1, A[i]-B[i], np.where(s0, B[i]-A[i], full[i]-A[i]-B[i])) for i in range(3)]; D1, D0 = np.maximum(u1*u1+p*p, 1e-28), np.maximum(u0*u0+p*p, 1e-28); fu = D0**-2-D1**-2; fuu = -4*u0/D0**3+4*u1/D1**3; fup = -4*p*(1/D0**3-1/D1**3); ex, ey, mx, my = e[:, 0], e[:, 1], m[:, 0], m[:, 1]
+    S = 2/math.pi*np.stack([f[0].sum(1), (fu*ex+f[1]*mx).sum(1), (fu*ey+f[1]*my).sum(1), (fuu*ex*ex+2*fup*ex*mx+f[2]*mx*mx).sum(1), (fuu*ex*ey+fup*(ex*my+ey*mx)+f[2]*mx*my).sum(1), (fuu*ey*ey+2*fup*ey*my+f[2]*my*my).sum(1)]); v = S[0]**(-1/3); return comp(S, v, -v/3/S[0], 4/9*v/S[0]**2)
+def parts(n, m, most=300000): return np.array_split(np.arange(n), n*m//most+1)
+def segdist(x, P):
+    o = np.zeros(len(x)); e = np.roll(P, -1, 0)-P; l = (e*e).sum(1)
+    for q in parts(len(x), len(P)): r = x[q, None]-P[None]; u = np.clip((r*e).sum(2)/l, 0, 1); o[q] = np.hypot(*np.moveaxis(r-u[..., None]*e, 2, 0)).min(1)
+    return o
+def cross(P, X, N, end):                             # ways along the rays at which they go through the sides of P, sorted, inf where none
+    e = np.roll(P, -1, 0)-P; o = []
+    for q in parts(len(X), len(P)):
+        r = P[None]-X[q, None]; n0, n1 = N[q, 0, None], N[q, 1, None]; D = n0*e[:, 1]-n1*e[:, 0]; D = np.where(np.abs(D) > 1e-14, D, 1e-14); t = (r[..., 0]*e[:, 1]-r[..., 1]*e[:, 0])/D; u = (r[..., 0]*n1-r[..., 1]*n0)/D; t = np.where((u >= 0) & (u < 1) & (t > 1e-13) & (t < end[q, None]), t, np.inf); t = np.sort(t, 1)[:, :8]; o.append(np.pad(t, ((0, 0), (0, 8-t.shape[1])), constant_values=np.inf))
+    return np.concatenate(o)
+class Body:
+    def __init__(s, b, i, W, hb, lays, lev=8, slot=4., wall=1., pl=0, room=(1e9, 1e9)):
+        P = s.P = np.asarray(b.outline, float); s.i, s.rigid, s.W, s.hb, s.lays, s.c = i, b.rigid, W, hb, lays, b.mid; e = np.roll(P, -1, 0)-P; s.L = np.hypot(*e.T); s.e = e/s.L[:, None]; s.m = np.stack([s.e[:, 1], -s.e[:, 0]], 1); q = np.roll(s.e, 1, 0); s.turn = np.arctan2(q[:, 0]*s.e[:, 1]-q[:, 1]*s.e[:, 0], (q*s.e).sum(1))   # turn at the start of side k
+        lo, hi = P.min(0)-1.5*W, P.max(0)+1.5*W; lo, hi = np.maximum(lo, -.01*hb), np.minimum(hi, np.array(room)+.01*hb); s.lat = []; off = ((0, .13), (1, .29)); n0 = 0; Y, w = s.facing(hb/2**lev, slot, wall); s.tight = w.min()/(hb/2**lev)      # under 1: faces nearer than the lattice can part
+        lev = 0 if s.rigid and not pl else lev
+        for j in range(lev+1):                       # the lattice; halved where the body faces itself nearer than the cell
+            c = hb/2**j; k = w < 2*c
+            if j and not k.any(): break
+            l = [Line((np.arange(math.floor(lo[k_]/hb)-3, math.ceil(hi[k_]/hb)+4, 2.**-j)+o)*hb) for k_, o in off]; m = np.ones(l[0].n*l[1].n, bool)
+            if j: m[:] = False; I, F = lattice(*l, Y[k]); m[I] = True
+            mp = np.full(len(m), -1); mp[m] = n0+np.arange(m.sum()); n0 += int(m.sum()); s.lat.append((c, l, mp))
+        s.nq = n0; s.np = n0 if pl else int((s.lat[0][2] >= 0).sum()); s.pl = pl; s.n = 4+s.np*(1+len(lays))+s.nq*(not s.rigid); s.cost = np.concatenate([np.full((q[2] >= 0).sum(), (q[0]/hb)**-2.) for q in s.lat])
+    def facing(s, c, slot, wall):                                # places round the outline and the width there: the circle that touches there and at a place facing it
+        X, N, O = [], [], []; m = len(s.L)
+        for k in range(m): n = max(1, math.ceil(s.L[k]/max(c, s.L[k]/400))); u = (np.arange(n)+.5)/n*s.L[k]; X.append(s.P[k]+u[:, None]*s.e[k]); N.append(np.tile(s.m[k], (n, 1))); O.append(np.full(n, k))
+        X, N, O = np.concatenate(X), np.concatenate(N), np.concatenate(O); w = np.full(len(X), np.inf); nb = np.stack([O]*3, 1)
+        for g in (1., -1.): r, k = s.reach(X, g*N, nb, True); w = np.minimum(w, np.where((N*s.m[k]).sum(1) < 0, 2*r/(slot if g > 0 else wall), np.inf))
+        return X, w
+    def basis(s, x):                                 # functions of all levels at x: columns, jets, the finest cell present
+        I, F, z = [], [], np.full(len(x), np.inf)
+        for c, l, mp in s.lat: i, f = lattice(*l, x); k = mp[i]; I.append(np.maximum(k, 0)); F.append(f*(k >= 0)); z = np.where((k >= 0).any(1), c, z)
+        return np.concatenate(I, 1), np.concatenate(F, 2), z
+    def exact(s, x, w):                              # factor near 1 that makes the points' moments up to degree 3 those of the polygon: a load must have its exact force and place
+        z, v = np.polynomial.legendre.leggauss(3); q = ((s.P-s.c)[:, None]+((z+1)/2)[:, None]*(s.e*s.L[:, None])[:, None])/s.hb; dy = (s.e[:, 1]*s.L)[:, None]*v/2/s.hb; D = [(i, j) for i in range(4) for j in range(4-i)]; Q = np.array([(q[..., 0]**(i+1)/(i+1)*q[..., 1]**j*dy).sum() for i, j in D])*s.hb**2; y = (x-s.c)/s.hb; M = np.stack([y[:, 0]**i*y[:, 1]**j for i, j in D], 1); return 1+M@np.linalg.lstsq(M.T@(w[:, None]*M), Q-M.T@w, rcond=1e-13)[0]
+    def fine(s, C, k):                               # pieces of side k no longer than the finest cell present
+        C = np.asarray(C); o = []
+        while len(C) and len(s.lat) > 1: m = C.mean(1); cut = C[:, 1]-C[:, 0] > 1.001*s.size(s.P[k]+m[:, None]*s.e[k]); o.append(C[~cut]); C = C[cut]; m = m[cut]; C = np.r_[np.c_[C[:, 0], m], np.c_[m, C[:, 1]]]
+        return np.concatenate(o+[C])
+    def size(s, x):
+        z = np.full(len(x), s.hb)
+        for c, l, mp in s.lat[1:]: i = [np.clip(np.searchsorted(q.t, x[:, j], 'right')-1, 3, q.n-1)[:, None]-3+np.arange(4) for j, q in enumerate(l)]; k = mp[(i[0][:, :, None]*l[1].n+i[1][:, None]).reshape(len(x), -1)]; z = np.where((k >= 0).any(1), c, z)
+        return z
+    def reach(s, X, N, own, who=False):                            # radius of the largest circle touching at X (normal N) that crosses the outline nowhere: beyond it another face is nearer. Exact over sides
+        o = np.full(len(X), np.inf); wh = np.zeros(len(X), int); e, L = s.e, s.L
+        for q in parts(len(X), len(L)):
+            y = s.P[None]-X[q, None]; A = (y*y).sum(2); B = 2*(y*e).sum(2); C = 2*(y*N[q, None]).sum(2); D = 2*N[q]@e.T
+            def f(u): a, c = A+B*u+u*u, C+D*u; k = (c > 1e-11) & (a > 1e-22); return np.where(k, a/np.where(k, c, 1.), np.inf)
+            A[np.arange(len(q))[:, None], own[q]] = 1e30; v = np.minimum(f(0*A), f(0*A+L)); d = np.where(np.abs(D) > 1e-12, D, 1e-12); r = np.sqrt(np.maximum((C/d)**2-B*C/d+A, 0))
+            for g in (-1, 1): v = np.minimum(v, f(np.clip(-C/d+g*r, 0, L)))
+            o[q] = v.min(1); wh[q] = v.argmin(1)
+        return (o, wh) if who else o
+class Form:
+    def __init__(s, S, cell=1., own=1., lift=1., **kw):
+        s.S = S; o = s.o = {**SET, **{k: v for k, v in kw.items() if k in SET}}; s.h = cell; W = o['W']*cell; hb = o['hb']*cell*own; al = S.rho0; s.lift = o['lift']*lift; dl = al**-.5 if al else np.inf; s.w0 = min(W, cell)
+        lays = [cell*o['l1']/4**j for j in range(int(o['lays']))]
+        if o['anc'] and al and dl < lays[-1]: m = max(1, math.ceil(math.log(lays[-1]/dl, 4)-.4)); lays += [dl*4.**j for j in range(m-1, -1, -1)]       # the layer one step leaves at a wall, and lengths a factor 4 apart above it
+        while not o['anc'] and al and lays and lays[-1] > dl: lays.append(lays[-1]/4)
+        s.ln = [Line(np.r_[[0.]*4, [v for v in np.arange(f*cell, L, cell) if .35*cell < v < L-.35*cell], [L]*4]) for L, f in zip(S.room, (.37, .21))]; s.nr = s.ln[0].n*s.ln[1].n; i, j = np.divmod(np.arange(s.nr), s.ln[1].n); s.dead = (i < 2) | (i > s.ln[0].n-3) | (j < 2) | (j > s.ln[1].n-3)
+        s.b = [Body(b, i, W, hb, lays, int(o['lev']), o['slot'], o['wall'], int(o['pl']), S.room) for i, b in enumerate(S.bodies)]; s.of = np.cumsum([s.nr]+[b.n for b in s.b]); s.N = int(s.of[-1])
+    # --- the measure
+    def measure(s, x, lab):                          # for each body: places in its coat, jets of d, s and 1 - s^4 there
+        D = []; w = np.zeros((4, 6, len(x))); w[0, 0], w[0, 1] = x[:, 0], 1; w[1, 0], w[1, 1] = s.S.room[0]-x[:, 0], -1; w[2, 0], w[2, 2] = x[:, 1], 1; w[3, 0], w[3, 2] = s.S.room[1]-x[:, 1], -1; O = []
+        for b in s.b:
+            d = np.zeros((6, len(x))); q = np.flatnonzero(lab != b.i)
+            for c in parts(len(q), len(b.P)): d[:, q[c]] = distance(b.P, x[q[c]])
+            D.append(d)
+        for k, b in enumerate(s.b):
+            m = np.flatnonzero((lab == -1) & (D[k][0] < b.W)); T = D[k][:, m]; one = 0*T; one[0] = 1/b.W; Z = s.more(T, None, one)
+            for l in range(len(s.b)): Z = Z if l == k else s.more(T, Z, inv(T+D[l][:, m]))
+            for v in w: Z = s.more(T, Z, inv(T+v[:, m]))
+            O.append((m, T, s.share(T, Z), Z))
+        return O
+    @staticmethod
+    def p4(q): f = q[0]; return comp(q, f**4, 4*f**3, 12*f*f)
+    @classmethod
+    def more(s, T, Z, c):                            # one limit more: s^4 = 1 - product of (1 - (d c_i)^4), kept as s^4 = d^4 Z
+        c4 = s.p4(c); return c4 if Z is None else Z+mul(rest(mul(s.p4(T), Z)), c4)
+    @staticmethod
+    def share(T, Z): z = Z[0]; v = z**.25; return mul(T, comp(Z, v, v/4/z, -3/16*v/z**2))
+    def rows(s, x, lab):
+        n = len(x); M = s.measure(x, lab); r = np.zeros((6, n)); r[0] = 1; R, C, V, Hs = [], [], [], []
+        def put(m, I, F): R.append(np.repeat(m, I.shape[1])); C.append(I.ravel()); V.append(F.reshape(6, -1))
+        for k, b in enumerate(s.b):
+            m, T, Sj, Z = M[k]; ins = np.flatnonzero(lab == b.i); v = Sj[0]; H = comp(Sj, (1-v)**2*(1+2*v), -6*v*(1-v), 12*v-6); h = np.zeros(n); h[m] = H[0]; h[ins] = 1; Hs.append(h); r[:, m] -= H; r[:, ins] = 0; a = np.r_[m, ins]
+            if not len(a): continue
+            HH = np.zeros((6, len(a))); HH[:, :len(m)] = H; HH[0, len(m):] = 1; z = np.zeros(len(a)); o = z+1; X, Y = (x[a]-b.c).T; rig = np.stack([np.stack([o, z, z, z, z, z]), np.stack([Y, z, o, z, z, z]), np.stack([-X, -o, z, z, z, z]), np.stack([-(X*X+Y*Y)/2, -X, -Y, -o, z, -o])], 2); put(a, np.tile(s.of[k]+np.arange(4), (len(a), 1)), mul(HH, rig)); q0 = s.of[k]+4; I, F, _ = b.basis(x[a])
+            if not b.rigid: put(a, q0+I, mul(HH, F)); q0 += b.nq
+            if len(m):
+                (I, F) = (I[:len(m)], F[:, :len(m)]) if b.pl else lattice(*b.lat[0][1], x[m]); E2 = comp(Sj, (1-v)**2, -2*(1-v), 2+0*v); TE = mul(T, E2); put(m, q0+I, mul(mul(TE, Sj), F))
+                for j, L in enumerate(b.lays):
+                    if s.o['ex']: y = T[0]/L; put(m, q0+(j+1)*b.np+I, mul(mul(comp(T, L*(y+np.expm1(-y)), -np.expm1(-y), np.exp(-y)/L), E2), F))
+                    else: e = 0*T; e[0] = L; put(m, q0+(j+1)*b.np+I, mul(mul(TE, s.share(T, s.more(T, Z, inv(T+e)))), F))
+        m = np.flatnonzero(np.abs(r).max(0) > 1e-14)
+        if len(m): I, F = lattice(*s.ln, x[m]); put(m, I, mul(r[:, m], F))
+        R, C, V = np.concatenate(R), np.concatenate(C), np.concatenate(V, 1); return [sp.csr_matrix((v, (R, C)), (n, s.N)) for v in V], Hs, r[0]
+    # --- the points
+    def way(s, b, X, N, own, sg):                       # of each ray: first stop, end (another face of the same body nearer, a wall, the coat's depth), crossings with other bodies
+        end = b.reach(X, N, own)
+        if sg < 0: return end, end, None
+        end = np.minimum(end, b.W); c = np.where(np.abs(N) > 1e-12, N, 1e-12); end = np.minimum(end, np.maximum(np.where(c > 0, (s.S.room-X)/c, -X/c), 0).min(1)); cr = [cross(c.P, X, N, end) for c in s.b if c is not b]; cr = np.sort(np.concatenate(cr, 1), 1) if cr else None; return (np.minimum(end, cr[:, 0]) if cr is not None else end), end, cr
+    def halve(s, b, C, make, sg):                    # cells round the outline are halved until the free way over them changes by less than a factor 2
+        o = []; q = np.array([1e-6, .25, .5, .75, 1-1e-6]); C = np.array(C, float).reshape(-1, 2); l0 = C[:, 1]-C[:, 0]; C = np.c_[C, l0]
+        if sg < 0: return C[:, :2]
+        while len(C): u = C[:, :1]+(C[:, 1:2]-C[:, :1])*q; t = s.way(b, *make(u.ravel()), sg)[0].reshape(-1, 5); cut = (t.max(1) > 2*t.min(1)) & (C[:, 1]-C[:, 0] > 2.**-12*C[:, 2]); o.append(C[~cut]); C = C[cut]; m = C[:, :2].mean(1); C = np.r_[np.c_[C[:, 0], m, C[:, 2]], np.c_[m, C[:, 1], C[:, 2]]]
+        return np.concatenate(o)[:, :2]
+    def rays(s, b, sg):                              # places and normals round the outline, with what each stands for at way t: a + b t
+        ng = int(s.o['ng']); hm = min([b.hb/8]+b.lays[-1:]); real = np.abs(b.turn) > .1; O = []; G = {k: np.polynomial.legendre.leggauss(k) for k in (1, 2, ng)}
+        L0 = np.roll(b.L, 1); tr = np.where(real, 0., b.turn); t0_, t1_ = np.tan(tr*b.L/(b.L+L0))*sg, np.roll(np.tan(tr*L0/(b.L+L0)), -1)*sg      # where a round outline is cut into short sides, two strips meet at a line between the normals (the turn shared by length): the rays lean
+        for k in range(len(b.P)):
+            l = b.L[k]; nb = [k, k if real[k] else k-1, k if real[(k+1) % len(b.P)] else (k+1) % len(b.P)]; f0, f1 = real[k], real[(k+1) % len(b.P)]; g0, g1 = t0_[k], t1_[k]; br = np.linspace(0, l, max(1, math.ceil(l/(b.hb/2)-1e-9))+1)
+            if f0 or f1:                             # doubling away from real corners
+                c = l/2 if f0 and f1 else l; a = [0.]; h = hm
+                while a[-1]+1.5*h < c: a.append(a[-1]+h); h = min(2*h, b.hb/2)
+                a = np.array(a); br = np.unique(np.concatenate([a if f0 else [0.], l-a if f1 else [l], [l/2] if f0 and f1 else []]))
+            mk = lambda u: (b.P[k]+u[:, None]*b.e[k], sg*b.m[k]+(g1*np.clip((u-br[-2])/(l-br[-2]), 0, 1)-g0*np.clip((br[1]-u)/br[1], 0, 1))[:, None]*b.e[k], np.tile(nb, (len(u), 1))); g, w = G[2 if l < .3*b.hb and not (f0 or f1) else ng]
+            for a0, a1 in b.fine(s.halve(b, list(zip(br[:-1], br[1:])), mk, sg), k): u = a0+(a1-a0)*(g+1)/2; A = w*(a1-a0)/2; O.append((*mk(u), A, A*(g1/(l-br[-2])*(u > br[-2])+g0/br[1]*(u < br[1]))))
+            t = b.turn[k]*sg
+            if real[k] and t > 0:                    # a fan of rays at a corner that bulges
+                t0 = math.atan2(sg*b.m[k-1, 1], sg*b.m[k-1, 0]); mk = lambda u: (np.tile(b.P[k], (len(u), 1)), np.stack([np.cos(t0+sg*u), np.sin(t0+sg*u)], 1), np.tile([k, k-1, k], (len(u), 1))); q = np.linspace(0, t, max(1, round(t/.4))+1); g, w = G[ng]
+                for a0, a1 in s.halve(b, list(zip(q[:-1], q[1:])), mk, sg): u = a0+(a1-a0)*(g+1)/2; O.append((*mk(u), 0*u, w*(a1-a0)/2))
+        return [np.concatenate(v) for v in zip(*O)]
+    def near(s, b, X, N, first, pc):                 # a ray that passes close by another body gets pieces that shrink towards the nearest place
+        o = []; C = [c for c in s.b if c is not b]; q, p0, p1 = np.array([p[0] for p in pc], int), np.array([p[1] for p in pc]), np.array([p[2] for p in pc]); dist = lambda x: np.min([segdist(x, c.P) for c in C], 0)
+        while len(q): u = p0[:, None]+(p1-p0)[:, None]*np.array([.1, .3, .5, .7, .9]); d = dist((X[q, None]+u[..., None]*N[q, None]).reshape(-1, 2)).reshape(-1, 5); k = (d.min(1) < .35*(p1-p0)) & ~((first[q] <= p1+1e-12) & (p0 < first[q])) & (p1-p0 > 1e-4*s.h); o += list(zip(q[~k], p0[~k], p1[~k])); m = (p0+p1)/2; q, p0, p1 = np.r_[q[k], q[k]], np.r_[p0[k], m[k]], np.r_[m[k], p1[k]]
+        return o
+    def points(s):
+        g, w = np.polynomial.legendre.leggauss(int(s.o['ng'])); g, w = (g+1)/2, w/2; O = []
+        for b in s.b:
+            for sg in (1., -1.):
+                X, N, M, A, B = s.rays(b, sg); first, end, cr = s.way(b, X, N, M, sg); mx = np.where(B < 0, -A/np.where(B < 0, B, -1.), np.inf); first, end = np.minimum(first, mx), np.minimum(end, mx); pc = []
+                if sg < 0: m = np.maximum(1, np.ceil(end/(b.hb/2)-1e-9)).astype(int); pc = [(i, end[i]*j/m[i], end[i]*(j+1)/m[i]) for i in range(len(X)) for j in range(m[i])]
+                else:                                # up to the first stop: pieces doubling away from the face, from the shortest layer up; two at least
+                    least = min([b.W/2]+b.lays); J = np.maximum(1, np.ceil(np.log2(np.maximum(np.minimum(first, b.W)/least, 1))-1e-9)).astype(int)
+                    for i in range(len(X)):
+                        br = np.r_[0., first[i]*2.**-np.arange(J[i], -1., -1.)]; pc += [(i, p, q) for p, q in zip(br[:-1], br[1:]) if q > p]
+                        if cr is not None and np.isfinite(cr[i, 0]):      # behind another body the coat goes on
+                            c = [*cr[i][np.isfinite(cr[i])], end[i]]
+                            for p, q in zip(c[1::2], c[2::2]): br = p+(q-p)*np.array([0, 1/16, 1/8, 1/4, 1/2, 1.]); pc += list(zip([i]*5, br[:-1], br[1:])) if q > p+1e-12 else []
+                    if cr is not None: pc = s.near(b, X, N, first, pc)
+                q = np.array([p[0] for p in pc], int); p0, p1 = np.array([p[1] for p in pc]), np.array([p[2] for p in pc]); o = []
+                while len(q) and len(b.lat) > 1: m = (p0+p1)/2; cut = p1-p0 > 1.001*b.size(X[q]+m[:, None]*N[q]); o.append((q[~cut], p0[~cut], p1[~cut])); q, p0, p1, m = q[cut], p0[cut], p1[cut], m[cut]; q, p0, p1 = np.r_[q, q], np.r_[p0, m], np.r_[m, p1]
+                if o: q, p0, p1 = [np.concatenate(v) for v in zip(*o)]
+                t = p0[:, None]+(p1-p0)[:, None]*g; x = (X[q, None]+t[..., None]*N[q, None]).reshape(-1, 2); W = ((p1-p0)[:, None]*w*(A[q, None]+B[q, None]*t)).ravel(); W = W*b.exact(x, W) if sg < 0 else W; O.append((x, W, np.full(t.size, b.i if sg < 0 else -1), np.full(t.size, -2 if sg < 0 else b.i)))
+        O.append(s.room()); return [np.concatenate(v) for v in zip(*O)]
+    def room(s):                                     # room cells: a share of the lattice cell within a coat's depth, smaller near faces; none inside bodies
+        ng = int(s.o['ng']); g, w = np.polynomial.legendre.leggauss(ng); g, w = (g+1)/2, w/2; e = [np.unique(l.t) for l in s.ln]; I, J = np.meshgrid(np.arange(len(e[0])-1), np.arange(len(e[1])-1), indexing='ij'); I, J = I.ravel(), J.ravel(); C = np.c_[e[0][I], e[0][I+1], e[1][J], e[1][J+1]]; W = max(b.W for b in s.b); done = []
+        while len(C):
+            c = np.c_[C[:, :2].mean(1), C[:, 2:].mean(1)]; sz = np.maximum(C[:, 1]-C[:, 0], C[:, 3]-C[:, 2]); dm = np.min([segdist(c, b.P) for b in s.b], 0); k = ~((s.S.where(c) >= 0) & (dm > .71*sz)); C, dm, sz = C[k], dm[k], sz[k]; fn = np.min([b.size(c[k]) for b in s.b], 0); cut = ((sz > np.minimum(s.o['rs']*s.h, np.where(fn < min(b.hb for b in s.b), fn, fn/2))*1.0001) & (dm < .7*sz+W)) | ((sz > np.maximum(.7*dm, s.h/8)) & (dm < 2.5*sz)); done.append(C[~cut]); C = C[cut]; x, y = C[:, :2].mean(1), C[:, 2:].mean(1); C = np.concatenate([np.c_[p, q, u, v] for p, q in ((C[:, 0], x), (x, C[:, 1])) for u, v in ((C[:, 2], y), (y, C[:, 3]))])
+        d = np.concatenate(done); gx = d[:, :1]+(d[:, 1:2]-d[:, :1])*g; gy = d[:, 2:3]+(d[:, 3:4]-d[:, 2:3])*g; x = np.stack([np.repeat(gx, ng, 1), np.tile(gy, (1, ng))], 2).reshape(-1, 2); w = (((d[:, 1]-d[:, 0])*(d[:, 3]-d[:, 2]))[:, None]*np.outer(w, w).ravel()).ravel(); k = s.S.where(x) == -1; return x[k], w[k], np.full(k.sum(), -1), np.full(k.sum(), -1)
+    # --- the energy: laws at points
+    @staticmethod
+    def law(R, G, m=None): return sum(sp.diags(R[:, i]*c)@(G[j] if m is None else G[j][m]) for i, (j, c) in enumerate(((2, 1), (1, -1), (4, 1), (5, 1), (3, -1), (4, -1)))).tocsr()     # rows on (u, v, u_x, u_y, v_x, v_y)
+    def build(s):
+        S = s.S; x, w, lab, own = s.points(); s.pts = len(x); K = 0; F = np.zeros((s.N, len(S.names))); s.area = np.zeros(len(s.b)+1)
+        for q in np.array_split(np.arange(len(x)), len(x)//4000+1):
+            G, Hs, r = s.rows(x[q], lab[q]); _, gx, gy, xx, xy, yy = G; wt = w[q].copy(); r = np.clip(r, 0, None); su = np.maximum(r+sum(Hs), 1e-300)
+            for i, h in [(-1, r)]+[(b.i, h) for b, h in zip(s.b, Hs)]: m = own[q] == i; wt[m] *= (h/su)[m]
+            np.add.at(s.area, lab[q]+1, wt); mu = S.mu(lab[q]); mu = np.where(np.isfinite(mu), mu, 0); a = np.sqrt(wt*mu); A = [sp.diags(2*a)@xy, sp.diags(a)@(yy-xx)]; rho = S.rho(lab[q])
+            if rho.any(): a = np.sqrt(wt*rho); A += [sp.diags(a)@gx, sp.diags(a)@gy]
+            for l in S.laws:
+                m = np.flatnonzero(lab[q] == l.body) if l.on == 'body' else []
+                if len(m): A.append(s.law(l.rows(x[q][m])*np.sqrt(wt[m])[:, None], G, m))
+            A = sp.vstack(A).tocsr(); K = K+A.T@A
+            for j in range(len(S.names)):
+                f = S.force(j, x[q], lab[q])*wt[:, None]
+                if f.any(): F[:, j] += gy.T@f[:, 0]-gx.T@f[:, 1]
+        for l in S.laws:
+            if l.on == 'face':
+                b = s.b[l.body]; g, wg = np.polynomial.legendre.leggauss(4); O = []
+                for k in range(len(b.P)): c = max(1, math.ceil(b.L[k]/(b.hb/4))); u = ((np.arange(c)[:, None]+(g+1)/2)/c).ravel()*b.L[k]; O.append((b.P[k]+u[:, None]*b.e[k], np.tile(b.e[k], (len(u), 1)), np.tile(wg/2/c*b.L[k], c)))
+                X, T, W = [np.concatenate(v) for v in zip(*O)]; A = s.law(l.rows(X, T)*np.sqrt(W)[:, None], s.rows(X, np.full(len(X), b.i))[0]); K = K+A.T@A
+        s.K, s.F = K.tocsr(), F; return s
+    def solve(s, it=3):                              # one helper term: lift x (what a whole function of that lattice costs) on every lattice unknown; none on the rigid motions
+        g = np.zeros(s.N); g[:s.nr] = 1/s.h**2
+        for k, b in enumerate(s.b): q = s.of[k]+4; z = [] if b.rigid else [b.cost/b.hb**2]; g[q:s.of[k+1]] = np.concatenate(z+[(s.w0/b.hb)**2*b.cost[:b.np]]*(1+len(b.lays)))
+        g *= s.lift; dg = s.K.diagonal(); ok = dg > 0; ok[:s.nr] &= ~s.dead; i = np.flatnonzero(ok); D = dg[i]+g[i]; d = 1/np.sqrt(D); F = d[:, None]*s.F[i]; A = s.K[i][:, i]; A = sp.diags(d)@A@sp.diags(d)+sp.diags(g[i]*d*d); s.nnz = A.nnz
+        if len(i) < 5000: A = A.toarray(); L = la.cho_factor(A, lower=True); go = lambda b: la.cho_solve(L, b)
+        else: import pypardiso; T = sp.triu(A, format='csr'); T.sort_indices(); L = pypardiso.PyPardisoSolver(mtype=2); L.factorize(T); go = lambda b: L.solve(T, np.asfortranarray(b))
+        z = go(F)
+        for _ in range(it): z += go(F-A@z)
+        s.res = float(abs(F-A@z).max()/abs(F).max()); s.x = np.zeros_like(s.F); s.x[i] = d[:, None]*z; s.Pw = s.F.T@s.x; s.n = len(i); return s
+    def at(s, x): x = np.asarray(x, float); G = s.rows(x, s.S.where(x))[0]; return np.stack([G[2]@s.x, -(G[1]@s.x)], 1)
+def solve(S, cell=1., own=1., lift=1., **k):
+    t0 = time.time(); f = Form(S, cell, own, lift, **k).build(); t1 = time.time(); f.solve(); wa = [] if f.res < 1e-6 else ['solve: residue %.0e' % f.res]; wa += ['body %d faces itself nearer than 4 of its finest cells: it cannot open or close there' % b.i for b in f.b if b.tight < 1 and not b.rigid]; return dict(P=f.Pw, n=f.n, pts=f.pts, steps=None, stored=f.K.nnz, t_setup=t1-t0, t_solve=time.time()-t1, warn=wa, at=f.at, form=f)
