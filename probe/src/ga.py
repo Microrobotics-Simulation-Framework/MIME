@@ -1,0 +1,6 @@
+"""ga.py SCENE key=value: march of another seat's frozen two-disc form on a drawn scene; json to out/"""
+import sys, json, os, time, resource, numpy as np, form, sc
+def main(a):
+    o = dict(v.split('=') for v in a[1:]); tag = o.pop('out', 'g-' + '-'.join(a).replace('=', '')); dt = float(o.pop('dt', .05)); d = sc.load(a[0]); p, r = sc.motion(d); R = [b['R'] for b in d['bodies']]; form.TAU = float(o.pop('tau', form.TAU)); h = float(o.pop('h', 0)) or 8 / (4 * round(2 / (.625 * min(R)))); kw = {k: int(v) for k, v in o.items()}; sh = np.zeros(3); t0 = time.time(); rho = d['rho']; os.makedirs('out', exist_ok=True)
+    O = form.march(R, p, r, rho, dt, round(d['T'] / dt), h=h, **kw); n = 3 * len(R); L = [dict(t=v[0], F=v[1:1 + n].tolist(), E=v[1 + n], W=v[2 + n], D=v[3 + n], loss2=v[4 + n], loss1=v[5 + n], book=v[6 + n], n=v[7 + n]) for v in O]; E = np.r_[0, O[:, 1 + n]]; W = abs(O[:, 2 + n]).mean(); fa = np.diff(E) + O[:, 3 + n] - O[:, 2 + n]; [l.update(false=float(f)) for l, f in zip(L, fa)]; json.dump(L, open('out/%s.json' % tag, 'w')); print(tag, 'h %.4g' % h, 'steps', len(L), 'false worst %.1e' % (fa.max() / W), 'book %.0e' % (abs(O[:, 6 + n]).max() / W), 'n', O[0, -1], O[-1, -1], 'sec %.0f GB %.2f' % (time.time() - t0, resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2**20), flush=True)
+if __name__ == '__main__': main(sys.argv[1:])
