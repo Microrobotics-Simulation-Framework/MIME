@@ -1,0 +1,4 @@
+b0	python -W ignore ref8.py scenes/dumbbell.json scenes/cross.json scenes/L-dense.json scenes/L-rigid.json && python -W ignore score8.py form.py scenes/dumbbell.json scenes/cross.json scenes/L-dense.json scenes/L-rigid.json cell=1/.5/.25 out=out.jsonl
+b1	python -W ignore ref8.py scenes/speck.json scenes/speck-box.json scenes/speck-soft.json scenes/heavy.json && python -W ignore score8.py form.py scenes/speck.json scenes/speck-box.json scenes/speck-soft.json scenes/heavy.json cell=1/.5/.25 out=out.jsonl
+b2	python -W ignore ref8.py scenes/span.json scenes/fill.json scenes/chain3.json && python -W ignore score8.py form.py scenes/span.json scenes/fill.json scenes/chain3.json cell=1/.5/.25 out=out.jsonl
+b3	python -W ignore ref8.py scenes/needle.json scenes/needle-soft.json scenes/twoL.json && python -W ignore score8.py form.py scenes/needle.json scenes/needle-soft.json scenes/twoL.json cell=1/.5/.25 out=out.jsonl
