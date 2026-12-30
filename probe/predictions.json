@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-30T19:28:50+00:00, committed before the probe ran: diag probe r9scc-12, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9scc-12-a": "mkdir -p out ; python be.py O1 dt=.05 ; python be.py X1 dt=.05 ; python be.py Q3 dt=.05 roll=2 ; true",
+   "r9scc-12-b": "mkdir -p out ; python be.py C2 dt=.05 g_laywall=.02 ; python be.py C1 dt=.05 g_laywall=.02 ; python be.py C2 dt=.025 g_laywall=.02 ; true",
+   "r9scc-12-c": "mkdir -p out ; python fm.py Q3 H=.25 dt=.025 lay=1.2 T=2.5 ; python fm.py Q1 H=.25 dt=.0125 ; python fm.py Q1 H=.5 dt=.0125 ; python js.py flm S2 n=41 H=.5 ; true",
+   "r9scc-12-d": "mkdir -p out ; python sh.py T1 H=.25 tau=1e-9 shifts=13 ; python sh.py P2 H=.25 ; true"
+  },
+  "files": [
+   "all1.py",
+   "be.py",
+   "ctl.json",
+   "en.py",
+   "fm.py",
+   "form.py",
+   "fr.py",
+   "g2.py",
+   "ga.py",
+   "go.py",
+   "gr.py",
+   "js.py",
+   "multi.py",
+   "oj.py",
+   "own.py",
+   "props.py",
+   "rf.py",
+   "rm.py",
+   "run.py",
+   "sc.py",
+   "sh.py",
+   "sp.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_THREADING_LAYER=workqueue",
+   "NUMBA_NUM_THREADS=4",
+   "OMP_NUM_THREADS=2",
+   "MKL_NUM_THREADS=2",
+   "OPENBLAS_NUM_THREADS=2"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e1251ef0ab53daed9e0d23268e0cab13c6ecfe98d3522b74145cdb7073cad777",
+   "seat_commit": "d19c1e4c112c2ddc1acad083c8b9391fe753a0c0",
+   "committed": "2026-12-30T19:28:47+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
