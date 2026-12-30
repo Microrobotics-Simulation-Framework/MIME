@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-30T19:27:44+00:00, committed before the probe ran: diag probe r9spl-4, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9spl-4-m1": "python mtri.py glide-tri H=.5 h0=.25 dt=.05 && python mtri.py glide-tri H=.5 h0=.25 dt=.025",
+   "r9spl-4-m2": "python mtri.py glide-tri H=.5 h0=.25 dt=.0125",
+   "r9spl-4-m3": "python mtri.py glide-tri H=.25 h0=.25 dt=.05 && python mtri.py glide-tri H=.25 h0=.25 dt=.025",
+   "r9spl-4-m4": "python mtri.py spin-tri H=.5 h0=.25 dt=.05 && python mtri.py spin-tri H=.5 h0=.25 dt=.025",
+   "r9spl-4-m5": "python mtri.py glide-box H=.5 h0=.25 dt=.05 && python mtri.py glide-box H=.5 h0=.25 dt=.025",
+   "r9spl-4-m6": "python mtri.py spin-box H=.5 h0=.25 dt=.05 && python mtri.py spin-box H=.5 h0=.25 dt=.025",
+   "r9spl-4-k1": "python mtri.py corner H=.5 lay=1.2 h0=.25 dt=.05",
+   "r9spl-4-k2": "python mtri.py corner H=.5 lay=1.2 h0=.25 dt=.025",
+   "r9spl-4-k3": "python mtri.py corner H=.5 lay=1.2 h0=.25 ng=7 dt=.05",
+   "r9spl-4-k4": "python mtri.py corner H=.25 lay=.8 lev=1 h0=.25 levd=1 hc=.004 dt=.05",
+   "r9spl-4-g1": "python mtri.py glide-tri H=.5 h0=.25 dt=.05 ng=7"
+  },
+  "files": [
+   "mtri.py",
+   "multi.py",
+   "polys.py",
+   "shapes.py",
+   "taylor.py",
+   "tri.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "050395382a6e51431eb9f7f033556c0f0fa8ee1ad5238a5bf4faad05235a40a3",
+   "seat_commit": "d462d39a1cc39e6e940cfe855c05815cf52f2bb6",
+   "committed": "2026-12-30T19:20:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
