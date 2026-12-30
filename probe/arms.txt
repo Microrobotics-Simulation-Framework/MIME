@@ -1,0 +1,10 @@
+o-along-f
+o-along-h
+o-tilt-f
+o-tilt-h
+o-across-f
+o-across-h
+o-low-f
+o-low-h
+o-disc
+o-zero
