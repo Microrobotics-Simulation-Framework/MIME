@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-30T17:55:18+00:00, committed before the probe ran: diag probe r9vso-4, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "e1": "python -W ignore vso.py softer sof_f_h015_05.json plain=1 say=0 aug=16 cell=.3333333333 h0=.015 ; python -W ignore vso.py softer sof_f_h015_025.json plain=1 say=0 aug=16 cell=.3333333333 h0=.015 dt=.025",
+   "e2": "python -W ignore vso.py softer sof_f_h03_025.json plain=1 say=0 aug=16 cell=.3333333333 dt=.025 ; python -W ignore vso.py softer sof_f_h08_05.json plain=1 say=0 aug=16 cell=.3333333333 h0=.08 ; python -W ignore vso.py softer sof_f_h0075_05.json plain=1 say=0 aug=16 cell=.3333333333 h0=.0075",
+   "e3": "python -W ignore vso.py softer sof_f64_h03_05.json plain=1 say=0 aug=64 cell=.3333333333 ; python -W ignore vso.py softer sof_f64_h015_05.json plain=1 say=0 aug=64 cell=.3333333333 h0=.015",
+   "e4": "python -W ignore vso.py release rel_f_05.json plain=1 say=0 aug=16 ; python -W ignore vso.py release rel_f_h015_05.json plain=1 say=0 aug=16 h0=.015 ; python -W ignore vso.py release rel_f_h015_025.json plain=1 say=0 aug=16 h0=.015 dt=.025",
+   "e5": "python -W ignore vso.py release rel_f_0125.json plain=1 say=0 aug=16 dt=.0125",
+   "e6": "python -W ignore vso.py dense den_f_025.json plain=1 say=0 aug=16 dt=.025 ; python -W ignore vso.py dense den_f_0125.json plain=1 say=0 aug=16 dt=.0125",
+   "e7": "python -W ignore vso.py hard har_f_h03_05.json plain=1 say=0 aug=16 ; python -W ignore vso.py hard har_f_h015_025.json plain=1 say=0 aug=16 h0=.015 dt=.025 ; python -W ignore vso.py hard har_f_h0075_05.json plain=1 say=0 aug=16 h0=.0075",
+   "e8": "python -W ignore vso.py stiff sti_f_05.json plain=1 say=0 aug=16 ; python -W ignore vso.py stiff sti_f_025.json plain=1 say=0 aug=16 dt=.025"
+  },
+  "files": [
+   "two.py",
+   "vso.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3c39c3cd522c375d140483c3bcbc792f56da657f86a13925d032e97070001990",
+   "seat_commit": "bb13ded0fbeb1e67d70d2c7d517d6797121bf38d",
+   "committed": "2026-12-30T17:55:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
