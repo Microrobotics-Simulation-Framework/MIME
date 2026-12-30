@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-30T00:27:03+00:00, committed before the probe ran: diag probe r8tst-5, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub3",
+  "arms": {
+   "c0": "python -W ignore ref3.py scenes3/ball3-dense.json q=1/1.4",
+   "c1": "python -W ignore ref3.py scenes3/box3.json q=1/1.4",
+   "c2": "python -W ignore ref3.py scenes3/box3-dense.json q=1/1.4",
+   "c3": "python -W ignore ref3.py scenes3/tilt3-dense.json q=1/1.4",
+   "c4": "python -W ignore ref3.py scenes3/floor3.json q=1/1.4",
+   "c5": "python -W ignore ref3.py scenes3/floor3-tilt.json q=1/1.4",
+   "c6": "python -W ignore ref3.py scenes3/floor3-ball.json q=1/1.4",
+   "c7": "python -W ignore ref3.py scenes3/ball3-100.json q=1/1.4",
+   "c8": "python -W ignore ref3.py scenes3/box3-100.json q=1/1.4",
+   "c9": "python -W ignore ref3.py scenes3/turn3-100.json q=1/1.4",
+   "c10": "python -W ignore ref3.py scenes3/ball3-1000.json q=1/1.4",
+   "c11": "python -W ignore ref3.py scenes3/box3-1000.json q=1/1.4",
+   "c12": "python -W ignore ref3.py scenes3/turn3-1000.json q=1/1.4"
+  },
+  "files": [
+   "gen3.py",
+   "ref3.py",
+   "scene3.py",
+   "scenes3/ball3-100.json",
+   "scenes3/ball3-1000.json",
+   "scenes3/ball3-dense.json",
+   "scenes3/ball3.json",
+   "scenes3/block-100-0.35-0.json",
+   "scenes3/block-100-0.35-1000.json",
+   "scenes3/box3-100.json",
+   "scenes3/box3-1000.json",
+   "scenes3/box3-dense.json",
+   "scenes3/box3.json",
+   "scenes3/cant-10000-0.json",
+   "scenes3/floor3-ball.json",
+   "scenes3/floor3-tilt.json",
+   "scenes3/floor3.json",
+   "scenes3/press-1-0.1-1000.json",
+   "scenes3/press-100-0.03-0.json",
+   "scenes3/press-100-0.1-0.json",
+   "scenes3/sheet-100-0.1-3.0-0.1-0.json",
+   "scenes3/sheet-100-0.1-3.0-None-0.json",
+   "scenes3/sheet-10000-0.05-3.0-0.1-0.json",
+   "scenes3/tilt3-dense.json",
+   "scenes3/tilt3.json",
+   "scenes3/turn3-100.json",
+   "scenes3/turn3-1000.json",
+   "score3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a4b1b8a344753f22a74e0fbe821e7d885c09a8b3a4663e9977911a8c6e598465",
+   "seat_commit": "73b39b5200054c2e26468cb2bf1c2e46039fc132",
+   "committed": "2026-12-30T00:25:53+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
