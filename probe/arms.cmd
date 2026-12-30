@@ -1,0 +1,2 @@
+r9sca-n3-f-a	python -W ignore jm.py F gd m_F2_gd_1_0.05.json dt=0.05 && python -W ignore jm.py F gd m_F2_gd_1_0.025.json dt=0.025 && python -W ignore jm.py F gb m_F2_gb_1_0.05.json dt=0.05 && python -W ignore jm.py F gb m_F2_gb_1_0.025.json dt=0.025
+r9sca-n3-f-b	python -W ignore jm.py F tb m_F2_tb_1_0.05.json dt=0.05 && python -W ignore jm.py F tb m_F2_tb_1_0.025.json dt=0.025 && python -W ignore jm.py F sb m_F2_sb_1_0.05.json dt=0.05 && python -W ignore jm.py F sb m_F2_sb_1_0.025.json dt=0.025
