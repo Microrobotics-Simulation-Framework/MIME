@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-30T01:12:08+00:00, committed before the probe ran: diag probe r8cub-s, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8cub-s1": "python lin.py s1a.json round R=2.2 h=1,.8,.6666666667,.5 beta=0,25,443 n=4 nang=80 ; python lin.py s1b.json round R=2.2 h=.4 beta=0,25,443 n=4 nang=80 ; true",
+   "r8cub-s2": "timeout 155m python lin.py s2.json round R=2.2 h=.3333333333 beta=0,25,443 n=4 nang=80 ; true",
+   "r8cub-s3": "python lin.py s3a.json cube room=3.6,3.6,3.6 c=1.8,1.8,1.8 h=1,.8,.6666666667,.5 beta=0,25,443 n=4 ; python lin.py s3b.json cube room=3.6,3.6,3.6 c=1.8,1.8,1.8 h=.4 beta=0,25,443 n=4 ; true",
+   "r8cub-s4": "timeout 155m python lin.py s4.json cube room=3.6,3.6,3.6 c=1.8,1.8,1.8 h=.36 beta=0,25,443 n=4 ; true",
+   "r8cub-s5": "python lin.py s5a.json round h=.5 beta=0,25 n=4 nang=80 L=none ; python lin.py s5b.json round h=.5 beta=0,25 n=4 nang=80 reach=2 ; python lin.py s5c.json round h=.5 beta=0,25 n=4 nang=80 L=.125,.5 ; true"
+  },
+  "files": [
+   "axi.py",
+   "box3.py",
+   "cube3.py",
+   "dist.py",
+   "distq.py",
+   "exact.py",
+   "fast.py",
+   "lean.py",
+   "lin.py",
+   "quad.py",
+   "quick.py",
+   "ref3.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "scenes3.py",
+   "thrift.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "MKL_DISABLE_FAST_MM=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f63a05b5620bf513a2cd43f257b11863de9f0f1c31c4dcf638a4790b6bacd14d",
+   "seat_commit": "4513ae6337630fddae61205e6c8cbb44a494bbd7",
+   "committed": "2026-12-30T01:11:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
