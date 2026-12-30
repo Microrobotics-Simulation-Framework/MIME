@@ -1,0 +1,12 @@
+[
+ {
+  "path": "addmove.py",
+  "sha256_local": "36777a6be33b3d97c1a293bd8da571c2b194244dc1ad728d3b0af66c2b6ad2a3",
+  "sha256_copied": "36777a6be33b3d97c1a293bd8da571c2b194244dc1ad728d3b0af66c2b6ad2a3"
+ },
+ {
+  "path": "two.py",
+  "sha256_local": "a11c4c71f8bfdffa8223aa923de82fff4eaa979337f7ca640089af467c156523",
+  "sha256_copied": "a11c4c71f8bfdffa8223aa923de82fff4eaa979337f7ca640089af467c156523"
+ }
+]
