@@ -1,0 +1,12 @@
+small
+mid
+ell1
+plus1
+tee1
+ellj
+plusj
+teej
+j1
+j2
+block
+bar
