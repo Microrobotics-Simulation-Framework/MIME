@@ -1,0 +1,5 @@
+r9scb-11-n1	for s in disc1 disc2 neardisc ; do python glref.py sc/glide-$s.json FLAGSHIP dt=.0125 f=1.5 T=.7 ; python glref.py sc/glide-$s.json FLAGSHIP dt=.025 f=1.5 T=.7 ; done ; python glref.py sc/glide-disc1.json FLAGSHIP dt=.0125 f=1 T=.7 ; python glref.py sc/glide-neardisc.json FLAGSHIP dt=.0125 f=1 T=.7
+r9scb-11-n2	for s in box1 box2 ; do python glref.py sc/glide-$s.json FLAGSHIP dt=.0125 f=1.5 T=.7 ; python glref.py sc/glide-$s.json FLAGSHIP dt=.025 f=1.5 T=.7 ; done ; python glref.py sc/glide-box1.json FLAGSHIP dt=.0125 f=1 T=.7
+r9scb-11-n3	for s in nearbox ; do python glref.py sc/glide-$s.json FLAGSHIP dt=.0125 f=1.5 T=.7 ; python glref.py sc/glide-$s.json FLAGSHIP dt=.025 f=1.5 T=.7 ; done ; python glref.py sc/glide-nearbox.json FLAGSHIP dt=.0125 f=1 T=.7
+r9scb-11-n4	for s in disc1 disc2 neardisc ; do python glref.py sc/glide-$s.json HARD dt=.0125 f=1.5 T=.7 ; done ; python glref.py sc/glide-disc1.json HARD dt=.00625 f=1.5 T=.7
+r9scb-11-n5	python glref.py sc/glide-box1.json HARD dt=.0125 f=1.5 T=.7 ; python glref.py sc/glide-box2.json HARD dt=.0125 f=1.5 T=.7
