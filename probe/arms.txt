@@ -1,0 +1,12 @@
+tilt
+tiltb
+tiltg
+tiltng
+box
+ball1
+box1
+ball3p
+ball100
+box100
+turn100
+block
