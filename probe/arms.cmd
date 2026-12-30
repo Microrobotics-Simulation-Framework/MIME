@@ -1,0 +1,1 @@
+r8wrn-f0	python pool.py 3 'scene=f9650000-go rho=1000 T=0.5 dt=.05 m=2 at=0.4 br=h:.5;dt:.5/h:.5' 'scene=f9650004-go rho=1000 T=0.5 dt=.05 m=2 at=0.4 br=h:.5;dt:.5/h:.5' 'scene=f9650008-both rho=100 T=0.5 dt=.05 m=2 at=0.4 br=h:.5;dt:.5/h:.5' 'scene=f9650012-both rho=3000 T=0.8 dt=.05 m=2 at=0.7 br=h:.5;dt:.5/h:.5'
