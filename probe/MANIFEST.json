@@ -1,0 +1,242 @@
+[
+ {
+  "path": "bench.py",
+  "sha256_local": "86d33c03e17117f8775365c9b0dd131672c52e30d93dee0e4cf7bccc3c0088d2",
+  "sha256_copied": "86d33c03e17117f8775365c9b0dd131672c52e30d93dee0e4cf7bccc3c0088d2"
+ },
+ {
+  "path": "fem8.py",
+  "sha256_local": "6cc6615b80a469e13edca77fedd11244039733bef1154555927f06ab898b9538",
+  "sha256_copied": "6cc6615b80a469e13edca77fedd11244039733bef1154555927f06ab898b9538"
+ },
+ {
+  "path": "film8.py",
+  "sha256_local": "758a7debf9a4104c276416413e61b52e87fa2df87b10160c4a7db071253f220e",
+  "sha256_copied": "758a7debf9a4104c276416413e61b52e87fa2df87b10160c4a7db071253f220e"
+ },
+ {
+  "path": "latf.py",
+  "sha256_local": "ca00d31b7361d240c50eb854a53e65f211427179e397d328328b6597b133218a",
+  "sha256_copied": "ca00d31b7361d240c50eb854a53e65f211427179e397d328328b6597b133218a"
+ },
+ {
+  "path": "lean_yardstick.py",
+  "sha256_local": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4",
+  "sha256_copied": "0f28948d2bf607430b68575afce7263fb28b341cfee4175fb73d3484f2c427b4"
+ },
+ {
+  "path": "mk.py",
+  "sha256_local": "27fcef4de71b6ee2071f5b32050ea3edd2d043d1aa4c046761906cb23189b335",
+  "sha256_copied": "27fcef4de71b6ee2071f5b32050ea3edd2d043d1aa4c046761906cb23189b335"
+ },
+ {
+  "path": "ref8.py",
+  "sha256_local": "101789d08590f4e6bfa6b7355c3b4ea21de09dacc477c7bbd5d5b59ac103a122",
+  "sha256_copied": "101789d08590f4e6bfa6b7355c3b4ea21de09dacc477c7bbd5d5b59ac103a122"
+ },
+ {
+  "path": "refs/ball-100.npz",
+  "sha256_local": "ec47925ab9f387db51a55cb7208b0b1b0a25a958523e10e0e5c1e3ff16f8e45e",
+  "sha256_copied": "ec47925ab9f387db51a55cb7208b0b1b0a25a958523e10e0e5c1e3ff16f8e45e"
+ },
+ {
+  "path": "refs/ball-1000.npz",
+  "sha256_local": "662737397b88908be4df3e83d7be71e5d1d515c6d509548456cc37b9e5d3622f",
+  "sha256_copied": "662737397b88908be4df3e83d7be71e5d1d515c6d509548456cc37b9e5d3622f"
+ },
+ {
+  "path": "refs/ball.npz",
+  "sha256_local": "8a8b112600540aa4aec067c9e3346e580984b558af1d9d86a7fd5bf21d8f22ee",
+  "sha256_copied": "8a8b112600540aa4aec067c9e3346e580984b558af1d9d86a7fd5bf21d8f22ee"
+ },
+ {
+  "path": "refs/box-100.npz",
+  "sha256_local": "79a27374be341606d4371a3c78da3643c90f18e032bd31cb0e70905e59868bbb",
+  "sha256_copied": "79a27374be341606d4371a3c78da3643c90f18e032bd31cb0e70905e59868bbb"
+ },
+ {
+  "path": "refs/box-1000.npz",
+  "sha256_local": "451bcb542cae58397905d1561c6ae94551fd1cc9a588a21a1ad0bd347272e081",
+  "sha256_copied": "451bcb542cae58397905d1561c6ae94551fd1cc9a588a21a1ad0bd347272e081"
+ },
+ {
+  "path": "refs/box.npz",
+  "sha256_local": "b341fa0e42e3b867ab0cffbf514f24f57039530954536888d44a817f6a86b944",
+  "sha256_copied": "b341fa0e42e3b867ab0cffbf514f24f57039530954536888d44a817f6a86b944"
+ },
+ {
+  "path": "refs/flats-1e-3.npz",
+  "sha256_local": "7398e6d25ae20350e1791070856800717f06200a4c50dcc88ff4858411bfdef5",
+  "sha256_copied": "7398e6d25ae20350e1791070856800717f06200a4c50dcc88ff4858411bfdef5"
+ },
+ {
+  "path": "refs/floor-ball.npz",
+  "sha256_local": "89f62a52e408478c39cac9d17fab39b2112193591eedba8c75ab2c4b491eb23e",
+  "sha256_copied": "89f62a52e408478c39cac9d17fab39b2112193591eedba8c75ab2c4b491eb23e"
+ },
+ {
+  "path": "refs/floor-level.npz",
+  "sha256_local": "ff178c1f73d631d7e26ca3c5cbef70a2df121bb118efe6e7a583665c78ce4dec",
+  "sha256_copied": "ff178c1f73d631d7e26ca3c5cbef70a2df121bb118efe6e7a583665c78ce4dec"
+ },
+ {
+  "path": "refs/floor-soft.npz",
+  "sha256_local": "0b5209ffb1144bf51d909217a7fcc966bd62ac05e7c0f98bd86991c1ceaf9c28",
+  "sha256_copied": "0b5209ffb1144bf51d909217a7fcc966bd62ac05e7c0f98bd86991c1ceaf9c28"
+ },
+ {
+  "path": "refs/floor-tilt.npz",
+  "sha256_local": "cac2c3296b3e58d618e4c973f7253e6837cd6d17a0a4c9299768532fa2df5da8",
+  "sha256_copied": "cac2c3296b3e58d618e4c973f7253e6837cd6d17a0a4c9299768532fa2df5da8"
+ },
+ {
+  "path": "refs/pair.npz",
+  "sha256_local": "859762b7877986af3bd5b44f5c8d6d35f469ec71ef28781df1fbc2def6b0a5f2",
+  "sha256_copied": "859762b7877986af3bd5b44f5c8d6d35f469ec71ef28781df1fbc2def6b0a5f2"
+ },
+ {
+  "path": "refs/rounds-rigid-1e-5.npz",
+  "sha256_local": "d88e2feec2960e32d66ef5bf87cd1d3b38b54139e9e96a09ad125f550254c23a",
+  "sha256_copied": "d88e2feec2960e32d66ef5bf87cd1d3b38b54139e9e96a09ad125f550254c23a"
+ },
+ {
+  "path": "refs/sheet-100-.07.npz",
+  "sha256_local": "894035f6d1f742fe6461f845b8a61fc4bc0ddc695f1eb6b291279964b25dc573",
+  "sha256_copied": "894035f6d1f742fe6461f845b8a61fc4bc0ddc695f1eb6b291279964b25dc573"
+ },
+ {
+  "path": "refs/turn-100.npz",
+  "sha256_local": "29f03cc9bceb2ad8416c5b392adb2a79907a131fe71e054a746438ea76a393eb",
+  "sha256_copied": "29f03cc9bceb2ad8416c5b392adb2a79907a131fe71e054a746438ea76a393eb"
+ },
+ {
+  "path": "refs/turn-1000.npz",
+  "sha256_local": "dbbe2d49fd29feda0849e67e5241395432dc0ddab1878bc0e0566e59e5540924",
+  "sha256_copied": "dbbe2d49fd29feda0849e67e5241395432dc0ddab1878bc0e0566e59e5540924"
+ },
+ {
+  "path": "scene8.py",
+  "sha256_local": "d97707bfe2251f788877dcdcfc00f01c25c332f622524a2f8816008323a50c80",
+  "sha256_copied": "d97707bfe2251f788877dcdcfc00f01c25c332f622524a2f8816008323a50c80"
+ },
+ {
+  "path": "scenes/ball-100.json",
+  "sha256_local": "c5abc3f19927a1ba83a21dcdf16695040491fdd116f6d7cd74bb7e640733cf5b",
+  "sha256_copied": "c5abc3f19927a1ba83a21dcdf16695040491fdd116f6d7cd74bb7e640733cf5b"
+ },
+ {
+  "path": "scenes/ball-1000.json",
+  "sha256_local": "5713c8b65d854bfdb91553f5df515762c9b6bbc32fed309f2cf2701eb2a1d351",
+  "sha256_copied": "5713c8b65d854bfdb91553f5df515762c9b6bbc32fed309f2cf2701eb2a1d351"
+ },
+ {
+  "path": "scenes/ball.json",
+  "sha256_local": "5f28bf8bffbead88ec40b913b44ef2ee6898ce49f04a1f92d83c36f8c06451e9",
+  "sha256_copied": "5f28bf8bffbead88ec40b913b44ef2ee6898ce49f04a1f92d83c36f8c06451e9"
+ },
+ {
+  "path": "scenes/box-100.json",
+  "sha256_local": "5b28ae6b5de8d233d1d15cd27b26965dcc5e5bb7eba22692571fee1a75d619f8",
+  "sha256_copied": "5b28ae6b5de8d233d1d15cd27b26965dcc5e5bb7eba22692571fee1a75d619f8"
+ },
+ {
+  "path": "scenes/box-1000.json",
+  "sha256_local": "7ba456203245e5996f258d8d1c0c28bf2bd2cb26106ff74c22569a1ae8cf1a50",
+  "sha256_copied": "7ba456203245e5996f258d8d1c0c28bf2bd2cb26106ff74c22569a1ae8cf1a50"
+ },
+ {
+  "path": "scenes/box.json",
+  "sha256_local": "81a750802234986d0d0cb4352bf124db3c2d35e0eb8618bee41a38b2dfc99373",
+  "sha256_copied": "81a750802234986d0d0cb4352bf124db3c2d35e0eb8618bee41a38b2dfc99373"
+ },
+ {
+  "path": "scenes/flats-1e-3.json",
+  "sha256_local": "4948a46d3afbbc44d2420187457d97579b040861f3e0ed423474c00a4246fc84",
+  "sha256_copied": "4948a46d3afbbc44d2420187457d97579b040861f3e0ed423474c00a4246fc84"
+ },
+ {
+  "path": "scenes/floor-ball.json",
+  "sha256_local": "b0c05c86b2e26db72a168cdd307da943c4564c0e9d1ceaba839500a715d3bd12",
+  "sha256_copied": "b0c05c86b2e26db72a168cdd307da943c4564c0e9d1ceaba839500a715d3bd12"
+ },
+ {
+  "path": "scenes/floor-level.json",
+  "sha256_local": "4e22500202de7ccf0eec4fe9f69d1c117410cc5723c0b634942ae160700f1699",
+  "sha256_copied": "4e22500202de7ccf0eec4fe9f69d1c117410cc5723c0b634942ae160700f1699"
+ },
+ {
+  "path": "scenes/floor-soft.json",
+  "sha256_local": "3403decae2005a77a158bd0be9b911f068e87b49eb1e72cfc80ac5c33fa5bea9",
+  "sha256_copied": "3403decae2005a77a158bd0be9b911f068e87b49eb1e72cfc80ac5c33fa5bea9"
+ },
+ {
+  "path": "scenes/floor-tilt.json",
+  "sha256_local": "9ce43b7633094695c2c32ca76a8e048d60f17e08267b392face1e77237502146",
+  "sha256_copied": "9ce43b7633094695c2c32ca76a8e048d60f17e08267b392face1e77237502146"
+ },
+ {
+  "path": "scenes/old/ball-100.npz",
+  "sha256_local": "57dd734917e518df6434f0eb3f4c636c86d876eae5617ffdca5151de31adba3f",
+  "sha256_copied": "57dd734917e518df6434f0eb3f4c636c86d876eae5617ffdca5151de31adba3f"
+ },
+ {
+  "path": "scenes/old/ball-1000.npz",
+  "sha256_local": "d609d6033424146013bb2056fa55b526b4073bcd8545c343c17c98c5c6412883",
+  "sha256_copied": "d609d6033424146013bb2056fa55b526b4073bcd8545c343c17c98c5c6412883"
+ },
+ {
+  "path": "scenes/old/box-100.npz",
+  "sha256_local": "b1c0aedc89f13d357511f9abb1f7f483b646181b46927738b4a2decc4fdf5132",
+  "sha256_copied": "b1c0aedc89f13d357511f9abb1f7f483b646181b46927738b4a2decc4fdf5132"
+ },
+ {
+  "path": "scenes/old/box-1000.npz",
+  "sha256_local": "e31cc5a0593eeca5a4fedd44499de9fa26030696aa45c5e0276c7e3ca480bd3d",
+  "sha256_copied": "e31cc5a0593eeca5a4fedd44499de9fa26030696aa45c5e0276c7e3ca480bd3d"
+ },
+ {
+  "path": "scenes/old/turn-100.npz",
+  "sha256_local": "67a204a8faeef94ca50c81c8e647bddc51fbd5d49257ea5d2f8fc1de640b33c0",
+  "sha256_copied": "67a204a8faeef94ca50c81c8e647bddc51fbd5d49257ea5d2f8fc1de640b33c0"
+ },
+ {
+  "path": "scenes/old/turn-1000.npz",
+  "sha256_local": "599ae123340d555de50bfa8f1c08b071077543be69a902742a7a3c13bd8b7e71",
+  "sha256_copied": "599ae123340d555de50bfa8f1c08b071077543be69a902742a7a3c13bd8b7e71"
+ },
+ {
+  "path": "scenes/pair.json",
+  "sha256_local": "2c3e0b7b3939abaa469f046afcd871452a167c1ed67caca3563fbf8aecb4d38d",
+  "sha256_copied": "2c3e0b7b3939abaa469f046afcd871452a167c1ed67caca3563fbf8aecb4d38d"
+ },
+ {
+  "path": "scenes/rounds-rigid-1e-5.json",
+  "sha256_local": "36c51c8a7078e7aacbf88570bf0c2a1869dea7889aaa259c3107a78e63de5fd5",
+  "sha256_copied": "36c51c8a7078e7aacbf88570bf0c2a1869dea7889aaa259c3107a78e63de5fd5"
+ },
+ {
+  "path": "scenes/sheet-100-.07.json",
+  "sha256_local": "a2d89c7eb610b0cef1b2341b9df5669250da1e8930eb2ce03e0b565e662f3f86",
+  "sha256_copied": "a2d89c7eb610b0cef1b2341b9df5669250da1e8930eb2ce03e0b565e662f3f86"
+ },
+ {
+  "path": "scenes/turn-100.json",
+  "sha256_local": "0343455baac80eb4df5556c9a71433a31ac78fe288a72585277e104b30f2a0f9",
+  "sha256_copied": "0343455baac80eb4df5556c9a71433a31ac78fe288a72585277e104b30f2a0f9"
+ },
+ {
+  "path": "scenes/turn-1000.json",
+  "sha256_local": "c1dfac59677ec2af38384fd27d3f31afaf3e978f0bcc73fdba0ade14f88d392d",
+  "sha256_copied": "c1dfac59677ec2af38384fd27d3f31afaf3e978f0bcc73fdba0ade14f88d392d"
+ },
+ {
+  "path": "score8.py",
+  "sha256_local": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79",
+  "sha256_copied": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79"
+ },
+ {
+  "path": "strf.py",
+  "sha256_local": "eac3d2a887dbf5c37b1be554175468e0bf8ec6cfd7c53afd10d08527317f42fb",
+  "sha256_copied": "eac3d2a887dbf5c37b1be554175468e0bf8ec6cfd7c53afd10d08527317f42fb"
+ }
+]
