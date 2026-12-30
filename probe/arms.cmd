@@ -1,0 +1,1 @@
+r8rnd-t0	python ref3.py t0.npz scene=tinyturn start=soft rho=100 d=.03 g=1.2 hm=.3 dt=.008 T=.6 out=.05 shape=p50_3 rz=.5 && python ref3.py t1.npz scene=tinyturn start=soft rho=1000 d=.02 g=1.2 hm=.3 dt=.003 T=.6 out=.05 shape=p50_3 rz=.5
