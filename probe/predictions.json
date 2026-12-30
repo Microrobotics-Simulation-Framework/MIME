@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-30T01:40:07+00:00, committed before the probe ran: diag probe r8afr-5, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "chk",
+  "arms": {
+   "r8afr-k1": "python -W ignore a8.py .1 1e4 formold:1 formold:.5 form:1 form:.5",
+   "r8afr-k3": "python -W ignore a8.py .3 1e4 formold:1 formold:.5 form:1 form:.5",
+   "r8afr-k012": "python -W ignore a8.py .012 1e6 formold:1 form:1 form:.5",
+   "r8afr-k012b": "python -W ignore a8.py .012 1e8 form:1 form:.5",
+   "r8afr-k03": "python -W ignore a8.py .03 1e6 formold:1 form:1 form:.5",
+   "r8afr-k003": "python -W ignore a8.py .003 1e8 form:1 form:.5"
+  },
+  "files": [
+   "a8.py",
+   "fem8.py",
+   "film8.py",
+   "form.py",
+   "formold.py",
+   "gen8.py",
+   "judge.py",
+   "ref8.py",
+   "scene8.py",
+   "score8.py",
+   "tri.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4e8fec5805c1c443a823c9570fbca8fdaefba7caec456bacc1e3d1c34a5a5748",
+   "seat_commit": "d85f050f4af6b4279359f6ea12be18eeafd0c707",
+   "committed": "2026-12-30T01:40:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
