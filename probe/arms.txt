@@ -1,0 +1,8 @@
+lt1p
+ls1p
+lt1m
+ls1m
+lt2m
+ls2m
+lt1c
+lt2p
