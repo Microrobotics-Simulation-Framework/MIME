@@ -1,0 +1,12 @@
+[
+ {
+  "path": "release9.py",
+  "sha256_local": "18b096c045618ccc2a0161129b497e6a6126594ec4ff5317752c54393e7307f8",
+  "sha256_copied": "18b096c045618ccc2a0161129b497e6a6126594ec4ff5317752c54393e7307f8"
+ },
+ {
+  "path": "soft_scenes.py",
+  "sha256_local": "9e73a279e6e77ed0f69e7b6c8fd4063380a2a0f8e03ecfbf4e92343fe756d7e2",
+  "sha256_copied": "9e73a279e6e77ed0f69e7b6c8fd4063380a2a0f8e03ecfbf4e92343fe756d7e2"
+ }
+]
