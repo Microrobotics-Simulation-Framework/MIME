@@ -1,0 +1,17 @@
+[
+ {
+  "path": "go.py",
+  "sha256_local": "b448eccb9765f91f12d3a6f3fa8b38016427ab774a44dfa405b160f0f2f151f2",
+  "sha256_copied": "b448eccb9765f91f12d3a6f3fa8b38016427ab774a44dfa405b160f0f2f151f2"
+ },
+ {
+  "path": "multi.py",
+  "sha256_local": "3b0b830e32226c63631fc0a6670de7aeb45155ca86a54953b5714345e51c37aa",
+  "sha256_copied": "3b0b830e32226c63631fc0a6670de7aeb45155ca86a54953b5714345e51c37aa"
+ },
+ {
+  "path": "t0.py",
+  "sha256_local": "67f83c3ec34135cf5174e14f3cdca54a482e3bc72a094442249afb948933985f",
+  "sha256_copied": "67f83c3ec34135cf5174e14f3cdca54a482e3bc72a094442249afb948933985f"
+ }
+]
