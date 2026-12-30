@@ -1,0 +1,14 @@
+"""genlp.py: soft L and plus in 3-D, as boxes joined into one solid. python genlp.py -> scenes3/ell3.json, plus3.json"""
+import json, numpy as np
+from gen3s import rotm, body, part, scene, save, cross, E, Z
+def make(name, boxes, th, R, tips):
+    Q = rotm((0, 1, 0), th); c = np.array([4.15, 3., 3.05]); B = [body(n, 'box', R, c+Q@np.array(m, float), 0., h, Q=Q) for n, m, h in boxes]; V = sum(8*np.prod(b['half']) for b in B); m0 = sum(8*np.prod(b['half'])*np.array(b['c']) for b in B)/V; L = []
+    al = lambda f, M: [dict(on=b['name'], f0=(np.array(f, float)/V).tolist(), A=(np.array(M, float)/V).tolist(), c=m0.tolist()) for b in B]; loc = lambda M: Q@np.array(M, float)@Q.T
+    for i, v in enumerate('xyz'): L.append(dict(name='push_'+v, parts=al(E[i], Z)))
+    for i, v in enumerate('xyz'): L.append(dict(name='turn_'+v, parts=al([0]*3, cross(E[i]))))
+    L += [dict(name='stretch', parts=al([0]*3, loc(np.diag([1, 0, -1])))), dict(name='shear', parts=al([0]*3, loc([[0, 0, 1], [0, 0, 0], [1, 0, 0]])))]
+    for n, a in (('pinch', 2), ('twist', 1)): L.append(dict(name=n, parts=[part(B[k], Q[:, a]*w, box=b) for k, w, b in tips]+[part(B[0], -Q[:, a]*sum(w for _, w, _ in tips))]))
+    return scene(name, 'joined', B, L, 0., welds=[[0, k] for k in range(1, len(B))])
+D = .4; t = .55/3
+save(make('ell3', [('post', (-.55, 0, 0), (.25, D, .6)), ('foot', (.25, 0, -.4), (.55, D, .2))], .3, 100., [(1, 1., [(.55-2*t, -D, -.2), (.55, D, .2)])]))
+save(make('plus3', [('post', (0, 0, 0), (.2, D, .8)), ('right', (.5, 0, 0), (.3, D, .2)), ('left', (-.5, 0, 0), (.3, D, .2))], .4, 100., [(1, .5, [(.1, -D, -.2), (.3, D, .2)]), (2, .5, [(-.3, -D, -.2), (-.1, D, .2)])]))
