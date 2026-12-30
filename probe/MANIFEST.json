@@ -1,0 +1,37 @@
+[
+ {
+  "path": "lib7.py",
+  "sha256_local": "1826bb798de2116cf5d3f9e6d515b1f922a3bdaa2f3de66ab956bde41e1358c2",
+  "sha256_copied": "1826bb798de2116cf5d3f9e6d515b1f922a3bdaa2f3de66ab956bde41e1358c2"
+ },
+ {
+  "path": "one.py",
+  "sha256_local": "d7b52ad51290925e1c545fb8ba23e70a331520dfe59b31807afb76966708a6c8",
+  "sha256_copied": "d7b52ad51290925e1c545fb8ba23e70a331520dfe59b31807afb76966708a6c8"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "8f649c0d7915bd350db9b3686dafe3955c08572a288622c373ee95f115c1ee1b",
+  "sha256_copied": "8f649c0d7915bd350db9b3686dafe3955c08572a288622c373ee95f115c1ee1b"
+ },
+ {
+  "path": "truthlib/core.py",
+  "sha256_local": "ebf3814c140fe8c9e9ac0b6db15aa74a66c53e90bb56de5fc26e690e738e9bea",
+  "sha256_copied": "ebf3814c140fe8c9e9ac0b6db15aa74a66c53e90bb56de5fc26e690e738e9bea"
+ },
+ {
+  "path": "truthlib/film.py",
+  "sha256_local": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06",
+  "sha256_copied": "c57ab5a69592a1c9e7a82f3787c38da83599e214cc1aaf3eba95137a72ecfa06"
+ },
+ {
+  "path": "truthlib/shapes.py",
+  "sha256_local": "7839a6426b28e0eff3ad389bbbd2beaf0aaafba73efc4c6e1efe7ec1e1c70d61",
+  "sha256_copied": "7839a6426b28e0eff3ad389bbbd2beaf0aaafba73efc4c6e1efe7ec1e1c70d61"
+ },
+ {
+  "path": "truthlib/truth.py",
+  "sha256_local": "474cc0f4fb49f42b2901f11fa483d1e577f75e726165661ed33a007934cafd37",
+  "sha256_copied": "474cc0f4fb49f42b2901f11fa483d1e577f75e726165661ed33a007934cafd37"
+ }
+]
