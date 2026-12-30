@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-30T06:13:38+00:00, committed before the probe ran: diag probe r8trn-a, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8trn-rod-c": "python one.py rod_1_0.json half=1.2,.3,.3 c=2.1,2.07,1.9 rho=1 turn=0 more=1 && python one.py rod_1_.4.json half=1.2,.3,.3 c=2.1,2.07,1.9 rho=1 turn=.4 more=1 && python one.py rod_100_0.json half=1.2,.3,.3 c=2.1,2.07,1.9 rho=100 turn=0 more=1 && python one.py rod_100_.4.json half=1.2,.3,.3 c=2.1,2.07,1.9 rho=100 turn=.4 more=1 && python one.py rod_1000_0.json half=1.2,.3,.3 c=2.1,2.07,1.9 rho=1000 turn=0 more=1 && python one.py rod_1000_.4.json half=1.2,.3,.3 c=2.1,2.07,1.9 rho=1000 turn=.4 more=1",
+   "r8trn-plate-c": "python one.py plate_1_0.json half=1,.8,.1 c=2.1,2.07,1.9 rho=1 turn=0 more=1 && python one.py plate_1_.4.json half=1,.8,.1 c=2.1,2.07,1.9 rho=1 turn=.4 more=1 && python one.py plate_100_0.json half=1,.8,.1 c=2.1,2.07,1.9 rho=100 turn=0 more=1 && python one.py plate_100_.4.json half=1,.8,.1 c=2.1,2.07,1.9 rho=100 turn=.4 more=1 && python one.py plate_1000_0.json half=1,.8,.1 c=2.1,2.07,1.9 rho=1000 turn=0 more=1 && python one.py plate_1000_.4.json half=1,.8,.1 c=2.1,2.07,1.9 rho=1000 turn=.4 more=1",
+   "r8trn-box-c": "python one.py box_1_0.json half=1,.8,.6 rho=1 turn=0 more=1 && python one.py box_1_.4.json half=1,.8,.6 rho=1 turn=.4 more=1 && python one.py box_100_0.json half=1,.8,.6 rho=100 turn=0 more=1 && python one.py box_100_.4.json half=1,.8,.6 rho=100 turn=.4 more=1 && python one.py box_1000_0.json half=1,.8,.6 rho=1000 turn=0 more=1 && python one.py box_1000_.4.json half=1,.8,.6 rho=1000 turn=.4 more=1",
+   "r8trn-floor-c": "python one.py floor_1_0.json half=1,.8,.6 c=1.9,2.07,.7 rho=1 turn=0 more=1 && python one.py floor_1_.4.json half=1,.8,.6 c=1.9,2.07,.7 rho=1 turn=.4 more=1 && python one.py floor_100_0.json half=1,.8,.6 c=1.9,2.07,.7 rho=100 turn=0 more=1 && python one.py floor_100_.4.json half=1,.8,.6 c=1.9,2.07,.7 rho=100 turn=.4 more=1 && python one.py floor_1000_0.json half=1,.8,.6 c=1.9,2.07,.7 rho=1000 turn=0 more=1 && python one.py floor_1000_.4.json half=1,.8,.6 c=1.9,2.07,.7 rho=1000 turn=.4 more=1",
+   "r8trn-ball-c": "python one.py ball_100_0.json body=ball half=1,1,1 room=round c=3,3.05,2.9 rho=100 turn=0 more=0 && python one.py ball_100_seed1.json body=ball half=1,1,1 room=round c=3,3.05,2.9 rho=100 turn=seed1 more=0 && python one.py ball_100_half.json body=ball half=1,1,1 room=round c=3,3.05,2.9 rho=100 turn=half more=0",
+   "r8trn-rod-h": "python one.py rod_100_half.json half=1.2,.3,.3 c=2.1,2.07,1.9 rho=100 turn=half more=1",
+   "r8trn-plate-h": "python one.py plate_100_half.json half=1,.8,.1 c=2.1,2.07,1.9 rho=100 turn=half more=1",
+   "r8trn-floor-h": "python one.py floor_100_half.json half=1,.8,.6 c=1.9,2.07,.7 rho=100 turn=half more=1"
+  },
+  "files": [
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lattice.py",
+   "lean.py",
+   "mine.py",
+   "one.py",
+   "prism.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "shapes3.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "77e9ad2fe0b4b205ba3ba504d6304606516db7f24b7fe708382e499abeb07dce",
+   "seat_commit": "66577cd828552e723a98ba94624aad8c0253246b",
+   "committed": "2026-12-30T06:06:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
