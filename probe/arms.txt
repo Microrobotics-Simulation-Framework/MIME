@@ -1,0 +1,15 @@
+sheetw
+sheeth
+sheet2w
+sheet2h
+roundw
+roundh
+round2w
+slotw
+slot2w
+laww
+lawh
+sqw
+sqh
+jow
+joh

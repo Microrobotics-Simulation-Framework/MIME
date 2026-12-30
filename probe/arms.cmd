@@ -1,0 +1,15 @@
+sheetw	python -W ignore sc.py sheet,sheet-dense,swim cell=1  out=out.jsonl
+sheeth	python -W ignore sc.py sheet,sheet-dense,swim cell=.5  out=out.jsonl
+sheet2w	python -W ignore sc.py swim-thin,hairpin,hairpin-stiff cell=1  out=out.jsonl
+sheet2h	python -W ignore sc.py swim-thin,hairpin,hairpin-stiff cell=.5  out=out.jsonl
+roundw	python -W ignore sc.py round,notch cell=1  out=out.jsonl
+roundh	python -W ignore sc.py round,notch cell=.5  out=out.jsonl
+round2w	python -W ignore sc.py round-thin cell=1  out=out.jsonl
+slotw	python -W ignore sc.py slot cell=1  out=out.jsonl
+slot2w	python -W ignore sc.py slot-thin cell=1  out=out.jsonl
+laww	python -W ignore sc.py law-fibre,law-pores,law-skin cell=1  out=out.jsonl
+lawh	python -W ignore sc.py law-fibre,law-pores,law-skin cell=.5  out=out.jsonl
+sqw	python -W ignore sc.py squeeze-soft,squeeze-mid,squeeze-halves cell=1  out=out.jsonl
+sqh	python -W ignore sc.py squeeze-soft,squeeze-mid,squeeze-halves cell=.5  out=out.jsonl
+jow	python -W ignore sc.py joined,joined-dense cell=1  out=out.jsonl
+joh	python -W ignore sc.py joined,joined-dense cell=.5  out=out.jsonl
