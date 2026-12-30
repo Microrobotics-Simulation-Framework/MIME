@@ -1,0 +1,31 @@
+"""own.py SCENE t=.. a=flag|0 f=1: the judge's own small check. One step from rest, bodies in a room, all forces for unit motions. Taylor-Hood triangles (speed quadratic, pressure linear and continuous), direct solve, own mesh; energies give the matrix"""
+import sys, json, os, time, numpy as np, scipy.sparse as sp, triangle, sc
+from oj import place
+def solve(A, B):
+    try: import pypardiso; p = pypardiso.PyPardisoSolver(mtype=11); x = p.solve(A.tocsr(), np.asfortranarray(B)); x = x + p.solve(A.tocsr(), np.asfortranarray(B - A @ x)); p.free_memory(everything=True); return x
+    except ImportError: from scipy.sparse.linalg import splu; return splu(A.tocsc()).solve(B)
+def run(d, q, a, f=1., skin=.02):
+    B = d['bodies']; n = len(B); W, H = d['room']; V, S, K, hol = [], [], [], []; room = np.array([[0, 0], [W, 0], [W, H], [0, H]], float)
+    def away(x, i): return np.min([x[:, 0], W - x[:, 0], x[:, 1], H - x[:, 1]] + [np.hypot(*(x - q[j, :2]).T) - B[j]['R'] for j in range(n) if j != i], 0)
+    def size(x): D = np.sort(np.stack([np.minimum(np.minimum(x[:, 0], W - x[:, 0]), np.minimum(x[:, 1], H - x[:, 1]))] + [abs(np.hypot(*(x - q[j, :2]).T) - B[j]['R']) for j in range(n)], 1), 1); return f * np.minimum(.35, np.minimum(skin + .3 * D[:, 0], .4 * (D[:, 0] + D[:, 1])))
+    m = 0
+    for i, b in enumerate(B):
+        th = np.linspace(0, 2 * np.pi, 40001); p = q[i, :2] + b['R'] * np.stack([np.cos(th), np.sin(th)], 1); h = np.minimum(size(p), np.sqrt(.002 * b['R'] * away(p, i))); G = np.r_[0, np.cumsum(b['R'] * np.diff(th) * (1 / h[1:] + 1 / h[:-1]) / 2)]; k = int(np.ceil(G[-1])); t = np.interp(np.arange(k) * G[-1] / k, G, th); e = np.diff(np.r_[t, t[0] + 2 * np.pi]); r = b['R'] * (1 + (e**2 + np.roll(e, 1)**2) / 24); V.append(q[i, :2] + r[:, None] * np.stack([np.cos(t), np.sin(t)], 1)); S.append(m + np.stack([np.arange(k), (np.arange(k) + 1) % k], 1)); K.append(np.full(k, i + 2)); hol.append(q[i, :2]); m += k
+    s = []; 
+    for u, v in zip(room, np.roll(room, -1, 0)): k = int(np.ceil(np.hypot(*(v - u)) / (f * 2 * skin))); s.append(u + (v - u) * (np.arange(k) / k)[:, None])
+    s = np.concatenate(s); k = len(s); V.append(s); S.append(m + np.stack([np.arange(k), (np.arange(k) + 1) % k], 1)); K.append(np.full(k, 1)); T = dict(vertices=np.concatenate(V), segments=np.concatenate(S), segment_markers=np.concatenate(K)[:, None], holes=np.array(hol)); T = triangle.triangulate(T, 'pq30YQ')
+    for _ in range(30):
+        X, t = T['vertices'], T['triangles']; c = X[t]; ar = .5 * abs((c[:, 1, 0] - c[:, 0, 0]) * (c[:, 2, 1] - c[:, 0, 1]) - (c[:, 1, 1] - c[:, 0, 1]) * (c[:, 2, 0] - c[:, 0, 0])); w = .6 * size(c.mean(1))**2
+        if (ar < 1.05 * w).all(): break
+        T['triangle_max_area'] = np.maximum(w, ar / 6)[:, None]; T = triangle.triangulate({k: T[k] for k in ('vertices', 'triangles', 'segments', 'segment_markers', 'triangle_max_area')} | {'holes': np.array(hol)}, 'rpq30YaQ')
+    X, t = T['vertices'], T['triangles'].astype(np.int64); nv = len(X); E = np.sort(np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]), 1); u, inv, cnt = np.unique(E[:, 0] * nv + E[:, 1], return_inverse=True, return_counts=True); ne = len(u); G = np.concatenate([t, nv + inv.reshape(3, -1).T], 1); N = nv + ne; Y = np.concatenate([X, (X[u // nv] + X[u % nv]) / 2]); ed = np.flatnonzero(cnt == 1); on = np.unique(np.r_[u[ed] // nv, u[ed] % nv, nv + ed]); D = np.stack([np.hypot(*(Y[on] - q[j, :2]).T) - B[j]['R'] for j in range(n)], 1); own = np.where(D.min(1) < 1e-3 * np.maximum(1, 0) , D.argmin(1), -1); wl = np.minimum(np.minimum(Y[on, 0], W - Y[on, 0]), np.minimum(Y[on, 1], H - Y[on, 1])) < 1e-9; own[wl] = -1; assert ((own >= 0) | wl).all()
+    c = X[t]; J = np.stack([c[:, 1] - c[:, 0], c[:, 2] - c[:, 0]], 2); det = abs(np.linalg.det(J)); Ji = np.linalg.inv(J); g_, w_ = np.polynomial.legendre.leggauss(4); g_, w_ = (g_ + 1) / 2, w_ / 2; r, s_ = np.meshgrid(g_, g_, indexing='ij'); w = (np.outer(w_, w_) * (1 - r)).ravel(); r, s_ = r.ravel(), (s_ * (1 - r)).ravel(); l = np.stack([1 - r - s_, r, s_], 1); dl = np.array([[-1, -1], [1, 0], [0, 1.]])
+    P = np.concatenate([l * (2 * l - 1), 4 * l[:, [0, 1, 2]] * l[:, [1, 2, 0]]], 1); dP = np.concatenate([(4 * l - 1)[:, :, None] * dl[None], 4 * (l[:, [0, 1, 2], None] * dl[[1, 2, 0]][None] + l[:, [1, 2, 0], None] * dl[[0, 1, 2]][None])], 1); g = np.einsum('qia,eab->eqib', dP, Ji); wt = w[None] * det[:, None]
+    Kxx, Kxy, Kyy = [np.einsum('eq,eqi,eqj->eij', wt, g[..., a_], g[..., b_]) for a_, b_ in ((0, 0), (0, 1), (1, 1))]; M = np.einsum('eq,qi,qj->eij', wt, P, P); bx, by = [np.einsum('eq,qi,eqj->eij', wt, l, g[..., a_]) for a_ in (0, 1)]; co = lambda e, I, Jj, sh: sp.csr_matrix((e.ravel(), (np.repeat(I, Jj.shape[1], 1).ravel(), np.tile(Jj, (1, I.shape[1])).ravel())), sh)
+    A = sp.bmat([[co(2 * Kxx + Kyy + a * M, G, G, (N, N)), co(Kxy.transpose(0, 2, 1), G, G, (N, N))], [co(Kxy, G, G, (N, N)), co(Kxx + 2 * Kyy + a * M, G, G, (N, N))]]).tocsr(); Bm = sp.bmat([[co(bx, t, G, (nv, N)), co(by, t, G, (nv, N))]]).tocsr(); U = np.zeros((2 * N, 3 * n))
+    for i in range(n): k = on[own == i]; y = Y[k] - q[i, :2]; U[k, 3 * i] = 1; U[k + N, 3 * i + 1] = 1; U[k, 3 * i + 2] = -y[:, 1]; U[k + N, 3 * i + 2] = y[:, 0]
+    fr = np.setdiff1d(np.arange(2 * N), np.r_[on, on + N]); Bf = Bm[1:]; Z = sp.bmat([[A[fr][:, fr], Bf[:, fr].T], [Bf[:, fr], None]]).tocsr(); Z = Z + sp.csr_matrix((np.full(Z.shape[0], 1e-300), (np.arange(Z.shape[0]),) * 2), Z.shape); x = solve(Z, -np.concatenate([A[fr] @ U, Bf @ U])); U[fr] = x[:len(fr)]; return U.T @ (A @ U), 2 * len(fr) // 2 + nv
+if __name__ == '__main__':
+    o = dict(v.split('=') for v in sys.argv[2:]); d = sc.load(sys.argv[1]); a = d['rho'] / .05 if o.get('a', 'flag') == 'flag' else float(o['a']); os.makedirs('out', exist_ok=True); out = []
+    for v in o.get('t', '.525').split(','):
+        for g in o.get('gap', '0').split(','): t0 = time.time(); J, n = run(d, place(d, float(v), float(g)), a, float(o.get('f', 1)), float(o.get('skin', .02))); out.append(dict(t=float(v), gap=float(g), J=J.tolist(), n=n)); json.dump(out, open('out/own-%s.json' % '-'.join(sys.argv[1:]).replace('=', ''), 'w')); print('own', sys.argv[1], v, g, 'n', n, 'diag', np.diag(J).round(5).tolist(), 'sec %.0f' % (time.time() - t0), flush=True)
