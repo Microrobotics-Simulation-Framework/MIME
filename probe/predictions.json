@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-30T14:06:17+00:00, committed before the probe ran: diag probe r9sft-t, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "rA": "python -W ignore truth9s.py release release_A.json k=3 hout=.5 hface=.12 hedge=.03 dt=.0125 pts=pts1.npy",
+   "rB": "python -W ignore truth9s.py release release_B.json k=4 hout=.4 hface=.1 hedge=.015 dt=.00625 pts=pts1.npy",
+   "dB": "python -W ignore truth9s.py dense dense_B.json k=4 hout=.4 hface=.12 hedge=.015 dt=.00625 pts=pts1.npy",
+   "hA": "python -W ignore truth9s.py hard hard_A.json k=3 hout=.4 hface=.06 hedge=.015 dt=.0125 pts=pts1.npy",
+   "hB": "python -W ignore truth9s.py hard hard_B.json k=4 hout=.4 hface=.05 hedge=.01 dt=.00625 pts=pts1.npy"
+  },
+  "files": [
+   "pts1.npy",
+   "soft_scenes.py",
+   "truth9s.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "06d33143619ef3f45b76b9f7588f07c2caafbf109a8582b5596a026d4c947d63",
+   "seat_commit": "ae176b88492ba36f9e442f8b47c78c1842f5371d",
+   "committed": "2026-12-30T14:06:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
