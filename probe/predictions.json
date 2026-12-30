@@ -1,0 +1,59 @@
+{
+ "written": "2026-12-30T17:56:05+00:00, committed before the probe ran: diag probe r9ga2-13, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9ga2-v1": "B0=.42 python t6.py F3s 48 8 .5 .05 dgb 100 4,12,8",
+   "r9ga2-v2": "TH=1e-6 python t6.py F3s 48 8 .5 .05 dgb 100 4,12,8",
+   "r9ga2-v3": "python check.py march .05"
+  },
+  "files": [
+   "check.py",
+   "form.py",
+   "g2.py",
+   "t2.py",
+   "t6.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "abd0d829f710fbdfe8aedce5bebea5c49efdb2b788aded227bdd055f530ee0e9",
+   "seat_commit": "5731e86a80251bee869c200ee9d98c5c662bbc1b",
+   "committed": "2026-12-30T17:56:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
