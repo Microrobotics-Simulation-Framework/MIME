@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-30T01:19:41+00:00, committed before the probe ran: diag probe r8wrn-e1, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubf",
+  "arms": {
+   "r8wrn-e1": "python pool.py 3 'scene=rnd_r0_st rho=1000 m=4 T=.5 at=.3,.4 dt=.05 br=h:.5;dt:.5/h:.5/dt:.5' 'scene=rnd_r100_st rho=1000 m=4 T=.5 at=.3,.4 dt=.05 br=h:.5;dt:.5/h:.5/dt:.5' 'scene=rnd_s8_st rho=1000 m=4 T=.5 at=.3,.4 dt=.05 br=h:.5;dt:.5/h:.5/dt:.5' 'scene=rnd_r25_st rho=1000 m=4 T=.5 at=.3,.4 dt=.05 br=h:.5;dt:.5/h:.5/dt:.5' 'scene=rnd_s4_st rho=1000 m=4 T=.5 at=.3,.4 dt=.05 br=h:.5;dt:.5/h:.5/dt:.5' 'scene=rnd_r50_st rho=1000 m=4 T=.5 at=.3,.4 dt=.05 br=h:.5;dt:.5/h:.5/dt:.5' 'scene=rnd_r12_st rho=1000 m=4 T=.5 at=.3,.4 dt=.05 br=h:.5;dt:.5/h:.5/dt:.5'"
+  },
+  "files": [
+   "leanb.py",
+   "pool.py",
+   "pull.py",
+   "scenes.py",
+   "shp.py",
+   "wrn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "02d97f9bb430763c1ca01239f84723b53affa23ece9e68cfc26854cb1dd81324",
+   "seat_commit": "6abf5501d069688baded9e4bf80baa304caa1186",
+   "committed": "2026-12-30T01:19:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
