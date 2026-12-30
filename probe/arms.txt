@@ -1,0 +1,7 @@
+sell32
+splus16
+splusj8
+splusj16
+sellj
+s14
+s16
