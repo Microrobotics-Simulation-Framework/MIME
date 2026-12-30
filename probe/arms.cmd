@@ -1,0 +1,1 @@
+r9scb-31-a	mkdir -p out ; for s in glide-disc1 glide-box1 glide-nearbox ; do for d in .05 .025 ; do python fit/fmref.py $s out/coarse-$s-$d.json dt=$d twin=2 g_lay=.05 g_laywall=.1 g_hc=.005 side=.03 ; done ; done ; for s in m-pair m-nip ; do python fit/fmref.py $s out/coarse-$s-.05.json dt=.05 twin=2 g_lay=.05 g_laywall=.1 g_hc=.005 side=.02 ; done
