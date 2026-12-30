@@ -1,0 +1,10 @@
+b6	python -W ignore sc.py swim-thin cell=1/.5 c=1 stop=0 out=out.jsonl
+b7	python -W ignore sc.py hairpin,hairpin-stiff cell=1/.5 c=1 stop=0 out=out.jsonl
+b8	python -W ignore sc.py round,notch cell=1/.5 c=1 stop=0 out=out.jsonl
+b9	python -W ignore sc.py law-fibre,law-pores,law-skin,squeeze-soft,squeeze-mid,squeeze-halves,law-1,slot-1 cell=1/.5 c=1 stop=0 out=out.jsonl
+b10	python -W ignore sc.py joined,joined-dense cell=1/.5 c=1 stop=0 out=out.jsonl
+b11	python -W ignore sc.py three,three-soft cell=1/.5 c=1 stop=0 out=out.jsonl
+b12	python -W ignore sc.py post,flats-1e-4 cell=1/.5 c=1 stop=0 out=out.jsonl
+b13	python -W ignore sc.py slot cell=1/.5 c=1 stop=0 out=out.jsonl
+b14	python -W ignore sc.py round-thin cell=1/.5 c=1 stop=0 out=out.jsonl
+b15	python -W ignore sc.py slot-thin cell=1 c=1 stop=0 out=out.jsonl
