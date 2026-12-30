@@ -1,0 +1,27 @@
+[
+ {
+  "path": "mine.py",
+  "sha256_local": "46286f52a131ece42ea183dbf967a4cdad95d232f9a0e58dab365955295577a0",
+  "sha256_copied": "46286f52a131ece42ea183dbf967a4cdad95d232f9a0e58dab365955295577a0"
+ },
+ {
+  "path": "prism.py",
+  "sha256_local": "9ae6b10476d8dd9418a24411a1a18f134692eee2600612d27400f07697f7f976",
+  "sha256_copied": "9ae6b10476d8dd9418a24411a1a18f134692eee2600612d27400f07697f7f976"
+ },
+ {
+  "path": "ref3.py",
+  "sha256_local": "fa6c8acbdf97972e807df92a73cc13f21bdbcf15c16baa124c5fb7ebddaf9fdf",
+  "sha256_copied": "fa6c8acbdf97972e807df92a73cc13f21bdbcf15c16baa124c5fb7ebddaf9fdf"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "ff45ef6b3cfc17c8d1bd58aa841606ee6fb087f45147c10d7650499493d086c7",
+  "sha256_copied": "ff45ef6b3cfc17c8d1bd58aa841606ee6fb087f45147c10d7650499493d086c7"
+ },
+ {
+  "path": "scenes3.py",
+  "sha256_local": "2bd28835793bc8d2fdc0e1165ab165396bd4072b3bac3be45563134c6818df3b",
+  "sha256_copied": "2bd28835793bc8d2fdc0e1165ab165396bd4072b3bac3be45563134c6818df3b"
+ }
+]

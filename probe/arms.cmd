@@ -1,0 +1,2 @@
+r8trn-uApq	python ref3.py trnA_1000_p.npz scene=trnA start=soft rho=1000 d=0.0133 g=1.16 hm=0.24 dt=0.00125 T=.5 out=.025 && python ref3.py trnA_1000_q.npz scene=trnA start=soft rho=1000 d=0.0095 g=1.12 hm=0.2 dt=0.00078125 T=.5 out=.025
+r8trn-uBpq	python ref3.py trnB_1000_p.npz scene=trnB start=soft rho=1000 d=0.0133 g=1.16 hm=0.24 dt=0.00125 T=.5 out=.025 && python ref3.py trnB_1000_q.npz scene=trnB start=soft rho=1000 d=0.0095 g=1.12 hm=0.2 dt=0.00078125 T=.5 out=.025
