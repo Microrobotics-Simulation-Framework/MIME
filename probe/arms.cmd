@@ -1,0 +1,14 @@
+a00	python -W ignore score8.py joi8.py scenes/ball.json scenes/ball-soft.json scenes/box-tilt.json scenes/block-soft.json scenes/floor-level.json out=res.jsonl
+a01	python -W ignore score8.py joi8.py scenes/floor-soft.json scenes/floor-tilt.json scenes/floor-ball.json scenes/pair.json out=res.jsonl
+a02	python -W ignore score8.py joi8.py scenes/box-100.json scenes/turn-100.json scenes/ball-100.json out=res.jsonl
+a03	python -W ignore score8.py joi8.py scenes/sheet.json scenes/sheet-dense.json out=res.jsonl
+a04	python -W ignore score8.py joi8.py scenes/hairpin.json scenes/hairpin-stiff.json out=res.jsonl
+a05	python -W ignore score8.py joi8.py scenes/swim.json scenes/swim-thin.json out=res.jsonl
+a06	python -W ignore score8.py joi8.py scenes/slot.json scenes/round.json scenes/notch.json out=res.jsonl
+a07	python -W ignore score8.py joi8.py scenes/round-thin.json scenes/joined.json scenes/joined-dense.json out=res.jsonl
+a08	python -W ignore score8.py joi8.py scenes/law-fibre.json scenes/law-pores.json scenes/law-skin.json out=res.jsonl
+a09	python -W ignore score8.py joi8.py scenes/rounds-1e-2.json scenes/rounds-1e-4.json scenes/rounds-1e-5.json out=res.jsonl
+a10	python -W ignore score8.py joi8.py scenes/flats-1e-3.json scenes/post.json out=res.jsonl
+a11	python -W ignore score8.py joi8.py scenes/three.json scenes/three-soft.json scenes/corners.json out=res.jsonl
+a12	python -W ignore score8.py joi8.py scenes/end.json scenes/rounds3.json out=res.jsonl
+a13	python -W ignore score8.py joi8.py scenes/squeeze-halves.json scenes/squeeze-mid.json scenes/squeeze-soft.json out=res.jsonl
