@@ -1,0 +1,97 @@
+[
+ {
+  "path": "est.py",
+  "sha256_local": "911c7a9cace5334726a557f5c025ca89cd3e8866b0ae34cc652ee18ee38f1985",
+  "sha256_copied": "911c7a9cace5334726a557f5c025ca89cd3e8866b0ae34cc652ee18ee38f1985"
+ },
+ {
+  "path": "form1b.py",
+  "sha256_local": "488fe155ad4a3c82766c442446693e6d0e515016338f2f2bd79600aa2350b87f",
+  "sha256_copied": "488fe155ad4a3c82766c442446693e6d0e515016338f2f2bd79600aa2350b87f"
+ },
+ {
+  "path": "refs/inner-ell.npz",
+  "sha256_local": "ce79edaacd4960f455f21ce59fa8f1acc595d179d23ade3571af6f480e54bb35",
+  "sha256_copied": "ce79edaacd4960f455f21ce59fa8f1acc595d179d23ade3571af6f480e54bb35"
+ },
+ {
+  "path": "refs/inner-plus.npz",
+  "sha256_local": "479057b2fe956ae2af34dc4f56031aa649e989e936635cd455dd3925db5ae344",
+  "sha256_copied": "479057b2fe956ae2af34dc4f56031aa649e989e936635cd455dd3925db5ae344"
+ },
+ {
+  "path": "refs/joined-14832.npz",
+  "sha256_local": "a6fcce297eeb8208a60648fcc43aad6f3e9e18aeda1fab1128058a60614bb6bd",
+  "sha256_copied": "a6fcce297eeb8208a60648fcc43aad6f3e9e18aeda1fab1128058a60614bb6bd"
+ },
+ {
+  "path": "refs/plus-a.npz",
+  "sha256_local": "9fa58032eaebe29ed065346cb0203dff017c2ead77ecf071dc0f4712bd922d43",
+  "sha256_copied": "9fa58032eaebe29ed065346cb0203dff017c2ead77ecf071dc0f4712bd922d43"
+ },
+ {
+  "path": "refs/round-13660.npz",
+  "sha256_local": "7ad39519ea2582e23f58a54cd0b0fdbd85dad31ec4fd88b1f72d722ce623cc62",
+  "sha256_copied": "7ad39519ea2582e23f58a54cd0b0fdbd85dad31ec4fd88b1f72d722ce623cc62"
+ },
+ {
+  "path": "refs/slot-22748.npz",
+  "sha256_local": "8bc432300e598eee2c2ccf4b6420bda3b363ce0ded1ceef4290644e0a6d64ee7",
+  "sha256_copied": "8bc432300e598eee2c2ccf4b6420bda3b363ce0ded1ceef4290644e0a6d64ee7"
+ },
+ {
+  "path": "refs/squeeze-58780.npz",
+  "sha256_local": "c7e42552a03d81ae8332128213cbd253d326c05d25b3ab27ef4cd59f625d76a2",
+  "sha256_copied": "c7e42552a03d81ae8332128213cbd253d326c05d25b3ab27ef4cd59f625d76a2"
+ },
+ {
+  "path": "scene8.py",
+  "sha256_local": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a",
+  "sha256_copied": "a0d3d51e691ab52fbe28977d90e0e41c3f30e2ed0560e48bbfd705d67e81ea2a"
+ },
+ {
+  "path": "scenes/inner-ell.json",
+  "sha256_local": "4c444ea6ea784cc24d6af91e9bebbda5507a16b22a95d989a7a987429220d4df",
+  "sha256_copied": "4c444ea6ea784cc24d6af91e9bebbda5507a16b22a95d989a7a987429220d4df"
+ },
+ {
+  "path": "scenes/inner-plus.json",
+  "sha256_local": "10f0ce513081e2239388ea6fb01994efc1de6cb9a5dd26da85321edb75cb69f4",
+  "sha256_copied": "10f0ce513081e2239388ea6fb01994efc1de6cb9a5dd26da85321edb75cb69f4"
+ },
+ {
+  "path": "scenes/joined-14832.json",
+  "sha256_local": "0350a73ffa0a7e1046d587578e84541f55ee275b6fffeffcdb1dd320fd58eb01",
+  "sha256_copied": "0350a73ffa0a7e1046d587578e84541f55ee275b6fffeffcdb1dd320fd58eb01"
+ },
+ {
+  "path": "scenes/plus-a.json",
+  "sha256_local": "a6ee17e5e44e80ce1b25400e0d0755b6af9eb33694c23e13bc6f847a100ca776",
+  "sha256_copied": "a6ee17e5e44e80ce1b25400e0d0755b6af9eb33694c23e13bc6f847a100ca776"
+ },
+ {
+  "path": "scenes/round-13660.json",
+  "sha256_local": "f2b8803b7ffc54767da67a4221dc6ba7cb6bf4e49d42e6c80113ffb9d41f8f41",
+  "sha256_copied": "f2b8803b7ffc54767da67a4221dc6ba7cb6bf4e49d42e6c80113ffb9d41f8f41"
+ },
+ {
+  "path": "scenes/slot-22748.json",
+  "sha256_local": "c8372390a151496e67bf170a31c0e09fa1a743de927e884e89d936e156ceaa5b",
+  "sha256_copied": "c8372390a151496e67bf170a31c0e09fa1a743de927e884e89d936e156ceaa5b"
+ },
+ {
+  "path": "scenes/squeeze-58780.json",
+  "sha256_local": "097189044532e5319c5298ed28a085df53a36ecb2c5c5a4d11ea7e22f5ede8c3",
+  "sha256_copied": "097189044532e5319c5298ed28a085df53a36ecb2c5c5a4d11ea7e22f5ede8c3"
+ },
+ {
+  "path": "score8.py",
+  "sha256_local": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79",
+  "sha256_copied": "2b8112141bd783dc2d262bc6499e1ac954d7f119f173046f7ba01089a2cdec79"
+ },
+ {
+  "path": "warn.py",
+  "sha256_local": "dd94f1cad54638ec39d1659ec1beeff061f278fda2b2cffdbf8796e3cfa0da63",
+  "sha256_copied": "dd94f1cad54638ec39d1659ec1beeff061f278fda2b2cffdbf8796e3cfa0da63"
+ }
+]
