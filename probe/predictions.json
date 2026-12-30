@@ -1,0 +1,92 @@
+{
+ "written": "2026-12-30T15:54:55+00:00, committed before the probe ran: diag probe r9sca-r1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9sca-r1-gd": "python -W ignore jref.py rm gd rm_gd_0.0125.npz dt=0.0125 order=2 && python -W ignore jref.py rm gd rm_gd_0.05_o1.npz dt=0.05 order=1 && python -W ignore jref.py rm gd rm_gd_0.025_o1.npz dt=0.025 order=1 && python -W ignore jref.py rm gd rm_gd_0.00625.npz dt=0.00625 order=2",
+   "r9sca-r1-gb": "python -W ignore jref.py rm gb rm_gb_0.0125.npz dt=0.0125 order=2 && python -W ignore jref.py rm gb rm_gb_0.05_o1.npz dt=0.05 order=1 && python -W ignore jref.py rm gb rm_gb_0.025_o1.npz dt=0.025 order=1 && python -W ignore jref.py rm gb rm_gb_0.00625.npz dt=0.00625 order=2",
+   "r9sca-r1-tb": "python -W ignore jref.py rm tb rm_tb_0.0125.npz dt=0.0125 order=2 && python -W ignore jref.py rm tb rm_tb_0.05_o1.npz dt=0.05 order=1 && python -W ignore jref.py rm tb rm_tb_0.025_o1.npz dt=0.025 order=1 && python -W ignore jref.py rm tb rm_tb_0.00625.npz dt=0.00625 order=2",
+   "r9sca-r1-sb": "python -W ignore jref.py rm sb rm_sb_0.0125.npz dt=0.0125 order=2 && python -W ignore jref.py rm sb rm_sb_0.05_o1.npz dt=0.05 order=1 && python -W ignore jref.py rm sb rm_sb_0.025_o1.npz dt=0.025 order=1 && python -W ignore jref.py rm sb rm_sb_0.00625.npz dt=0.00625 order=2",
+   "r9sca-r1-sd": "python -W ignore jref.py rm sd rm_sd_0.0125.npz dt=0.0125 order=2 && python -W ignore jref.py rm sd rm_sd_0.05_o1.npz dt=0.05 order=1 && python -W ignore jref.py rm sd rm_sd_0.025_o1.npz dt=0.025 order=1 && python -W ignore jref.py rm sd rm_sd_0.00625.npz dt=0.00625 order=2",
+   "r9sca-r1-al": "python -W ignore jref.py al gd al_gd_0.0125.npz dt=.0125 && python -W ignore jref.py al sb al_sb_0.0125.npz dt=.0125 && python -W ignore jref.py al sd al_sd_0.0125.npz dt=.0125"
+  },
+  "files": [
+   "ale9.py",
+   "bend.py",
+   "core.py",
+   "dist.py",
+   "drawn.json",
+   "fem8.py",
+   "film8.py",
+   "form.py",
+   "form1b.py",
+   "form1c.py",
+   "gen8.py",
+   "jm.py",
+   "joi8.py",
+   "jref.py",
+   "jscn.py",
+   "jsw.py",
+   "march.py",
+   "old/wb.npz",
+   "old/wd.npz",
+   "pieces.py",
+   "rec.py",
+   "ref8.py",
+   "rm.py",
+   "rmrun.py",
+   "scene8.py",
+   "scene9.py",
+   "score8.py",
+   "strform.py",
+   "truth9.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4",
+   "OMP_NUM_THREADS=4",
+   "OPENBLAS_NUM_THREADS=4",
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1d079a42bf8b3697ced459d12417a4e6724f9583d998cafd1c23b69f52b499af",
+   "seat_commit": "b52c23acac4cde02b61f1bd52d62f6ff968dcca1",
+   "committed": "2026-12-30T15:54:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
