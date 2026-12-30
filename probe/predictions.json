@@ -1,0 +1,45 @@
+{
+ "written": "2026-12-30T15:15:01+00:00, committed before the probe ran: diag probe r9vel-3, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r9vel",
+  "arms": {
+   "r9vel-poses": "python r9vel_run2.py poses 4,8 50 7",
+   "r9vel-poses16": "python r9vel_run2.py poses 16 3 7",
+   "r9vel-cross": "python r9vel_run2.py cross 4,8 64 7",
+   "r9vel-box": "python r9vel_run2.py box 4,8,16 8 7",
+   "r9vel-tri": "python r9vel_run2.py tri 4,8,16 8 7",
+   "r9vel-move": "python r9vel_run2.py move 4,8,16 6 7",
+   "r9vel-bad": "python r9vel_run2.py bad 4,8 4 7",
+   "r9vel-tri-th": "python r9vel_poses.py tri FADE-th 4,8,16 50 7",
+   "r9vel-tri-fade": "python r9vel_poses.py tri FADE-fade 4,8,16 50 7"
+  },
+  "files": [
+   "r9vel_core.py",
+   "r9vel_poses.py",
+   "r9vel_run2.py",
+   "r9vel_step.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6ca5bdf56b7602d91d5e1ab13d61063a80b899b96447591bdd0a0a60a4dce128",
+   "seat_commit": "adbf47ddfc4a662ce536686b52dce0ec9427c907",
+   "committed": "2026-12-30T15:03:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
