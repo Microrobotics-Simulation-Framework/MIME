@@ -1,0 +1,52 @@
+[
+ {
+  "path": "ctl.json",
+  "sha256_local": "5554234ed1256e95af10bf908ed8565bd535513553a9a47d2f6b41aea58f52a9",
+  "sha256_copied": "5554234ed1256e95af10bf908ed8565bd535513553a9a47d2f6b41aea58f52a9"
+ },
+ {
+  "path": "mtri.py",
+  "sha256_local": "97bad6f7df4e3725cb63617cc9615fb1bb4bf829081421684c3bac3169423464",
+  "sha256_copied": "97bad6f7df4e3725cb63617cc9615fb1bb4bf829081421684c3bac3169423464"
+ },
+ {
+  "path": "multi.py",
+  "sha256_local": "83b0b74359d4314c4f35ab38eafd8b06189407141644309bf5c8eb036942c742",
+  "sha256_copied": "83b0b74359d4314c4f35ab38eafd8b06189407141644309bf5c8eb036942c742"
+ },
+ {
+  "path": "polys.py",
+  "sha256_local": "bb64a7423f15c702024f1a708d2d53f43db580dc4ae041be49f20ce832dd6de6",
+  "sha256_copied": "bb64a7423f15c702024f1a708d2d53f43db580dc4ae041be49f20ce832dd6de6"
+ },
+ {
+  "path": "sc.py",
+  "sha256_local": "065b7b951871415dd009f8d272d3b73b3083eaeac7ab434c2ba05fb65d3327dd",
+  "sha256_copied": "065b7b951871415dd009f8d272d3b73b3083eaeac7ab434c2ba05fb65d3327dd"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "7b11f414034a3c8c9a4b748075dca49b811964f8b4397e6510348696746c6fb8",
+  "sha256_copied": "7b11f414034a3c8c9a4b748075dca49b811964f8b4397e6510348696746c6fb8"
+ },
+ {
+  "path": "sp.json",
+  "sha256_local": "2b917ed97de084b01a2f1f671cccad772d1952d04e2f1fc37a648b85c0c4dfee",
+  "sha256_copied": "2b917ed97de084b01a2f1f671cccad772d1952d04e2f1fc37a648b85c0c4dfee"
+ },
+ {
+  "path": "sp_.py",
+  "sha256_local": "5797eb1b8aa56791bae48486bf2eba9e06b084bda63e2049eebf1436123b707d",
+  "sha256_copied": "5797eb1b8aa56791bae48486bf2eba9e06b084bda63e2049eebf1436123b707d"
+ },
+ {
+  "path": "taylor.py",
+  "sha256_local": "e852d023abea1ce5f1d12d976006d53a29707e56dc29ff5895711bd79ca70977",
+  "sha256_copied": "e852d023abea1ce5f1d12d976006d53a29707e56dc29ff5895711bd79ca70977"
+ },
+ {
+  "path": "tri.py",
+  "sha256_local": "4d4ef201915efa4fb6bc024f9e5286a75cc375b523a332e5459b4e822e8ed2fe",
+  "sha256_copied": "4d4ef201915efa4fb6bc024f9e5286a75cc375b523a332e5459b4e822e8ed2fe"
+ }
+]
