@@ -1,0 +1,43 @@
+{
+ "written": "2026-12-30T15:07:29+00:00, committed before the probe ran: diag probe r9add-a3, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "w1": "python sweep.py ADD own .125 .75 1 0 80; python sweep.py ADD own .125 .75 1 2000 60",
+   "w2": "python sweep.py ADD inner .125 .75 1 0 80; python sweep.py ADD inner .125 .75 1 2000 60",
+   "w3": "python sweep.py ADD own .125 .75 .5 0 60",
+   "w4": "python sweep.py ADD own .125 3 1 0 16 4",
+   "w5": "python sweep.py ADD inner .125 3 1 0 16 4",
+   "w6": "python sweep.py ADD own .125 3 1 2000 12 3",
+   "w7": "python addmove.py FADE x .25 .8 1 .0125 100; python addmove.py FADE x .25 .8 1 .025 100",
+   "w8": "python addmove.py ADD own .125 .75 1 .025 100"
+  },
+  "files": [
+   "addmove.py",
+   "sweep.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "26f573c20f4cf36dcccabfe676cad15e5d53693f383e01ae03731aaedfef61ed",
+   "seat_commit": "6d3572a5c16c05a85229bd384ae836dad31c0deb",
+   "committed": "2026-12-30T14:58:46+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
