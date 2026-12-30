@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-30T00:33:10+00:00, committed before the probe ran: diag probe r8mis-4, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8mis-u1": "python box3.py d.npz scene=tiny start=soft rho=100 d=.00889 g=1.068 hm=.1067 dt=.00267 T=.5 out=.00625 full=.48125,.5 && python twin3.py tiny-100-b exact.json a=d_full48125.npz b=d_full50000.npz exact=1 && python twin3.py tiny-100-b own.json a=d_full48125.npz b=d_full50000.npz own=.5 && python twin3.py tiny-100-b least.json a=d_full48125.npz b=d_full50000.npz skew=least && python twin3.py tiny-100-b h9.json a=d_full48125.npz b=d_full50000.npz h=.9 && python twin3.py tiny-100-b h11.json a=d_full48125.npz b=d_full50000.npz h=1.1",
+   "r8mis-u2": "python box3.py c.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 T=.5 out=.00625 full=.48125,.5 && python twin3.py tinyturn-100-b texact.json a=c_full48125.npz b=c_full50000.npz exact=1 && python twin3.py tinyturn-100-b town.json a=c_full48125.npz b=c_full50000.npz own=.5 && python twin3.py tinyturn-100-b tleast.json a=c_full48125.npz b=c_full50000.npz skew=least && python twin3.py tinyturn-100-b th8.json a=c_full48125.npz b=c_full50000.npz h=.8",
+   "r8mis-u3": "python box3.py q.npz scene=tiny start=soft rho=1000 d=.006667 g=1.104 hm=.16 dt=.001 T=.5 out=.00625 full=.48125,.5 && python twin3.py tiny-1000-b qexact.json a=q_full48125.npz b=q_full50000.npz exact=1 && python twin3.py tiny-1000-b qown.json a=q_full48125.npz b=q_full50000.npz own=.5",
+   "r8mis-u4": "python box3.py q.npz scene=tiny start=soft rho=1000 d=.006667 g=1.104 hm=.16 dt=.001 T=.5 out=.00625 full=.48125,.5 && python twin3.py tiny-1000-b qleast.json a=q_full48125.npz b=q_full50000.npz skew=least && python twin3.py tiny-1000-b qh11.json a=q_full48125.npz b=q_full50000.npz h=1.1"
+  },
+  "files": [
+   "box3.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "scenes3.py",
+   "travel.py",
+   "twin3.py",
+   "wide.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "cdd3c0d69fc371ff7e4d056240ecf6a38d071fb4d5d102b0d1ff491eb76a02bc",
+   "seat_commit": "fd9add3a3f33d9018f93f8e432c0051d5727ba77",
+   "committed": "2026-12-30T00:33:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
