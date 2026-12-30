@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-30T16:15:47+00:00, committed before the probe ran: diag probe r9sob-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a0": "python -W ignore sob.py release rel_c4_t05.json cell=.4 T=.3"
+  },
+  "files": [
+   "sob.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d640bb447d449d0afb5dd978f25937341d0cbdff5d1c3429a02e309de4fb3b9e",
+   "seat_commit": "99a4043b6379e4b5d5187f12cf5c68457258d79b",
+   "committed": "2026-12-30T16:15:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
