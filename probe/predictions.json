@@ -1,0 +1,95 @@
+{
+ "written": "2026-12-30T15:55:13+00:00, committed before the probe ran: diag probe r9scb-2, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9scb-2-g1": "python glref.py sc/glide-box.json FLAGSHIP dt=.0125 f=1 T=1 save=.4 ; python glref.py sc/glide-disc.json FLAGSHIP dt=.0125 f=1 T=1 save=.4",
+   "r9scb-2-g2": "python glref.py sc/glide-box.json FLAGSHIP dt=.0125 f=1.5 T=1 ; python glref.py sc/glide-disc.json FLAGSHIP dt=.0125 f=1.5 T=1 ; python glref.py sc/glide-box.json FLAGSHIP dt=.025 f=1.5 T=1 ; python glref.py sc/glide-disc.json FLAGSHIP dt=.025 f=1.5 T=1 ; for d in .05 .025 ; do python glref.py sc/glide-box.json FLAGSHIP dt=$d f=1.5 T=1 order=1 ; python glref.py sc/glide-disc.json FLAGSHIP dt=$d f=1.5 T=1 order=1 ; done",
+   "r9scb-2-g3": "python glref.py sc/glide-box.json HARD dt=.0125 f=1.5 T=1 save=.4",
+   "r9scb-2-g4": "python glref.py sc/glide-disc.json HARD dt=.0125 f=1.5 T=1 save=.4",
+   "r9scb-2-g5": "python glref.py sc/glide-box.json HARD dt=.00625 f=1.5 T=.7",
+   "r9scb-2-g6": "python glref.py sc/glide-box.json HARD dt=.0125 f=1 T=.7"
+  },
+  "files": [
+   "ale9.py",
+   "bend.py",
+   "fem8.py",
+   "film8.py",
+   "form.py",
+   "form1b.py",
+   "form1c.py",
+   "gen8.py",
+   "glref.py",
+   "latform.py",
+   "mar.py",
+   "march.py",
+   "one.py",
+   "rec.py",
+   "ref8.py",
+   "sc/corner0.json",
+   "sc/corner1.json",
+   "sc/glide-box.json",
+   "sc/glide-disc.json",
+   "sc/pair0.json",
+   "sc/pair1.json",
+   "sc/strand0.json",
+   "sc/strand1.json",
+   "sc/wall-box.json",
+   "sc/wall-disc.json",
+   "sc/wall-tilt.json",
+   "scene8.py",
+   "scene9.py",
+   "score8.py",
+   "strform.py",
+   "truth9.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4",
+   "JOBS=1",
+   "OMP_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=1",
+   "NUMBA_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ae88215540b93b5ef15580f4e1ead360d32de7d4fe119b5318d48c5c24c1fff4",
+   "seat_commit": "35e6ae8bf8668b6cc940b1007d89b7a71a21bc4e",
+   "committed": "2026-12-30T15:45:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
