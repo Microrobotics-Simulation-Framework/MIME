@@ -1,0 +1,3 @@
+r8rnd-k4
+r8rnd-u4
+r8rnd-w4
