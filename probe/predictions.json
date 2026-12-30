@@ -1,0 +1,50 @@
+{
+ "written": "2026-12-30T16:04:11+00:00, committed before the probe ran: diag probe r9sft-t5, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "tA": "python -W ignore truth9s.py tail tail_A.json k=3 hout=.5 hface=.15 hedge=.03 dt=.003125",
+   "tB": "python -W ignore truth9s.py tail tail_B.json k=4 hout=.4 hface=.12 hedge=.015 dt=.0015625"
+  },
+  "files": [
+   "pts1.npy",
+   "pts2.npy",
+   "soft_scenes.py",
+   "truth9s.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4462fe0484b8c58cab6fef52ee1ced15fdf16b50324e6dbbac6cf96046b80f5c",
+   "seat_commit": "cc2b481d3d5a507d5224b496c2cc0a21bef21b5c",
+   "committed": "2026-12-30T16:03:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
