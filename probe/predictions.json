@@ -1,0 +1,72 @@
+{
+ "written": "2026-12-30T14:56:53+00:00, committed before the probe ran: diag probe r9los-k, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9los-k0": "python -W ignore los.py cap5_.05.json scene=rnd_r0_tu rho=1000 dt=.05 t0=.3 start=flow/rnd_r0_tu_1000.npz look=.785 cap=5 map=1",
+   "r9los-k1": "python -W ignore los.py cap5_.025.json scene=rnd_r0_tu rho=1000 dt=.025 t0=.3 start=flow/rnd_r0_tu_1000.npz look=.785 cap=5 n=6 map=1",
+   "r9los-k2": "python -W ignore los.py cap5_.0125.json scene=rnd_r0_tu rho=1000 dt=.0125 t0=.3 start=flow/rnd_r0_tu_1000.npz look=.785 cap=5 n=8 map=1",
+   "r9los-k3": "python -W ignore los.py cap4_.0125.json scene=rnd_r0_tu rho=1000 dt=.0125 t0=.3 start=flow/rnd_r0_tu_1000.npz look=.785 cap=4 n=8",
+   "r9los-k4": "python -W ignore los.py cap6_.0125.json scene=rnd_r0_tu rho=1000 dt=.0125 t0=.3 start=flow/rnd_r0_tu_1000.npz look=.785 cap=6 n=6"
+  },
+  "files": [
+   "flow/rnd_r0_tu_1000.npz",
+   "lat1bform.py",
+   "latform.py",
+   "los.py",
+   "march.py",
+   "rig.py",
+   "rigi.py",
+   "scene8.py",
+   "scenes.py",
+   "strform.py",
+   "strold.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4",
+   "OMP_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "NUMBA_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f9471e55472bbde5f56644819b710e8cdbde8e3ca55b547a7313b9b11682584e",
+   "seat_commit": "a98e1f4ae5ebd2d5496a8e47c4132448cf92e3b7",
+   "committed": "2026-12-30T14:56:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
