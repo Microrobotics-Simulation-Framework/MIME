@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-30T17:13:13+00:00, committed before the probe ran: diag probe r9flm-7, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fit",
+  "arms": {
+   "r9flm-7-t2": "mkdir -p out && python run.py out/t2.json scene=tiltfloor rho=100 dt=.00625 g_lay=.02 g_laywall=.02",
+   "r9flm-7-t1": "mkdir -p out && python run.py out/t1.json scene=tiltfloor rho=100 dt=.0125 g_lay=.02 g_laywall=.02"
+  },
+  "files": [
+   "one.py",
+   "rm.py",
+   "run.py",
+   "scn.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "11c3cd771a72a1f17a08ce02c2657ddf34c5758cb7653d1dd0314534213f335b",
+   "seat_commit": "5c6eef46ee01a0da65b70002b88ad46adb197a1d",
+   "committed": "2026-12-30T17:12:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
