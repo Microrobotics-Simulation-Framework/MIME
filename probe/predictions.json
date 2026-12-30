@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-30T00:02:38+00:00, committed before the probe ran: diag probe r8mis-1, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8mis-b1": "python box3.py c.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 T=.5 out=.003125 full=.48125,.490625,.5 && python box3.py d.npz scene=tiny start=soft rho=100 d=.00889 g=1.068 hm=.1067 dt=.00267 T=.5 out=.003125 full=.48125,.490625,.5 && python twin3.py tiny-100-b d0.json a=d_full48125.npz b=d_full50000.npz c=c_full50000.npz && python twin3.py tiny-100-b dg.json a=d_full49063.npz b=d_full50000.npz  && python twin3.py tiny-100-b c0.json a=c_full48125.npz b=c_full50000.npz  && python twin3.py tiny-100-b dsub.json a=d_full48125.npz b=d_full50000.npz sub=4",
+   "r8mis-b2": "python box3.py d.npz scene=tiny start=soft rho=100 d=.00889 g=1.068 hm=.1067 dt=.00267 T=.5 out=.003125 full=.48125,.490625,.5 && python twin3.py tiny-100-b dskew.json a=d_full48125.npz b=d_full50000.npz skew=.4 && python twin3.py tiny-100-b dnear.json a=d_full48125.npz b=d_full50000.npz near=1 && python twin3.py tiny-100-b dh8.json a=d_full48125.npz b=d_full50000.npz h=.8",
+   "r8mis-s1": "python box3.py p.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 T=.5 out=.003125 full=.48125,.490625,.5 && python box3.py q.npz scene=tiny start=soft rho=1000 d=.006667 g=1.104 hm=.16 dt=.001 T=.5 out=.003125 full=.48125,.490625,.5 && python twin3.py tiny-1000-b q0.json a=q_full48125.npz b=q_full50000.npz c=p_full50000.npz && python twin3.py tiny-1000-b qg.json a=q_full49063.npz b=q_full50000.npz  && python twin3.py tiny-1000-b p0.json a=p_full48125.npz b=p_full50000.npz",
+   "r8mis-s2": "python box3.py q.npz scene=tiny start=soft rho=1000 d=.006667 g=1.104 hm=.16 dt=.001 T=.5 out=.003125 full=.48125,.490625,.5 && python twin3.py tiny-1000-b qskew.json a=q_full48125.npz b=q_full50000.npz skew=.4 && python twin3.py tiny-1000-b qnear.json a=q_full48125.npz b=q_full50000.npz near=1",
+   "r8mis-s3": "python box3.py q.npz scene=tiny start=soft rho=1000 d=.006667 g=1.104 hm=.16 dt=.001 T=.5 out=.003125 full=.48125,.490625,.5 && python twin3.py tiny-1000-b qh8.json a=q_full48125.npz b=q_full50000.npz h=.8",
+   "r8mis-t1": "python box3.py q.npz scene=tinyturn start=soft rho=1000 d=.006667 g=1.104 hm=.16 dt=.001 T=.5 out=.003125 full=.48125,.490625,.5 && python twin3.py tinyturn-1000-b q0.json a=q_full48125.npz b=q_full50000.npz  && python twin3.py tinyturn-1000-b qskew.json a=q_full48125.npz b=q_full50000.npz skew=.4",
+   "r8mis-t2": "python box3.py b.npz scene=tinyturn start=soft rho=100 d=.02 g=1.16 hm=.24 dt=.006 T=.5 out=.003125 full=.48125,.490625,.5 && python box3.py c.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 T=.5 out=.003125 full=.48125,.490625,.5 && python twin3.py tinyturn-100-b c0.json a=c_full48125.npz b=c_full50000.npz c=b_full50000.npz && python twin3.py tinyturn-100-b cskew.json a=c_full48125.npz b=c_full50000.npz skew=.4 && python twin3.py tinyturn-100-b cnear.json a=c_full48125.npz b=c_full50000.npz near=1"
+  },
+  "files": [
+   "box3.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lean.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "scenes3.py",
+   "travel.py",
+   "twin3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bb790c495ef040efa08628d97ad5cd7887998b84f3c1026d53c7e90968308f17",
+   "seat_commit": "a045bac505d73aaf07807729020fcb162f0f063a",
+   "committed": "2026-12-30T00:02:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
