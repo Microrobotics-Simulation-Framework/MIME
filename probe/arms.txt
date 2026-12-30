@@ -1,0 +1,13 @@
+free
+floors
+ball100
+box100
+turn100
+turn100e
+block
+box23
+tilt23
+ball23
+floor23
+block23
+ball100t
