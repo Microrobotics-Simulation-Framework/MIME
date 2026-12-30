@@ -1,0 +1,10 @@
+gb1
+gb2
+gb3
+gd1
+gd2
+sb1
+sb2
+sw1
+sw2
+sw3
