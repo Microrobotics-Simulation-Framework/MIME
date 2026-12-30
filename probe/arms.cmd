@@ -1,0 +1,2 @@
+rE	python -W ignore truth9s.py release release_E.json k=3 hout=.5 hface=.12 hedge=.03 dt=.003125 pts=pts2.npy
+dE	python -W ignore truth9s.py dense dense_E.json k=4 hout=.4 hface=.12 hedge=.015 dt=.00625 pts=pts2.npy && python -W ignore truth9s.py hard hard_E.json k=4 hout=.4 hface=.05 hedge=.01 dt=.00625 pts=pts2.npy
