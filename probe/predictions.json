@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-30T00:23:23+00:00, committed before the probe ran: diag probe r8cub-c, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r8cub-c1": "python ref3.py c1a.json 2.8,1.9,1.9 5 2 .2 0,443,2667,7090 ; python ref3.py c1b.json 2.8,1.9,1.9 4 4 .3 25,443,2667,7090 ; true",
+   "r8cub-c2": "python cube3.py 40 8 .35 .06 2 .1 1 20 40 100 200 300 ; python cube3.py 80 16 .35 .06 2 .1 1 20 100 300 ; python cube3.py 20 5 .3 .05 2 .1 1 300 ; true"
+  },
+  "files": [
+   "axi.py",
+   "box3.py",
+   "cube3.py",
+   "dist.py",
+   "distq.py",
+   "exact.py",
+   "fast.py",
+   "lean.py",
+   "lin.py",
+   "quad.py",
+   "quick.py",
+   "ref3.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "scenes3.py",
+   "thrift.py",
+   "travel.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "MKL_DISABLE_FAST_MM=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ef7dc8dfb436b6faa706eb7b76be10ef9a1976f9e8813ebd79c65e90bf976847",
+   "seat_commit": "3d55fe7991b08f3e3ecafe976b07b1075d6df43f",
+   "committed": "2026-12-30T00:23:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
