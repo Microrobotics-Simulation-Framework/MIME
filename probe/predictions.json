@@ -1,0 +1,89 @@
+{
+ "written": "2026-12-30T17:25:22+00:00, committed before the probe ran: diag probe r9scb-21, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubv",
+  "arms": {
+   "r9scb-21-d": "python -W ignore verun.py glide glide-disc FLAGSHIP .05 .5 ; python -W ignore verun.py glide glide-disc FLAGSHIP .025 .5 ; python -W ignore verun.py glide glide-disc FLAGSHIP .05 1 ; python -W ignore verun.py glide glide-disc FLAGSHIP .025 1 ; python -W ignore verun.py glide glide-disc1 FLAGSHIP .05 .5 ; python -W ignore verun.py glide glide-disc1 FLAGSHIP .025 .5 ; python -W ignore verun.py glide glide-disc1 FLAGSHIP .05 1 ; python -W ignore verun.py glide glide-disc1 FLAGSHIP .025 1 ; python -W ignore verun.py glide glide-disc2 FLAGSHIP .05 .5 ; python -W ignore verun.py glide glide-disc2 FLAGSHIP .025 .5 ; python -W ignore verun.py glide glide-disc2 FLAGSHIP .05 1 ; python -W ignore verun.py glide glide-disc2 FLAGSHIP .025 1 ; python -W ignore verun.py glide glide-disc HARD .05 .5 ; python -W ignore verun.py glide glide-disc HARD .025 .5 ; python -W ignore verun.py glide glide-disc1 HARD .05 .5 ; python -W ignore verun.py glide glide-disc1 HARD .025 .5 ; python -W ignore verun.py glide glide-disc1 FLAGSHIP .05 .25",
+   "r9scb-21-b": "python -W ignore verun.py glide glide-box FLAGSHIP .05 .5 ; python -W ignore verun.py glide glide-box FLAGSHIP .025 .5 ; python -W ignore verun.py glide glide-box FLAGSHIP .05 1 ; python -W ignore verun.py glide glide-box FLAGSHIP .025 1 ; python -W ignore verun.py glide glide-box1 FLAGSHIP .05 .5 ; python -W ignore verun.py glide glide-box1 FLAGSHIP .025 .5 ; python -W ignore verun.py glide glide-box1 FLAGSHIP .05 1 ; python -W ignore verun.py glide glide-box1 FLAGSHIP .025 1 ; python -W ignore verun.py glide glide-box2 FLAGSHIP .05 .5 ; python -W ignore verun.py glide glide-box2 FLAGSHIP .025 .5 ; python -W ignore verun.py glide glide-box2 FLAGSHIP .05 1 ; python -W ignore verun.py glide glide-box2 FLAGSHIP .025 1 ; python -W ignore verun.py glide glide-box1 HARD .05 .5 ; python -W ignore verun.py glide glide-box1 HARD .025 .5 ; python -W ignore verun.py glide glide-box2 HARD .05 .5 ; python -W ignore verun.py glide glide-box2 HARD .025 .5 ; python -W ignore verun.py glide glide-box1 FLAGSHIP .05 .25"
+  },
+  "files": [
+   "api.py",
+   "march2.py",
+   "rec.py",
+   "sc/big-line.json",
+   "sc/big-line2.json",
+   "sc/big-round.json",
+   "sc/big-turned.json",
+   "sc/carry-box0.json",
+   "sc/carry-box1.json",
+   "sc/carry-box2.json",
+   "sc/carry-box3.json",
+   "sc/carry-disc0.json",
+   "sc/carry-disc1.json",
+   "sc/carry-disc2.json",
+   "sc/carry-disc3.json",
+   "sc/glide-box.json",
+   "sc/glide-box1.json",
+   "sc/glide-box2.json",
+   "sc/glide-disc.json",
+   "sc/glide-disc1.json",
+   "sc/glide-disc2.json",
+   "sc/glide-nearbox.json",
+   "sc/glide-neardisc.json",
+   "sc/hold-box0.json",
+   "sc/hold-box1.json",
+   "sc/hold-box2.json",
+   "sc/hold-box3.json",
+   "sc/hold-disc0.json",
+   "sc/hold-disc1.json",
+   "sc/hold-disc2.json",
+   "sc/hold-disc3.json",
+   "scene8.py",
+   "scene9.py",
+   "score8.py",
+   "sweep.py",
+   "v2.py",
+   "verun.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "49e7d6104fd10e71740f1f4851b21ec1797ce3597195185221d3893823e07346",
+   "seat_commit": "3d7d2d09f7c3061918732d28d93b425ebe6f3e36",
+   "committed": "2026-12-30T17:21:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
