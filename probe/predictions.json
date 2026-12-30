@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-30T15:54:30+00:00, committed before the probe ran: diag probe r9ga2-4, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9ga2-g1": "python t7.py .1 128 4 4 5 0",
+   "r9ga2-g2": "python t7.py .1 128 4 6 7 0",
+   "r9ga2-g3": "python t7.py .1 128 4 8 9 0",
+   "r9ga2-g4": "python t7.py .1 128 4 4 5 1",
+   "r9ga2-g5": "python t7.py .1 128 4 6 7 1",
+   "r9ga2-g6": "python t7.py .1 128 4 8 9 1"
+  },
+  "files": [
+   "g2.py",
+   "t2.py",
+   "t7.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "3d12dea501c5dad07853c45f1981c7056cc943145df35236cc9ebbc76e7a5221",
+   "seat_commit": "21f3c19e310f2e9a71739e2052f6ddc7f142dc08",
+   "committed": "2026-12-30T15:54:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
