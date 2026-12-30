@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-30T07:18:56+00:00, committed before the probe ran: diag probe r8sc3-r, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "rell": "python -W ignore soft3.py scenes3/ell-42962.json && python -W ignore soft3.py scenes3/ell-42962.json k=4 edge=.05 ne=2500/5000",
+   "rplus": "python -W ignore soft3.py scenes3/plus-14269.json && python -W ignore soft3.py scenes3/plus-14269.json k=4 edge=.05 ne=2500/4500",
+   "rtee": "python -W ignore soft3.py scenes3/tee-86486.json && python -W ignore soft3.py scenes3/tee-86486.json k=4 edge=.05 ne=2500/5000",
+   "rj1": "python -W ignore soft3.py scenes3/joined-83426.json",
+   "rj2": "python -W ignore soft3.py scenes3/joined-12489.json",
+   "rbl": "python -W ignore soft3.py scenes3/block-85740.json scenes3/low-46447.json",
+   "rbar": "python -W ignore soft3.py scenes3/bar-64856.json && python -W ignore soft3.py scenes3/bar-64856.json k=4 edge=.05 ne=2500/5000"
+  },
+  "files": [
+   "form1b3.py",
+   "gen3s.py",
+   "gensc.py",
+   "ref3.py",
+   "refsmall.py",
+   "run.py",
+   "scene3.py",
+   "scenes3/bar-64856.json",
+   "scenes3/block-85740.json",
+   "scenes3/ell-42962.json",
+   "scenes3/joined-12489.json",
+   "scenes3/joined-83426.json",
+   "scenes3/low-46447.json",
+   "scenes3/plus-14269.json",
+   "scenes3/tee-86486.json",
+   "score3.py",
+   "soft3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "36e20f15dcaf95ea776c349adc93332493c6ee7651d0e4f5283f15e224cd0897",
+   "seat_commit": "37e8c355f02cdb84adb58daa9a33bdba70064c71",
+   "committed": "2026-12-30T07:17:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
