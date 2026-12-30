@@ -1,0 +1,2 @@
+r8trn-vfr	python ref3.py trnfloor_1000_r.npz scene=trnfloor start=soft rho=1000 d=0.0067 g=1.09 hm=0.15 dt=0.00104166667 T=.5 out=.025
+r8trn-v2r	python ref3.py trnA_100_r.npz scene=trnA start=soft rho=100 d=0.0111 g=1.09 hm=0.15 dt=0.0025 T=.5 out=.025 && python ref3.py trnB_100_r.npz scene=trnB start=soft rho=100 d=0.0111 g=1.09 hm=0.15 dt=0.0025 T=.5 out=.025 && python ref3.py trnfloor_100_r.npz scene=trnfloor start=soft rho=100 d=0.0111 g=1.09 hm=0.15 dt=0.0025 T=.5 out=.025
