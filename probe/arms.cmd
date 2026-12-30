@@ -1,0 +1,10 @@
+s0	python -W ignore soft3.py scenes3/block-11.json
+s1	python -W ignore soft3.py scenes3/block-12.json
+s2	python -W ignore soft3.py scenes3/sheet-11.json
+s3	python -W ignore soft3.py scenes3/sheet-12.json
+s4	python -W ignore soft3.py scenes3/low-11.json
+s5	python -W ignore soft3.py scenes3/low-12.json
+s6	python -W ignore soft3.py scenes3/joined-11.json
+s7	python -W ignore soft3.py scenes3/joined-12.json
+s8	python -W ignore soft3.py scenes3/joined-13.json
+s9	python -W ignore soft3.py scenes3/press-12.json
