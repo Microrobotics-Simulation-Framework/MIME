@@ -1,0 +1,7 @@
+"""fm.py SCENE key=value: march of the frozen form on a drawn scene; json to out/"""
+import sys, json, os, time, resource, numpy as np, multi as m, sc
+def main(a):
+    o = dict(v.split('=') for v in a[1:]); tag = o.pop('out', 'f-' + '-'.join(a).replace('=', '')); dt = float(o.pop('dt', .05)); fault = o.pop('fault', None); d = sc.load(a[0]); s, pose, rate, T = sc.form(d, o); assert not o, o; os.makedirs('out', exist_ok=True); t0 = time.time(); R = []
+    def say(r): R.append({k: np.asarray(v).tolist() for k, v in r.items()}); json.dump(R, open('out/%s.json' % tag, 'w'))
+    O = m.march2(s, dt, T, pose, rate, fault=fault, say=say); W = np.mean([abs(r['W']) for r in O]); print(tag, 'steps', len(O), 'false worst %.2e sum %.2e' % (max(r['false'] for r in O) / W, sum(max(r['false'], 0) for r in O) / W / len(O)), 'gain at the hand-over %.1e' % max((O[i]['handed'] - (O[i - 1]['E'] if i else 0)) / W for i in range(len(O))), 'book %.0e' % (max(abs(r['book']) for r in O) / W), 'lost %.1f%%' % (100 * sum(r['loss1'] + r['loss2'] for r in O) / W / len(O)), 'n %d-%d' % (min(r['n'] for r in O), max(r['n'] for r in O)), 'born', sum(r['born'] for r in O), 'pts %d-%d' % (min(r['pts'] for r in O), max(r['pts'] for r in O)), 'at a point', max(r['per_point'] for r in O), 'sec %.0f GB %.2f' % (time.time() - t0, resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2**20), flush=True); return O
+if __name__ == '__main__': main(sys.argv[1:])
