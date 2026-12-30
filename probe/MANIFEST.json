@@ -1,0 +1,12 @@
+[
+ {
+  "path": "sob.py",
+  "sha256_local": "0cf58126ffaf28bf231e827c346011b3097bd62174b93f6d63007e136957d2f3",
+  "sha256_copied": "0cf58126ffaf28bf231e827c346011b3097bd62174b93f6d63007e136957d2f3"
+ },
+ {
+  "path": "two.py",
+  "sha256_local": "baca67855e79f60a7d6d79708421d92b37661770360ac6b9c52ebcee5f453916",
+  "sha256_copied": "baca67855e79f60a7d6d79708421d92b37661770360ac6b9c52ebcee5f453916"
+ }
+]
