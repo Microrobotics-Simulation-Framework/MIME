@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-30T02:15:31+00:00, committed before the probe ran: diag probe r8rnd-n00, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "space",
+  "arms": {
+   "r8rnd-n00": "python run.py tinyturn-1000-a b_0.json T=.5 start=soft again=1 begin=z_b_0.npz shape=p0_0"
+  },
+  "files": [
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "lean.py",
+   "prism.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "scenes.py",
+   "shapes3.py",
+   "travel.py",
+   "z_b_0.npz"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ebc03d1df6c9595f76262826b31b6335fef8a381907e5b42857b8ef761d77e93",
+   "seat_commit": "0f5274abcbe4f8677159d87bc4e2a5e050ed8fdf",
+   "committed": "2026-12-30T02:10:20+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
