@@ -1,0 +1,7 @@
+r8cub-t50c
+r8cub-t50d
+r8cub-w50c
+r8cub-w50d
+r8cub-w50e
+r8cub-t05
+r8cub-w05
