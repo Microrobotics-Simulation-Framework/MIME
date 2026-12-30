@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-30T16:03:57+00:00, committed before the probe ran: diag probe r9cnt-1, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "cb1": "python cnt.py C sweep-box-x FLAGSHIP cell=1 most=5000",
+   "cb5": "python cnt.py C sweep-box-x FLAGSHIP cell=.5 most=5000",
+   "cd": "python cnt.py C sweep-disc-x FLAGSHIP cell=1 most=5000; python cnt.py C sweep-disc-x FLAGSHIP cell=.5 most=5000",
+   "bb1": "python cnt.py B sweep-box-x FLAGSHIP cell=1 most=5000",
+   "bb5": "python cnt.py B sweep-box-x FLAGSHIP cell=.5 most=5000",
+   "bd": "python cnt.py B sweep-disc-x FLAGSHIP cell=1 most=5000; python cnt.py B sweep-disc-x FLAGSHIP cell=.5 most=5000",
+   "sb1": "python cnt.py STR sweep-box-x FLAGSHIP cell=1 most=5000",
+   "sb5": "python cnt.py STR sweep-box-x FLAGSHIP cell=.5 most=5000",
+   "sd": "python cnt.py STR sweep-disc-x FLAGSHIP cell=1 most=5000; python cnt.py STR sweep-disc-x FLAGSHIP cell=.5 most=5000",
+   "jb": "python cnt.py JOI sweep-box-x FLAGSHIP cell=1 most=2000; python cnt.py JOI sweep-box-x FLAGSHIP cell=.5 most=2000",
+   "jd": "python cnt.py JOI sweep-disc-x FLAGSHIP cell=1 most=2000; python cnt.py JOI sweep-disc-x FLAGSHIP cell=.5 most=2000"
+  },
+  "files": [
+   "bend.py",
+   "cnt.py",
+   "fade9b.py",
+   "film.py",
+   "form1b.py",
+   "form1c.py",
+   "formstr.py",
+   "joi/core.py",
+   "joi/dist.py",
+   "joi/form.py",
+   "joi/joi8.py",
+   "joi/pieces.py",
+   "rec.py",
+   "room.py",
+   "room2.py",
+   "run9add.py",
+   "scene8.py",
+   "scene9.py",
+   "silent.py",
+   "two.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b19075932163a14e8a275fe468384db43a3dc75c1a1840e3fc3c290f6ed62dd8",
+   "seat_commit": "a8b7bab9b105cb9d3f4c8bcaee46da4db152d906",
+   "committed": "2026-12-30T16:03:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
