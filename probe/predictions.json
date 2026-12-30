@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-30T07:53:20+00:00, committed before the probe ran: diag probe r8sc3-lr, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "rlb": "timeout 1500 python -W ignore refsmall.py scenes3/lball-0.3.json scenes3/lball-0.45.json scenes3/lball-0.6.json q=1.7/1.3",
+   "rlx": "timeout 1500 python -W ignore refsmall.py scenes3/lbox-0.3.json scenes3/lbox-0.45.json scenes3/lbox-0.6.json q=1.9/1.4"
+  },
+  "files": [
+   "form1b3.py",
+   "form3j.py",
+   "gen3s.py",
+   "gensc.py",
+   "ladder.py",
+   "ref3.py",
+   "refsmall.py",
+   "run.py",
+   "scene3.py",
+   "scenes3/lball-0.3.json",
+   "scenes3/lball-0.45.json",
+   "scenes3/lball-0.6.json",
+   "scenes3/lbox-0.3.json",
+   "scenes3/lbox-0.45.json",
+   "scenes3/lbox-0.6.json",
+   "score3.py",
+   "soft3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7f0a92f25edf49dac752f1303afc1b1d1eb8373e6e602b33371cee9aaed535bd",
+   "seat_commit": "30d72b3fbdea35923cb2b9aaa8d694a699aaa26f",
+   "committed": "2026-12-30T07:53:17+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
