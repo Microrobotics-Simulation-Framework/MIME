@@ -1,0 +1,1 @@
+mlat	python -W ignore score8.py form.py scenes/dense-ball-thin4.json scenes/dense-box-thin4.json scenes/dense-turn-thin4.json scenes/dense-ball-thin16.json scenes/dense-box-thin16.json scenes/dense-turn-thin16.json out=res.jsonl cell=1/.5
