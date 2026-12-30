@@ -1,0 +1,37 @@
+[
+ {
+  "path": "sc/rel-heavy.json",
+  "sha256_local": "29f80597def5c21508071da10ff64abb4d25f47cc4dbb4931b05c3f8f363628a",
+  "sha256_copied": "29f80597def5c21508071da10ff64abb4d25f47cc4dbb4931b05c3f8f363628a"
+ },
+ {
+  "path": "sc/rel-soft.json",
+  "sha256_local": "3567542762da98cc2a13f478d18740294205814a66bf4c3f4fba73b2014ad0e7",
+  "sha256_copied": "3567542762da98cc2a13f478d18740294205814a66bf4c3f4fba73b2014ad0e7"
+ },
+ {
+  "path": "sc/rel-stiff.json",
+  "sha256_local": "cbabc793026540a28c147b6223275c3cb2f0584cc856a35a314064dd711cf895",
+  "sha256_copied": "cbabc793026540a28c147b6223275c3cb2f0584cc856a35a314064dd711cf895"
+ },
+ {
+  "path": "sc/release.json",
+  "sha256_local": "90b49958267f3bef81ac1eb48ed5850129863d666ef7d29eb85147fedaa40427",
+  "sha256_copied": "90b49958267f3bef81ac1eb48ed5850129863d666ef7d29eb85147fedaa40427"
+ },
+ {
+  "path": "sob.py",
+  "sha256_local": "4f506af194cbc31c506c7e0528d52264e6224097d9dabab62a08c154ea933a40",
+  "sha256_copied": "4f506af194cbc31c506c7e0528d52264e6224097d9dabab62a08c154ea933a40"
+ },
+ {
+  "path": "sobrun.py",
+  "sha256_local": "4bbb7f10d4edef9f06632d4cec36d4b2eb08c169cf0de724713917148d8d55f7",
+  "sha256_copied": "4bbb7f10d4edef9f06632d4cec36d4b2eb08c169cf0de724713917148d8d55f7"
+ },
+ {
+  "path": "two.py",
+  "sha256_local": "baca67855e79f60a7d6d79708421d92b37661770360ac6b9c52ebcee5f453916",
+  "sha256_copied": "baca67855e79f60a7d6d79708421d92b37661770360ac6b9c52ebcee5f453916"
+ }
+]
