@@ -1,0 +1,12 @@
+[
+ {
+  "path": "soft_scenes.py",
+  "sha256_local": "ce0fdea08026f72afd92b0121578c49f4d4be5ee49f5380a1cac5d39a347cbc7",
+  "sha256_copied": "ce0fdea08026f72afd92b0121578c49f4d4be5ee49f5380a1cac5d39a347cbc7"
+ },
+ {
+  "path": "truth2.py",
+  "sha256_local": "ad911d9bbf454c47e6bf4fc9dec748d9500449751ca045e06056215c7ccd188a",
+  "sha256_copied": "ad911d9bbf454c47e6bf4fc9dec748d9500449751ca045e06056215c7ccd188a"
+ }
+]
