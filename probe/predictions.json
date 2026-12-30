@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-30T14:48:12+00:00, committed before the probe ran: diag probe r9pls-p, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "p1bplus": "python plane.py 1b plus 0 3",
+   "p1btee": "python plane.py 1b tee 0 3",
+   "p1bell": "python plane.py 1b ell 0 3",
+   "p1cplus": "python plane.py 1c plus 0 3",
+   "p1ctee": "python plane.py 1c tee 0 3",
+   "p1cell": "python plane.py 1c ell 0 3"
+  },
+  "files": [
+   "bad.py",
+   "bend.py",
+   "form1b3.py",
+   "form1b3w.py",
+   "form3d.py",
+   "form3j.py",
+   "form3w.py",
+   "form3z.py",
+   "line.py",
+   "luck.py",
+   "plane.py",
+   "plane1b.py",
+   "plane1c.py",
+   "run.py",
+   "scene3.py",
+   "scene8.py",
+   "score3.py",
+   "trace.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "15782ccd94709ee7861f1fbfc8b2b5089f591c520be7c0015f652b662a7152a0",
+   "seat_commit": "a769ad906fd68b1ad19df8f2870ae346097de362",
+   "committed": "2026-12-30T14:47:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
