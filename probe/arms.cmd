@@ -1,0 +1,12 @@
+s0	python -W ignore soft3.py scenes3/joined-11.json
+s1	python -W ignore soft3.py scenes3/joined-13.json
+s2	python -W ignore soft3.py scenes3/joined-14.json
+s3	python -W ignore soft3.py scenes3/joined-15.json
+s4	python -W ignore soft3.py scenes3/joined-16.json
+s5	python -W ignore soft3.py scenes3/joined-17.json
+s6	python -W ignore soft3.py scenes3/joined-18.json
+s7	python -W ignore soft3.py scenes3/joined-19.json
+s8	python -W ignore soft3.py scenes3/low-1.json
+s9	python -W ignore soft3.py scenes3/low-13.json
+s10	python -W ignore soft3.py scenes3/block-13.json
+s11	python -W ignore soft3.py scenes3/press-11.json
