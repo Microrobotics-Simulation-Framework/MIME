@@ -1,0 +1,9 @@
+g0	FORM=form1c python -W ignore sc.py sheet,swim,swim-thin cell=1/.5 out=out.jsonl
+g1	FORM=form1c python -W ignore sc.py sheet-dense,hairpin,hairpin-stiff cell=1/.5 out=out.jsonl
+g2	FORM=form1c python -W ignore sc.py round,notch cell=1/.5 out=out.jsonl
+g3	FORM=form1c python -W ignore sc.py three-soft cell=1/.5 out=out.jsonl
+g4	FORM=form1c python -W ignore sc.py slot cell=1/.5 out=out.jsonl
+g5	FORM=form1c python -W ignore sc.py slot-thin cell=1/.5 out=out.jsonl
+g6	FORM=form1c python -W ignore sc.py round-thin cell=1/.5 out=out.jsonl
+g8	FORM=form1c python -W ignore sc.py sheet-1,sheet-2,swim-1,swim-2 cell=1/.5 out=out.jsonl
+g9	FORM=form1c python -W ignore sc.py pair-1,pair-2,hairpin-1 cell=1/.5 out=out.jsonl
