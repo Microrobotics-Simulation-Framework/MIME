@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-30T04:08:25+00:00, committed before the probe ran: diag probe r8sca-jt, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "jt",
+  "arms": {
+   "t0": "python -W ignore tune.py nums_joi.json res.jsonl 0 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t1": "python -W ignore tune.py nums_joi.json res.jsonl 1 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t2": "python -W ignore tune.py nums_joi.json res.jsonl 2 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t3": "python -W ignore tune.py nums_joi.json res.jsonl 3 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t4": "python -W ignore tune.py nums_joi.json res.jsonl 4 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t5": "python -W ignore tune.py nums_joi.json res.jsonl 5 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t6": "python -W ignore tune.py nums_joi.json res.jsonl 6 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t7": "python -W ignore tune.py nums_joi.json res.jsonl 7 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t8": "python -W ignore tune.py nums_joi.json res.jsonl 8 10 box-1000 floor-tilt block-soft joined flats-1e-3",
+   "t9": "python -W ignore tune.py nums_joi.json res.jsonl 9 10 box-1000 floor-tilt block-soft joined flats-1e-3"
+  },
+  "files": [
+   "core.py",
+   "dist.py",
+   "form.py",
+   "joi8.py",
+   "nums_joi.json",
+   "pieces.py",
+   "refs/block-soft.npz",
+   "refs/box-1000.npz",
+   "refs/flats-1e-3.npz",
+   "refs/floor-tilt.npz",
+   "refs/joined.npz",
+   "scene8.py",
+   "scenes/block-soft.json",
+   "scenes/box-1000.json",
+   "scenes/flats-1e-3.json",
+   "scenes/floor-tilt.json",
+   "scenes/joined.json",
+   "scenes/old/box-1000.npz",
+   "score8.py",
+   "tune.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [
+   "CORES=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7f640d76565989a3cfda38c4317175495bb934d48084257e41116e9206303c4b",
+   "seat_commit": "ba601ebf03c70bc73e3a13263a5bf39ed7498371",
+   "committed": "2026-12-30T03:56:19+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
