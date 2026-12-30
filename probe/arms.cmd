@@ -1,0 +1,3 @@
+r9scb-29-a	mkdir -p out ; for s in m-pair m-thin ; do python fit/fmref.py $s out/ref-$s-.0125.json dt=.0125 g_lay=.02 g_laywall=.05 ; done ; python fit/fmref.py m-nip out/ref-m-nip-.0125.json dt=.0125 g_lay=.02 g_laywall=.05
+r9scb-29-b	mkdir -p out ; for s in m-corner ; do python fit/fmref.py $s out/ref-$s-.0125.json dt=.0125 g_lay=.02 g_laywall=.05 ; python fit/fmref.py $s out/ref-$s-.00625.json dt=.00625 g_lay=.02 g_laywall=.05 ; done
+r9scb-29-c	mkdir -p out ; for s in m-pair m-thin ; do python fit/fmref.py $s out/ref-$s-.00625.json dt=.00625 g_lay=.02 g_laywall=.05 ; done ; python fit/fmref.py m-nip out/ref-m-nip-.00625.json dt=.00625 g_lay=.02 g_laywall=.05
