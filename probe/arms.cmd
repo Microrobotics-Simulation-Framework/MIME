@@ -1,0 +1,3 @@
+t2p	python box3.py o.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 full=0.45 && python mv3.py tinyturn-100-b L.json form=lt3 start=put from=0.45 n=1 map=1  && python imp.py 0.45 0.05 1 5 o.npz && rm -f *_full*.npz
+lctl	python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=.2 && python mv3.py tinyturn-1000-b L.json form=lean start=put from=.2 n=1 && rm -f *_full*.npz
+t1p	python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=0.45 && python mv3.py tinyturn-1000-b L.json form=lt3 start=put from=0.45 n=1 map=1  && python imp.py 0.45 0.05 1 5 o.npz && rm -f *_full*.npz
