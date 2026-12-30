@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-30T15:47:52+00:00, committed before the probe ran: diag probe r9edg-3, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9edg-3-h0": "mkdir -p out && export ROOM=-4,4,-4,6 && for t in .34 .7 1.25 2; do for h in .5 1 2; do THICK=$t HR=$h python sweep.py tab d1 .1,.001 1 >> out/h_0.txt; done; done",
+   "r9edg-3-h1": "mkdir -p out && export ROOM=-4,4,-4,6 && for t in .34 .7 1.25 2; do for h in .5 1 2; do THICK=$t HR=$h python sweep.py tab d0.05 .1,.001 1 >> out/h_1.txt; done; done",
+   "r9edg-3-h2": "mkdir -p out && export ROOM=-4,4,-4,6 && for t in .34 .7 1.25 2; do for h in .5 1 2; do THICK=$t HR=$h python sweep.py tab psq@0.7853981634 .1,.001 1 >> out/h_2.txt; done; done",
+   "r9edg-3-r0": "mkdir -p out && export ROOM=-4,4,-4,6 && for n in d1 d0.05 psq@0.7853981634; do python sweep.py ref $n .1,.001 0 1.4,1 > out/r_$n.txt; done",
+   "r9edg-3-h3": "mkdir -p out && export ROOM=-4,4,-4,6 && for n in d1 d0.05 psq@0.7853981634; do THICK=1.25 HR=2 python sweep.py slide $n .001 1 20 .026 > out/s_$n.txt; done"
+  },
+  "files": [
+   "fit.py",
+   "polys.py",
+   "rule.py",
+   "shapes.py",
+   "sweep.py",
+   "taylor.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4d21eea429f648cf267364178c762188a6971ba04151ac4d77671bf369fc7410",
+   "seat_commit": "8b28d589abca8b3ac8ab4709ecec3b8f1ad006c3",
+   "committed": "2026-12-30T15:47:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
