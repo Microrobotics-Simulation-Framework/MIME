@@ -1,0 +1,14 @@
+r8rnd-ra-r100st	python pool.py 2 rnd_r100_st:1000:a rnd_r100_st:1000:z
+r8rnd-ra-r100tu	python pool.py 2 rnd_r100_tu:1000:a rnd_r100_tu:1000:z
+r8rnd-ra-r50st	python pool.py 2 rnd_r50_st:1000:a rnd_r50_st:1000:z
+r8rnd-ra-r50tu	python pool.py 2 rnd_r50_tu:1000:a rnd_r50_tu:1000:z
+r8rnd-ra-r25st	python pool.py 2 rnd_r25_st:1000:a rnd_r25_st:1000:z
+r8rnd-ra-r25tu	python pool.py 2 rnd_r25_tu:1000:a rnd_r25_tu:1000:z
+r8rnd-ra-r12st	python pool.py 2 rnd_r12_st:1000:a rnd_r12_st:1000:z
+r8rnd-ra-r12tu	python pool.py 2 rnd_r12_tu:1000:a rnd_r12_tu:1000:z
+r8rnd-ra-r0st	python pool.py 2 rnd_r0_st:1000:a rnd_r0_st:1000:z
+r8rnd-ra-r0tu	python pool.py 2 rnd_r0_tu:1000:a rnd_r0_tu:1000:z
+r8rnd-ra-s4st	python pool.py 2 rnd_s4_st:1000:a rnd_s4_st:1000:z
+r8rnd-ra-s4tu	python pool.py 2 rnd_s4_tu:1000:a rnd_s4_tu:1000:z
+r8rnd-ra-s8st	python pool.py 2 rnd_s8_st:1000:a rnd_s8_st:1000:z
+r8rnd-ra-s8tu	python pool.py 2 rnd_s8_tu:1000:a rnd_s8_tu:1000:z

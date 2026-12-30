@@ -1,0 +1,14 @@
+r8rnd-ra-r100st
+r8rnd-ra-r100tu
+r8rnd-ra-r50st
+r8rnd-ra-r50tu
+r8rnd-ra-r25st
+r8rnd-ra-r25tu
+r8rnd-ra-r12st
+r8rnd-ra-r12tu
+r8rnd-ra-r0st
+r8rnd-ra-r0tu
+r8rnd-ra-s4st
+r8rnd-ra-s4tu
+r8rnd-ra-s8st
+r8rnd-ra-s8tu
