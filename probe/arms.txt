@@ -1,0 +1,17 @@
+j1
+j2
+jh
+w0balls
+w0level
+w0edge
+w0corner
+w1balls
+w1level
+w1edge
+w1corner
+w3balls
+w3level
+w3edge
+w3corner
+h0
+hc

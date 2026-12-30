@@ -1,0 +1,22 @@
+[
+ {
+  "path": "run.py",
+  "sha256_local": "c6ba5c68ec1abd6b9673e2284c4c2fab026e74c8e104cc946a5d609ecb24748c",
+  "sha256_copied": "c6ba5c68ec1abd6b9673e2284c4c2fab026e74c8e104cc946a5d609ecb24748c"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "ae5def21dacccd7ab75d166a7df5d654f1c37f36d50aeaac7b3a77bc65de0308",
+  "sha256_copied": "ae5def21dacccd7ab75d166a7df5d654f1c37f36d50aeaac7b3a77bc65de0308"
+ },
+ {
+  "path": "sq.py",
+  "sha256_local": "a3093f4b4a6950144b4b7a1bc7a6a7f141aa95e99da9ecf2bb12f43dadc01c5e",
+  "sha256_copied": "a3093f4b4a6950144b4b7a1bc7a6a7f141aa95e99da9ecf2bb12f43dadc01c5e"
+ },
+ {
+  "path": "trio.py",
+  "sha256_local": "c354df75eb789b1c25e65fdd5812873e7f8b06c10869272fcb6ca6a555f76646",
+  "sha256_copied": "c354df75eb789b1c25e65fdd5812873e7f8b06c10869272fcb6ca6a555f76646"
+ }
+]
