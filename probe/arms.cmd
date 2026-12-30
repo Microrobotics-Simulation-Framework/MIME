@@ -1,0 +1,10 @@
+a0o1	python sweep.py ADD own .5 3 1 0 200; python sweep.py ADD own .25 1.5 1 0 200; python sweep.py ADD own .25 3 1 0 100
+a0o5	python sweep.py ADD own .5 3 .5 0 200; python sweep.py ADD own .25 1.5 .5 0 200; python sweep.py ADD own .25 3 .5 0 100
+a0i1	python sweep.py ADD inner .5 3 1 0 200; python sweep.py ADD inner .25 1.5 1 0 200; python sweep.py ADD inner .25 3 1 0 100
+a0i5	python sweep.py ADD inner .5 3 .5 0 200; python sweep.py ADD inner .25 1.5 .5 0 200; python sweep.py ADD inner .25 3 .5 0 100
+f0	python sweep.py FADE x .5 1.5 1 0 200; python sweep.py FADE x .25 .75 1 0 200; python sweep.py FADE x .125 .4 1 0 100
+a2o1	python sweep.py ADD own .5 3 1 2000 200; python sweep.py ADD own .25 1.5 1 2000 200; python sweep.py ADD own .25 3 1 2000 100
+a2o5	python sweep.py ADD own .5 3 .5 2000 200; python sweep.py ADD own .25 1.5 .5 2000 200; python sweep.py ADD own .25 3 .5 2000 100
+a2i1	python sweep.py ADD inner .5 3 1 2000 200; python sweep.py ADD inner .25 1.5 1 2000 200; python sweep.py ADD inner .25 3 1 2000 100
+a2i5	python sweep.py ADD inner .5 3 .5 2000 200; python sweep.py ADD inner .25 1.5 .5 2000 200; python sweep.py ADD inner .25 3 .5 2000 100
+f2	python sweep.py FADE x .5 1.5 1 2000 200; python sweep.py FADE x .25 .75 1 2000 200; python sweep.py FADE x .125 .4 1 2000 100
