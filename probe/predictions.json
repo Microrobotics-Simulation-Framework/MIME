@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-30T00:23:30+00:00, committed before the probe ran: diag probe r8sqz-2, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "pw0": "python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 eps=1 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 eps=0.25 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 eps=0.0625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 eps=0.015625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 eps=0.00390625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 eps=0.000976562 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 eps=1e-05",
+   "pb0": "python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=0 eps=1 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=0 eps=0.25 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=0 eps=0.0625 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=0 eps=0.015625 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=0 eps=0.00390625 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=0 eps=0.000976562 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=0 eps=1e-05",
+   "ps0": "python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 nb=100 eps=1 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 nb=100 eps=0.25 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 nb=100 eps=0.0625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 nb=100 eps=0.015625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 nb=100 eps=0.00390625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 nb=100 eps=0.000976562 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=0 nb=100 eps=1e-05",
+   "pw1": "python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 eps=1 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 eps=0.25 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 eps=0.0625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 eps=0.015625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 eps=0.00390625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 eps=0.000976562 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 eps=1e-05",
+   "pb1": "python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=1 eps=1 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=1 eps=0.25 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=1 eps=0.0625 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=1 eps=0.015625 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=1 eps=0.00390625 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=1 eps=0.000976562 && python -W ignore run.py scene=pair h=1 hb=.5 n=6 add=1 eps=1e-05",
+   "ps1": "python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 nb=100 eps=1 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 nb=100 eps=0.25 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 nb=100 eps=0.0625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 nb=100 eps=0.015625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 nb=100 eps=0.00390625 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 nb=100 eps=0.000976562 && python -W ignore run.py scene=pair h=1 hb=1 n=6 add=1 nb=100 eps=1e-05",
+   "pn": "python -W ignore run.py scene=pair h=1 hb=1 n=9 add=0 eig=0 cg=0 eps=0.015625 && python -W ignore run.py scene=pair h=1 hb=1 n=9 add=0 eig=0 cg=0 eps=0.000976562",
+   "ol": "python -W ignore run.py scene=open h=1 hb=1 n=7 eig=0 cg=0 eps=0.0625 && python -W ignore run.py scene=open h=1 hb=1 n=7 eig=0 cg=0 eps=0.015625 && python -W ignore run.py scene=open h=1 hb=1 n=7 eig=0 cg=0 eps=0.00390625 && python -W ignore run.py scene=open h=1 hb=1 n=7 eig=0 cg=0 eps=0.000976562 && python -W ignore run.py scene=open h=1 hb=1 n=7 eig=0 cg=0 eps=1e-05",
+   "ta": "python -W ignore run.py scene=trio h=1 hb=1 n=3 eig=0 add=1 fade=quart eps=0.5 && python -W ignore run.py scene=trio h=1 hb=1 n=3 eig=0 add=1 fade=quart eps=0.25 && python -W ignore run.py scene=trio h=1 hb=1 n=3 eig=0 add=1 fade=quart eps=0.125 && python -W ignore run.py scene=trio h=1 hb=1 n=3 eig=0 add=1 fade=quart eps=0.0625",
+   "gl": "python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 form=soft eps=0.00390625 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 form=soft eps=0.000976562 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 form=soft eps=0.0001 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 form=soft eps=1e-05 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 form=lift eps=0.00390625 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 form=lift eps=0.000976562 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 form=lift eps=0.0001 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 form=lift eps=1e-05",
+   "ga": "python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 cg=0 alone=2 eps=1 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 cg=0 alone=2 eps=0.5 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 cg=0 alone=2 eps=0.25 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 cg=0 alone=2 eps=0.125 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 cg=0 alone=2 eps=0.0625 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 cg=0 alone=2 eps=0.03125 && python -W ignore run.py scene=gap h=1 hb=1 n=4 eig=0 cg=0 alone=2 eps=0.015625 && python -W ignore run.py scene=gap h=1 hb=.5 n=4 eig=0 cg=0 alone=2 eps=1 && python -W ignore run.py scene=gap h=1 hb=.5 n=4 eig=0 cg=0 alone=2 eps=0.5 && python -W ignore run.py scene=gap h=1 hb=.5 n=4 eig=0 cg=0 alone=2 eps=0.25 && python -W ignore run.py scene=gap h=1 hb=.5 n=4 eig=0 cg=0 alone=2 eps=0.125 && python -W ignore run.py scene=gap h=1 hb=.5 n=4 eig=0 cg=0 alone=2 eps=0.0625 && python -W ignore run.py scene=gap h=1 hb=.5 n=4 eig=0 cg=0 alone=2 eps=0.03125 && python -W ignore run.py scene=gap h=1 hb=.5 n=4 eig=0 cg=0 alone=2 eps=0.015625"
+  },
+  "files": [
+   "run.py",
+   "scenes.py",
+   "sq.py",
+   "trio.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "58a5b10db2d94ca5e7ed6526e1bd4e613568c7b4059029c45f6fa1ec770068e6",
+   "seat_commit": "2a0975af679ff32ec613c6ddf6eca9a056daabc4",
+   "committed": "2026-12-30T00:23:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
