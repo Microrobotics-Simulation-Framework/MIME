@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-30T05:52:57+00:00, committed before the probe ran: diag probe r8mv3-j, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "jt1p": "python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=0.45 >box.txt && python mv3.py tinyturn-1000-b L.json form=jo3 start=put from=0.45 n=1 map=1 && python imp.py 0.45 0.05 1 5 o.npz && rm -f *_full*.npz V.npy",
+   "js1p": "python box3.py o.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=0.45 >box.txt && python mv3.py tiny-1000-b L.json form=jo3 start=put from=0.45 n=1 map=1 && python imp.py 0.45 0.05 1 0 o.npz && rm -f *_full*.npz V.npy",
+   "jt1m": "python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=0.4,0.45 >box.txt && python mv3.py tinyturn-1000-b L.json form=jo3 start=put from=0.4 n=2 map=1 && python imp.py 0.4 0.05 2 5 o.npz && rm -f *_full*.npz V.npy",
+   "js1m": "python box3.py o.npz scene=tiny start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=0.4,0.45 >box.txt && python mv3.py tiny-1000-b L.json form=jo3 start=put from=0.4 n=2 map=1 && python imp.py 0.4 0.05 2 0 o.npz && rm -f *_full*.npz V.npy",
+   "jt1c": "python box3.py o.npz scene=tinyturn start=soft rho=1000 d=.01 g=1.16 hm=.24 dt=.0015 out=.0125 T=.5 full=0.45 >box.txt && python mv3.py tinyturn-1000-c L.json form=jo3 start=put from=0.45 n=2 map=1 && python imp.py 0.45 0.025 2 5 o.npz && rm -f *_full*.npz V.npy",
+   "jt2m": "python box3.py o.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 full=0.4,0.45 >box.txt && python mv3.py tinyturn-100-b L.json form=jo3 start=put from=0.4 n=2 map=1 && python imp.py 0.4 0.05 2 5 o.npz && rm -f *_full*.npz V.npy",
+   "js2m": "python box3.py o.npz scene=tiny start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 full=0.4,0.45 >box.txt && python mv3.py tiny-100-b L.json form=jo3 start=put from=0.4 n=2 map=1 && python imp.py 0.4 0.05 2 0 o.npz && rm -f *_full*.npz V.npy",
+   "jt2p": "python box3.py o.npz scene=tinyturn start=soft rho=100 d=.01333 g=1.104 hm=.16 dt=.004 out=.0125 T=.5 full=0.45 >box.txt && python mv3.py tinyturn-100-b L.json form=jo3 start=put from=0.45 n=1 map=1 && python imp.py 0.45 0.05 1 5 o.npz && rm -f *_full*.npz V.npy"
+  },
+  "files": [
+   "avg3.py",
+   "axi.py",
+   "box3.py",
+   "chk.py",
+   "chkput.py",
+   "dist.py",
+   "distq.py",
+   "fast.py",
+   "imp.py",
+   "jo3.py",
+   "jo3ad.py",
+   "lean.py",
+   "link.py",
+   "lt3.py",
+   "mkref.py",
+   "mv3.py",
+   "points3.py",
+   "quad.py",
+   "quick.py",
+   "rule.py",
+   "run.py",
+   "s3.py",
+   "scenes.py",
+   "scenes3.py",
+   "travel.py",
+   "twin3.py",
+   "wide.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bb704184e3f7821effda7505bcbd203069e27a42c2eb079a90e18cef87e2f169",
+   "seat_commit": "5047ddfd32921532c1bd9d0a131d03715d9e2b76",
+   "committed": "2026-12-30T05:52:53+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
