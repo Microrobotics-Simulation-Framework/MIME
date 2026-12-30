@@ -1,0 +1,1 @@
+r9sca-z1-a	python -W ignore jm.py F sb m_F2f_sb_1_0.05.json dt=0.05 fault=.001 && python -W ignore jm.py B sb m_B2f_sb_1_0.05.json dt=0.05 fault=.001 T=.4 && python -W ignore jm.py C sb m_C2f_sb_1_0.05.json dt=0.05 fault=.001 T=.3
