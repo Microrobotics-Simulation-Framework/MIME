@@ -1,0 +1,32 @@
+[
+ {
+  "path": "form.py",
+  "sha256_local": "550d55df09d36bec34748eb39122f833cbb66322a3b56282e903239bbbb52988",
+  "sha256_copied": "550d55df09d36bec34748eb39122f833cbb66322a3b56282e903239bbbb52988"
+ },
+ {
+  "path": "g2.py",
+  "sha256_local": "a2e437a2a90d3f7696b78a643a0cde24f0cdd25f421efef8dda65ff13510e59b",
+  "sha256_copied": "a2e437a2a90d3f7696b78a643a0cde24f0cdd25f421efef8dda65ff13510e59b"
+ },
+ {
+  "path": "ga2run.py",
+  "sha256_local": "96338722af36f0cfc4be15204be8eccfcbb367f022d49414b23ce1aacc8638b8",
+  "sha256_copied": "96338722af36f0cfc4be15204be8eccfcbb367f022d49414b23ce1aacc8638b8"
+ },
+ {
+  "path": "sc/f-pair0.json",
+  "sha256_local": "3902d03307a167f22ca8c69cba6dbe81cdd4836c147a8c86c0c183c947c75cc4",
+  "sha256_copied": "3902d03307a167f22ca8c69cba6dbe81cdd4836c147a8c86c0c183c947c75cc4"
+ },
+ {
+  "path": "sc/f-pair1.json",
+  "sha256_local": "8808d7a8ece399c79c152cd44d90af98b4c6f6db52acb4acd469d33b386de347",
+  "sha256_copied": "8808d7a8ece399c79c152cd44d90af98b4c6f6db52acb4acd469d33b386de347"
+ },
+ {
+  "path": "sc/m-pair.json",
+  "sha256_local": "9aec57269fbd2bff8546a9f1f791d2cc1f549d61ef3cfe476c3aa2739df64edb",
+  "sha256_copied": "9aec57269fbd2bff8546a9f1f791d2cc1f549d61ef3cfe476c3aa2739df64edb"
+ }
+]
