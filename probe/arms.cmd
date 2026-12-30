@@ -1,0 +1,2 @@
+r9scb-20-b	python -W ignore addrun.py glide big-line2 FLAGSHIP .05 .5 T=1.5 ; python -W ignore addrun.py glide big-turned FLAGSHIP .05 .5 T=1.5 ; python -W ignore addrun.py glide big-turned FLAGSHIP .025 .5 T=1.5 ; python -W ignore addrun.py glide big-line2 FLAGSHIP .05 .25 T=1.5
+r9scb-20-c	python -W ignore addrun.py glide big-turned FLAGSHIP .05 .25 T=1.5 ; python -W ignore addrun.py glide big-line2 FLAGSHIP .025 .5 T=1.5
