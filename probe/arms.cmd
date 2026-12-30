@@ -1,0 +1,1 @@
+r9scb-38-o	for d in .05 .025 ; do python fatk.py orbit disc dt=$d ; done ; python fatk.py orbit disc dt=.05 gap=.001 ; python fatk.py orbit disc dt=.05 H=.25 T=8 ; python fatk.py jump m-corner N=41 span=.005 H=.5 ; python fatk.py jump m-corner N=41 span=.0005 H=.5 ; python fatk.py jump m-pair N=41 span=.02
