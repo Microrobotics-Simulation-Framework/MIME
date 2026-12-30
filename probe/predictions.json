@@ -1,0 +1,94 @@
+{
+ "written": "2026-12-30T15:55:33+00:00, committed before the probe ran: diag probe r9sca-m1, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9sca-m1-b-gd": "python -W ignore jm.py B gd m_B_gd_1_0.05.json dt=.05",
+   "r9sca-m1-b-gb": "python -W ignore jm.py B gb m_B_gb_1_0.05.json dt=.05",
+   "r9sca-m1-b-tb": "python -W ignore jm.py B tb m_B_tb_1_0.05.json dt=.05",
+   "r9sca-m1-b-sb": "python -W ignore jm.py B sb m_B_sb_1_0.05.json dt=.05",
+   "r9sca-m1-s-gd": "python -W ignore jm.py S gd m_S_gd_1_0.05.json dt=.05 && python -W ignore jm.py S gd m_S_gd_1_0.025.json dt=.025",
+   "r9sca-m1-s-gb": "python -W ignore jm.py S gb m_S_gb_1_0.05.json dt=.05 && python -W ignore jm.py S gb m_S_gb_1_0.025.json dt=.025",
+   "r9sca-m1-s-tb": "python -W ignore jm.py S tb m_S_tb_1_0.05.json dt=.05 && python -W ignore jm.py S tb m_S_tb_1_0.025.json dt=.025",
+   "r9sca-m1-s-sb": "python -W ignore jm.py S sb m_S_sb_1_0.05.json dt=.05 && python -W ignore jm.py S sb m_S_sb_1_0.025.json dt=.025"
+  },
+  "files": [
+   "ale9.py",
+   "bend.py",
+   "core.py",
+   "dist.py",
+   "drawn.json",
+   "fem8.py",
+   "film8.py",
+   "form.py",
+   "form1b.py",
+   "form1c.py",
+   "gen8.py",
+   "jm.py",
+   "joi8.py",
+   "jref.py",
+   "jscn.py",
+   "jsw.py",
+   "march.py",
+   "old/wb.npz",
+   "old/wd.npz",
+   "pieces.py",
+   "rec.py",
+   "ref8.py",
+   "rm.py",
+   "rmrun.py",
+   "scene8.py",
+   "scene9.py",
+   "score8.py",
+   "strform.py",
+   "truth9.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4",
+   "OMP_NUM_THREADS=2",
+   "OPENBLAS_NUM_THREADS=2",
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1d079a42bf8b3697ced459d12417a4e6724f9583d998cafd1c23b69f52b499af",
+   "seat_commit": "b52c23acac4cde02b61f1bd52d62f6ff968dcca1",
+   "committed": "2026-12-30T15:54:52+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
