@@ -1,0 +1,69 @@
+{
+ "written": "2026-12-30T16:15:59+00:00, committed before the probe ran: diag probe r9ga2-5, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9ga2-k1": "python t4.py .5,128,12,1.2,.2,1.14,8,10 .5,128,16,1.2,.2,1.1,8,10",
+   "r9ga2-t1": "python t6.py F2 128 8 .05 .05 trace 100 6,7,1",
+   "r9ga2-t2": "python t6.py F2 128 8 .05 .025 trace 100 6,7,1",
+   "r9ga2-t3": "python t6.py F2 128 8 .05 .0125 trace 100 6,7,1",
+   "r9ga2-t4": "python t6.py F3 128 12 .25 .05 trace 100 6,8,4",
+   "r9ga2-t5": "python t6.py F3 128 12 .25 .025 trace 100 6,8,4",
+   "r9ga2-t6": "python t6.py F3 128 12 .5 .025 trace 100 4,8,8",
+   "r9ga2-t7": "python t6.py F3 128 16 .25 .0125 trace 100 6,8,4",
+   "r9ga2-t8": "python t6.py F2 128 8 .05 .0125 explicit 100 6,7,1",
+   "r9ga2-t9": "python t6.py F3 128 12 .25 .025 explicit 100 6,8,4",
+   "r9ga2-d1": "python t6.py F2 128 8 .05 .05 dg 100 6,7,1",
+   "r9ga2-d2": "python t6.py F2 128 8 .05 .025 dg 100 6,7,1",
+   "r9ga2-d3": "python t6.py F3 128 12 .25 .05 dg 100 6,8,4",
+   "r9ga2-d4": "python t6.py F3 128 12 .25 .025 dg 100 6,8,4"
+  },
+  "files": [
+   "g2.py",
+   "t2.py",
+   "t4.py",
+   "t6.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED2.md",
+   "sha256": "155f390d1cd176c8adbd6f66ba2a5e693aeef873d50d1504bffdd9f2c5a2aeb3",
+   "seat_commit": "9da82f25c4d611f6006a8e8463b8df43ef486c55",
+   "committed": "2026-12-30T16:15:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
