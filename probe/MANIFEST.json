@@ -1,0 +1,22 @@
+[
+ {
+  "path": "rm.py",
+  "sha256_local": "31760a9be44a53105fb86a521a79b2894d26e208fbd43373233b2f2c73dbf2ad",
+  "sha256_copied": "31760a9be44a53105fb86a521a79b2894d26e208fbd43373233b2f2c73dbf2ad"
+ },
+ {
+  "path": "rules.py",
+  "sha256_local": "0d3118c8a2b322e5568fb5b8b90c6cf2ed3c484144f2fb3eb6975a541aeebd1b",
+  "sha256_copied": "0d3118c8a2b322e5568fb5b8b90c6cf2ed3c484144f2fb3eb6975a541aeebd1b"
+ },
+ {
+  "path": "run.py",
+  "sha256_local": "d001918be3810c130b6af22a8bf9cb3bc07d6126fee164f872899b923f54449f",
+  "sha256_copied": "d001918be3810c130b6af22a8bf9cb3bc07d6126fee164f872899b923f54449f"
+ },
+ {
+  "path": "scn.py",
+  "sha256_local": "fe45691306bbe56e3966d0ad7eb556b5fa4aa262d1bcbba0d88bc8d1f408ed90",
+  "sha256_copied": "fe45691306bbe56e3966d0ad7eb556b5fa4aa262d1bcbba0d88bc8d1f408ed90"
+ }
+]
