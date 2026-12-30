@@ -1,0 +1,10 @@
+w0	python -W ignore ref8.py scenes/wedge-slot.json scenes/plug.json scenes/slant.json && python -W ignore score8.py form.py scenes/wedge-slot.json scenes/plug.json scenes/slant.json cell=1/.5 out=out.jsonl
+w1	python -W ignore ref8.py scenes/ring.json scenes/ring-open.json scenes/foil.json && python -W ignore score8.py form.py scenes/ring.json scenes/ring-open.json scenes/foil.json cell=1/.5 out=out.jsonl
+w2	python -W ignore ref8.py scenes/meet3.json scenes/sectors3.json scenes/L-corner.json && python -W ignore score8.py form.py scenes/meet3.json scenes/sectors3.json scenes/L-corner.json cell=1/.5 out=out.jsonl
+w3	python -W ignore ref8.py scenes/fold.json scenes/meander.json && python -W ignore score8.py form.py scenes/fold.json scenes/meander.json cell=1/.5 out=out.jsonl
+w4	python -W ignore ref8.py scenes/comb.json scenes/slant-block.json scenes/cup.json && python -W ignore score8.py form.py scenes/comb.json scenes/slant-block.json scenes/cup.json cell=1/.5 out=out.jsonl
+w5	python -W ignore ref8.py scenes/big-small.json scenes/big-small-box.json scenes/stiff-bar.json && python -W ignore score8.py form.py scenes/big-small.json scenes/big-small-box.json scenes/stiff-bar.json cell=1/.5 out=out.jsonl
+w6	python -W ignore ref8.py scenes/stiff-skin.json scenes/grow.json scenes/grow-soft.json && python -W ignore score8.py form.py scenes/stiff-skin.json scenes/grow.json scenes/grow-soft.json cell=1/.5 out=out.jsonl
+w7	python -W ignore ref8.py scenes/crowd.json scenes/dense-1e4.json scenes/dense-soft-1e4.json && python -W ignore score8.py form.py scenes/crowd.json scenes/dense-1e4.json scenes/dense-soft-1e4.json cell=1/.5 out=out.jsonl
+w8	python -W ignore ref8.py scenes/sq-near.json scenes/sq-ball.json scenes/sq-slot.json && python -W ignore score8.py form.py scenes/sq-near.json scenes/sq-ball.json scenes/sq-slot.json cell=1/.5 out=out.jsonl
+w9	python -W ignore ref8.py scenes/sq-sheet.json scenes/sheets2.json scenes/wall-corner.json scenes/wall-block.json && python -W ignore score8.py form.py scenes/sq-sheet.json scenes/sheets2.json scenes/wall-corner.json scenes/wall-block.json cell=1/.5 out=out.jsonl
