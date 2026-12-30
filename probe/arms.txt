@@ -1,0 +1,6 @@
+t-str-zero
+d-1c-f
+g-str-flag
+t-str-flag
+b-tilt-f
+c-1b
