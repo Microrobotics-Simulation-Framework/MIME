@@ -1,0 +1,22 @@
+[
+ {
+  "path": "prism.py",
+  "sha256_local": "9ae6b10476d8dd9418a24411a1a18f134692eee2600612d27400f07697f7f976",
+  "sha256_copied": "9ae6b10476d8dd9418a24411a1a18f134692eee2600612d27400f07697f7f976"
+ },
+ {
+  "path": "ref3.py",
+  "sha256_local": "fa6c8acbdf97972e807df92a73cc13f21bdbcf15c16baa124c5fb7ebddaf9fdf",
+  "sha256_copied": "fa6c8acbdf97972e807df92a73cc13f21bdbcf15c16baa124c5fb7ebddaf9fdf"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "3678ec93f75485eb240025308bcb2904b30548c2f1d24e8eff45d22cb50186a4",
+  "sha256_copied": "3678ec93f75485eb240025308bcb2904b30548c2f1d24e8eff45d22cb50186a4"
+ },
+ {
+  "path": "scenes3.py",
+  "sha256_local": "3b63bd08fb2ed495efb0073de3a711de4c27d6a31c192494cf4ce3a159c5057f",
+  "sha256_copied": "3b63bd08fb2ed495efb0073de3a711de4c27d6a31c192494cf4ce3a159c5057f"
+ }
+]

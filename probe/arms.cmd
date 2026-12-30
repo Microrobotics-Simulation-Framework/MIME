@@ -1,0 +1,2 @@
+r8rnd-tstp5	python ref3.py tiny_1000_p50_3_p.npz scene=tiny start=soft rho=1000 d=.0133 g=1.16 hm=.24 dt=.0025 T=.55 out=.025 shape=p50_3 rz=.5 && python ref3.py tiny_1000_p50_3_q.npz scene=tiny start=soft rho=1000 d=.0095 g=1.12 hm=.2 dt=.00156250 T=.55 out=.025 shape=p50_3 rz=.5
+r8rnd-tstq4	python ref3.py tiny_1000_q4_16_p.npz scene=tiny start=soft rho=1000 d=.0133 g=1.16 hm=.24 dt=.0025 T=.55 out=.025 shape=q4_16 rz=.5 && python ref3.py tiny_1000_q4_16_q.npz scene=tiny start=soft rho=1000 d=.0095 g=1.12 hm=.2 dt=.00156250 T=.55 out=.025 shape=q4_16 rz=.5
