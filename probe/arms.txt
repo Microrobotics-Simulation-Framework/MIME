@@ -1,0 +1,6 @@
+ball100t
+floor23
+floort23
+bar
+steps
+fault
