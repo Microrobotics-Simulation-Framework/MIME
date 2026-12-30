@@ -1,0 +1,82 @@
+{
+ "written": "2026-12-30T19:52:36+00:00, committed before the probe ran: diag probe r9scb-46, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubm",
+  "arms": {
+   "r9scb-46-f": "python flmrun.py march glide-disc1 .05 own=1 fault=skew ; python flmrun.py march m-corner .05 own=2 fault=skew ; python flmrun.py march glide-box1 .05 own=1 fault=skew"
+  },
+  "files": [
+   "fatk.py",
+   "fit/fmref.py",
+   "fit/rm.py",
+   "fit/run.py",
+   "fit/scn.py",
+   "flmrun.py",
+   "go.py",
+   "multi.py",
+   "sc/big-line.json",
+   "sc/f-corner0.json",
+   "sc/f-corner1.json",
+   "sc/f-pair0.json",
+   "sc/f-pair1.json",
+   "sc/f-strand0.json",
+   "sc/f-strand1.json",
+   "sc/f-wall-box.json",
+   "sc/f-wall-disc.json",
+   "sc/f-wall-tilt.json",
+   "sc/glide-box.json",
+   "sc/glide-box1.json",
+   "sc/glide-box2.json",
+   "sc/glide-disc.json",
+   "sc/glide-disc1.json",
+   "sc/glide-disc2.json",
+   "sc/glide-nearbox.json",
+   "sc/glide-neardisc.json",
+   "sc/glide-tiltbox.json",
+   "sc/m-corner.json",
+   "sc/m-nip.json",
+   "sc/m-pair.json",
+   "sc/m-thin.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d53e94916fb7eaee2e603052c77bd481fce5109c2dd8d8df55cee89eb182f9b7",
+   "seat_commit": "f9dcb879d4d7af2c6291d1a060e8de4bb2c57bce",
+   "committed": "2026-12-30T19:52:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
