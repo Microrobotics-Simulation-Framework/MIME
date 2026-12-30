@@ -1,0 +1,1 @@
+r8wrn-fr4	python ale.py out/f9650012-both_3000_a.json scene=f9650012-both rho=3000 dt=0.01 q=1.15 t1=0.0001 lay=0.015 h=.35 eps=.01 T=0.8 ; python ale.py out/f9650012-both_3000_b.json scene=f9650012-both rho=3000 dt=0.005 q=1.07238 t1=5e-05 lay=0.015 h=.35 eps=.01 T=0.8
