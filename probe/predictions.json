@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-30T14:53:49+00:00, committed before the probe ran: diag probe r9add-m1, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "ma1": "python addmove.py ADD own .5 3 1 .025 100; python addmove.py ADD own .25 1.5 1 .025 100",
+   "ma2": "python addmove.py ADD own .5 3 1 .0125 100; python addmove.py ADD own .25 1.5 1 .0125 100",
+   "ma3": "python addmove.py ADD own .5 3 .5 .0125 100; python addmove.py ADD own .25 1.5 .5 .0125 100",
+   "mi1": "python addmove.py ADD inner .5 3 1 .0125 100; python addmove.py ADD inner .25 1.5 1 .0125 100",
+   "mf1": "python addmove.py FADE x .5 1.5 1 .0125 100; python addmove.py FADE x .25 .75 1 .0125 100; python addmove.py FADE x .25 .75 1 .025 100"
+  },
+  "files": [
+   "addmove.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "23fe603d6b4a3136500a2f946946c2184cff510242d896e8baaa593cfff6b848",
+   "seat_commit": "18cc0576913889f0825a83610164b883bfd267db",
+   "committed": "2026-12-30T14:51:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
