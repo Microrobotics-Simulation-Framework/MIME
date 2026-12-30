@@ -1,0 +1,1 @@
+s0	python -W ignore slide.py old kind=disc al=flag && python -W ignore slide.py ref kind=disc al=flag && python -W ignore slide.py ref kind=disc && python -W ignore slide.py sweep form=1c kind=disc al=flag n=2 b=.02 && python -W ignore slide.py sweep form=str kind=disc al=flag n=2 b=.02
