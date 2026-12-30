@@ -1,0 +1,4 @@
+r8trn-jy	python run.py trnrod-100-a trnrod_100_y.4.json T=.5 start=soft again=1 skew=y.4
+r8trn-jh	python run.py trnrod-100-a trnrod_100_half.json T=.5 start=soft again=1 skew=half
+r8trn-j0	python run.py trnrod-100-a trnrod_100_0.json T=.5 start=soft again=1 && python run.py trnrod-100-a trnrod_100_4.json T=.5 start=soft again=1 skew=.4
+r8trn-i3	python ref3.py trnrod_100_p.npz scene=trnrod start=soft rho=100 d=0.02 g=1.16 hm=0.24 dt=0.005 T=.5 out=.025 && python ref3.py trnrod_100_q.npz scene=trnrod start=soft rho=100 d=0.0133 g=1.12 hm=0.2 dt=0.0033333333 T=.5 out=.025 && python ref3.py trnrod_1000_p.npz scene=trnrod start=soft rho=1000 d=0.012 g=1.16 hm=0.24 dt=0.0025 T=.5 out=.025 && python ref3.py trnrod_1000_q.npz scene=trnrod start=soft rho=1000 d=0.0083 g=1.12 hm=0.2 dt=0.0015625 T=.5 out=.025
