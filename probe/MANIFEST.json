@@ -1,0 +1,22 @@
+[
+ {
+  "path": "march.py",
+  "sha256_local": "b57c9f906ce7c5b6b7e7df7fb683d5015f8ef4021e46ee1c1340ecc78305518e",
+  "sha256_copied": "b57c9f906ce7c5b6b7e7df7fb683d5015f8ef4021e46ee1c1340ecc78305518e"
+ },
+ {
+  "path": "rig.py",
+  "sha256_local": "fc1cac9ec7b0a11600b9ac8c62336c5ef659cbe97a288fa7a6f16e98d0207399",
+  "sha256_copied": "fc1cac9ec7b0a11600b9ac8c62336c5ef659cbe97a288fa7a6f16e98d0207399"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "fd10d56c95ab3099cf4074975cdb2cda0288a25575f66c55c745402d679937c7",
+  "sha256_copied": "fd10d56c95ab3099cf4074975cdb2cda0288a25575f66c55c745402d679937c7"
+ },
+ {
+  "path": "strform.py",
+  "sha256_local": "77e4373613e0bfd8938371f785d64115ea4b6875746d78db0f39e1c1f9ae48e7",
+  "sha256_copied": "77e4373613e0bfd8938371f785d64115ea4b6875746d78db0f39e1c1f9ae48e7"
+ }
+]
