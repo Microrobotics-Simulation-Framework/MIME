@@ -1,0 +1,61 @@
+{
+ "written": "2026-12-30T06:24:45+00:00, committed before the probe ran: diag probe r8sca-clean, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "lean",
+  "arms": {
+   "clean": "python -W ignore score8.py leanf.py scenes/ell-dense.json out=res.jsonl cell=1/.5"
+  },
+  "files": [
+   "lean_yardstick.py",
+   "leanf.py",
+   "refs/ell-dense.npz",
+   "scene8.py",
+   "scenes/ell-dense.json",
+   "scenes/old/ell-dense.npz",
+   "score8.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1d2d87b05de259faccd01b098ae2d4a330de469f9a7bfa342c2179ae70fefbf5",
+   "seat_commit": "06700cebd98ecd532febf5a6bbea27fdd8c13f70",
+   "committed": "2026-12-30T06:05:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
