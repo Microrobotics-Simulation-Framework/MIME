@@ -1,0 +1,64 @@
+{
+ "written": "2026-12-30T01:41:26+00:00, committed before the probe ran: diag probe r8afr-6, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "chk",
+  "arms": {
+   "r8afr-c1": "python -W ignore a8.py .1 1e4 form:1:slot=2 form:1:slot=1 form:.5:slot=2",
+   "r8afr-c3": "python -W ignore a8.py .3 1e4 form:1:slot=2 form:1:slot=1 form:.5:slot=2"
+  },
+  "files": [
+   "a8.py",
+   "fem8.py",
+   "film8.py",
+   "form.py",
+   "formold.py",
+   "gen8.py",
+   "judge.py",
+   "ref8.py",
+   "scene8.py",
+   "score8.py",
+   "tri.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0bb229e8b631bf1f0ac59f827073b85952060a189495d1c062462844ac9d86aa",
+   "seat_commit": "79bcc7255734c732a6588e688aa6b32a2f1de1cd",
+   "committed": "2026-12-30T01:40:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
