@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-30T03:44:07+00:00, committed before the probe ran: diag probe r8mov-t, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "t0": "python truth2.py slow slow_A.json k=3 hout=.6 hface=.2 hedge=.04 dt=.0125 && python truth2.py slow slow_B.json k=4 hout=.5 hface=.15 hedge=.02 dt=.00625",
+   "t1": "python truth2.py mid mid_A.json k=3 hout=.6 hface=.2 hedge=.04 dt=.0125 && python truth2.py mid mid_B.json k=4 hout=.5 hface=.15 hedge=.02 dt=.00625 && python truth2.py planted planted_A.json k=3 hout=.6 hface=.2 hedge=.04 dt=.0125",
+   "t2": "python truth2.py dense dense_A.json k=3 hout=.6 hface=.2 hedge=.04 dt=.0125 && python truth2.py dense dense_B.json k=4 hout=.5 hface=.15 hedge=.02 dt=.00625",
+   "t3": "python truth2.py pair pair_A.json k=3 hout=.6 hface=.2 hedge=.04 dt=.0125 && python truth2.py pair pair_B.json k=4 hout=.5 hface=.15 hedge=.02 dt=.00625",
+   "t4": "python truth2.py pair_dense pair_dense_A.json k=3 hout=.6 hface=.2 hedge=.04 dt=.0125 && python truth2.py pair_dense pair_dense_B.json k=4 hout=.5 hface=.15 hedge=.02 dt=.00625",
+   "t5": "python truth2.py swim swim_A.json k=3 hout=.6 hface=.2 hedge=.04 dt=.00625 && python truth2.py swim swim_B.json k=4 hout=.5 hface=.15 hedge=.02 dt=.003125 && python truth2.py swim swim_H.json headG=1000 k=3 hout=.6 hface=.2 hedge=.04 dt=.00625"
+  },
+  "files": [
+   "soft_scenes.py",
+   "truth2.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1aa608c48e5735b767b767f741d5af45684b59224d0d29b563b851804adc927a",
+   "seat_commit": "96fc367bc91c547e0f3fdcbc07b028aa826a8d87",
+   "committed": "2026-12-30T03:44:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
