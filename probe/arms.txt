@@ -1,0 +1,8 @@
+r9sca-m1-b-gd
+r9sca-m1-b-gb
+r9sca-m1-b-tb
+r9sca-m1-b-sb
+r9sca-m1-s-gd
+r9sca-m1-s-gb
+r9sca-m1-s-tb
+r9sca-m1-s-sb
