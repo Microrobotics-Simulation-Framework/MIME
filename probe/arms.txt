@@ -1,0 +1,8 @@
+r8trn-A40
+r8trn-A44
+r8trn-B40
+r8trn-B44
+r8trn-f40
+r8trn-f44
+r8trn-A30
+r8trn-A34
