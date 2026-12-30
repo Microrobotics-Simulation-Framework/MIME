@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-30T00:20:01+00:00, committed before the probe ran: diag probe r8rnd-ra, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pref",
+  "arms": {
+   "r8rnd-ra-r100st": "python pool.py 2 rnd_r100_st:1000:a rnd_r100_st:1000:z",
+   "r8rnd-ra-r100tu": "python pool.py 2 rnd_r100_tu:1000:a rnd_r100_tu:1000:z",
+   "r8rnd-ra-r50st": "python pool.py 2 rnd_r50_st:1000:a rnd_r50_st:1000:z",
+   "r8rnd-ra-r50tu": "python pool.py 2 rnd_r50_tu:1000:a rnd_r50_tu:1000:z",
+   "r8rnd-ra-r25st": "python pool.py 2 rnd_r25_st:1000:a rnd_r25_st:1000:z",
+   "r8rnd-ra-r25tu": "python pool.py 2 rnd_r25_tu:1000:a rnd_r25_tu:1000:z",
+   "r8rnd-ra-r12st": "python pool.py 2 rnd_r12_st:1000:a rnd_r12_st:1000:z",
+   "r8rnd-ra-r12tu": "python pool.py 2 rnd_r12_tu:1000:a rnd_r12_tu:1000:z",
+   "r8rnd-ra-r0st": "python pool.py 2 rnd_r0_st:1000:a rnd_r0_st:1000:z",
+   "r8rnd-ra-r0tu": "python pool.py 2 rnd_r0_tu:1000:a rnd_r0_tu:1000:z",
+   "r8rnd-ra-s4st": "python pool.py 2 rnd_s4_st:1000:a rnd_s4_st:1000:z",
+   "r8rnd-ra-s4tu": "python pool.py 2 rnd_s4_tu:1000:a rnd_s4_tu:1000:z",
+   "r8rnd-ra-s8st": "python pool.py 2 rnd_s8_st:1000:a rnd_s8_st:1000:z",
+   "r8rnd-ra-s8tu": "python pool.py 2 rnd_s8_tu:1000:a rnd_s8_tu:1000:z"
+  },
+  "files": [
+   "ale.py",
+   "char.py",
+   "fem.py",
+   "iface.py",
+   "pool.py",
+   "ref.py",
+   "scenes.py",
+   "shape.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "numba==0.68.1",
+   "netgen-mesher==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "netgen_occt==7.8.1",
+   "llvmlite==0.50.0"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "be27701d1ac425bd6567a26c52197a3bb239a77865d90ab816610a97c4821bfb",
+   "seat_commit": "57400d3c9405e8baa4dab708bda556a2eacc44ac",
+   "committed": "2026-12-30T00:02:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
