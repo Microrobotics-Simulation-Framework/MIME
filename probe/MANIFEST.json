@@ -1,0 +1,12 @@
+[
+ {
+  "path": "two.py",
+  "sha256_local": "baca67855e79f60a7d6d79708421d92b37661770360ac6b9c52ebcee5f453916",
+  "sha256_copied": "baca67855e79f60a7d6d79708421d92b37661770360ac6b9c52ebcee5f453916"
+ },
+ {
+  "path": "vso.py",
+  "sha256_local": "a43e002e459c3cd8bf18f1058b73bfaa44fe1f68973d3da4c84d8d773eb22c13",
+  "sha256_copied": "a43e002e459c3cd8bf18f1058b73bfaa44fe1f68973d3da4c84d8d773eb22c13"
+ }
+]
