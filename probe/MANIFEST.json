@@ -1,0 +1,142 @@
+[
+ {
+  "path": "gen3.py",
+  "sha256_local": "0952a5a139ebb7eeebd022a5a4e5e8a1c5e9b45565f3b3e1459d6ddd7edde360",
+  "sha256_copied": "0952a5a139ebb7eeebd022a5a4e5e8a1c5e9b45565f3b3e1459d6ddd7edde360"
+ },
+ {
+  "path": "ref3.py",
+  "sha256_local": "744ac7bd14250a77b139aaea4a7732418fa4f44ad436836634d96fd263ed27eb",
+  "sha256_copied": "744ac7bd14250a77b139aaea4a7732418fa4f44ad436836634d96fd263ed27eb"
+ },
+ {
+  "path": "scene3.py",
+  "sha256_local": "fc9790c852998d2d9c67ca06929a319e5c6d0273966b60b75663ab4a42221969",
+  "sha256_copied": "fc9790c852998d2d9c67ca06929a319e5c6d0273966b60b75663ab4a42221969"
+ },
+ {
+  "path": "scenes3/ball3-100.json",
+  "sha256_local": "b02f6c5edd3246800f7e72fc398786f7d2bf0868ff9172c4566a07e94d81ab1e",
+  "sha256_copied": "b02f6c5edd3246800f7e72fc398786f7d2bf0868ff9172c4566a07e94d81ab1e"
+ },
+ {
+  "path": "scenes3/ball3-1000.json",
+  "sha256_local": "76266dda3a1989949fb56c1a7dc0b233a636f625499e7c5a35adb0f3036794c0",
+  "sha256_copied": "76266dda3a1989949fb56c1a7dc0b233a636f625499e7c5a35adb0f3036794c0"
+ },
+ {
+  "path": "scenes3/ball3-dense.json",
+  "sha256_local": "c3cf5ce0885ec2b5f81ef3aa96eefe204ad052a5245fd9c06b7814b93ed61306",
+  "sha256_copied": "c3cf5ce0885ec2b5f81ef3aa96eefe204ad052a5245fd9c06b7814b93ed61306"
+ },
+ {
+  "path": "scenes3/ball3.json",
+  "sha256_local": "bbe8e861ed4898f496079de49873979a473d67b022f41b38261078aa498b674c",
+  "sha256_copied": "bbe8e861ed4898f496079de49873979a473d67b022f41b38261078aa498b674c"
+ },
+ {
+  "path": "scenes3/block-100-0.35-0.json",
+  "sha256_local": "8a59cb86372498849c55a0ed5bc2278b6b8dbc5b3a023bae5c0fdc1c519c1e35",
+  "sha256_copied": "8a59cb86372498849c55a0ed5bc2278b6b8dbc5b3a023bae5c0fdc1c519c1e35"
+ },
+ {
+  "path": "scenes3/block-100-0.35-1000.json",
+  "sha256_local": "b15bff910921e76d757bbddf4713b4106e2bfb9168fb15ef10215c0a6c0a7348",
+  "sha256_copied": "b15bff910921e76d757bbddf4713b4106e2bfb9168fb15ef10215c0a6c0a7348"
+ },
+ {
+  "path": "scenes3/box3-100.json",
+  "sha256_local": "1e4ff755cc0be11b092f8e619954311f51187175bed67b42012ffe612630258c",
+  "sha256_copied": "1e4ff755cc0be11b092f8e619954311f51187175bed67b42012ffe612630258c"
+ },
+ {
+  "path": "scenes3/box3-1000.json",
+  "sha256_local": "a669f84aa5f59f04a90628b4256bd01c17bc2ae3949dc14188cb23259c43a89e",
+  "sha256_copied": "a669f84aa5f59f04a90628b4256bd01c17bc2ae3949dc14188cb23259c43a89e"
+ },
+ {
+  "path": "scenes3/box3-dense.json",
+  "sha256_local": "6cd81b23876819ead2676c8a2b642773eac13a52ddb1e2b12d5fb717f0f21dc5",
+  "sha256_copied": "6cd81b23876819ead2676c8a2b642773eac13a52ddb1e2b12d5fb717f0f21dc5"
+ },
+ {
+  "path": "scenes3/box3.json",
+  "sha256_local": "0f382802f451effca2af5fccbbd63bb67167ead45edbc098151b3c4075c5cbe5",
+  "sha256_copied": "0f382802f451effca2af5fccbbd63bb67167ead45edbc098151b3c4075c5cbe5"
+ },
+ {
+  "path": "scenes3/cant-10000-0.json",
+  "sha256_local": "5d4839ab5c0189e74181cd119e4a95f1a8d9074e93ecfbde165aca9ab41ac210",
+  "sha256_copied": "5d4839ab5c0189e74181cd119e4a95f1a8d9074e93ecfbde165aca9ab41ac210"
+ },
+ {
+  "path": "scenes3/floor3-ball.json",
+  "sha256_local": "ff05a9e2d3b9fee83626ca08f236b057434c15304ba681f3a6f31f4b1abf386c",
+  "sha256_copied": "ff05a9e2d3b9fee83626ca08f236b057434c15304ba681f3a6f31f4b1abf386c"
+ },
+ {
+  "path": "scenes3/floor3-tilt.json",
+  "sha256_local": "a3a7e92eed1eab96207a67eb12ac1a899c6e982893557d2cf65a5de1e53dce01",
+  "sha256_copied": "a3a7e92eed1eab96207a67eb12ac1a899c6e982893557d2cf65a5de1e53dce01"
+ },
+ {
+  "path": "scenes3/floor3.json",
+  "sha256_local": "32cde292242c75a2c7f6a3d1ee53057558166fa3a2fcce08d344b12eed9ab3ad",
+  "sha256_copied": "32cde292242c75a2c7f6a3d1ee53057558166fa3a2fcce08d344b12eed9ab3ad"
+ },
+ {
+  "path": "scenes3/press-1-0.1-1000.json",
+  "sha256_local": "a257f4da2eff57994dede8a3dc62923288936b7b7b4340ae123cbba3a2b7cc6f",
+  "sha256_copied": "a257f4da2eff57994dede8a3dc62923288936b7b7b4340ae123cbba3a2b7cc6f"
+ },
+ {
+  "path": "scenes3/press-100-0.03-0.json",
+  "sha256_local": "824e89e5071983ccb69ccc4143dcc9464fccb835e99e2a3eadb586feb605b17f",
+  "sha256_copied": "824e89e5071983ccb69ccc4143dcc9464fccb835e99e2a3eadb586feb605b17f"
+ },
+ {
+  "path": "scenes3/press-100-0.1-0.json",
+  "sha256_local": "85581a3eb69653b1d6631b85e28a21dd3fb63a60cc7139d2903ef4c3fce1a5b2",
+  "sha256_copied": "85581a3eb69653b1d6631b85e28a21dd3fb63a60cc7139d2903ef4c3fce1a5b2"
+ },
+ {
+  "path": "scenes3/sheet-100-0.1-3.0-0.1-0.json",
+  "sha256_local": "b3a5dc8f46554b257e726b881b18ee794126532bcd7e0636de208ddc030bf200",
+  "sha256_copied": "b3a5dc8f46554b257e726b881b18ee794126532bcd7e0636de208ddc030bf200"
+ },
+ {
+  "path": "scenes3/sheet-100-0.1-3.0-None-0.json",
+  "sha256_local": "8b2af3a070d87b9379a8ee66dddcbc67966e6b918c3f9279db7feabdc749c1f7",
+  "sha256_copied": "8b2af3a070d87b9379a8ee66dddcbc67966e6b918c3f9279db7feabdc749c1f7"
+ },
+ {
+  "path": "scenes3/sheet-10000-0.05-3.0-0.1-0.json",
+  "sha256_local": "9f378c370eb4b447e49126ca722691a6dd2e90b17e66a550c59b8313b156a5bb",
+  "sha256_copied": "9f378c370eb4b447e49126ca722691a6dd2e90b17e66a550c59b8313b156a5bb"
+ },
+ {
+  "path": "scenes3/tilt3-dense.json",
+  "sha256_local": "11c2980b30ba798f7180c02a6c98874c7ed6eed78236e1fda50de1d2d401afea",
+  "sha256_copied": "11c2980b30ba798f7180c02a6c98874c7ed6eed78236e1fda50de1d2d401afea"
+ },
+ {
+  "path": "scenes3/tilt3.json",
+  "sha256_local": "71409c83576a04db686a151653a966cc5d8cd7d1a04d75c13a2ede002726b8d9",
+  "sha256_copied": "71409c83576a04db686a151653a966cc5d8cd7d1a04d75c13a2ede002726b8d9"
+ },
+ {
+  "path": "scenes3/turn3-100.json",
+  "sha256_local": "a40b848c88f1640fee577599533772c80c8ba30eb56d3603b5c710454bdc8510",
+  "sha256_copied": "a40b848c88f1640fee577599533772c80c8ba30eb56d3603b5c710454bdc8510"
+ },
+ {
+  "path": "scenes3/turn3-1000.json",
+  "sha256_local": "17557b15be1013a0e553c7d935d3c8fb357b76a9643078165796e17b0683a13e",
+  "sha256_copied": "17557b15be1013a0e553c7d935d3c8fb357b76a9643078165796e17b0683a13e"
+ },
+ {
+  "path": "score3.py",
+  "sha256_local": "dc373b5b5e418035bec96b1f8348eb2957bb298427bbd643e64efc0ddd894325",
+  "sha256_copied": "dc373b5b5e418035bec96b1f8348eb2957bb298427bbd643e64efc0ddd894325"
+ }
+]

@@ -1,0 +1,13 @@
+c0	python -W ignore ref3.py scenes3/ball3-dense.json q=1/1.4
+c1	python -W ignore ref3.py scenes3/box3.json q=1/1.4
+c2	python -W ignore ref3.py scenes3/box3-dense.json q=1/1.4
+c3	python -W ignore ref3.py scenes3/tilt3-dense.json q=1/1.4
+c4	python -W ignore ref3.py scenes3/floor3.json q=1/1.4
+c5	python -W ignore ref3.py scenes3/floor3-tilt.json q=1/1.4
+c6	python -W ignore ref3.py scenes3/floor3-ball.json q=1/1.4
+c7	python -W ignore ref3.py scenes3/ball3-100.json q=1/1.4
+c8	python -W ignore ref3.py scenes3/box3-100.json q=1/1.4
+c9	python -W ignore ref3.py scenes3/turn3-100.json q=1/1.4
+c10	python -W ignore ref3.py scenes3/ball3-1000.json q=1/1.4
+c11	python -W ignore ref3.py scenes3/box3-1000.json q=1/1.4
+c12	python -W ignore ref3.py scenes3/turn3-1000.json q=1/1.4
