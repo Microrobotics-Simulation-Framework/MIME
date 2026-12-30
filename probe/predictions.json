@@ -1,0 +1,71 @@
+{
+ "written": "2026-12-30T16:01:24+00:00, committed before the probe ran: diag probe r9los-y, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9los-y0": "python -W ignore los.py b_.05.json scene=rnd_r0_st rho=1000 dt=.05 map=1",
+   "r9los-y1": "python -W ignore los.py b_.025.json scene=rnd_r0_st rho=1000 dt=.025",
+   "r9los-y2": "python -W ignore los.py cap4_.025.json scene=rnd_r0_st rho=1000 dt=.025 cap=4 n=12"
+  },
+  "files": [
+   "flow/rnd_r0_tu_1000.npz",
+   "flow/rnd_r0_tu_1000_t4.npz",
+   "lat1bform.py",
+   "latform.py",
+   "los.py",
+   "march.py",
+   "rig.py",
+   "rigi.py",
+   "scene8.py",
+   "scenes.py",
+   "strform.py",
+   "strold.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4",
+   "OMP_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "NUMBA_NUM_THREADS=1"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "093fa1b051d7539717022c24172985202c379ab099aa05ae97a289b05f12c972",
+   "seat_commit": "f061b9e3c868e275fa5b1628a2f13ace4692d972",
+   "committed": "2026-12-30T16:00:05+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
