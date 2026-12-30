@@ -1,0 +1,1 @@
+y0	python -W ignore score3.py fc3d.py scenes3/block-100-0.35-0.json cell=1 lift=1/10 out=res.jsonl && python -W ignore score3.py frc3.py scenes3/sheet-100-0.1-3.0-0.1-0.json cell=1 lift=1 out=res.jsonl
