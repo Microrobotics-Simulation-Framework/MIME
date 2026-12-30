@@ -1,0 +1,75 @@
+{
+ "written": "2026-12-30T06:56:51+00:00, committed before the probe ran: diag probe r8sca-1bb, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "1b",
+  "arms": {
+   "c0": "python -W ignore score8.py form.py scenes/swim.json scenes/swim-thin.json out=res.jsonl cell=1",
+   "c1": "python -W ignore score8.py form.py scenes/slot.json scenes/slot-thin.json scenes/round-thin.json out=res.jsonl cell=1",
+   "c3": "python -W ignore score8.py form.py scenes/flats-1e-4.json out=res.jsonl cell=1",
+   "d1": "python -W ignore score8.py form.py scenes/slot.json scenes/slot-thin.json scenes/round-thin.json out=res.jsonl cell=0.5",
+   "c2": "python -W ignore score8.py form.py scenes/post.json out=res.jsonl cell=1/.5"
+  },
+  "files": [
+   "form.py",
+   "refs/flats-1e-4.npz",
+   "refs/post.npz",
+   "refs/round-thin.npz",
+   "refs/slot-thin.npz",
+   "refs/slot.npz",
+   "refs/swim-thin.npz",
+   "refs/swim.npz",
+   "scene8.py",
+   "scenes/flats-1e-4.json",
+   "scenes/post.json",
+   "scenes/round-thin.json",
+   "scenes/slot-thin.json",
+   "scenes/slot.json",
+   "scenes/swim-thin.json",
+   "scenes/swim.json",
+   "score8.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6b8cb7691e9da3dc9857cb2097e68220f0c011fa049855eb363e6721a2367a98",
+   "seat_commit": "78014d05a590be8078d390723b2a25910fb3b00d",
+   "committed": "2026-12-30T06:50:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
