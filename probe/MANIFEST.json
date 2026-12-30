@@ -1,0 +1,32 @@
+[
+ {
+  "path": "fit.py",
+  "sha256_local": "5239720e09dfc05b58590520ec2d05bd5f585b271a703e56273656338c985ee0",
+  "sha256_copied": "5239720e09dfc05b58590520ec2d05bd5f585b271a703e56273656338c985ee0"
+ },
+ {
+  "path": "polys.py",
+  "sha256_local": "0765bc688ce061c1e24099cce6e8630b8bd4e8613a4bf27d14ee728b94210e11",
+  "sha256_copied": "0765bc688ce061c1e24099cce6e8630b8bd4e8613a4bf27d14ee728b94210e11"
+ },
+ {
+  "path": "rule.py",
+  "sha256_local": "3cd560776fc1ca47517fe1a6d642d1f14ace7b6b5bfd10da5e34fae06784eb8a",
+  "sha256_copied": "3cd560776fc1ca47517fe1a6d642d1f14ace7b6b5bfd10da5e34fae06784eb8a"
+ },
+ {
+  "path": "shapes.py",
+  "sha256_local": "176e99494879e09abfd614f8c7c4dfa8b81340be9973d4595da6cb67582dccfb",
+  "sha256_copied": "176e99494879e09abfd614f8c7c4dfa8b81340be9973d4595da6cb67582dccfb"
+ },
+ {
+  "path": "sweep.py",
+  "sha256_local": "98fdb193bfb0d555401b48e5c31d2225a6774aafd89b2a2015d3501621a49a54",
+  "sha256_copied": "98fdb193bfb0d555401b48e5c31d2225a6774aafd89b2a2015d3501621a49a54"
+ },
+ {
+  "path": "taylor.py",
+  "sha256_local": "e852d023abea1ce5f1d12d976006d53a29707e56dc29ff5895711bd79ca70977",
+  "sha256_copied": "e852d023abea1ce5f1d12d976006d53a29707e56dc29ff5895711bd79ca70977"
+ }
+]
