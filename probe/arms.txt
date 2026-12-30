@@ -1,0 +1,10 @@
+stepsa
+stepsb
+turn1000
+ball1000
+box100
+lift
+tilt23
+fault
+nogrd
+est
