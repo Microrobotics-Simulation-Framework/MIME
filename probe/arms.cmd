@@ -1,0 +1,1 @@
+r8trn-l1	python one.py rod_100_x.4.json half=1.2,.3,.3 c=2.1,2.07,1.9 rho=100 turn=x.4 more=0 && python one.py box_100_x.4.json half=1,.8,.6 rho=100 turn=x.4 more=0 && python one.py plate_100_x.4.json half=1,.8,.1 c=2.1,2.07,1.9 rho=100 turn=x.4 more=0
