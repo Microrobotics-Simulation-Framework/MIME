@@ -1,0 +1,6 @@
+"""free.py key=value: two free discs of radius .8 (density of the fluid), .1 apart, pushed together and past each other for a while, then let go; gaps, energies"""
+import sys, numpy as np, multi as m, go
+o = dict(v.split('=') for v in sys.argv[1:]); H, dt, T = float(o.get('H', .5)), float(o.get('dt', .05)), float(o.get('T', 2)); b = [m.Disc(.8, 3 * H, 2 * H, H, h0=.015, lev=H / .25) for _ in (0, 1)]; s = m.Many((8, 6), H, b, rho=100., rb=1.); c = np.array([[3.1, 2.9, 0], [4.8, 3.1, 0]]); c[1, 0] = 3.1 + np.sqrt(1.7**2 - .04); f = float(o.get('f', 300)); push = lambda t: (t < 1) * np.array([[f, f / 3, 0], [-f, -f / 3, 0]])
+def say(r): d = r['c'][1, :2] - r['c'][0, :2]; print('%.3f gap %.6f speeds %s E %.5g W %.3g D %.3g false %.1e book %.0e' % (r['t'], np.hypot(*d) - 1.6, np.round(r['q'][0], 4), r['E'], r['W'], r['D'], r['false'], r['book']), flush=True)
+O = m.march2(s, dt, T, c0=c, push=push, say=say if 'v' in o else None, stop=lambda r: np.hypot(*(r['c'][1, :2] - r['c'][0, :2])) < 1.6 + 1e-7); W = np.mean([abs(r['W']) for r in O]); g = [np.hypot(*(r['c'][1, :2] - r['c'][0, :2])) - 1.6 for r in O]
+print('dt', dt, 'H', H, 'steps', len(O), 'least gap %.6f last %.6f' % (min(g), g[-1]), 'spin', O[-1]['q'][:, 2].round(4), 'largest false energy %.1e of a mean step, book %.0e' % (max(r['false'] for r in O) / W, max(abs(r['book']) for r in O) / W))
