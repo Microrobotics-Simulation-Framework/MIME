@@ -1,0 +1,4 @@
+g_tilt	python -W ignore score3.py fc3d.py scenes3/tilt3.json cell=.67 lift=1 out=res.jsonl && python -W ignore score3.py fc3d.py scenes3/tilt3.json cell=.67 lift=1 under=3 count=0 out=res.jsonl
+g_box	python -W ignore score3.py fc3d.py scenes3/box3.json cell=.67 lift=1 out=res.jsonl && python -W ignore score3.py fc3d.py scenes3/box3.json cell=.67 lift=1 under=3 count=0 out=res.jsonl
+g_sht	python -W ignore score3.py fc3d.py scenes3/sheet-100-0.1-3.0-0.1-0.json cell=.67 lift=1 out=res.jsonl && python -W ignore score3.py fc3d.py scenes3/sheet-100-0.1-3.0-0.1-0.json cell=.67 lift=1 under=3 count=0 out=res.jsonl
+g_p1	python -W ignore score3.py fc3d.py scenes3/press-100-0.1-0.json cell=.67 lift=1 out=res.jsonl && python -W ignore score3.py fc3d.py scenes3/press-100-0.1-0.json cell=.67 lift=1 under=3 count=0 out=res.jsonl
