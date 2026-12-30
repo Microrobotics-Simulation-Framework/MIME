@@ -1,0 +1,68 @@
+{
+ "written": "2026-12-30T07:30:08+00:00, committed before the probe ran: diag probe r8sca-vjoi, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "joi",
+  "arms": {
+   "v1": "python -W ignore score8.py joi8.py scenes/plus-a.json out=res.jsonl cell=1",
+   "v2": "python -W ignore score8.py joi8.py scenes/squeeze-58780.json scenes/ell-b.json out=res.jsonl cell=1"
+  },
+  "files": [
+   "core.py",
+   "dist.py",
+   "form.py",
+   "joi8.py",
+   "pieces.py",
+   "refs/ell-b.npz",
+   "refs/plus-a.npz",
+   "refs/squeeze-58780.npz",
+   "scene8.py",
+   "scenes/ell-b.json",
+   "scenes/plus-a.json",
+   "scenes/squeeze-58780.json",
+   "score8.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7957a569ec42b58a7923b8bd6bff9ffbbfb93705ff63680d4c411feb84405be8",
+   "seat_commit": "0d31b26038cd8b4443ebf451fe6ff0839442c553",
+   "committed": "2026-12-30T07:21:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
