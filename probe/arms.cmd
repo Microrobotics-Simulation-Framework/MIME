@@ -1,0 +1,1 @@
+r8mis-k0	python axi.py k.npz room=ball R=3 z0=-.8 rho=100 path=soft T=.5 out=.00625 n=60 m=36 dt=.0044 d0=.0133 full=.48125,.5 && python twin3.py round-100-b k0.json a=k_full48125.npz b=k_full50000.npz
