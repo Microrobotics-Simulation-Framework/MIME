@@ -1,0 +1,81 @@
+{
+ "written": "2026-12-30T16:10:39+00:00, committed before the probe ran: diag probe r9sld-11, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "j-1": "python -W ignore slide.py near form=1c kind=along h=1e-6 cell=1 at=0.565 gap=0.11 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=1 at=0.565 gap=0.15 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=1 at=0.565 gap=0.27 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=1 at=0.565 gap=0.33 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=1 at=0.565 gap=0.42",
+   "j-5": "python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.5 at=0.5325 gap=0.11 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.5 at=0.5325 gap=0.15 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.5 at=0.5325 gap=0.27 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.5 at=0.5325 gap=0.33 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.5 at=0.5325 gap=0.42",
+   "j-25": "python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.25 at=0.51625 gap=0.11 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.25 at=0.51625 gap=0.15 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.25 at=0.51625 gap=0.27 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.25 at=0.51625 gap=0.33 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=0.25 at=0.51625 gap=0.42",
+   "j-125": "python -W ignore slide.py near form=1c kind=along h=1e-6 cell=.125 at=.508125 gap=0.2 && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=.125 at=.508125 gap=0.27",
+   "j-f25": "python -W ignore slide.py near form=1c kind=along h=1e-6 cell=.25 at=.51625 al=flag && python -W ignore slide.py near form=1c kind=along h=1e-6 cell=.5 at=.5325 al=hard",
+   "g-1c-along-h-0": "python -W ignore slide.py grid form=1c kind=along al=hard part=0/2",
+   "g-1c-along-h-1": "python -W ignore slide.py grid form=1c kind=along al=hard part=1/2",
+   "a-1c-f": "python -W ignore slide.py sweep form=1c kind=across al=flag n=16",
+   "r-disc": "python -W ignore slide.py sweep form=1c kind=disc n=32 && python -W ignore slide.py sweep form=1c kind=disc al=flag n=16 && python -W ignore slide.py sweep form=1c kind=disc al=hard n=16 && python -W ignore slide.py sweep form=str kind=disc n=32"
+  },
+  "files": [
+   "bend.py",
+   "fem8.py",
+   "film8.py",
+   "form.py",
+   "form1b.py",
+   "form1c.py",
+   "gen8.py",
+   "old/across-2000-0.2.npz",
+   "old/across-20000-0.2.npz",
+   "old/along-2000-0.02.npz",
+   "old/along-2000-0.2.npz",
+   "old/along-20000-0.02.npz",
+   "old/along-20000-0.2.npz",
+   "old/disc-2000-0.2.npz",
+   "old/disc-20000-0.2.npz",
+   "old/tilt-2000-0.2.npz",
+   "old/tilt-20000-0.2.npz",
+   "ref8.py",
+   "scene8.py",
+   "score8.py",
+   "slide.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d33398f69d340738e42c933871f14cc11970a7422afed637bc6ab4271cf87280",
+   "seat_commit": "e3c852d81a483ba9feab079941e201abda498d33",
+   "committed": "2026-12-30T16:09:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
