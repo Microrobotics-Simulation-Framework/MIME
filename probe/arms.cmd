@@ -1,0 +1,14 @@
+h1	python -W ignore sps.py hard har_m_05.json say=0  ; python -W ignore sps.py hard har_m_025.json say=0 dt=.025  ; python -W ignore sps.py hard har_m_h0075_05.json say=0 h0=.0075
+h2	python -W ignore sps.py hard har_m_h015_05.json say=0 h0=.015  ; python -W ignore sps.py hard har_m_h015_025.json say=0 h0=.015 dt=.025
+s1	python -W ignore sps.py softer sof_m_05.json say=0 cell=.3333333333  ; python -W ignore sps.py softer sof_m_025.json say=0 cell=.3333333333 dt=.025
+s2	python -W ignore sps.py softer sof_m_h015_05.json say=0 cell=.3333333333 h0=.015  ; python -W ignore sps.py softer sof_m_h015_025.json say=0 cell=.3333333333 h0=.015 dt=.025
+s3	python -W ignore sps.py softer sof_m_h0075_05.json say=0 cell=.3333333333 h0=.0075  ; python -W ignore sps.py softer sof_m_h08_05.json say=0 cell=.3333333333 h0=.08 ; python -W ignore sps.py softer sof_m_a64_h015_05.json say=0 cell=.3333333333 h0=.015 aug=64
+r1	python -W ignore sps.py release rel_m_05.json say=0  ; python -W ignore sps.py release rel_m_025.json say=0 dt=.025
+r2	python -W ignore sps.py release rel_m_h015_05.json say=0 h0=.015  ; python -W ignore sps.py release rel_m_h015_025.json say=0 h0=.015 dt=.025
+r3	python -W ignore sps.py release rel_m_0125.json say=0 dt=.0125
+d1	python -W ignore sps.py dense den_m_05.json say=0  ; python -W ignore sps.py dense den_m_025.json say=0 dt=.025  ; python -W ignore sps.py stiff sti_m_05.json say=0  ; python -W ignore sps.py stiff sti_m_025.json say=0 dt=.025
+d2	python -W ignore sps.py dense den_m_h015_025.json say=0 h0=.015 dt=.025  ; python -W ignore sps.py dense den_m_g3_025.json say=0 g=.3 dt=.025  ; python -W ignore sps.py dense den_m_0125.json say=0 dt=.0125
+v1	python -W ignore sps.py release rel_m_a0_05.json say=0 aug=0 ; python -W ignore sps.py release rel_m_a0_025.json say=0 aug=0 dt=.025  ; python -W ignore sps.py hard har_m_a0_h015_05.json say=0 aug=0 h0=.015  ; python -W ignore sps.py softer sof_m_a0_05.json say=0 cell=.3333333333 aug=0 ; python -W ignore sps.py softer sof_m_a0_h015_05.json say=0 cell=.3333333333 aug=0 h0=.015
+p1	python -W ignore sps.py release rel_m_pts_h015_05.json say=0 h0=.015 nq=5 gp=7 ; python -W ignore sps.py softer sof_m_pts_h015_05.json say=0 cell=.3333333333 h0=.015 nq=5 gp=7 ; python -W ignore sps.py dense den_m_pts_05.json say=0 nq=5 gp=7
+c1	python -W ignore sps.py release rel_m_G_05.json say=0 Gx=1.1 ; python -W ignore sps.py dense den_m_G_05.json say=0 Gx=1.1 ; python -W ignore sps.py dense den_m_plain_05.json say=0 elem=0 ; python -W ignore sps.py dense den_m_plain_h015_025.json say=0 elem=0 h0=.015 dt=.025
+w1	python -W ignore sps.py hard har_m_g8_05.json say=0 g=.8 ; python -W ignore sps.py release rel_m_g8_05.json say=0 g=.8 ; python -W ignore sps.py softer sof_m_g8_05.json say=0 cell=.3333333333 g=.8 ; python -W ignore sps.py release rel_m_c25_025.json say=0 cell=.25 dt=.025
