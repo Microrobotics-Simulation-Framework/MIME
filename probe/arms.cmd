@@ -1,0 +1,1 @@
+r8rnd-v5	python sw.py scene=rnd_r12_st,rnd_r0_st rho=1000 dt=.05 look=.785:0:0 sub=4 nq=8 fac=2 && python sw.py scene=rnd_r100_st,rnd_r12_st,rnd_r0_st rho=1000 dt=.025 look=.785:0:0 e=.0625 nq=8 fac=2
