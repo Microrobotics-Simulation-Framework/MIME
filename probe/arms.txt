@@ -1,0 +1,10 @@
+free
+floors
+dense
+box1000
+turn1000
+soft
+sheet
+sheetf
+turn23
+est
