@@ -1,0 +1,32 @@
+[
+ {
+  "path": "march.py",
+  "sha256_local": "576dda24c6a4a6c9f1f3728919f60b7daac68f816005cc6494367745319fee03",
+  "sha256_copied": "576dda24c6a4a6c9f1f3728919f60b7daac68f816005cc6494367745319fee03"
+ },
+ {
+  "path": "mov.py",
+  "sha256_local": "16fb2c8bcef7051598f487fef7fff6ae74f9546f10cd6d856bc4f342b257426a",
+  "sha256_copied": "16fb2c8bcef7051598f487fef7fff6ae74f9546f10cd6d856bc4f342b257426a"
+ },
+ {
+  "path": "rig.py",
+  "sha256_local": "fc1cac9ec7b0a11600b9ac8c62336c5ef659cbe97a288fa7a6f16e98d0207399",
+  "sha256_copied": "fc1cac9ec7b0a11600b9ac8c62336c5ef659cbe97a288fa7a6f16e98d0207399"
+ },
+ {
+  "path": "scenes.py",
+  "sha256_local": "fd10d56c95ab3099cf4074975cdb2cda0288a25575f66c55c745402d679937c7",
+  "sha256_copied": "fd10d56c95ab3099cf4074975cdb2cda0288a25575f66c55c745402d679937c7"
+ },
+ {
+  "path": "soft_scenes.py",
+  "sha256_local": "0eb30c4165400dd913b977b200061dbd643ba7966f0d08e44e9c1751f09a71e1",
+  "sha256_copied": "0eb30c4165400dd913b977b200061dbd643ba7966f0d08e44e9c1751f09a71e1"
+ },
+ {
+  "path": "strform.py",
+  "sha256_local": "77e4373613e0bfd8938371f785d64115ea4b6875746d78db0f39e1c1f9ae48e7",
+  "sha256_copied": "77e4373613e0bfd8938371f785d64115ea4b6875746d78db0f39e1c1f9ae48e7"
+ }
+]
