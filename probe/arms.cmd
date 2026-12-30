@@ -1,0 +1,1 @@
+r8cub-k1	python ref3.py k1a.json 2.8,1.9,1.9 3 2 .2 0,25,443,2667,7090 ; python ref3.py k1b.json 2.8,1.9,1.9 3 3 .2 0,25,443,2667,7090 ; python ref3.py k1c.json 2.8,1.9,1.9 3 4 .2 0,25,443,2667,7090 ; python ref3.py k1d.json 2.8,1.9,1.9 4 2 .2 0,25,443,2667,7090 ; python ref3.py k1e.json 2.8,1.9,1.9 4 3 .2 0,25,443,2667,7090 ; true
