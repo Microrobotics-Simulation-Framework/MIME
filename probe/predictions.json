@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-30T02:04:11+00:00, committed before the probe ran: diag probe r8ref-3, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "u0": "python -W ignore brick.py scenes3/midbox.json p=3 first=.5 ratio=5; python -W ignore brick.py scenes3/midbox.json p=4 first=2 ratio=8; python -W ignore brick.py scenes3/midbox.json p=3 first=2 ratio=5",
+   "u1": "python -W ignore brick.py scenes3/midbox-300.json p=3 first=.1 ratio=5; python -W ignore brick.py scenes3/midbox-300.json p=4 first=.3 ratio=8; python -W ignore brick.py scenes3/midbox-300.json p=3 first=.3 ratio=5",
+   "u2": "python -W ignore soft3.py scenes3/midbox.json scenes3/midbox-300.json",
+   "u3": "python -W ignore soft3.py scenes3/cut-midbox.json",
+   "u4": "python -W ignore soft3.py scenes3/cut-midbox-300.json",
+   "u5": "python -W ignore soft3.py scenes3/midbox.json scenes3/midbox-300.json half=0",
+   "u6": "python -W ignore soft3.py scenes3/cut-midbox.json half=0 ne=4000/7000/11000"
+  },
+  "files": [
+   "brick.py",
+   "control3.py",
+   "gen3s.py",
+   "mkcut.py",
+   "scene3.py",
+   "scenes3/cut-midbox-300.json",
+   "scenes3/cut-midbox.json",
+   "scenes3/midbox-300.json",
+   "scenes3/midbox.json",
+   "score3.py",
+   "soft3.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "ngsolve==6.2.2608",
+   "netgen-mesher==6.2.2608",
+   "netgen-occt==7.8.1",
+   "ngsolve-openblas==0.3.33",
+   "numpy==2.6.0",
+   "scipy==1.18.1",
+   "mpmath==1.4.1"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "59cb5c041ba3c2a5f0b5f8f84c8b0a1a9b7c65b7be3d2ef908b5b879d153bf3d",
+   "seat_commit": "4db0b16a7e236f60163f6a9aef52b6c9c69224e4",
+   "committed": "2026-12-30T02:04:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
