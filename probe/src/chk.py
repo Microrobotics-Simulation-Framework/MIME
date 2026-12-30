@@ -1,0 +1,15 @@
+"""is the reading of the form right? one solve round a box or ball, then: speed on the body = its motion, on the walls nought, divergence nought, energy balance F.V = loss + weight (|u|^2 - u.w) by independent points"""
+import sys, numpy as np, time, mv3, lean, run
+form, kind, al = sys.argv[1], sys.argv[2], float(sys.argv[3]); cell = float(sys.argv[4]) if len(sys.argv) > 4 else 1.
+room = lean.Room((0., 0, 0), (5., 4, 4)); R = run.scenes.rot((0, 0, 1), -.4); b = lean.Ball((2.4, 2.07, 1.9), 1.) if kind == 'ball' else lean.Box((2.53, 2.07, 1.9), (1., .8, .6), R); w = lambda X: np.stack([np.sin(X[:, 1])*0+.3, .2*X[:, 0], 0*X[:, 0]], 1)
+m = mv3.March(room, b, 1., mu=1., rho=al, extra=0., fields='ap', ntet=2, n=3, reach=1.5, off=(0., 0, 0), gs=2, tensor=2, inward=True, rise=4, ends=True, nang=60, layers=(.25,), sub=1, workers=1); m.FORM = form; m.CELL = cell; V = np.array([1., .2, -.1, .1, .3, .8]); m.gput = 1.
+class Mat: holds = dict(speed=w)
+sp, x, _, q = m.stage(b, 1., [(1., Mat, lambda X: X)], None, V); g = np.random.default_rng(1); u = g.normal(size=(2000, 3))
+if kind == 'ball': y = u/np.linalg.norm(u, axis=1)[:, None]
+else: y = g.uniform(-1, 1, (2000, 3)); a = g.integers(0, 3, 2000); y[np.arange(2000), a] = np.sign(y[np.arange(2000), a]); y = y*b.half
+for e in (1e-6, 1e-3): X = b.c+(y*(1+e))@b.R.T; print('on body, off by', e, np.abs(sp.look(X, x)-(V[:3]+np.cross(V[3:], X-b.c))).max())
+X = g.uniform(0, 1, (900, 3))*room.hi; X[np.arange(900), g.integers(0, 3, 900)] = 1e-7; X = X[~b.inside(X)]; print('on walls', np.abs(sp.look(X, x)).max())
+X = g.uniform(0, 1, (60000, 3))*room.hi; X = X[~b.inside(X)]; t = time.time(); u = sp.look(X, x); print('look', len(X), time.time()-t, 's'); h = 1e-5; Z = X[:3000]; D = [(sp.look(Z+h*np.eye(3)[i], x)-sp.look(Z-h*np.eye(3)[i], x))/(2*h) for i in range(3)]; dv = sum(D[i][:, i] for i in range(3)); print('div: middle %.1e, 99 %% under %.1e; speeds slope %.2f' % (np.median(abs(dv)), np.quantile(abs(dv), .99), np.median(np.abs(D[0]))))
+# energy by plain random points: S V.V - push.V = loss + al <u, u - w>
+g = np.random.default_rng(3); X = g.uniform(0, 1, (120000, 3))*room.hi; X = X[~b.inside(X)]; vol = np.prod(room.hi)-b.vol; u = sp.look(X, x); D = np.stack([(sp.look(X+h*np.eye(3)[i], x)-sp.look(X-h*np.eye(3)[i], x))/(2*h) for i in range(3)], 2); E = (D+D.transpose(0, 2, 1))/2; e = 2*(E**2).sum((1, 2))+al*(u*(u-w(X))).sum(1); print('power by force %.4f, by random points %.4f +- %.4f' % (np.array(q['fluid'])@V, vol*e.mean(), vol*e.std()/len(e)**.5))
+b2 = lean.Ball(b.c+[.03, 0, 0], 1.) if kind == 'ball' else lean.Box(b.c+[.03, 0, 0], b.half, run.scenes.rot((0, 0, 1), -.35)); X = b2.c+(y*(1+1e-6))@b2.R.T; V2 = V*1.1; print('carried, on the moved body', np.abs(sp.pulled(X, x, None, b2, V2)-(V2[:3]+np.cross(V2[3:], X-b2.c))).max()); D = [(sp.pulled(Z+h*np.eye(3)[i], x, None, b2, V2)-sp.pulled(Z-h*np.eye(3)[i], x, None, b2, V2))/(2*h) for i in range(3)]; dv = sum(D[i][:, i] for i in range(3))[~b2.inside(Z)]; print('carried, div: middle %.1e, 99 %% under %.1e' % (np.median(abs(dv)), np.quantile(abs(dv), .99)))
