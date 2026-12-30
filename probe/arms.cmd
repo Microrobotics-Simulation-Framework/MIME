@@ -1,0 +1,9 @@
+r9ref-5-glidebox-c	mkdir -p out && python run.py out/glide-box_1000_C0.json scene=glide-box rho=1000 dt=0.00625 twin=16 g_lay=.007 g_laywall=.015 g_hc=.0004
+r9ref-5-glidedisc-c	mkdir -p out && python run.py out/glide-disc_1000_C0.json scene=glide-disc rho=1000 dt=0.00625 twin=16 g_lay=.007 g_laywall=.015 g_hc=.0004
+r9ref-5-spinbox-c	mkdir -p out && python run.py out/spin-box_1000_C0.json scene=spin-box rho=1000 dt=0.00625 twin=16 g_lay=.007 g_laywall=.015 g_hc=.0004
+r9ref-5-spindisc-c	mkdir -p out && python run.py out/spin-disc_1000_C0.json scene=spin-disc rho=1000 dt=0.00625 twin=16 g_lay=.007 g_laywall=.015 g_hc=.0004
+r9ref-5-glideboxfloor-c	mkdir -p out && python run.py out/glide-box-floor_1000_C0.json scene=glide-box-floor rho=1000 dt=0.00625 twin=16 g_lay=.007 g_laywall=.015 g_hc=.0004
+r9ref-5-glidebox-h	mkdir -p out && python run.py out/glide-box_1000_Ah.json scene=glide-box rho=1000 dt=0.003125 twin=32 g_lay=.02 g_laywall=.04 g_hc=.001
+r9ref-5-spinbox-h	mkdir -p out && python run.py out/spin-box_1000_Ah.json scene=spin-box rho=1000 dt=0.003125 twin=32 g_lay=.02 g_laywall=.04 g_hc=.001
+r9ref-5-glideboxfloor-h	mkdir -p out && python run.py out/glide-box-floor_1000_Ah.json scene=glide-box-floor rho=1000 dt=0.003125 twin=32 g_lay=.02 g_laywall=.04 g_hc=.001
+r9ref-5-glideboxfloor-ch	mkdir -p out && python run.py out/glide-box-floor_1000_Ch.json scene=glide-box-floor rho=1000 dt=0.003125 twin=32 g_lay=.007 g_laywall=.015 g_hc=.0004
