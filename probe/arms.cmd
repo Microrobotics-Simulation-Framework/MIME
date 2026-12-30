@@ -1,0 +1,3 @@
+h1	python -W ignore score8.py joi8.py scenes/disc-87788.json scenes/box-55904.json scenes/box-61790.json scenes/floor-6350.json scenes/floor-8302.json scenes/floor-49724.json scenes/law-54954.json scenes/law-97908.json scenes/law-mine.json scenes/squeeze-2940.json scenes/squeeze-93150.json scenes/dense-26662.json scenes/dense-58380.json scenes/dense-61024.json scenes/dense-87170.json out=res.jsonl cell=0.5
+h2	python -W ignore score8.py joi8.py scenes/slot-32184.json scenes/slot-45530.json scenes/slot-49342.json out=res.jsonl cell=0.5
+h3	python -W ignore score8.py joi8.py scenes/round-7348.json scenes/round-30850.json scenes/notch-11156.json scenes/notch-98258.json out=res.jsonl cell=0.5
