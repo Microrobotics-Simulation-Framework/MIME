@@ -1,0 +1,1 @@
+b0	python -W ignore score8.py l1b/form.py scenes/tee-mid.json scenes/tee-low.json scenes/stair-mid.json scenes/stair-hard.json scenes/slot-6065.json scenes/tee-dense.json scenes/turn-1000.json cell=1/.5 out=res.jsonl
