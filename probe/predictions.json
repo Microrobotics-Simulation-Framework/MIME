@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-30T15:14:00+00:00, committed before the probe ran: diag probe r9ref-6, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r9ref-6-release-a": "python soft.py release_a.json dt=.00625 twin=16 g_lay=.03 g_laywall=.06 g_hc=.006 g_hmax=.4",
+   "r9ref-6-release-h": "python soft.py release_h.json dt=.003125 twin=32 g_lay=.03 g_laywall=.06 g_hc=.006 g_hmax=.4",
+   "r9ref-6-release-b": "python soft.py release_b.json dt=.00625 twin=16 g_lay=.018 g_laywall=.04 g_hc=.003 g_hmax=.3",
+   "r9ref-6-stop-100": "mkdir -p out && python run.py out/still_1000_1_none.json scene=stop-box rho=1000 dt=.02 T=.8 f=1 g_lay=.03 g_laywall=.05 g_hc=.002 g_hmax=.4 every=0 jit=.2  && python run.py out/still_1000_1_best.json scene=stop-box rho=1000 dt=.02 T=.8 f=1 g_lay=.03 g_laywall=.05 g_hc=.002 g_hmax=.4 every=1 jit=.2 after=.58 && python run.py out/still_1000_1_plain.json scene=stop-box rho=1000 dt=.02 T=.8 f=1 g_lay=.03 g_laywall=.05 g_hc=.002 g_hmax=.4 every=1 jit=.2 after=.58 plain=1",
+   "r9ref-6-stop-50": "mkdir -p out && python run.py out/still_1000_0.5_none.json scene=stop-box rho=1000 dt=.02 T=.8 f=0.5 g_lay=.03 g_laywall=.05 g_hc=.002 g_hmax=.4 every=0 jit=.2  && python run.py out/still_1000_0.5_best.json scene=stop-box rho=1000 dt=.02 T=.8 f=0.5 g_lay=.03 g_laywall=.05 g_hc=.002 g_hmax=.4 every=1 jit=.2 after=.58 && python run.py out/still_1000_0.5_plain.json scene=stop-box rho=1000 dt=.02 T=.8 f=0.5 g_lay=.03 g_laywall=.05 g_hc=.002 g_hmax=.4 every=1 jit=.2 after=.58 plain=1",
+   "r9ref-6-form-glidebox": "mkdir -p out && python run.py out/form_glide-box_100_M1_0.05_2.json scene=glide-box rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-box_100_M1_0.025_2.json scene=glide-box rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-box_100_M1_0.05_1.json scene=glide-box rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-box_100_M2_0.05_2.json scene=glide-box rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-box_100_M2_0.025_2.json scene=glide-box rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-box_100_M2_0.05_1.json scene=glide-box rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-box_100_M3_0.05_2.json scene=glide-box rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-box_100_M3_0.025_2.json scene=glide-box rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-box_100_M3_0.05_1.json scene=glide-box rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-box_1000_M1_0.05_2.json scene=glide-box rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-box_1000_M1_0.025_2.json scene=glide-box rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-box_1000_M1_0.05_1.json scene=glide-box rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-box_1000_M2_0.05_2.json scene=glide-box rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-box_1000_M2_0.025_2.json scene=glide-box rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-box_1000_M2_0.05_1.json scene=glide-box rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-box_1000_M3_0.05_2.json scene=glide-box rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-box_1000_M3_0.025_2.json scene=glide-box rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-box_1000_M3_0.05_1.json scene=glide-box rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025",
+   "r9ref-6-form-glidedisc": "mkdir -p out && python run.py out/form_glide-disc_100_M1_0.05_2.json scene=glide-disc rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-disc_100_M1_0.025_2.json scene=glide-disc rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-disc_100_M1_0.05_1.json scene=glide-disc rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-disc_100_M2_0.05_2.json scene=glide-disc rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-disc_100_M2_0.025_2.json scene=glide-disc rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-disc_100_M2_0.05_1.json scene=glide-disc rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-disc_100_M3_0.05_2.json scene=glide-disc rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-disc_100_M3_0.025_2.json scene=glide-disc rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-disc_100_M3_0.05_1.json scene=glide-disc rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-disc_1000_M1_0.05_2.json scene=glide-disc rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-disc_1000_M1_0.025_2.json scene=glide-disc rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-disc_1000_M1_0.05_1.json scene=glide-disc rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_glide-disc_1000_M2_0.05_2.json scene=glide-disc rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-disc_1000_M2_0.025_2.json scene=glide-disc rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-disc_1000_M2_0.05_1.json scene=glide-disc rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_glide-disc_1000_M3_0.05_2.json scene=glide-disc rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-disc_1000_M3_0.025_2.json scene=glide-disc rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_glide-disc_1000_M3_0.05_1.json scene=glide-disc rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025",
+   "r9ref-6-form-spinbox": "mkdir -p out && python run.py out/form_spin-box_100_M1_0.05_2.json scene=spin-box rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_spin-box_100_M1_0.025_2.json scene=spin-box rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_spin-box_100_M1_0.05_1.json scene=spin-box rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_spin-box_100_M2_0.05_2.json scene=spin-box rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_spin-box_100_M2_0.025_2.json scene=spin-box rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_spin-box_100_M2_0.05_1.json scene=spin-box rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_spin-box_100_M3_0.05_2.json scene=spin-box rho=100 dt=0.05 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_spin-box_100_M3_0.025_2.json scene=spin-box rho=100 dt=0.025 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_spin-box_100_M3_0.05_1.json scene=spin-box rho=100 dt=0.05 order=1 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_spin-box_1000_M1_0.05_2.json scene=spin-box rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_spin-box_1000_M1_0.025_2.json scene=spin-box rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_spin-box_1000_M1_0.05_1.json scene=spin-box rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.1 g_laywall=.2 g_hc=.01 && python run.py out/form_spin-box_1000_M2_0.05_2.json scene=spin-box rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_spin-box_1000_M2_0.025_2.json scene=spin-box rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_spin-box_1000_M2_0.05_1.json scene=spin-box rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.05 g_laywall=.1 g_hc=.005 && python run.py out/form_spin-box_1000_M3_0.05_2.json scene=spin-box rho=1000 dt=0.05 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_spin-box_1000_M3_0.025_2.json scene=spin-box rho=1000 dt=0.025 order=2 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025 && python run.py out/form_spin-box_1000_M3_0.05_1.json scene=spin-box rho=1000 dt=0.05 order=1 twin=2 jit=.2 g_lay=.025 g_laywall=.05 g_hc=.0025"
+  },
+  "files": [
+   "grad.py",
+   "one.py",
+   "rm.py",
+   "run.py",
+   "scn.py",
+   "soft.py",
+   "unit.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "81a862be251925b73398b5ba0b4895c52fbc14b7a3ff6a328d0b7ace1c1142bc",
+   "seat_commit": "7f6c146436b831359f0437823caebece3e56e427",
+   "committed": "2026-12-30T15:13:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
