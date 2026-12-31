@@ -1,0 +1,6 @@
+r10tst-6-freedisc-f
+r10tst-6-freebox-f
+r10tst-6-freedisc-h
+r10tst-6-freebox-h
+r10tst-6-one
+r10tst-6-ctl
