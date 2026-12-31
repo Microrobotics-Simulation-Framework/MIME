@@ -1,0 +1,3 @@
+r10jmp-6-r
+r10jmp-6-rf
+r10jmp-6-acc
