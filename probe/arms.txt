@@ -1,0 +1,14 @@
+r10psh-x-off05
+r10psh-x-off025
+r10psh-x-off0125
+r10psh-x-meet05
+r10psh-x-meet1
+r10psh-x-meeth05
+r10psh-x-meeth025
+r10psh-x-offh05
+r10psh-x-offh025
+r10psh-x-oblh05
+r10psh-x-oblh025
+r10psh-x-tri
+r10psh-x-trig
+r10psh-x-slide
