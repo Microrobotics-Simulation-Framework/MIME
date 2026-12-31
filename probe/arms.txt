@@ -1,0 +1,15 @@
+r10tss-1b-gli_100_1000-s
+r10tss-1b-gli_100_1000-b
+r10tss-1b-gli_100_10000-s
+r10tss-1b-gli_100_10000-b
+r10tss-1b-sli40_100_1000-s
+r10tss-1b-sli40_100_1000-b
+r10tss-1b-sli08_100_1000-s
+r10tss-1b-sli08_100_1000-b
+r10tss-1b-sli08_100_10000-s
+r10tss-1b-sli08_100_10000-b
+r10tss-1b-rel_100-a
+r10tss-1b-rel_100-h
+r10tss-1b-rel_100-b
+r10tss-1b-rel_100-q
+r10tss-1b-eddy
