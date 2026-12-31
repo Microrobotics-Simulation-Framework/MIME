@@ -1,0 +1,5 @@
+r10tst-13-boxtour
+r10tst-13-freedisc-f
+r10tst-13-freebox-f
+r10tst-13-freedisc-h
+r10tst-13-freebox-h
