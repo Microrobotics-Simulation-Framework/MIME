@@ -1,0 +1,14 @@
+r10at3-b2g1	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.1,"n":2,"lay":[],"H":0.6,"turn":1}' out/r.json
+r10at3-b3g1	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.1,"n":3,"lay":[0.25],"H":0.5,"turn":1}' out/r.json
+r10at3-b4g1	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.1,"n":4,"lay":[0.25],"H":0.4,"gr":1.8,"turn":1}' out/r.json
+r10at3-b2g01	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.01,"n":2,"lay":[],"H":0.6,"turn":1}' out/r.json
+r10at3-b3g01	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.01,"n":3,"lay":[0.25],"H":0.5,"turn":1}' out/r.json
+r10at3-b4g01	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.01,"n":4,"lay":[0.25],"H":0.4,"gr":1.8,"turn":1}' out/r.json
+r10at3-b2g001	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.001,"n":2,"lay":[],"H":0.6,"turn":1}' out/r.json
+r10at3-b3g001	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.001,"n":3,"lay":[0.25],"H":0.5,"turn":1}' out/r.json
+r10at3-nophi	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.01,"n":3,"lay":[0.25],"H":0.5,"phi":"no"}' out/r.json
+r10at3-faultD	python at3.py '{"hm":0.5,"nr":3,"scene":"ball","gap":0.01,"n":3,"lay":[0.25],"H":0.5,"fault":"D"}' out/r.json
+r10at3-t3g1	python at3.py '{"hm":0.5,"nr":3,"scene":"two","gap":0.1,"n":3,"lay":[0.25],"H":0.6,"gr":2,"L":16}' out/r.json
+r10at3-t2g01	python at3.py '{"hm":0.5,"nr":3,"scene":"two","gap":0.01,"n":2,"lay":[],"H":0.6,"gr":2,"L":16}' out/r.json
+r10at3-t3g01	python at3.py '{"hm":0.5,"nr":3,"scene":"two","gap":0.01,"n":3,"lay":[0.25],"H":0.6,"gr":2,"L":16}' out/r.json
+r10at3-t4g1	python at3.py '{"hm":0.5,"nr":3,"scene":"two","gap":0.1,"n":4,"lay":[],"H":0.6,"gr":2,"L":16}' out/r.json

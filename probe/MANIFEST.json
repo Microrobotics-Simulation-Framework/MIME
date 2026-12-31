@@ -1,0 +1,12 @@
+[
+ {
+  "path": "at3.py",
+  "sha256_local": "8c84d8328d4a2e64570a8c78522f0fa338f2e8e9022bc10e011e600af7d2cf26",
+  "sha256_copied": "8c84d8328d4a2e64570a8c78522f0fa338f2e8e9022bc10e011e600af7d2cf26"
+ },
+ {
+  "path": "wf.py",
+  "sha256_local": "9c202e1b7a4dc0fb0ca85be60d60a1e80e5f249998a6d4eda45bec4ef90bec45",
+  "sha256_copied": "9c202e1b7a4dc0fb0ca85be60d60a1e80e5f249998a6d4eda45bec4ef90bec45"
+ }
+]
