@@ -1,0 +1,13 @@
+r10ju3-1-pair-b
+r10ju3-1-pair-n
+r10ju3-1-pair-ha
+r10ju3-1-pair-hb
+r10ju3-1-pair-hn
+r10ju3-1-meet-a
+r10ju3-1-meet-b
+r10ju3-1-meet-hb
+r10ju3-1-off-a
+r10ju3-1-off-b
+r10ju3-1-off-hb
+r10ju3-1-shot
+r10ju3-1-shotoff
