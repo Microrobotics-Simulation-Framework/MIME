@@ -1,0 +1,73 @@
+{
+ "written": "2026-12-31T19:52:34+00:00, committed before the probe ran: diag probe r10skn-1, 16 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "nawall": "python skin.py kind=wall,gap=0.1,N=8,var=A kind=wall,gap=0.1,N=16,var=A kind=wall,gap=0.1,N=64,var=A kind=wall,gap=0.001,N=8,var=A kind=wall,gap=0.001,N=16,var=A kind=wall,gap=0.001,N=64,var=A > out/nawall.txt",
+   "naduo": "python skin.py kind=duo,gap=0.1,N=8,var=A kind=duo,gap=0.1,N=16,var=A kind=duo,gap=0.1,N=64,var=A kind=duo,gap=0.001,N=8,var=A kind=duo,gap=0.001,N=16,var=A kind=duo,gap=0.001,N=64,var=A > out/naduo.txt",
+   "lawall": "python skin.py kind=wall,gap=0.1,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=A kind=wall,gap=0.1,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=A kind=wall,gap=0.1,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=A kind=wall,gap=0.001,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=A kind=wall,gap=0.001,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=A kind=wall,gap=0.001,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=A > out/lawall.txt",
+   "fawall": "python skin.py kind=wall,gap=0.1,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=A kind=wall,gap=0.1,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=A kind=wall,gap=0.1,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=A kind=wall,gap=0.001,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=A kind=wall,gap=0.001,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=A kind=wall,gap=0.001,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=A > out/fawall.txt",
+   "laduo": "python skin.py kind=duo,gap=0.1,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=A kind=duo,gap=0.1,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=A kind=duo,gap=0.1,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=A kind=duo,gap=0.001,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=A kind=duo,gap=0.001,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=A kind=duo,gap=0.001,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=A > out/laduo.txt",
+   "faduo": "python skin.py kind=duo,gap=0.1,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=A kind=duo,gap=0.1,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=A kind=duo,gap=0.1,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=A kind=duo,gap=0.001,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=A kind=duo,gap=0.001,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=A kind=duo,gap=0.001,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=A > out/faduo.txt",
+   "ta": "python skin.py kind=wall,gap=.001,N=16,turn=0,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.1,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.2,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.3,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.4,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.5,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.6,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.7,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.8,var=A,cond=0 kind=wall,gap=.001,N=16,turn=0.9,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.1,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.2,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.3,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.4,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.5,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.6,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.7,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.8,var=A,cond=0 kind=wall,gap=.001,N=32,turn=0.9,var=A,cond=0 > out/ta.txt",
+   "pa": "python skin.py kind=wall,gap=.001,N=32,bad=slope,var=A kind=wall,gap=.001,N=32,bad=skin,var=A kind=wall,gap=.01,a=2000,sn=.015,N=32,bad=slope,var=A kind=wall,gap=.001,N=32,eps=1e-05,var=A kind=wall,gap=.001,N=32,eps=1e-06,var=A kind=wall,gap=.001,N=32,eps=1e-09,var=A kind=duo,gap=.001,N=32,eps=1e-05,var=A kind=duo,gap=.001,N=32,eps=1e-09,var=A kind=wall,gap=.001,N=32,th=.5,var=A kind=wall,gap=.001,N=32,ng=8,var=A kind=wall,gap=.01,a=2000,sn=.015,N=32,ng=8,th=.5,var=A kind=wall,gap=.01,a=20000,N=32,H=0.25,B=.3,sn=0.015,smax=0.2,var=A kind=wall,gap=.01,a=20000,N=32,H=0.25,B=.3,sn=0.0075,smax=0.2,var=A kind=wall,gap=.01,a=20000,N=64,H=0.125,B=.3,sn=0.0075,smax=0.1,var=A > out/pa.txt",
+   "ncwall": "python skin.py kind=wall,gap=0.1,N=8,var=C kind=wall,gap=0.1,N=16,var=C kind=wall,gap=0.1,N=64,var=C kind=wall,gap=0.001,N=8,var=C kind=wall,gap=0.001,N=16,var=C kind=wall,gap=0.001,N=64,var=C > out/ncwall.txt",
+   "ncduo": "python skin.py kind=duo,gap=0.1,N=8,var=C kind=duo,gap=0.1,N=16,var=C kind=duo,gap=0.1,N=64,var=C kind=duo,gap=0.001,N=8,var=C kind=duo,gap=0.001,N=16,var=C kind=duo,gap=0.001,N=64,var=C > out/ncduo.txt",
+   "lcwall": "python skin.py kind=wall,gap=0.1,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=C kind=wall,gap=0.1,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=C kind=wall,gap=0.1,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=C kind=wall,gap=0.001,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=C kind=wall,gap=0.001,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=C kind=wall,gap=0.001,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=C > out/lcwall.txt",
+   "fcwall": "python skin.py kind=wall,gap=0.1,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=C kind=wall,gap=0.1,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=C kind=wall,gap=0.1,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=C kind=wall,gap=0.001,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=C kind=wall,gap=0.001,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=C kind=wall,gap=0.001,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=C > out/fcwall.txt",
+   "lcduo": "python skin.py kind=duo,gap=0.1,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=C kind=duo,gap=0.1,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=C kind=duo,gap=0.1,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=C kind=duo,gap=0.001,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=C kind=duo,gap=0.001,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=C kind=duo,gap=0.001,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=C > out/lcduo.txt",
+   "fcduo": "python skin.py kind=duo,gap=0.1,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=C kind=duo,gap=0.1,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=C kind=duo,gap=0.1,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=C kind=duo,gap=0.001,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=C kind=duo,gap=0.001,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=C kind=duo,gap=0.001,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=C > out/fcduo.txt",
+   "tc": "python skin.py kind=wall,gap=.001,N=16,turn=0,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.1,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.2,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.3,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.4,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.5,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.6,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.7,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.8,var=C,cond=0 kind=wall,gap=.001,N=16,turn=0.9,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.1,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.2,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.3,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.4,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.5,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.6,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.7,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.8,var=C,cond=0 kind=wall,gap=.001,N=32,turn=0.9,var=C,cond=0 > out/tc.txt",
+   "pc": "python skin.py kind=wall,gap=.001,N=32,bad=slope,var=C kind=wall,gap=.001,N=32,bad=skin,var=C kind=wall,gap=.01,a=2000,sn=.015,N=32,bad=slope,var=C kind=wall,gap=.001,N=32,eps=1e-05,var=C kind=wall,gap=.001,N=32,eps=1e-06,var=C kind=wall,gap=.001,N=32,eps=1e-09,var=C kind=duo,gap=.001,N=32,eps=1e-05,var=C kind=duo,gap=.001,N=32,eps=1e-09,var=C kind=wall,gap=.001,N=32,th=.5,var=C kind=wall,gap=.001,N=32,ng=8,var=C kind=wall,gap=.01,a=2000,sn=.015,N=32,ng=8,th=.5,var=C kind=wall,gap=.01,a=20000,N=32,H=0.25,B=.3,sn=0.015,smax=0.2,var=C kind=wall,gap=.01,a=20000,N=32,H=0.25,B=.3,sn=0.0075,smax=0.2,var=C kind=wall,gap=.01,a=20000,N=64,H=0.125,B=.3,sn=0.0075,smax=0.1,var=C > out/pc.txt"
+  },
+  "files": [
+   "fem8.py",
+   "refs.py",
+   "scene8.py",
+   "scene9.py",
+   "score8.py",
+   "skin.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9b7a84366288dbcbbfde19268e8f50a17aae8c030c02fc621a34d4dc1e74bfa5",
+   "seat_commit": "123d9cf47b632ae0754b7972f706bff4cbcfeac1",
+   "committed": "2026-12-31T19:51:51+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
