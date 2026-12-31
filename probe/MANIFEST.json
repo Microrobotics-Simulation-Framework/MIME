@@ -1,0 +1,17 @@
+[
+ {
+  "path": "fade.py",
+  "sha256_local": "a49a40326515027b9d264c46f55f39f33073f2176c8dcd6bfac7a535e25f6391",
+  "sha256_copied": "a49a40326515027b9d264c46f55f39f33073f2176c8dcd6bfac7a535e25f6391"
+ },
+ {
+  "path": "flow.py",
+  "sha256_local": "d797a75e040be334ac2a3e1330e7ac197f59f0d32109e66e1794c99e4ba67979",
+  "sha256_copied": "d797a75e040be334ac2a3e1330e7ac197f59f0d32109e66e1794c99e4ba67979"
+ },
+ {
+  "path": "wf.py",
+  "sha256_local": "af61a4c0b026cfebf188c37f4d9a168c0fea472a5e1fb8ef3d20769c50f98d3a",
+  "sha256_copied": "af61a4c0b026cfebf188c37f4d9a168c0fea472a5e1fb8ef3d20769c50f98d3a"
+ }
+]
