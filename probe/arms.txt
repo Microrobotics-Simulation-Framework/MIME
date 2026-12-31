@@ -1,0 +1,3 @@
+r10tss-d21-relfirst
+r10tss-d21-relsoft
+r10tss-d21-relheavy

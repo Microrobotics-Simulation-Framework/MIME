@@ -1,0 +1,3 @@
+r10tss-d21-relfirst	python drv.py relfirst_a.json scene=relfirst dt=0.00625 f=1 && python drv.py relfirst_c.json scene=relfirst dt=0.00625 f=1.4 && python drv.py relfirst_h.json scene=relfirst dt=0.003125 f=1.4
+r10tss-d21-relsoft	python drv.py relsoft_a.json scene=relsoft dt=0.00625 f=1 && python drv.py relsoft_c.json scene=relsoft dt=0.00625 f=1.4 && python drv.py relsoft_h.json scene=relsoft dt=0.003125 f=1.4
+r10tss-d21-relheavy	python drv.py relheavy_a.json scene=relheavy dt=0.00625 f=1 && python drv.py relheavy_c.json scene=relheavy dt=0.00625 f=1.4 && python drv.py relheavy_h.json scene=relheavy dt=0.003125 f=1.4
