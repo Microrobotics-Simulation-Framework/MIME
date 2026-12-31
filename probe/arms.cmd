@@ -1,0 +1,12 @@
+r10ast-0-thrF	mkdir -p out ; timeout 50m python mb.py three FLAGSHIP dt=.016666666666666666 th=0 ; timeout 50m python ref.py three FLAGSHIP mode=back dt=.016666666666666666 order=2 ; true
+r10ast-0-thrHp	mkdir -p out ; timeout 50m python mb.py three HARD dt=.016666666666666666 th=0 ; true
+r10ast-0-thrHt	mkdir -p out ; timeout 50m python ref.py three HARD mode=back dt=.016666666666666666 order=2 ; true
+r10ast-0-strF	mkdir -p out ; timeout 50m python mb.py strand FLAGSHIP dt=.016666666666666666 th=0 ; timeout 50m python ref.py strand FLAGSHIP mode=back dt=.016666666666666666 order=2 ; true
+r10ast-0-strH	mkdir -p out ; timeout 50m python mb.py strand HARD dt=.016666666666666666 th=0 ; timeout 50m python ref.py strand HARD mode=back dt=.016666666666666666 order=2 ; true
+r10ast-0-strH7	mkdir -p out ; timeout 50m python mb.py strand HARD dt=.05 th=.875 mm=2 ; true
+r10ast-0-facF	mkdir -p out ; timeout 50m python mb.py faces FLAGSHIP dt=.016666666666666666 th=0 ; timeout 50m python ref.py faces FLAGSHIP mode=back dt=.016666666666666666 order=2 ; timeout 50m python mb.py three FLAGSHIP dt=.05 th=0 ; true
+r10ast-0-facH	mkdir -p out ; timeout 50m python mb.py faces HARD dt=.016666666666666666 th=0 ; timeout 50m python ref.py faces HARD mode=back dt=.016666666666666666 order=2 ; true
+r10ast-0-facH7	mkdir -p out ; timeout 50m python mb.py faces HARD dt=.05 th=.875 mm=2 ; timeout 50m python mb.py corner FLAGSHIP dt=.05 th=.875 mm=2 ; timeout 50m python mb.py point-face FLAGSHIP dt=.05 th=.875 mm=2 ; true
+r10ast-0-dg	mkdir -p out ; timeout 50m python mb.py disc-glide FLAGSHIP dt=.016666666666666666 th=0 ; timeout 50m python ref.py disc-glide FLAGSHIP mode=back dt=.016666666666666666 order=2 ; timeout 50m python mb.py disc-glide HARD dt=.016666666666666666 th=0 ; timeout 50m python ref.py disc-glide HARD mode=back dt=.016666666666666666 order=2 ; true
+r10ast-0-bg	mkdir -p out ; timeout 50m python mb.py box-glide HARD dt=.016666666666666666 th=0 ; timeout 50m python ref.py box-glide HARD mode=back dt=.016666666666666666 order=2 ; true
+r10ast-0-cor	mkdir -p out ; timeout 50m python mb.py corner FLAGSHIP dt=.016666666666666666 th=0 ; timeout 50m python ref.py corner FLAGSHIP mode=back dt=.016666666666666666 order=2 ; timeout 50m python mb.py point-face FLAGSHIP dt=.016666666666666666 th=0 ; timeout 50m python ref.py point-face FLAGSHIP mode=back dt=.016666666666666666 order=2 ; true
