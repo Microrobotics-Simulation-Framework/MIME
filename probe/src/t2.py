@@ -1,0 +1,2 @@
+import numpy as np, sc, jm, multi as m
+d = sc.load('S2'); s, *_ = sc.form(d, dict(H='.5')); M, K = jm.wlaw(s); G = jm.ghost(s, 0.); k = np.setdiff1d(np.flatnonzero(s.may), s.told); k = k[s.alone[k] > 1e-200]; print('mass equals the closed one', abs((M - G)[k][:, k]).max() / abs(G).max()); print('disc coat moving at speed 1: mass', M[0, 0], 'by hand', s.rho * np.pi * ((s.B[0].R + s.B[0].L)**2 - s.B[0].R**2), 'loss of a rigid motion', abs(K[s.told]).max()); w = np.linalg.eigvalsh((M + K).toarray()); print('least own number', w[0] / w[-1])
