@@ -1,0 +1,15 @@
+r10sph-1-g1L0
+r10sph-1-g1Lm
+r10sph-1-g1L1
+r10sph-1-g1Lm6
+r10sph-1-g01L0
+r10sph-1-g01Lm
+r10sph-1-g01L1
+r10sph-1-g01Lm6
+r10sph-1-room
+r10sph-1-fltL0
+r10sph-1-fltLm
+r10sph-1-mvL0
+r10sph-1-rotLm01
+r10sph-1-rotLm1
+r10sph-1-shLm01
