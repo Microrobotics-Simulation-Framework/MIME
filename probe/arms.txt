@@ -1,0 +1,8 @@
+r10bl1-dg
+r10bl1-bg
+r10bl1-bs
+r10bl1-st
+r10bl1-co
+r10bl1-th
+r10bl1-jf1
+r10bl1-jf2
