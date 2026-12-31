@@ -1,0 +1,89 @@
+{
+ "written": "2026-12-31T20:18:01+00:00, committed before the probe ran: diag probe r10jmp-7, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10jmp-7-acc5": "mkdir -p out ; python acc.py S2 H=.5 T=1 dt=.05 arms=1e-8:diag:old,1e-8:diag:read,1e-8:diag:two ; python acc.py S2 H=.5 T=1 dt=.025 arms=1e-8:diag:old,1e-8:diag:read,1e-8:diag:two ; python acc.py S2 H=.5 T=1 dt=.0125 arms=1e-8:diag:old,1e-8:diag:read,1e-8:diag:two ; true",
+   "r10jmp-7-acc25": "mkdir -p out ; python acc.py S2 H=.25 T=1 dt=.05 arms=1e-8:diag:old,1e-8:diag:read,1e-8:diag:two ; python acc.py S2 H=.25 T=1 dt=.025 arms=1e-8:diag:old,1e-8:diag:read,1e-8:diag:two ; python acc.py S2 H=.25 T=1 dt=.0125 arms=1e-8:diag:old,1e-8:diag:read,1e-8:diag:two ; true",
+   "r10jmp-7-acc125": "mkdir -p out ; python acc.py S2 H=.125 T=1 dt=.05 arms=1e-8:diag:old,1e-8:diag:read,1e-8:diag:two ; python acc.py S2 H=.125 T=1 dt=.025 arms=1e-8:diag:old,1e-8:diag:read,1e-8:diag:two ; true",
+   "r10jmp-7-twf": "mkdir -p out ; python whole.py S2 H=.125 T=.75 top=1 shifts=17 wid=.125 ridge=1e-8 carry=two ; true",
+   "r10jmp-7-d": "mkdir -p out ; python whole.py S2 H=.5 T=.75 top=1 shifts=17 dt=.025 ; python whole.py S2 H=.25 T=.75 top=1 shifts=17 dt=.025 ; true",
+   "r10jmp-7-df": "mkdir -p out ; python whole.py S2 H=.125 T=.75 top=1 shifts=13 wid=.125 dt=.025 ; true",
+   "r10jmp-7-dr": "mkdir -p out ; python whole.py S2 H=.5 T=.75 top=1 shifts=17 dt=.025 ridge=1e-8 carry=read ; python whole.py S2 H=.25 T=.75 top=1 shifts=17 dt=.025 ridge=1e-8 carry=read ; true",
+   "r10jmp-7-c5": "mkdir -p out ; python whole.py C2 H=.5 T=.75 top=1 shifts=17 ; true",
+   "r10jmp-7-c5r": "mkdir -p out ; python whole.py C2 H=.5 T=.75 top=1 shifts=17 ridge=1e-8 carry=read ; true",
+   "r10jmp-7-c25": "mkdir -p out ; python whole.py C2 H=.25 T=.75 top=1 shifts=9 ; true",
+   "r10jmp-7-c25r": "mkdir -p out ; python whole.py C2 H=.25 T=.75 top=1 shifts=9 ridge=1e-8 carry=read ; true"
+  },
+  "files": [
+   "acc.py",
+   "cens.py",
+   "cond.py",
+   "ctl.json",
+   "jm.py",
+   "loc.py",
+   "mtri.py",
+   "multi.py",
+   "polys.py",
+   "sc.py",
+   "scan.py",
+   "sh.py",
+   "shapes.py",
+   "sp.json",
+   "sptri.py",
+   "t0.py",
+   "t1.py",
+   "taylor.py",
+   "tri.py",
+   "whole.py",
+   "why.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_THREADING_LAYER=workqueue",
+   "NUMBA_NUM_THREADS=4",
+   "OMP_NUM_THREADS=2",
+   "MKL_NUM_THREADS=2",
+   "OPENBLAS_NUM_THREADS=2"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4bbd8d0a239c68964fd94d080b2053cac5afeaad6eff1ded4b641d4fb74fc8fd",
+   "seat_commit": "71347d4aec65cc83a0545406893d91a4e701d7a4",
+   "committed": "2026-12-31T20:17:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
