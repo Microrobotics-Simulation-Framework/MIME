@@ -1,0 +1,5 @@
+rkd1	python -W ignore kldb.py '{"gap":0.01,"mot":"x","tilt":0.2618,"n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6}'
+rkd2	python -W ignore kldb.py '{"gap":0.001,"mot":"x","n":2,"nl":1,"hR":0.6,"H":60.0,"ns":2,"nm":5,"nr":4,"na":12,"cards":"2"}' '{"gap":0.001,"mot":"x","n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":12,"cards":"2"}' '{"gap":0.001,"mot":"x","n":4,"nl":2,"hR":0.4,"H":60.0,"ns":2,"nm":5,"nr":4,"na":12,"cards":"2"}'
+rkd3	python -W ignore kldb.py '{"gap":0.01,"mot":"x","n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6,"mat":1e5}' '{"gap":0.01,"mot":"x","n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6,"mat":1.0}'
+rkd4	python -W ignore kldb.py '{"gap":0.001,"mot":"x","n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6,"mat":1e5}'
+rkd5	python -W ignore kldb.py '{"gap":0.1,"mot":"x","tilt":0.2618,"n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6}'
