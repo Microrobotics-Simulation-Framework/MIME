@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-31T19:12:59+00:00, committed before the probe ran: diag probe r10box-5, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubm",
+  "arms": {
+   "a": "mkdir -p out ; python fm.py Q1 H=.25 dt=.05 ; python fm.py Q1 H=.25 dt=.05 weak=1e-5",
+   "b": "mkdir -p out ; python fm.py Q1 H=.25 dt=.025 weak=1e-5",
+   "c": "mkdir -p out ; python fm.py Q2 H=.25 dt=.05 ; python fm.py Q2 H=.25 dt=.05 weak=1e-5",
+   "d": "mkdir -p out ; python fm.py Q1 H=.5 dt=.05 weak=4e-5 ; python fm.py Q1 H=.5 dt=.025 weak=4e-5 ; python fm.py Q2 H=.5 dt=.05 weak=4e-5"
+  },
+  "files": [
+   "ctl.json",
+   "fm.py",
+   "multi.py",
+   "sc.py",
+   "sp.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_THREADING_LAYER=workqueue",
+   "NUMBA_NUM_THREADS=4",
+   "OMP_NUM_THREADS=2",
+   "MKL_NUM_THREADS=2",
+   "OPENBLAS_NUM_THREADS=2"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e3005d020a238af589731f5fd01e48358113251bc6ab1e07faa7716d99d8bef4",
+   "seat_commit": "8f71fb3f4dc307d7e239ce52d64f044c7129d02d",
+   "committed": "2026-12-31T19:12:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
