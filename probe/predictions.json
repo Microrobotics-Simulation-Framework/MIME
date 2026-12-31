@@ -1,0 +1,83 @@
+{
+ "written": "2026-12-31T19:50:46+00:00, committed before the probe ran: diag probe r10jmp-5, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10jmp-5-a5": "mkdir -p out ; python whole.py S2 H=.5 T=.75 shifts=17 top=1 ridge=1e-10 agree=1e-5  ; python whole.py S2 H=.25 T=.75 shifts=17 top=1 ridge=1e-10 agree=1e-5  ; true",
+   "r10jmp-5-a6": "mkdir -p out ; python whole.py S2 H=.5 T=.75 shifts=17 top=1 ridge=1e-10 agree=1e-6  ; python whole.py S2 H=.25 T=.75 shifts=17 top=1 ridge=1e-10 agree=1e-6  ; true",
+   "r10jmp-5-a7": "mkdir -p out ; python whole.py S2 H=.5 T=.75 shifts=17 top=1 ridge=1e-10 agree=1e-7  ; python whole.py S2 H=.25 T=.75 shifts=17 top=1 ridge=1e-10 agree=1e-7  ; true",
+   "r10jmp-5-a5f": "mkdir -p out ; python whole.py S2 H=.125 T=.75 shifts=17 top=1 ridge=1e-10 agree=1e-5 wid=.125 ; true",
+   "r10jmp-5-a6f": "mkdir -p out ; python whole.py S2 H=.125 T=.75 shifts=17 top=1 ridge=1e-10 agree=1e-6 wid=.125 ; true"
+  },
+  "files": [
+   "acc.py",
+   "cens.py",
+   "cond.py",
+   "ctl.json",
+   "jm.py",
+   "loc.py",
+   "mtri.py",
+   "multi.py",
+   "polys.py",
+   "sc.py",
+   "scan.py",
+   "sh.py",
+   "shapes.py",
+   "sp.json",
+   "sptri.py",
+   "t0.py",
+   "t1.py",
+   "taylor.py",
+   "tri.py",
+   "whole.py",
+   "why.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_THREADING_LAYER=workqueue",
+   "NUMBA_NUM_THREADS=4",
+   "OMP_NUM_THREADS=2",
+   "MKL_NUM_THREADS=2",
+   "OPENBLAS_NUM_THREADS=2"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "388ede40af87fefa7cb2b8826454cace1195bf7b18e32544e9beb83fba86a1f5",
+   "seat_commit": "e3c703a85b430b3f565b8a535a92180041d2a5e4",
+   "committed": "2026-12-31T19:50:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
