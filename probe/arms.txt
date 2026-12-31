@@ -1,0 +1,14 @@
+r10at3-rb1
+r10at3-rb01
+r10at3-re1
+r10at3-re01
+r10at3-s2k1
+r10at3-s3k1
+r10at3-s3k3
+r10at3-b3g1k1
+r10at3-b3g1k10
+r10at3-b3g1k1000
+r10at3-b3g01k1
+r10at3-b3g01k10
+r10at3-b3g01k1000
+r10at3-b4g01k1

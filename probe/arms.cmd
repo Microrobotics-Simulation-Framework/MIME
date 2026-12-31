@@ -1,0 +1,14 @@
+r10at3-rb1	python -W ignore drop.py '{"gap":0.1,"Ks":[1,10,1000],"lev":[[0.4,0.4,0.4],[0.3,0.3,0.3]]}' out/ref.npz
+r10at3-rb01	python -W ignore drop.py '{"gap":0.01,"Ks":[1,10,1000],"lev":[[0.35,0.38,0.38],[0.28,0.28,0.28]]}' out/ref.npz
+r10at3-re1	python -W ignore drop.py '{"gap":0.1,"Ks":[1,10,1000],"lev":[[0.35,0.4,0.4],[0.27,0.3,0.3]],"ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/ref.npz
+r10at3-re01	python -W ignore drop.py '{"gap":0.01,"Ks":[1,10,1000],"lev":[[0.35,0.38,0.38],[0.27,0.27,0.27]],"ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/ref.npz
+r10at3-s2k1	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1,"n":2,"lay":[]}' out/r.json
+r10at3-s3k1	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1,"n":3,"lay":[0.25]}' out/r.json
+r10at3-s3k3	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1000,"n":3,"lay":[0.25],"holds":["water","own"],"epss":[1e-07,1e-08,1e-09]}' out/r.json
+r10at3-b3g1k1	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.1,"K":1,"n":3,"lay":[0.25],"way":"table","sides":"mean","ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/r.json
+r10at3-b3g1k10	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.1,"K":10,"n":3,"lay":[0.25],"way":"table","sides":"mean","ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/r.json
+r10at3-b3g1k1000	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.1,"K":1000,"n":3,"lay":[0.25],"way":"table","sides":"mean","ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/r.json
+r10at3-b3g01k1	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1,"n":3,"lay":[0.25],"way":"table","sides":"mean","ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/r.json
+r10at3-b3g01k10	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":10,"n":3,"lay":[0.25],"way":"table","sides":"mean","ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/r.json
+r10at3-b3g01k1000	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1000,"n":3,"lay":[0.25],"way":"table","sides":"mean","ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/r.json
+r10at3-b4g01k1	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1,"n":4,"lay":[],"way":"table","sides":"mean","ax":[1.1,1,0.9],"q":[1,0.3,0.4,0.2],"bend":[0.25,0.2]}' out/r.json
