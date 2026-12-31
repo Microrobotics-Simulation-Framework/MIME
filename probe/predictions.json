@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-31T22:39:58+00:00, committed before the probe ran: diag probe r10stp-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10stp-0-a": "mkdir -p out ; python mb.py disc-glide FLAGSHIP dt=.05 th=0 T=.15 ; python mb.py disc-glide FLAGSHIP dt=.05 th=.75 T=.15 ; python mb.py disc-glide FLAGSHIP dt=.05 th=.75 fault=1 T=.1 ; python mb.py strand FLAGSHIP dt=.05 th=.75 T=.1 ; python mb.py three FLAGSHIP dt=.05 th=.75 T=.1 ; python mb.py faces FLAGSHIP dt=.05 th=.75 T=.1 ; true"
+  },
+  "files": [
+   "mb.py",
+   "ref.py",
+   "rm.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "12f5f9df6337c7e39ae388ead12c14e43aab4cd5f057a5baa1eb247999d7c012",
+   "seat_commit": "3b13a398089a49618eecb774a47d9a089a37a191",
+   "committed": "2026-12-31T22:38:42+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
