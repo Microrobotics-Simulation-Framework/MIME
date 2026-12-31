@@ -1,0 +1,3 @@
+r10ssv-13-agb	python -W ignore jref.py rm agb rm_agbh_0.003125.npz dt=0.003125 order=2 hard=1 T=.8
+r10ssv-13-atb	python -W ignore jref.py rm atb rm_atbh_0.003125.npz dt=0.003125 order=2 hard=1 T=.8
+r10ssv-13-n	python -W ignore ssv.py march S ngb m_S_ngbh_.5_.05_n6.json cell=.5 dt=.05 n=6 hard=1; python -W ignore ssv.py march S ngb m_S_ngbh_.5_.025_n6.json cell=.5 dt=.025 n=6 hard=1; python -W ignore ssv.py march S ngb m_S_ngbh_.25_.05_n6.json cell=.25 dt=.05 n=6 hard=1; python -W ignore ssv.py march S ngb m_S_ngbh_.25_.025_n6.json cell=.25 dt=.025 n=6 hard=1; python -W ignore ssv.py march S ngb m_S_ngbh_.5_.05_n6f.json cell=.5 dt=.05 n=6 hard=1 first=.00125; python -W ignore ssv.py march S ngb m_S_ngbh_.5_.025_n6f.json cell=.5 dt=.025 n=6 hard=1 first=.00125;
