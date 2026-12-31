@@ -1,0 +1,14 @@
+r10sph-2-g1Lmp
+r10sph-2-g1L1p0
+r10sph-2-g1L1p1
+r10sph-2-g1L1p2
+r10sph-2-g1L2
+r10sph-2-g01Lmp
+r10sph-2-g01L1p0
+r10sph-2-g01L1p1
+r10sph-2-g01L1p2
+r10sph-2-g01L2
+r10sph-2-inL0
+r10sph-2-inLm
+r10sph-2-inLma
+r10sph-2-rotLm

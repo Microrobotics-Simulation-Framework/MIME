@@ -1,0 +1,12 @@
+[
+ {
+  "path": "sph3.py",
+  "sha256_local": "c025cb0daa783a84eb759a899137a1033dc5565c0ea1e58c45900d104e5735c1",
+  "sha256_copied": "c025cb0daa783a84eb759a899137a1033dc5565c0ea1e58c45900d104e5735c1"
+ },
+ {
+  "path": "sweep.py",
+  "sha256_local": "c79624028c5ea27a8b55500826fd4c64d060a2fa5fc11e6ff4254f3784826157",
+  "sha256_copied": "c79624028c5ea27a8b55500826fd4c64d060a2fa5fc11e6ff4254f3784826157"
+ }
+]
