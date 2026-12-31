@@ -1,0 +1,5 @@
+r10jmp-11-accf
+r10jmp-11-t5
+r10jmp-11-t25
+r10jmp-11-t25b
+r10jmp-11-zf
