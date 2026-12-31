@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-31T22:35:48+00:00, committed before the probe ran: diag probe r10at3-1, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10at3-b2g1": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.1,\"n\":2,\"lay\":[],\"H\":0.6,\"turn\":1}' out/r.json",
+   "r10at3-b3g1": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.1,\"n\":3,\"lay\":[0.25],\"H\":0.5,\"turn\":1}' out/r.json",
+   "r10at3-b4g1": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.1,\"n\":4,\"lay\":[0.25],\"H\":0.4,\"gr\":1.8,\"turn\":1}' out/r.json",
+   "r10at3-b2g01": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.01,\"n\":2,\"lay\":[],\"H\":0.6,\"turn\":1}' out/r.json",
+   "r10at3-b3g01": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.01,\"n\":3,\"lay\":[0.25],\"H\":0.5,\"turn\":1}' out/r.json",
+   "r10at3-b4g01": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.01,\"n\":4,\"lay\":[0.25],\"H\":0.4,\"gr\":1.8,\"turn\":1}' out/r.json",
+   "r10at3-b2g001": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.001,\"n\":2,\"lay\":[],\"H\":0.6,\"turn\":1}' out/r.json",
+   "r10at3-b3g001": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.001,\"n\":3,\"lay\":[0.25],\"H\":0.5,\"turn\":1}' out/r.json",
+   "r10at3-nophi": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.01,\"n\":3,\"lay\":[0.25],\"H\":0.5,\"phi\":\"no\"}' out/r.json",
+   "r10at3-faultD": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"ball\",\"gap\":0.01,\"n\":3,\"lay\":[0.25],\"H\":0.5,\"fault\":\"D\"}' out/r.json",
+   "r10at3-t3g1": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"two\",\"gap\":0.1,\"n\":3,\"lay\":[0.25],\"H\":0.6,\"gr\":2,\"L\":16}' out/r.json",
+   "r10at3-t2g01": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"two\",\"gap\":0.01,\"n\":2,\"lay\":[],\"H\":0.6,\"gr\":2,\"L\":16}' out/r.json",
+   "r10at3-t3g01": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"two\",\"gap\":0.01,\"n\":3,\"lay\":[0.25],\"H\":0.6,\"gr\":2,\"L\":16}' out/r.json",
+   "r10at3-t4g1": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"two\",\"gap\":0.1,\"n\":4,\"lay\":[],\"H\":0.6,\"gr\":2,\"L\":16}' out/r.json"
+  },
+  "files": [
+   "at3.py",
+   "wf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c36348f42f8f1fa1bbe970beacbdefb42249375511de157bab2bcce756c72898",
+   "seat_commit": "32e2f9334f84186307ef12286ed19b8a800534c1",
+   "committed": "2026-12-31T22:19:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
