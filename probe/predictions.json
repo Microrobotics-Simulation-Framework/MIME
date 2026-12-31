@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-31T19:14:30+00:00, committed before the probe ran: diag probe r10sp2-4, 15 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10sp2-4-r1": "python -W ignore sph3.py sym=0 hR=.4 hP=.3 H=8. Hz=8. -- na=6 -- \"rot=(.3,.4,.2)\" -- \"rot=(.3,.8,.2)\" -- \"rot=(.3,1.2,.2)\" -- \"rot=(.3,1.5708,.2)\" -- \"rot=(1.,1.5708,.6)\"",
+   "r10sp2-4-s1": "python -W ignore sph3.py sym=0 hR=.4 hP=.3 H=8. Hz=8. -- \"cen=(.1,0,0)\" -- \"cen=(.2,0,0)\" -- \"cen=(.3,0,0)\" -- \"cen=(.4,0,0)\" -- \"cen=(.2,.2,0)\" -- \"cen=(.13,.23,0)\"",
+   "r10sp2-4-j": "python -W ignore sph3.py sym=0 hR=.4 hP=.3 H=8. Hz=8. delta=.01 -- na=6 -- \"rot=(.3,1.5708,.2)\" -- \"rot=(.3,1.63,.2)\" -- \"rot=(.3,1.69,.2)\" -- \"rot=(.3,1.75,.2)\" -- \"rot=(.3,1.81,.2)\" -- \"rot=(.3,.8,.2)\"",
+   "r10sp2-4-j0": "python -W ignore sph3.py sym=0 hR=.6 hP=.45 \"hD=(.25,.35,.4)\" H=8. Hz=8. delta=.01 -- na=6 -- \"rot=(.3,1.5708,.2)\" -- \"rot=(.3,1.66,.2)\" -- \"rot=(.3,1.75,.2)\" -- \"rot=(.3,1.84,.2)\" -- \"rot=(.3,.8,.2)\"",
+   "r10sp2-4-c2": "python -W ignore sph3.py cond=1 delta=.01 hR=.27 hP=.2 hP0=.053 \"hD=(.1,.13,.16,.18,.2,.23)\" grR=1.4 na=5 -- mot=z -- mot=x",
+   "r10sp2-4-c2b": "python -W ignore sph3.py cond=1 hR=.27 hP=.2 \"hD=(.1,.13,.16,.18,.2,.23)\" grR=1.4 na=5 -- mot=z -- mot=x -- delta=.01 hP0=.053 mot=x phi=0",
+   "r10sp2-4-c1": "python -W ignore sph3.py cond=2 mot=x H=60. Hz=60. -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" delta=.01 hP0=.12 -- delta=.1 -- delta=.01 hP0=.08 -- delta=.01 hP0=.08 con=0 -- delta=.01 hP0=.08 phi=0 -- delta=.01 con=0 -- delta=.001 hP0=.05 con=0 -- delta=.001 hP0=.05 phi=0 -- delta=.001 hP0=.05 slope=0 -- delta=.001 -- delta=.001 phi=0 -- mot=z delta=.001",
+   "r10sp2-4-i": "python -W ignore sph3.py a=1280. H=12. Hz=12. cond=2 -- hR=.6 hP=.45 \"hD=(.03,.05,.08,.13,.2,.25,.26)\" hz0=.045 na=9 nr=6 nm=6 -- hR=.6 hP=.45 \"hD=(.03,.05,.08,.13,.2,.25,.26)\" hz0=.045 delta=.01 hP0=.12 na=9 nr=6 nm=6 -- hR=.4 hP=.3 \"hD=(.02,.03,.045,.07,.1,.15,.2,.25)\" hz0=.03 delta=.01 hP0=.08 na=9 nr=6 nm=6 -- hR=.4 hP=.3 \"hD=(.02,.03,.045,.07,.1,.15,.2,.25)\" hz0=.03 mot=x -- hR=.6 hP=.45 \"hD=(.03,.05,.08,.13,.2,.25,.26)\" hz0=.045 mot=x -- hR=.4 hP=.3 \"hD=(.02,.03,.045,.07,.1,.15,.2,.25)\" hz0=.03 mot=x delta=.01 hP0=.08",
+   "r10sp2-4-i2": "python -W ignore sph3.py a=1280. H=12. Hz=12. hR=.27 hP=.2 \"hD=(.013,.02,.03,.04,.05,.07,.1,.13,.15,.18,.2)\" hz0=.02 grR=1.4 -- na=8 nr=5 nm=5 cond=1",
+   "r10sp2-4-i3": "python -W ignore sph3.py a=1280. H=12. Hz=12. hR=.27 hP=.2 \"hD=(.013,.02,.03,.04,.05,.07,.1,.13,.15,.18,.2)\" hz0=.02 grR=1.4 -- na=5 mot=x",
+   "r10sp2-4-q0": "python -W ignore sph3.py sym=0 hR=.6 hP=.45 \"hD=(.25,.35,.4)\" H=4. Hz=5. na=5 -- \"cen=(0.150,.03,0)\" -- \"cen=(0.155,.03,0)\" -- \"cen=(0.160,.03,0)\" -- \"cen=(0.165,.03,0)\" -- \"cen=(0.170,.03,0)\" -- \"cen=(0.175,.03,0)\" -- \"cen=(0.180,.03,0)\" -- \"cen=(0.185,.03,0)\" -- \"cen=(0.190,.03,0)\" -- \"cen=(0.195,.03,0)\" -- \"cen=(0.200,.03,0)\" -- \"cen=(0.205,.03,0)\" -- \"cen=(0.210,.03,0)\" -- \"cen=(0.215,.03,0)\"",
+   "r10sp2-4-q1": "python -W ignore sph3.py sym=0 hR=.6 hP=.45 \"hD=(.25,.35,.4)\" H=4. Hz=5. na=5 -- \"cen=(0.220,.03,0)\" -- \"cen=(0.225,.03,0)\" -- \"cen=(0.230,.03,0)\" -- \"cen=(0.235,.03,0)\" -- \"cen=(0.240,.03,0)\" -- \"cen=(0.245,.03,0)\" -- \"cen=(0.250,.03,0)\" -- \"cen=(0.255,.03,0)\" -- \"cen=(0.260,.03,0)\" -- \"cen=(0.265,.03,0)\" -- \"cen=(0.270,.03,0)\" -- \"cen=(0.275,.03,0)\" -- \"cen=(0.280,.03,0)\" -- \"cen=(0.285,.03,0)\"",
+   "r10sp2-4-q2": "python -W ignore sph3.py sym=0 hR=.6 hP=.45 \"hD=(.25,.35,.4)\" H=4. Hz=5. na=5 -- \"cen=(0.290,.03,0)\" -- \"cen=(0.295,.03,0)\" -- \"cen=(0.300,.03,0)\" -- \"cen=(0.305,.03,0)\" -- \"cen=(0.310,.03,0)\" -- \"cen=(0.315,.03,0)\" -- \"cen=(0.320,.03,0)\" -- \"cen=(0.325,.03,0)\" -- \"cen=(0.330,.03,0)\" -- \"cen=(0.335,.03,0)\" -- \"cen=(0.340,.03,0)\" -- \"cen=(0.345,.03,0)\" -- \"cen=(0.350,.03,0)\"",
+   "r10sp2-4-p0": "python -W ignore sph3.py sym=0 hR=.4 hP=.3 H=4. Hz=5. na=5 -- \"cen=(0.100,.03,0)\" -- \"cen=(0.105,.03,0)\" -- \"cen=(0.110,.03,0)\" -- \"cen=(0.115,.03,0)\" -- \"cen=(0.120,.03,0)\" -- \"cen=(0.125,.03,0)\" -- \"cen=(0.130,.03,0)\" -- \"cen=(0.135,.03,0)\" -- \"cen=(0.140,.03,0)\" -- \"cen=(0.145,.03,0)\" -- \"cen=(0.150,.03,0)\"",
+   "r10sp2-4-p1": "python -W ignore sph3.py sym=0 hR=.4 hP=.3 H=4. Hz=5. na=5 -- \"cen=(0.155,.03,0)\" -- \"cen=(0.160,.03,0)\" -- \"cen=(0.165,.03,0)\" -- \"cen=(0.170,.03,0)\" -- \"cen=(0.175,.03,0)\" -- \"cen=(0.180,.03,0)\" -- \"cen=(0.185,.03,0)\" -- \"cen=(0.190,.03,0)\" -- \"cen=(0.195,.03,0)\" -- \"cen=(0.200,.03,0)\""
+  },
+  "files": [
+   "exact.py",
+   "sph3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ee01c54d1fb4b681b455c8f0700ed4322da8651227361b83962ed94f9635a516",
+   "seat_commit": "f328249739d12dad5b82f1917fb0b1bc06e3834b",
+   "committed": "2026-12-31T19:14:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
