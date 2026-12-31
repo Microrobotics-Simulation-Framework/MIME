@@ -1,0 +1,27 @@
+[
+ {
+  "path": "bend.py",
+  "sha256_local": "f918e9fdf8c8fee99500947c985c014bade7de93a72ef7c66648a949076842db",
+  "sha256_copied": "f918e9fdf8c8fee99500947c985c014bade7de93a72ef7c66648a949076842db"
+ },
+ {
+  "path": "fade.py",
+  "sha256_local": "bdb3f87e7a3a7dbd3abb0de93e5f73fde3032924a4302b3a0338c352cdb2bc5a",
+  "sha256_copied": "bdb3f87e7a3a7dbd3abb0de93e5f73fde3032924a4302b3a0338c352cdb2bc5a"
+ },
+ {
+  "path": "flow.py",
+  "sha256_local": "e940fc928f9e1b32da8e5bf4ceebc47f50a52e175293848ac0def32b8a730e6f",
+  "sha256_copied": "e940fc928f9e1b32da8e5bf4ceebc47f50a52e175293848ac0def32b8a730e6f"
+ },
+ {
+  "path": "t1.py",
+  "sha256_local": "b26e18ad70b7f72c75c5b4e9cf9d913cbdd5e98eb09a2de05a93a92ea095effe",
+  "sha256_copied": "b26e18ad70b7f72c75c5b4e9cf9d913cbdd5e98eb09a2de05a93a92ea095effe"
+ },
+ {
+  "path": "wf.py",
+  "sha256_local": "af61a4c0b026cfebf188c37f4d9a168c0fea472a5e1fb8ef3d20769c50f98d3a",
+  "sha256_copied": "af61a4c0b026cfebf188c37f4d9a168c0fea472a5e1fb8ef3d20769c50f98d3a"
+ }
+]
