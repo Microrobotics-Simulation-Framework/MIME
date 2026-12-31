@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-31T20:08:44+00:00, committed before the probe ran: diag probe r10skn-s2, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pubs",
+  "arms": {
+   "q0": "python -W ignore sharp.py ANCP psq@0.7853981634+psq@0.7853981634 .1,.01,.001 0",
+   "n0": "python -W ignore sharp.py ANCP pfin+pfin .1,.01,.001 0",
+   "f0": "python -W ignore sharp.py ANCP psq+psq@0.7853981634 .1,.01,.001 0",
+   "b0": "THETA=1 python -W ignore sharp.py ANCP psq+psq .1,.01 0",
+   "q1": "python -W ignore sharp.py NC psq@0.7853981634+psq@0.7853981634 .1,.01 1",
+   "n1": "python -W ignore sharp.py NC pfin+pfin .1,.01 1",
+   "f1": "python -W ignore sharp.py NC psq+psq@0.7853981634 .1,.01 1"
+  },
+  "files": [
+   "fit2.py",
+   "polys.py",
+   "rule.py",
+   "shapes.py",
+   "sharp.py",
+   "taylor.py",
+   "tri.py",
+   "twotri.py",
+   "weakrest.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "35e60b5166cafc11c9c97fc5af3ec56d120012ea006a85fa19016b5748bcdb35",
+   "seat_commit": "dc5db9e2ee755aae50137f4a81b08c812c8403d3",
+   "committed": "2026-12-31T20:06:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
