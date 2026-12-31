@@ -1,0 +1,39 @@
+{
+ "written": "2026-12-31T19:50:58+00:00, committed before the probe ran: diag probe r10sph-4, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10sph-4-g1L1n10": "mkdir -p out && python sweep.py out/g1L1n10.json '{\"h\": 0.25, \"nth\": 8, \"nrho\": 4}' '{\"eps\": 0.1, \"ng\": 10, \"mots\": [0], \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g1L1n10.txt",
+   "r10sph-4-g1L2n8": "mkdir -p out && python sweep.py out/g1L2n8.json '{\"h\": 0.2, \"nth\": 10, \"nrho\": 5}' '{\"eps\": 0.1, \"ng\": 8, \"mots\": [0], \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g1L2n8.txt",
+   "r10sph-4-g01L1n10": "mkdir -p out && python sweep.py out/g01L1n10.json '{\"h\": 0.25, \"nth\": 8, \"nrho\": 4}' '{\"eps\": 0.01, \"ng\": 10, \"mots\": [0], \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g01L1n10.txt",
+   "r10sph-4-g01L2n8": "mkdir -p out && python sweep.py out/g01L2n8.json '{\"h\": 0.2, \"nth\": 10, \"nrho\": 5}' '{\"eps\": 0.01, \"ng\": 8, \"mots\": [0], \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g01L2n8.txt",
+   "r10sph-4-spec": "mkdir -p out && python sweep.py out/spec.json '{\"h\": 0.5, \"nth\": 4, \"nrho\": 2}' '{\"eps\": 0.01, \"clamp\": 0, \"eig\": 1, \"eigmax\": 12000, \"ng\": 6, \"keepspec\": 1}' > out/spec.txt"
+  },
+  "files": [
+   "sph3.py",
+   "sweep.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "78ebcb8b59f145d35ab7f459dad4cb5c5cd2ff31e48e01314d90d7855dd1c4b2",
+   "seat_commit": "bb667c90684a14f67523f501da10371e6f82bcce",
+   "committed": "2026-12-31T19:50:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
