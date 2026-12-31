@@ -1,0 +1,12 @@
+r10sph-3-eig
+r10sph-3-g1L1big
+r10sph-3-g01L1big
+r10sph-3-g1L1sh
+r10sph-3-g1L1rot
+r10sph-3-g1L3
+r10sph-3-g01L1sh
+r10sph-3-g01L1rot
+r10sph-3-g01L3
+r10sph-3-g001
+r10sph-3-inL1
+r10sph-3-rules
