@@ -1,0 +1,13 @@
+r10bl1-pu1
+r10bl1-pu2
+r10bl1-gl1
+r10bl1-gst
+r10bl1-pr1
+r10bl1-sl4
+r10bl1-sl8
+r10bl1-hdg
+r10bl1-hbg
+r10bl1-hpa
+r10bl1-fdg
+r10bl1-fbg
+r10bl1-jst
