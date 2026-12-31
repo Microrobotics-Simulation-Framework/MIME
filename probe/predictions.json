@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-31T23:22:34+00:00, committed before the probe ran: diag probe r10ju3-7, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10ju3-7-disc-h": "mkdir -p out ; python se.py disc-glide HARD N=7 dt=.005 lay=G tag=disc-glide_HARD_k ; python se.py disc-spin HARD N=7 dt=.005 lay=G tag=disc-spin_HARD_k ; true",
+   "r10ju3-7-disc-h2": "mkdir -p out ; python se.py disc-glide HARD N=7 dt=.0025 lay=G tag=disc-glide_HARD_l ; python se.py disc-spin HARD N=7 dt=.0025 lay=G tag=disc-spin_HARD_l ; true"
+  },
+  "files": [
+   "scene10.py",
+   "scenes.json",
+   "scenes3.json",
+   "se.py",
+   "soft.py",
+   "soft_tab.py",
+   "soft_try.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "OMP_NUM_THREADS=4",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9234377967a2f62d96b0dd68d1edd0cf4cf661f9e2227dda73d3f944c7ca53b4",
+   "seat_commit": "aa17fe883fa166e997c7b85ef42c729d9cdc9f0e",
+   "committed": "2026-12-31T22:36:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
