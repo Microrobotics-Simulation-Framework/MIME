@@ -1,0 +1,10 @@
+boxg1
+boxg01
+edge3g1
+edge3g01
+box10
+fd3
+fd4
+fdg
+blk4
+drop5

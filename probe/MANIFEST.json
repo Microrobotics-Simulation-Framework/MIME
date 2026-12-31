@@ -1,0 +1,22 @@
+[
+ {
+  "path": "fade.py",
+  "sha256_local": "bdb3f87e7a3a7dbd3abb0de93e5f73fde3032924a4302b3a0338c352cdb2bc5a",
+  "sha256_copied": "bdb3f87e7a3a7dbd3abb0de93e5f73fde3032924a4302b3a0338c352cdb2bc5a"
+ },
+ {
+  "path": "flow.py",
+  "sha256_local": "e940fc928f9e1b32da8e5bf4ceebc47f50a52e175293848ac0def32b8a730e6f",
+  "sha256_copied": "e940fc928f9e1b32da8e5bf4ceebc47f50a52e175293848ac0def32b8a730e6f"
+ },
+ {
+  "path": "t4.py",
+  "sha256_local": "0a2c427c54e3b7e7202eee9694972a6c3650d940d320e211379bccd99cb216e2",
+  "sha256_copied": "0a2c427c54e3b7e7202eee9694972a6c3650d940d320e211379bccd99cb216e2"
+ },
+ {
+  "path": "wf.py",
+  "sha256_local": "af61a4c0b026cfebf188c37f4d9a168c0fea472a5e1fb8ef3d20769c50f98d3a",
+  "sha256_copied": "af61a4c0b026cfebf188c37f4d9a168c0fea472a5e1fb8ef3d20769c50f98d3a"
+ }
+]
