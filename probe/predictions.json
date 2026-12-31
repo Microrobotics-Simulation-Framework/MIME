@@ -1,0 +1,63 @@
+{
+ "written": "2026-12-31T21:31:12+00:00, committed before the probe ran: diag probe r10met-13, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10met-sl-g05": "python meet.py scene=slide rule=trg v=1 dt=.05 halve=4",
+   "r10met-sl-g12": "python meet.py scene=slide rule=trg v=1 dt=.0125 halve=4",
+   "r10met-sl-e05": "python meet.py scene=slide rule=end v=1 dt=.05 halve=4 && python meet.py scene=slide rule=end v=1 dt=.0125 halve=2",
+   "r10met-tr-g05": "python meet.py scene=tri rule=trg v=1 dt=.05 halve=4",
+   "r10met-tr-g12": "python meet.py scene=tri rule=trg v=1 dt=.0125 halve=4",
+   "r10met-tr-e05": "python meet.py scene=tri rule=end v=1 dt=.05 halve=4 && python meet.py scene=tri rule=end v=1 dt=.0125 halve=2"
+  },
+  "files": [
+   "go.py",
+   "grad.py",
+   "meet.py",
+   "multi.py",
+   "starts.py",
+   "told.py",
+   "why.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f32ce09fbabce5d7b974213939241c3ea61fd064f799dc27852c1bd7e2615fd5",
+   "seat_commit": "38db59e46f82974eabad3f262a48d49a683d9a5a",
+   "committed": "2026-12-31T21:31:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
