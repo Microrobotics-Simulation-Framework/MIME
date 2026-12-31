@@ -1,0 +1,11 @@
+r10tst-10-three
+r10tst-10-corner
+r10tst-10-tilt
+r10tst-10-faces
+r10tst-10-pointface
+r10tst-10-pair
+r10tst-10-meet-ha
+r10tst-10-meet-hb
+r10tst-10-meet-hm
+r10tst-10-meetoff-ha
+r10tst-10-meetoff-hb
