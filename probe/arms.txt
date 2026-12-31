@@ -1,0 +1,2 @@
+r10tst-19-freeboxc
+r10tst-19-tourc
