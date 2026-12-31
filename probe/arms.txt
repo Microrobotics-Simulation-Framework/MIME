@@ -1,0 +1,15 @@
+r10psh-own-strand
+r10psh-own-three
+r10psh-off-05
+r10psh-off-025
+r10psh-off-trg
+r10psh-obl-05
+r10psh-obl-025
+r10psh-obl-end
+r10psh-un-05
+r10psh-un-h05
+r10psh-obl-h05
+r10psh-meet-trg
+r10psh-meet-twice
+r10psh-meet-025
+r10psh-meet-h05
