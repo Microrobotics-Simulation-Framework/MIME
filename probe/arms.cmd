@@ -1,0 +1,3 @@
+r10tss-a31-gli_1000_1000-s	python drv.py gli_1000_1000_a.json scene=glide rho=1000 G=1000 dt=0.0125 f=1 twin=8 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 && python drv.py gli_1000_1000_h.json scene=glide rho=1000 G=1000 dt=0.00625 f=1 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r10tss-a31-gli_1000_1000-q	python drv.py gli_1000_1000_q.json scene=glide rho=1000 G=1000 dt=0.003125 f=1 twin=32 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r10tss-a31-gli_1000_1000-b	python drv.py gli_1000_1000_b.json scene=glide rho=1000 G=1000 dt=0.0125 f=0.7 twin=8 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
