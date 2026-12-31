@@ -1,0 +1,1 @@
+r10sp2-0-a	python -W ignore sph3.py delta=.1 hR=.6 hP=.45 "hD=(.25,.35,.4)" spec=1 "tau=(1e-13,1e-11,1e-9)" na=7 nr=6 && python -W ignore sph3.py delta=.1 mot=x hR=.6 hP=.45 "hD=(.25,.35,.4)" spec=1 "tau=(1e-13,1e-11,1e-9)" na=7 nr=6 && python -W ignore sph3.py delta=.1 mot=x hR=.4 hP=.3 spec=1 "tau=(1e-13,1e-11,1e-9)" na=6
