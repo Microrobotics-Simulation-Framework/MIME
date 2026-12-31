@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-31T22:03:57+00:00, committed before the probe ran: diag probe r10s3d-5, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10s3d-5-kz": "python -W ignore ball.py mot=z H=30. ns=2 nr=4 na=12 nm=5 gap=.001 n=3 nl=2 hR=.5 \"tau=(1e-13,1e-12)\" -- mat=1e6 -- mat=1e7",
+   "r10s3d-5-th": "python -W ignore ball.py mot=x H=60. ns=2 nr=4 na=6 nm=5 gap=.01 \"rings=(1.015,1.05,1.13,1.4)\" -- mat=1e5 n=3 hR=.5 -- n=3 hR=.5 -- mat=1e5 n=4 hR=.4",
+   "r10s3d-5-eg": "python -W ignore ball.py ns=2 nr=4 na=12 nm=5 skin=table free=1 H=24. \"axes=(1.3,1.,.8)\" n=4 nl=2 hR=.45 mot=x -- mat=1e4 -- mat=0.",
+   "r10s3d-5-ew": "python -W ignore ball.py ns=2 nr=4 na=6 nm=5 skin=table H=40. \"axes=(1.3,1.,.8)\" gap=.01 mot=x -- mat=1e5 n=3 nl=2 hR=.5 -- mat=1e5 n=4 nl=2 hR=.4 -- n=4 nl=2 hR=.4",
+   "r10s3d-5-n8": "python -W ignore ball.py mot=x H=40. ns=2 nm=5 nr=4 n=8 nl=2 hR=.4 gap=.1"
+  },
+  "files": [
+   "ball.py",
+   "jets.py",
+   "wf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8acd2d0d40eeddf73cd0f42fe4683d39e49c1121f30208b0b9892bc046a22474",
+   "seat_commit": "ab39cc6cb0a916a827939ca58dc44333041f4978",
+   "committed": "2026-12-31T22:03:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
