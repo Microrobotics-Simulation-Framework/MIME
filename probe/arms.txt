@@ -1,0 +1,6 @@
+r10met-told-pair
+r10met-told-strand
+r10met-told-three
+r10met-long-h
+r10met-long-ht
+r10met-trz-all
