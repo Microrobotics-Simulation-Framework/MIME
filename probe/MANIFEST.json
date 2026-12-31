@@ -1,0 +1,17 @@
+[
+ {
+  "path": "el.py",
+  "sha256_local": "583a1995b5782702c0db26db2f887f5a922edfe8cddfbaf56c8f0091695d1df0",
+  "sha256_copied": "583a1995b5782702c0db26db2f887f5a922edfe8cddfbaf56c8f0091695d1df0"
+ },
+ {
+  "path": "fadex.py",
+  "sha256_local": "9cdf960b9544f2a88f765878333fa4c60462abba360f8f8ae3e12186aee4b1cb",
+  "sha256_copied": "9cdf960b9544f2a88f765878333fa4c60462abba360f8f8ae3e12186aee4b1cb"
+ },
+ {
+  "path": "one.py",
+  "sha256_local": "a4754b847ba2d95bc31829db4e03bef479f2ee2b4fce85dae8a2fece690ebe8f",
+  "sha256_copied": "a4754b847ba2d95bc31829db4e03bef479f2ee2b4fce85dae8a2fece690ebe8f"
+ }
+]
