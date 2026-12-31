@@ -1,0 +1,5 @@
+r10tst-4-corner-m
+r10tst-4-faces-a
+r10tst-4-faces-b
+r10tst-4-faces-m
+r10tst-4-pointface-a
