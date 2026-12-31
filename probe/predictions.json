@@ -1,0 +1,67 @@
+{
+ "written": "2026-12-31T21:35:03+00:00, committed before the probe ran: diag probe r10wfx-h, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10wfx",
+  "arms": {
+   "rwh1": "python run.py '{\"g\":0.1,\"way\":\"z\",\"n\":1,\"film\":\"all\",\"layers\":1,\"half\":2,\"hr\":0.25}'",
+   "rwh2": "python run.py '{\"g\":0.1,\"way\":\"z\",\"n\":2,\"p\":2,\"film\":\"all\",\"layers\":2,\"half\":1,\"hr\":0.25}'",
+   "rwh3": "python run.py '{\"g\":0.3,\"way\":\"z\",\"n\":2,\"p\":2,\"film\":\"all\",\"layers\":2,\"half\":1,\"hr\":0.25,\"extra\":false}'",
+   "rwh4": "python run.py '{\"g\":0.1,\"way\":\"x\",\"n\":1,\"film\":\"all\",\"const\":false,\"layers\":1,\"half\":1,\"hr\":0.5}' '{\"g\":0.1,\"way\":\"x\",\"n\":1,\"film\":\"all\",\"const\":false,\"layers\":1,\"half\":2,\"hr\":0.25,\"extra\":false}'",
+   "rwh5": "python run.py '{\"g\":0.03,\"way\":\"z\",\"n\":1,\"film\":\"all\",\"layers\":1,\"half\":1,\"hr\":0.5,\"extra\":false}' '{\"g\":0.03,\"way\":\"z\",\"n\":1,\"film\":\"all\",\"layers\":1,\"half\":2,\"hr\":0.25,\"extra\":false}'",
+   "rwh6": "python run.py '{\"g\":0.03,\"way\":\"x\",\"n\":1,\"film\":\"all\",\"const\":false,\"layers\":1,\"half\":1,\"hr\":0.5,\"extra\":false}' '{\"g\":0.03,\"way\":\"x\",\"n\":1,\"film\":\"all\",\"const\":false,\"layers\":1,\"half\":2,\"hr\":0.25,\"extra\":false}'",
+   "rwh7": "python ref.py .3,z,6,3,0 .3,z,10,3,0 .1,z,6,3,0 .1,z,10,3,0 .1,z,8,4,0 .3,z,8,4,0",
+   "rwh8": "python ref.py .03,z,6,3,0 .03,z,8,3,0 .03,x,6,3,0 .03,x,8,3,0",
+   "rwh9": "python ref.py .3,z,8,3,1000 .3,z,10,3,1000 .3,x,8,3,1000 .3,x,10,3,1000",
+   "rwh10": "python helper.py '{\"g\":0.1,\"way\":\"z\",\"n\":3,\"nq\":2,\"nqf\":4,\"only\":true,\"film\":true}'",
+   "rwh11": "python helper.py '{\"g\":0.3,\"way\":\"z\",\"n\":4,\"nq\":2,\"nqf\":4,\"only\":true,\"film\":true}'",
+   "rwh12": "python helper.py '{\"g\":0.1,\"way\":\"z\",\"n\":3,\"nq\":2,\"nqf\":4,\"only\":true,\"film\":\"all\"}'"
+  },
+  "files": [
+   "el.py",
+   "fadex.py",
+   "helper.py",
+   "ref.py",
+   "run.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "778db84bfc6d2e1256ac1795b12bd7f188cbfe74aaec46a9a10c9a5c05e294f0",
+   "seat_commit": "1c26d3af047840e167ee6fca75468588c4ca9e6c",
+   "committed": "2026-12-31T21:34:24+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
