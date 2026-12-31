@@ -1,0 +1,27 @@
+[
+ {
+  "path": "grad.py",
+  "sha256_local": "09001d84dca310997e07dc56aac97959773feb7c3bab095c6f09b38429a84ed2",
+  "sha256_copied": "09001d84dca310997e07dc56aac97959773feb7c3bab095c6f09b38429a84ed2"
+ },
+ {
+  "path": "meet.py",
+  "sha256_local": "ad0906d529edea79328b683695bdcb058a0db123bca942faf3a52e87476459bb",
+  "sha256_copied": "ad0906d529edea79328b683695bdcb058a0db123bca942faf3a52e87476459bb"
+ },
+ {
+  "path": "multi.py",
+  "sha256_local": "4357e87241f1b6f6c41d6f3fdb68e4b4a709f606396dcde59d8d44990296c0bf",
+  "sha256_copied": "4357e87241f1b6f6c41d6f3fdb68e4b4a709f606396dcde59d8d44990296c0bf"
+ },
+ {
+  "path": "starts.py",
+  "sha256_local": "f45b64e51f33db05c1a72e87057e80111ab2d2f9191aea2870b1d64c44618d77",
+  "sha256_copied": "f45b64e51f33db05c1a72e87057e80111ab2d2f9191aea2870b1d64c44618d77"
+ },
+ {
+  "path": "why.py",
+  "sha256_local": "444783928a53db8308b10999be0b64d372de856a02bcd422e1fd79a4911f5402",
+  "sha256_copied": "444783928a53db8308b10999be0b64d372de856a02bcd422e1fd79a4911f5402"
+ }
+]

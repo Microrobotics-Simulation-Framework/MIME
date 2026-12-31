@@ -1,0 +1,7 @@
+r10met-eq-f	python meet.py scene=eq rule=radz v=1 dt=.1 && python meet.py scene=eq rule=radz v=1 dt=.05 && python meet.py scene=eq rule=radz v=1 dt=.025 && python meet.py scene=eq rule=end v=1 dt=.05
+r10met-eq-h	python meet.py scene=eq rule=radz v=1 dt=.1 rho=1000 && python meet.py scene=eq rule=radz v=1 dt=.05 rho=1000 && python meet.py scene=eq rule=end v=1 dt=.05 rho=1000
+r10met-wall-f	python meet.py scene=wall rule=radz v=1 dt=.1 && python meet.py scene=wall rule=radz v=1 dt=.05 && python meet.py scene=wall rule=radz v=1 dt=.025 && python meet.py scene=wall rule=radz v=1 dt=.0125 && python meet.py scene=wall rule=end v=1 dt=.05
+r10met-wall-h	python meet.py scene=wall rule=radz v=1 dt=.1 rho=1000 && python meet.py scene=wall rule=radz v=1 dt=.05 rho=1000 && python meet.py scene=wall rule=radz v=1 dt=.025 rho=1000 && python meet.py scene=wall rule=radz v=1 dt=.0125 rho=1000 && python meet.py scene=wall rule=end v=1 dt=.05 rho=1000
+r10met-obl-f	python meet.py scene=obl rule=radz v=1 dt=.1 && python meet.py scene=obl rule=radz v=1 dt=.05 && python meet.py scene=obl rule=radz v=1 dt=.025 && python meet.py scene=obl rule=end v=1 dt=.05
+r10met-obl-h	python meet.py scene=obl rule=radz v=1 dt=.1 rho=1000 && python meet.py scene=obl rule=radz v=1 dt=.05 rho=1000 && python meet.py scene=obl rule=end v=1 dt=.05 rho=1000
+r10met-grad-z	python grad.py rule=radz at=3 && python grad.py rule=radz at=4 && python grad.py rule=radz at=4 rho=1000
