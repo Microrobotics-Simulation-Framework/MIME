@@ -1,0 +1,12 @@
+[
+ {
+  "path": "exact.py",
+  "sha256_local": "22030c43d281ba69c9bcddfdf813d20840fcfc7c874245687242a95995990680",
+  "sha256_copied": "22030c43d281ba69c9bcddfdf813d20840fcfc7c874245687242a95995990680"
+ },
+ {
+  "path": "sph3.py",
+  "sha256_local": "0f2d7ece7cdcfab171f90dad7e20960bc31ea44c3a1ac9153ba8d3817392830a",
+  "sha256_copied": "0f2d7ece7cdcfab171f90dad7e20960bc31ea44c3a1ac9153ba8d3817392830a"
+ }
+]
