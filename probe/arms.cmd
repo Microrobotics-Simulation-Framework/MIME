@@ -1,0 +1,8 @@
+r10jmp-8-old	mkdir -p out ; python whole.py S2 H=.5 T=.75 shifts=17 top=1 ridge=1e-5 kind=law carry=old ; python whole.py S2 H=.25 T=.75 shifts=17 top=1 ridge=1e-5 kind=law carry=old ; true
+r10jmp-8-oldf	mkdir -p out ; python whole.py S2 H=.125 T=.75 shifts=17 wid=.125 top=0 ridge=1e-5 kind=law carry=old ; true
+r10jmp-8-read	mkdir -p out ; python whole.py S2 H=.5 T=.75 shifts=17 top=1 ridge=1e-5 kind=law carry=read ; python whole.py S2 H=.25 T=.75 shifts=17 top=1 ridge=1e-5 kind=law carry=read ; true
+r10jmp-8-readf	mkdir -p out ; python whole.py S2 H=.125 T=.75 shifts=17 wid=.125 top=0 ridge=1e-5 kind=law carry=read ; true
+r10jmp-8-two	mkdir -p out ; python whole.py S2 H=.5 T=.75 shifts=17 top=1 ridge=1e-5 kind=law carry=two ; python whole.py S2 H=.25 T=.75 shifts=17 top=1 ridge=1e-5 kind=law carry=two ; true
+r10jmp-8-twof	mkdir -p out ; python whole.py S2 H=.125 T=.75 shifts=17 wid=.125 top=0 ridge=1e-5 kind=law carry=two ; true
+r10jmp-8-acc	mkdir -p out ; python acc.py S2 H=.5 T=1 dt=.05 arms=1e-5:law:old,1e-5:law:read,1e-5:law:two,1e-8:diag:read,1e-8:diag:two ; python acc.py S2 H=.5 T=1 dt=.025 arms=1e-5:law:old,1e-5:law:read,1e-5:law:two,1e-8:diag:read,1e-8:diag:two ; python acc.py S2 H=.25 T=1 dt=.05 arms=1e-5:law:old,1e-5:law:read,1e-5:law:two,1e-8:diag:read,1e-8:diag:two ; python acc.py S2 H=.25 T=1 dt=.025 arms=1e-5:law:old,1e-5:law:read,1e-5:law:two,1e-8:diag:read,1e-8:diag:two ; true
+r10jmp-8-accf	mkdir -p out ; python acc.py S2 H=.125 T=1 dt=.05 arms=1e-5:law:old,1e-5:law:read,1e-5:law:two ; python acc.py S2 H=.125 T=1 dt=.025 arms=1e-5:law:old,1e-5:law:read,1e-5:law:two ; true

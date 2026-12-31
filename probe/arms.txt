@@ -1,0 +1,8 @@
+r10jmp-8-old
+r10jmp-8-oldf
+r10jmp-8-read
+r10jmp-8-readf
+r10jmp-8-two
+r10jmp-8-twof
+r10jmp-8-acc
+r10jmp-8-accf
