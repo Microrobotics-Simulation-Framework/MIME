@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-31T18:52:16+00:00, committed before the probe ran: diag probe r10box-2, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "ga": "python det.py glide-box .25 .05 T=.6 adv=awake",
+   "gf": "python det.py glide-box .25 .05 T=.6 adv=field",
+   "sa": "python det.py spin-box .25 .05 T=.6 adv=awake",
+   "sf": "python det.py spin-box .25 .05 T=.6 adv=field",
+   "v0": "python det.py vtb .25 .05 T=.6",
+   "va": "python det.py vtb .25 .05 T=.6 adv=awake",
+   "vf": "python det.py vtb .25 .05 T=.6 adv=field",
+   "nf": "python det.py ntb .25 .05 T=.6 adv=field",
+   "nx": "python det.py ntb .25 .05 T=.6; python det.py ntb .3333333333333333 .05 T=.6; python det.py ntb .5 .05 T=.6",
+   "w1": "python det.py glide-box .5 .05 T=.8 L=12x9; python det.py glide-box .5 .05 T=.8 L=12x9.5; python det.py spin-box .5 .05 T=.8 L=12x9; python det.py spin-box .5 .05 T=.8 L=12x9.5",
+   "w2": "python det.py glide-disc .25 .05 T=.8 L=8x4.75; python det.py glide-disc .25 .05 T=.8 L=8x5; python det.py glide-disc .5 .05 T=.8 L=12x7",
+   "n1": "python det.py glide-box .25 .05 T=.6 L=8x4.5",
+   "t0": "python det.py glide-disc .25 .05 T=1 L=12x12 tip=0 gr=8 gt=8",
+   "tf": "python det.py glide-disc .25 .05 T=1 L=12x12 tip=0 gr=8 gt=8 adv=field"
+  },
+  "files": [
+   "det.py",
+   "drawn.json",
+   "drawn2.json",
+   "drawn3.json",
+   "eig.py",
+   "jscn.py",
+   "rec.py",
+   "rule.py",
+   "run9.py",
+   "scene8.py",
+   "scene9.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "065ce589accde35e00e7510a88697d87f1a580cdac382cc8c68c715c196f0876",
+   "seat_commit": "b5618a2a6fbd2f4a69a96574c062caf7bb0c2ec5",
+   "committed": "2026-12-31T18:51:36+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
