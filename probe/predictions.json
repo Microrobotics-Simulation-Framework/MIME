@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-31T22:01:02+00:00, committed before the probe ran: diag probe r10atm-4, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "fl",
+  "arms": {
+   "r10atm-4-p1": "bash -c 'for d in .1 .05 .025 .0125; do for h in way end; do python flow.py scene=push dt=$d held=$h; done; done'",
+   "r10atm-4-p2": "bash -c 'for d in .05 .025; do for h in way end; do python flow.py scene=push dt=$d held=$h rho=1000; done; done'",
+   "r10atm-4-p3": "bash -c 'for d in .05 .025; do for h in way end; do python flow.py scene=push dt=$d held=$h rule=end; done; done'",
+   "r10atm-4-t": "bash -c 'for d in .1 .05 .025; do python flow.py scene=turn gap=2e-4 T=.4 dt=$d first=1; done; python flow.py scene=turn gap=2e-4 T=.4 dt=.00625'"
+  },
+  "files": [
+   "flow.py",
+   "multi.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9608fff169939e4346b1b8d1dca157c12cf08073e5e3004e1a2f85de5279cb17",
+   "seat_commit": "b4e6e1dcdfbe6a6727d5ae5d9a81b74c5b0e28c7",
+   "committed": "2026-12-31T21:58:02+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
