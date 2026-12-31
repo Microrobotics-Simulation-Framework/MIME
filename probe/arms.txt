@@ -1,0 +1,6 @@
+r10tst-25-pair-fa
+r10tst-25-pair-fb
+r10tst-25-pair-fm
+r10tst-25-pair-ha
+r10tst-25-pair-hb
+r10tst-25-pair-hm
