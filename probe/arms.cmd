@@ -1,0 +1,1 @@
+r10bl2-6-a	mkdir -p out ; python tests.py week1 slide > out/tests_a.txt ; cat out/tests_a.txt ; python cgrun.py scenes.json out/cg_1.json 1 disc-glide:FLAGSHIP box-glide:FLAGSHIP strand:FLAGSHIP corner:FLAGSHIP faces:FLAGSHIP point-face:FLAGSHIP three:FLAGSHIP pair:FLAGSHIP box-glide:REST box-glide:HARD corner:HARD ; python cgrun.py scenes.json out/cg_h.json .5 box-glide:FLAGSHIP
