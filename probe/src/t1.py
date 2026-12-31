@@ -1,0 +1,2 @@
+import numpy as np, sc, jm, multi as m
+d = sc.load('S2'); s, *_ = sc.form(d, dict(H='.5')); G = jm.ghost(s, 0.).diagonal(); k = np.setdiff1d(np.flatnonzero(s.may), s.told); k = k[s.alone[k] > 1e-200]; print('ghost diagonal / mass alone', np.ptp(G[k] / (s.rho * s.alone[k])), (G[k] / (s.rho * s.alone[k])).mean()); B = jm.ghost(s, 1.); print('bend symmetric', abs(B - B.T).max() / abs(B).max(), 'positive', np.linalg.eigvalsh(B.toarray()[np.ix_(k, k)])[[0, -1]])
