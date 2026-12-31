@@ -1,0 +1,6 @@
+r10tst-20-tiltd
+r10tst-20-pfd
+r10tst-20-tiltc
+r10tst-20-plain2
+r10tst-20-pfm
+r10tst-20-threea
