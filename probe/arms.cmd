@@ -1,0 +1,3 @@
+r10jmp-2-p5	mkdir -p out ; python scan.py S2 H=.5 at=.5 ridge=1e-9 plant=.1 seed=11 top=3 ; python scan.py S2 H=.5 at=.5 ridge=1e-9 plant=.05 seed=12 top=3 ; python scan.py S2 H=.5 at=.5 ridge=1e-9 visc=.0005 seed=13 top=3 ; true
+r10jmp-2-p25	mkdir -p out ; python scan.py S2 H=.25 at=.5 ridge=1e-9 plant=.1 seed=11 top=3 ; python scan.py S2 H=.25 at=.5 ridge=1e-9 plant=.05 seed=12 top=3 ; python scan.py S2 H=.25 at=.5 ridge=1e-9 visc=.0005 seed=13 top=3 ; true
+r10jmp-2-p125	mkdir -p out ; python scan.py S2 H=.125 at=.5 ridge=1e-9 plant=.1 seed=11 top=3 ; python scan.py S2 H=.125 at=.5 ridge=1e-9 plant=.05 seed=12 top=3 ; python scan.py S2 H=.125 at=.5 ridge=1e-9 visc=.0005 seed=13 top=3 ; true
