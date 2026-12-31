@@ -1,0 +1,14 @@
+r10at3-rb001	python -W ignore drop.py '{"gap":0.001,"Ks":[1,10,100,1000,10000],"lev":[[0.38,0.38,0.38]]}' out/ref.npz
+r10at3-y2	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1000,"n":2,"lay":[]}' out/r.json
+r10at3-y4	python -W ignore soft.py '{"hm":0.33,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1000,"n":4,"lay":[]}' out/r.json
+r10at3-y3in	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":1000,"n":3,"lay":[],"inner":[0.88,0.5]}' out/r.json
+r10at3-y4in	python -W ignore soft.py '{"hm":0.33,"nr":3,"L":60,"gr":2.0,"H":0.6,"gap":0.01,"K":1000,"n":4,"lay":[],"inner":[0.8]}' out/r.json
+r10at3-z3k1	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.001,"K":1,"n":3,"lay":[0.25]}' out/r.json
+r10at3-z3k3	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.001,"K":1000,"n":3,"lay":[0.25]}' out/r.json
+r10at3-z4k3	python -W ignore soft.py '{"hm":0.33,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.001,"K":1000,"n":4,"lay":[]}' out/r.json
+r10at3-y3k2	python -W ignore soft.py '{"hm":0.5,"nr":3,"L":60,"gr":2.0,"H":0.5,"gap":0.01,"K":100,"n":3,"lay":[0.25]}' out/r.json
+r10at3-ma	python -W ignore march.py '{"gap":0.1,"rho":64,"dt":0.05,"n":2,"lay":[0.05,0.2],"H":0.6,"L":5,"hm":0.8,"far":1.7,"steps":10}' out/r.json
+r10at3-mb	python -W ignore march.py '{"at":[0.15,0],"gap":0.1,"rho":64,"dt":0.05,"n":2,"lay":[0.05,0.2],"H":0.6,"L":5,"hm":0.8,"far":1.7,"steps":10}' out/r.json
+r10at3-mc	python -W ignore march.py '{"at":[0.15,0],"passes":1,"gap":0.1,"rho":64,"dt":0.05,"n":2,"lay":[0.05,0.2],"H":0.6,"L":5,"hm":0.8,"far":1.7,"steps":10}' out/r.json
+r10at3-md	python -W ignore march.py '{"gap":0.1,"rho":64,"dt":0.05,"n":2,"lay":[0.05,0.2],"H":0.45,"L":5,"hm":0.8,"far":1.7,"steps":10}' out/r.json
+r10at3-mf	python -W ignore march.py '{"gap":0.1,"rho":64,"dt":0.05,"n":2,"lay":[0.05,0.2],"H":0.6,"L":5,"hm":0.8,"far":1.7,"steps":4,"fault":"skew"}' out/r.json
