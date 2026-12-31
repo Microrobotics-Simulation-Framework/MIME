@@ -1,0 +1,1 @@
+r10stp-0-a	mkdir -p out ; python mb.py disc-glide FLAGSHIP dt=.05 th=0 T=.15 ; python mb.py disc-glide FLAGSHIP dt=.05 th=.75 T=.15 ; python mb.py disc-glide FLAGSHIP dt=.05 th=.75 fault=1 T=.1 ; python mb.py strand FLAGSHIP dt=.05 th=.75 T=.1 ; python mb.py three FLAGSHIP dt=.05 th=.75 T=.1 ; python mb.py faces FLAGSHIP dt=.05 th=.75 T=.1 ; true
