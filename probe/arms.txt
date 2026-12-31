@@ -1,0 +1,6 @@
+r10psh-off-r05
+r10psh-off-t05
+r10psh-off-r025
+r10psh-off-t025
+r10psh-obl-hr
+r10psh-obl-ht
