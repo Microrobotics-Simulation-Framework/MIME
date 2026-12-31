@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-31T22:34:48+00:00, committed before the probe ran: diag probe r10bl2-7, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10bl2",
+  "arms": {
+   "r10bl2-7-a": "mkdir -p out ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_one.json  ; python run.py scenes.json disc-glide FLAGSHIP 0.025 out/disc-glide_F_.025_one.json  ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_two1.json two=1 ; python run.py scenes.json disc-glide FLAGSHIP 0.025 out/disc-glide_F_.025_two1.json two=1 ; python run.py scenes.json disc-spin FLAGSHIP 0.05 out/disc-spin_F_.05_one.json  ; python run.py scenes.json disc-spin FLAGSHIP 0.025 out/disc-spin_F_.025_one.json  ; python run.py scenes.json disc-spin FLAGSHIP 0.05 out/disc-spin_F_.05_two1.json two=1 ; python run.py scenes.json disc-spin FLAGSHIP 0.025 out/disc-spin_F_.025_two1.json two=1 ; python run.py scenes.json pair FLAGSHIP 0.05 out/pair_F_.05_one.json  ; python run.py scenes.json pair FLAGSHIP 0.025 out/pair_F_.025_one.json  ; python run.py scenes.json pair FLAGSHIP 0.05 out/pair_F_.05_two1.json two=1 ; python run.py scenes.json pair FLAGSHIP 0.025 out/pair_F_.025_two1.json two=1",
+   "r10bl2-7-b": "mkdir -p out ; python run.py scenes.json box-glide FLAGSHIP 0.05 out/box-glide_F_.05_one.json  ; python run.py scenes.json box-glide FLAGSHIP 0.025 out/box-glide_F_.025_one.json  ; python run.py scenes.json box-glide FLAGSHIP 0.05 out/box-glide_F_.05_two1.json two=1 ; python run.py scenes.json box-glide FLAGSHIP 0.025 out/box-glide_F_.025_two1.json two=1 ; python run.py scenes.json box-spin FLAGSHIP 0.05 out/box-spin_F_.05_one.json  ; python run.py scenes.json box-spin FLAGSHIP 0.025 out/box-spin_F_.025_one.json  ; python run.py scenes.json box-spin FLAGSHIP 0.05 out/box-spin_F_.05_two1.json two=1 ; python run.py scenes.json box-spin FLAGSHIP 0.025 out/box-spin_F_.025_two1.json two=1 ; python run.py scenes.json box-tour FLAGSHIP 0.05 out/box-tour_F_.05_one.json  ; python run.py scenes.json box-tour FLAGSHIP 0.025 out/box-tour_F_.025_one.json  ; python run.py scenes.json box-tour FLAGSHIP 0.05 out/box-tour_F_.05_two1.json two=1 ; python run.py scenes.json box-tour FLAGSHIP 0.025 out/box-tour_F_.025_two1.json two=1",
+   "r10bl2-7-c": "mkdir -p out ; python run.py scenes.json corner FLAGSHIP 0.05 out/corner_F_.05_one.json  ; python run.py scenes.json corner FLAGSHIP 0.025 out/corner_F_.025_one.json  ; python run.py scenes.json corner FLAGSHIP 0.05 out/corner_F_.05_two1.json two=1 ; python run.py scenes.json corner FLAGSHIP 0.025 out/corner_F_.025_two1.json two=1 ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_one.json  ; python run.py scenes.json tilt FLAGSHIP 0.025 out/tilt_F_.025_one.json  ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_two1.json two=1 ; python run.py scenes.json tilt FLAGSHIP 0.025 out/tilt_F_.025_two1.json two=1",
+   "r10bl2-7-d": "mkdir -p out ; python run.py scenes.json faces FLAGSHIP 0.05 out/faces_F_.05_one.json  ; python run.py scenes.json faces FLAGSHIP 0.025 out/faces_F_.025_one.json  ; python run.py scenes.json faces FLAGSHIP 0.05 out/faces_F_.05_two1.json two=1 ; python run.py scenes.json faces FLAGSHIP 0.025 out/faces_F_.025_two1.json two=1",
+   "r10bl2-7-e": "mkdir -p out ; python run.py scenes.json point-face FLAGSHIP 0.05 out/point-face_F_.05_one.json  ; python run.py scenes.json point-face FLAGSHIP 0.025 out/point-face_F_.025_one.json  ; python run.py scenes.json point-face FLAGSHIP 0.05 out/point-face_F_.05_two1.json two=1 ; python run.py scenes.json point-face FLAGSHIP 0.025 out/point-face_F_.025_two1.json two=1",
+   "r10bl2-7-f": "mkdir -p out ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_one.json  ; python run.py scenes.json strand FLAGSHIP 0.025 out/strand_F_.025_one.json  ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_two1.json two=1 ; python run.py scenes.json strand FLAGSHIP 0.025 out/strand_F_.025_two1.json two=1",
+   "r10bl2-7-g": "mkdir -p out ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_one.json  ; python run.py scenes.json three FLAGSHIP 0.025 out/three_F_.025_one.json  ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_two1.json two=1 ; python run.py scenes.json three FLAGSHIP 0.025 out/three_F_.025_two1.json two=1"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "309be19d8fd0e6c4906555ac998158faee69a0b58fae4d3410ce88a2e2beed50",
+   "seat_commit": "ac1c29fda7170b2160571574a76db34420364b90",
+   "committed": "2026-12-31T22:34:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
