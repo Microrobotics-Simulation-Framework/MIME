@@ -1,0 +1,3 @@
+r10bl2-s2-a	mkdir -p out ; python soft.py soft_scenes.json glide_soft_G10000_HARD .05 out/glide_hard_.05.json ; python soft.py soft_scenes.json pushed_HARD .05 out/pushed_hard_.05.json
+r10bl2-s2-b	mkdir -p out ; python soft.py soft_scenes.json pushed_FLAGSHIP .025 out/pushed_.025.json ; python soft.py soft_scenes.json glide_soft_G10000_FLAGSHIP .025 out/glide_10000_.025.json
+r10bl2-s2-c	mkdir -p out ; python soft.py soft_scenes.json glide_soft_G1000_FLAGSHIP .05 out/glide_stiff_.05.json G=1000000 ; python soft.py soft_scenes.json glide_soft_G1000_FLAGSHIP .05 out/glide_1000_.05_h.json level=.5 steps=12
