@@ -1,0 +1,9 @@
+r10met-ns-f
+r10met-ns-h
+r10met-ns-e
+r10met-ns-e25
+r10met-ns-e12
+r10met-ns-g25
+r10met-ns-g12
+r10met-ns-gtr
+r10met-ns-long
