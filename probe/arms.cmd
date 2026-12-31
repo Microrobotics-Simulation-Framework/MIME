@@ -1,0 +1,8 @@
+rwg1	python run.py '{"g":0.1,"way":"z","n":2,"film":true,"nqf":5,"extra":false}' '{"g":0.1,"way":"z","n":2,"film":true,"nqf":7,"extra":false}' '{"g":0.1,"way":"z","n":2,"film":true,"nq":4,"nqf":6,"extra":false}' '{"g":0.1,"way":"z","n":2,"film":true,"nq":5,"nqf":6,"extra":false}'
+rwg2	python run.py '{"g":0.1,"way":"z","n":1,"film":true,"layers":1,"half":0}' '{"g":0.1,"way":"z","n":1,"film":true,"layers":1,"half":1,"hr":0.5}' '{"g":0.1,"way":"z","n":1,"film":true,"layers":1,"half":2,"hr":0.25,"extra":false}'
+rwg3	python run.py '{"g":0.1,"way":"z","n":2,"p":2,"film":true,"layers":2,"half":0}' '{"g":0.1,"way":"z","n":2,"p":2,"film":true,"layers":2,"half":1,"hr":0.25,"extra":false}'
+rwg4	python run.py '{"g":0.3,"way":"z","n":1,"film":true,"layers":1,"half":1,"hr":0.5}' '{"g":0.3,"way":"z","n":1,"film":true,"layers":1,"half":2,"hr":0.25,"extra":false}'
+rwg5	python run.py '{"g":0.3,"way":"z","n":2,"p":2,"film":true,"layers":2,"half":0}' '{"g":0.3,"way":"z","n":2,"p":2,"film":true,"layers":2,"half":1,"hr":0.25,"extra":false}'
+rwg6	python run.py '{"g":0.1,"way":"x","n":1,"film":true,"layers":1,"half":1,"hr":0.5}' '{"g":0.1,"way":"x","n":1,"film":true,"layers":1,"half":2,"hr":0.25,"extra":false}'
+rwg7	python run.py '{"g":0.3,"way":"x","n":1,"film":true,"layers":1,"half":1,"hr":0.5}' '{"g":0.3,"way":"x","n":1,"film":true,"layers":1,"half":2,"hr":0.25,"extra":false}'
+rwg8	python run.py '{"g":0.1,"way":"z","n":1,"film":"all","layers":1,"half":1,"hr":0.5}' '{"g":0.1,"way":"z","n":1,"film":false,"layers":1,"half":1,"hr":0.5}' '{"g":0.1,"way":"z","n":1,"film":false,"layers":1,"half":2,"hr":0.25,"extra":false}'
