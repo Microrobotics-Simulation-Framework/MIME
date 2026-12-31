@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-31T18:37:55+00:00, committed before the probe ran: diag probe r10box-1, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "g0": "python det.py glide-box .25 .05 T=.6",
+   "g1": "python det.py glide-box .25 .05 T=.6 film=0",
+   "g2": "python det.py glide-box .25 .05 T=.6 adv=zero",
+   "g3": "python det.py glide-box .25 .05 T=.6 nq=6",
+   "g4": "python det.py glide-box .25 .05 T=.6 adv=old",
+   "s0": "python det.py spin-box .25 .05 T=.6",
+   "s1": "python det.py spin-box .25 .05 T=.6 film=0",
+   "s2": "python det.py spin-box .25 .05 T=.6 adv=zero",
+   "s3": "python det.py spin-box .25 .05 T=.6 nq=6",
+   "b2": "python det.py glide-box .25 .05 T=.6 L=12x12 film=0 B=2",
+   "b5": "python det.py glide-box .25 .05 T=.6 L=12x12 film=0 B=5",
+   "d5": "python det.py glide-disc .25 .05 T=.6 L=12x12 film=0 B=5",
+   "e1": "python eig.py glide-box .25 .05 3; python eig.py glide-box .25 .05 3 film=0; python eig.py spin-box .25 .05 3",
+   "e2": "python eig.py glide-box .25 .05 3 L=12x12 film=0 B=2; python eig.py glide-box .25 .05 3 L=12x12 film=0 B=5"
+  },
+  "files": [
+   "det.py",
+   "drawn.json",
+   "drawn2.json",
+   "drawn3.json",
+   "eig.py",
+   "jscn.py",
+   "rec.py",
+   "rule.py",
+   "run9.py",
+   "scene8.py",
+   "scene9.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c3d7c7dcf820267d251c5abb50cd1913deadfd19cfdd0e57a9785f3d4c2597e7",
+   "seat_commit": "2a4fe62972941cb1b3e13193d1dcceea76437001",
+   "committed": "2026-12-31T18:36:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
