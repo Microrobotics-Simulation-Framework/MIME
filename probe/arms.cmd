@@ -1,0 +1,3 @@
+hw	python refs.py wall,.1,20000 wall,.01,20000 wall,.001,20000 > out/hw.txt
+hd	python refs.py duo,.1,20000 duo,.001,20000 > out/hd.txt
+hx	python skin.py kind=wall,gap=.1,a=20000,N=32,sn=.015,var=C kind=wall,gap=.001,a=20000,N=32,sn=.015,var=C kind=duo,gap=.1,a=20000,N=32,sn=.015,var=C kind=duo,gap=.001,a=20000,N=32,sn=.015,var=C kind=wall,gap=.1,a=20000,N=64,sn=.0075,H=.125,smax=.1,var=C kind=wall,gap=.001,a=20000,N=64,sn=.0075,H=.125,smax=.1,var=C kind=wall,gap=.01,a=20000,N=32,sn=.015,var=C kind=duo,gap=.1,a=20000,N=64,sn=.0075,H=.125,smax=.1,var=C,cond=0 kind=duo,gap=.001,a=20000,N=64,sn=.0075,H=.125,smax=.1,var=C,cond=0 > out/hx.txt
