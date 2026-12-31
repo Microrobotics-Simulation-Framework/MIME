@@ -1,0 +1,70 @@
+{
+ "written": "2026-12-31T20:14:41+00:00, committed before the probe ran: diag probe r10met-9, 13 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10met-to-strand": "python told.py strand gap=.01 rule=trg,end dt=.05,.025,.0125",
+   "r10met-to-strand6": "python told.py strand gap=.01 rule=trg dt=.00625",
+   "r10met-to-three": "python told.py three gap=.01 rule=trg dt=.05,.025",
+   "r10met-to-pair": "python told.py pair rule=trg,end dt=.05,.025",
+   "r10met-g-obl": "python meet.py scene=obl rule=trg v=1 dt=.05 && python meet.py scene=obl rule=trg v=1 dt=.1 && python meet.py scene=obl rule=trg v=1 dt=.1 rho=1000",
+   "r10met-g-obl-h": "python meet.py scene=obl rule=trg v=1 dt=.05 rho=1000 && python meet.py scene=obl rule=trg v=1 dt=.025 rho=1000",
+   "r10met-g-obl-h12": "python meet.py scene=obl rule=trg v=1 dt=.0125 rho=1000",
+   "r10met-g-wall": "python meet.py scene=wall rule=trg v=1 dt=.1 && python meet.py scene=wall rule=trg v=1 dt=.05 && python meet.py scene=wall rule=trg v=1 dt=.025 && python meet.py scene=wall rule=trg v=1 dt=.05 rho=1000 && python meet.py scene=wall rule=trg v=1 dt=.1 rho=1000",
+   "r10met-g-eq": "python meet.py scene=eq rule=trg v=1 dt=.1 && python meet.py scene=eq rule=trg v=1 dt=.05 && python meet.py scene=eq rule=trg v=1 dt=.1 rho=1000 && python meet.py scene=eq rule=trg v=1 dt=.05 rho=1000",
+   "r10met-g-h": "python meet.py rule=trg v=1 dt=.1 rho=1000 && python meet.py rule=trg v=1 dt=.025 rho=1000",
+   "r10met-g-two": "python meet.py rule=trg v=1 dt=.05 two=1 && python meet.py rule=trg v=1 dt=.05 rho=1000 two=1",
+   "r10met-g-grad": "python grad.py rule=trg at=3 && python grad.py rule=trg at=5 && python grad.py rule=trg at=3 rho=1000",
+   "r10met-g-two-end": "python meet.py rule=end v=1 dt=.05 rho=1000 two=1"
+  },
+  "files": [
+   "go.py",
+   "grad.py",
+   "meet.py",
+   "multi.py",
+   "starts.py",
+   "told.py",
+   "why.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "290648f85bda842897b95be1a7b67d5d60f7ed4d01ba8194978954df056b01b7",
+   "seat_commit": "07e9396cb8daf93442e1b727ba2cf6b559331b24",
+   "committed": "2026-12-31T20:14:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
