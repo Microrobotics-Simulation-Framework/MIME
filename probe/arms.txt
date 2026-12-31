@@ -1,0 +1,4 @@
+r10tst-9-boxglide
+r10tst-9-boxspin
+r10tst-9-boxtour
+r10tst-9-strand
