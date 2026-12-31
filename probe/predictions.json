@@ -1,0 +1,52 @@
+{
+ "written": "2026-12-31T19:35:22+00:00, committed before the probe ran: diag probe r10box-9, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a": "python det.py glide-boxH .25 .05 T=.6 stop=1e6; python det.py spin-boxH .25 .05 T=.6 stop=1e6",
+   "b": "python det.py glide-boxH .25 .05 T=.6 weak=1e-5 stop=1e6; python det.py spin-boxH .25 .05 T=.6 weak=1e-5 stop=1e6",
+   "c": "python det.py glide-boxH .25 .025 T=.6 weak=1e-5 stop=1e6; python det.py spin-boxH .25 .025 T=.6 weak=1e-5 stop=1e6",
+   "d": "python det.py glide-boxH .5 .05 T=.6 weak=4e-5 stop=1e6; python det.py spin-boxH .5 .05 T=.6 weak=4e-5 stop=1e6; python det.py glide-boxH .5 .025 T=.6 weak=4e-5 stop=1e6; python det.py spin-boxH .5 .025 T=.6 weak=4e-5 stop=1e6",
+   "e": "python det.py glide-boxH .25 .05 T=.6 weak=1e-5 gp=8 stop=1e6; python det.py spin-boxH .25 .05 T=.6 weak=1e-5 gp=8 stop=1e6"
+  },
+  "files": [
+   "cnd.py",
+   "ctl.json",
+   "det.py",
+   "drawn.json",
+   "drawn2.json",
+   "drawn3.json",
+   "eig.py",
+   "grow.py",
+   "jscn.py",
+   "rec.py",
+   "rule.py",
+   "run9.py",
+   "scene8.py",
+   "scene9.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "5c74ffa9d1fb3f2ad753f54f81237178a1495ba66774d42c477442c2a8f9f2eb",
+   "seat_commit": "73047b6bd139ea4cdefa23deb49c81792d47f626",
+   "committed": "2026-12-31T19:35:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
