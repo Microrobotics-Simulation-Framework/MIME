@@ -1,0 +1,1 @@
+r10ssv-14-a	python -W ignore ssv.py march S ngb d_S_h1.json cell=.25 dt=.025 depth=1.2 hard=1 fine=10 every=3; python -W ignore ssv.py march S ngb d_S_h2.json cell=.25 dt=.05 depth=1.2 hard=1; python -W ignore ssv.py march S ngb d_S_h3.json cell=.25 dt=.025 hard=1 n=8 fine=10 every=3
