@@ -1,0 +1,6 @@
+rke1	python kld.py '{"g":0.001,"way":"x","n":1,"film":"all","const":false,"layers":1,"half":1,"hr":0.5,"cards":"5"}' '{"g":0.01,"way":"x","n":1,"film":"all","const":false,"layers":1,"half":1,"hr":0.5,"cards":"5"}'
+rke2	python kld.py '{"g":0.001,"way":"x","n":1,"film":"all","const":false,"layers":1,"half":2,"hr":0.25,"nq":2,"nqf":5,"cards":"5"}'
+rke3	python kld.py '{"g":0.1,"th":0.3,"n":2,"layers":2,"hr":0.5,"nq":2,"cards":"5"}'
+rke4	python -W ignore kldb.py '{"gap":0.001,"mot":"x","tilt":0.2618,"n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6,"cards":"5"}'
+rke5	python -W ignore kldb.py '{"gap":0.01,"mot":"x","n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6,"mat":1e5,"rings":[1.015,1.05,1.13,1.4],"rig":1,"cards":"5"}'
+rke6	python -W ignore kldb.py '{"gap":0.001,"mot":"x","n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6,"mat":1e5,"rig":1,"cards":"5"}' '{"gap":0.01,"mot":"x","n":3,"nl":2,"hR":0.5,"H":60.0,"ns":2,"nm":5,"nr":4,"na":6,"mat":1.0,"rig":1,"cards":"5"}'
