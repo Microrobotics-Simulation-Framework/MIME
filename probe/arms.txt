@@ -1,0 +1,5 @@
+r10tst-7-freedisc-sf
+r10tst-7-freebox-sf
+r10tst-7-freedisc-sh
+r10tst-7-freebox-sh
+r10tst-7-discspin
