@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-31T21:21:05+00:00, committed before the probe ran: diag probe r10atm-1b, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10atm",
+  "arms": {
+   "r10atm-hd": "python run1.py head,row 100,1000 1. half,end",
+   "r10atm-wl": "python run1.py wall,roll,corner,corner2 100 1. half,end",
+   "r10atm-wh": "python run1.py wall,roll,corner,corner2 1000 1. half,end"
+  },
+  "files": [
+   "model.py",
+   "run1.py",
+   "scenes.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "92fbab8d367c1619653c6919f995951318b17524472eac2ccdbfca994106cff3",
+   "seat_commit": "32ebe421a7940896b3c7a536f0246be23af5d821",
+   "committed": "2026-12-31T21:20:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
