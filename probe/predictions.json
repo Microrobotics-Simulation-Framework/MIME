@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-31T19:44:07+00:00, committed before the probe ran: diag probe r10sp2-6, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10sp2-6-h1": "python -W ignore sph3.py a=12800. H=12. Hz=12. hR=.4 hP=.3 \"hD=(.007,.01,.015,.023,.035,.05,.08,.12,.2,.25)\" hz0=.01 cond=1 -- na=5 -- na=8 nr=5 nm=5 -- delta=.01 hP0=.08",
+   "r10sp2-6-h0": "python -W ignore sph3.py a=12800. H=12. Hz=12. hR=.6 hP=.45 \"hD=(.012,.018,.03,.05,.08,.14,.22,.35)\" hz0=.018 cond=1 na=8 nr=5 nm=5 -- delta=.1 -- delta=.01 hP0=.12"
+  },
+  "files": [
+   "exact.py",
+   "sph3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "307efb6c638d6e7335be537d6b854815a00a2f711b7498997412f0f0a1289572",
+   "seat_commit": "4546f0900f00951d6fcaaa42740807a94b704adc",
+   "committed": "2026-12-31T19:33:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
