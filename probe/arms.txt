@@ -1,0 +1,12 @@
+r10jmp-16-a
+r10jmp-16-z1
+r10jmp-16-z2
+r10jmp-16-zp
+r10jmp-16-d25
+r10jmp-16-d125
+r10jmp-16-d125r
+r10jmp-16-ct
+r10jmp-16-ct2
+r10jmp-16-cd5
+r10jmp-16-cd25
+r10jmp-16-cs
