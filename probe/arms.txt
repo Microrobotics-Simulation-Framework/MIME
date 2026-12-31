@@ -1,0 +1,12 @@
+r10s3d-2-xg1
+r10s3d-2-xg01
+r10s3d-2-xg001
+r10s3d-2-zg
+r10s3d-2-xf1
+r10s3d-2-xf01
+r10s3d-2-xf001
+r10s3d-2-zf
+r10s3d-2-con
+r10s3d-2-tilt
+r10s3d-2-tab
+r10s3d-2-pl
