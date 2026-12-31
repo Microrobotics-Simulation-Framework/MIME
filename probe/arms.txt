@@ -1,0 +1,12 @@
+r10ju2-1-discglide-f
+r10ju2-1-boxtour-f
+r10ju2-1-boxtour-h
+r10ju2-1-boxglide-h
+r10ju2-1-strand-f
+r10ju2-1-strand-h
+r10ju2-1-three-f
+r10ju2-1-pair-f
+r10ju2-1-tilt-f
+r10ju2-1-tilt-h
+r10ju2-1-freebox-f
+r10ju2-1-boxspin-f
