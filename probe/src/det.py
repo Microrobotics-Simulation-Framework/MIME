@@ -1,0 +1,50 @@
+"""det.py: one-body fade form, march of two.py with switches and a look inside each step.
+python det.py SCENE cell dt [T=] [adv=ext|old|zero|own] [nq=2] [film=1] [tip=] [gp=] [L=8x6] [th=] [stop=] [name=]"""
+import sys, json, time, resource, numpy as np, scipy.sparse as sp
+from two import *; from run9 import form; import jscn, scene9
+def scene(name):
+    """-> kind, make(cell, **k), room, rho, T, pose, rate"""
+    if name.startswith(('glide', 'spin')): m = scene9.march(name, 'FLAGSHIP'); return ('disc' if 'disc' in name else 'box'), {}, (8, 6), scene9.POINT['FLAGSHIP'], m['T'], m['pose'], m['rate']
+    d = jscn.load(name); m = jscn.march(d); return ('disc', dict(R=d['R'])) + (tuple(int(v) for v in m['room']), d['rho'], m['T'], m['pose'], m['rate']) if 'R' in d else ('box', dict(box=(d['A'], d['H']))) + (tuple(int(v) for v in m['room']), d['rho'], m['T'], m['pose'], m['rate'])
+def build(kind, cell, L, rho, Bw, kw): return form(kind, cell, L=L, rho=rho, rb=0., **kw) if Bw == 2 else (Two if kind == 'disc' else Box)(L=L, H=cell, D=Bw * cell + .4, B=Bw, rho=rho, rb=0., **{**dict(h0=.003, g=.8), **kw})
+def speed(s, c, z):
+    """points, weights and speeds of the coefficients z at pose c"""
+    X, Y, W, U, V_ = [], [], [], [], []
+    for (i, F, w), (x, y) in zip(s.rows(c), s.xy): X.append(x); Y.append(y); W.append(w); U.append((z[i] * F[1]).sum(1)); V_.append(-(z[i] * F[0]).sum(1))
+    return [np.concatenate(v) for v in (X, Y, W, U, V_)]
+def look(s, c, m0, mq, m1, dz, zb, k=3):
+    """where the start jump's energy sits (body's axes; share within half a unit of the peak), and the room functions whose own energy moved most"""
+    x, y, w, u, v = speed(s, c, dz); e = s.rho * w * (u * u + v * v) / 2; E = e.sum(); H = s.H; k2 = (np.floor(x / H) + 1000 * np.floor(y / H)).astype(int); un, inv = np.unique(k2, return_inverse=True); S = np.bincount(inv, e); j = np.argsort(-S)[:3]; ca, sa = np.cos(c[2]), np.sin(c[2]); r = []
+    for i in j: X, Y = (un[i] % 1000 + .5) * H, (un[i] // 1000 + .5) * H; r.append('(%.2f,%.2f) %d%%' % (ca * (X - c[0]) + sa * (Y - c[1]), -sa * (X - c[0]) + ca * (Y - c[1]), 100 * S[i] / max(E, 1e-300)))
+    a = np.arange(4 + s.nb, s.N); g = zb[a]**2 * m1[a] / 2; o = a[np.argsort(-g)[:k]]; t = []
+    for q in o: n = q - 4 - s.nb; t.append('room(%.2f,%.2f) e%.1e m%.0e>%s>%.0e' % ((s.X.lo[s.ri[n]] + s.X.hi[s.ri[n]]) / 2 - c[0], (s.Y.lo[s.rj[n]] + s.Y.hi[s.rj[n]]) / 2 - c[1], zb[q]**2 * m1[q] / 2, m0[q], '/'.join('%.0e' % v[q] for v in mq), m1[q]))
+    mm = max((m1[a] / np.maximum(m0[a], 1e-300))[m1[a] > 1e-8 * m1.max()].max(), 0); return 'JUMP %s top speed %.2g | mass grows at most x%.1e | %s' % (' '.join(r), np.sqrt((u * u + v * v).max()), mm, ' ; '.join(t))
+def march(s, dt, T, pose, rate, adv='ext', nq=2, say=1, stop=1e3, grab=None, dec=True):
+    P = lambda t: np.array(pose(t), float); V = lambda t: np.array(rate(t), float); c = P(0.); x = np.zeros(s.N); q = V(0.); x[:3] = turn(q, -c[2]); act = s.lists(c)[0]; M0 = s.mats(c)[0]; xo = x; out = []; dot = lambda M, a: a @ (M @ a) / 2; g, gw = GX[nq]; g, gw = (g + 1) / 2, gw / 2
+    for n in range(1, round(T / dt) + 1):
+        t = n * dt; c1 = P(t); M1, K1 = s.mats(c1); new = s.lists(c1)[0]; both = np.union1d(act, new); A = [[M0 / 2, 0], [0, M1 / 2]]; mq = []
+        for u, w in zip(g, gw):
+            xa = x + u * (x - xo) * (adv == 'ext' and n > 1) if adv != 'zero' else 0 * x
+            Mq, _, N = s.mats(P(t - dt + u * dt), xa, V(t - dt + u * dt)); S = dt * w * (N - N.T) / 2; p = (1 - u, u); mq.append(Mq.diagonal())
+            for i in (0, 1):
+                for j in (0, 1): A[i][j] = A[i][j] + p[i] * p[j] * S + (j - i) * Mq * w / 2
+        A = sp.bmat(A, format='csr'); f = both[3:]; F = np.r_[f, f + s.N]; go = factor(A[F][:, F], False); told = np.zeros(2 * s.N); told[:3], told[s.N:s.N + 3] = turn(q, -c[2]), turn(q, -c1[2]); b0 = np.r_[M0 @ x, np.zeros(s.N)]
+        y = told.copy(); y[F] = go((b0 - A @ told)[F]); a, b = y[:s.N], y[s.N:]; R = A @ y - b0; Ra, Rb = R[:3], R[s.N:s.N + 3]
+        if dec: h = np.zeros(2 * s.N); h[F] = go(b0[F]); Eh, Ed = dot(M1, h[s.N:]), dot(M1, b - h[s.N:])
+        else: Eh = Ed = np.nan
+        q1 = V(t); r = M1 @ b; z = np.zeros(s.N); z[:3] = turn(q1, -c1[2]); B = M1 + dt * K1; k = new[3:]; z[k] = factor(B[k][:, k])((r - B @ z)[k]); R2 = (B @ z - r)[:3]; l1, l2 = dot(M0, a - x), dot(M1, z - b); D = dt * z @ (K1 @ z)
+        E0, Eb, E1 = dot(M0, x), dot(M1, b), dot(M1, z); W = Ra @ a[:3] + Rb @ b[:3] + R2 @ z[:3]; force = (turn(Ra, c[2]) + turn(Rb + R2, c1[2])) / dt
+        out.append(dict(t=t, F=force.tolist(), E=[E0, Eb, E1], Eh=Eh, Ed=Ed, W=W, book=E1 - E0 + D + l1 + l2 - W, born=len(set(new) - set(act)), dropped=len(set(act) - set(new))))
+        if grab: grab(locals())
+        if say: print('t %.4f F %s E0 %.3f Eb %.3g E1 %.3g | old %.3g told %.3g l1 %.1e l2 %.1e born %d | %s' % (t, np.array2string(force, precision=3), E0, Eb, E1, Eh, Ed, l1, l2, out[-1]['born'], look(s, c, M0.diagonal(), mq, M1.diagonal(), a - x, b - a) if say > 1 else ''), flush=True)
+        xo, x, c, act, M0, q = x, z, c1, new, M1, q1
+        if not np.isfinite(E1) or E1 > stop: print('STOP at t %.4f' % t); break
+    return out
+def main(a):
+    o = dict(v.split('=') for v in a[3:]); name, cell, dt = a[0], float(a[1]), float(a[2]); kind, kw, L, rho, T, pose, rate = scene(name); t0 = time.time()
+    if 'L' in o: L2 = tuple(float(v) for v in o['L'].split('x')); sh = np.array([(L2[0] - L[0]) / 2, (L2[1] - L[1]) / 2, 0]); L = L2; p0 = pose; pose = lambda t: p0(t) + sh
+    kw.update({k: float(o[k]) for k in ('tip', 'h0', 'g') if k in o}); kw.update({k: int(o[k]) for k in ('gp', 'gr', 'gt') if k in o}); Bw = float(o.get('B', 2)); s = build(kind, cell, L, rho, Bw, kw)
+    if o.get('film') == '0': s.films = lambda c: []
+    O = march(s, dt, float(o.get('T', T)), pose, rate, o.get('adv', 'ext'), int(o.get('nq', 2)), int(o.get('say', 2)), float(o.get('stop', 1e3)))
+    print('## ' + ' '.join(a), '| E end %.3g, largest step of E %.3g' % (O[-1]['E'][2], max(abs(r['E'][2] - r['E'][0]) for r in O)), '| n', len(s.lists(pose(0.))[0]), 'sec %.0f GB %.2f' % (time.time() - t0, resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2**20)); json.dump(O, open('out/%s.json' % '_'.join(a).replace('=', '').replace('.', 'p'), 'w'))
+if __name__ == '__main__': import os; os.makedirs('out', exist_ok=True); main(sys.argv[1:])
