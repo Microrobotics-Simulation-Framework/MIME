@@ -1,0 +1,12 @@
+r10jmp-1-s5
+r10jmp-1-s25
+r10jmp-1-s125a
+r10jmp-1-s125b
+r10jmp-1-d5
+r10jmp-1-d25
+r10jmp-1-d125
+r10jmp-1-ar
+r10jmp-1-ab
+r10jmp-1-c5
+r10jmp-1-c25
+r10jmp-1-r
