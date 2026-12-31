@@ -1,0 +1,76 @@
+{
+ "written": "2026-12-31T21:07:07+00:00, committed before the probe ran: diag probe r10skn-d, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "dncwall": "python skin.py kind=wall,gap=0.1,N=8,var=D,eps=1e-5 kind=wall,gap=0.1,N=16,var=D,eps=1e-5 kind=wall,gap=0.1,N=64,var=D,eps=1e-5 kind=wall,gap=0.001,N=8,var=D,eps=1e-5 kind=wall,gap=0.001,N=16,var=D,eps=1e-5 kind=wall,gap=0.001,N=64,var=D,eps=1e-5 > out/dncwall.txt",
+   "dncduo": "python skin.py kind=duo,gap=0.1,N=8,var=D,eps=1e-5 kind=duo,gap=0.1,N=16,var=D,eps=1e-5 kind=duo,gap=0.1,N=64,var=D,eps=1e-5 kind=duo,gap=0.001,N=8,var=D,eps=1e-5 kind=duo,gap=0.001,N=16,var=D,eps=1e-5 kind=duo,gap=0.001,N=64,var=D,eps=1e-5 > out/dncduo.txt",
+   "dlcwall": "python skin.py kind=wall,gap=0.1,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=D,eps=1e-5 kind=wall,gap=0.1,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=D,eps=1e-5 kind=wall,gap=0.1,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=D,eps=1e-5 kind=wall,gap=0.001,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=D,eps=1e-5 kind=wall,gap=0.001,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=D,eps=1e-5 kind=wall,gap=0.001,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=D,eps=1e-5 > out/dlcwall.txt",
+   "dfcwall": "python skin.py kind=wall,gap=0.1,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=D,eps=1e-5 kind=wall,gap=0.1,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=D,eps=1e-5 kind=wall,gap=0.1,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=D,eps=1e-5 kind=wall,gap=0.001,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=D,eps=1e-5 kind=wall,gap=0.001,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=D,eps=1e-5 kind=wall,gap=0.001,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=D,eps=1e-5 > out/dfcwall.txt",
+   "dlcduo": "python skin.py kind=duo,gap=0.1,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=D,eps=1e-5 kind=duo,gap=0.1,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=D,eps=1e-5 kind=duo,gap=0.1,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=D,eps=1e-5 kind=duo,gap=0.001,N=16,H=0.5,B=0.3,sn=0.06,smax=0.3,var=D,eps=1e-5 kind=duo,gap=0.001,N=32,H=0.25,B=0.3,sn=0.03,smax=0.2,var=D,eps=1e-5 kind=duo,gap=0.001,N=64,H=0.125,B=0.3,sn=0.015,smax=0.1,var=D,eps=1e-5 > out/dlcduo.txt",
+   "dfcduo": "python skin.py kind=duo,gap=0.1,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=D,eps=1e-5 kind=duo,gap=0.1,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=D,eps=1e-5 kind=duo,gap=0.1,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=D,eps=1e-5 kind=duo,gap=0.001,a=2000,N=16,H=0.5,B=0.3,sn=0.03,smax=0.3,var=D,eps=1e-5 kind=duo,gap=0.001,a=2000,N=32,H=0.25,B=0.3,sn=0.015,smax=0.2,var=D,eps=1e-5 kind=duo,gap=0.001,a=2000,N=64,H=0.125,B=0.3,sn=0.0075,smax=0.1,var=D,eps=1e-5 > out/dfcduo.txt",
+   "dhx": "python skin.py kind=wall,gap=.1,a=20000,N=32,sn=.015,var=D,eps=1e-5 kind=wall,gap=.001,a=20000,N=32,sn=.015,var=D,eps=1e-5 kind=duo,gap=.1,a=20000,N=32,sn=.015,var=D,eps=1e-5 kind=duo,gap=.001,a=20000,N=32,sn=.015,var=D,eps=1e-5 kind=wall,gap=.1,a=20000,N=64,sn=.0075,H=.125,smax=.1,var=D,eps=1e-5 kind=wall,gap=.001,a=20000,N=64,sn=.0075,H=.125,smax=.1,var=D,eps=1e-5 kind=wall,gap=.01,a=20000,N=32,sn=.015,var=D,eps=1e-5 kind=duo,gap=.1,a=20000,N=64,sn=.0075,H=.125,smax=.1,var=D,eps=1e-5,cond=0 kind=duo,gap=.001,a=20000,N=64,sn=.0075,H=.125,smax=.1,var=D,eps=1e-5,cond=0 > out/dhx.txt",
+   "dq1": "python march.py scene=pair,dt=.05,rho=100,N=32,sn=.015,two=0,T=.9,var=D > out/dq1.txt",
+   "dq2": "python march.py scene=pair,dt=.025,rho=100,N=32,sn=.015,two=0,T=.9,var=D > out/dq2.txt",
+   "dq4": "python march.py scene=pair,dt=.05,rho=100,N=64,H=.125,sn=.0075,smax=.1,two=0,T=.9,var=D > out/dq4.txt",
+   "dg1": "python march.py scene=disc-glide,dt=.05,rho=100,N=32,sn=.015,two=0,var=D > out/dg1.txt",
+   "dsl": "python skin.py kind=wall,gap=.001,N=32,bad=slope,var=D,eps=1e-5 kind=duo,gap=.001,N=32,bad=slope,var=D,eps=1e-5 > out/dsl.txt"
+  },
+  "files": [
+   "body.py",
+   "fem8.py",
+   "march.py",
+   "refbody.py",
+   "refs.py",
+   "refsoft.py",
+   "scene10.py",
+   "scene8.py",
+   "scene9.py",
+   "scenes.json",
+   "score8.py",
+   "skin.py",
+   "soft.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d8340490d710144136024c4a5058ba77225f47cbb460c90b7a557ac4024d8c9e",
+   "seat_commit": "40dbab969f80f878c9d64794aa280e30ff7e067a",
+   "committed": "2026-12-31T21:06:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
