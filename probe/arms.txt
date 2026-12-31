@@ -1,0 +1,11 @@
+r10jmp-3-on
+r10jmp-3-d8
+r10jmp-3-m6
+r10jmp-3-b6
+r10jmp-3-tw
+r10jmp-3-b6t
+r10jmp-3-onf
+r10jmp-3-d8f
+r10jmp-3-b6f
+r10jmp-3-b6tf
+r10jmp-3-acc
