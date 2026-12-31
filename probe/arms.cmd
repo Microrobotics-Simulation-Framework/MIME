@@ -1,0 +1,13 @@
+r10bl2-4-a	mkdir -p out ; python run.py scenes.json box-glide FLAGSHIP 0.05 out/box-glide_F_.05_end1.json end=1 ; python run.py scenes.json box-glide FLAGSHIP 0.025 out/box-glide_F_.025_end1.json end=1 ; python run.py scenes.json box-glide FLAGSHIP 0.025 out/box-glide_F_.025_passes1.json passes=1
+r10bl2-4-b	mkdir -p out ; python run.py scenes.json box-spin FLAGSHIP 0.05 out/box-spin_F_.05_passes1.json passes=1 ; python run.py scenes.json box-spin FLAGSHIP 0.025 out/box-spin_F_.025_passes1.json passes=1 ; python run.py scenes.json box-spin FLAGSHIP 0.05 out/box-spin_F_.05_end1.json end=1
+r10bl2-4-c	mkdir -p out ; python run.py scenes.json box-spin FLAGSHIP 0.025 out/box-spin_F_.025_end1.json end=1 ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_passes1.json passes=1 ; python run.py scenes.json disc-glide FLAGSHIP 0.025 out/disc-glide_F_.025_passes1.json passes=1 ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_end1.json end=1 ; python run.py scenes.json disc-glide FLAGSHIP 0.025 out/disc-glide_F_.025_end1.json end=1
+r10bl2-4-d	mkdir -p out ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_end1.json end=1 ; python run.py scenes.json strand FLAGSHIP 0.025 out/strand_F_.025_end1.json end=1 ; python run.py scenes.json strand FLAGSHIP 0.025 out/strand_F_.025_passes1.json passes=1
+r10bl2-4-e	mkdir -p out ; python run.py scenes.json corner FLAGSHIP 0.05 out/corner_F_.05_end1.json end=1 ; python run.py scenes.json corner FLAGSHIP 0.025 out/corner_F_.025_end1.json end=1
+r10bl2-4-f	mkdir -p out ; python run.py scenes.json corner FLAGSHIP 0.025 out/corner_F_.025_passes1.json passes=1
+r10bl2-4-g	mkdir -p out ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_passes1.json passes=1 ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_end1.json end=1
+r10bl2-4-h	mkdir -p out ; python run.py scenes.json three FLAGSHIP 0.025 out/three_F_.025_passes1.json passes=1
+r10bl2-4-i	mkdir -p out ; python run.py scenes.json three FLAGSHIP 0.025 out/three_F_.025_end1.json end=1
+r10bl2-4-j	mkdir -p out ; python probe.py scenes.json strand FLAGSHIP .05 out/probe_strand_1_p1.json march=10 passes=1
+r10bl2-4-m	mkdir -p out ; python probe.py scenes.json strand FLAGSHIP .05 out/probe_strand_h_p1.json march=10 level=.5 slope=0 places=25 passes=1
+r10bl2-4-n	mkdir -p out ; python probe.py scenes.json strand FLAGSHIP .05 out/probe_strand_h_p2.json march=10 level=.5 slope=0 places=25
+r10bl2-4-o	mkdir -p out ; python probe.py scenes.json strand FLAGSHIP .05 out/probe_strand_h_p2e.json march=10 level=.5 slope=0 places=25 end=1
