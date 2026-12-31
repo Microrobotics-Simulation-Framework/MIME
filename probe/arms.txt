@@ -1,0 +1,12 @@
+disca
+discb
+ga
+gb
+gc
+gd
+sa
+sb
+sc
+sd
+linea
+lineb
