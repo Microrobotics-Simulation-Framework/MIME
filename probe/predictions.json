@@ -1,0 +1,54 @@
+{
+ "written": "2026-12-31T19:12:10+00:00, committed before the probe ran: diag probe r10box-4, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "c1": "python det.py glide-box .125 .05 T=.6 weak=2.5e-6",
+   "c2": "python det.py vtb .125 .05 T=.6 weak=2.5e-6",
+   "l1": "python det.py nsL .25 .05 T=3 weak=1e-5",
+   "l2": "python det.py ntB .25 .05 T=1.5 weak=5e-6",
+   "hd": "python det.py vtbH .25 .05 T=.6 weak=1e-5; python det.py ntbH .25 .05 T=.6 weak=1e-5",
+   "q1": "python grow.py spin-box .25 .05 8",
+   "q2": "python grow.py spin-box .25 .05 8 weak=1e-5",
+   "q3": "python grow.py glide-box .25 .05 3; python grow.py glide-box .25 .05 3 weak=1e-5",
+   "q4": "python grow.py glide-box .25 .05 3 film=0"
+  },
+  "files": [
+   "det.py",
+   "drawn.json",
+   "drawn2.json",
+   "drawn3.json",
+   "eig.py",
+   "grow.py",
+   "jscn.py",
+   "rec.py",
+   "rule.py",
+   "run9.py",
+   "scene8.py",
+   "scene9.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e3005d020a238af589731f5fd01e48358113251bc6ab1e07faa7716d99d8bef4",
+   "seat_commit": "8f71fb3f4dc307d7e239ce52d64f044c7129d02d",
+   "committed": "2026-12-31T19:12:06+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
