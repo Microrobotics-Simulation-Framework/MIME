@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-31T19:22:31+00:00, committed before the probe ran: diag probe r10box-7, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "a": "python det.py Q1 .25 .05 weak=1e-5 stop=1e5",
+   "b": "python det.py Q1 .25 .025 weak=1e-5 stop=1e5",
+   "c": "python det.py Q1 .5 .05 weak=4e-5 stop=1e5; python det.py Q1 .5 .025 weak=4e-5 stop=1e5",
+   "h": "python det.py vtbH .25 .05 T=.6 weak=1e-5 stop=1e5; python det.py ntbH .25 .05 T=.6 weak=1e-5 stop=1e5"
+  },
+  "files": [
+   "cnd.py",
+   "ctl.json",
+   "det.py",
+   "drawn.json",
+   "drawn2.json",
+   "drawn3.json",
+   "eig.py",
+   "grow.py",
+   "jscn.py",
+   "rec.py",
+   "rule.py",
+   "run9.py",
+   "scene8.py",
+   "scene9.py",
+   "two.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "cae20cf2e54114bc0ac297efa68da945ab61dd47e0eba3e1e391efc6a0ca8965",
+   "seat_commit": "4a7c7234d6660bf6fe27c2fe544524d4bc0c581e",
+   "committed": "2026-12-31T19:21:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
