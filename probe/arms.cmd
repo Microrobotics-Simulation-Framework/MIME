@@ -1,0 +1,14 @@
+r10met-un-end-1	python meet.py scene=un rule=end v=1 T=.6 dt=.1
+r10met-un-end-025	python meet.py scene=un rule=end v=1 T=.6 dt=.025
+r10met-un-end-0125	python meet.py scene=un rule=end v=1 T=.6 dt=.0125
+r10met-un-end-00625	python meet.py scene=un rule=end v=1 T=.6 dt=.00625
+r10met-un-end-003125	python meet.py scene=un rule=end v=1 T=.6 dt=.003125
+r10met-un-rad-1	python meet.py scene=un rule=rad v=1 T=.6 dt=.1
+r10met-un-rad-025	python meet.py scene=un rule=rad v=1 T=.6 dt=.025
+r10met-un-rad-0125	python meet.py scene=un rule=rad v=1 T=.6 dt=.0125
+r10met-un-rad-00625	python meet.py scene=un rule=rad v=1 T=.6 dt=.00625
+r10met-un-rad-003125	python meet.py scene=un rule=rad v=1 T=.6 dt=.003125
+r10met-un-end-hard	python meet.py scene=un rule=end v=1 T=.6 rho=1000
+r10met-un-rad-hard	python meet.py scene=un rule=rad v=1 T=.6 rho=1000
+r10met-un-plain	python meet.py scene=un rule=end v=2 T=.6 mode=plain
+r10met-un-two	python meet.py scene=un rule=end v=1 T=.6 two=1

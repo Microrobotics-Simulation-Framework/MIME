@@ -1,0 +1,12 @@
+[
+ {
+  "path": "meet.py",
+  "sha256_local": "42aba4ebd3b2ee3575fcb6ff44a3c66506c6b88a6eb5a575fd2f2b05f2f132ae",
+  "sha256_copied": "42aba4ebd3b2ee3575fcb6ff44a3c66506c6b88a6eb5a575fd2f2b05f2f132ae"
+ },
+ {
+  "path": "multi.py",
+  "sha256_local": "4357e87241f1b6f6c41d6f3fdb68e4b4a709f606396dcde59d8d44990296c0bf",
+  "sha256_copied": "4357e87241f1b6f6c41d6f3fdb68e4b4a709f606396dcde59d8d44990296c0bf"
+ }
+]
