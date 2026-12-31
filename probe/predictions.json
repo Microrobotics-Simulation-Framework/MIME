@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-31T19:24:47+00:00, committed before the probe ran: diag probe r10ssv-9, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10ssv-8-awd": "python -W ignore ssv.py slide S awd w_S_awd_.5_0.json cell=.5 dense=0 zoom=1; python -W ignore ssv.py slide S awd w_S_awd_.5_1.json cell=.5 dense=1 zoom=1; python -W ignore ssv.py slide S awd w_S_awd_.25_0.json cell=.25 dense=0 zoom=1; python -W ignore ssv.py slide S awd w_S_awd_.25_1.json cell=.25 dense=1 zoom=1; python -W ignore ssv.py slide N awd w_N_awd_.5_0.json cell=.5 dense=0 zoom=1; python -W ignore ssv.py slide N awd w_N_awd_.5_1.json cell=.5 dense=1 zoom=1; python -W ignore ssv.py slide N awd w_N_awd_.25_0.json cell=.25 dense=0 zoom=1; python -W ignore ssv.py slide N awd w_N_awd_.25_1.json cell=.25 dense=1 zoom=1; python -W ignore ssv.py slide S awd w_S_awd_.5_1n8.json cell=.5 dense=1 n=8; python -W ignore ssv.py slide S awd w_S_awd_.5_0n8.json cell=.5 dense=0 n=8",
+   "r10ssv-8-nwb": "python -W ignore ssv.py slide S nwb w_S_nwb_.5_0.json cell=.5 dense=0 zoom=1; python -W ignore ssv.py slide S nwb w_S_nwb_.5_1.json cell=.5 dense=1 zoom=1; python -W ignore ssv.py slide S nwb w_S_nwb_.25_0.json cell=.25 dense=0 zoom=1; python -W ignore ssv.py slide S nwb w_S_nwb_.25_1.json cell=.25 dense=1 zoom=1; python -W ignore ssv.py slide N nwb w_N_nwb_.5_0.json cell=.5 dense=0 zoom=1; python -W ignore ssv.py slide N nwb w_N_nwb_.5_1.json cell=.5 dense=1 zoom=1; python -W ignore ssv.py slide N nwb w_N_nwb_.25_0.json cell=.25 dense=0 zoom=1; python -W ignore ssv.py slide N nwb w_N_nwb_.25_1.json cell=.25 dense=1 zoom=1; python -W ignore ssv.py slide S nwb w_S_nwb_.5_1n8.json cell=.5 dense=1 n=8; python -W ignore ssv.py slide S nwb w_S_nwb_.5_0n8.json cell=.5 dense=0 n=8; python -W ignore ssv.py slide S nwb w_S_nwb_.5_1f.json cell=.5 dense=1 first=.00125 places=4; python -W ignore ssv.py slide S nwb w_S_nwb_.25_1f.json cell=.25 dense=1 first=.00125 places=4",
+   "r10ssv-8-nwd": "python -W ignore ssv.py slide S nwd w_S_nwd_.5_0.json cell=.5 dense=0 zoom=1; python -W ignore ssv.py slide S nwd w_S_nwd_.5_1.json cell=.5 dense=1 zoom=1; python -W ignore ssv.py slide S nwd w_S_nwd_.25_0.json cell=.25 dense=0 zoom=1; python -W ignore ssv.py slide S nwd w_S_nwd_.25_1.json cell=.25 dense=1 zoom=1; python -W ignore ssv.py slide N nwd w_N_nwd_.5_0.json cell=.5 dense=0 zoom=1; python -W ignore ssv.py slide N nwd w_N_nwd_.5_1.json cell=.5 dense=1 zoom=1; python -W ignore ssv.py slide N nwd w_N_nwd_.25_0.json cell=.25 dense=0 zoom=1; python -W ignore ssv.py slide N nwd w_N_nwd_.25_1.json cell=.25 dense=1 zoom=1; python -W ignore ssv.py slide S nwd w_S_nwd_.5_1n8.json cell=.5 dense=1 n=8; python -W ignore ssv.py slide S nwd w_S_nwd_.5_0n8.json cell=.5 dense=0 n=8"
+  },
+  "files": [
+   "ale9.py",
+   "drawn.json",
+   "fade9.py",
+   "fade9b.py",
+   "fem8.py",
+   "film8.py",
+   "gen8.py",
+   "jref.py",
+   "jscn.py",
+   "old/awb.npz",
+   "old/awd.npz",
+   "old/nwb.npz",
+   "old/nwd.npz",
+   "rec.py",
+   "ref8.py",
+   "rm.py",
+   "rmrun.py",
+   "run9.py",
+   "scene8.py",
+   "scene9.py",
+   "score8.py",
+   "ssv.py",
+   "truth9.py",
+   "two.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "CORES=4",
+   "OMP_NUM_THREADS=2",
+   "OPENBLAS_NUM_THREADS=2",
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f0e3633fbace1fbb189241653f6f0f26d1dbb62bc1e2d5a46de56d8bb4645958",
+   "seat_commit": "6d3ea1e07dc44dbe6e89257ef7a38c575ad793c9",
+   "committed": "2026-12-31T18:52:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
