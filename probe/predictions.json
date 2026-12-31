@@ -1,0 +1,46 @@
+{
+ "written": "2026-12-31T18:59:34+00:00, committed before the probe ran: diag probe r10sp2-2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10sp2-2-z1": "python -W ignore sph3.py -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" -- hR=.4 hP=.3 -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" na=9 nr=6 nm=6 -- hR=.4 hP=.3 na=9 nr=6 nm=6",
+   "r10sp2-2-z1f": "python -W ignore sph3.py hR=.27 hP=.2 \"hD=(.1,.13,.16,.18,.2,.23)\" grR=1.4 -- na=5 -- na=8 nr=6 nm=6",
+   "r10sp2-2-z01": "python -W ignore sph3.py delta=.01 -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" hP0=.12 -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" hP0=.12 na=9 nr=6 nm=6 -- hR=.4 hP=.3 hP0=.08 na=9 nr=6 nm=6",
+   "r10sp2-2-z01f": "python -W ignore sph3.py delta=.01 hR=.27 hP=.2 hP0=.053 \"hD=(.1,.13,.16,.18,.2,.23)\" grR=1.4 -- na=5 -- na=8 nr=6 nm=6",
+   "r10sp2-2-x1": "python -W ignore sph3.py mot=x H=60. Hz=60. -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" -- hR=.4 hP=.3 -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" na=9 nr=6 nm=6 -- hR=.4 hP=.3 na=9 nr=6 nm=6",
+   "r10sp2-2-x1f": "python -W ignore sph3.py mot=x H=60. Hz=60. hR=.27 hP=.2 \"hD=(.1,.13,.16,.18,.2,.23)\" grR=1.4 -- na=5 -- na=8 nr=6 nm=6",
+   "r10sp2-2-x01": "python -W ignore sph3.py mot=x H=60. Hz=60. delta=.01 -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" hP0=.12 -- hR=.6 hP=.45 \"hD=(.25,.35,.4)\" hP0=.12 na=9 nr=6 nm=6 -- hR=.4 hP=.3 hP0=.08 -- hR=.4 hP=.3 hP0=.08 na=9 nr=6 nm=6",
+   "r10sp2-2-x01f": "python -W ignore sph3.py mot=x H=60. Hz=60. delta=.01 hR=.27 hP=.2 hP0=.053 \"hD=(.1,.13,.16,.18,.2,.23)\" grR=1.4 -- na=5 -- na=8 nr=6 nm=6",
+   "r10sp2-2-flt": "python -W ignore sph3.py hR=.4 hP=.3 -- degpi=1 -- degpi=1 na=9 nr=6 nm=6 -- na=2 nr=2 nm=2 -- na=3 nr=3 nm=3 -- degh=5 delta=.01 hP0=.08 -- degh=1 delta=.01 hP0=.08 -- slope=0 mot=x delta=.01 hP0=.08 H=60. Hz=60. -- delta=.01 -- delta=.01 mot=x H=60. Hz=60. -- delta=.01 mot=x phi=0 H=60. Hz=60.",
+   "r10sp2-2-rot": "python -W ignore sph3.py sym=0 hR=.6 hP=.45 \"hD=(.25,.35,.4)\" H=8. Hz=8. -- na=6 -- \"rot=(.3,.4,.2)\" -- \"rot=(.3,.8,.2)\" -- \"rot=(.3,1.2,.2)\" -- \"rot=(.3,1.5708,.2)\" -- \"rot=(1.,1.5708,.6)\" -- \"rot=(.3,1.5708,.2)\" na=9 nr=6 nm=6 -- na=9 nr=6 nm=6",
+   "r10sp2-2-rofl": "python -W ignore sph3.py sym=0 hR=.6 hP=.45 \"hD=(.25,.35,.4)\" H=8. Hz=8. degpi=1 -- na=6 -- \"rot=(.3,.8,.2)\" -- \"rot=(.3,1.5708,.2)\"",
+   "r10sp2-2-shi": "python -W ignore sph3.py sym=0 hR=.6 hP=.45 \"hD=(.25,.35,.4)\" H=8. Hz=8. -- \"cen=(.15,0,0)\" -- \"cen=(.3,0,0)\" -- \"cen=(.45,0,0)\" -- \"cen=(.6,0,0)\" -- \"cen=(.3,.3,0)\" -- \"cen=(.2,.35,0)\""
+  },
+  "files": [
+   "exact.py",
+   "sph3.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a3f466b14112b55b2cbe721a6bd02796e8f9460784506b96ef93611b337eaaf9",
+   "seat_commit": "46de1b18d750baf211173a4c913df98f0d7e5b2b",
+   "committed": "2026-12-31T18:39:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
