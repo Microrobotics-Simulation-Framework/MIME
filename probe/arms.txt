@@ -1,0 +1,15 @@
+r10sp2-4-r1
+r10sp2-4-s1
+r10sp2-4-j
+r10sp2-4-j0
+r10sp2-4-c2
+r10sp2-4-c2b
+r10sp2-4-c1
+r10sp2-4-i
+r10sp2-4-i2
+r10sp2-4-i3
+r10sp2-4-q0
+r10sp2-4-q1
+r10sp2-4-q2
+r10sp2-4-p0
+r10sp2-4-p1
