@@ -1,0 +1,11 @@
+r10psh-rest-cornera
+r10psh-back-corner
+r10psh-rest-facesa
+r10psh-back-faces
+r10psh-rest-point-facea
+r10psh-back-point-face
+r10psh-rest-tilta
+r10psh-back-tilt
+r10psh-rest-stranda
+r10psh-rest-strandb
+r10psh-back-strand
