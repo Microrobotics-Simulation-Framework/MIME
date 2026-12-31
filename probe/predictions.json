@@ -1,0 +1,36 @@
+{
+ "written": "2026-12-31T21:29:57+00:00, committed before the probe ran: diag probe r10s3d-1, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10s3d-1-a": "python -W ignore ball.py ns=2 nm=5 mot=x -- gap=.1 n=4 nl=2 hR=.4 -- gap=.1 n=6 nl=3 hR=.3"
+  },
+  "files": [
+   "ball.py",
+   "jets.py",
+   "wf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "124813cd911430baf93433065b3c653d7b2e01d111d36258539c2c752169c484",
+   "seat_commit": "8b5c15fc9e1ef643d2304c269cee484a933ac46b",
+   "committed": "2026-12-31T21:25:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
