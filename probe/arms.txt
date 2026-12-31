@@ -1,0 +1,7 @@
+r10met-told-strandg
+r10met-told-pairg
+r10met-trg-f05
+r10met-trg-f025
+r10met-trg-h05
+r10met-radg-f05
+r10met-radg-h05
