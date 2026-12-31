@@ -1,0 +1,12 @@
+r10tst-1-boxtour-a
+r10tst-1-boxtour-b
+r10tst-1-boxtour-m
+r10tst-1-strand-a
+r10tst-1-strand-b
+r10tst-1-strand-m
+r10tst-1-three-a
+r10tst-1-three-b
+r10tst-1-three-m
+r10tst-1-tilt-a
+r10tst-1-tilt-b
+r10tst-1-tilt-m
