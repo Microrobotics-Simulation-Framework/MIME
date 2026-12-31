@@ -1,0 +1,56 @@
+{
+ "written": "2026-12-31T23:07:40+00:00, committed before the probe ran: diag probe r10kld-c, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "rkc1": "python -W ignore kldb.py '{\"gap\":0.001,\"mot\":\"x\",\"tilt\":0.2618,\"n\":3,\"nl\":2,\"hR\":0.5,\"H\":60.0,\"ns\":2,\"nm\":5,\"nr\":4,\"na\":6}'",
+   "rkc2": "python -W ignore kldb.py '{\"gap\":0.01,\"mot\":\"x\",\"n\":3,\"nl\":2,\"hR\":0.5,\"H\":60.0,\"ns\":2,\"nm\":5,\"nr\":4,\"na\":6,\"mat\":1e5,\"rings\":[1.015,1.05,1.13,1.4]}'"
+  },
+  "files": [
+   "ball.py",
+   "jets.py",
+   "kldb.py",
+   "wf.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "8830464728413dcf09a53957a1c935dd8f7450fb83c7f42e40080d22aca639f5",
+   "seat_commit": "4cdca532cb06be610c9546a192d7fe16e23cde3f",
+   "committed": "2026-12-31T23:06:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
