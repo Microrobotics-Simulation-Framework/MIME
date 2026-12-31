@@ -1,0 +1,11 @@
+dexact
+dtable
+dskin
+dskin2
+f0.1
+erigid
+esoft
+ef
+f0.01
+f0.001
+t
