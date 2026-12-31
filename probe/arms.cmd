@@ -1,0 +1,5 @@
+r10bl2-12-c	mkdir -p out ; python probe.py scenes.json corner FLAGSHIP .05 out/probe_corner_F_1.json march=10 level=1 span=.04 places=25
+r10bl2-12-d	mkdir -p out ; python probe.py scenes.json corner FLAGSHIP .05 out/probe_corner_F_0.5.json march=10 level=0.5 slope=0 span=.08 places=25
+r10bl2-12-e	mkdir -p out ; python run.py scenes.json box-glide FLAGSHIP 0.05 out/box-glide_F_.05_level0.5.json level=0.5 ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_level0.5.json level=0.5 ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_level0.5.json level=0.5
+r10bl2-12-f	mkdir -p out ; python run.py scenes.json corner FLAGSHIP 0.05 out/corner_F_.05_level0.5.json level=0.5
+r10bl2-12-g	mkdir -p out ; python run.py scenes.json box-glide FLAGSHIP 0.05 out/box-glide_F_.05_skew0.json skew=0 ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_skew0.json skew=0 ; python probe.py scenes.json strand FLAGSHIP .05 out/probe_strand_F_1_planted.json march=10 level=1 slope=0 places=13 plant=.01
