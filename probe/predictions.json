@@ -1,0 +1,66 @@
+{
+ "written": "2026-12-31T18:47:50+00:00, committed before the probe ran: diag probe r10tst-6, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10tst-6-freedisc-f": "mkdir -p out ; python ref.py free-disc FLAGSHIP dt=.0125 ; python ref.py free-disc FLAGSHIP dt=.00625 ; python ref.py free-disc FLAGSHIP dt=.0125 f=.7 ; true",
+   "r10tst-6-freebox-f": "mkdir -p out ; python ref.py free-box FLAGSHIP dt=.0125 ; python ref.py free-box FLAGSHIP dt=.00625 ; python ref.py free-box FLAGSHIP dt=.0125 f=.7 ; true",
+   "r10tst-6-freedisc-h": "mkdir -p out ; python ref.py free-disc HARD dt=.0125 ; python ref.py free-disc HARD dt=.00625 ; python ref.py free-disc HARD dt=.0125 f=.7 ; true",
+   "r10tst-6-freebox-h": "mkdir -p out ; python ref.py free-box HARD dt=.0125 ; python ref.py free-box HARD dt=.00625 ; python ref.py free-box HARD dt=.0125 f=.7 ; true",
+   "r10tst-6-one": "mkdir -p out ; python ref.py strand REST mode=one f=1 ; python ref.py strand REST mode=one f=.7 ; python ref.py strand FLAGSHIP mode=one f=1 ; python ref.py strand FLAGSHIP mode=one f=.7 ; python ref.py three REST mode=one f=1 ; python ref.py three REST mode=one f=.7 ; python ref.py three FLAGSHIP mode=one f=1 ; python ref.py three FLAGSHIP mode=one f=.7 ; python ref.py corner REST mode=one f=1 ; python ref.py corner REST mode=one f=.7 ; python ref.py corner FLAGSHIP mode=one f=1 ; python ref.py corner FLAGSHIP mode=one f=.7 ; python ref.py tilt REST mode=one f=1 ; python ref.py tilt REST mode=one f=.7 ; python ref.py tilt FLAGSHIP mode=one f=1 ; python ref.py tilt FLAGSHIP mode=one f=.7 ; python ref.py faces REST mode=one f=1 ; python ref.py faces REST mode=one f=.7 ; python ref.py faces FLAGSHIP mode=one f=1 ; python ref.py faces FLAGSHIP mode=one f=.7 ; python ref.py point-face REST mode=one f=1 ; python ref.py point-face REST mode=one f=.7 ; python ref.py point-face FLAGSHIP mode=one f=1 ; python ref.py point-face FLAGSHIP mode=one f=.7 ; python ref.py pair REST mode=one f=1 ; python ref.py pair REST mode=one f=.7 ; python ref.py pair FLAGSHIP mode=one f=1 ; python ref.py pair FLAGSHIP mode=one f=.7 ; python ref.py strand REST mode=one mu=1.01 ; python ref.py disc-glide REST mode=one ; python ref.py disc-glide REST mode=one mu=1.01 ; python ref.py faces REST mode=one mu=1.01 ; true",
+   "r10tst-6-ctl": "mkdir -p out ; python ref.py disc-glide FLAGSHIP dt=.0125 ; python ref.py disc-glide FLAGSHIP dt=.00625 ; python ref.py disc-glide FLAGSHIP dt=.0125 mu=1.01 ; python ref.py strand FLAGSHIP dt=.0125 mu=1.01 ; true"
+  },
+  "files": [
+   "ref.py",
+   "rm.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "272b4e6f9ad60fd307896e4029dc333f313b2eb6b5c7bde0e910dcac9aa2290a",
+   "seat_commit": "118b6add5c18b4d4e5d35332a9e7d825941b3ff7",
+   "committed": "2026-12-31T18:46:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
