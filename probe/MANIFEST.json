@@ -1,0 +1,17 @@
+[
+ {
+  "path": "ball.py",
+  "sha256_local": "c13338ac3e946254a6bc01e81365a937b42af831b1202cdfa6567b58c24b1ce5",
+  "sha256_copied": "c13338ac3e946254a6bc01e81365a937b42af831b1202cdfa6567b58c24b1ce5"
+ },
+ {
+  "path": "jets.py",
+  "sha256_local": "86b7c5844cd9f9041278faefcbb5fc2f71c1f3a07974e3aa78005ff8803f6420",
+  "sha256_copied": "86b7c5844cd9f9041278faefcbb5fc2f71c1f3a07974e3aa78005ff8803f6420"
+ },
+ {
+  "path": "wf.py",
+  "sha256_local": "3fe9602eefabda6924ceaa974b892b3d151a8785f26c6c17e6ca2308fa184839",
+  "sha256_copied": "3fe9602eefabda6924ceaa974b892b3d151a8785f26c6c17e6ca2308fa184839"
+ }
+]
