@@ -1,0 +1,6 @@
+edge10
+edge4
+edge2
+box12
+fade3
+fade6
