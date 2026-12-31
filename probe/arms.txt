@@ -1,0 +1,15 @@
+r10stp-1-dgF
+r10stp-1-dgH
+r10stp-1-thrA
+r10stp-1-thrB
+r10stp-1-strA
+r10stp-1-strB
+r10stp-1-facF
+r10stp-1-facH
+r10stp-1-box
+r10stp-1-strH
+r10stp-1-strH2
+r10stp-1-cor
+r10stp-1-pf
+r10stp-1-tilt
+r10stp-1-spin
