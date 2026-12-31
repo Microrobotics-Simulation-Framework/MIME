@@ -1,0 +1,62 @@
+{
+ "written": "2026-12-31T19:18:35+00:00, committed before the probe ran: diag probe r10wfn-f, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10wfn",
+  "arms": {
+   "scan3a": "python scan.py 2 3 1e-8 33",
+   "scan3b": "python scan.py 2 3 1e-3 33",
+   "scan4": "python scan.py 2 4 1e-8 33",
+   "scan3n4": "python scan.py 4 3 1e-8 17",
+   "skin1": "python flow.py skin 4 1",
+   "skin1e3": "python flow.py skin 4 1000",
+   "skin1e6": "python flow.py skin 4 1e6",
+   "skinbad": "python flow.py skin 4 1000 1"
+  },
+  "files": [
+   "fade.py",
+   "flow.py",
+   "scan.py",
+   "wf.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e99af52e8ff9753492946a8eedad031705ac33a3d938b85343f77dcd4a83e190",
+   "seat_commit": "00aa630998a357051edf07ae85157ae1f685102d",
+   "committed": "2026-12-31T19:18:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
