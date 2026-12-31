@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-31T19:49:00+00:00, committed before the probe ran: diag probe r10ju1-6, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "fB1g122x": "python -W ignore aud.py B '{\"delta\":0.0122,\"sym\":0,\"H\":60.0,\"Hz\":60.0,\"rot\":[0.192,1.385,-0.247],\"cen\":[-0.125,-0.205,0.0],\"hR\":0.6,\"hP\":0.45,\"hD\":[0.25,0.35,0.4],\"hP0\":0.12}' x 4",
+   "fB1g122n": "python -W ignore aud.py B '{\"delta\":0.0122,\"sym\":0,\"na\":9,\"nr\":6,\"nm\":6,\"H\":8.0,\"Hz\":8.0,\"rot\":[0.192,1.385,-0.247],\"cen\":[-0.125,-0.205,0.0],\"hR\":0.6,\"hP\":0.45,\"hD\":[0.25,0.35,0.4],\"hP0\":0.12}' z 4",
+   "fB2g122x": "python -W ignore aud.py B '{\"delta\":0.0122,\"sym\":0,\"H\":60.0,\"Hz\":60.0,\"rot\":[0.192,1.385,-0.247],\"cen\":[-0.125,-0.205,0.0],\"hR\":0.4,\"hP\":0.3,\"hP0\":0.08}' x 4",
+   "fB1g2353x": "python -W ignore aud.py B '{\"delta\":0.2353,\"sym\":0,\"H\":60.0,\"Hz\":60.0,\"rot\":[0.192,1.385,-0.247],\"cen\":[-0.125,-0.205,0.0],\"hR\":0.6,\"hP\":0.45,\"hD\":[0.25,0.35,0.4]}' x 4",
+   "fB1g2353n": "python -W ignore aud.py B '{\"delta\":0.2353,\"sym\":0,\"na\":9,\"nr\":6,\"nm\":6,\"H\":8.0,\"Hz\":8.0,\"rot\":[0.192,1.385,-0.247],\"cen\":[-0.125,-0.205,0.0],\"hR\":0.6,\"hP\":0.45,\"hD\":[0.25,0.35,0.4]}' z 4",
+   "fB2g2353x": "python -W ignore aud.py B '{\"delta\":0.2353,\"sym\":0,\"H\":60.0,\"Hz\":60.0,\"rot\":[0.192,1.385,-0.247],\"cen\":[-0.125,-0.205,0.0],\"hR\":0.4,\"hP\":0.3}' x 4",
+   "l10": "python fl.py layer 4,6,8 .2 .1 eig",
+   "l100": "python fl.py layer 4,6,8 .2 .01 eig",
+   "l1000": "python fl.py layer 4,6,8 .2 .001 eig"
+  },
+  "files": [
+   "aud.py",
+   "bisph.py",
+   "fl.py",
+   "sphA.py",
+   "sphB.py",
+   "wfj.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e2bb2f10aef9ced7ae05dc996bc00f8a26a6c6d440cad0ed86a39d2b7f3a99e2",
+   "seat_commit": "97a41f89e74bce18438ab59ec284d379662d8ab2",
+   "committed": "2026-12-31T18:57:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
