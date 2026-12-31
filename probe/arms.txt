@@ -1,0 +1,2 @@
+r10tst-16-stripa
+r10tst-16-plain1
