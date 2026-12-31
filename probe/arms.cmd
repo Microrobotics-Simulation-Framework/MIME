@@ -1,0 +1,3 @@
+r10tss-c33-sli40_1000_10000-s	python drv.py sli40_1000_10000_a.json scene=slide gap=0.04 footh=0.012 rho=1000 G=10000 dt=0.0125 f=1 twin=8 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 && python drv.py sli40_1000_10000_h.json scene=slide gap=0.04 footh=0.012 rho=1000 G=10000 dt=0.00625 f=1 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r10tss-c33-sli40_1000_10000-q	python drv.py sli40_1000_10000_q.json scene=slide gap=0.04 footh=0.012 rho=1000 G=10000 dt=0.003125 f=1 twin=32 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r10tss-c33-sli40_1000_10000-b	python drv.py sli40_1000_10000_b.json scene=slide gap=0.04 footh=0.012 rho=1000 G=10000 dt=0.0125 f=0.7 twin=8 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
