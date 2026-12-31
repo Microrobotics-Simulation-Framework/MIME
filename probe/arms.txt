@@ -1,0 +1,5 @@
+r10tss-a2-dense-s
+r10tss-a2-dense-b
+r10tss-a2-hard-s
+r10tss-a2-hard-b
+r10tss-a2-twist
