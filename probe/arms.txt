@@ -1,0 +1,10 @@
+r10bl1-dgt1
+r10bl1-bgt1
+r10bl1-bst1
+r10bl1-stt1
+r10bl1-tht1
+r10bl1-cot1
+r10bl1-tit1
+r10bl1-fat1
+r10bl1-bgt2
+r10bl1-stt2
