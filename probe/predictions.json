@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-31T19:12:27+00:00, committed before the probe ran: diag probe r10sph-2, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10sph-2-g1Lmp": "mkdir -p out && python sweep.py out/g1Lmp.json '{\"h\": 0.3333, \"nth\": 6, \"nrho\": 3}' '{\"eps\": 0.1, \"ng\": 8, \"nphi\": 12, \"nout\": 4, \"nsr\": 3}' '{\"eps\": 0.1, \"ng\": 6, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' '{\"eps\": 0.1, \"ng\": 8, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' '{\"eps\": 0.1, \"ng\": 10, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' > out/g1Lmp.txt",
+   "r10sph-2-g1L1p0": "mkdir -p out && python sweep.py out/g1L1p0.json '{\"h\": 0.25, \"nth\": 8, \"nrho\": 4}' '{\"eps\": 0.1, \"ng\": 6, \"nphi\": 16, \"nout\": 4, \"nsr\": 3}' > out/g1L1p0.txt",
+   "r10sph-2-g1L1p1": "mkdir -p out && python sweep.py out/g1L1p1.json '{\"h\": 0.25, \"nth\": 8, \"nrho\": 4}' '{\"eps\": 0.1, \"ng\": 6, \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g1L1p1.txt",
+   "r10sph-2-g1L1p2": "mkdir -p out && python sweep.py out/g1L1p2.json '{\"h\": 0.25, \"nth\": 8, \"nrho\": 4}' '{\"eps\": 0.1, \"ng\": 8, \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g1L1p2.txt",
+   "r10sph-2-g1L2": "mkdir -p out && python sweep.py out/g1L2.json '{\"h\": 0.2, \"nth\": 10, \"nrho\": 5}' '{\"eps\": 0.1, \"ng\": 6, \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g1L2.txt",
+   "r10sph-2-g01Lmp": "mkdir -p out && python sweep.py out/g01Lmp.json '{\"h\": 0.3333, \"nth\": 6, \"nrho\": 3}' '{\"eps\": 0.01, \"ng\": 8, \"nphi\": 12, \"nout\": 4, \"nsr\": 3}' '{\"eps\": 0.01, \"ng\": 6, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' '{\"eps\": 0.01, \"ng\": 8, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' '{\"eps\": 0.01, \"ng\": 10, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' > out/g01Lmp.txt",
+   "r10sph-2-g01L1p0": "mkdir -p out && python sweep.py out/g01L1p0.json '{\"h\": 0.25, \"nth\": 8, \"nrho\": 4}' '{\"eps\": 0.01, \"ng\": 6, \"nphi\": 16, \"nout\": 4, \"nsr\": 3}' > out/g01L1p0.txt",
+   "r10sph-2-g01L1p1": "mkdir -p out && python sweep.py out/g01L1p1.json '{\"h\": 0.25, \"nth\": 8, \"nrho\": 4}' '{\"eps\": 0.01, \"ng\": 6, \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g01L1p1.txt",
+   "r10sph-2-g01L1p2": "mkdir -p out && python sweep.py out/g01L1p2.json '{\"h\": 0.25, \"nth\": 8, \"nrho\": 4}' '{\"eps\": 0.01, \"ng\": 8, \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g01L1p2.txt",
+   "r10sph-2-g01L2": "mkdir -p out && python sweep.py out/g01L2.json '{\"h\": 0.2, \"nth\": 10, \"nrho\": 5}' '{\"eps\": 0.01, \"ng\": 6, \"nphi\": 32, \"nout\": 8, \"nsr\": 4}' > out/g01L2.txt",
+   "r10sph-2-inL0": "mkdir -p out && python sweep.py out/inL0.json '{\"h\": 0.5, \"nth\": 4, \"nrho\": 2}' '{\"eps\": 0.1, \"inertia\": 2000.0, \"rbr\": [0, 0.02, 0.06, 0.15, 0.33, 0.6], \"zextra\": [0.03, 0.1, 0.25], \"ng\": 6, \"nphi\": 16, \"nout\": 6, \"nsr\": 2}' '{\"eps\": 0.1, \"inertia\": 2000.0, \"rbr\": [0, 0.02, 0.06, 0.15, 0.33, 0.6], \"zextra\": [0.03, 0.1, 0.25], \"ng\": 8, \"nphi\": 16, \"nout\": 6, \"nsr\": 2}' > out/inL0.txt",
+   "r10sph-2-inLm": "mkdir -p out && python sweep.py out/inLm.json '{\"h\": 0.3333, \"nth\": 6, \"nrho\": 3}' '{\"eps\": 0.1, \"inertia\": 2000.0, \"rbr\": [0, 0.01, 0.03, 0.07, 0.15, 0.3, 0.45, 0.6], \"zextra\": [0.015, 0.045, 0.1, 0.2], \"ng\": 6, \"nphi\": 24, \"nout\": 8, \"nsr\": 3}' > out/inLm.txt",
+   "r10sph-2-inLma": "mkdir -p out && python sweep.py out/inLma.json '{\"h\": 0.3333, \"nth\": 6, \"nrho\": 3}' '{\"eps\": 3.0, \"inertia\": 2000.0, \"rbr\": [0, 0.01, 0.03, 0.07, 0.15, 0.3, 0.45, 0.6], \"ng\": 6, \"nphi\": 24, \"nout\": 8, \"nsr\": 3}' > out/inLma.txt",
+   "r10sph-2-rotLm": "mkdir -p out && python sweep.py out/rotLm.json '{\"h\": 0.3333, \"nth\": 6, \"nrho\": 3}' '{\"eps\": 0.1, \"rot\": [0.3, 0, 0], \"ng\": 8, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' '{\"eps\": 0.1, \"rot\": [0.5, 0.5, 0], \"ng\": 8, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' '{\"eps\": 0.1, \"rot\": [0.2, -0.3, 0.7], \"ng\": 8, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' '{\"eps\": 0.01, \"fault\": \"linw\", \"ng\": 6, \"nphi\": 24, \"nout\": 8, \"nsr\": 4}' > out/rotLm.txt"
+  },
+  "files": [
+   "sph3.py",
+   "sweep.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "394b190ddf45ef79f98dedbc28a971d2ad38a370b23241b3b5ac23c766a70340",
+   "seat_commit": "a06069e98e84e38a5cf01990f39114d84dacc9b3",
+   "committed": "2026-12-31T19:12:16+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
