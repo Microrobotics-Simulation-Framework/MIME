@@ -1,0 +1,6 @@
+r10bl1-gl1
+r10bl1-gl4
+r10bl1-pu1
+r10bl1-pr1
+r10bl1-sl4
+r10bl1-sl8h
