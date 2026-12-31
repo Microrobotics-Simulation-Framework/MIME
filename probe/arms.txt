@@ -1,0 +1,5 @@
+r10sph-4-g1L1n10
+r10sph-4-g1L2n8
+r10sph-4-g01L1n10
+r10sph-4-g01L2n8
+r10sph-4-spec
