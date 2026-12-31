@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-31T23:30:15+00:00, committed before the probe ran: diag probe r10at3-4, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10at3-rb1": "python -W ignore drop.py '{\"gap\":0.1,\"Ks\":[0.1,1,10,1000],\"lev\":[[0.4,0.4,0.4],[0.3,0.3,0.3]]}' out/ref.npz",
+   "r10at3-rb01": "python -W ignore drop.py '{\"gap\":0.01,\"Ks\":[0.1,1,10,1000],\"lev\":[[0.35,0.38,0.38],[0.28,0.28,0.28]]}' out/ref.npz",
+   "r10at3-re1": "python -W ignore drop.py '{\"gap\":0.1,\"Ks\":[0.1,1,10,1000],\"lev\":[[0.35,0.4,0.4],[0.27,0.3,0.3]],\"ax\":[1.1,1,0.9],\"q\":[1,0.3,0.4,0.2],\"bend\":[0.25,0.2]}' out/ref.npz",
+   "r10at3-re01": "python -W ignore drop.py '{\"gap\":0.01,\"Ks\":[0.1,1,10,1000],\"lev\":[[0.35,0.38,0.38],[0.27,0.27,0.27]],\"ax\":[1.1,1,0.9],\"q\":[1,0.3,0.4,0.2],\"bend\":[0.25,0.2]}' out/ref.npz",
+   "r10at3-b3ex": "python -W ignore soft.py '{\"hm\":0.5,\"nr\":3,\"L\":60,\"gr\":2.0,\"H\":0.5,\"gap\":0.01,\"K\":1,\"n\":3,\"lay\":[0.25],\"way\":\"table\",\"sides\":\"exact\",\"ax\":[1.1,1,0.9],\"q\":[1,0.3,0.4,0.2],\"bend\":[0.25,0.2]}' out/r.json",
+   "r10at3-b4k1": "python -W ignore soft.py '{\"hm\":0.33,\"nr\":3,\"L\":60,\"gr\":2.0,\"H\":0.5,\"gap\":0.01,\"K\":1,\"n\":4,\"lay\":[],\"way\":\"table\",\"sides\":\"mean\",\"ax\":[1.1,1,0.9],\"q\":[1,0.3,0.4,0.2],\"bend\":[0.25,0.2]}' out/r.json",
+   "r10at3-b4k3": "python -W ignore soft.py '{\"hm\":0.33,\"nr\":3,\"L\":60,\"gr\":2.0,\"H\":0.5,\"gap\":0.01,\"K\":1000,\"n\":4,\"lay\":[],\"way\":\"table\",\"sides\":\"mean\",\"ax\":[1.1,1,0.9],\"q\":[1,0.3,0.4,0.2],\"bend\":[0.25,0.2]}' out/r.json",
+   "r10at3-b3k01": "python -W ignore soft.py '{\"hm\":0.5,\"nr\":3,\"L\":60,\"gr\":2.0,\"H\":0.5,\"gap\":0.01,\"K\":0.1,\"n\":3,\"lay\":[0.25],\"way\":\"table\",\"sides\":\"mean\",\"ax\":[1.1,1,0.9],\"q\":[1,0.3,0.4,0.2],\"bend\":[0.25,0.2]}' out/r.json",
+   "r10at3-mt": "python -W ignore march.py '{\"steps\":2,\"gap\":0.1,\"rho\":25.6,\"dt\":0.05,\"n\":2,\"lay\":[0.05,0.2],\"H\":0.6,\"L\":6,\"hm\":0.6,\"far\":1.6}' out/r.json"
+  },
+  "files": [
+   "at3.py",
+   "chol.py",
+   "drop.py",
+   "march.py",
+   "mfs.py",
+   "soft.py",
+   "wf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "30113348ea83ec554864ce3fe35ced18e25f3c11bbed4f7bc84e0a5b5e25d787",
+   "seat_commit": "c8ee6e3feeda9d84f4443a17104f9aa903186ca3",
+   "committed": "2026-12-31T23:30:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
