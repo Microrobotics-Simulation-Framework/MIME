@@ -1,0 +1,4 @@
+r10tst-12-discglide
+r10tst-12-discspin
+r10tst-12-boxglide
+r10tst-12-boxspin
