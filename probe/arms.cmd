@@ -1,0 +1,3 @@
+r10ssv-0-m	python -W ignore ssv.py march S agb m_S_agb_t.json cell=.25 dt=.05 T=.2 fine=10 every=2; python -W ignore ssv.py gauge S awb g_S_awb_.25.json cell=.25 ns=6 fine=10
+r10ssv-0-r	python -W ignore jref.py rm agb rm_agb_t.npz dt=.0125 T=.2; python -W ignore jref.py rm agb rm_agb_0.05_o1.npz dt=0.05 order=1; python -W ignore jref.py rm agb rm_agb_0.025_o1.npz dt=0.025 order=1; python -W ignore jref.py rm agb rm_agb_0.0125.npz dt=0.0125
+r10ssv-0-o	python -W ignore ssv.py old awd; python -W ignore ssv.py old awb; python -W ignore ssv.py ref awd r_awd.json q=0,.25,.5,.75,.9375; python -W ignore ssv.py ref awb r_awb.json q=0,.25,.5,.75,.9375
