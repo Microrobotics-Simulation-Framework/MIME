@@ -1,0 +1,40 @@
+{
+ "written": "2026-12-31T21:38:18+00:00, committed before the probe ran: diag probe r10atm-3, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10atm",
+  "arms": {
+   "r10atm-3-a": "python run1.py obl 1000 1. half,end free,qr",
+   "r10atm-3-b": "python run1.py obl 1000 1. half,end first,free,qr",
+   "r10atm-3-c": "python run1.py obl2 1000 .8 half,end free,qr",
+   "r10atm-3-d": "python run1.py obl2 1000 .8 half,end first,free,qr",
+   "r10atm-3-e": "python run1.py wall,roll,corner,corner2,head,row 1000 .8 half,end free,qr"
+  },
+  "files": [
+   "model.py",
+   "run1.py",
+   "scenes.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 1,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 1.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6d92020847c02a79eb7535212abf4e7af1a3b8098722aaae8d223d9c5d9512a0",
+   "seat_commit": "a62902aa80247a9e792cc149996c4f37af681efd",
+   "committed": "2026-12-31T21:24:55+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
