@@ -1,0 +1,21 @@
+"""run.py: one scene file in, one json out.  python run.py SCENES.json NAME POINT STEP OUT.json [level=1 two=0 second=1 passes=2 steps=0 alarm=1 ...]"""
+import sys, os, json, time, numpy as np
+D = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [D]
+import scene10 as sc, form as fo, step as st
+KEYS = dict(H=float, sw=float, sc=float, g=float, smax=float, L0=float, eps=float, theta=float, degree=int, second=int)
+def main(a):
+    f, name, pt, dt, out = a[:5]; o = dict(z.split('=') for z in a[5:]); lev = float(o.get('level', 1)); d = sc.load(name, f); rho = dict(d['rho'], REST=0.)[pt]; dt = float(dt); fkw = {k: KEYS[k](o[k]) for k in KEYS if k in o}; free = d['move']['kind'] == 'free'; log = []; say = lambda z: (print(z, flush=True), log.append(z))
+    t0 = time.time(); F = fo.Form(d['room'], d['bodies'], rho, d['mu'], level=lev, mass=sc.mass(d, rho) if free else None, **fkw); kw = dict(passes=int(o.get('passes', 2)), two=bool(int(o.get('two', 0))), alarm=bool(int(o.get('alarm', 1))), skew=bool(int(o.get('skew', 1))), log=say)
+    m = st.March(F, d['q0'], push_mean=sc.push_mean(d, rho), free=range(len(d['bodies'])), **kw) if free else st.March(F, d['q0'], sc.pose(d), sc.rate(d), **kw); n = int(o.get('steps', 0)) or int(round(d['T']/dt)); end = 'done'
+    say('%s %s step %g: %d amounts %s, set up %.1f s' % (name, pt, dt, F.n, [G.n for G in F.G], time.time()-t0)); dump = lambda: json.dump(dict(scene=name, point=pt, step=dt, options=o, amounts=F.n, corners=[len(G.X) for G in F.G], end=end, log=log, t=[h['t'] for h in m.hist], force=[h['force'].tolist() for h in m.hist], places=[h['q'].ravel().tolist() for h in m.hist], speeds=[h['v'].ravel().tolist() for h in m.hist], books=[{k: (float(v) if np.ndim(v) == 0 else v) for k, v in h.items() if k not in ('t', 'q', 'v', 'force')} for h in m.hist]), open(out, 'w'))
+    try:
+        for i in range(n):
+            try: h = m.advance(dt)
+            except st.NotSettled as e: say('HALVED at t %.4f: %s' % (m.t, e)); m.advance(dt/2); h = m.advance(dt/2)
+            say('t %.4f force %s E %.6g weak %.1e loss %.4g work %.4g books %.1e %.1e alarm %.1e trials %d  %.1f s' % (h['t'], np.array2string(h['force'], precision=5), h['energy'], h['weak'], h['loss'], h['work'], h['book1'], h['book2'], h.get('alarm', 0), h['trials'], h['wall'])); dump()
+    except st.Stop as e: end = 'STOP at t %.4f: %s' % (m.t, e); say(end)
+    dump()
+    try:
+        import score10; t = [h['t'] for h in m.hist]; print(json.dumps(score10.free(name, pt, t, [h['q'].ravel() for h in m.hist], [h['v'].ravel() for h in m.hist]) if free else score10.told(name, pt, t, [h['force'] for h in m.hist])))
+    except Exception as e: print('no reference:', repr(e)[:200])
+if __name__ == '__main__': main(sys.argv[1:])
