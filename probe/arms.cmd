@@ -1,0 +1,1 @@
+r10tst-0-a	mkdir -p out ; python ref.py faces FLAGSHIP dt=.0125 T=.1 ; python ref.py faces FLAGSHIP f=.7 dt=.0125 T=.05 ; python ref.py meet-off FLAGSHIP c=.2 f=1.4 dt=.0125 wide=.8 gmin=2e-3 ; python ref.py disc-glide FLAGSHIP mode=back dt=.05 T=.2 ; python ref.py three FLAGSHIP mode=back dt=.05 T=.2 order=1 ; python ref.py faces FLAGSHIP mode=one ; true
