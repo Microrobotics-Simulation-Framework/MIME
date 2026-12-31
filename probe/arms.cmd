@@ -1,0 +1,3 @@
+r10tss-b33-pre_1000_10000-s	python drv.py pre_1000_10000_a.json scene=press gap=.04 F=400 footh=.0035 footw=.35 rho=1000 G=10000 dt=0.0125 f=1 twin=8 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 && python drv.py pre_1000_10000_h.json scene=press gap=.04 F=400 footh=.0035 footw=.35 rho=1000 G=10000 dt=0.00625 f=1 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r10tss-b33-pre_1000_10000-q	python drv.py pre_1000_10000_q.json scene=press gap=.04 F=400 footh=.0035 footw=.35 rho=1000 G=10000 dt=0.003125 f=1 twin=32 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r10tss-b33-pre_1000_10000-b	python drv.py pre_1000_10000_b.json scene=press gap=.04 F=400 footh=.0035 footw=.35 rho=1000 G=10000 dt=0.0125 f=0.7 twin=8 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
