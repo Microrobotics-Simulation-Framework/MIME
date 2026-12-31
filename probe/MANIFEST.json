@@ -1,0 +1,17 @@
+[
+ {
+  "path": "at3.py",
+  "sha256_local": "525a1419d9897291e9479d71f78c41635c955fb59b70f19bd31ffe33d45b8b01",
+  "sha256_copied": "525a1419d9897291e9479d71f78c41635c955fb59b70f19bd31ffe33d45b8b01"
+ },
+ {
+  "path": "mfs.py",
+  "sha256_local": "a7a79f68968360701246fb815368c6eb6d09e76b06e86463b43f001c81517a42",
+  "sha256_copied": "a7a79f68968360701246fb815368c6eb6d09e76b06e86463b43f001c81517a42"
+ },
+ {
+  "path": "wf.py",
+  "sha256_local": "9c202e1b7a4dc0fb0ca85be60d60a1e80e5f249998a6d4eda45bec4ef90bec45",
+  "sha256_copied": "9c202e1b7a4dc0fb0ca85be60d60a1e80e5f249998a6d4eda45bec4ef90bec45"
+ }
+]
