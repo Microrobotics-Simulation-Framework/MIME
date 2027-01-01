@@ -1,0 +1,5 @@
+r10ast-7-thrHp	mkdir -p out ; timeout 58m python thrrun.py three HARD dt=1/60 th=0 passes=2 end=1 ; true
+r10ast-7-thrFp	mkdir -p out ; timeout 58m python thrrun.py three FLAGSHIP dt=1/60 th=0 passes=2 end=1 ; true
+r10ast-7-facp	mkdir -p out ; timeout 58m python thrrun.py faces FLAGSHIP dt=1/60 th=0 passes=2 end=1 ; timeout 58m python thrrun.py faces HARD dt=1/60 th=0 passes=2 end=1 ; true
+r10ast-7-str	mkdir -p out ; timeout 58m python thrrun.py strand HARD dt=.05 passes=2 end=1 ; timeout 58m python run.py scenes.json strand HARD .016666666666666666 out/two3_strand_HARD_p2e1.json two=1 alarm=0 passes=2 end=1 ; timeout 58m python thrrun.py strand HARD dt=1/60 th=0 passes=2 end=1 ; true
+r10ast-7-bg	mkdir -p out ; timeout 58m python thrrun.py box-glide HARD dt=.05 passes=2 end=1 ; timeout 58m python run.py scenes.json box-glide HARD .016666666666666666 out/two3_box-glide_HARD_p2e1.json two=1 alarm=0 passes=2 end=1 ; timeout 58m python thrrun.py corner FLAGSHIP dt=.05 passes=2 end=1 ; timeout 58m python run.py scenes.json corner FLAGSHIP .016666666666666666 out/two3_corner_FLAGSHIP_p2e1.json two=1 alarm=0 passes=2 end=1 ; true

@@ -1,0 +1,5 @@
+r10ast-7-thrHp
+r10ast-7-thrFp
+r10ast-7-facp
+r10ast-7-str
+r10ast-7-bg
