@@ -1,0 +1,65 @@
+{
+ "written": "2027-01-01T00:17:17+00:00, committed before the probe ran: diag probe r10psh-11, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10psh-z-off05": "python meet.py scene=meetoff rule=swm conv=path mode=loose tol=1e-3 halve=3 v=1 T=1 dt=.05",
+   "r10psh-z-off025": "python meet.py scene=meetoff rule=swm conv=path mode=loose tol=1e-4 halve=3 v=1 T=1 dt=.025",
+   "r10psh-z-oblh05": "python meet.py scene=obl rule=swm conv=path mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.05 rho=1000",
+   "r10psh-z-oblh025": "python meet.py scene=obl rule=swm conv=path mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.025 rho=1000",
+   "r10psh-z-oblh0125": "python meet.py scene=obl rule=swm conv=path mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.0125 rho=1000",
+   "r10psh-z-offh05": "python meet.py scene=meetoff rule=swm conv=path mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.05 rho=1000",
+   "r10psh-z-offh025": "python meet.py scene=meetoff rule=swm conv=path mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.025 rho=1000",
+   "r10psh-z-meet05": "python meet.py scene=meet rule=swm conv=path mode=loose tol=1e-5 halve=3 v=1 T=.7 dt=.05"
+  },
+  "files": [
+   "film.py",
+   "go.py",
+   "meet.py",
+   "multi.py",
+   "outline.py",
+   "own.py",
+   "toldc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "3f53cf454d7b06b73b3afcb55a473864633f0da29388f959581035ed3c3dce49",
+   "seat_commit": "0ba9148ba1f5ab7a669246d676e6874de3d5c0c4",
+   "committed": "2027-01-01T00:16:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
