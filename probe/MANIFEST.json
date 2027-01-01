@@ -1,0 +1,12 @@
+[
+ {
+  "path": "form.py",
+  "sha256_local": "adb30f8b14ce58e44aba0baf036575e410c8a5219612bbbd634b7b7a0c2abe2c",
+  "sha256_copied": "adb30f8b14ce58e44aba0baf036575e410c8a5219612bbbd634b7b7a0c2abe2c"
+ },
+ {
+  "path": "wf.py",
+  "sha256_local": "8e2700ed98712f4bc26de077a9580854b3bda9a3b3340386198583a4ae4f7835",
+  "sha256_copied": "8e2700ed98712f4bc26de077a9580854b3bda9a3b3340386198583a4ae4f7835"
+ }
+]
