@@ -1,0 +1,1 @@
+aslow	python slow.py out_25.json .25 corner:45 corner:30 disc ; python slow.py out_mu.json .25 corner:45 disc mu=1.01 ; python slow.py out_125.json .125 corner:45 corner:30 disc ; python slow.py out_06.json .0625 corner:45 disc
