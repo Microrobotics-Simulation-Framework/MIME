@@ -1,0 +1,1 @@
+r10cmb-0-s	mkdir -p out ; timeout 57m python cmbrun.py disc-glide HARD tag=disc-glide_H_NEW_l0 wind=rub dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_ONE_l3 th=0 passes=1 wind=line n=96 dt=.05 ; true
