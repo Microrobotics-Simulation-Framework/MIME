@@ -1,0 +1,73 @@
+{
+ "written": "2027-01-01T21:16:41+00:00, committed before the probe ran: diag probe r11lie-2, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11lie",
+  "arms": {
+   "r11lie-2-a": "mkdir -p out ; python lie.py out/k6_H_p1.json S1 HARD passes=1",
+   "r11lie-2-b": "mkdir -p out ; python lie.py out/k6_H_p3.json S1 HARD passes=3",
+   "r11lie-2-c": "mkdir -p out ; python lie.py out/k6_H_p5.json S1 HARD passes=5",
+   "r11lie-2-d": "mkdir -p out ; python lie.py out/k6_H_dt.json S1 HARD dt=.025 K=12",
+   "r11lie-2-e": "mkdir -p out ; python lie.py out/k6_H_shift.json S1 HARD \"lies=0:0;11:.0003;11:.001;11:.003;11:-.001\"",
+   "r11lie-2-f": "mkdir -p out ; python lie.py out/k6_H_room.json S1 HARD H=.125 sw=.0625",
+   "r11lie-2-g": "mkdir -p out ; python lie.py out/k6_H_far.json S1 HARD gap=.5",
+   "r11lie-2-h": "mkdir -p out ; python lie.py out/k6_H_eps.json S1 HARD eps=.25e-6",
+   "r11lie-2-i": "mkdir -p out ; python lie.py out/k6_H_sums.json S1 HARD theta=.5 degree=14",
+   "r11lie-2-j": "mkdir -p out ; python lie.py out/k6_H_K12.json S1 HARD K=12",
+   "r11lie-2-k": "mkdir -p out ; python lie.py out/k6_slow.json S1 SLOW",
+   "r11lie-2-l": "mkdir -p out ; python lie.py out/k6_F_D128.json S1 FLAGSHIP D.n=128"
+  },
+  "files": [
+   "form.py",
+   "fresh.json",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "lie.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "756cd7a7b1cd24a08fbfecf02e6ba0eb0858bc938d985cd35932413e9e0cdfc5",
+   "seat_commit": "eebc2026cebf036b6194142a8aab200dc4581a9a",
+   "committed": "2027-01-01T21:15:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
