@@ -1,0 +1,69 @@
+{
+ "written": "2027-01-01T07:58:37+00:00, committed before the probe ran: diag probe r10grd-11, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10grd",
+  "arms": {
+   "r10grd-11-2": "python grd.py S1_g_2 S1 HARD .05 plain law=1 all.n=32 all.m=16 all.L=.75 lie=2",
+   "r10grd-11-3": "python grd.py S1_g_3 S1 HARD .05 plain law=1 all.n=32 all.m=16 all.L=.75 lie=3"
+  },
+  "files": [
+   "bend.py",
+   "cut.py",
+   "form.py",
+   "grd.py",
+   "laws.py",
+   "matter.py",
+   "open_scenes.json",
+   "scenes_j.json",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f075961a8c20f4e7bb6c25c8127789f0d45d026151c3b04fc2aa15e79996c507",
+   "seat_commit": "1d22988c03d48142df07ce37ff145042c1147bbd",
+   "committed": "2027-01-01T07:57:57+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
