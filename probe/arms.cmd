@@ -1,0 +1,1 @@
+r10ju3-p2a-ctl	mkdir -p out ; python run.py scenes_open.json disc-glide FLAGSHIP 0.05 out/open_disc-glide__FLAGSHIP.json ; python run.py scenes_open.json strand FLAGSHIP 0.05 out/open_strand__FLAGSHIP.json ; python run.py scenes_mu.json disc-glide FLAGSHIP 0.05 out/mu_disc-glide__FLAGSHIP.json ; true
