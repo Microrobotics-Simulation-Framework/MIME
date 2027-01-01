@@ -1,0 +1,1 @@
+r10grd-7b-a	python grd.py pHft_0 pair HARD .05 two all.turn=0 -- pHfp_0 pair HARD .05 plain all.turn=0 -- pHft_0245 pair HARD .05 two all.turn=.0245 -- pHfp_0245 pair HARD .05 plain all.turn=.0245 -- pHft_049 pair HARD .05 two all.turn=.049 -- pHfp_049 pair HARD .05 plain all.turn=.049 -- pHft_0736 pair HARD .05 two all.turn=.0736 -- pHfp_0736 pair HARD .05 plain all.turn=.0736
