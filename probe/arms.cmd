@@ -1,0 +1,2 @@
+a0	mkdir -p out ; timeout 3500 python run11.py pair FLAGSHIP .025 out/new_pair_FLAGSHIP_.025_4.json who=new lie=4 limit=50 prog=new soft=newsoft ; timeout 3500 python run11.py pair HARD .05 out/new_pair_HARD_.05_2.json who=new lie=2 limit=50 prog=new soft=newsoft
+b1	mkdir -p out ; timeout 3500 python run11.py pair FLAGSHIP .025 out/new_pair_FLAGSHIP_.025_5.json who=new lie=5 limit=50 prog=new soft=newsoft ; timeout 3500 python run11.py pair HARD .05 out/new_pair_HARD_.05_4.json who=new lie=4 limit=50 prog=new soft=newsoft
