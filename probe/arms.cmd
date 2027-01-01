@@ -1,0 +1,1 @@
+r10ast-10-lies	mkdir -p out ; timeout 25m python thrrun.py pair0 HARD dt=.05 passes=2 end=1 file=lies.json ; timeout 25m python thrrun.py pair1 HARD dt=.05 passes=2 end=1 file=lies.json ; timeout 25m python thrrun.py pair2 HARD dt=.05 passes=2 end=1 file=lies.json ; timeout 25m python thrrun.py pair3 HARD dt=.05 passes=2 end=1 file=lies.json ; true
