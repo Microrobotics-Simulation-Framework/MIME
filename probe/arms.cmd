@@ -1,0 +1,1 @@
+r11rad-race5-n	mkdir -p out ; timeout 3500 python run11.py pushed_FLAGSHIP FLAGSHIP .05 out/rad_pushed_FLAGSHIP_FLAGSHIP_.05_0.json who=rad lie=0 limit=55 prog=rad soft=rsoft ; timeout 3500 python run11.py faces HARD .025 out/rad_faces_HARD_.025_0.json who=rad lie=0 limit=55 prog=rad soft=rsoft
