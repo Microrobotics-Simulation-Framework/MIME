@@ -1,0 +1,4 @@
+r11b3d-pMb	python -W ignore m3.py '{"scene":"pass","rho":100,"dt":0.05,"steps":20,"n":3,"lay":[0.2],"H":0.5,"zw":[],"far":5,"wall":3300,"keep":"out/state.npz"}' out/r.json st_pM.npz
+r11b3d-aM4	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22],"turn":4}' out/r.json
+r11b3d-hpC	python -W ignore m3.py '{"scene":"pass","rho":1000,"dt":0.05,"steps":20,"n":2,"lay":[0.04,0.2],"H":0.6,"zw":[],"far":5,"wall":3300,"keep":"out/state.npz"}' out/r.json
+r11b3d-l4	python -W ignore lies.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"lay":[0.2],"zw":[0.05,0.2],"far":5,"n":4,"H":0.35,"still":1,"lies":[{},{"kshift":[0.2,0,0]},{"kshift":[0.4,0,0]},{"kshift":[0.6,0,0]},{"kshift":[0.8,0,0]},{"kshift":[0.25,0.5,0]},{"kshift":[0.5,0.25,0]},{"kshift":[0.75,0.75,0]},{"turn":2},{"turn":3},{"turn":4},{"turn":5}]}' out/l.json
