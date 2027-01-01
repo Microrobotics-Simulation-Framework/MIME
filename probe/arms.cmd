@@ -1,0 +1,4 @@
+r10cmb-2b-c1	mkdir -p out ; timeout 57m python cmbrun.py pair HARD tag=pair_H_T1_l3 passes=1 wind=line n=96 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_T1_l0 passes=1 wind=line dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_T1_l0 passes=1 wind=line dt=.05 ; true
+r10cmb-2b-tqH	mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_OLD_l0_third th=0 passes=2 wind=line dt=1/60 ; true
+r10cmb-2b-sqH	mkdir -p out ; timeout 57m python cmbrun.py strand HARD tag=strand_H_OLD_l0_third th=0 passes=2 wind=line dt=1/60 ; timeout 57m python run.py scenes.json strand HARD .016666666666666666 out/strand_H_TWO_l0_third.json two=1 alarm=0 ; true
+r10cmb-2b-tqF	mkdir -p out ; timeout 57m python cmbrun.py three FLAGSHIP tag=three_F_OLD_l0_third th=0 passes=2 wind=line dt=1/60 ; true
