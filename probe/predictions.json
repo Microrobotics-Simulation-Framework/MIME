@@ -1,0 +1,70 @@
+{
+ "written": "2027-01-01T05:20:14+00:00, committed before the probe ran: diag probe r10grd-5, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10grd",
+  "arms": {
+   "r10grd-5-ff": "python grd.py fF_0p15 scan FLAGSHIP .025 two R=0.15 T=.4  -- fF_0p16 scan FLAGSHIP .025 two R=0.16 T=.4  -- fF_0p17 scan FLAGSHIP .025 two R=0.17 T=.4  -- fF_0p18 scan FLAGSHIP .025 two R=0.18 T=.4  -- fF_0p19 scan FLAGSHIP .025 two R=0.19 T=.4  -- fF_0p20 scan FLAGSHIP .025 two R=0.20 T=.4  -- fF_0p21 scan FLAGSHIP .025 two R=0.21 T=.4  -- fF_0p22 scan FLAGSHIP .025 two R=0.22 T=.4  -- fF_0p23 scan FLAGSHIP .025 two R=0.23 T=.4  -- fF_0p24 scan FLAGSHIP .025 two R=0.24 T=.4  -- fF_p1999 scan FLAGSHIP .025 two R=.1999 T=.4  -- fF_p2001 scan FLAGSHIP .025 two R=.2001 T=.4  -- fF_0p25 scan FLAGSHIP .025 two R=0.25 T=.4  -- fF_0p26 scan FLAGSHIP .025 two R=0.26 T=.4  -- fF_0p27 scan FLAGSHIP .025 two R=0.27 T=.4  -- fF_0p28 scan FLAGSHIP .025 two R=0.28 T=.4  -- fF_0p29 scan FLAGSHIP .025 two R=0.29 T=.4  -- fF_0p30 scan FLAGSHIP .025 two R=0.30 T=.4  -- fF_0p31 scan FLAGSHIP .025 two R=0.31 T=.4  -- fF_0p32 scan FLAGSHIP .025 two R=0.32 T=.4  -- fF_0p33 scan FLAGSHIP .025 two R=0.33 T=.4  -- fF_0p34 scan FLAGSHIP .025 two R=0.34 T=.4  -- fF_0p35 scan FLAGSHIP .025 two R=0.35 T=.4",
+   "r10grd-5-lf": "python grd.py lF_0p15 scan FLAGSHIP .025 two R=0.15 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p16 scan FLAGSHIP .025 two R=0.16 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p17 scan FLAGSHIP .025 two R=0.17 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p18 scan FLAGSHIP .025 two R=0.18 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p19 scan FLAGSHIP .025 two R=0.19 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p20 scan FLAGSHIP .025 two R=0.20 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p21 scan FLAGSHIP .025 two R=0.21 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p22 scan FLAGSHIP .025 two R=0.22 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p23 scan FLAGSHIP .025 two R=0.23 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p24 scan FLAGSHIP .025 two R=0.24 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_p1999 scan FLAGSHIP .025 two R=.1999 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_p2001 scan FLAGSHIP .025 two R=.2001 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p25 scan FLAGSHIP .025 two R=0.25 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p26 scan FLAGSHIP .025 two R=0.26 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p27 scan FLAGSHIP .025 two R=0.27 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p28 scan FLAGSHIP .025 two R=0.28 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p29 scan FLAGSHIP .025 two R=0.29 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p30 scan FLAGSHIP .025 two R=0.30 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p31 scan FLAGSHIP .025 two R=0.31 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p32 scan FLAGSHIP .025 two R=0.32 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p33 scan FLAGSHIP .025 two R=0.33 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p34 scan FLAGSHIP .025 two R=0.34 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lF_0p35 scan FLAGSHIP .025 two R=0.35 T=.4 law=1 all.n=32 all.m=10 all.L=.75",
+   "r10grd-5-fh": "python grd.py fH_0p15 scan HARD .025 two R=0.15 T=.4  -- fH_0p16 scan HARD .025 two R=0.16 T=.4  -- fH_0p17 scan HARD .025 two R=0.17 T=.4  -- fH_0p18 scan HARD .025 two R=0.18 T=.4  -- fH_0p19 scan HARD .025 two R=0.19 T=.4  -- fH_0p20 scan HARD .025 two R=0.20 T=.4  -- fH_0p21 scan HARD .025 two R=0.21 T=.4  -- fH_0p22 scan HARD .025 two R=0.22 T=.4  -- fH_0p23 scan HARD .025 two R=0.23 T=.4  -- fH_0p24 scan HARD .025 two R=0.24 T=.4  -- fH_p1999 scan HARD .025 two R=.1999 T=.4  -- fH_p2001 scan HARD .025 two R=.2001 T=.4  -- fH_0p25 scan HARD .025 two R=0.25 T=.4  -- fH_0p26 scan HARD .025 two R=0.26 T=.4  -- fH_0p27 scan HARD .025 two R=0.27 T=.4  -- fH_0p28 scan HARD .025 two R=0.28 T=.4  -- fH_0p29 scan HARD .025 two R=0.29 T=.4  -- fH_0p30 scan HARD .025 two R=0.30 T=.4  -- fH_0p31 scan HARD .025 two R=0.31 T=.4  -- fH_0p32 scan HARD .025 two R=0.32 T=.4  -- fH_0p33 scan HARD .025 two R=0.33 T=.4  -- fH_0p34 scan HARD .025 two R=0.34 T=.4  -- fH_0p35 scan HARD .025 two R=0.35 T=.4",
+   "r10grd-5-lh": "python grd.py lH_0p15 scan HARD .025 two R=0.15 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p16 scan HARD .025 two R=0.16 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p17 scan HARD .025 two R=0.17 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p18 scan HARD .025 two R=0.18 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p19 scan HARD .025 two R=0.19 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p20 scan HARD .025 two R=0.20 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p21 scan HARD .025 two R=0.21 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p22 scan HARD .025 two R=0.22 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p23 scan HARD .025 two R=0.23 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p24 scan HARD .025 two R=0.24 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_p1999 scan HARD .025 two R=.1999 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_p2001 scan HARD .025 two R=.2001 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p25 scan HARD .025 two R=0.25 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p26 scan HARD .025 two R=0.26 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p27 scan HARD .025 two R=0.27 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p28 scan HARD .025 two R=0.28 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p29 scan HARD .025 two R=0.29 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p30 scan HARD .025 two R=0.30 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p31 scan HARD .025 two R=0.31 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p32 scan HARD .025 two R=0.32 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p33 scan HARD .025 two R=0.33 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p34 scan HARD .025 two R=0.34 T=.4 law=1 all.n=32 all.m=10 all.L=.75 -- lH_0p35 scan HARD .025 two R=0.35 T=.4 law=1 all.n=32 all.m=10 all.L=.75"
+  },
+  "files": [
+   "bend.py",
+   "cut.py",
+   "form.py",
+   "grd.py",
+   "laws.py",
+   "matter.py",
+   "open_scenes.json",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1ecdab104e0e2feb5f7d22e407cfa98cb1478ff162326e31519f9c43d6e687a6",
+   "seat_commit": "82abbb39d4400ab3134fd576a16e6f8bdf40779b",
+   "committed": "2027-01-01T05:20:11+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
