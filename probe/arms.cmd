@@ -1,0 +1,13 @@
+r11b3d-m2	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"still":0,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3000}' out/r.json
+r11b3d-m3	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"still":0,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3000}' out/r.json
+r11b3d-mp	python -W ignore m3.py '{"scene":"pass","rho":100,"dt":0.05,"steps":20,"still":0,"n":2,"lay":[0.2],"H":0.6,"zw":[],"far":5,"wall":3000}' out/r.json
+r11b3d-b23	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":2,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-b32	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-b42	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":4,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-b3w	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"ww":[0.05,0.2]}' out/r.json
+r11b3d-b3ww	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.35,"zw":[0.05,0.2],"far":5,"ww":[0.05,0.2]}' out/r.json
+r11b3d-b3z	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.45,"zw":[0.03,0.1,0.22,0.4],"far":5}' out/r.json
+r11b3d-b3b	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"b":[0.15,0.9]}' out/r.json
+r11b3d-b3c	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"b":[0.3,0.8]}' out/r.json
+r11b3d-b4	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":4,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-b3h	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.3,"zw":[0.05,0.2],"far":5}' out/r.json
