@@ -1,0 +1,6 @@
+r11lay-11-a	mkdir -p out ; python run.py scenes.json box-glide FLAGSHIP 0.025 out/box-glide_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25 ; python run.py scenes.json box-spin FLAGSHIP 0.025 out/box-spin_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25 ; python run.py scenes.json box-tour FLAGSHIP 0.025 out/box-tour_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25 ; python run.py scenes.json disc-glide FLAGSHIP 0.025 out/disc-glide_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25 ; python run.py scenes.json disc-spin FLAGSHIP 0.025 out/disc-spin_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25 ; python run.py scenes.json tilt FLAGSHIP 0.025 out/tilt_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25
+r11lay-11-b	mkdir -p out ; python run.py scenes.json faces HARD 0.025 out/faces_H_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25
+r11lay-11-c	mkdir -p out ; python run.py scenes.json faces FLAGSHIP 0.025 out/faces_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25
+r11lay-11-d	mkdir -p out ; python run.py scenes.json strand FLAGSHIP 0.025 out/strand_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25
+r11lay-11-e	mkdir -p out ; python run.py scenes.json corner FLAGSHIP 0.025 out/corner_F_.025_law1_cd.01_cl.25.json law=1 cd=.01 cl=.25
+r11lay-11-f	mkdir -p out ; python run.py scenes.json faces FLAGSHIP 0.025 out/faces_F_.025_frozen.json
