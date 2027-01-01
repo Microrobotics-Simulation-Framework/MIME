@@ -1,0 +1,74 @@
+{
+ "written": "2027-01-01T18:20:30+00:00, committed before the probe ran: diag probe r11alm-8, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b1",
+  "arms": {
+   "r11alm-8-a": "python run.py judge.json:D1 --point FLAGSHIP --dt .1 --H .354 --out out_D1__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:D1 --point FLAGSHIP --dt .05 --H .354 --out out_D1__FLAGSHIP__.05__plain__.354.json ; python run.py judge.json:D1 --point HARD --dt .1 --H .354 --out out_D1__HARD__.1__plain__.354.json ; python run.py judge.json:D1 --point HARD --dt .05 --H .354 --out out_D1__HARD__.05__plain__.354.json ; python run.py judge.json:P1 --point FLAGSHIP --dt .1 --H .354 --out out_P1__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:P1 --point FLAGSHIP --dt .05 --H .354 --out out_P1__FLAGSHIP__.05__plain__.354.json ; python run.py judge.json:P1 --point HARD --dt .1 --H .354 --out out_P1__HARD__.1__plain__.354.json ; python run.py judge.json:P1 --point HARD --dt .05 --H .354 --out out_P1__HARD__.05__plain__.354.json ; python run.py judge.json:B1 --point FLAGSHIP --dt .1 --H .354 --out out_B1__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:B1 --point FLAGSHIP --dt .05 --H .354 --out out_B1__FLAGSHIP__.05__plain__.354.json ; python run.py judge.json:B1 --point HARD --dt .1 --H .354 --out out_B1__HARD__.1__plain__.354.json ; python run.py judge.json:B1 --point HARD --dt .05 --H .354 --out out_B1__HARD__.05__plain__.354.json",
+   "r11alm-8-b": "python run.py judge.json:S1 --point FLAGSHIP --dt .1 --H .354 --out out_S1__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:S1 --point FLAGSHIP --dt .05 --H .354 --out out_S1__FLAGSHIP__.05__plain__.354.json ; python run.py judge.json:S1 --point HARD --dt .1 --H .354 --out out_S1__HARD__.1__plain__.354.json ; python run.py judge.json:S1 --point HARD --dt .05 --H .354 --out out_S1__HARD__.05__plain__.354.json ; python run.py judge.json:W1 --point FLAGSHIP --dt .1 --H .354 --out out_W1__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:W1 --point FLAGSHIP --dt .05 --H .354 --out out_W1__FLAGSHIP__.05__plain__.354.json ; python run.py judge.json:W1 --point HARD --dt .1 --H .354 --out out_W1__HARD__.1__plain__.354.json ; python run.py judge.json:W1 --point HARD --dt .05 --H .354 --out out_W1__HARD__.05__plain__.354.json",
+   "r11alm-8-c": "python run.py judge.json:C1 --point FLAGSHIP --dt .1 --H .354 --out out_C1__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:C1 --point FLAGSHIP --dt .05 --H .354 --out out_C1__FLAGSHIP__.05__plain__.354.json ; python run.py judge.json:C1 --point HARD --dt .1 --H .354 --out out_C1__HARD__.1__plain__.354.json ; python run.py judge.json:C1 --point HARD --dt .05 --H .354 --out out_C1__HARD__.05__plain__.354.json ; python run.py judge.json:T1 --point FLAGSHIP --dt .1 --H .354 --out out_T1__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:T1 --point FLAGSHIP --dt .05 --H .354 --out out_T1__FLAGSHIP__.05__plain__.354.json",
+   "r11alm-8-d": "python run.py judge.json:F1 --point FLAGSHIP --dt .1 --H .354 --out out_F1__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:F1 --point FLAGSHIP --dt .05 --H .354 --out out_F1__FLAGSHIP__.05__plain__.354.json ; python run.py judge.json:F1 --point HARD --dt .1 --H .354 --out out_F1__HARD__.1__plain__.354.json ; python run.py judge.json:F1 --point HARD --dt .05 --H .354 --out out_F1__HARD__.05__plain__.354.json ; python run.py judge.json:F3 --point FLAGSHIP --dt .1 --H .354 --out out_F3__FLAGSHIP__.1__plain__.354.json ; python run.py judge.json:F3 --point FLAGSHIP --dt .05 --H .354 --out out_F3__FLAGSHIP__.05__plain__.354.json ; python run.py open_scenes.json:pair --point HARD --dt .1 --H .354 --out out_pair__HARD__.1__plain__.354_one.json --passes 1 ; python run.py open_scenes.json:pair --point HARD --dt .05 --H .354 --out out_pair__HARD__.05__plain__.354_one.json --passes 1"
+  },
+  "files": [
+   "bend.py",
+   "cut.py",
+   "form.py",
+   "free.py",
+   "judge.json",
+   "march.py",
+   "matter.py",
+   "open_scenes.json",
+   "open_soft.json",
+   "run.py",
+   "soft.py",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6af250154378a9d963aa75bb5755f5923b22890b6b600f5fa77d2565419dde2a",
+   "seat_commit": "3ed637198330da5f431054c5de77867e62fc8524",
+   "committed": "2027-01-01T18:05:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
