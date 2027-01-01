@@ -1,0 +1,10 @@
+r11b3d-c36	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-c345	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-c335	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.35,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-c33	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.3,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-c46	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":4,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-c435	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":4,"lay":[0.2],"H":0.35,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-c335w	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.35,"zw":[0.05,0.2],"far":5,"ww":[0.05,0.2]}' out/r.json
+r11b3d-h345	python -W ignore m3.py '{"scene":"along","rho":1000,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5}' out/r.json
+r11b3d-h345t	python -W ignore m3.py '{"scene":"along","rho":1000,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.45,"zw":[0.02,0.08,0.25],"far":5}' out/r.json
+r11b3d-h345l	python -W ignore m3.py '{"scene":"along","rho":1000,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.04,0.2],"H":0.45,"zw":[0.02,0.08,0.25],"far":5}' out/r.json
