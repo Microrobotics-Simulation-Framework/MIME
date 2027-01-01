@@ -1,0 +1,2 @@
+r11lie-13-strandf	mkdir -p out ; python lie.py out/newT_strand_F_a0.json strand FLAGSHIP file=scenes.json K=0 at=2 dt=.05 prog=new again=0 "lies=0:0" ; python lie.py out/newT_strand_F_a1.json strand FLAGSHIP file=scenes.json K=0 at=2 dt=.05 prog=new again=1 "lies=0:0" ; true
+r11lie-13-strandhh	mkdir -p out ; python lie.py out/newT_strand_Hh_a1.json strand HARD file=scenes.json K=0 at=2 dt=.025 prog=new again=1 "lies=0:0" ; true
