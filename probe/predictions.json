@@ -1,0 +1,78 @@
+{
+ "written": "2027-01-01T04:26:37+00:00, committed before the probe ran: diag probe r10cmb-1, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10cmb",
+  "arms": {
+   "r10cmb-1-pn1": "mkdir -p out ; timeout 57m python cmbrun.py pair HARD tag=pair_H_NEW_l0 wind=rub dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_NEW_l1 wind=rub turn=.5,0 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_NEW_l2 wind=rub turn=0,.25 room=.25,.4 dt=.05 ; true",
+   "r10cmb-1-pn2": "mkdir -p out ; timeout 57m python cmbrun.py pair HARD tag=pair_H_NEW_l3 wind=rub n=96 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_NEW_l4 wind=rub room=.4,-.3 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_NEW_l5 wind=rub turn=.25,.25 room=-.25,.2 dt=.05 ; true",
+   "r10cmb-1-po": "mkdir -p out ; timeout 57m python cmbrun.py pair HARD tag=pair_H_OLD_l0 th=0 passes=2 wind=line dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_OLD_l1 th=0 passes=2 wind=line turn=.5,0 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_OLD_l2 th=0 passes=2 wind=line turn=0,.25 room=.25,.4 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_OLD_l3 th=0 passes=2 wind=line n=96 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_OLD_l4 th=0 passes=2 wind=line room=.4,-.3 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_OLD_l5 th=0 passes=2 wind=line turn=.25,.25 room=-.25,.2 dt=.05 ; true",
+   "r10cmb-1-pt1": "mkdir -p out ; timeout 57m python cmbrun.py pair HARD tag=pair_H_THREE2_l0 passes=2 end=1 wind=line dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_THREE2_l1 passes=2 end=1 wind=line turn=.5,0 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_THREE2_l2 passes=2 end=1 wind=line turn=0,.25 room=.25,.4 dt=.05 ; true",
+   "r10cmb-1-pt2": "mkdir -p out ; timeout 57m python cmbrun.py pair HARD tag=pair_H_THREE2_l3 passes=2 end=1 wind=line n=96 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_THREE2_l4 passes=2 end=1 wind=line room=.4,-.3 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_THREE2_l5 passes=2 end=1 wind=line turn=.25,.25 room=-.25,.2 dt=.05 ; true",
+   "r10cmb-1-pf": "mkdir -p out ; timeout 57m python cmbrun.py pair HARD tag=pair_H_FLAT_l3 wind=flat n=96 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_FLAT_l0 wind=flat dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_FLAT_l2 wind=flat turn=0,.25 room=.25,.4 dt=.05 ; true",
+   "r10cmb-1-tn1": "mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_NEW_l0 wind=rub dt=.05 T=2.0 ; true",
+   "r10cmb-1-tn2": "mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_NEW_l1 wind=rub turn=.5,0,.5 dt=.05 T=1.5 ; true",
+   "r10cmb-1-tn3": "mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_NEW_l2 wind=rub turn=0,.25,0 room=.25,.4 dt=.05 T=1.5 ; true",
+   "r10cmb-1-tn4": "mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_NEW_l3 wind=rub n=96 dt=.05 T=1.5 ; true",
+   "r10cmb-1-fn1": "mkdir -p out ; timeout 57m python cmbrun.py faces HARD tag=faces_H_NEW_l0 wind=rub dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_NEW_l1 wind=rub room=.5,.2 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_NEW_l2 wind=rub room=.25,.4 dt=.05 ; true",
+   "r10cmb-1-fn2": "mkdir -p out ; timeout 57m python cmbrun.py faces HARD tag=faces_H_NEW_l3 wind=rub g=.5 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_NEW_l4 wind=rub room=.4,-.3 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_NEW_l5 wind=rub sc=.005 room=-.25,.2 dt=.05 ; true",
+   "r10cmb-1-sF": "mkdir -p out ; timeout 57m python cmbrun.py strand FLAGSHIP tag=strand_F_NEW_l0 wind=rub dt=.05 ; timeout 57m python cmbrun.py disc-glide FLAGSHIP tag=disc-glide_F_NEW_l0 wind=rub dt=.05 ; timeout 57m python cmbrun.py box-glide HARD tag=box-glide_H_NEW_l0 wind=rub dt=.05 ; true",
+   "r10cmb-1-sH": "mkdir -p out ; timeout 57m python cmbrun.py strand HARD tag=strand_H_NEW_l0 wind=rub dt=.05 ; timeout 57m python cmbrun.py box-glide FLAGSHIP tag=box-glide_F_NEW_l0 wind=rub dt=.05 ; true"
+  },
+  "files": [
+   "cmb.py",
+   "cmbrun.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6a9792b1361d32c648d7ebf00b07908d09c84aa62ecb9b47aa2c9b17ad81809b",
+   "seat_commit": "7eb1220ea2ddd764cc36944b507e97e4754bcaff",
+   "committed": "2027-01-01T04:15:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
