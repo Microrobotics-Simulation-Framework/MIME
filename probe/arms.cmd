@@ -1,0 +1,2 @@
+r11rac-gnb-h	mkdir -p out ; timeout 3500 python run11.py f-three FLAGSHIP .05 out/new_f-three_FLAGSHIP_.05.json who=new limit=54 prog=new soft=newsoft ; timeout 3500 python run11.py f-strand FLAGSHIP .025 out/new_f-strand_FLAGSHIP_.025.json who=new limit=54 prog=new soft=newsoft
+r11rac-gnb-i	mkdir -p out ; timeout 3500 python run11.py f-corner FLAGSHIP .025 out/new_f-corner_FLAGSHIP_.025.json who=new limit=54 prog=new soft=newsoft ; timeout 3500 python run11.py f-boxes HARD .05 out/new_f-boxes_HARD_.05.json who=new limit=54 prog=new soft=newsoft
