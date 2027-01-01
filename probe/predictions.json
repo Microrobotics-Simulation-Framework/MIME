@@ -1,0 +1,66 @@
+{
+ "written": "2027-01-01T17:29:42+00:00, committed before the probe ran: diag probe r11lay-3a, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11lay",
+  "arms": {
+   "r11lay-3a-a": "mkdir -p out ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_frozen.json  ; python run.py scenes.json disc-spin FLAGSHIP 0.05 out/disc-spin_F_.05_frozen.json  ; python run.py scenes.json box-spin FLAGSHIP 0.05 out/box-spin_F_.05_frozen.json  ; python run.py scenes.json box-tour FLAGSHIP 0.05 out/box-tour_F_.05_frozen.json  ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_law1.json law=1 ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_law1_level.5.json law=1 level=.5 ; python run.py scenes.json disc-spin FLAGSHIP 0.05 out/disc-spin_F_.05_law1.json law=1 ; python run.py scenes.json disc-spin FLAGSHIP 0.05 out/disc-spin_F_.05_law1_level.5.json law=1 level=.5 ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_law1_cd.05.json law=1 cd=.05",
+   "r11lay-3a-b": "mkdir -p out ; python run.py scenes.json box-spin FLAGSHIP 0.05 out/box-spin_F_.05_law1.json law=1 ; python run.py scenes.json box-spin FLAGSHIP 0.05 out/box-spin_F_.05_law1_level.5.json law=1 level=.5",
+   "r11lay-3a-c": "mkdir -p out ; python run.py scenes.json box-tour FLAGSHIP 0.05 out/box-tour_F_.05_law1.json law=1 ; python run.py scenes.json box-tour FLAGSHIP 0.05 out/box-tour_F_.05_law1_level.5.json law=1 level=.5",
+   "r11lay-3a-d": "mkdir -p out ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_frozen.json  ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_law1.json law=1 ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_law1_wall1.json law=1 wall=1 ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_wall1.json wall=1",
+   "r11lay-3a-e": "mkdir -p out ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_law1_wall1_level.5.json law=1 wall=1 level=.5",
+   "r11lay-3a-f": "mkdir -p out ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_frozen.json  ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_law1.json law=1 ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_law1_cd.05.json law=1 cd=.05 ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_law1_L.75.json law=1 L=.75"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "907026f6944e97d920ae644c3a30ddd195e0ae5d6aa4b6088f3cd91153eb89db",
+   "seat_commit": "477382ccfbc4386fa1aaa5a66d86e8babd00ed39",
+   "committed": "2027-01-01T17:28:54+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
