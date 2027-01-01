@@ -1,0 +1,66 @@
+{
+ "written": "2027-01-01T02:43:16+00:00, committed before the probe ran: diag probe r10spd-s, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b2",
+  "arms": {
+   "r10spd-s-a": "for a in \"FLAGSHIP 1\" \"REST 1\" \"HARD 1\" \"FLAGSHIP .5\" ; do set -- $a ; python lab3.py out_box_$1_$2.json box-glide $1 $2 ; done",
+   "r10spd-s-b": "for a in \"FLAGSHIP 1\" \"FLAGSHIP .5\" ; do set -- $a ; python lab3.py out_faces_$1_$2.json faces $1 $2 ; done",
+   "r10spd-s-c": "for g in .1 .005 .001 ; do python lab3.py out_faces_gap$g.json faces FLAGSHIP 1 $g ; done ; for p in REST HARD ; do python lab3.py out_faces_${p}_1.json faces $p 1 ; done",
+   "r10spd-s-d": "for s in strand pair ; do for l in 1 .5 ; do python lab3.py out_${s}_FLAGSHIP_$l.json $s FLAGSHIP $l ; done ; done",
+   "r10spd-s-e": "for g in .08 .008 .00008 ; do python lab3.py out_pair_gap$g.json pair FLAGSHIP 1 $g ; done ; for p in REST HARD ; do python lab3.py out_pair_${p}_1.json pair $p 1 ; done",
+   "r10spd-s-f": "for g in .2 .02 .002 ; do python lab3.py out_floor_gap$g.json box-glide FLAGSHIP 1 $g ; done ; for l in 1 .5 ; do python lab3.py out_three_FLAGSHIP_$l.json three FLAGSHIP $l ; done"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "lab.py",
+   "lab2.py",
+   "lab3.py",
+   "scene10.py",
+   "scenes.json",
+   "squares.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "908f1a643736d656b6183e709c2204dcc5e8a4a82d6db68791a3de526c6ca67d",
+   "seat_commit": "b829a767e62ece51de2859703f68fe6f838d590b",
+   "committed": "2027-01-01T02:43:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
