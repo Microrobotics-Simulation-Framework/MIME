@@ -1,0 +1,2 @@
+r11lin-q5-a	mkdir -p out ; timeout 3540 python run11.py three HARD .05 out/plain_three_HARD_.05_0.json who=plain lie=0 limit=52 prog=plain ; timeout 3540 python run11.py strand FLAGSHIP .025 out/plain_strand_FLAGSHIP_.025_0.json who=plain lie=0 limit=52 prog=plain
+r11lin-q5-b	mkdir -p out ; timeout 3540 python run11.py meet-off FLAGSHIP .05 out/plain_meet-off_FLAGSHIP_.05_0.json who=plain lie=0 limit=52 prog=plain ; timeout 3540 python run11.py faces HARD .025 out/plain_faces_HARD_.025_0.json who=plain lie=0 limit=52 prog=plain
