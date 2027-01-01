@@ -1,0 +1,14 @@
+r10cmb-1-pn1
+r10cmb-1-pn2
+r10cmb-1-po
+r10cmb-1-pt1
+r10cmb-1-pt2
+r10cmb-1-pf
+r10cmb-1-tn1
+r10cmb-1-tn2
+r10cmb-1-tn3
+r10cmb-1-tn4
+r10cmb-1-fn1
+r10cmb-1-fn2
+r10cmb-1-sF
+r10cmb-1-sH
