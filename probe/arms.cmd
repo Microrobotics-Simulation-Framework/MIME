@@ -1,0 +1,3 @@
+r11lin-yq33-a	mkdir -p out ; timeout 3540 python run11.py meet-off FLAGSHIP .0083333333 out/plain_meet-off_FLAGSHIP_.0083333333_0.json who=plain lie=0 limit=52 prog=plain resume=plain_meet-off_FLAGSHIP_.0083333333_0.state
+r11lin-yq33-b	mkdir -p out ; timeout 3540 python run11.py pushed_FLAGSHIP FLAGSHIP .0083333333 out/plain_pushed_FLAGSHIP_FLAGSHIP_.0083333333_0.json who=plain lie=0 limit=52 prog=plain resume=plain_pushed_FLAGSHIP_FLAGSHIP_.0083333333_0.state
+r11lin-yq33-c	mkdir -p out ; timeout 3540 python run11.py pushed_HARD HARD .0083333333 out/plain_pushed_HARD_HARD_.0083333333_0.json who=plain lie=0 limit=52 prog=plain resume=plain_pushed_HARD_HARD_.0083333333_0.state
