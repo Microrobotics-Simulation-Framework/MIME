@@ -1,0 +1,4 @@
+r11lay-19-a	mkdir -p out ; python ripple.py out/rip_H_law1_cd.01_cl.25_wall1_H.125_V.6--.5-.3_gap.031_span.12_places61.json HARD .025 law=1 cd=.01 cl=.25 wall=1 H=.125 V=.6,-.5,.3 gap=.031 span=.12 places=61
+r11lay-19-b	mkdir -p out ; python ripple.py out/rip_H_law1_cd.01_cl.25_wall1_V.6--.5-.3_span.04.json HARD .025 law=1 cd=.01 cl=.25 wall=1 V=.6,-.5,.3 span=.04
+r11lay-19-c	mkdir -p out ; python ripple.py out/rip_F_H.25_V.6--.5-.3_gap.031_span.12_places61.json FLAGSHIP .025 H=.25 V=.6,-.5,.3 gap=.031 span=.12 places=61 ; python ripple.py out/rip_F_law1_cd.01_cl.25_V.6--.5-.3_gap.031_span.12_places61.json FLAGSHIP .025 law=1 cd=.01 cl=.25 V=.6,-.5,.3 gap=.031 span=.12 places=61
+r11lay-19-d	mkdir -p out ; python ripple.py out/rip_F_law1_cd.01_cl.25_wall1_V.6--.5-.3_gap.031_span.12_places61.json FLAGSHIP .025 law=1 cd=.01 cl=.25 wall=1 V=.6,-.5,.3 gap=.031 span=.12 places=61
