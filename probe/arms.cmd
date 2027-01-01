@@ -1,0 +1,11 @@
+r11lay-2-a	mkdir -p out ; python run.py scenes.json disc-glide HARD 0.05 out/disc-glide_H_.05_law1.json law=1 ; python run.py scenes.json disc-glide HARD 0.05 out/disc-glide_H_.05_law1_level.5.json law=1 level=.5 ; python run.py scenes.json disc-spin HARD 0.05 out/disc-spin_H_.05_law1.json law=1 ; python run.py scenes.json disc-spin HARD 0.05 out/disc-spin_H_.05_law1_level.5.json law=1 level=.5 ; python run.py scenes.json disc-glide HARD 0.05 out/disc-glide_H_.05_law1_cd.05.json law=1 cd=.05
+r11lay-2-b	mkdir -p out ; python run.py scenes.json box-spin HARD 0.05 out/box-spin_H_.05_law1.json law=1 ; python run.py scenes.json box-spin HARD 0.05 out/box-spin_H_.05_law1_level.5.json law=1 level=.5
+r11lay-2-c	mkdir -p out ; python run.py scenes.json box-tour HARD 0.05 out/box-tour_H_.05_law1.json law=1 ; python run.py scenes.json box-tour HARD 0.05 out/box-tour_H_.05_law1_level.5.json law=1 level=.5
+r11lay-2-d	mkdir -p out ; python run.py scenes.json tilt HARD 0.05 out/tilt_H_.05_law1.json law=1 ; python run.py scenes.json tilt HARD 0.05 out/tilt_H_.05_law1_wall1.json law=1 wall=1 ; python run.py scenes.json tilt HARD 0.05 out/tilt_H_.05_wall1.json wall=1
+r11lay-2-e	mkdir -p out ; python run.py scenes.json tilt HARD 0.05 out/tilt_H_.05_law1_wall1_level.5.json law=1 wall=1 level=.5
+r11lay-2-f	mkdir -p out ; python run.py scenes.json strand HARD 0.05 out/strand_H_.05_law1.json law=1 ; python run.py scenes.json strand HARD 0.05 out/strand_H_.05_law1_cd.05.json law=1 cd=.05 ; python run.py scenes.json strand HARD 0.05 out/strand_H_.05_law1_L.75.json law=1 L=.75
+r11lay-2-g	mkdir -p out ; python run.py scenes.json strand HARD 0.05 out/strand_H_.05_law1_level.5.json law=1 level=.5
+r11lay-2-h	mkdir -p out ; python run.py scenes.json corner HARD 0.05 out/corner_H_.05_law1.json law=1 ; python run.py scenes.json corner HARD 0.05 out/corner_H_.05_law1_wall1.json law=1 wall=1
+r11lay-2-i	mkdir -p out ; python run.py scenes.json corner HARD 0.05 out/corner_H_.05_law1_level.5.json law=1 level=.5
+r11lay-2-j	mkdir -p out ; python run.py scenes.json faces HARD 0.05 out/faces_H_.05_law1.json law=1
+r11lay-2-k	mkdir -p out ; python run.py scenes.json faces HARD 0.05 out/faces_H_.05_law1_level.5.json law=1 level=.5
