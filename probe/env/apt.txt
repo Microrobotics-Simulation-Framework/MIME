@@ -1,0 +1,5 @@
+libgl1
+libglu1-mesa
+libgomp1
+libx11-6
+libxmu6
