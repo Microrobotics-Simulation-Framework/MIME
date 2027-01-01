@@ -1,0 +1,68 @@
+{
+ "written": "2027-01-01T06:58:40+00:00, committed before the probe ran: diag probe r10cm2-1, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10cm2",
+  "arms": {
+   "r10cm2-s1": "python go.py pair:HARD:.05:new:built:.1 pair:HARD:.05:new:gap:.05"
+  },
+  "files": [
+   "bend.py",
+   "cut.py",
+   "form.py",
+   "go.py",
+   "march.py",
+   "matter.py",
+   "open_scenes.json",
+   "step.py",
+   "table.py",
+   "three.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1eb4592a2a7b5f30f3ccf3f8301e7065c95b6a8d77ee81f658602d3c97cfc69f",
+   "seat_commit": "bbad00e9790f448cc619968c30c582f10f4c22f6",
+   "committed": "2027-01-01T06:58:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
