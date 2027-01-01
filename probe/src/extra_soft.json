@@ -1,0 +1,123 @@
+{
+"common": {
+"units": "cell 1, water viscosity 1, water at rest at first, no slip on the walls and on the bodies, plane",
+"room": [
+8,
+6
+],
+"law": "G/2 * ((F00-F11)^2 + (F01+F10)^2), F = stretch from the rest shape; volume kept exactly; no viscosity inside; density inside = density of the water",
+"ramp": "r(t) = z*z*(3-2*z), z = min(t/.25, 1)",
+"drive": "push per area f_x/A, f_y/A and turning push per area T*(-(y-yc), x-xc)/I at every point of the body, (xc, yc) = its middle now, A area, I = sum of r^2. told = the body's mean speed (momentum/mass; turning: sum of (r cross u)/I) is this, and the push is what it takes; given = the push itself; free = no push",
+"points": "FLAGSHIP: density 100. HARD: density 1000, stiffness (and pushes) also times ten"
+},
+"scenes": {
+"NA_FLAGSHIP": {
+"density": 101.2,
+"G": 5510.0,
+"rest": {
+"kind": "disc",
+"R": 0.8
+},
+"middle": [
+3.65,
+0.8321000000000001
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"NA_HARD": {
+"density": 1012.0,
+"G": 55100.0,
+"rest": {
+"kind": "disc",
+"R": 0.8
+},
+"middle": [
+3.65,
+0.8321000000000001
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"NB_FLAGSHIP": {
+"density": 107.9,
+"G": 10135.0,
+"rest": {
+"kind": "disc",
+"R": 0.8
+},
+"middle": [
+3.65,
+0.8063
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"NB_HARD": {
+"density": 1079.0,
+"G": 101350.0,
+"rest": {
+"kind": "disc",
+"R": 0.8
+},
+"middle": [
+3.65,
+0.8063
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"NP_FLAGSHIP": {
+"density": 97.2,
+"G": 2460.0,
+"rest": {
+"kind": "disc",
+"R": 0.8
+},
+"middle": [
+4.0,
+0.8486
+],
+"drive": {
+"x": "told 0",
+"y": "given -122.0*r(t)",
+"turn": "told 0"
+},
+"T": 1.25
+},
+"NP_HARD": {
+"density": 972.0,
+"G": 24600.0,
+"rest": {
+"kind": "disc",
+"R": 0.8
+},
+"middle": [
+4.0,
+0.8486
+],
+"drive": {
+"x": "told 0",
+"y": "given -1220.0*r(t)",
+"turn": "told 0"
+},
+"T": 1.25
+}
+}
+}
