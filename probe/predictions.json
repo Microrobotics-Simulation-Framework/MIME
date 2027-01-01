@@ -1,0 +1,40 @@
+{
+ "written": "2027-01-01T02:17:36+00:00, committed before the probe ran: diag probe r10at3-14, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10at3-c0": "python -W ignore smarch.py '{\"gap\":0.2,\"K\":10,\"rho\":20,\"dt\":0.05,\"push\":[150,0,0,0,0,0],\"steps\":6,\"H\":0.9,\"L\":4,\"gr\":2.5,\"hm\":0.7,\"far\":1.9,\"eps\":1e-06}' out/r.json",
+   "r10at3-c1": "python -W ignore smarch.py '{\"gap\":0.2,\"K\":10,\"rho\":20,\"dt\":0.05,\"push\":[150,0,0,0,0,0],\"steps\":6,\"H\":0.9,\"L\":4,\"gr\":2.5,\"hm\":0.7,\"far\":1.9,\"eps\":1e-06,\"fixed\":1}' out/r.json"
+  },
+  "files": [
+   "at3.py",
+   "chol.py",
+   "march.py",
+   "smarch.py",
+   "soft.py",
+   "wf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dbe7d0d779175dee2488297cb6a416d363e4ca47cca300789cb177b2277b57ed",
+   "seat_commit": "6bb6073906591ba9aa02cdfd3bba391a7e102232",
+   "committed": "2027-01-01T02:17:32+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
