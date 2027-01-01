@@ -1,0 +1,76 @@
+{
+ "written": "2027-01-01T00:57:53+00:00, committed before the probe ran: diag probe r10jet-2, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10jet",
+  "arms": {
+   "r10jet-a-built": "python march.py open_scenes.json:pair --point HARD  --jet A --out out_built_A.json ; python march.py open_scenes.json:pair --point HARD  --jet A0 --out out_built_A0.json ; python march.py open_scenes.json:pair --point HARD  --jet flat --out out_built_flat.json",
+   "r10jet-a-t0245": "python march.py open_scenes.json:pair --point HARD --turn .0245 --jet A --out out_t0245_A.json ; python march.py open_scenes.json:pair --point HARD --turn .0245 --jet A0 --out out_t0245_A0.json ; python march.py open_scenes.json:pair --point HARD --turn .0245 --jet flat --out out_t0245_flat.json",
+   "r10jet-a-t05": "python march.py open_scenes.json:pair --point HARD --turn .05 --jet A --out out_t05_A.json ; python march.py open_scenes.json:pair --point HARD --turn .05 --jet A0 --out out_t05_A0.json ; python march.py open_scenes.json:pair --point HARD --turn .05 --jet flat --out out_t05_flat.json",
+   "r10jet-a-s96": "python march.py open_scenes.json:pair --point HARD --sides 96 --jet A --out out_s96_A.json ; python march.py open_scenes.json:pair --point HARD --sides 96 --jet A0 --out out_s96_A0.json ; python march.py open_scenes.json:pair --point HARD --sides 96 --jet flat --out out_s96_flat.json",
+   "r10jet-a-half": "python march.py open_scenes.json:pair --point HARD --dt .025 --jet A --out out_half_A.json ; python march.py open_scenes.json:pair --point HARD --dt .025 --jet A0 --out out_half_A0.json",
+   "r10jet-a-two": "python march.py open_scenes.json:pair --point HARD --rule two --jet A --out out_two_A.json ; python march.py open_scenes.json:pair --point HARD --rule two --jet A0 --out out_two_A0.json",
+   "r10jet-a-box": "python march.py open_scenes.json:box-glide  --jet A --out out_box_A.json ; python march.py open_scenes.json:box-glide  --jet A0 --out out_box_A0.json ; python march.py open_scenes.json:box-spin  --jet watch --out out_spin_watch.json ; python march.py open_scenes.json:box-spin  --jet A --out out_spin_A.json",
+   "r10jet-a-disc": "python march.py open_scenes.json:disc-glide --point HARD --jet A --out out_disc_A.json ; python march.py open_scenes.json:disc-glide --point HARD --jet A0 --out out_disc_A0.json ; python march.py open_scenes.json:disc-glide --point HARD --jet flat --out out_disc_flat.json ; python march.py open_scenes.json:pair  --jet A --out out_pairF_A.json ; python march.py open_scenes.json:pair  --jet A0 --out out_pairF_A0.json",
+   "r10jet-a-sa": "python march.py open_scenes.json:strand  --jet A --out out_strand0_A.json ; python march.py open_scenes.json:strand  --jet A0 --out out_strand0_A0.json",
+   "r10jet-a-sb": "python march.py open_scenes.json:strand --turn .196 --jet A --out out_strandT_A.json ; python march.py open_scenes.json:strand --turn .196 --jet A0 --out out_strandT_A0.json"
+  },
+  "files": [
+   "bend.py",
+   "cut.py",
+   "form.py",
+   "march.py",
+   "matter.py",
+   "open_scenes.json",
+   "open_soft.json",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a5852c1a70db9606419e06f3aa0460fe11fa3b6e2aabc173841e362d49742f0e",
+   "seat_commit": "9c94cbc30d869430220dfa130d3d26655a43e013",
+   "committed": "2027-01-01T00:57:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
