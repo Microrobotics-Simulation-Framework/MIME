@@ -1,0 +1,76 @@
+{
+ "written": "2027-01-01T21:51:50+00:00, committed before the probe ran: diag probe r11sis-12, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b2",
+  "arms": {
+   "r11sis-12-a": "python go.py D1:FLAGSHIP:.05:2 D1:HARD:.05:2 S1:FLAGSHIP:.05:2 S1:HARD:.05:2 disc-glide:FLAGSHIP:.05:2 disc-glide:HARD:.05:2 disc-spin:FLAGSHIP:.05:2 disc-spin:HARD:.05:2 strand:FLAGSHIP:.05:2 strand:HARD:.05:2",
+   "r11sis-12-b": "python go.py B1:FLAGSHIP:.05:2 B1:HARD:.05:2 W1:FLAGSHIP:.05:2 W1:HARD:.05:2 box-glide:FLAGSHIP:.05:2 box-glide:HARD:.05:2 box-spin:FLAGSHIP:.05:2 box-spin:HARD:.05:2 tilt:FLAGSHIP:.05:2 tilt:HARD:.05:2",
+   "r11sis-12-c": "python go.py C1:FLAGSHIP:.05:2 C1:HARD:.05:2 F1:FLAGSHIP:.05:2 F1:HARD:.05:2 T1:FLAGSHIP:.05:2 T1:HARD:.05:2 corner:FLAGSHIP:.05:2 corner:HARD:.05:2",
+   "r11sis-12-d": "python go.py F3:FLAGSHIP:.05:2 F3:HARD:.05:2 P1:FLAGSHIP:.05:2 P1:HARD:.05:2 pair:FLAGSHIP:.05:2 pair:HARD:.05:2 faces:FLAGSHIP:.05:2 faces:HARD:.05:2",
+   "r11sis-12-e": "python go.py three:FLAGSHIP:.05:2 three:HARD:.05:2 point-face:FLAGSHIP:.05:2 point-face:HARD:.05:2 box-tour:FLAGSHIP:.05:2 box-tour:HARD:.05:2"
+  },
+  "files": [
+   "count.py",
+   "film.py",
+   "form.py",
+   "go.py",
+   "grid.py",
+   "kern.py",
+   "outline.py",
+   "plain.py",
+   "run11.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "sis.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "096213df1e3e01186eb8ae30f60165473da995918f3e28fa14cbbc2108eaea7c",
+   "seat_commit": "13ae3f23a8c3ca90d6a85ada186bc2cbaebf0fa8",
+   "committed": "2027-01-01T21:51:00+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
