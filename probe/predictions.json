@@ -1,0 +1,63 @@
+{
+ "written": "2027-01-01T19:31:46+00:00, committed before the probe ran: diag probe r11rix-2a, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11rix",
+  "arms": {
+   "r11rix-2a-e": "mkdir -p out ; python rix.py out/box_H_cl12.json box HARD law=1 wall=1 cd=1 cl=12.5 places=32",
+   "r11rix-2a-l": "mkdir -p out ; python rix.py out/box_H_fro_8.json box HARD steps=8 ramp=.15 places=32",
+   "r11rix-2a-m": "mkdir -p out ; python rix.py out/box_H_fro_glide.json box HARD V=1,0,0 places=32 ; python rix.py out/box_H_law_glide.json box HARD V=1,0,0 places=16 law=1 wall=1 cd=.01 cl=.25"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "rix.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fc96c16978ef28939da4b76d67b7c14a0a540a2d066199afdf923c92868da663",
+   "seat_commit": "3b7539e057ae53ca798518942274111f3e6066b4",
+   "committed": "2027-01-01T19:30:43+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
