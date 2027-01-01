@@ -1,0 +1,2 @@
+r11lin-y2-a	mkdir -p out ; timeout 3540 python run11.py pushed_HARD HARD .0125 out/plain_pushed_HARD_HARD_.0125_0.json who=plain lie=0 limit=52 prog=plain resume=plain_pushed_HARD_HARD_.0125_0.state
+r11lin-y2-b	mkdir -p out ; timeout 3540 python run11.py glide_soft_G10000_FLAGSHIP FLAGSHIP .025 out/plain_glide_soft_G10000_FLAGSHIP_FLAGSHIP_.025_0.json who=plain lie=0 limit=52 prog=plain resume=plain_glide_soft_G10000_FLAGSHIP_FLAGSHIP_.025_0.state
