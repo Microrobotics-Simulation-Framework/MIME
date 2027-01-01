@@ -1,0 +1,4 @@
+spin
+slow
+layer
+disc
