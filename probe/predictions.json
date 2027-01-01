@@ -1,0 +1,62 @@
+{
+ "written": "2027-01-01T02:58:16+00:00, committed before the probe ran: diag probe r10spd-g, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b2",
+  "arms": {
+   "r10spd-g-a": "for a in \"box-glide FLAGSHIP 1\" \"box-glide HARD 1\" \"faces FLAGSHIP 1\" \"faces HARD 1\" ; do set -- $a ; python stage1.py out_$1_$2_$3.json $1 $2 $3 11 ; done",
+   "r10spd-g-b": "for a in \"pair FLAGSHIP 1\" \"pair HARD 1\" \"pair FLAGSHIP .5\" \"box-glide FLAGSHIP .5\" ; do set -- $a ; python stage1.py out_$1_$2_$3.json $1 $2 $3 11 ; done",
+   "r10spd-g-c": "python stage1.py out_faces_FLAGSHIP_.5.json faces FLAGSHIP .5 11 ; python stage1.py out_three_FLAGSHIP_1.json three FLAGSHIP 1 16"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "lab.py",
+   "lab2.py",
+   "scene10.py",
+   "scenes.json",
+   "stage1.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ae278c5b52ad9249cfb035daca00bc55cb0dc1e3493f14fa5b277e287c9132cc",
+   "seat_commit": "f12c1c7064d7191dc1354efd58b1da7d3b815668",
+   "committed": "2027-01-01T02:58:13+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
