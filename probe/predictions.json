@@ -1,0 +1,76 @@
+{
+ "written": "2027-01-01T03:03:47+00:00, committed before the probe ran: diag probe r10ju3-w2a, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bl2",
+  "arms": {
+   "r10ju3-w2a-gt1-h": "mkdir -p out ; python run.py fresh.json T1 HARD 0.05 out/G__T1__HARD__.25_0_0.json turn=.25,0,0 alarm=0 ; python run.py fresh.json T1 HARD 0.05 out/G__T1__HARD__0_.5_0.json turn=0,.5,0 alarm=0 ; python run.py fresh.json T1 HARD 0.05 out/G__T1__HARD__0_0_.5.json turn=0,0,.5 alarm=0 ; true",
+   "r10ju3-w2a-gp1-f": "mkdir -p out ; python run.py fresh.json P1 FLAGSHIP 0.05 out/G__P1__FLAGSHIP__.25_0.json turn=.25,0 alarm=0 ; python run.py fresh.json P1 FLAGSHIP 0.05 out/G__P1__FLAGSHIP__.5_0.json turn=.5,0 alarm=0 ; python run.py fresh.json P1 FLAGSHIP 0.05 out/G__P1__FLAGSHIP__0_.5.json turn=0,.5 alarm=0 ; true",
+   "r10ju3-w2a-gd1-h": "mkdir -p out ; python run.py fresh.json D1 HARD 0.05 out/G__D1__HARD__.25.json turn=.25 alarm=0 ; python run.py fresh.json D1 HARD 0.05 out/G__D1__HARD__.5.json turn=.5 alarm=0 ; true",
+   "r10ju3-w2a-gc1-h": "mkdir -p out ; python run.py fresh.json C1 HARD 0.05 out/G__C1__HARD__.25.json turn=.25 alarm=0 ; python run.py fresh.json C1 HARD 0.05 out/G__C1__HARD__.5.json turn=.5 alarm=0 ; true"
+  },
+  "files": [
+   "form.py",
+   "fresh.json",
+   "fresh_soft.json",
+   "grid.py",
+   "jump3.py",
+   "kern.py",
+   "probe.py",
+   "pts_C1.json",
+   "pts_F1.json",
+   "pts_P1.json",
+   "pts_S1.json",
+   "run.py",
+   "scene10.py",
+   "scenes_mu.json",
+   "scenes_open.json",
+   "soft.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "OMP_NUM_THREADS=4",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "9017c4da822d90cfe601894db865c760ca973a6986bdc597b834f07ed823f504",
+   "seat_commit": "d16326364c486c8dd5fad48694d173b05489a5d3",
+   "committed": "2027-01-01T01:40:27+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
