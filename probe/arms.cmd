@@ -1,0 +1,1 @@
+r11rad-race10-c	mkdir -p out ; timeout 3500 python run11.py glide_soft_G10000_FLAGSHIP FLAGSHIP .0125 out/rad_glide_soft_G10000_FLAGSHIP_FLAGSHIP_.0125_0.json who=rad lie=0 limit=55 prog=rad soft=rsoft resume=gF0125.state
