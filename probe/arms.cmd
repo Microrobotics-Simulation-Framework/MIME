@@ -1,0 +1,3 @@
+r10ju3-x3a-yf1-f	mkdir -p out ; python ref.py F1 FLAGSHIP mode=back dt=.05 order=1 ; python ref.py F1 FLAGSHIP mode=back dt=.05 order=2 ; python ref.py F1 FLAGSHIP mode=back dt=.025 order=1 ; python ref.py F1 FLAGSHIP mode=back dt=.025 order=2 ; true
+r10ju3-x3a-yf3-f	mkdir -p out ; python ref.py F3 FLAGSHIP mode=back dt=.05 order=1 ; python ref.py F3 FLAGSHIP mode=back dt=.05 order=2 ; python ref.py F3 FLAGSHIP mode=back dt=.025 order=1 ; python ref.py F3 FLAGSHIP mode=back dt=.025 order=2 ; true
+r10ju3-x3a-yp1-f	mkdir -p out ; python ref.py P1 FLAGSHIP mode=back dt=.05 order=1 ; python ref.py P1 FLAGSHIP mode=back dt=.05 order=2 ; python ref.py P1 FLAGSHIP mode=back dt=.025 order=1 ; python ref.py P1 FLAGSHIP mode=back dt=.025 order=2 ; true
