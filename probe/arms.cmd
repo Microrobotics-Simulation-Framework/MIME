@@ -1,0 +1,3 @@
+r10ju3-q9a-gs1-f	mkdir -p out ; python run.py fresh.json S1 FLAGSHIP 0.05 out/G__S1__FLAGSHIP__.25_0.json turn=.25,0 alarm=0 ; python run.py fresh.json S1 FLAGSHIP 0.05 out/G__S1__FLAGSHIP__.5_0.json turn=.5,0 alarm=0 ; python run.py fresh.json S1 FLAGSHIP 0.05 out/G__S1__FLAGSHIP__0_.5.json turn=0,.5 alarm=0 ; true
+r10ju3-q9a-gc1-f	mkdir -p out ; python run.py fresh.json C1 FLAGSHIP 0.05 out/G__C1__FLAGSHIP__.25.json turn=.25 alarm=0 ; python run.py fresh.json C1 FLAGSHIP 0.05 out/G__C1__FLAGSHIP__.5.json turn=.5 alarm=0 ; true
+r10ju3-q9a-js1-fd-0	mkdir -p out ; python jump3.py fresh.json S1 FLAGSHIP 0.05 out/J__S1__FLAGSHIP__.5__0.json march=6,12 level=.5 lines=0-5 ; true
