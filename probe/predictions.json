@@ -1,0 +1,63 @@
+{
+ "written": "2027-01-01T03:01:45+00:00, committed before the probe ran: diag probe r10spd-h, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b2",
+  "arms": {
+   "r10spd-h-a": "python fast.py out_meet_F.json meet FLAGSHIP .05 20 old,quiet+share+d6,quiet+share+d4",
+   "r10spd-h-b": "python places.py out_pl_faces.json faces FLAGSHIP 8 24 ; python places.py out_pl_box.json box-glide FLAGSHIP 10 24",
+   "r10spd-h-c": "python places.py out_pl_pair.json pair FLAGSHIP 9 24 ; python places.py out_pl_three.json three FLAGSHIP 18 20"
+  },
+  "files": [
+   "fast.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "places.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ea381b431c103ca457dad0224475a5cbea4546a8c5a2d8f469d24f8d48459a2b",
+   "seat_commit": "47e9ee4c901e8303726636a69fb926fe2794bb94",
+   "committed": "2027-01-01T03:01:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
