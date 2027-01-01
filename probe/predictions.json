@@ -1,0 +1,71 @@
+{
+ "written": "2027-01-01T19:43:12+00:00, committed before the probe ran: diag probe r11skm-12, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11skm-12-a": "python slide.py sink.json box-sink FLAGSHIP 0.025 out/sink_box-sink_F_1.json const=1 k=2 n_places=61 by=.002 level=1 ; python slide.py sink.json box-sink HARD 0.025 out/sink_box-sink_H_1.json const=1 k=2 n_places=61 by=.002 level=1 ; python slide.py sink.json half-sink FLAGSHIP 0.025 out/sink_half-sink_F_1.json const=1 k=2 n_places=61 by=.002 level=1 ; python slide.py sink.json half-sink HARD 0.025 out/sink_half-sink_H_1.json const=1 k=2 n_places=61 by=.002 level=1 ; python slide.py sink.json rbox-sink FLAGSHIP 0.025 out/sink_rbox-sink_F_1.json const=1 k=2 n_places=61 by=.002 level=1 ; python slide.py sink.json rbox-sink HARD 0.025 out/sink_rbox-sink_H_1.json const=1 k=2 n_places=61 by=.002 level=1",
+   "r11skm-12-b": "python slide.py sink.json box-sink HARD 0.025 out/sink_box-sink_H_1_s1.0015_sc.0015_cols1.json const=1 k=2 n_places=61 by=.002 level=1 s1=.0015 sc=.0015 cols=1 ; python slide.py sink.json box-sink FLAGSHIP 0.025 out/sink_box-sink_F_1_s1.0015_sc.0015_cols1.json const=1 k=2 n_places=61 by=.002 level=1 s1=.0015 sc=.0015 cols=1 ; python slide.py sink.json half-sink HARD 0.025 out/sink_half-sink_H_1_s1.0015_sc.0015_cols1.json const=1 k=2 n_places=61 by=.002 level=1 s1=.0015 sc=.0015 cols=1 ; python slide.py sink.json half-sink FLAGSHIP 0.025 out/sink_half-sink_F_1_s1.0015_sc.0015_cols1.json const=1 k=2 n_places=61 by=.002 level=1 s1=.0015 sc=.0015 cols=1 ; python slide.py sink.json rbox-sink HARD 0.025 out/sink_rbox-sink_H_1_s1.0015_sc.0015_cols1.json const=1 k=2 n_places=61 by=.002 level=1 s1=.0015 sc=.0015 cols=1 ; python slide.py sink.json rbox-sink FLAGSHIP 0.025 out/sink_rbox-sink_F_1_s1.0015_sc.0015_cols1.json const=1 k=2 n_places=61 by=.002 level=1 s1=.0015 sc=.0015 cols=1",
+   "r11skm-12-c": "python slide.py sink.json box-sink HARD 0.025 out/sink_box-sink_H_0.5.json const=1 k=2 n_places=61 by=.002 level=0.5 ; python slide.py sink.json half-sink HARD 0.025 out/sink_half-sink_H_0.5.json const=1 k=2 n_places=61 by=.002 level=0.5"
+  },
+  "files": [
+   "chk.py",
+   "cutin.py",
+   "form.py",
+   "free.json",
+   "grid.py",
+   "kern.py",
+   "mixed.json",
+   "mkrest.py",
+   "outline.py",
+   "probe.py",
+   "rest.py",
+   "rest_ref.json",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "sink.json",
+   "slide.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6f1f0c03e6208feb6c809c02f016f278ae232100dc0bd1659de0f64b3b28845a",
+   "seat_commit": "deca6bab5a204f8bbf4b50bec7313ab6bf1c4119",
+   "committed": "2027-01-01T19:35:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
