@@ -1,0 +1,1 @@
+r11c3d-x1	python -W ignore c3d.py '{"lat": [0.12, 0.45], "dep": [0.04, 0.15, 0.5], "n": 6, "nd": 3, "hr": 0.5, "c": 0.5, "mir": [0, 1], "ax": 0, "cen": [-0.4375, 0, 1.3], "rho": 1000, "dt": 0.025, "steps": 40, "eps": 1e-09, "thin": [0, 0.04, 0.15], "minutes": 52, "resume": "st/along_HARD_0.025_G2.npz", "out": "along_HARD_0.025_G2"}'
