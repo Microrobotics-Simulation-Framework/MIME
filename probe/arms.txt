@@ -1,0 +1,6 @@
+r10ast-2-thrH
+r10ast-2-thrF
+r10ast-2-facF
+r10ast-2-facH
+r10ast-2-str
+r10ast-2-cor
