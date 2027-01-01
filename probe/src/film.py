@@ -1,0 +1,50 @@
+"""film.py: the closed film law between round bodies and flat walls, plane flow, viscosity 1: resistance table R (3n x 3n) by the bodies' speeds (vx, vy, turn), through-flow constant minimised away.
+friction = q' R q; force put into the fluid by the bodies = R q. All calls take many places at once (first index). swing: mean of R along the way less R at its end"""
+import numpy as np
+GX, GW = np.polynomial.legendre.leggauss(40)
+def table(g, R1, R2, n):
+    """gaps g (m,), directions n (m, 2) from body 1 to body 2 -> (m, 6, 6). R2 = inf: a flat wall (its columns are dropped by the caller)"""
+    m = len(g); t = np.stack([n[:, 1], -n[:, 0]], 1); Rm = min(R1, R2); Re = R1 if np.isinf(R2) else R1 * R2 / (R1 + R2); a = np.sqrt(2 * Re * g)[:, None]; f = np.arctan(Rm / a); p = GX * f; x = a * np.tan(p); w = GW * f * a / np.cos(p)**2
+    s1 = np.sqrt(np.maximum(R1**2 - x * x, 0)); k1 = x * x / (R1 + s1); z, o = 0 * x, 1 + 0 * x
+    if np.isinf(R2): y2, k2 = z, z
+    else: s2 = np.sqrt(np.maximum(R2**2 - x * x, 0)); y2, k2 = -s2, x * x / (R2 + s2)
+    h = (g[:, None] + k1 + k2)[..., None]; psi = lambda y: np.stack([y, -x, -(x * x + y * y) / 2], 2); spd = lambda y: np.stack([o, z, -y], 2)      # speeds (along t, along n, turn), each from its own centre
+    A1, A2 = spd(s1), spd(y2); c = lambda a, b: np.concatenate([a, b], 2); D = c(-psi(s1), psi(y2)) - h * c(A1, A2) / 2; e = 12 * w / h[..., 0]**3; D = D - (np.einsum('mx,mxi->mi', e, D) / e.sum(1)[:, None])[:, None]
+    S = c(-A1, A2); S[..., [2, 5]] += h / 2; K = np.einsum('mxi,mx,mxj->mij', D, e, D, optimize=True) + np.einsum('mxi,mx,mxj->mij', S, w / h[..., 0], S, optimize=True)      # shear less the turning both share: a pair turning as one feels nothing
+    T = np.zeros((m, 6, 6)); T[:, 0, :2] = T[:, 3, 3:5] = t; T[:, 1, :2] = T[:, 4, 3:5] = n; T[:, 2, 2] = T[:, 5, 5] = 1; return np.swapaxes(T, 1, 2) @ K @ T
+def pair(c1, R1, c2, R2): r = c2[..., :2] - c1[..., :2]; d = np.sqrt((r * r).sum(-1)); return table(d - R1 - R2, R1, R2, r / d[:, None])
+class Law:
+    def __init__(s, R, L, walls=True): s.R, s.L, s.n, s.walls = list(R), L, len(R), walls
+    def gaps(s, C):
+        C = np.asarray(C, float).reshape(-1, s.n, 3); g = [np.hypot(*(C[:, i] - C[:, j])[:, :2].T) - s.R[i] - s.R[j] for i in range(s.n) for j in range(i)]
+        return np.stack(g + [v for i in range(s.n) for v in (C[:, i, 0] - s.R[i], s.L[0] - C[:, i, 0] - s.R[i], C[:, i, 1] - s.R[i], s.L[1] - C[:, i, 1] - s.R[i])], 1)
+    def __call__(s, C):
+        C = np.asarray(C, float); one = C.ndim == 1 or C.shape == (s.n, 3); C = C.reshape(-1, s.n, 3); m = len(C); A = np.zeros((m, 3 * s.n, 3 * s.n))
+        for i in range(s.n):
+            for j in range(i): k = np.r_[3 * j:3 * j + 3, 3 * i:3 * i + 3]; A[np.ix_(range(m), k, k)] += pair(C[:, j], s.R[j], C[:, i], s.R[i])
+            for u, e in (((-1., 0), 0), ((1., 0), s.L[0]), ((0, -1.), 0), ((0, 1.), s.L[1])) if s.walls else ():
+                u = np.array(u); k = np.r_[3 * i:3 * i + 3]; A[np.ix_(range(m), k, k)] += table(e - C[:, i, :2] @ u - s.R[i], s.R[i], np.inf, np.tile(u, (m, 1)))[:, :3, :3]
+        return A[0] if one else A
+def places(n=None):
+    """n Gauss places, or (none) many, crowded to both ends"""
+    if n: x, w = np.polynomial.legendre.leggauss(n); return (x + 1) / 2, w / 2
+    b = np.r_[0, 2.**-np.arange(8, 0, -1)]; b = np.r_[b, 1 - b[-2::-1]]; x, w = np.polynomial.legendre.leggauss(6); return np.concatenate([a + (c - a) * (x + 1) / 2 for a, c in zip(b[:-1], b[1:])]), np.concatenate([(c - a) * w / 2 for a, c in zip(b[:-1], b[1:])])
+def swing(R, C0, C1, P=None):
+    """mean of R over the straight way C0 -> C1 less R(C1); places may be None (many)"""
+    u, w = P or places(); C0, C1 = np.asarray(C0, float), np.asarray(C1, float); return np.einsum('m,mij->ij', w, R(C0[None] + u.reshape(-1, *[1] * C0.ndim) * (C1 - C0)[None])) - R(C1)
+GS, WS = np.polynomial.legendre.leggauss(24); GS, WS = (GS + 1) / 2, WS / 2
+def pairway(g0, g1, R1, R2, n):
+    """mean of the table while the gap runs evenly from g0 to g1; n: the mean direction (not a unit vector)"""
+    L = np.log(g1 / g0); g = g0 * np.exp(L * GS); w = WS * np.exp(L * GS) * (L / np.expm1(L) if abs(L) > 1e-12 else 1.); return np.einsum('m,mij->ij', w, table(g, R1, R2, np.tile(n, (len(g), 1))))
+def swg(R, C0, C1, fault=None):
+    """the same difference by pairs: every pair's gap runs evenly from start to end, its direction is the mean one: n . way = g1 - g0 exactly"""
+    C0, C1 = np.asarray(C0, float), np.asarray(C1, float); A = np.zeros((3 * R.n, 3 * R.n))
+    for i in range(R.n):
+        for j in range(i):
+            r0, r1 = (C[i, :2] - C[j, :2] for C in (C0, C1)); d0, d1 = np.hypot(*r0), np.hypot(*r1); s = R.R[i] + R.R[j]; k = np.r_[3 * j:3 * j + 3, 3 * i:3 * i + 3]; A[np.ix_(k, k)] += pairway(d0 - s, d1 - s, R.R[j], R.R[i], r1 / d1 if fault == 'end' else (r0 + r1) / (d0 + d1))
+        for u, e in (((-1., 0), 0), ((1., 0), R.L[0]), ((0, -1.), 0), ((0, 1.), R.L[1])) if R.walls else (): u = np.array(u); k = np.r_[3 * i:3 * i + 3]; A[np.ix_(k, k)] += pairway(e - C0[i, :2] @ u - R.R[i], e - C1[i, :2] @ u - R.R[i], R.R[i], np.inf, u)[:3, :3]
+    return A - R(C1)
+if __name__ == '__main__':                      # checks: known powers; a pair that travels or turns as one body feels nothing; symmetric
+    for g in (1e-2, 1e-4): R = table(np.array([g]), 1., np.inf, np.array([[0, -1.]]))[0]; print(g, 'press', R[1, 1] / (12 * 2**1.5 * np.pi / 8 * g**-1.5), 'slide', R[0, 0] * g**.5 / (2**.5 * np.pi), 'slide by turning', R[0, 2] * g**.5)
+    c = np.array([[[0, 0, 0], [1., 1.1, 0]]]); L2 = pair(c[:, 0], .8, c[:, 1], .68)[0]; q = np.array([.3, .7, 0, .3, .7, 0]); r = np.array([0, 0, 1, -1.1, 1., 1]); print('travel', q @ L2 @ q, 'as one', r @ L2 @ r, 'largest', L2.max(), abs(L2 - L2.T).max())
+    L = Law([.8, .68], (4, 4)); a = np.array([[1.2, 1.2, 0], [2.4, 2.4, 0]]); b = a + [[1e-3, 0, 0], [-.1, -.1, .1]]; print('two ways of the mean, head on', abs(swg(L, a, b) - swing(L, a, b)).max(), abs(swing(L, a, b)).max(), 'gaps', L.gaps(a).min(), L.gaps(b).min())
