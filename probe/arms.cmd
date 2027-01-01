@@ -1,0 +1,1 @@
+r10ju3-v2b-gs1-h	mkdir -p out ; python run.py fresh.json S1 HARD 0.05 out/G__S1__HARD__.25_0.json turn=.25,0 alarm=0 ; python run.py fresh.json S1 HARD 0.05 out/G__S1__HARD__.5_0.json turn=.5,0 alarm=0 ; python run.py fresh.json S1 HARD 0.05 out/G__S1__HARD__0_.5.json turn=0,.5 alarm=0 ; true
