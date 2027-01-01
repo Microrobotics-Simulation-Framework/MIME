@@ -1,0 +1,22 @@
+[
+ {
+  "path": "fresh.json",
+  "sha256_local": "7d91998151dea6c2080129bb25ef2f38a7a7f316d731e09b5ea6d04f1c9a5f6d",
+  "sha256_copied": "7d91998151dea6c2080129bb25ef2f38a7a7f316d731e09b5ea6d04f1c9a5f6d"
+ },
+ {
+  "path": "fresh_soft.json",
+  "sha256_local": "ca191ec36601e079ea699077f7c57fec9ca53216b7d62b19b7ee041c57fce557",
+  "sha256_copied": "ca191ec36601e079ea699077f7c57fec9ca53216b7d62b19b7ee041c57fce557"
+ },
+ {
+  "path": "own.py",
+  "sha256_local": "d9e535b2e0339379c5f223c26141c7e88772d2fca23d1117b1103447c163f95d",
+  "sha256_copied": "d9e535b2e0339379c5f223c26141c7e88772d2fca23d1117b1103447c163f95d"
+ },
+ {
+  "path": "scene10.py",
+  "sha256_local": "d4717e662ec8f1af46efd8fce0cb6bbefdb56e8591640c614c55640e14de306b",
+  "sha256_copied": "d4717e662ec8f1af46efd8fce0cb6bbefdb56e8591640c614c55640e14de306b"
+ }
+]
