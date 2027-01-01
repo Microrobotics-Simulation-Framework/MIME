@@ -1,0 +1,71 @@
+{
+ "written": "2027-01-01T17:43:45+00:00, committed before the probe ran: diag probe r11skm-3, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11skm-3-a": "python slide.py scenes.json box-glide FLAGSHIP 0.025 out/slide_box-glide_F_1.json level=1 ; python slide.py scenes.json box-glide HARD 0.025 out/slide_box-glide_H_1.json level=1 ; python slide.py scenes.json disc-glide FLAGSHIP 0.025 out/slide_disc-glide_F_1.json level=1 ; python slide.py scenes.json disc-glide HARD 0.025 out/slide_disc-glide_H_1.json level=1 ; python slide.py mixed.json half-glide FLAGSHIP 0.025 out/slide_half-glide_F_1.json level=1 ; python slide.py mixed.json half-glide HARD 0.025 out/slide_half-glide_H_1.json level=1 ; python slide.py mixed.json bullet-wall FLAGSHIP 0.025 out/slide_bullet-wall_F_1.json level=1 ; python slide.py mixed.json bullet-wall HARD 0.025 out/slide_bullet-wall_H_1.json level=1 ; python slide.py mixed.json rbox-glide FLAGSHIP 0.025 out/slide_rbox-glide_F_1.json level=1 ; python slide.py mixed.json rbox-glide HARD 0.025 out/slide_rbox-glide_H_1.json level=1",
+   "r11skm-3-b": "python slide.py scenes.json box-glide FLAGSHIP 0.025 out/slide_box-glide_F_0.5.json level=0.5 ; python slide.py mixed.json half-glide FLAGSHIP 0.025 out/slide_half-glide_F_0.5.json level=0.5",
+   "r11skm-3-c": "python slide.py scenes.json box-glide HARD 0.025 out/slide_box-glide_H_0.5.json level=0.5 ; python slide.py mixed.json half-glide HARD 0.025 out/slide_half-glide_H_0.5.json level=0.5",
+   "r11skm-3-d": "python probe.py mixed.json half-disc FLAGSHIP 0.025 out/jump_half-disc_F_1.json march=22 level=1 places=21 slope=0 next=3 span=.1 ; python probe.py mixed.json half-disc HARD 0.025 out/jump_half-disc_H_1.json march=22 level=1 places=21 slope=0 next=3 span=.1 ; python probe.py mixed.json bullet-disc FLAGSHIP 0.025 out/jump_bullet-disc_F_1.json march=26 level=1 places=21 slope=0 next=3 span=.1 ; python probe.py mixed.json bullet-disc HARD 0.025 out/jump_bullet-disc_H_1.json march=26 level=1 places=21 slope=0 next=3 span=.1 ; python probe.py mixed.json half-disc FLAGSHIP 0.025 out/jump_planted.json march=22 places=21 slope=0 next=3 span=.1 plant=1e-4",
+   "r11skm-3-e": "python probe.py mixed.json half-disc FLAGSHIP 0.025 out/jump_half-disc_F_0.5.json march=22 level=0.5 places=21 slope=0 next=3 span=.1",
+   "r11skm-3-f": "python probe.py mixed.json half-disc HARD 0.025 out/jump_half-disc_H_0.5.json march=22 level=0.5 places=21 slope=0 next=3 span=.1"
+  },
+  "files": [
+   "chk.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "mixed.json",
+   "mkrest.py",
+   "outline.py",
+   "probe.py",
+   "rest.py",
+   "rest_ref.json",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "slide.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "47a6ba782626f1b90252b4055a20fc55e842e6384ea3ce964bb0fe9930263402",
+   "seat_commit": "6baec8b12a50ad9150175077b68499b2f508784f",
+   "committed": "2027-01-01T17:38:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
