@@ -1,0 +1,57 @@
+[
+ {
+  "path": "form.py",
+  "sha256_local": "7c05ae3be04988637e2250bccc9a83254ed05dc283f16475ca83208fde1b6022",
+  "sha256_copied": "7c05ae3be04988637e2250bccc9a83254ed05dc283f16475ca83208fde1b6022"
+ },
+ {
+  "path": "free.json",
+  "sha256_local": "deb877051b3828143343bf12cfce94db8d161e24a868067e9285a4590dfb70e6",
+  "sha256_copied": "deb877051b3828143343bf12cfce94db8d161e24a868067e9285a4590dfb70e6"
+ },
+ {
+  "path": "grid.py",
+  "sha256_local": "bdc37c5f78753e35a8cb31a453402118ce847f72fd7dd9b6f8e237e91ceb1169",
+  "sha256_copied": "bdc37c5f78753e35a8cb31a453402118ce847f72fd7dd9b6f8e237e91ceb1169"
+ },
+ {
+  "path": "kern.py",
+  "sha256_local": "5ea3a0a473402e84f74d1fb8ee9b11d0119e5da99543c25cc6f74e975d2958be",
+  "sha256_copied": "5ea3a0a473402e84f74d1fb8ee9b11d0119e5da99543c25cc6f74e975d2958be"
+ },
+ {
+  "path": "mixed.json",
+  "sha256_local": "f24c9d27bbd85dcd40af6fc2c0bc751b4e964c3025c96f5bafc01040857d6da6",
+  "sha256_copied": "f24c9d27bbd85dcd40af6fc2c0bc751b4e964c3025c96f5bafc01040857d6da6"
+ },
+ {
+  "path": "outline.py",
+  "sha256_local": "0c58b63d09eb3d9497bd33a8ddcb43a7268f256c127bc112fb2d3e861fb46a61",
+  "sha256_copied": "0c58b63d09eb3d9497bd33a8ddcb43a7268f256c127bc112fb2d3e861fb46a61"
+ },
+ {
+  "path": "scene10.py",
+  "sha256_local": "65a04ee96253719c478f86894c70173207373f3aa286d9064de7097f2c974679",
+  "sha256_copied": "65a04ee96253719c478f86894c70173207373f3aa286d9064de7097f2c974679"
+ },
+ {
+  "path": "scenes.json",
+  "sha256_local": "999b499298b8d8ae61af43f7f01d43ed5c172521c7262134d34d2ed377d24fd7",
+  "sha256_copied": "999b499298b8d8ae61af43f7f01d43ed5c172521c7262134d34d2ed377d24fd7"
+ },
+ {
+  "path": "soft_scenes.json",
+  "sha256_local": "c42964499ca6ff91f2d351085f7a3aaea941bfe725e7fe3ced264fa2168e7e19",
+  "sha256_copied": "c42964499ca6ff91f2d351085f7a3aaea941bfe725e7fe3ced264fa2168e7e19"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "7b2af05c18612745bae0c69a01262e497cdaa4cfafa9b506b709514dfe795b5b",
+  "sha256_copied": "7b2af05c18612745bae0c69a01262e497cdaa4cfafa9b506b709514dfe795b5b"
+ },
+ {
+  "path": "today.py",
+  "sha256_local": "933f93e2a6ff34bb3d0f0bf2f050ae4fe6fd0af81fa800adb28d84764f20cb68",
+  "sha256_copied": "933f93e2a6ff34bb3d0f0bf2f050ae4fe6fd0af81fa800adb28d84764f20cb68"
+ }
+]
