@@ -1,0 +1,81 @@
+{
+ "written": "2027-01-01T16:44:51+00:00, committed before the probe ran: diag probe r11new-1, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "prog",
+  "arms": {
+   "a": "mkdir -p out ; timeout 3500 python run11.py strand HARD .05 out/strand_H_a0.json who=new prog=new soft=newsoft limit=55 ahead=0 ; true",
+   "b": "mkdir -p out ; timeout 3500 python run11.py strand HARD .05 out/strand_H_a1.json who=new prog=new soft=newsoft limit=55  ; true",
+   "c": "mkdir -p out ; timeout 3500 python run11.py strand HARD .05 out/strand_H_a0_cells.json who=new prog=new soft=newsoft limit=55 ahead=0 level=.5 steps=16 ; true",
+   "d": "mkdir -p out ; timeout 3500 python run11.py disc-glide HARD .05 out/disc_H_a1.json who=new prog=new soft=newsoft limit=55  ; timeout 3500 python run11.py disc-glide HARD .05 out/disc_H_a0.json who=new prog=new soft=newsoft limit=55 ahead=0 ; true",
+   "e": "mkdir -p out ; timeout 3500 python run11.py pair HARD .05 out/pair_H_a1_l0.json who=new prog=new soft=newsoft limit=55 lie=0 ; timeout 3500 python run11.py pair HARD .05 out/pair_H_a1_l1.json who=new prog=new soft=newsoft limit=55 lie=1 ; true",
+   "f": "mkdir -p out ; timeout 3500 python run11.py pair HARD .05 out/pair_H_a1_l3.json who=new prog=new soft=newsoft limit=55 lie=3 ; true",
+   "g": "mkdir -p out ; timeout 3500 python run11.py pair HARD .05 out/pair_H_a1_l4.json who=new prog=new soft=newsoft limit=55 lie=4 ; timeout 3500 python run11.py pair HARD .05 out/pair_H_a1_l2.json who=new prog=new soft=newsoft limit=55 lie=2 ; true",
+   "h": "mkdir -p out ; timeout 3500 python run11.py corner HARD .05 out/corner_H_a1.json who=new prog=new soft=newsoft limit=55  ; true",
+   "i": "mkdir -p out ; timeout 3500 python run11.py stop-in FLAGSHIP .05 out/stopin_F.json who=new prog=new soft=newsoft limit=55  ; timeout 3500 python run11.py stop-on FLAGSHIP .05 out/stopon_F.json who=new prog=new soft=newsoft limit=55  ; true",
+   "j": "mkdir -p out ; timeout 3500 python run11.py glide_soft_G10000_FLAGSHIP FLAGSHIP .05 out/gli_F.json who=new prog=new soft=newsoft limit=55  ; true",
+   "k": "mkdir -p out ; timeout 3500 python run11.py pair HARD .05 out/pair_H_line_l3.json who=new prog=new soft=newsoft limit=55 lie=3 wind=line mean=0 ; true",
+   "l": "mkdir -p out ; timeout 3500 python run11.py strand FLAGSHIP .05 out/strand_F_a1.json who=new prog=new soft=newsoft limit=55  ; true"
+  },
+  "files": [
+   "count.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "new.py",
+   "newsoft.py",
+   "run11.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "59b49627311ff64dd5c2564d42d513ea1e1294d0a00ade0ae3efcb77b9a424b5",
+   "seat_commit": "a75504c0c30253f8a1a2307d94b0272a0757f8d0",
+   "committed": "2027-01-01T16:44:48+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
