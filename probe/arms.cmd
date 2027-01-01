@@ -1,0 +1,10 @@
+r11b3d-aC	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz"}' out/r.json
+r11b3d-aM	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22]}' out/r.json
+r11b3d-aF	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"n":4,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz"}' out/r.json
+r11b3d-aC2	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.025,"steps":40,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz"}' out/r.json
+r11b3d-tC	python -W ignore m3.py '{"scene":"to","rho":100,"dt":0.05,"steps":20,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz"}' out/r.json
+r11b3d-tM	python -W ignore m3.py '{"scene":"to","rho":100,"dt":0.05,"steps":20,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22]}' out/r.json
+r11b3d-pC	python -W ignore m3.py '{"scene":"pass","rho":100,"dt":0.05,"steps":20,"n":2,"lay":[0.2],"H":0.6,"zw":[],"far":5,"wall":3300,"keep":"out/state.npz"}' out/r.json
+r11b3d-fp1	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","passes":1}' out/r.json
+r11b3d-fsk	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":8,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","fault":"skew"}' out/r.json
+r11b3d-fmu	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","mu":1.01}' out/r.json
