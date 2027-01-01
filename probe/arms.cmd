@@ -1,0 +1,5 @@
+r10ju3-x6a-f3-h	mkdir -p out ; python run.py fresh.json F3 HARD 0.05 out/F3__HARD__dt.05__plain.json   ; python run.py fresh.json F3 HARD 0.05 out/F3__HARD__dt.05__two.json two=1  ; python run.py fresh.json F3 HARD 0.025 out/F3__HARD__dt.025__plain.json   ; python run.py fresh.json F3 HARD 0.025 out/F3__HARD__dt.025__two.json two=1  ; true
+r10ju3-x6a-r1-h	mkdir -p out ; python run.py fresh.json R1 HARD 0.05 out/R1__HARD__dt.05__plain.json   ; python run.py fresh.json R1 HARD 0.025 out/R1__HARD__dt.025__plain.json   ; true
+r10ju3-x6a-r2-h	mkdir -p out ; python run.py fresh.json R2 HARD 0.05 out/R2__HARD__dt.05__plain.json   ; python run.py fresh.json R2 HARD 0.025 out/R2__HARD__dt.025__plain.json   ; true
+r10ju3-x6a-m1-h	mkdir -p out ; python run.py fresh.json M1 HARD 0.05 out/M1__HARD__dt.05__plain.json   ; python run.py fresh.json M1 HARD 0.025 out/M1__HARD__dt.025__plain.json   ; true
+r10ju3-x6a-m3-h	mkdir -p out ; python run.py fresh.json M3 HARD 0.05 out/M3__HARD__dt.05__plain.json   ; python run.py fresh.json M3 HARD 0.025 out/M3__HARD__dt.025__plain.json   ; true
