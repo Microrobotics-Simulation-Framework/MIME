@@ -1,0 +1,3 @@
+r10bl2-27-f	mkdir -p out ; python run.py scenes.json three HARD 0.025 out/three_H_.025_one.json
+r10bl2-27-g	mkdir -p out ; python run.py scenes.json disc-glide HARD 0.025 out/disc-glide_H_.025_one.json  ; python run.py scenes.json box-glide HARD 0.025 out/box-glide_H_.025_one.json  ; python run.py scenes.json strand HARD 0.025 out/strand_H_.025_one.json  ; python run.py scenes.json corner HARD 0.025 out/corner_H_.025_one.json
+r10bl2-27-h	mkdir -p out ; python run.py scenes.json pair HARD 0.025 out/pair_H_.025_one.json ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_level0.5.json level=.5 ; python run.py scenes.json faces FLAGSHIP 0.025 out/faces_F_.025_one.json
