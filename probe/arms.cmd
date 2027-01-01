@@ -1,0 +1,2 @@
+r11lin-yq41-a	mkdir -p out ; timeout 3540 python run11.py meet-off HARD .025 out/plain_meet-off_HARD_.025_0.json who=plain lie=0 limit=28 prog=plain resume=plain_meet-off_HARD_.025_0.state
+r11lin-yq41-b	mkdir -p out ; timeout 3540 python run11.py three FLAGSHIP .0083333333 out/two_three_FLAGSHIP_.0083333333_0.json who=two lie=0 limit=52 prog=plain two=1 resume=two_three_FLAGSHIP_.0083333333_0.state
