@@ -1,0 +1,1 @@
+r11rad-7-a	mkdir -p out ; python helpers.py open.json strand FLAGSHIP .05 out/strand_F.json alarm=0 steps=16 ; python helpers.py open.json pair HARD .05 out/pair_H.json alarm=0 ; python helpers.py open.json faces FLAGSHIP .05 out/faces_F.json alarm=0 steps=12
