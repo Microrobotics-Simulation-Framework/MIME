@@ -1,0 +1,72 @@
+{
+ "written": "2027-01-01T22:33:49+00:00, committed before the probe ran: diag probe r11lie-9, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11lie",
+  "arms": {
+   "r11lie-9-s64p2": "mkdir -p out ; python lie.py out/full_H_S64_p2.json S1 HARD K=0 at=1.6 S.n=64 \"lies=0:0;0:.5;1:.5;0:.25;1:1\"",
+   "r11lie-9-s64p3": "mkdir -p out ; python lie.py out/full_H_S64_p3.json S1 HARD K=0 at=1.6 S.n=64 passes=3 \"lies=0:0;0:.5;1:.5;0:.25;1:1\"",
+   "r11lie-9-lawp2": "mkdir -p out ; python lie.py out/full_H_law_p2.json S1 HARD K=0 at=1.6 law=1 cd=.01 cl=.25 \"lies=0:0;0:.5;1:.5;0:.25;1:1\"",
+   "r11lie-9-lawp3": "mkdir -p out ; python lie.py out/full_H_law_p3.json S1 HARD K=0 at=1.6 law=1 cd=.01 cl=.25 passes=3 \"lies=0:0;0:.5;1:.5;0:.25;1:1\""
+  },
+  "files": [
+   "cg.py",
+   "each.py",
+   "form.py",
+   "fresh.json",
+   "full.py",
+   "grid.py",
+   "jet.py",
+   "kern.py",
+   "lay.py",
+   "lie.py",
+   "racelie.py",
+   "read.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "step.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bcbc7cef79db3410c786f08fc63b20371b19118b44286f783b7f3de3d57839d9",
+   "seat_commit": "c8506b9e3d7b0be650a358dea4cb27092c8a7beb",
+   "committed": "2027-01-01T22:26:41+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
