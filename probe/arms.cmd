@@ -1,0 +1,5 @@
+r10sh3-m1	python -W ignore form.py '{"do": "posed", "n": 6, "nd": 3, "hr": 0.33333, "c": 0.5, "q_": 1.5, "qd": 1.5, "pose": "c", "g": 0.1, "procs": 4}'
+r10sh3-m2	python -W ignore form.py '{"do": "posed", "n": 6, "nd": 3, "hr": 0.33333, "c": 0.5, "q_": 1.5, "qd": 1.5, "pose": "e", "g": 0.1, "procs": 4}'
+r10sh3-m3	python -W ignore form.py '{"do": "posed", "n": 6, "nd": 3, "hr": 0.33333, "c": 0.5, "q_": 1.5, "qd": 1.5, "pose": "m", "g": 0.1, "procs": 4}'
+r10sh3-m4	python -W ignore form.py '{"do": "posed", "n": 6, "nd": 3, "hr": 0.33333, "c": 0.5, "q_": 1.5, "qd": 1.5, "pose": "c", "g": 0.03, "procs": 4}'
+r10sh3-m5	python -W ignore form.py '{"do": "posed", "n": 6, "nd": 3, "hr": 0.33333, "c": 0.5, "q_": 1.5, "qd": 1.5, "pose": "m", "g": 0.03, "procs": 4}'
