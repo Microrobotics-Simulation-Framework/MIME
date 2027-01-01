@@ -1,0 +1,22 @@
+[
+ {
+  "path": "bie.py",
+  "sha256_local": "652a940ff9d173c03c5c1b9bf82d8428c22cb5c36ddcda071bda89aeede3971e",
+  "sha256_copied": "652a940ff9d173c03c5c1b9bf82d8428c22cb5c36ddcda071bda89aeede3971e"
+ },
+ {
+  "path": "can.py",
+  "sha256_local": "4a497d4fec286dcb1eff62c6729e3db94edd0dfa46f1527acb50e728c012fcad",
+  "sha256_copied": "4a497d4fec286dcb1eff62c6729e3db94edd0dfa46f1527acb50e728c012fcad"
+ },
+ {
+  "path": "jets.py",
+  "sha256_local": "86b7c5844cd9f9041278faefcbb5fc2f71c1f3a07974e3aa78005ff8803f6420",
+  "sha256_copied": "86b7c5844cd9f9041278faefcbb5fc2f71c1f3a07974e3aa78005ff8803f6420"
+ },
+ {
+  "path": "wf.py",
+  "sha256_local": "3fe9602eefabda6924ceaa974b892b3d151a8785f26c6c17e6ca2308fa184839",
+  "sha256_copied": "3fe9602eefabda6924ceaa974b892b3d151a8785f26c6c17e6ca2308fa184839"
+ }
+]
