@@ -1,0 +1,2 @@
+r11rac-v-a	mkdir -p out ; timeout 3500 python run11.py f-corner FLAGSHIP .05 out/v_old.json who=rad prog=rad soft=rsoft ; timeout 3500 python run11.py f-corner FLAGSHIP .05 out/v_new.json who=rad2 prog=radb soft=rsoft ; timeout 3500 python run11.py f-three FLAGSHIP .05 out/w_old.json who=rad prog=rad soft=rsoft steps=10 ; timeout 3500 python run11.py f-three FLAGSHIP .05 out/w_new.json who=rad2 prog=radb soft=rsoft steps=10
+r11rac-v-b	mkdir -p out ; timeout 3500 python run11.py meet-off HARD .05 out/rad_meet-off_HARD_.05_0.json who=rad lie=0 limit=52 prog=rad soft=rsoft
