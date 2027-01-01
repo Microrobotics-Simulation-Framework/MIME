@@ -1,0 +1,70 @@
+{
+ "written": "2027-01-01T22:31:26+00:00, committed before the probe ran: diag probe r11sis-13, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b3",
+  "arms": {
+   "r11sis-13-a": "mkdir -p out ; python run.py scenes.json disc-glide FLAGSHIP .05 out/disc-glide_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json disc-glide FLAGSHIP .05 out/disc-glide_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 n=64 ; python run.py scenes.json disc-glide FLAGSHIP .1 out/disc-glide_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json disc-glide HARD .05 out/disc-glide_HARD_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json disc-glide HARD .05 out/disc-glide_HARD_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 n=64 ; python run.py scenes.json disc-glide HARD .1 out/disc-glide_HARD_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json disc-spin FLAGSHIP .05 out/disc-spin_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json disc-spin FLAGSHIP .05 out/disc-spin_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 n=64 ; python run.py scenes.json disc-spin FLAGSHIP .1 out/disc-spin_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json disc-spin HARD .05 out/disc-spin_HARD_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json disc-spin HARD .05 out/disc-spin_HARD_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 n=64 ; python run.py scenes.json disc-spin HARD .1 out/disc-spin_HARD_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json strand FLAGSHIP .05 out/strand_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json strand FLAGSHIP .05 out/strand_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 n=64 ; python run.py scenes.json strand FLAGSHIP .1 out/strand_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json strand HARD .05 out/strand_HARD_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64 ; python run.py scenes.json strand HARD .05 out/strand_HARD_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 n=64 ; python run.py scenes.json strand HARD .1 out/strand_HARD_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 n=64",
+   "r11sis-13-b": "mkdir -p out ; python run.py scenes.json box-glide FLAGSHIP .05 out/box-glide_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json box-glide FLAGSHIP .05 out/box-glide_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json box-glide FLAGSHIP .1 out/box-glide_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json box-glide HARD .05 out/box-glide_HARD_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json box-glide HARD .05 out/box-glide_HARD_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json box-glide HARD .1 out/box-glide_HARD_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json box-spin FLAGSHIP .05 out/box-spin_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json box-spin FLAGSHIP .05 out/box-spin_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json box-spin FLAGSHIP .1 out/box-spin_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678",
+   "r11sis-13-c": "mkdir -p out ; python run.py scenes.json box-tour FLAGSHIP .05 out/box-tour_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json box-tour FLAGSHIP .05 out/box-tour_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json box-tour FLAGSHIP .1 out/box-tour_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json tilt FLAGSHIP .05 out/tilt_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json tilt FLAGSHIP .05 out/tilt_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json tilt FLAGSHIP .1 out/tilt_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678",
+   "r11sis-13-d": "mkdir -p out ; python run.py scenes.json faces FLAGSHIP .05 out/faces_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json faces FLAGSHIP .05 out/faces_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json faces FLAGSHIP .1 out/faces_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json faces HARD .05 out/faces_HARD_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json faces HARD .05 out/faces_HARD_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json faces HARD .1 out/faces_HARD_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678",
+   "r11sis-13-e": "mkdir -p out ; python run.py scenes.json corner FLAGSHIP .05 out/corner_FLAGSHIP_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json corner FLAGSHIP .05 out/corner_FLAGSHIP_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json corner FLAGSHIP .1 out/corner_FLAGSHIP_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json corner HARD .05 out/corner_HARD_.05_B.json law=1 level=1.41421 cd=.0070711 cl=.17678 ; python run.py scenes.json corner HARD .05 out/corner_HARD_.05_A.json law=1 level=1.41421 cd=.01 cl=.25 ; python run.py scenes.json corner HARD .1 out/corner_HARD_.1_B.json law=1 level=1.41421 cd=.0070711 cl=.17678"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c8a74f5c0ed614b0491ac09cbf224635980d7a0db7fe255fdb599bc0c3893232",
+   "seat_commit": "887925ba2e5b14350eeef6e37b30ed16c6cdd30c",
+   "committed": "2027-01-01T22:31:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
