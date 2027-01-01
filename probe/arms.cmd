@@ -1,0 +1,4 @@
+r11lay-4b-i	mkdir -p out ; python price.py out/price_frozen.json box-glide:HARD,box-glide:FLAGSHIP,tilt:HARD,strand:HARD,corner:HARD ; python price.py out/price_law.json box-glide:HARD,box-glide:FLAGSHIP,tilt:HARD,strand:HARD,corner:HARD law=1 ; python price.py out/price_half.json box-glide:HARD,box-glide:FLAGSHIP level=.5 ; python price.py out/price_wall.json box-glide:HARD,box-glide:FLAGSHIP,tilt:HARD,strand:HARD,corner:HARD law=1 wall=1
+r11lay-4b-j	mkdir -p out ; python run.py soft_scenes.json pushed_FLAGSHIP FLAGSHIP .05 out/soft_pushed_F.json ; python run.py soft_scenes.json pushed_FLAGSHIP FLAGSHIP .05 out/soft_pushed_F_law.json law=1
+r11lay-4b-k	mkdir -p out ; python run.py soft_scenes.json glide_soft_G10000_HARD HARD .05 out/soft_glide_H_law.json law=1
+r11lay-4b-l	mkdir -p out ; python run.py soft_scenes.json pushed_HARD HARD .05 out/soft_pushed_H_law.json law=1 ; python run.py soft_scenes.json pushed_HARD HARD .05 out/soft_pushed_H.json
