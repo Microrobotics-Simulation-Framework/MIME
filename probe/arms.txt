@@ -1,0 +1,3 @@
+r10ast-6-dense
+r10ast-6-gli
+r10ast-6-sli08
