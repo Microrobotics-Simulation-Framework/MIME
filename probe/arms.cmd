@@ -1,0 +1,2 @@
+r11rix-0-a	mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/bg.json steps=3 ; python rix.py out/box_H_frozen_t.json box HARD part=0/32 ; python rix.py out/box_H_law_t.json box HARD part=0/32 law=1 wall=1 cd=.01 cl=.25
+r11rix-0-b	mkdir -p out ; python rix.py out/box_H_law_.5_t.json box HARD part=0/64 law=1 wall=1 cd=.01 cl=.25 level=.5 ; python rix.py out/box_H_half_t.json box HARD part=0/64 level=.5 ; python rix.py out/boxes_H_t.json boxes HARD part=0/64 ; python rix.py out/discs_H_t.json discs HARD part=0/64 slide=turn
