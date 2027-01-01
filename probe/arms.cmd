@@ -1,0 +1,1 @@
+r11skm-12f-a	python slide.py sink.json box-sink FLAGSHIP 0.025 out/fsink_box-sink_F_1.json const=1 k=2 n_places=61 by=.002 level=1 ; python slide.py sink.json box-sink HARD 0.025 out/fsink_box-sink_H_1.json const=1 k=2 n_places=61 by=.002 level=1
