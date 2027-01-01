@@ -1,0 +1,67 @@
+{
+ "written": "2027-01-01T03:47:35+00:00, committed before the probe ran: diag probe r10sh3-f, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10sh3-f1": "python low.py '{\"pose\": \"ball1\", \"g\": 0.1, \"max\": 42000}'",
+   "r10sh3-f2": "python low.py '{\"pose\": \"ball2\", \"g\": 0.1, \"max\": 42000}'",
+   "r10sh3-f3": "python low.py '{\"pose\": \"ball3\", \"g\": 0.1, \"max\": 42000}'",
+   "r10sh3-f4": "python low.py '{\"pose\": \"t3\", \"g\": 0.1, \"max\": 42000}'",
+   "r10sh3-f5": "python low.py '{\"pose\": \"t3\", \"g\": 0.03, \"max\": 42000}'",
+   "r10sh3-f6": "python low.py '{\"pose\": \"e\", \"g\": 0.03, \"max\": 42000}'",
+   "r10sh3-f7": "python low.py '{\"pose\": \"c\", \"g\": 0.03, \"max\": 42000}'",
+   "r10sh3-f8": "python low.py '{\"g\": 0.05, \"n\": 4, \"nf\": 2, \"qf\": 1.6, \"mid\": 1, \"loads\": [\"z\", \"rz\"]}' '{\"g\": 0.05, \"n\": 6, \"nf\": 3, \"qf\": 1.6, \"mid\": 1, \"loads\": [\"z\", \"rz\"]}' '{\"g\": 0.05, \"n\": 8, \"nf\": 4, \"qf\": 1.6, \"mid\": 1, \"loads\": [\"z\", \"rz\"]}' '{\"g\": 0.05, \"n\": 4, \"nf\": 2, \"qf\": 1.6, \"mid\": -1, \"loads\": [\"x\", \"ry\", \"rz\"]}' '{\"g\": 0.05, \"n\": 6, \"nf\": 3, \"qf\": 1.6, \"mid\": -1, \"loads\": [\"x\", \"ry\", \"rz\"]}' '{\"g\": 0.05, \"n\": 8, \"nf\": 4, \"qf\": 1.6, \"mid\": -1, \"loads\": [\"x\", \"ry\", \"rz\"]}'",
+   "r10sh3-f9": "python low.py '{\"g\": 0.3, \"n\": 4, \"nf\": 2, \"qf\": 2.5, \"q\": 3, \"a\": 1280}' '{\"g\": 0.3, \"n\": 6, \"nf\": 3, \"qf\": 2.5, \"q\": 3, \"a\": 1280}' '{\"g\": 0.3, \"n\": 8, \"nf\": 4, \"qf\": 2.5, \"q\": 3, \"a\": 1280}' '{\"g\": 0.3, \"n\": 4, \"nf\": 2, \"qf\": 2.5, \"q\": 3, \"a\": 1000}' '{\"g\": 0.3, \"n\": 6, \"nf\": 3, \"qf\": 2.5, \"q\": 3, \"a\": 1000}' '{\"g\": 0.3, \"n\": 8, \"nf\": 4, \"qf\": 2.5, \"q\": 3, \"a\": 1000}' '{\"g\": 0.3, \"n\": 9, \"nf\": 5, \"qf\": 2.5, \"q\": 3, \"a\": 1280}'",
+   "r10sh3-f10": "python low.py '{\"g\": 0.1, \"n\": 4, \"nf\": 2, \"qf\": 1.6, \"nz\": 4, \"bz\": 0.2}' '{\"g\": 0.1, \"n\": 6, \"nf\": 3, \"qf\": 1.6, \"nz\": 5, \"bz\": 0.2}' '{\"g\": 0.1, \"n\": 8, \"nf\": 4, \"qf\": 1.6, \"nz\": 6, \"bz\": 0.2}' '{\"g\": 0.1, \"n\": 10, \"nf\": 5, \"qf\": 1.6, \"nz\": 7, \"bz\": 0.2}'"
+  },
+  "files": [
+   "low.py",
+   "mesh.npz",
+   "poses.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bb2aa205eeca0e7b3b23d7bb84b172b465675a1e712a6652a3d29136977d3369",
+   "seat_commit": "58f095da105afc23c0eba5b83cf10e544609c185",
+   "committed": "2027-01-01T03:38:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
