@@ -1,0 +1,3 @@
+r11skm-r3-a	python ref.py half-glide HARD scenes=mixed.json dt=.00625 ; python ref.py half-glide HARD scenes=mixed.json dt=.003125 ; python ref.py half-glide HARD scenes=mixed.json mode=back dt=.05 order=1 turn=1 ; python ref.py half-glide HARD scenes=mixed.json mode=back dt=.025 order=1 turn=1 ; python ref.py half-glide HARD scenes=mixed.json dt=.00625 f=.7
+r11skm-r3-b	python ref.py bullet-disc HARD scenes=mixed.json mode=back dt=.05 order=1 turn=1 ; python ref.py bullet-disc HARD scenes=mixed.json mode=back dt=.025 order=1 turn=1 ; python ref.py bullet-disc HARD scenes=mixed.json dt=.00625
+r11skm-r3-c	python ref.py bullet-disc HARD scenes=mixed.json dt=.003125
