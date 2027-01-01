@@ -1,0 +1,1 @@
+r11rac-p14-a	mkdir -p out ; timeout 3500 python run11.py corner FLAGSHIP .025 out/rep_new_corner_FLAGSHIP_.025_0.json who=new lie=0 limit=54 prog=new soft=newsoft ; timeout 3500 python run11.py pair FLAGSHIP .025 out/rep_new_pair_FLAGSHIP_.025_4.json who=new lie=4 limit=54 prog=new soft=newsoft
