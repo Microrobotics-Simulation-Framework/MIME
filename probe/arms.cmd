@@ -1,0 +1,1 @@
+r11rac-p19-a	mkdir -p out ; timeout 3500 python run11.py go-on FLAGSHIP .0125 out/rep_plain_go-on_FLAGSHIP_.0125_0.json who=plain lie=0 limit=54 prog=plain ; timeout 3500 python run11.py go-on HARD .05 out/rep_plain_go-on_HARD_.05_0.json who=plain lie=0 limit=54 prog=plain
