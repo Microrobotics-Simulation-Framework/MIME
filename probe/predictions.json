@@ -1,0 +1,68 @@
+{
+ "written": "2027-01-01T16:46:09+00:00, committed before the probe ran: diag probe r11rad-2, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11rad",
+  "arms": {
+   "r11rad-2-a": "mkdir -p out ; python run11.py pushed_FLAGSHIP FLAGSHIP .05 out/pushed_F_.05.json who=rad prog=rad soft=rsoft",
+   "r11rad-2-b": "mkdir -p out ; python run11.py glide_soft_G10000_FLAGSHIP FLAGSHIP .05 out/glide_F_.05.json who=rad prog=rad soft=rsoft",
+   "r11rad-2-c": "mkdir -p out ; for s in stop-in stop-on go-in go-on ; do for p in FLAGSHIP HARD ; do for d in .05 .025 ; do python run11.py $s $p $d out/\"$s\"_\"$p\"_$d.json who=rad prog=rad ; done ; done ; done"
+  },
+  "files": [
+   "count.py",
+   "film.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "open.json",
+   "outline.py",
+   "rad.py",
+   "rsoft.py",
+   "run11.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "2370a4a23c1d8c6898102541391496adc12067837e4ca93281aecc64f2589669",
+   "seat_commit": "b9add52e1174d4e1a0cc552a262b78f71d119ee5",
+   "committed": "2027-01-01T16:46:04+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
