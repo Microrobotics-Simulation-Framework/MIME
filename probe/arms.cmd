@@ -1,0 +1,1 @@
+r11lin-yq21-a	mkdir -p out ; timeout 3540 python run11.py meet-off FLAGSHIP .0125 out/plain_meet-off_FLAGSHIP_.0125_0.json who=plain lie=0 limit=52 prog=plain resume=plain_meet-off_FLAGSHIP_.0125_0.state
