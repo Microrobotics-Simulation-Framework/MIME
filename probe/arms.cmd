@@ -1,0 +1,4 @@
+r10cmb-2j-tt4	mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_THREE2_l4 passes=2 end=1 wind=line room=.4,-.3 dt=.05 T=1.5 ; true
+r10cmb-2j-tt5	mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_THREE2_l5 passes=2 end=1 wind=line turn=.25,.25,.5 room=-.25,.2 dt=.05 T=1.5 ; true
+r10cmb-2j-y2	mkdir -p out ; timeout 57m python cmbrun.py faces HARD tag=faces_H_T1_l3 passes=1 wind=line g=.5 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_T1_l5 passes=1 wind=line sc=.005 room=-.25,.2 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_T1_l7 passes=1 wind=line sc=.003 g=.7 dt=.05 ; true
+r10cmb-2j-z2	mkdir -p out ; timeout 57m python cmbrun.py box-glide FLAGSHIP tag=box-glide_F_THREE2_l0 passes=2 end=1 wind=line dt=.05 ; timeout 57m python cmbrun.py box-glide FLAGSHIP tag=box-glide_F_THREE0_l0 passes=2 end=0 wind=line dt=.05 ; true
