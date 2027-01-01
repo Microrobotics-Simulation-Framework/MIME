@@ -1,0 +1,1 @@
+r10cmb-2k-w1	mkdir -p out ; timeout 57m python cmbrun.py pair HARD tag=pair_H_FLAT_l1 wind=flat turn=.5,0 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_FLAT_l4 wind=flat room=.4,-.3 dt=.05 ; timeout 57m python cmbrun.py pair HARD tag=pair_H_FLAT_l5 wind=flat turn=.25,.25 room=-.25,.2 dt=.05 ; true
