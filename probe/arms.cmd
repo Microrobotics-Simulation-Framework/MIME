@@ -1,0 +1,2 @@
+r11skm-6-a	python run.py mixed.json half-tour FLAGSHIP 0.025 out/half-tour_F_.025_lev5.json level=.5 ; python run.py mixed.json half-tour FLAGSHIP 0.025 out/half-tour_F_.025_s1.json s1=.002 ; python run.py mixed.json half-tour FLAGSHIP 0.025 out/half-tour_F_.025_n64.json n=64 ; python run.py mixed.json half-tour FLAGSHIP 0.0125 out/half-tour_F_.0125_one.json
+r11skm-6-b	python run.py mixed.json half-tour HARD 0.025 out/half-tour_H_.025_lev5.json level=.5 ; python run.py mixed.json half-tour HARD 0.025 out/half-tour_H_.025_s1.json s1=.001
