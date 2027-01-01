@@ -1,0 +1,69 @@
+{
+ "written": "2027-01-01T00:03:26+00:00, committed before the probe ran: diag probe r10psh-10, 12 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10psh-y-off05": "python meet.py scene=meetoff rule=swm conv=two mode=loose tol=1e-3 halve=3 v=1 T=1 dt=.05",
+   "r10psh-y-off025": "python meet.py scene=meetoff rule=swm conv=two mode=loose tol=1e-4 halve=3 v=1 T=1 dt=.025",
+   "r10psh-y-oblh05": "python meet.py scene=obl rule=swm conv=two mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.05 rho=1000",
+   "r10psh-y-oblh025": "python meet.py scene=obl rule=swm conv=two mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.025 rho=1000",
+   "r10psh-y-oblh0125": "python meet.py scene=obl rule=swm conv=two mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.0125 rho=1000",
+   "r10psh-y-offh05": "python meet.py scene=meetoff rule=swm conv=two mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.05 rho=1000",
+   "r10psh-y-offh025": "python meet.py scene=meetoff rule=swm conv=two mode=loose tol=1e-3 halve=3 v=1 T=.7 dt=.025 rho=1000",
+   "r10psh-y-meet05": "python meet.py scene=meet rule=swm conv=two mode=loose tol=1e-5 halve=3 v=1 T=.7 dt=.05",
+   "r10psh-y-offt025": "python meet.py scene=meetoff rule=trg conv=two mode=loose tol=1e-4 halve=3 v=1 T=.8 dt=.025",
+   "r10psh-y-pairh": "python toldc.py pair rho=1000 con=raw,old,tie,two dt=.05,.025",
+   "r10psh-y-pair": "python toldc.py pair con=two dt=.05,.025 ; python toldc.py glide con=two dt=.05",
+   "r10psh-y-strand": "python toldc.py strand con=two dt=.05"
+  },
+  "files": [
+   "film.py",
+   "go.py",
+   "meet.py",
+   "multi.py",
+   "outline.py",
+   "own.py",
+   "toldc.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 2.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "97cc8cfd100f2a8a7b3350bd062194eca91e6c41ebeb133a503ec8314638cf6a",
+   "seat_commit": "61e075006cefa006ac610fe3a1d7fe25642d112c",
+   "committed": "2027-01-01T00:02:45+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
