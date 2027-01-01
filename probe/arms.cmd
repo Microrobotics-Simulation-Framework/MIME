@@ -1,0 +1,1 @@
+r11skm-15a-a	python run.py scenes.json box-glide HARD .025 out/box-glide_H_.025_law_side1.json law=.025 side=1 ; python run.py mixed.json rbox-glide HARD .025 out/rbox-glide_H_.025_law_side1.json law=.025 side=1
