@@ -1,0 +1,3 @@
+r10aps-6-a	mkdir -p out ; python run.py scenes.json strand FLAGSHIP .05 out/strand_F_.05_page_03.json rule=page way=0 con=3 alarm=0 ; python run.py scenes.json pair FLAGSHIP .05 out/pair_F_.05_page_03.json rule=page way=0 con=3 alarm=0
+r10aps-6-b	mkdir -p out ; python run.py scenes.json meet-off FLAGSHIP .05 out/meet-off_F_.05_own3_13.json rule=own3 way=1 con=3 steps=14 alarm=0
+r10aps-6-c	mkdir -p out ; python run.py scenes.json strand FLAGSHIP .025 out/strand_F_.025_page_03.json rule=page way=0 con=3 alarm=0 ; python run.py scenes.json strand FLAGSHIP .025 out/strand_F_.025_page_01.json rule=page way=0 con=1 alarm=0 ; python run.py scenes.json strand FLAGSHIP .025 out/strand_F_.025_page_00.json rule=page way=0 con=0 alarm=0
