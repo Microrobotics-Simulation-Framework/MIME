@@ -1,0 +1,1 @@
+r10grd-0-a	python grd.py s0 strand HARD .025 two T=.1 room.h=.125 room.w=.0625 1.n=128 1.s=.025 1.cap=.125 2.n=32 2.s=.0025 2.cap=.125 -- t0 tilt HARD .025 two T=.1 room.h=.125 room.w=.0625 1.s=.002 1.cap=.0625 1.f=.03
