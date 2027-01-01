@@ -1,0 +1,3 @@
+r11b3d-hMb	python -W ignore m3.py '{"scene":"along","rho":1000,"dt":0.05,"steps":20,"n":3,"lay":[0.04,0.2],"H":0.45,"zw":[0.02,0.08,0.25],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.03,0.12]}' out/r.json st_hM.npz
+r11b3d-aM2b	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.025,"steps":40,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22]}' out/r.json st_aM2.npz
+r11b3d-a3Mb	python -W ignore m3.py '{"scene":"along03","rho":100,"dt":0.05,"steps":20,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22]}' out/r.json st_a3M.npz
