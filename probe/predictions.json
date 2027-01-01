@@ -1,0 +1,39 @@
+{
+ "written": "2027-01-01T00:04:34+00:00, committed before the probe ran: diag probe r10at3-7, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10at3-p0": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"two\",\"gap\":0.05,\"n\":2,\"lay\":[],\"H\":0.6,\"gr\":2,\"L\":16,\"cond\":false,\"rb\":[[-1.8,-1.8],[2.4,1.8]],\"offs\":[-0.45,-0.315,-0.18,-0.045,0.09,0.225,0.36]}' out/r.json",
+   "r10at3-p1": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"two\",\"gap\":0.05,\"n\":2,\"lay\":[],\"H\":0.6,\"gr\":2,\"L\":16,\"cond\":false,\"rb\":[[-1.8,-1.8],[2.4,1.8]],\"offs\":[-0.405,-0.27,-0.135,0.0,0.135,0.27,0.405]}' out/r.json",
+   "r10at3-p2": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"two\",\"gap\":0.05,\"n\":2,\"lay\":[],\"H\":0.6,\"gr\":2,\"L\":16,\"cond\":false,\"rb\":[[-1.8,-1.8],[2.4,1.8]],\"offs\":[-0.36,-0.225,-0.09,0.045,0.18,0.315,0.45]}' out/r.json",
+   "r10at3-pz": "python at3.py '{\"hm\":0.5,\"nr\":3,\"scene\":\"two\",\"gap\":0.05,\"n\":2,\"lay\":[],\"H\":0.6,\"gr\":2,\"L\":16,\"cond\":false,\"rb\":[[-1.8,-1.8],[2.4,1.8]],\"offs\":[0.1,0.1025,0.105,0.1075,0.11,0.1125,0.115,0.1175,0.12]}' out/r.json"
+  },
+  "files": [
+   "at3.py",
+   "chol.py",
+   "wf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "854c9544ccafc9fdf2070b916efade92cfe548ac861a65d6f8ebdd1ed87461a9",
+   "seat_commit": "45858eb32b9eafc6451f2ae7c702e8d74d561189",
+   "committed": "2027-01-01T00:04:30+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
