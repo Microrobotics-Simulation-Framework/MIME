@@ -1,0 +1,9 @@
+r10ju2-st1-na-f-a
+r10ju2-st1-na-f-b
+r10ju2-st1-na-f-m
+r10ju2-st1-nb-f-a
+r10ju2-st1-nb-f-b
+r10ju2-st1-nb-f-m
+r10ju2-st1-np-f-a
+r10ju2-st1-np-f-b
+r10ju2-st1-np-f-m
