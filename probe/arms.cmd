@@ -1,0 +1,4 @@
+a	mkdir -p out ; timeout 3500 python run11.py stop-in FLAGSHIP .05 out/k_stopin_F.json who=new prog=new soft=newsoft limit=55  ; timeout 3500 python run11.py stop-on FLAGSHIP .05 out/k_stopon_F.json who=new prog=new soft=newsoft limit=55  ; timeout 3500 python run11.py disc-glide HARD .05 out/k_disc_H.json who=new prog=new soft=newsoft limit=55  ; true
+b	mkdir -p out ; timeout 3500 python run11.py stop-in HARD .05 out/k_stopin_H.json who=new prog=new soft=newsoft limit=55  ; timeout 3500 python run11.py go-in FLAGSHIP .05 out/k_goin_F.json who=new prog=new soft=newsoft limit=55  ; true
+c	mkdir -p out ; timeout 3500 python run11.py meet-off FLAGSHIP .025 out/k_meetoff_F25.json who=new prog=new soft=newsoft limit=55  ; true
+d	mkdir -p out ; timeout 3500 python run11.py meet-off HARD .05 out/k_meetoff_H.json who=new prog=new soft=newsoft limit=55  ; true
