@@ -1,0 +1,9 @@
+r11r3d-xb12	python fit3.py '{"scene":"cube-to","rho":1000,"grade":0.5,"hb":0.25,"he":0.12,"hr":0.9,"lay":[0.008,0.02,0.045],"dt":0.0125}' out/r.json
+r11r3d-xe12	python fit3.py '{"scene":"cube-to","rho":1000,"grade":0.5,"hb":0.3,"he":0.12,"hr":1.0,"lay":[0.01,0.03],"dt":0.025}' out/r.json
+r11r3d-xe06	python fit3.py '{"scene":"cube-to","rho":1000,"grade":0.5,"hb":0.3,"he":0.06,"hr":1.0,"lay":[0.01,0.03],"dt":0.025}' out/r.json
+r11r3d-xc12	python fit3.py '{"scene":"cube-to","rho":1000,"grade":0.5,"k":2,"hb":0.25,"he":0.15,"hr":0.9,"lay":[0.008,0.02,0.045],"dt":0.0125}' out/r.json
+r11r3d-xc03	python fit3.py '{"scene":"cube-to","rho":1000,"grade":0.5,"k":2,"hb":0.25,"he":0.15,"hr":0.9,"lay":[0.008,0.02,0.045],"dt":0.003125}' out/r.json
+r11r3d-um12	python fit3.py '{"scene":"ball-to","rho":1000,"hb":0.2,"hr":0.8,"hg":0.15,"rg":0.8,"lay":[0.01,0.025,0.06],"dt":0.0125}' out/r.json
+r11r3d-uf25	python fit3.py '{"scene":"ball-to","rho":1000,"hb":0.16,"hr":0.65,"hg":0.12,"rg":0.6,"lay":[0.01,0.02,0.05],"dt":0.025}' out/r.json
+r11r3d-uc12	python fit3.py '{"scene":"ball-to","rho":1000,"k":2,"hb":0.2,"hr":0.8,"hg":0.15,"rg":0.8,"lay":[0.01,0.025,0.06],"dt":0.0125}' out/r.json
+r11r3d-uc03	python fit3.py '{"scene":"ball-to","rho":1000,"k":2,"hb":0.2,"hr":0.8,"hg":0.15,"rg":0.8,"lay":[0.01,0.025,0.06],"dt":0.003125}' out/r.json
