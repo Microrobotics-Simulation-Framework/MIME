@@ -1,0 +1,2 @@
+r11sis-3-a	python go.py meet-off:FLAGSHIP:.1:1.41421 meet-off:FLAGSHIP:.05:1.41421 meet:FLAGSHIP:.1:1.41421
+r11sis-3-b	python go.py meet:FLAGSHIP:.05:1.41421 M1:FLAGSHIP:.1:1.41421 M1:FLAGSHIP:.05:1.41421
