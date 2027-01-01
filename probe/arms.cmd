@@ -1,0 +1,1 @@
+r10grd-7c-a	python grd.py discp disc-glide FLAGSHIP .025 plain after=1 -- boxp box-glide FLAGSHIP .025 plain after=1 -- cornp corner FLAGSHIP .025 plain after=1 -- tiltp0125 tilt FLAGSHIP .0125 plain after=1 -- boxf0125 box-glide FLAGSHIP .0125 plain -- boxp0125 box-glide FLAGSHIP .0125 plain after=1
