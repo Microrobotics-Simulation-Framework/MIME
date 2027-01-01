@@ -1,0 +1,9 @@
+r11tie-1-a	python run11.py strand HARD .025 out/lay_new_strand_H_.025_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-1-b	python run11.py faces HARD .025 out/lay_new_faces_H_.025_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-1-c	python run11.py pair HARD .025 out/lay_new_pair_H_.025_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-1-d	python run11.py three HARD .025 out/lay_new_three_H_.025_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-1-e	python run11.py box-glide HARD .025 out/lay_new_box-glide_H_.025_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py disc-glide HARD .05 out/lay_new_disc-glide_H_.05_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py disc-glide HARD .025 out/lay_new_disc-glide_H_.025_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-1-f	python run11.py strand HARD .05 out/lay_rad_strand_H_.05_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py strand HARD .025 out/lay_rad_strand_H_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-1-g	python run11.py faces HARD .025 out/lay_rad_faces_H_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py disc-glide HARD .025 out/lay_rad_disc-glide_H_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-1-h	python run11.py pair HARD .025 out/lay_rad_pair_H_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py pair HARD .05 out/lay_rad_pair_H_.05_1.json prog=rad who=rad lie=1 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-1-i	python run11.py three HARD .025 out/lay_rad_three_H_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64
