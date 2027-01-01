@@ -1,0 +1,4 @@
+r11lay-7c-a	mkdir -p out ; python run.py scenes.json box-glide HARD 0.025 out/box-glide_H_.025_law1_lay.05.json law=1 lay=.05 ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_lay.0125.json law=1 lay=.0125
+r11lay-7c-b	mkdir -p out ; python run.py scenes.json box-glide HARD 0.0125 out/box-glide_H_.0125_law1_lay.05.json law=1 lay=.05
+r11lay-7c-c	mkdir -p out ; python run.py scenes.json box-glide HARD 0.0125 out/box-glide_H_.0125_law1.json law=1
+r11lay-7c-d	mkdir -p out ; python run.py scenes.json disc-spin HARD 0.025 out/disc-spin_H_.025_law1.json law=1 ; python run.py scenes.json disc-spin HARD 0.025 out/disc-spin_H_.025_law1_lay.05.json law=1 lay=.05 ; python run.py scenes.json disc-spin HARD 0.0125 out/disc-spin_H_.0125_law1_lay.05.json law=1 lay=.05 ; python run.py scenes.json disc-spin HARD 0.0125 out/disc-spin_H_.0125_law1.json law=1 ; python run.py scenes.json disc-spin HARD 0.05 out/disc-spin_H_.05_law1_lay.0125.json law=1 lay=.0125
