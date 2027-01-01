@@ -1,0 +1,56 @@
+{
+ "written": "2027-01-01T17:30:20+00:00, committed before the probe ran: diag probe r11r3d-4, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11r3d-ce24": "python fit3.py '{\"scene\":\"cube-along\",\"hb\":0.35,\"he\":0.24,\"hr\":1.3,\"grade\":0.5,\"lay\":[0.04],\"dt\":0.025}' out/r.json",
+   "r11r3d-ce12": "python fit3.py '{\"scene\":\"cube-along\",\"hb\":0.35,\"he\":0.12,\"hr\":1.3,\"grade\":0.5,\"lay\":[0.04],\"dt\":0.025}' out/r.json",
+   "r11r3d-ce06": "python fit3.py '{\"scene\":\"cube-along\",\"hb\":0.35,\"he\":0.06,\"hr\":1.3,\"grade\":0.5,\"lay\":[0.04],\"dt\":0.025}' out/r.json",
+   "r11r3d-cb12": "python fit3.py '{\"scene\":\"cube-along\",\"hb\":0.3,\"he\":0.12,\"hr\":1.1,\"grade\":0.5,\"lay\":[0.025,0.06],\"dt\":0.0125}' out/r.json",
+   "r11r3d-cc12": "python fit3.py '{\"scene\":\"cube-along\",\"k\":2,\"hb\":0.3,\"he\":0.2,\"hr\":1.3,\"grade\":0.5,\"lay\":[0.025,0.06],\"dt\":0.0125}' out/r.json",
+   "r11r3d-cc03": "python fit3.py '{\"scene\":\"cube-along\",\"k\":2,\"hb\":0.3,\"he\":0.2,\"hr\":1.3,\"grade\":0.5,\"lay\":[0.025,0.06],\"dt\":0.003125}' out/r.json",
+   "r11r3d-crst": "for h in 0.24 0.12 0.06; do for r in 100 1000; do python fit3.py '{\"scene\":\"cube-along\",\"rest\":true,\"dt\":0.05,\"rho\":'$r',\"hb\":0.35,\"he\":'$h',\"hr\":1.3,\"grade\":0.5,\"lay\":[0.01,0.03]}' out/r_${h}_$r.json; done; done"
+  },
+  "files": [
+   "fit3.py"
+  ],
+  "python": "3.13.18",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "mkl==2026.3.0",
+   "netgen-mesher==6.2.2608",
+   "netgen_occt==7.8.1",
+   "ngsolve==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libgl1",
+   "libglu1-mesa",
+   "libgomp1",
+   "libx11-6",
+   "libxmu6"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4c7bd43d77432f6718707af0707b22c7e8fab2184daa0fb8484daa436a920e52",
+   "seat_commit": "5a49f3236d103a0aba87c051f3d122fa73baae99",
+   "committed": "2027-01-01T17:30:14+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
