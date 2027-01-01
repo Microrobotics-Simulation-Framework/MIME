@@ -1,0 +1,54 @@
+{
+ "written": "2027-01-01T19:44:10+00:00, committed before the probe ran: diag probe r11r3d-16, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11r3d-sHa": "for h in 0.05 0.025; do python fit3.py '{\"scene\":\"ball-along\",\"rho\":1000,\"hb\":0.22,\"hr\":0.9,\"hg\":0.18,\"rg\":0.8,\"lay\":[0.01,0.025,0.06],\"order\":1,\"dt\":'$h'}' out/r_$h.json; done",
+   "r11r3d-sHp": "for h in 0.05 0.025; do python fit3.py '{\"scene\":\"balls-pass\",\"rho\":1000,\"hb\":0.23,\"hr\":0.9,\"hg\":0.18,\"rg\":0.6,\"lay\":[0.01,0.025,0.06],\"order\":1,\"dt\":'$h'}' out/r_$h.json; done",
+   "r11r3d-sHt": "for h in 0.05 0.025; do python fit3.py '{\"scene\":\"ball-to\",\"rho\":1000,\"hb\":0.2,\"hr\":0.8,\"hg\":0.15,\"rg\":0.8,\"lay\":[0.01,0.025,0.06],\"order\":1,\"dt\":'$h'}' out/r_$h.json; done",
+   "r11r3d-sHw": "for h in 0.05 0.025; do python fit3.py '{\"scene\":\"cube-to\",\"rho\":1000,\"grade\":0.5,\"hb\":0.3,\"he\":0.12,\"hr\":1.0,\"lay\":[0.01,0.03],\"order\":1,\"dt\":'$h'}' out/r_$h.json; done",
+   "r11r3d-sHc": "for h in 0.05 0.025; do python fit3.py '{\"scene\":\"cube-along\",\"rho\":1000,\"hb\":0.35,\"he\":0.12,\"hr\":1.3,\"grade\":0.5,\"lay\":[0.01,0.03],\"order\":1,\"dt\":'$h'}' out/r_$h.json; done"
+  },
+  "files": [
+   "fit3.py"
+  ],
+  "python": "3.13.18",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "mkl==2026.3.0",
+   "netgen-mesher==6.2.2608",
+   "netgen_occt==7.8.1",
+   "ngsolve==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libgl1",
+   "libglu1-mesa",
+   "libgomp1",
+   "libx11-6",
+   "libxmu6"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "aef72811567106f80a8259f68cdf656c6d9b3a88bf1bc9e806b5fb87005c91cc",
+   "seat_commit": "22b9f0374fefa4e0e532c1dfc33746e4a40a0c94",
+   "committed": "2027-01-01T19:17:29+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
