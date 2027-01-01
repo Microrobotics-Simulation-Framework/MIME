@@ -1,0 +1,2 @@
+r11lin-q4-a	mkdir -p out ; timeout 3540 python run11.py meet-off HARD .05 out/extra_meet-off_HARD_.05_0.json who=extra lie=0 limit=52 prog=extra
+r11lin-q4-b	mkdir -p out ; timeout 3540 python run11.py glide_soft_G10000_FLAGSHIP FLAGSHIP .025 out/plain_glide_soft_G10000_FLAGSHIP_FLAGSHIP_.025_0.json who=plain lie=0 limit=52 prog=plain ; timeout 3540 python run11.py pair FLAGSHIP .025 out/plain_pair_FLAGSHIP_.025_3.json who=plain lie=3 limit=52 prog=plain
