@@ -1,0 +1,64 @@
+{
+ "written": "2027-01-01T16:40:15+00:00, committed before the probe ran: diag probe r11rac-1, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pack",
+  "arms": {
+   "r11rac-1-a": "mkdir -p out ; python run11.py strand FLAGSHIP .05 out/s.json ; python run11.py corner HARD .05 out/c.json ; python run11.py three FLAGSHIP .05 out/t.json steps=6 ; python run11.py faces FLAGSHIP .05 out/f.json steps=4",
+   "r11rac-1-b": "mkdir -p out ; python run11.py glide_soft_G10000_FLAGSHIP FLAGSHIP .05 out/g.json ; python run11.py pushed_HARD HARD .05 out/h.json",
+   "r11rac-1-c": "mkdir -p out ; python run11.py meet-off FLAGSHIP .05 out/m.json"
+  },
+  "files": [
+   "count.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "run11.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1d8a6c4d4ea753ef7032a2f4bb90ebf293e79bb2ac9dd26a6b077695dfdffcba",
+   "seat_commit": "5ecfa8dcd7b28c43fdd11ff7eabfe522eb6230b6",
+   "committed": "2027-01-01T16:34:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
