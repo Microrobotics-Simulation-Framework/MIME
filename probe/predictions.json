@@ -1,0 +1,74 @@
+{
+ "written": "2027-01-01T22:54:30+00:00, committed before the probe ran: diag probe r11lie-10, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11lie",
+  "arms": {
+   "r11lie-10-strand-g": "mkdir -p out ; python run.py scenes.json strand HARD .05 out/strand_H_g0_p9.json alarm=0 each=1 passes=9 guess=0 ; python run.py scenes.json strand HARD .05 out/strand_H_g2_p9.json alarm=0 each=1 passes=9 guess=2 ; true",
+   "r11lie-10-pair-g": "mkdir -p out ; python run.py scenes.json pair HARD .05 out/pair_H_g0_p9.json alarm=0 each=1 passes=9 guess=0 ; python run.py scenes.json pair HARD .05 out/pair_H_g2_p9.json alarm=0 each=1 passes=9 guess=2 ; python run.py scenes.json pair HARD .05 out/pair_H_g2_p2.json alarm=0 each=1 passes=2 guess=2 ; python run.py scenes.json pair HARD .05 out/pair_H_g1_p1.json alarm=0 each=1 passes=1 ; true",
+   "r11lie-10-boxglide-g": "mkdir -p out ; python run.py scenes.json box-glide HARD .05 out/box-glide_H_g0_p9.json alarm=0 each=1 passes=9 guess=0 ; python run.py scenes.json box-glide HARD .05 out/box-glide_H_g2_p9.json alarm=0 each=1 passes=9 guess=2 ; true",
+   "r11lie-10-s1": "mkdir -p out ; python lie.py out/one_H_p2.json S1 HARD K=0 at=2 each=1 passes=2 \"lies=0:0\" ; python lie.py out/one_H_p3.json S1 HARD K=0 at=2 each=1 passes=3 \"lies=0:0\" ; python lie.py out/one_H_p5.json S1 HARD K=0 at=2 each=1 passes=5 \"lies=0:0\" ; python lie.py out/one_F_p2.json S1 FLAGSHIP K=0 at=2 each=1 passes=2 \"lies=0:0\" ; python lie.py out/one_F_p3.json S1 FLAGSHIP K=0 at=2 each=1 passes=3 \"lies=0:0\" ; python lie.py out/one_F_p5.json S1 FLAGSHIP K=0 at=2 each=1 passes=5 \"lies=0:0\" ; true",
+   "r11lie-10-strand-h": "mkdir -p out ; python run.py scenes.json strand HARD .025 out/strand_H_h_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json strand HARD .025 out/strand_H_h_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json strand HARD .025 out/strand_H_h_p5.json alarm=0 each=1 passes=5 ; true",
+   "r11lie-10-pairbox-h": "mkdir -p out ; python run.py scenes.json pair HARD .025 out/pair_H_h_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json pair HARD .025 out/pair_H_h_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json pair HARD .025 out/pair_H_h_p5.json alarm=0 each=1 passes=5 ; python run.py scenes.json box-glide HARD .025 out/box-glide_H_h_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json box-glide HARD .025 out/box-glide_H_h_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json box-glide HARD .025 out/box-glide_H_h_p5.json alarm=0 each=1 passes=5 ; true"
+  },
+  "files": [
+   "cg.py",
+   "each.py",
+   "form.py",
+   "fresh.json",
+   "full.py",
+   "grid.py",
+   "jet.py",
+   "kern.py",
+   "lay.py",
+   "lie.py",
+   "racelie.py",
+   "read.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "step.py",
+   "truth.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "fb642f32773ae1dd1cafe934567441c65ce9da453c2a87a9b6143c77cd7bc566",
+   "seat_commit": "30cc29a2a1be872b365bcbe7df2f020e5ab591bf",
+   "committed": "2027-01-01T22:34:58+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
