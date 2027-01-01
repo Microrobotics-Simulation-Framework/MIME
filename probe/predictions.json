@@ -1,0 +1,76 @@
+{
+ "written": "2027-01-01T05:40:26+00:00, committed before the probe ran: diag probe r10grd-6, 10 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10grd",
+  "arms": {
+   "r10grd-6-00": "python grd.py discglideF_o disc-glide FLAGSHIP .025 two after=1 -- discglideF_l disc-glide FLAGSHIP .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75 -- discglideH_o disc-glide HARD .025 two after=1 -- discglideH_l disc-glide HARD .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75 -- tiltF_L tilt FLAGSHIP .025 two after=1 law=1 all.n=64 all.m=16 all.k=18 all.L=.75",
+   "r10grd-6-01": "python grd.py boxglideF_o box-glide FLAGSHIP .025 two after=1 -- boxglideF_l box-glide FLAGSHIP .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75 -- boxglideH_o box-glide HARD .025 two after=1 -- boxglideH_l box-glide HARD .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75",
+   "r10grd-6-02": "python grd.py tiltF_l tilt FLAGSHIP .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75 -- tiltH_l tilt HARD .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75 -- tiltF_n tilt FLAGSHIP .025 two law=1 all.n=32 all.m=10 all.L=.75 -- tiltF_o05p tilt FLAGSHIP .05 plain after=1 -- tiltF_o025p tilt FLAGSHIP .025 plain after=1 -- tiltF_o05t tilt FLAGSHIP .05 two after=1 -- tiltH_L tilt HARD .025 two after=1 law=1 all.n=64 all.m=16 all.k=18 all.L=.75",
+   "r10grd-6-03": "python grd.py strandF_l strand FLAGSHIP .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75 -- strandH_l strand HARD .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75 -- strandF_e strand FLAGSHIP .025 two after=1 eps=2.5e-7",
+   "r10grd-6-04": "python grd.py strandF_L strand FLAGSHIP .025 two after=1 law=1 all.n=64 all.m=16 all.k=18 all.L=.75 -- strandF_n strand FLAGSHIP .025 two law=1 all.n=32 all.m=10 all.L=.75",
+   "r10grd-6-05": "python grd.py threeF_o three FLAGSHIP .025 two after=1",
+   "r10grd-6-06": "python grd.py threeF_l three FLAGSHIP .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75",
+   "r10grd-6-07": "python grd.py threeH_o three HARD .025 two after=1",
+   "r10grd-6-08": "python grd.py threeH_l three HARD .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75",
+   "r10grd-6-09": "python grd.py cornerF_o corner FLAGSHIP .025 two after=1 -- cornerF_l corner FLAGSHIP .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75 -- pairF_o pair FLAGSHIP .025 two after=1 -- pairH_o pair HARD .025 two after=1 -- pairH_o05t pair HARD .05 two after=1 -- pairH_l pair HARD .025 two after=1 law=1 all.n=32 all.m=10 all.L=.75"
+  },
+  "files": [
+   "bend.py",
+   "cut.py",
+   "form.py",
+   "grd.py",
+   "laws.py",
+   "matter.py",
+   "open_scenes.json",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "25620af6f54bc2bb02a65c8de3f2d84c95cfca2518507e5b546e38e12057af66",
+   "seat_commit": "227225a681bba38cf84254296078d6a8e34616fb",
+   "committed": "2027-01-01T05:40:15+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
