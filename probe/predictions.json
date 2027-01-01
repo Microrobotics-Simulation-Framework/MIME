@@ -1,0 +1,77 @@
+{
+ "written": "2027-01-01T23:50:06+00:00, committed before the probe ran: diag probe r11tie-4, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "prog",
+  "arms": {
+   "r11tie-4-a": "python run11.py pair HARD .025 out/lay_new_pair_H_.025_1.json prog=new who=new lie=1 limit=50 law=.025 lay=1 side=1 nr=64",
+   "r11tie-4-b": "python run11.py pair HARD .025 out/lay_rad_pair_H_.025_1.json prog=rad who=rad lie=1 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py disc-glide HARD .05 out/lay_new_disc-glide_H_.05_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64",
+   "r11tie-4-c": "python run11.py strand HARD .05 out/lay_new_strand_H_.05_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py pair HARD .05 out/lay_new_pair_H_.05_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64"
+  },
+  "files": [
+   "count.py",
+   "film.py",
+   "films.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "kry.py",
+   "lay.py",
+   "new.py",
+   "newr.py",
+   "outline.py",
+   "plain.py",
+   "rad.py",
+   "run11.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "soft.py",
+   "step.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e4c82e163f0838ee3d0dc665d75bfd36a0330617b98d50319acfcab7d37b3fcd",
+   "seat_commit": "d4dd0a5862fcb216b6a9baabe00c217abcebf3bb",
+   "committed": "2027-01-01T23:40:44+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
