@@ -1,0 +1,6 @@
+r10cmb-2i-tt1
+r10cmb-2i-tt2
+r10cmb-2i-tt3
+r10cmb-2i-y3
+r10cmb-2i-y4
+r10cmb-2i-z1
