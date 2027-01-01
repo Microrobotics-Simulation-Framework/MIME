@@ -1,0 +1,1 @@
+a0	mkdir -p out ; python small.py unpack keep/new_pair_HARD_.0125_2.xz new_pair_HARD_.0125_2.state ; timeout 3500 python run11.py pair HARD .0125 out/new_pair_HARD_.0125_2.json who=new lie=2 limit=50 prog=new soft=newsoft resume=new_pair_HARD_.0125_2.state
