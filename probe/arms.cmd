@@ -1,0 +1,1 @@
+r11lin-yq24-a	mkdir -p out ; timeout 3540 python run11.py pushed_HARD HARD .0125 out/plain_pushed_HARD_HARD_.0125_0.json who=plain lie=0 limit=52 prog=plain resume=plain_pushed_HARD_HARD_.0125_0.state
