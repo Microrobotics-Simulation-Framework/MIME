@@ -1,0 +1,1 @@
+r11lin-y1-a	mkdir -p out ; timeout 3540 python run11.py meet-off HARD .05 out/plain_meet-off_HARD_.05_0.json who=plain lie=0 limit=52 prog=plain resume=plain_meet-off_HARD_.05_0.state ; timeout 3540 python run11.py pushed_HARD HARD .025 out/plain_pushed_HARD_HARD_.025_0.json who=plain lie=0 limit=52 prog=plain resume=plain_pushed_HARD_HARD_.025_0.state
