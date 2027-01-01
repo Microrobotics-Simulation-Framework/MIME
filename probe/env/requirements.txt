@@ -1,0 +1,12 @@
+intel-cmplr-lib-ur==2026.3.0
+intel-openmp==2026.3.0
+mkl==2026.3.0
+netgen-mesher==6.2.2608
+netgen_occt==7.8.1
+ngsolve==6.2.2608
+ngsolve_openblas==0.3.33
+numpy==2.5.5
+scipy==1.18.1
+tbb==2023.3.0
+tcmlib==1.7.0
+umf==1.3.0
