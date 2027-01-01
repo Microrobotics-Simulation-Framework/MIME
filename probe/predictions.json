@@ -1,0 +1,71 @@
+{
+ "written": "2027-01-01T05:30:13+00:00, committed before the probe ran: diag probe r10cmb-2g, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10cmb",
+  "arms": {
+   "r10cmb-2g-to1": "mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_OLD_l0 th=0 passes=2 wind=line dt=.05 T=1.5 ; timeout 57m python cmbrun.py three HARD tag=three_H_OLD_l1 th=0 passes=2 wind=line turn=.5,0,.5 dt=.05 T=1.5 ; timeout 57m python cmbrun.py three HARD tag=three_H_OLD_l2 th=0 passes=2 wind=line turn=0,.25,0 room=.25,.4 dt=.05 T=1.5 ; true",
+   "r10cmb-2g-to2": "mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_OLD_l3 th=0 passes=2 wind=line n=96 dt=.05 T=1.5 ; timeout 57m python cmbrun.py three HARD tag=three_H_OLD_l4 th=0 passes=2 wind=line room=.4,-.3 dt=.05 T=1.5 ; timeout 57m python cmbrun.py three HARD tag=three_H_OLD_l5 th=0 passes=2 wind=line turn=.25,.25,.5 room=-.25,.2 dt=.05 T=1.5 ; true",
+   "r10cmb-2g-ft2": "mkdir -p out ; timeout 57m python cmbrun.py faces HARD tag=faces_H_THREE2_l3 passes=2 end=1 wind=line g=.5 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_THREE2_l4 passes=2 end=1 wind=line room=.4,-.3 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_THREE2_l5 passes=2 end=1 wind=line sc=.005 room=-.25,.2 dt=.05 ; true",
+   "r10cmb-2g-sqF": "mkdir -p out ; timeout 57m python cmbrun.py strand FLAGSHIP tag=strand_F_OLD_l0_third th=0 passes=2 wind=line dt=1/60 ; timeout 57m python run.py scenes.json strand FLAGSHIP .016666666666666666 out/strand_F_TWO_l0_third.json two=1 alarm=0 ; true",
+   "r10cmb-2g-cqF": "mkdir -p out ; timeout 57m python cmbrun.py corner FLAGSHIP tag=corner_F_OLD_l0_third th=0 passes=2 wind=line dt=1/60 ; timeout 57m python run.py scenes.json corner FLAGSHIP .016666666666666666 out/corner_F_TWO_l0_third.json two=1 alarm=0 ; true",
+   "r10cmb-2g-cqH2": "mkdir -p out ; timeout 57m python run.py scenes.json corner HARD .016666666666666666 out/corner_H_TWO_l0_third.json two=1 alarm=0 ; true",
+   "r10cmb-2g-tqF2": "mkdir -p out ; timeout 57m python run.py scenes.json three FLAGSHIP .016666666666666666 out/three_F_TWO_l0_third.json two=1 alarm=0 ; true"
+  },
+  "files": [
+   "cmb.py",
+   "cmbrun.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ce75a1face99761d1712ce7c264477685d1f99ac9bf171fe38c89972efdf5f14",
+   "seat_commit": "c39a556cb0fd8f0d637635775a99ced737a83ac2",
+   "committed": "2027-01-01T04:58:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
