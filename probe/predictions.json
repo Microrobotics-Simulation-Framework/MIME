@@ -1,0 +1,68 @@
+{
+ "written": "2027-01-01T00:51:56+00:00, committed before the probe ran: diag probe r10bl2-23, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10bl2",
+  "arms": {
+   "r10bl2-23-a": "mkdir -p out ; python run.py scenes.json meet FLAGSHIP 0.05 out/meet_F_.05_one.json  ; python run.py scenes.json free-disc FLAGSHIP 0.05 out/free-disc_F_.05_one.json  ; python run.py scenes.json free-disc FLAGSHIP 0.025 out/free-disc_F_.025_one.json",
+   "r10bl2-23-b": "mkdir -p out ; python run.py scenes.json meet FLAGSHIP 0.025 out/meet_F_.025_one.json",
+   "r10bl2-23-c": "mkdir -p out ; python run.py scenes.json free-box FLAGSHIP 0.05 out/free-box_F_.05_one.json  ; python run.py scenes.json free-box FLAGSHIP 0.025 out/free-box_F_.025_one.json",
+   "r10bl2-23-d": "mkdir -p out ; python run.py scenes.json free-box HARD 0.05 out/free-box_H_.05_one.json  ; python run.py scenes.json free-disc HARD 0.05 out/free-disc_H_.05_one.json  ; python run.py scenes.json free-disc HARD 0.025 out/free-disc_H_.025_one.json",
+   "r10bl2-23-e": "mkdir -p out ; python run.py scenes.json meet HARD 0.05 out/meet_H_.05_one.json",
+   "r10bl2-23-f": "mkdir -p out ; python run.py scenes.json meet-off FLAGSHIP 0.05 out/meet-off_F_.05_one.json",
+   "r10bl2-23-g": "mkdir -p out ; python run.py scenes.json meet-off FLAGSHIP 0.025 out/meet-off_F_.025_one.json",
+   "r10bl2-23-h": "mkdir -p out ; python run.py scenes.json meet-off HARD 0.05 out/meet-off_H_.05_one.json",
+   "r10bl2-23-i": "mkdir -p out ; python run.py scenes.json free-disc FLAGSHIP 0.05 out/free-disc_F_.05_tie0.json tie=0 ; python run.py scenes.json meet FLAGSHIP 0.05 out/meet_F_.05_tie0_steps8.json tie=0 steps=8"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "44593070e704079a1c398806f22d5523e13b0c291ed06df6934a468dd978cd7c",
+   "seat_commit": "8a3baba17bd511e1e99d7732d804b91624fe9515",
+   "committed": "2027-01-01T00:51:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
