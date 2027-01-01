@@ -1,0 +1,3 @@
+r11rad-race7-c	mkdir -p out ; timeout 3500 python run11.py corner FLAGSHIP .0083333333 out/rad_corner_FLAGSHIP_.0083333333_0.json who=rad lie=0 limit=55 prog=rad soft=rsoft ; timeout 3500 python run11.py corner HARD .0083333333 out/rad_corner_HARD_.0083333333_0.json who=rad lie=0 limit=55 prog=rad soft=rsoft
+r11rad-race7-e	mkdir -p out ; timeout 3500 python run11.py faces FLAGSHIP .0083333333 out/rad_faces_FLAGSHIP_.0083333333_0.json who=rad lie=0 limit=55 prog=rad soft=rsoft
+r11rad-race7-f	mkdir -p out ; timeout 3500 python run11.py faces HARD .0083333333 out/rad_faces_HARD_.0083333333_0.json who=rad lie=0 limit=55 prog=rad soft=rsoft
