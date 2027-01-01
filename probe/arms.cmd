@@ -1,0 +1,4 @@
+r11lay-12-a	mkdir -p out ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_law1_cd.01_cl.25_wall1_mw8.json law=1 cd=.01 cl=.25 wall=1 mw=8 ; python run.py scenes.json corner FLAGSHIP 0.05 out/corner_F_.05_law1_cd.01_cl.25_wall1_mw8.json law=1 cd=.01 cl=.25 wall=1 mw=8
+r11lay-12-b	mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_cd.01_cl.25_wall1_mw8.json law=1 cd=.01 cl=.25 wall=1 mw=8 ; python run.py scenes.json corner HARD 0.05 out/corner_H_.05_law1_cd.01_cl.25_wall1_mw8.json law=1 cd=.01 cl=.25 wall=1 mw=8
+r11lay-12-c	mkdir -p out ; python run.py scenes.json faces HARD 0.05 out/faces_H_.05_law1_cd.01_cl.25_wall1_mw8.json law=1 cd=.01 cl=.25 wall=1 mw=8
+r11lay-12-d	mkdir -p out ; python run.py soft_scenes.json glide_soft_G10000_HARD HARD .05 out/soft_glide_H_lawB.json law=1 cd=.01 cl=.25 steps=12
