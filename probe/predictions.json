@@ -1,0 +1,68 @@
+{
+ "written": "2027-01-01T18:21:28+00:00, committed before the probe ran: diag probe r11skm-7, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11skm-7-a": "python probe.py mixed.json half-disc FLAGSHIP 0.025 out/jump_half-disc_F_1.json march=16 level=1 places=21 slope=0 next=3 span=0.018 ; python probe.py mixed.json half-disc HARD 0.025 out/jump_half-disc_H_1.json march=16 level=1 places=21 slope=0 next=3 span=0.018 ; python probe.py mixed.json bullet-disc FLAGSHIP 0.025 out/jump_bullet-disc_F_1.json march=20 level=1 places=21 slope=0 next=3 span=0.022 ; python probe.py mixed.json bullet-disc HARD 0.025 out/jump_bullet-disc_H_1.json march=20 level=1 places=21 slope=0 next=3 span=0.022 ; python probe.py mixed.json half-disc FLAGSHIP 0.025 out/jump_half-disc_F_1_plant.json march=16 level=1 places=21 slope=0 next=3 span=0.018 plant=1e-4",
+   "r11skm-7-b": "python probe.py mixed.json half-disc FLAGSHIP 0.025 out/jump_half-disc_F_0.5.json march=16 level=0.5 places=21 slope=0 next=3 span=0.036 ; python probe.py mixed.json half-disc HARD 0.025 out/jump_half-disc_H_0.5.json march=16 level=0.5 places=21 slope=0 next=3 span=0.036"
+  },
+  "files": [
+   "chk.py",
+   "form.py",
+   "free.json",
+   "grid.py",
+   "kern.py",
+   "mixed.json",
+   "mkrest.py",
+   "outline.py",
+   "probe.py",
+   "rest.py",
+   "rest_ref.json",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "slide.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ea1db766924eb50aa412f73f578a02469852811c600e40c447853ecf6c83e3d0",
+   "seat_commit": "3aa1b0eb0ccb6406794b3d433debee4e00a33c5e",
+   "committed": "2027-01-01T18:04:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
