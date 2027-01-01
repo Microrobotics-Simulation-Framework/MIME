@@ -1,0 +1,3 @@
+r11rix-13-a	mkdir -p out ; python rix.py out/box_H_b8.json box HARD law=1 cd=10 al=.00124 cl=.496 m=8 places=32 ; python rix.py out/box_H_b8_g.016.json box HARD law=1 cd=10 al=.00124 cl=.496 m=8 places=24 gap=.016
+r11rix-13-b	mkdir -p out ; python rix.py out/box_H_b32_0.json box HARD law=1 cd=10 al=.00124 cl=.124 m=32 places=32 part=0/2 ; python rix.py out/box_H_b32_g.016_0.json box HARD law=1 cd=10 al=.00124 cl=.124 m=32 places=24 gap=.016 part=0/2
+r11rix-13-c	mkdir -p out ; python rix.py out/box_H_b32_1.json box HARD law=1 cd=10 al=.00124 cl=.124 m=32 places=32 part=1/2 ; python rix.py out/box_H_b32_g.016_1.json box HARD law=1 cd=10 al=.00124 cl=.124 m=32 places=24 gap=.016 part=1/2
