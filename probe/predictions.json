@@ -1,0 +1,67 @@
+{
+ "written": "2027-01-01T22:50:15+00:00, committed before the probe ran: diag probe r11bld-1, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "go",
+  "arms": {
+   "r11bld-1-a": "python today.py disc-glide HARD .05 out/disc-glide_H_old.json room=old ; python today.py disc-glide HARD .05 out/disc-glide_H_even.json room=even ; python today.py disc-glide FLAGSHIP .05 out/disc-glide_F_old.json room=old ; python today.py disc-glide FLAGSHIP .05 out/disc-glide_F_even.json room=even",
+   "r11bld-1-b": "python today.py box-glide HARD .05 out/box-glide_H_old.json room=old ; python today.py box-glide HARD .05 out/box-glide_H_even.json room=even",
+   "r11bld-1-c": "python today.py strand HARD .05 out/strand_H_old.json room=old ; python today.py strand HARD .05 out/strand_H_even.json room=even",
+   "r11bld-1-d": "python today.py strand HARD .05 out/strand_H_evenH.5.json room=even H=.5 ; python today.py strand FLAGSHIP .05 out/strand_F_even.json room=even",
+   "r11bld-1-e": "python today.py strand FLAGSHIP .05 out/strand_F_old.json room=old ; python today.py box-glide FLAGSHIP .05 out/box-glide_F_even.json room=even",
+   "r11bld-1-f": "python today.py corner HARD .05 out/corner_H_old.json room=old ; python today.py corner HARD .05 out/corner_H_even.json room=even"
+  },
+  "files": [
+   "form.py",
+   "free.json",
+   "grid.py",
+   "kern.py",
+   "mixed.json",
+   "outline.py",
+   "scene10.py",
+   "scenes.json",
+   "soft_scenes.json",
+   "solve.py",
+   "today.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "642f2d06c22f035e5e12abed71277d3212cd7ffc3710f76c2f6603856bb92d3f",
+   "seat_commit": "dc3f1b01a24bb2d22aa14797c3e306c0ef2d49f9",
+   "committed": "2027-01-01T22:50:12+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
