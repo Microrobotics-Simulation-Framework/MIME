@@ -1,0 +1,73 @@
+{
+ "written": "2027-01-01T22:28:11+00:00, committed before the probe ran: diag probe r11skm-20, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11skm-20-a": "python run.py mixed.json half-disc FLAGSHIP .0125 out/half-disc_F_.0125_lay.json law=.025 lay=1 side=1 nr=64",
+   "r11skm-20-b": "python run.py mixed.json half-disc HARD .0125 out/half-disc_H_.0125_lay.json law=.025 lay=1 side=1 nr=64"
+  },
+  "files": [
+   "chk.py",
+   "cutin.py",
+   "form.py",
+   "free.json",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "mixed.json",
+   "mkrest.py",
+   "outline.py",
+   "probe.py",
+   "rest.py",
+   "rest_ref.json",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "sink.json",
+   "slide.py",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "36db2c51fd859054a73134df376a40e4d31c5f46305bdc043d1f6d6c6c258949",
+   "seat_commit": "0bd6b38ac3150d08651083ce5fa693d7698863c7",
+   "committed": "2027-01-01T22:28:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
