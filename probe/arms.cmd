@@ -1,0 +1,1 @@
+q4	python -B -W ignore can.py n=4 m=2 nl=2 hR=.5 cyl="(1.,1.)" na=12 nr=6 nm=5 tau="(1e-10,)" -- mot=x gap=.1 -- mot=x gap=.03 -- mot=z gap=.1 -- mot=z gap=.03 -- mot=x gap=.1 rim=0 -- mot=x gap=.03 rim=0 -- mot=z gap=.03 rim=0 -- mot=x gap=.03 pw=1 -- mot=x gap=.1 sig=.02 -- mot=x gap=.1 sig=.15 -- mot=x gap=.1 rsz=.05 nr=8 > out/q4.txt
