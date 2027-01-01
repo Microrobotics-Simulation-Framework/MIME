@@ -1,0 +1,69 @@
+{
+ "written": "2027-01-01T16:35:15+00:00, committed before the probe ran: diag probe r11lay-1, 9 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11lay",
+  "arms": {
+   "r11lay-1-a": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.025 out/box-glide_H_.025_frozen.json  ; python run.py scenes.json box-glide HARD 0.025 out/box-glide_H_.025_law1.json law=1",
+   "r11lay-1-b": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_level.5.json level=.5",
+   "r11lay-1-c": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.025 out/box-glide_H_.025_level.5.json level=.5",
+   "r11lay-1-d": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_level.5.json law=1 level=.5",
+   "r11lay-1-e": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_m10.json law=1 m=10 ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_m4.json law=1 m=4 ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_m24.json law=1 m=24",
+   "r11lay-1-f": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_k8.json law=1 k=8 ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_na6.json law=1 na=6 ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_k32.json law=1 k=32",
+   "r11lay-1-g": "mkdir -p out ; python run.py scenes.json box-glide FLAGSHIP 0.05 out/box-glide_F_.05_law1.json law=1 ; python run.py scenes.json box-glide FLAGSHIP 0.025 out/box-glide_F_.025_law1.json law=1",
+   "r11lay-1-h": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_wall1.json law=1 wall=1 ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_two1.json law=1 two=1",
+   "r11lay-1-i": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_cl.25.json law=1 cl=.25 ; python run.py scenes.json box-glide HARD 0.05 out/box-glide_H_.05_law1_cl1.json law=1 cl=1"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "6e155dcf90ae4d4941d5144540a5b84138dad2792bbbd5936cfd0bff98564e58",
+   "seat_commit": "0c4131b6ac89f1603bf208df1fe40d643ebe1e15",
+   "committed": "2027-01-01T16:26:10+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
