@@ -1,0 +1,13 @@
+r11b3d-m2	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"still":0,"n":2,"lay":[0.05,0.2],"H":0.6,"zw":[0.05,0.2],"wall":300,"chk":1}' out/r.json
+r11b3d-m3	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"still":0,"n":3,"lay":[0.05,0.2],"H":0.45,"zw":[0.05,0.2],"wall":400,"chk":1}' out/r.json
+r11b3d-a2	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":2,"lay":[0.05,0.2],"H":0.6,"zw":[0.05,0.2]}' out/r.json
+r11b3d-a2nz	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":2,"lay":[0.05,0.2],"H":0.6,"zw":[]}' out/r.json
+r11b3d-a2nl	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2]}' out/r.json
+r11b3d-a2h	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":2,"lay":[0.05,0.2],"H":0.6,"zw":[0.05,0.2],"hm":0.35,"k1":0.4,"k2":0.33,"nr":4}' out/r.json
+r11b3d-a3	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.05,0.2],"H":0.45,"zw":[0.05,0.2]}' out/r.json
+r11b3d-a3nl	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2]}' out/r.json
+r11b3d-a3t	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.02,0.08,0.25],"H":0.45,"zw":[0.02,0.08,0.25]}' out/r.json
+r11b3d-af	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":3,"lay":[0.05,0.2],"H":0.35,"zw":[0.05,0.2]}' out/r.json
+r11b3d-h2	python -W ignore m3.py '{"scene":"along","rho":1000,"dt":0.05,"steps":1,"still":1,"n":2,"lay":[0.05,0.2],"H":0.6,"zw":[0.05,0.2]}' out/r.json
+r11b3d-h2t	python -W ignore m3.py '{"scene":"along","rho":1000,"dt":0.05,"steps":1,"still":1,"n":2,"lay":[0.015,0.06,0.25],"H":0.6,"zw":[0.015,0.06,0.25]}' out/r.json
+r11b3d-a2c	python -W ignore m3.py '{"scene":"along","rho":100,"dt":0.05,"steps":1,"still":1,"n":2,"lay":[0.05,0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"hm":0.9,"k1":0.8,"k2":0.6}' out/r.json
