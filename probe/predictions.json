@@ -1,0 +1,62 @@
+{
+ "written": "2027-01-01T19:15:10+00:00, committed before the probe ran: diag probe r11rix-0, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11rix",
+  "arms": {
+   "r11rix-0-a": "mkdir -p out ; python run.py scenes.json box-glide HARD 0.05 out/bg.json steps=3 ; python rix.py out/box_H_frozen_t.json box HARD part=0/32 ; python rix.py out/box_H_law_t.json box HARD part=0/32 law=1 wall=1 cd=.01 cl=.25",
+   "r11rix-0-b": "mkdir -p out ; python rix.py out/box_H_law_.5_t.json box HARD part=0/64 law=1 wall=1 cd=.01 cl=.25 level=.5 ; python rix.py out/box_H_half_t.json box HARD part=0/64 level=.5 ; python rix.py out/boxes_H_t.json boxes HARD part=0/64 ; python rix.py out/discs_H_t.json discs HARD part=0/64 slide=turn"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "rix.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e354d00b5f858b93374c69b5393834d21181fc458365330460116bc2cdd69540",
+   "seat_commit": "45ebc1695669baca4bd23079402e836d6e236b21",
+   "committed": "2027-01-01T19:14:26+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
