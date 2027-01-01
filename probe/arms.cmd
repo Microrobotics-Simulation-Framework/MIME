@@ -1,0 +1,4 @@
+r10ju3-w4a-yf1-h	mkdir -p out ; python ref.py F1 HARD mode=back dt=.05 order=1 ; python ref.py F1 HARD mode=back dt=.05 order=2 ; python ref.py F1 HARD mode=back dt=.025 order=1 ; python ref.py F1 HARD mode=back dt=.025 order=2 ; true
+r10ju3-w4a-yf3-h	mkdir -p out ; python ref.py F3 HARD mode=back dt=.05 order=1 ; python ref.py F3 HARD mode=back dt=.05 order=2 ; python ref.py F3 HARD mode=back dt=.025 order=1 ; python ref.py F3 HARD mode=back dt=.025 order=2 ; true
+r10ju3-w4a-yp1-h	mkdir -p out ; python ref.py P1 HARD mode=back dt=.05 order=1 ; python ref.py P1 HARD mode=back dt=.05 order=2 ; python ref.py P1 HARD mode=back dt=.025 order=1 ; python ref.py P1 HARD mode=back dt=.025 order=2 ; true
+r10ju3-w4a-yd1-h	mkdir -p out ; python ref.py D1 HARD mode=back dt=.05 order=1 ; python ref.py D1 HARD mode=back dt=.05 order=2 ; python ref.py D1 HARD mode=back dt=.025 order=1 ; python ref.py D1 HARD mode=back dt=.025 order=2 ; true
