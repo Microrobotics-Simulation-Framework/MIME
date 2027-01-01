@@ -1,0 +1,62 @@
+{
+ "written": "2027-01-01T18:02:59+00:00, committed before the probe ran: diag probe r11c3d-e, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11c3d-e1": "python -W ignore c3d.py '{\"lat\": [0.06, 0.2, 0.5], \"dep\": [0.03, 0.1, 0.28, 0.6], \"n\": 8, \"nd\": 4, \"hr\": 0.4286, \"c\": 0.6, \"mir\": [0, 1], \"ax\": 0, \"cen\": [-0.4375, 0, 1.3], \"rho\": 100, \"dt\": 0.05, \"steps\": 20, \"eps\": 1e-09, \"thin\": [0, 0.04, 0.15], \"minutes\": 52, \"out\": \"along_FL_0.05_G3\"}'",
+   "r11c3d-e2": "python -W ignore c3d.py '{\"lat\": [0.06, 0.2, 0.5], \"dep\": [0.03, 0.1, 0.28, 0.6], \"n\": 8, \"nd\": 4, \"hr\": 0.4286, \"c\": 0.6, \"mir\": [1, 1], \"ax\": 2, \"sg\": -1.0, \"cen\": [0, 0, 2.175], \"rho\": 100, \"dt\": 0.05, \"steps\": 20, \"eps\": 1e-09, \"thin\": [0, 0.04, 0.15], \"minutes\": 52, \"out\": \"to_FL_0.05_G3\"}'",
+   "r11c3d-e3": "python -W ignore c3d.py '{\"lat\": [0.12, 0.45], \"dep\": [0.04, 0.15, 0.5], \"n\": 6, \"nd\": 3, \"hr\": 0.5, \"c\": 0.5, \"mir\": [0, 1], \"ax\": 0, \"cen\": [-0.4375, 0, 1.3], \"rho\": 100, \"dt\": 0.05, \"steps\": 20, \"eps\": 1e-09, \"thin\": [0, 0.04, 0.15], \"minutes\": 52, \"out\": \"along_FL_0.05_G2\"}'"
+  },
+  "files": [
+   "c3d.py",
+   "form.py",
+   "rules.py",
+   "wf.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4",
+   "OMP_NUM_THREADS=4",
+   "NUMBA_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "01be5e5169e10059bb6c3e685fe37b43ac263ca6168f4920b3c319740c7ddc28",
+   "seat_commit": "b248bf26b114f6f88a94bfb70cdd0f19913e5b10",
+   "committed": "2027-01-01T18:02:56+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
