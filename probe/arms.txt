@@ -1,0 +1,12 @@
+r10psh-y-off05
+r10psh-y-off025
+r10psh-y-oblh05
+r10psh-y-oblh025
+r10psh-y-oblh0125
+r10psh-y-offh05
+r10psh-y-offh025
+r10psh-y-meet05
+r10psh-y-offt025
+r10psh-y-pairh
+r10psh-y-pair
+r10psh-y-strand
