@@ -1,0 +1,233 @@
+{
+"close-corner": {
+"room": [
+8,
+6
+],
+"mu": 1.0,
+"rho": {
+"FLAGSHIP": 100.0,
+"HARD": 1000.0
+},
+"dt": [
+0.05,
+0.025
+],
+"T": 1.0,
+"judge_from": 0.35,
+"bodies": [
+{
+"shape": "half",
+"r": 0.8
+}
+],
+"q0": [
+[
+4.0,
+0.7107820843912507,
+0.3
+]
+],
+"move": {
+"kind": "free",
+"density_ratio": [
+1.0
+],
+"push_per_density": [
+[
+0.0,
+-4.021238596594939,
+0.0
+]
+],
+"push_time": 0.25
+},
+"note": "free, pushed at the floor from .15"
+},
+"close-flat": {
+"room": [
+8,
+6
+],
+"mu": 1.0,
+"rho": {
+"FLAGSHIP": 100.0,
+"HARD": 1000.0
+},
+"dt": [
+0.05,
+0.025
+],
+"T": 1.0,
+"judge_from": 0.35,
+"bodies": [
+{
+"shape": "half",
+"r": 0.8
+}
+],
+"q0": [
+[
+4.0,
+0.4895305452627089,
+0.0
+]
+],
+"move": {
+"kind": "free",
+"density_ratio": [
+1.0
+],
+"push_per_density": [
+[
+0.0,
+-4.021238596594939,
+0.0
+]
+],
+"push_time": 0.25
+},
+"note": "free, pushed at the floor from .15"
+},
+"close-round": {
+"room": [
+8,
+6
+],
+"mu": 1.0,
+"rho": {
+"FLAGSHIP": 100.0,
+"HARD": 1000.0
+},
+"dt": [
+0.05,
+0.025
+],
+"T": 1.0,
+"judge_from": 0.35,
+"bodies": [
+{
+"shape": "half",
+"r": 0.8
+}
+],
+"q0": [
+[
+4.0,
+0.610469454737291,
+3.141592653589793
+]
+],
+"move": {
+"kind": "free",
+"density_ratio": [
+1.0
+],
+"push_per_density": [
+[
+0.0,
+-4.021238596594939,
+0.0
+]
+],
+"push_time": 0.25
+},
+"note": "free, pushed at the floor from .15"
+},
+"close-rbox": {
+"room": [
+8,
+6
+],
+"mu": 1.0,
+"rho": {
+"FLAGSHIP": 100.0,
+"HARD": 1000.0
+},
+"dt": [
+0.05,
+0.025
+],
+"T": 1.0,
+"judge_from": 0.35,
+"bodies": [
+{
+"shape": "rbox",
+"wh": [
+2.0,
+1.6
+],
+"r": 0.1
+}
+],
+"q0": [
+[
+4.0,
+1.1847037283831299,
+0.3
+]
+],
+"move": {
+"kind": "free",
+"density_ratio": [
+1.0
+],
+"push_per_density": [
+[
+0.0,
+-12.765663706143592,
+0.0
+]
+],
+"push_time": 0.25
+},
+"note": "free, pushed at the floor from .15"
+},
+"close-box": {
+"room": [
+8,
+6
+],
+"mu": 1.0,
+"rho": {
+"FLAGSHIP": 100.0,
+"HARD": 1000.0
+},
+"dt": [
+0.05,
+0.025
+],
+"T": 1.0,
+"judge_from": 0.35,
+"bodies": [
+{
+"box": [
+2.0,
+1.6
+]
+}
+],
+"q0": [
+[
+4.0,
+1.2097893979618244,
+0.3
+]
+],
+"move": {
+"kind": "free",
+"density_ratio": [
+1.0
+],
+"push_per_density": [
+[
+0.0,
+-12.799999999999999,
+0.0
+]
+],
+"push_time": 0.25
+},
+"note": "free, pushed at the floor from .15"
+}
+}
