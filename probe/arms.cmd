@@ -1,0 +1,6 @@
+r10sh3-c1	python low.py '{"g": 0.3, "n": 4, "nf": 2, "qf": 1.6}' '{"g": 0.3, "n": 6, "nf": 3, "qf": 1.6}' '{"g": 0.3, "n": 8, "nf": 4, "qf": 1.6}' '{"g": 0.1, "n": 4, "nf": 2, "qf": 1.6}' '{"g": 0.1, "n": 6, "nf": 3, "qf": 1.6}' '{"g": 0.1, "n": 8, "nf": 4, "qf": 1.6}' '{"g": 0.03, "n": 4, "nf": 2, "qf": 1.6}' '{"g": 0.03, "n": 6, "nf": 3, "qf": 1.6}' '{"g": 0.03, "n": 8, "nf": 4, "qf": 1.6}'
+r10sh3-c2	python low.py '{"g": 0.1, "n": 10, "nf": 5, "qf": 1.6}'
+r10sh3-c3	python low.py '{"pose": "m", "g": 0.1, "max": 42000}'
+r10sh3-c4	python low.py '{"pose": "e", "g": 0.1, "max": 42000}'
+r10sh3-c5	python low.py '{"pose": "c", "g": 0.1, "max": 42000}'
+r10sh3-c6	python low.py '{"pose": "m", "g": 0.03, "max": 42000}'

@@ -1,0 +1,17 @@
+[
+ {
+  "path": "low.py",
+  "sha256_local": "44b2d61f8945021c2bed640b04588fba71786285158b33ff092b27492efd36b8",
+  "sha256_copied": "44b2d61f8945021c2bed640b04588fba71786285158b33ff092b27492efd36b8"
+ },
+ {
+  "path": "mesh.npz",
+  "sha256_local": "9d0a3ddb274812a9580d31764ba96012c98bb78e13402522526ffa6f6f6128b5",
+  "sha256_copied": "9d0a3ddb274812a9580d31764ba96012c98bb78e13402522526ffa6f6f6128b5"
+ },
+ {
+  "path": "poses.py",
+  "sha256_local": "85ecbe9ce4d3c574399851e523ee48e31faa1e6d6cf3a96e8c89957850e56f7d",
+  "sha256_copied": "85ecbe9ce4d3c574399851e523ee48e31faa1e6d6cf3a96e8c89957850e56f7d"
+ }
+]
