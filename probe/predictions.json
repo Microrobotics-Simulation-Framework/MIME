@@ -1,0 +1,62 @@
+{
+ "written": "2027-01-01T04:23:28+00:00, committed before the probe ran: diag probe r10sh3-m, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r10sh3-m1": "python -W ignore form.py '{\"do\": \"posed\", \"n\": 6, \"nd\": 3, \"hr\": 0.33333, \"c\": 0.5, \"q_\": 1.5, \"qd\": 1.5, \"pose\": \"c\", \"g\": 0.1, \"procs\": 4}'",
+   "r10sh3-m2": "python -W ignore form.py '{\"do\": \"posed\", \"n\": 6, \"nd\": 3, \"hr\": 0.33333, \"c\": 0.5, \"q_\": 1.5, \"qd\": 1.5, \"pose\": \"e\", \"g\": 0.1, \"procs\": 4}'",
+   "r10sh3-m3": "python -W ignore form.py '{\"do\": \"posed\", \"n\": 6, \"nd\": 3, \"hr\": 0.33333, \"c\": 0.5, \"q_\": 1.5, \"qd\": 1.5, \"pose\": \"m\", \"g\": 0.1, \"procs\": 4}'",
+   "r10sh3-m4": "python -W ignore form.py '{\"do\": \"posed\", \"n\": 6, \"nd\": 3, \"hr\": 0.33333, \"c\": 0.5, \"q_\": 1.5, \"qd\": 1.5, \"pose\": \"c\", \"g\": 0.03, \"procs\": 4}'",
+   "r10sh3-m5": "python -W ignore form.py '{\"do\": \"posed\", \"n\": 6, \"nd\": 3, \"hr\": 0.33333, \"c\": 0.5, \"q_\": 1.5, \"qd\": 1.5, \"pose\": \"m\", \"g\": 0.03, \"procs\": 4}'"
+  },
+  "files": [
+   "form.py",
+   "poses.py",
+   "wf.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e49e8895c2bed6db00df64d2abd646d0766ffa57dd689f84ec544f25db26d138",
+   "seat_commit": "4a7a9270c38a1dbac2afb10a473734c5adaf8f1e",
+   "committed": "2027-01-01T04:23:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
