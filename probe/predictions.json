@@ -1,0 +1,76 @@
+{
+ "written": "2027-01-01T20:00:51+00:00, committed before the probe ran: diag probe r11new-r6, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "prog",
+  "arms": {
+   "a0": "mkdir -p out ; timeout 3500 python run11.py pair HARD .025 out/new_pair_HARD_.025_5.json who=new lie=5 limit=50 prog=new soft=newsoft ; python small.py unpack keep/new_meet-off_HARD_.05_0.xz new_meet-off_HARD_.05_0.state ; timeout 3500 python run11.py meet-off HARD .05 out/new_meet-off_HARD_.05_0.json who=new lie=0 limit=50 prog=new soft=newsoft resume=new_meet-off_HARD_.05_0.state",
+   "b1": "mkdir -p out ; timeout 3500 python run11.py corner FLAGSHIP .025 out/new_corner_FLAGSHIP_.025_0.json who=new lie=0 limit=50 prog=new soft=newsoft ; timeout 3500 python run11.py strand FLAGSHIP .05 out/new_strand_FLAGSHIP_.05_0.json who=new lie=0 limit=50 prog=new soft=newsoft",
+   "c2": "mkdir -p out ; timeout 3500 python run11.py pair FLAGSHIP .025 out/new_pair_FLAGSHIP_.025_0.json who=new lie=0 limit=50 prog=new soft=newsoft ; timeout 3500 python run11.py corner HARD .05 out/new_corner_HARD_.05_0.json who=new lie=0 limit=50 prog=new soft=newsoft",
+   "d3": "mkdir -p out ; timeout 3500 python run11.py pair FLAGSHIP .025 out/new_pair_FLAGSHIP_.025_1.json who=new lie=1 limit=50 prog=new soft=newsoft ; timeout 3500 python run11.py faces FLAGSHIP .05 out/new_faces_FLAGSHIP_.05_0.json who=new lie=0 limit=50 prog=new soft=newsoft",
+   "e4": "mkdir -p out ; timeout 3500 python run11.py pair FLAGSHIP .025 out/new_pair_FLAGSHIP_.025_2.json who=new lie=2 limit=50 prog=new soft=newsoft ; timeout 3500 python run11.py pair HARD .05 out/new_pair_HARD_.05_1.json who=new lie=1 limit=50 prog=new soft=newsoft"
+  },
+  "files": [
+   "count.py",
+   "form.py",
+   "grid.py",
+   "keep/new_meet-off_HARD_.05_0.xz",
+   "kern.py",
+   "new.py",
+   "newsoft.py",
+   "run11.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "small.py",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.5,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "4653f0a621e8931c4add22d4b8849c6e5251b05eb2efa7d161196a8b8f9dd08e",
+   "seat_commit": "20cb548e78f38834affbc525b138cf9febb68930",
+   "committed": "2027-01-01T19:30:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
