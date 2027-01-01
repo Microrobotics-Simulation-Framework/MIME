@@ -1,0 +1,52 @@
+{
+ "written": "2027-01-01T17:36:05+00:00, committed before the probe ran: diag probe r11r3d-5, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11r3d-pm12": "python fit3.py '{\"scene\":\"balls-pass\",\"hb\":0.25,\"hr\":0.9,\"hg\":0.2,\"rg\":0.6,\"dt\":0.0125}' out/r.json",
+   "r11r3d-pf25": "python fit3.py '{\"scene\":\"balls-pass\",\"hb\":0.2,\"hr\":0.9,\"hg\":0.14,\"rg\":0.6,\"lay\":[0.02,0.04,0.07],\"dt\":0.025}' out/r.json",
+   "r11r3d-pc12": "python fit3.py '{\"scene\":\"balls-pass\",\"k\":2,\"hb\":0.3,\"hr\":1.0,\"hg\":0.2,\"rg\":0.6,\"dt\":0.0125}' out/r.json"
+  },
+  "files": [
+   "fit3.py"
+  ],
+  "python": "3.13.18",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "mkl==2026.3.0",
+   "netgen-mesher==6.2.2608",
+   "netgen_occt==7.8.1",
+   "ngsolve==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libgl1",
+   "libglu1-mesa",
+   "libgomp1",
+   "libx11-6",
+   "libxmu6"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "1f3eab00359bc1f917a5ffedf1df748bb2d60e32ca71b3a474d1de765b24dc8d",
+   "seat_commit": "c944a31cbd828a597640f6eb329b04ba5d50df42",
+   "committed": "2027-01-01T17:35:59+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
