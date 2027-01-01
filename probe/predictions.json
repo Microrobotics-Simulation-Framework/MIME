@@ -1,0 +1,37 @@
+{
+ "written": "2027-01-01T16:46:29+00:00, committed before the probe ran: diag probe r11b3d-0, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11b3d-m2": "python -W ignore m3.py '{\"scene\":\"along\",\"rho\":100,\"dt\":0.05,\"steps\":20,\"still\":0,\"n\":2,\"lay\":[0.05,0.2],\"H\":0.6,\"zw\":[0.05,0.2],\"wall\":300,\"chk\":1}' out/r.json"
+  },
+  "files": [
+   "at3.py",
+   "chol.py",
+   "m3.py",
+   "wf.py"
+  ],
+  "python": "3.15.0",
+  "requirements": [
+   "numpy==2.5.5",
+   "scipy==1.18.1"
+  ],
+  "system_packages": [],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "bee27ce5ccf050f2f6402a92c79e66c8cc6ac6482d74ee44887e2ce060d60d3b",
+   "seat_commit": "a298295bd33d3cbf5e0facd008f8344a8a6b56f9",
+   "committed": "2027-01-01T16:45:21+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
