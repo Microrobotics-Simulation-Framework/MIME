@@ -1,0 +1,12 @@
+r11rad-1-a	mkdir -p out ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_rad.json  ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_rad.json  ; python run.py scenes.json disc-glide FLAGSHIP 0.025 out/disc-glide_F_.025_rad.json  ; python run.py scenes.json disc-glide FLAGSHIP 0.05 out/disc-glide_F_.05_start0.json start=0 ; python run.py scenes.json disc-glide FLAGSHIP 0.025 out/disc-glide_F_.025_start0.json start=0
+r11rad-1-b	mkdir -p out ; python run.py scenes.json three FLAGSHIP 0.025 out/three_F_.025_rad.json
+r11rad-1-c	mkdir -p out ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_rad.json  ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes1.json passes=1
+r11rad-1-d	mkdir -p out ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_turn.5-0_passes1.json turn=.5,0 passes=1 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_turn.5-0.json turn=.5,0
+r11rad-1-e	mkdir -p out ; python run.py scenes.json pair HARD 0.025 out/pair_H_.025_rad.json
+r11rad-1-f	mkdir -p out ; python run.py scenes.json disc-glide HARD 0.05 out/disc-glide_H_.05_rad.json  ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_rad.json  ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_passes1.json passes=1 ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_passes1.json passes=1
+r11rad-1-g	mkdir -p out ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_film1.json film=1 ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_film1.json film=1
+r11rad-1-h	mkdir -p out ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_steps6_plantlowK_alarm0.json steps=6 plant=lowK alarm=0 ; python run.py scenes.json three FLAGSHIP 0.05 out/three_F_.05_steps6_skew0_alarm0.json steps=6 skew=0 alarm=0 ; python run.py scenes.json strand FLAGSHIP 0.05 out/strand_F_.05_plantsign_alarm0.json plant=sign alarm=0
+r11rad-1-i	mkdir -p out ; python run.py scenes.json meet-off FLAGSHIP 0.05 out/meet-off_F_.05_rad.json
+r11rad-1-j	mkdir -p out ; python run.py scenes.json meet-off FLAGSHIP 0.05 out/meet-off_F_.05_film0.json film=0
+r11rad-1-k	mkdir -p out ; python run.py scenes.json meet FLAGSHIP 0.05 out/meet_F_.05_film0.json film=0 ; python run.py scenes.json meet FLAGSHIP 0.05 out/meet_F_.05_rad.json
+r11rad-1-l	mkdir -p out ; python run.py scenes.json meet-off HARD 0.05 out/meet-off_H_.05_rad.json
