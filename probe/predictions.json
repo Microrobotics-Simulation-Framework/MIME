@@ -1,0 +1,58 @@
+{
+ "written": "2027-01-01T02:35:36+00:00, committed before the probe ran: diag probe r10mx2-o, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "old2": "python ref.py b=box,gap=.1,f=.55 b=box,gap=.01,f=.55 b=box,gap=.001,f=.55 b=box,ang=30,gap=.1,f=.55 b=box,ang=30,gap=.01,f=.55 b=box,ang=30,gap=.001,f=.55 b=box,ang=45,gap=.1,f=.55 b=box,ang=45,gap=.01,f=.55 b=box,ang=45,gap=.001,f=.55 b=disc,gap=.1,f=.55 b=disc,gap=.01,f=.55 b=disc,gap=.001,f=.55 > out/old_r.txt && python form.py b=box,gap=.1,lv=1,rule=one,sc=.004,cg=1 b=box,gap=.1,lv=1,rule=one,sc=.0003,cg=1 b=box,gap=.1,lv=1,rule=sharp,sc=.004,cg=1 b=box,gap=.1,lv=1,rule=sharp,sc=.0003,cg=1 b=box,gap=.1,lv=.5,rule=one,sc=.004 b=box,gap=.1,lv=.5,rule=one,sc=.0003 b=box,gap=.1,lv=.5,rule=sharp,sc=.004 b=box,gap=.1,lv=.5,rule=sharp,sc=.0003 b=box,gap=.01,lv=1,rule=one,sc=.004,cg=1 b=box,gap=.01,lv=1,rule=one,sc=.0003,cg=1 b=box,gap=.01,lv=1,rule=sharp,sc=.004,cg=1 b=box,gap=.01,lv=1,rule=sharp,sc=.0003,cg=1 b=box,gap=.01,lv=.5,rule=one,sc=.004,cg=1 b=box,gap=.01,lv=.5,rule=one,sc=.0003,cg=1 b=box,gap=.01,lv=.5,rule=sharp,sc=.004,cg=1 b=box,gap=.01,lv=.5,rule=sharp,sc=.0003,cg=1 b=box,gap=.001,lv=1,rule=one,sc=.004,cg=1 b=box,gap=.001,lv=1,rule=one,sc=.0003,cg=1 b=box,gap=.001,lv=1,rule=sharp,sc=.004,cg=1 b=box,gap=.001,lv=1,rule=sharp,sc=.0003,cg=1 b=box,gap=.001,lv=.5,rule=one,sc=.004 b=box,gap=.001,lv=.5,rule=one,sc=.0003 b=box,gap=.001,lv=.5,rule=sharp,sc=.004 b=box,gap=.001,lv=.5,rule=sharp,sc=.0003 b=box,ang=30,gap=.1,lv=1,rule=one,sc=.004,cg=1 b=box,ang=30,gap=.1,lv=1,rule=one,sc=.0003,cg=1 b=box,ang=30,gap=.1,lv=1,rule=sharp,sc=.004,cg=1 b=box,ang=30,gap=.1,lv=1,rule=sharp,sc=.0003,cg=1 b=box,ang=30,gap=.1,lv=.5,rule=one,sc=.004 b=box,ang=30,gap=.1,lv=.5,rule=one,sc=.0003 b=box,ang=30,gap=.1,lv=.5,rule=sharp,sc=.004 b=box,ang=30,gap=.1,lv=.5,rule=sharp,sc=.0003 b=box,ang=30,gap=.01,lv=1,rule=one,sc=.004,cg=1 b=box,ang=30,gap=.01,lv=1,rule=one,sc=.0003,cg=1 b=box,ang=30,gap=.01,lv=1,rule=sharp,sc=.004,cg=1 b=box,ang=30,gap=.01,lv=1,rule=sharp,sc=.0003,cg=1 b=box,ang=30,gap=.01,lv=.5,rule=one,sc=.004 b=box,ang=30,gap=.01,lv=.5,rule=one,sc=.0003 b=box,ang=30,gap=.01,lv=.5,rule=sharp,sc=.004 b=box,ang=30,gap=.01,lv=.5,rule=sharp,sc=.0003 b=box,ang=30,gap=.001,lv=1,rule=one,sc=.004,cg=1 b=box,ang=30,gap=.001,lv=1,rule=one,sc=.0003,cg=1 b=box,ang=30,gap=.001,lv=1,rule=sharp,sc=.004,cg=1 b=box,ang=30,gap=.001,lv=1,rule=sharp,sc=.0003,cg=1 b=box,ang=30,gap=.001,lv=.5,rule=one,sc=.004 b=box,ang=30,gap=.001,lv=.5,rule=one,sc=.0003 b=box,ang=30,gap=.001,lv=.5,rule=sharp,sc=.004 b=box,ang=30,gap=.001,lv=.5,rule=sharp,sc=.0003 b=box,ang=45,gap=.1,lv=1,rule=one,sc=.004,cg=1 b=box,ang=45,gap=.1,lv=1,rule=one,sc=.0003,cg=1 b=box,ang=45,gap=.1,lv=1,rule=sharp,sc=.004,cg=1 b=box,ang=45,gap=.1,lv=1,rule=sharp,sc=.0003,cg=1 b=box,ang=45,gap=.1,lv=.5,rule=one,sc=.004 b=box,ang=45,gap=.1,lv=.5,rule=one,sc=.0003 b=box,ang=45,gap=.1,lv=.5,rule=sharp,sc=.004 b=box,ang=45,gap=.1,lv=.5,rule=sharp,sc=.0003 b=box,ang=45,gap=.01,lv=1,rule=one,sc=.004,cg=1 b=box,ang=45,gap=.01,lv=1,rule=one,sc=.0003,cg=1 b=box,ang=45,gap=.01,lv=1,rule=sharp,sc=.004,cg=1 b=box,ang=45,gap=.01,lv=1,rule=sharp,sc=.0003,cg=1 b=box,ang=45,gap=.01,lv=.5,rule=one,sc=.004 b=box,ang=45,gap=.01,lv=.5,rule=one,sc=.0003 b=box,ang=45,gap=.01,lv=.5,rule=sharp,sc=.004 b=box,ang=45,gap=.01,lv=.5,rule=sharp,sc=.0003 b=box,ang=45,gap=.001,lv=1,rule=one,sc=.004,cg=1 b=box,ang=45,gap=.001,lv=1,rule=one,sc=.0003,cg=1 b=box,ang=45,gap=.001,lv=1,rule=sharp,sc=.004,cg=1 b=box,ang=45,gap=.001,lv=1,rule=sharp,sc=.0003,cg=1 b=box,ang=45,gap=.001,lv=.5,rule=one,sc=.004 b=box,ang=45,gap=.001,lv=.5,rule=one,sc=.0003 b=box,ang=45,gap=.001,lv=.5,rule=sharp,sc=.004 b=box,ang=45,gap=.001,lv=.5,rule=sharp,sc=.0003 b=disc,gap=.1,lv=1,rule=one,sc=.004,cg=1 b=disc,gap=.1,lv=1,rule=round,sc=.004,cg=1 b=disc,gap=.1,lv=.5,rule=one,sc=.004 b=disc,gap=.1,lv=.5,rule=round,sc=.004 b=disc,gap=.01,lv=1,rule=one,sc=.004,cg=1 b=disc,gap=.01,lv=1,rule=round,sc=.004,cg=1 b=disc,gap=.01,lv=.5,rule=one,sc=.004,cg=1 b=disc,gap=.01,lv=.5,rule=round,sc=.004,cg=1 b=disc,gap=.001,lv=1,rule=one,sc=.004,cg=1 b=disc,gap=.001,lv=1,rule=round,sc=.004,cg=1 b=disc,gap=.001,lv=.5,rule=one,sc=.004 b=disc,gap=.001,lv=.5,rule=round,sc=.004 > out/old.txt"
+  },
+  "files": [
+   "form.py",
+   "msh.py",
+   "outl.py",
+   "ref.py",
+   "scene.py",
+   "slide.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 2,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e373ecd10faee93aaa8f072a347929ba9a89801589d31e7b4295e8c9f5430538",
+   "seat_commit": "6055a8d8db7d6a827859d57a34fdf558fdf8d66b",
+   "committed": "2027-01-01T02:35:33+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
