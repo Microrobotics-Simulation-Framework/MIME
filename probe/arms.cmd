@@ -1,0 +1,2 @@
+a	mkdir -p out ; timeout 3500 python run11.py meet-off FLAGSHIP .05 out/p_meet_mean0.json who=new prog=new soft=newsoft limit=55 mean=0 ; true
+b	mkdir -p out ; timeout 3500 python run11.py pair HARD .05 out/p_pair_mean0.json who=new prog=new soft=newsoft limit=55 lie=3 mean=0 ; timeout 3500 python run11.py disc-glide HARD .05 out/p_disc_skew0.json who=new prog=new soft=newsoft limit=55 skew=0 ; true
