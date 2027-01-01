@@ -1,0 +1,5 @@
+r10jet-c-pair
+r10jet-c-s96
+r10jet-c-open
+r10jet-c-str
+r10jet-c-hard
