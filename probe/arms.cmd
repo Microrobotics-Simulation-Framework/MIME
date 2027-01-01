@@ -1,0 +1,10 @@
+race0-a	mkdir -p out ; timeout 3500 python run11.py meet-off HARD .025 out/new_meet-off_HARD_.025_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-b	mkdir -p out ; timeout 3500 python run11.py glide_soft_G10000_HARD HARD .025 out/new_glide_soft_G10000_HARD_HARD_.025_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-c	mkdir -p out ; timeout 3500 python run11.py meet-off HARD .05 out/new_meet-off_HARD_.05_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-d	mkdir -p out ; timeout 3500 python run11.py pushed_HARD HARD .025 out/new_pushed_HARD_HARD_.025_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-e	mkdir -p out ; timeout 3500 python run11.py glide_soft_G10000_HARD HARD .05 out/new_glide_soft_G10000_HARD_HARD_.05_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-f	mkdir -p out ; timeout 3500 python run11.py three HARD .025 out/new_three_HARD_.025_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-g	mkdir -p out ; timeout 3500 python run11.py pushed_HARD HARD .05 out/new_pushed_HARD_HARD_.05_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-h	mkdir -p out ; timeout 3500 python run11.py meet-off FLAGSHIP .025 out/new_meet-off_FLAGSHIP_.025_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-i	mkdir -p out ; timeout 3500 python run11.py three FLAGSHIP .025 out/new_three_FLAGSHIP_.025_0.json who=new lie=0 limit=55 prog=new soft=newsoft
+race0-j	mkdir -p out ; timeout 3500 python run11.py pushed_FLAGSHIP FLAGSHIP .025 out/new_pushed_FLAGSHIP_FLAGSHIP_.025_0.json who=new lie=0 limit=55 prog=new soft=newsoft
