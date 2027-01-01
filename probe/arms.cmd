@@ -1,0 +1,4 @@
+r11alm-5a-a	python batch.py "disc-glide disc-spin pair tilt" "FLAGSHIP HARD" ".1" "plain" .25 ; python batch.py "disc-glide disc-spin pair tilt" "FLAGSHIP HARD" ".05" "plain" .354 ; python batch.py "disc-glide disc-spin pair tilt" "FLAGSHIP HARD" ".1" "plain" .354
+r11alm-5a-b	python batch.py "box-glide box-spin" "FLAGSHIP HARD" ".1" "plain" .25 ; python batch.py "box-glide box-spin" "FLAGSHIP HARD" ".05" "plain" .354 ; python batch.py "box-glide box-spin" "FLAGSHIP HARD" ".1" "plain" .354
+r11alm-5a-c	python batch.py "box-tour" "FLAGSHIP HARD" ".1" "plain" .25 ; python batch.py "box-tour" "FLAGSHIP HARD" ".05" "plain" .354 ; python batch.py "box-tour" "FLAGSHIP HARD" ".1" "plain" .354
+r11alm-5a-d	python batch.py "strand" "FLAGSHIP HARD" ".1" "plain" .25 ; python batch.py "strand" "FLAGSHIP HARD" ".05" "plain" .354 ; python batch.py "strand" "FLAGSHIP HARD" ".1" "plain" .354
