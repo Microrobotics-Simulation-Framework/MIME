@@ -1,0 +1,1 @@
+r11lin-yq42-a	mkdir -p out ; timeout 3540 python run11.py three HARD .0083333333 out/two_three_HARD_.0083333333_0.json who=two lie=0 limit=52 prog=plain two=1 resume=two_three_HARD_.0083333333_0.state
