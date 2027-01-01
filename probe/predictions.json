@@ -1,0 +1,65 @@
+{
+ "written": "2027-01-01T18:20:58+00:00, committed before the probe ran: diag probe r11skm-r2, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "r11skm-r2-a": "python ref.py half-disc HARD scenes=mixed.json mode=back dt=.05 order=1 turn=1 ; python ref.py half-disc HARD scenes=mixed.json mode=back dt=.025 order=1 turn=1 ; python ref.py half-disc HARD scenes=mixed.json dt=.00625",
+   "r11skm-r2-b": "python ref.py half-disc HARD scenes=mixed.json dt=.003125",
+   "r11skm-r2-c": "python ref.py half-disc HARD scenes=mixed.json dt=.00625 f=.7"
+  },
+  "files": [
+   "mixed.json",
+   "outchk.py",
+   "outline.py",
+   "ref.py",
+   "rm.py",
+   "run.py",
+   "scene10.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ea1db766924eb50aa412f73f578a02469852811c600e40c447853ecf6c83e3d0",
+   "seat_commit": "3aa1b0eb0ccb6406794b3d433debee4e00a33c5e",
+   "committed": "2027-01-01T18:04:01+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
