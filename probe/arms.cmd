@@ -1,0 +1,1 @@
+r11b3d-jp	python -W ignore jump.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"lay":[0.2],"zw":[0.05,0.2],"far":5,"n":2,"H":0.7,"upto":1,"M":16,"lines":[[-2.2939,-0.1434,0,-0.2369,0.05]],"plant":-0.2156}' out/j.json
