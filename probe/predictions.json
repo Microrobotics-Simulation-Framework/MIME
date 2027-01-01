@@ -1,0 +1,66 @@
+{
+ "written": "2027-01-01T22:11:55+00:00, committed before the probe ran: diag probe r11lie-5, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11lie",
+  "arms": {
+   "r11lie-5-strand-h": "mkdir -p out ; python run.py scenes.json strand HARD .05 out/strand_H_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json strand HARD .05 out/strand_H_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json strand HARD .05 out/strand_H_p5.json alarm=0 each=1 passes=5 ; python run.py scenes.json strand HARD .05 out/strand_H_p9.json alarm=0 each=1 passes=9 ; true",
+   "r11lie-5-strand-f": "mkdir -p out ; python run.py scenes.json strand FLAGSHIP .05 out/strand_F_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json strand FLAGSHIP .05 out/strand_F_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json strand FLAGSHIP .05 out/strand_F_p5.json alarm=0 each=1 passes=5 ; python run.py scenes.json strand FLAGSHIP .05 out/strand_F_p9.json alarm=0 each=1 passes=9 ; true",
+   "r11lie-5-three-h": "mkdir -p out ; python run.py scenes.json three HARD .05 out/three_H_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json three HARD .05 out/three_H_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json three HARD .05 out/three_H_p5.json alarm=0 each=1 passes=5 ; python run.py scenes.json three HARD .05 out/three_H_p9.json alarm=0 each=1 passes=9 ; true",
+   "r11lie-5-pair-h": "mkdir -p out ; python run.py scenes.json pair HARD .05 out/pair_H_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json pair HARD .05 out/pair_H_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json pair HARD .05 out/pair_H_p5.json alarm=0 each=1 passes=5 ; python run.py scenes.json pair HARD .05 out/pair_H_p9.json alarm=0 each=1 passes=9 ; true",
+   "r11lie-5-pair-f": "mkdir -p out ; python run.py scenes.json pair FLAGSHIP .05 out/pair_F_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json pair FLAGSHIP .05 out/pair_F_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json pair FLAGSHIP .05 out/pair_F_p5.json alarm=0 each=1 passes=5 ; python run.py scenes.json pair FLAGSHIP .05 out/pair_F_p9.json alarm=0 each=1 passes=9 ; true",
+   "r11lie-5-boxglide-h": "mkdir -p out ; python run.py scenes.json box-glide HARD .05 out/box-glide_H_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json box-glide HARD .05 out/box-glide_H_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json box-glide HARD .05 out/box-glide_H_p5.json alarm=0 each=1 passes=5 ; python run.py scenes.json box-glide HARD .05 out/box-glide_H_p9.json alarm=0 each=1 passes=9 ; true"
+  },
+  "files": [
+   "form.py",
+   "fresh.json",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "515c127d3ce025889beba11d93532584bde7e8c30070a7b0d429de987c73f0f5",
+   "seat_commit": "fbaae2b3d939e76a869fb82cd89b538cbe67bc98",
+   "committed": "2027-01-01T22:11:03+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
