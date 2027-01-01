@@ -1,0 +1,2 @@
+r11sis-8-a	python go.py box-glide:FLAGSHIP:.025:1:passes=1 box-glide:FLAGSHIP:.05:1:passes=1 box-glide:FLAGSHIP:.05:1.41421:passes=1 box-spin:FLAGSHIP:.025:1:passes=1 box-spin:FLAGSHIP:.05:1:passes=1 box-spin:FLAGSHIP:.05:1.41421:passes=1 tilt:FLAGSHIP:.025:1:passes=1 tilt:FLAGSHIP:.05:1:passes=1 tilt:FLAGSHIP:.05:1.41421:passes=1
+r11sis-8-b	python go.py strand:FLAGSHIP:.025:1.41421 strand:HARD:.025:1.41421 pair:FLAGSHIP:.025:1.41421 pair:HARD:.025:1.41421 corner:FLAGSHIP:.025:1.41421 corner:HARD:.025:1.41421
