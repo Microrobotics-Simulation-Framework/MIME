@@ -1,0 +1,9 @@
+bPUB0	python spin.py 0 1 0.1 3 0.05 .25 1 out_05.json alarm=0 ; python spin.py 0 1 0.1 3 0.025 .25 1 out_025.json alarm=0
+bPUB1	python spin.py 1 1 0.1 6 0.05 .25 1 out_05.json alarm=0 ; python spin.py 1 1 0.1 6 0.025 .25 1 out_025.json alarm=0
+bPUB10	python spin.py 10 1 0.1 33 0.05 .25 1 out_05.json alarm=0 ; python spin.py 10 1 0.1 33 0.025 .25 1 out_025.json alarm=0
+bFLAG0	python spin.py 0 100 1 0.8 0.05 .25 1 out_05.json alarm=0 ; python spin.py 0 100 1 0.8 0.025 .25 1 out_025.json alarm=0
+bFLAG1	python spin.py 1 100 1 4 0.05 .25 1 out_05.json alarm=0 ; python spin.py 1 100 1 4 0.025 .25 1 out_025.json alarm=0
+bFLAG10	python spin.py 10 100 1 32 0.05 .25 1 out_05.json alarm=0 ; python spin.py 10 100 1 32 0.025 .25 1 out_025.json alarm=0
+bHARD0	python spin.py 0 1000 1 0.25 0.05 .25 1 out_05.json alarm=0 ; python spin.py 0 1000 1 0.25 0.025 .25 1 out_025.json alarm=0
+bHARD1	python spin.py 1 1000 1 3.4 0.05 .25 1 out_05.json alarm=0 ; python spin.py 1 1000 1 3.4 0.025 .25 1 out_025.json alarm=0
+bHARD10	python spin.py 10 1000 1 32 0.05 .25 1 out_05.json alarm=0 ; python spin.py 10 1000 1 32 0.025 .25 1 out_025.json alarm=0
