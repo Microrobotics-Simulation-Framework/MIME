@@ -1,0 +1,3 @@
+r11rac-gra-a	mkdir -p out ; timeout 3500 python run11.py f-three HARD .0125 out/rad_f-three_HARD_.0125.json who=rad limit=54 prog=rad soft=rsoft
+r11rac-gra-b	mkdir -p out ; timeout 3500 python run11.py f-boxes HARD .0083333333 out/rad_f-boxes_HARD_.0083333333.json who=rad limit=54 prog=rad soft=rsoft ; timeout 3500 python run11.py f-strand HARD .05 out/rad_f-strand_HARD_.05.json who=rad limit=54 prog=rad soft=rsoft
+r11rac-gra-c	mkdir -p out ; timeout 3500 python run11.py f-boxes FLAGSHIP .0083333333 out/rad_f-boxes_FLAGSHIP_.0083333333.json who=rad limit=54 prog=rad soft=rsoft ; timeout 3500 python run11.py f-corner HARD .05 out/rad_f-corner_HARD_.05.json who=rad limit=54 prog=rad soft=rsoft
