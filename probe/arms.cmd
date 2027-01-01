@@ -1,0 +1,3 @@
+r11tie-4-a	python run11.py pair HARD .025 out/lay_new_pair_H_.025_1.json prog=new who=new lie=1 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-4-b	python run11.py pair HARD .025 out/lay_rad_pair_H_.025_1.json prog=rad who=rad lie=1 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py disc-glide HARD .05 out/lay_new_disc-glide_H_.05_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-4-c	python run11.py strand HARD .05 out/lay_new_strand_H_.05_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py pair HARD .05 out/lay_new_pair_H_.05_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64
