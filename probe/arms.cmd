@@ -1,0 +1,10 @@
+r11r3d-ba	python fit3.py '{"scene":"ball-along","hb":0.25,"hr":0.9,"hg":0.2,"rg":0.8,"dt":0.025}' out/r.json
+r11r3d-bp	python fit3.py '{"scene":"balls-pass","hb":0.25,"hr":0.9,"hg":0.2,"rg":0.6,"dt":0.025}' out/r.json
+r11r3d-bt	python fit3.py '{"scene":"ball-to","hb":0.2,"hr":0.8,"can":3,"dt":0.0125}' out/r.json
+r11r3d-ax	python axi.py '{"dt":0.0125,"order":2}' out/r.json
+r11r3d-ay	python axi.py '{"dt":0.0125,"lay":0.012,"hb":0.07,"h":0.35}' out/r.json
+r11r3d-az	python axi.py '{"dt":0.00625}' out/r.json
+r11r3d-aw	python axi.py '{"dt":0.00625,"order":2,"mu":1.01}' out/r.json
+r11r3d-av	python axi.py '{"dt":0.00625,"order":2}' out/r.json
+r11r3d-ca	python fit3.py '{"scene":"cube-along","hb":0.3,"he":0.12,"hr":0.9,"dt":0.025}' out/r.json
+r11r3d-ct	python fit3.py '{"scene":"cube-to","hb":0.25,"he":0.08,"hr":0.8,"dt":0.025}' out/r.json

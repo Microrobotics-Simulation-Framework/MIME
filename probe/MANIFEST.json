@@ -1,0 +1,12 @@
+[
+ {
+  "path": "axi.py",
+  "sha256_local": "1edac58db08f60a91a0b6a5a0b2923eb5cdd8985ceb99fb83d3fcc772e2b8baf",
+  "sha256_copied": "1edac58db08f60a91a0b6a5a0b2923eb5cdd8985ceb99fb83d3fcc772e2b8baf"
+ },
+ {
+  "path": "fit3.py",
+  "sha256_local": "62c7b2cf61470da5f755a885942129e647962bd41de0f6bb708767aa4be8969b",
+  "sha256_copied": "62c7b2cf61470da5f755a885942129e647962bd41de0f6bb708767aa4be8969b"
+ }
+]
