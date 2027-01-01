@@ -1,0 +1,2 @@
+r10ju3-w7c-yf1-h	mkdir -p out ; python ref.py F1 HARD mode=back dt=.05 order=1 ; python ref.py F1 HARD mode=back dt=.05 order=2 ; python ref.py F1 HARD mode=back dt=.025 order=1 ; python ref.py F1 HARD mode=back dt=.025 order=2 ; true
+r10ju3-w7c-yf3-h	mkdir -p out ; python ref.py F3 HARD mode=back dt=.05 order=1 ; python ref.py F3 HARD mode=back dt=.05 order=2 ; python ref.py F3 HARD mode=back dt=.025 order=1 ; python ref.py F3 HARD mode=back dt=.025 order=2 ; true
