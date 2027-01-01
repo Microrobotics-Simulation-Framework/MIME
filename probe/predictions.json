@@ -1,0 +1,81 @@
+{
+ "written": "2027-01-01T00:39:42+00:00, committed before the probe ran: diag probe r10jet-1, 14 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10jet",
+  "arms": {
+   "r10jet-l-built": "python march.py open_scenes.json:pair --point HARD  --jet watch --out out_built_watch.json ; python march.py open_scenes.json:pair --point HARD  --jet J --out out_built_J.json ; python march.py open_scenes.json:pair --point HARD  --jet K --out out_built_K.json",
+   "r10jet-l-t0245": "python march.py open_scenes.json:pair --point HARD --turn .0245 --jet watch --out out_t0245_watch.json ; python march.py open_scenes.json:pair --point HARD --turn .0245 --jet J --out out_t0245_J.json ; python march.py open_scenes.json:pair --point HARD --turn .0245 --jet K --out out_t0245_K.json",
+   "r10jet-l-t05": "python march.py open_scenes.json:pair --point HARD --turn .05 --jet watch --out out_t05_watch.json ; python march.py open_scenes.json:pair --point HARD --turn .05 --jet J --out out_t05_J.json ; python march.py open_scenes.json:pair --point HARD --turn .05 --jet K --out out_t05_K.json",
+   "r10jet-l-lay": "python march.py open_scenes.json:pair --point HARD --layer .015 --jet watch --out out_lay_watch.json ; python march.py open_scenes.json:pair --point HARD --layer .015 --jet J --out out_lay_J.json ; python march.py open_scenes.json:pair --point HARD --layer .015 --jet K --out out_lay_K.json",
+   "r10jet-l-s32": "python march.py open_scenes.json:pair --point HARD --sides 32 --jet watch --out out_s32_watch.json ; python march.py open_scenes.json:pair --point HARD --sides 32 --jet J --out out_s32_J.json ; python march.py open_scenes.json:pair --point HARD --sides 32 --jet K --out out_s32_K.json",
+   "r10jet-l-s96": "python march.py open_scenes.json:pair --point HARD --sides 96 --jet watch --out out_s96_watch.json ; python march.py open_scenes.json:pair --point HARD --sides 96 --jet J --out out_s96_J.json ; python march.py open_scenes.json:pair --point HARD --sides 96 --jet K --out out_s96_K.json",
+   "r10jet-x-plant": "python march.py open_scenes.json:pair --point HARD --jet Jm --out out_plant_Jm.json ; python march.py open_scenes.json:pair --point HARD --dt .025 --jet watch --out out_half_watch.json ; python march.py open_scenes.json:pair --point HARD --dt .025 --jet J --out out_half_J.json",
+   "r10jet-x-two": "python march.py open_scenes.json:pair --point HARD --rule two --jet watch --out out_two_watch.json ; python march.py open_scenes.json:pair --point HARD --rule two --jet J --out out_two_J.json ; python march.py open_scenes.json:pair --point HARD --rule two --sides 96 --jet watch --out out_two96_watch.json ; python march.py open_scenes.json:pair --point HARD --rule two --sides 96 --jet J --out out_two96_J.json",
+   "r10jet-p-box": "python march.py open_scenes.json:box-glide  --jet watch --out out_box_watch.json ; python march.py open_scenes.json:box-glide  --jet J --out out_box_J.json ; python march.py open_scenes.json:box-glide  --jet K --out out_box_K.json",
+   "r10jet-p-disc": "python march.py open_scenes.json:disc-glide --point HARD --jet watch --out out_disc_watch.json ; python march.py open_scenes.json:disc-glide --point HARD --jet J --out out_disc_J.json ; python march.py open_scenes.json:disc-glide --point HARD --jet K --out out_disc_K.json ; python march.py open_scenes.json:pair  --jet watch --out out_pairF_watch.json ; python march.py open_scenes.json:pair  --jet J --out out_pairF_J.json",
+   "r10jet-s-a": "python march.py open_scenes.json:strand  --jet watch --out out_strand0_watch.json ; python march.py open_scenes.json:strand  --jet J --out out_strand0_J.json ; python march.py open_scenes.json:strand  --passes 2 --out out_strand0_two.json",
+   "r10jet-s-b": "python march.py open_scenes.json:strand --turn .196 --jet watch --out out_strandT_watch.json ; python march.py open_scenes.json:strand --turn .196 --jet J --out out_strandT_J.json ; python march.py open_scenes.json:strand --turn .196 --passes 2 --out out_strandT_two.json",
+   "r10jet-f-0": "python free.py open_scenes.json:meet-off --jet watch --out out_free_watch.json",
+   "r10jet-f-J": "python free.py open_scenes.json:meet-off --jet J --out out_free_J.json"
+  },
+  "files": [
+   "bend.py",
+   "cut.py",
+   "form.py",
+   "free.py",
+   "march.py",
+   "matter.py",
+   "open_scenes.json",
+   "open_soft.json",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "498bc3b2bd56d9879ebf5c3ad7532dd50dc192443f9696a070d68933d6832925",
+   "seat_commit": "2260b05f9f7f78ca78c3bd1ef8708579e17d1297",
+   "committed": "2027-01-01T00:39:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
