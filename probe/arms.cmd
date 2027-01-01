@@ -1,0 +1,2 @@
+r11lie-11-three-g	mkdir -p out ; python run.py scenes.json three HARD .05 out/three_H_g0_p9.json alarm=0 each=1 passes=9 guess=0 ; python run.py scenes.json three HARD .05 out/three_H_g2_p9.json alarm=0 each=1 passes=9 guess=2 ; true
+r11lie-11-three-h	mkdir -p out ; python run.py scenes.json three HARD .025 out/three_H_h_p2.json alarm=0 each=1 passes=2 ; python run.py scenes.json three HARD .025 out/three_H_h_p3.json alarm=0 each=1 passes=3 ; python run.py scenes.json three HARD .025 out/three_H_h_p5.json alarm=0 each=1 passes=5 ; true
