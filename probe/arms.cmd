@@ -1,0 +1,5 @@
+r10aps-3-a	mkdir -p out ; python run.py scenes.json meet-off FLAGSHIP .05 out/meet-off_F_.05_own3_12.json rule=own3 way=1 con=2 steps=14 alarm=0 ; python run.py scenes.json free-disc FLAGSHIP .05 out/free-disc_F_.05_own3_12.json rule=own3 way=1 con=2 alarm=0 steps=14
+r10aps-3-b	mkdir -p out ; python run.py scenes.json free-disc FLAGSHIP .05 out/free-disc_F_.05_own3_11.json rule=own3 way=1 con=1 alarm=0 ; python run.py scenes.json free-box FLAGSHIP .05 out/free-box_F_.05_own3_11.json rule=own3 way=1 con=1 alarm=0
+r10aps-3-c	mkdir -p out ; python run.py scenes.json wall FLAGSHIP .05 out/wall_F_.05_own3_11.json rule=own3 way=1 con=1 ; python run.py scenes.json wall FLAGSHIP .025 out/wall_F_.025_own3_11.json rule=own3 way=1 con=1 alarm=0 ; python run.py scenes.json wall FLAGSHIP .05 out/wall_F_.05_page_00.json rule=page way=0 con=0
+r10aps-3-d	mkdir -p out ; python run.py scenes.json tri FLAGSHIP .05 out/tri_F_.05_own3_11.json rule=own3 way=1 con=1 ; python run.py scenes.json tri FLAGSHIP .05 out/tri_F_.05_page_00.json rule=page way=0 con=0
+r10aps-3-e	mkdir -p out ; python run.py scenes.json tri FLAGSHIP .05 out/tri_F_.05_own5_11.json rule=own5 way=1 con=1
