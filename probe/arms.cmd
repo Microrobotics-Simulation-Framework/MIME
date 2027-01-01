@@ -1,0 +1,5 @@
+r11rac-8-a	mkdir -p out ; timeout 3400 python jref.py stop-in FLAGSHIP lay=.003 h0=4e-5 grow=1.2 hm=.01 f=.7 till=0.55 out=stop-in_FLAGSHIP_E ; timeout 3400 python jref.py stop-in FLAGSHIP lay=.003 h0=1e-5 grow=1.0465 hm=.0025 till=0.55 out=stop-in_FLAGSHIP_D
+r11rac-8-b	mkdir -p out ; timeout 3400 python jref.py stop-on FLAGSHIP lay=.003 h0=4e-5 grow=1.2 hm=.01 f=.7 till=0.6 out=stop-on_FLAGSHIP_E ; timeout 3400 python jref.py stop-on FLAGSHIP lay=.003 h0=1e-5 grow=1.0465 hm=.0025 till=0.6 out=stop-on_FLAGSHIP_D
+r11rac-8-c	mkdir -p out ; timeout 3400 python jref.py go-on FLAGSHIP lay=.003 h0=4e-5 grow=1.2 hm=.01 f=.7 till=0.2 out=go-on_FLAGSHIP_E ; timeout 3400 python jref.py go-on FLAGSHIP lay=.003 h0=1e-5 grow=1.0465 hm=.0025 till=0.2 out=go-on_FLAGSHIP_D
+r11rac-8-d	mkdir -p out ; timeout 3400 python jref.py stop-in HARD lay=.0015 h0=1e-5 grow=1.0465 hm=.0025 till=0.55 out=stop-in_HARD_D
+r11rac-8-e	mkdir -p out ; timeout 3400 python jref.py stop-in HARD lay=.0015 h0=4e-5 grow=1.2 hm=.01 f=.7 till=0.55 out=stop-in_HARD_E
