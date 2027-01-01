@@ -1,0 +1,66 @@
+{
+ "written": "2027-01-01T00:33:27+00:00, committed before the probe ran: diag probe r10bl2-21, 7 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10bl2",
+  "arms": {
+   "r10bl2-21-a": "mkdir -p out ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_turn.5,0.json passes=2 turn=.5,0 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_end1_turn.5,0.json passes=2 end=1 turn=.5,0 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_turn.5,0.json turn=.5,0 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_turn.25,0.json passes=2 turn=.25,0 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_end1_turn.25,0.json passes=2 end=1 turn=.25,0",
+   "r10bl2-21-b": "mkdir -p out ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_turn0,.25.json passes=2 turn=0,.25 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_end1_turn0,.25.json passes=2 end=1 turn=0,.25 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_turn0,.25.json turn=0,.25 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_turn0,.5.json passes=2 turn=0,.5 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_end1_turn0,.5.json passes=2 end=1 turn=0,.5",
+   "r10bl2-21-c": "mkdir -p out ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_n96.json passes=2 n=96 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_passes2_end1_n96.json passes=2 end=1 n=96 ; python run.py scenes.json pair HARD 0.05 out/pair_H_.05_n96.json n=96",
+   "r10bl2-21-d": "mkdir -p out ; python run.py scenes.json faces FLAGSHIP 0.05 out/faces_F_.05_passes2.json passes=2 ; python run.py scenes.json faces FLAGSHIP 0.05 out/faces_F_.05_passes2_end1.json passes=2 end=1 ; python run.py scenes.json point-face FLAGSHIP 0.05 out/point-face_F_.05_passes2_end1.json passes=2 end=1",
+   "r10bl2-21-e": "mkdir -p out ; python run.py scenes.json disc-spin FLAGSHIP 0.05 out/disc-spin_F_.05_passes2_end1.json passes=2 end=1 ; python run.py scenes.json box-tour FLAGSHIP 0.05 out/box-tour_F_.05_passes2_end1.json passes=2 end=1 ; python run.py scenes.json tilt FLAGSHIP 0.05 out/tilt_F_.05_passes2_end1.json passes=2 end=1 ; python run.py scenes.json disc-glide HARD 0.05 out/disc-glide_H_.05_passes2.json passes=2 ; python run.py scenes.json disc-glide HARD 0.05 out/disc-glide_H_.05_passes2_end1.json passes=2 end=1 ; python run.py scenes.json disc-spin HARD 0.05 out/disc-spin_H_.05_passes2.json passes=2 ; python run.py scenes.json disc-spin HARD 0.05 out/disc-spin_H_.05_passes2_end1.json passes=2 end=1",
+   "r10bl2-21-f": "mkdir -p out ; python run.py scenes.json box-spin HARD 0.05 out/box-spin_H_.05_passes2.json passes=2 ; python run.py scenes.json box-spin HARD 0.05 out/box-spin_H_.05_passes2_end1.json passes=2 end=1 ; python run.py scenes.json box-tour HARD 0.05 out/box-tour_H_.05_passes2.json passes=2 ; python run.py scenes.json box-tour HARD 0.05 out/box-tour_H_.05_passes2_end1.json passes=2 end=1 ; python run.py scenes.json tilt HARD 0.05 out/tilt_H_.05_passes2.json passes=2 ; python run.py scenes.json tilt HARD 0.05 out/tilt_H_.05_passes2_end1.json passes=2 end=1",
+   "r10bl2-21-g": "mkdir -p out ; python run.py scenes.json point-face HARD 0.05 out/point-face_H_.05_passes2.json passes=2 ; python run.py scenes.json point-face HARD 0.05 out/point-face_H_.05_passes2_end1.json passes=2 end=1"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c77bc6b8ed799908986f92f9db9968e452a2b781a65e24d0c84e82a4720f9244",
+   "seat_commit": "22518e181a599c74562780f1b97fc9dc4f9a1c69",
+   "committed": "2027-01-01T00:28:49+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
