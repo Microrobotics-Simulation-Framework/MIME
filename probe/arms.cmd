@@ -1,0 +1,1 @@
+r10cmb-2h-y1	mkdir -p out ; timeout 57m python cmbrun.py faces HARD tag=faces_H_NEW_l6 wind=rub smax=.1 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_NEW_l7 wind=rub sc=.003 g=.7 dt=.05 ; true
