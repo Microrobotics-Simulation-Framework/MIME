@@ -1,0 +1,1 @@
+r10ju3-w2b-yt1-f	mkdir -p out ; python ref.py T1 FLAGSHIP mode=back dt=.05 order=1 ; python ref.py T1 FLAGSHIP mode=back dt=.05 order=2 ; python ref.py T1 FLAGSHIP mode=back dt=.025 order=1 ; python ref.py T1 FLAGSHIP mode=back dt=.025 order=2 ; true
