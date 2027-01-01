@@ -1,0 +1,68 @@
+{
+ "written": "2027-01-01T05:59:54+00:00, committed before the probe ran: diag probe r10cmb-2j, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r10cmb",
+  "arms": {
+   "r10cmb-2j-tt4": "mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_THREE2_l4 passes=2 end=1 wind=line room=.4,-.3 dt=.05 T=1.5 ; true",
+   "r10cmb-2j-tt5": "mkdir -p out ; timeout 57m python cmbrun.py three HARD tag=three_H_THREE2_l5 passes=2 end=1 wind=line turn=.25,.25,.5 room=-.25,.2 dt=.05 T=1.5 ; true",
+   "r10cmb-2j-y2": "mkdir -p out ; timeout 57m python cmbrun.py faces HARD tag=faces_H_T1_l3 passes=1 wind=line g=.5 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_T1_l5 passes=1 wind=line sc=.005 room=-.25,.2 dt=.05 ; timeout 57m python cmbrun.py faces HARD tag=faces_H_T1_l7 passes=1 wind=line sc=.003 g=.7 dt=.05 ; true",
+   "r10cmb-2j-z2": "mkdir -p out ; timeout 57m python cmbrun.py box-glide FLAGSHIP tag=box-glide_F_THREE2_l0 passes=2 end=1 wind=line dt=.05 ; timeout 57m python cmbrun.py box-glide FLAGSHIP tag=box-glide_F_THREE0_l0 passes=2 end=0 wind=line dt=.05 ; true"
+  },
+  "files": [
+   "cmb.py",
+   "cmbrun.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c336acc7b6b5274d4208e5fbcc2bc858446379c70be018b0901ba03180722672",
+   "seat_commit": "23dc3e75f6ada7e78fdeb6de403c92b2e69a84df",
+   "committed": "2027-01-01T05:41:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
