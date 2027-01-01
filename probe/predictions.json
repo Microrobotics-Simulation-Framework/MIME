@@ -1,0 +1,75 @@
+{
+ "written": "2027-01-01T18:04:21+00:00, committed before the probe ran: diag probe r11alm-3a, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "b1",
+  "arms": {
+   "r11alm-3a-a": "python alm.py open_scenes.json:strand --point FLAGSHIP --dt 0.025 --what sum,gauge,pass,two,half,lie,cells,twin --every 8 --out out_strand_F_025.json",
+   "r11alm-3a-b": "python alm.py open_scenes.json:corner --point FLAGSHIP --dt 0.025 --what sum,gauge,pass,two,half,lie,cells,twin --every 8 --skip 2 --out out_corner_F_025.json",
+   "r11alm-3a-c": "python alm.py open_scenes.json:three --point FLAGSHIP --dt 0.025 --what sum,pass,two,half,lie --every 8 --skip 2 --out out_three_F_025.json",
+   "r11alm-3a-d": "python alm.py open_scenes.json:disc-glide --point HARD --dt 0.025 --what sum,gauge,pass,two,half,lie,cells,twin --every 8 --out out_disc_H_025.json ; python alm.py open_scenes.json:disc-glide --point FLAGSHIP --dt 0.025 --what sum,gauge,pass,two,half,lie,cells --every 8 --out out_disc_F_025.json",
+   "r11alm-3a-e": "python alm.py open_scenes.json:box-glide --point FLAGSHIP --dt 0.025 --what sum,gauge,pass,two,half,lie,cells,twin --every 8 --skip 2 --out out_box_F_025.json"
+  },
+  "files": [
+   "alm.py",
+   "bend.py",
+   "cut.py",
+   "form.py",
+   "free.py",
+   "judge.json",
+   "march.py",
+   "matter.py",
+   "open_scenes.json",
+   "open_soft.json",
+   "soft.py",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "e2ec2356d4f21efc10c12d140aba835f96ebb6b27d8b805447ef2182bbcc0247",
+   "seat_commit": "9670f060ed42a53c823217c37ce54fe62ef764d7",
+   "committed": "2027-01-01T18:03:37+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
