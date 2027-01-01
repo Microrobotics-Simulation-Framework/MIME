@@ -1,0 +1,2 @@
+r11rac-6-a	mkdir -p out ; python run11.py strand HARD .05 out/s.json ; python run11.py three HARD .05 out/t.json steps=12 ; python run11.py faces HARD .05 out/f.json steps=8 ; python run11.py go-on HARD .05 out/j.json
+r11rac-6-b	mkdir -p out ; python run11.py pair HARD .05 out/p0.json ; python run11.py pair HARD .05 out/p3.json lie=3 ; python run11.py pair HARD .05 out/p4.json lie=4 ; python run11.py meet-off FLAGSHIP .05 out/m.json steps=8 ; python run11.py glide_soft_G10000_FLAGSHIP FLAGSHIP .05 out/g.json steps=4
