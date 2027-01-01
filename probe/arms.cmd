@@ -1,0 +1,1 @@
+r11rac-0-a	mkdir -p out ; python run11.py pair HARD .05 out/p0.json lie=0 steps=6 ; python run11.py stop-in FLAGSHIP .05 out/j1.json ; python run11.py go-on HARD .05 out/j2.json ; python run11.py pair FLAGSHIP .05 out/p3.json lie=3 steps=2 ; python run11.py pair FLAGSHIP .05 out/p5.json lie=5 steps=2
