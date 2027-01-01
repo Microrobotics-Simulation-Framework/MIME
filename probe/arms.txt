@@ -1,0 +1,3 @@
+bPUB10
+bFLAG10
+bHARD10
