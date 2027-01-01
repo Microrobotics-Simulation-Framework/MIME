@@ -1,0 +1,183 @@
+{
+"common": {
+"units": "cell 1, water viscosity 1, water at rest at first, no slip on the walls and on the bodies, plane",
+"room": [
+8,
+6
+],
+"law": "G/2 * ((F00-F11)^2 + (F01+F10)^2), F = stretch from the rest shape; volume kept exactly; no viscosity inside; density inside = density of the water",
+"ramp": "r(t) = z*z*(3-2*z), z = min(t/.25, 1)",
+"drive": "push per area f_x/A, f_y/A and turning push per area T*(-(y-yc), x-xc)/I at every point of the body, (xc, yc) = its middle now, A area, I = sum of r^2. told = the body's mean speed (momentum/mass; turning: sum of (r cross u)/I) is this, and the push is what it takes; given = the push itself; free = no push",
+"points": "FLAGSHIP: density 100. HARD: density 1000, stiffness (and pushes) also times ten"
+},
+"scenes": {
+"SR_FLAGSHIP": {
+"density": 83.15,
+"G": 1729.2,
+"rest": {
+"kind": "box",
+"w": 1.8984948314310208,
+"h": 1.603274704032186
+},
+"middle": [
+4.07580345158163,
+2.8302249017367727
+],
+"stretch_at_start": [
+[
+1,
+0.1515298837219411
+],
+[
+0,
+1
+]
+],
+"drive": {
+"x": "free",
+"y": "free",
+"turn": "free"
+},
+"T": 1.5
+},
+"SR_HARD": {
+"density": 831.5,
+"G": 1729.2,
+"rest": {
+"kind": "box",
+"w": 1.8984948314310208,
+"h": 1.603274704032186
+},
+"middle": [
+4.07580345158163,
+2.8302249017367727
+],
+"stretch_at_start": [
+[
+1,
+0.1515298837219411
+],
+[
+0,
+1
+]
+],
+"drive": {
+"x": "free",
+"y": "free",
+"turn": "free"
+},
+"T": 1.5
+},
+"SG_FLAGSHIP": {
+"density": 92.92,
+"G": 4313.7,
+"rest": {
+"kind": "box",
+"w": 2.050386343036578,
+"h": 1.4092667540823807
+},
+"middle": [
+3.5269336657371553,
+3.1295126390600108
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"SG_HARD": {
+"density": 929.2,
+"G": 4313.7,
+"rest": {
+"kind": "box",
+"w": 2.050386343036578,
+"h": 1.4092667540823807
+},
+"middle": [
+3.5269336657371553,
+3.1295126390600108
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"SD_FLAGSHIP": {
+"density": 117.66,
+"G": 4506.0,
+"rest": {
+"kind": "disc",
+"R": 0.8447637366493135
+},
+"middle": [
+3.7975064547464052,
+0.8675459820804742
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"SD_HARD": {
+"density": 1176.6,
+"G": 4506.0,
+"rest": {
+"kind": "disc",
+"R": 0.8447637366493135
+},
+"middle": [
+3.7975064547464052,
+0.8675459820804742
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"SE_FLAGSHIP": {
+"density": 208.46,
+"G": 1489.5,
+"rest": {
+"kind": "disc",
+"R": 0.6486615776511344
+},
+"middle": [
+3.720971129198461,
+0.6573386294203221
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+},
+"SE_HARD": {
+"density": 2084.6,
+"G": 1489.5,
+"rest": {
+"kind": "disc",
+"R": 0.6486615776511344
+},
+"middle": [
+3.720971129198461,
+0.6573386294203221
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1.0
+}
+}
+}
