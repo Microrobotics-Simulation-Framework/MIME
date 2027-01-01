@@ -1,0 +1,3 @@
+bPUB0
+bFLAG0
+bHARD0
