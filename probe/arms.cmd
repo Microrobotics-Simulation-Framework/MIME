@@ -1,0 +1,5 @@
+r10ju3-p1b-td1-f	mkdir -p out ; python se.py D1 FLAGSHIP N=7 lay=G dt=.005 scenes=fresh.json tag=T_D1_FLAGSHIP_a ; python se.py D1 FLAGSHIP N=7 lay=G dt=.0025 scenes=fresh.json tag=T_D1_FLAGSHIP_b ; true
+r10ju3-p1b-tp1-f	mkdir -p out ; python se.py P1 FLAGSHIP N=6 dt=.005 scenes=fresh.json tag=T_P1_FLAGSHIP_a ; python se.py P1 FLAGSHIP N=6 dt=.0025 c=.04 scenes=fresh.json tag=T_P1_FLAGSHIP_b ; true
+r10ju3-p1b-tm1-f	mkdir -p out ; python se.py M1 FLAGSHIP N=6 dt=.01 c=.1 scenes=fresh.json tag=T_M1_FLAGSHIP_a ; python se.py M1 FLAGSHIP N=6 dt=.005 c=.05 scenes=fresh.json tag=T_M1_FLAGSHIP_b ; true
+r10ju3-p1b-tm3-f	mkdir -p out ; python se.py M3 FLAGSHIP N=6 rot=0.5 dt=.01 c=.1 scenes=fresh.json tag=T_M3_FLAGSHIP_a ; python se.py M3 FLAGSHIP N=6 rot=0.5 dt=.005 c=.05 scenes=fresh.json tag=T_M3_FLAGSHIP_b ; true
+r10ju3-p1b-tr1-f	mkdir -p out ; python se.py R1 FLAGSHIP N=7 lay=G dt=.01 scenes=fresh.json tag=T_R1_FLAGSHIP_a ; python se.py R1 FLAGSHIP N=7 lay=G dt=.005 scenes=fresh.json tag=T_R1_FLAGSHIP_b ; true
