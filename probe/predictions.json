@@ -1,0 +1,67 @@
+{
+ "written": "2027-01-02T02:59:22+00:00, committed before the probe ran: diag probe r11jb-tb, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "bl2",
+  "arms": {
+   "r11jb-tb-rw1-h-b": "mkdir -p out ; timeout 3400 python run.py scenes.json rW1 HARD .05 out/B_rW1_HARD_.05.json ; timeout 3400 python run.py scenes.json rW1 HARD .025 out/B_rW1_HARD_.025.json",
+   "r11jb-tb-rz1-h-b": "mkdir -p out ; timeout 3400 python run.py scenes.json rZ1 HARD .05 out/B_rZ1_HARD_.05.json ; timeout 3400 python run.py scenes.json rZ1 HARD .025 out/B_rZ1_HARD_.025.json"
+  },
+  "files": [
+   "form.py",
+   "grid.py",
+   "jbs.json",
+   "kern.py",
+   "probe.py",
+   "run.py",
+   "scene10.py",
+   "scenes.json",
+   "soft.py",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "OMP_NUM_THREADS=4",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "dcfadefb0cfe003ac64ae6732f98109f5109ad776abd9ed5436565565fb1a31c",
+   "seat_commit": "e41b3f030d60ffb1e35d7db0d0fac5c387a1d46d",
+   "committed": "2027-01-02T00:34:38+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
