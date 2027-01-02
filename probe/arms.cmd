@@ -1,0 +1,2 @@
+r11tie-14-a	python run11.py three FLAGSHIP .025 out/lay_rad_three_F_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64
+r11tie-14-b	python run11.py corner FLAGSHIP .025 out/lay_rad_corner_F_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py corner FLAGSHIP .05 out/lay_rad_corner_F_.05_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64
