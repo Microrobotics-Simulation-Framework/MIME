@@ -1,0 +1,5 @@
+r11wn2-15a	python batch12.py "m3 FLAGSHIP .05 who=rad scenes=scenes_m T=.6 swap=cut3"
+r11wn2-15b	python batch12.py "m3 FLAGSHIP .05 who=rad scenes=scenes_m T=.6 swap=wm0"
+r11wn2-15c	python batch12.py "m3 FLAGSHIP .05 who=rad scenes=scenes_m T=.6 swap=wm10 scoat=1"
+r11wn2-15d	python batch12.py "m3 FLAGSHIP .05 who=rad scenes=scenes_m T=.6 swap=round"
+r11wn2-15e	python batch12.py "m3 FLAGSHIP .05 who=rad scenes=scenes_m T=.6 swap=even"
