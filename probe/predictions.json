@@ -1,0 +1,86 @@
+{
+ "written": "2027-01-02T05:42:50+00:00, committed before the probe ran: diag probe r11tie-57, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "prog",
+  "arms": {
+   "r11tie-57-a": "python run11.py three FLAGSHIP .05 out/vL_rad_three_F_.05_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 L=.75",
+   "r11tie-57-b": "python run11.py three FLAGSHIP .05 out/vB_rad_three_F_.05_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 B=.25",
+   "r11tie-57-c": "python run11.py three FLAGSHIP .05 out/vE_rad_three_F_.05_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 eps=2.5e-7",
+   "r11tie-57-d": "python run11.py three FLAGSHIP .05 out/vS_rad_three_F_.05_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 nsmall=128"
+  },
+  "files": [
+   "count.py",
+   "film.py",
+   "films.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "kry.py",
+   "lay.py",
+   "mem.py",
+   "new.py",
+   "newr.py",
+   "orbit.json",
+   "order.py",
+   "outline.py",
+   "plain.py",
+   "rad.py",
+   "radq.py",
+   "radq3.py",
+   "radq4.py",
+   "radw.py",
+   "radwp.py",
+   "run11.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "soft.py",
+   "step.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ccf452231ff5306abafe8ddb068ef4472d225ae9248dd2011d14fb070baf3c23",
+   "seat_commit": "796e87d5c17db7f8e22d62347080f2ee0222394c",
+   "committed": "2027-01-02T05:41:40+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
