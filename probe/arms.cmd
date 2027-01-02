@@ -1,0 +1,2 @@
+r11tie-11-a	python run11.py corner HARD .025 out/lay_new_corner_H_.025_0.json prog=new who=new lie=0 limit=50 law=.025 lay=1 side=1 nr=64 resume=lay_new_corner_H_.025_0_at30.state
+r11tie-11-b	python run11.py box-glide HARD .025 out/lay_rad_box-glide_H_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025 lay=1 side=1 nr=64 ; python run11.py box-glide HARD .025 out/plantside_rad_box-glide_H_.025_0.json prog=rad who=rad lie=0 limit=50 law=.025
