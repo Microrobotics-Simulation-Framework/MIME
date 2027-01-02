@@ -1,0 +1,8 @@
+r11b3d-qaFr	python -W ignore w3.py '{"scene":"along","rho":100,"dt":0.05,"steps":21,"n":4,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"step":"rad","price":1,"kry":{"20":[0.408]}}' out/r.json st_aF.npz
+r11b3d-qhFr	python -W ignore w3.py '{"scene":"along","rho":1000,"dt":0.05,"steps":21,"n":4,"lay":[0.04,0.2],"H":0.55,"zw":[0.02,0.08,0.25],"far":5,"wall":3300,"step":"rad","price":1,"kry":{"20":[0.408]}}' out/r.json st_hF.npz
+r11b3d-qtCr	python -W ignore w3.py '{"scene":"to","rho":100,"dt":0.05,"steps":21,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"step":"rad","price":1,"kry":{"20":[0.408]}}' out/r.json st_tC.npz
+r11b3d-qhtCr	python -W ignore w3.py '{"scene":"to","rho":1000,"dt":0.05,"steps":21,"n":2,"lay":[0.04,0.2],"H":0.6,"zw":[0.02,0.08,0.25],"far":5,"wall":3300,"step":"rad","price":1,"kry":{"20":[0.408]}}' out/r.json st_htC.npz
+r11b3d-qaCr0	python -W ignore w3.py '{"scene":"along","rho":100,"dt":0.05,"steps":21,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"step":"rad","R":1,"kry":{"20":[0.408,0]}}' out/r.json st_aC.npz
+r11b3d-qhCr0	python -W ignore w3.py '{"scene":"along","rho":1000,"dt":0.05,"steps":21,"n":2,"lay":[0.04,0.2],"H":0.6,"zw":[0.02,0.08,0.25],"far":5,"wall":3300,"step":"rad","R":1,"kry":{"20":[0.408,0]}}' out/r.json st_hC.npz
+r11b3d-qaMn	python -W ignore w3.py '{"scene":"along","rho":100,"dt":0.05,"steps":21,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"ww":[0.06,0.22],"step":"new","R":1,"kry":{"20":[0]}}' out/r.json st_aM.npz
+r11b3d-qaMp	python -W ignore w3.py '{"scene":"along","rho":100,"dt":0.05,"steps":21,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"ww":[0.06,0.22],"step":"plain","R":1,"kry":{"20":[0]}}' out/r.json st_aM.npz
