@@ -1,0 +1,72 @@
+{
+ "written": "2027-01-02T01:32:51+00:00, committed before the probe ran: diag probe r11cat-4, 5 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11cat",
+  "arms": {
+   "r11cat-4-a": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .05 out/meet-off_F_.05_cut2.json who=cat prog=rad scenes=cat.json limit=54 cut=2",
+   "r11cat-4-b": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .05 out/meet-off_F_.05_cut16.json who=cat prog=rad scenes=cat.json limit=54 cut=16",
+   "r11cat-4-c": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .05 out/meet-off_F_.05_cutfilm.json who=cat prog=rad scenes=cat.json limit=54 cut=4 way=film",
+   "r11cat-4-d": "mkdir -p out ; timeout 3540 python runc.py meet-off HARD .025 out/meet-off_H_.025_cut.json who=cat prog=rad scenes=cat.json limit=50 cut=4",
+   "r11cat-4-e": "mkdir -p out ; timeout 3540 python runc.py meet-off HARD .05 out/meet-off_H_.05_push.json who=cat prog=rad scenes=cat.json limit=45 way=push"
+  },
+  "files": [
+   "cat.json",
+   "count.py",
+   "film.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "outline.py",
+   "rad.py",
+   "rad1.py",
+   "rsoft.py",
+   "runc.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "f1d71106c0e3052721ff1ced2ebaf5acd02695f10db6baeaf5a5bbc104cd7944",
+   "seat_commit": "de793b1ccd6c31436b3a47737b6e79eca88e30f8",
+   "committed": "2027-01-02T01:32:46+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
