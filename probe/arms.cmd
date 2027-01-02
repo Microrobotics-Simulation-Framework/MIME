@@ -1,0 +1,1 @@
+r11jb-fna-fx1-f-r2	mkdir -p out ; ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python ref.py fX1 FLAGSHIP dt=.0125 out=R_fX1_FLAGSHIP_a ) & ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python ref.py fX1 FLAGSHIP dt=.0125 f=.7 out=R_fX1_FLAGSHIP_m ) & wait
