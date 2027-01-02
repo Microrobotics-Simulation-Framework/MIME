@@ -1,0 +1,4 @@
+r11bld-16-a	python run.py soft_scenes.json slide_0.008_G10000_HARD HARD .05 out/slide_0.008_G10000_HARD.json grid=.025 ; python run.py soft_scenes.json pushed_HARD HARD .05 out/pushed_HARD.json grid=.025
+r11bld-16-b	python run.py soft_more.json glide_round_G10000_HARD HARD .05 out/glide_round_G10000_HARD.json grid=.025 ; python run.py soft_scenes.json release_HARD HARD .05 out/release_HARD.json grid=.025 steps=20
+r11bld-16-c	python run.py soft_scenes.json pushed_FLAGSHIP FLAGSHIP .05 out/pushed_FLAGSHIP.json grid=.025 ; python run.py soft_scenes.json release_FLAGSHIP FLAGSHIP .05 out/release_FLAGSHIP.json grid=.025 steps=20
+r11bld-16-d	python run.py soft_scenes.json press_G10000_HARD HARD .05 out/press_G10000_HARD.json grid=.025 ; python run.py soft_scenes.json slide_0.008_G10000_FLAGSHIP FLAGSHIP .05 out/slide_0.008_G10000_FLAGSHIP.json grid=.025
