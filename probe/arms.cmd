@@ -1,0 +1,2 @@
+r11r3d-rc	for h in 0.24 0.12 0.06; do for r in 100 1000; do python fit3.py '{"scene":"slowcube_along_.3","rest":true,"dt":0.05,"rho":'$r',"hb":0.35,"he":'$h',"hr":1.3,"grade":0.5,"lay":[0.01,0.03]}' out/r_${h}_$r.json; done; done
+r11r3d-rx	for r in 100 1000; do python fit3.py '{"scene":"slowcube_along_.3","rest":true,"dt":0.05,"rho":'$r',"hb":0.3,"he":0.1,"hr":1.0,"grade":0.5,"lay":[0.006,0.015]}' out/c_$r.json; python fit3.py '{"scene":"cube-along","rest":true,"dt":0.05,"rho":'$r',"hb":0.3,"he":0.1,"hr":1.0,"grade":0.5,"lay":[0.006,0.015]}' out/s_$r.json; done
