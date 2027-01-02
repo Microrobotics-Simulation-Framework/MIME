@@ -1,0 +1,2 @@
+r11b3d-nC2b	python -W ignore w3.py '{"scene":"along","rho":100,"dt":0.025,"steps":40,"n":2,"lay":[0.2],"H":0.6,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","step":"new"}' out/r.json st_nC2.npz
+r11b3d-rMi	python -W ignore w3.py '{"scene":"along","rho":100,"dt":0.05,"steps":20,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22],"step":"rad","iter":1e-06}' out/r.json
