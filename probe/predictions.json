@@ -1,0 +1,74 @@
+{
+ "written": "2027-01-02T05:29:11+00:00, committed before the probe ran: diag probe r11sq2-11, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "prog",
+  "arms": {
+   "r11sq2-11-a": "python run11.py sq FLAGSHIP .05 out/Xl2d5_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.01,.04,.15,.5] ; python run11.py sq FLAGSHIP .05 out/Xl5d2_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.03,.12,.45] dep=[.04,.15,.5] ; python run11.py sq FLAGSHIP .05 out/Xl2d3_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.02,.1,.5] ; python run11.py sq FLAGSHIP .05 out/Xl2d4_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.02,.06,.18,.5] ; python run11.py sq FLAGSHIP .05 out/Xl25d4_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.05,.2,.5] dep=[.02,.06,.18,.5] ; python run11.py sq FLAGSHIP .05 out/Xl25d5_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.05,.2,.5] dep=[.01,.04,.15,.5] ; python run11.py sq FLAGSHIP .05 out/Xl25d3_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.05,.2,.5] dep=[.02,.1,.5] ; python run11.py sq FLAGSHIP .05 out/Xl2d6_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.006,.02,.06,.18,.5] ; python run11.py sq FLAGSHIP .05 out/Xl25d6_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.05,.2,.5] dep=[.006,.02,.06,.18,.5] ; python run11.py sq FLAGSHIP .05 out/Xl5d6_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.03,.12,.45] dep=[.006,.02,.06,.18,.5] ; python run11.py sq FLAGSHIP .05 out/Xl1d5_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.3] dep=[.01,.04,.15,.5] ; python run11.py sq FLAGSHIP .05 out/Xl2d25_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.01,.06,.5] ; python run11.py sq FLAGSHIP .05 out/G2a.fan2_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G2 plain=1 fan=1 na=2 ; python run11.py sq FLAGSHIP .05 out/G2a.fan2r33_sq_F_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G2 plain=1 fan=1 na=2 hr=.33334",
+   "r11sq2-11-b": "python run11.py sq HARD .05 out/Xl2d5_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.01,.04,.15,.5] ; python run11.py sq HARD .05 out/Xl5d2_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.03,.12,.45] dep=[.04,.15,.5] ; python run11.py sq HARD .05 out/Xl2d3_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.02,.1,.5] ; python run11.py sq HARD .05 out/Xl2d4_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.02,.06,.18,.5] ; python run11.py sq HARD .05 out/Xl25d4_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.05,.2,.5] dep=[.02,.06,.18,.5] ; python run11.py sq HARD .05 out/Xl25d5_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.05,.2,.5] dep=[.01,.04,.15,.5] ; python run11.py sq HARD .05 out/Xl25d3_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.05,.2,.5] dep=[.02,.1,.5] ; python run11.py sq HARD .05 out/Xl2d6_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.006,.02,.06,.18,.5] ; python run11.py sq HARD .05 out/Xl25d6_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.05,.2,.5] dep=[.006,.02,.06,.18,.5] ; python run11.py sq HARD .05 out/Xl5d6_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.03,.12,.45] dep=[.006,.02,.06,.18,.5] ; python run11.py sq HARD .05 out/Xl1d5_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.3] dep=[.01,.04,.15,.5] ; python run11.py sq HARD .05 out/Xl2d25_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G5 plain=1 fan=1 na=2 lat=[.12,.45] dep=[.01,.06,.5] ; python run11.py sq HARD .05 out/G2a.fan2_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G2 plain=1 fan=1 na=2 ; python run11.py sq HARD .05 out/G2a.fan2r33_sq_H_.05.json prog=rad who=rad scenes=sq.json eps=1e-9 limit=50 cells=G2 plain=1 fan=1 na=2 hr=.33334"
+  },
+  "files": [
+   "cells.py",
+   "count.py",
+   "film.py",
+   "films.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "lay.py",
+   "outline.py",
+   "pchk.py",
+   "rad.py",
+   "radq4.py",
+   "run11.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "sq.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 4.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7c2f005fd4b7ea972704dda79b00082690c1b0ded1536620d7826a43bfe65922",
+   "seat_commit": "23394a492820c866bf55e5df4b2f0ebed927cf28",
+   "committed": "2027-01-02T05:28:25+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
