@@ -1,0 +1,4 @@
+r11cat-7-a	mkdir -p out ; timeout 3540 python runc.py three-free FLAGSHIP .025 out/three-free_F_.025_cut.json who=cat prog=rad scenes=cat.json limit=54 cut=4
+r11cat-7-b	mkdir -p out ; timeout 3540 python runc.py meet HARD .05 out/meet_H_.05_cut.json who=cat prog=rad scenes=cat.json limit=52 cut=4
+r11cat-7-c	mkdir -p out ; timeout 3540 python runc.py wall2 HARD .05 out/wall2_H_.05_even.json who=cat prog=rad scenes=cat.json limit=17  ; timeout 3540 python runc.py wall2 HARD .05 out/wall2_H_.05_push.json who=cat prog=rad scenes=cat.json limit=17 way=push ; timeout 3540 python runc.py wall2 HARD .05 out/wall2_H_.05_cut.json who=cat prog=rad scenes=cat.json limit=17 cut=4
+r11cat-7-d	mkdir -p out ; timeout 3540 python runc.py wall2 HARD .025 out/wall2_H_.025_cut.json who=cat prog=rad scenes=cat.json limit=35 cut=4 ; timeout 3540 python runc.py wall2 HARD .025 out/wall2_H_.025_even.json who=cat prog=rad scenes=cat.json limit=18
