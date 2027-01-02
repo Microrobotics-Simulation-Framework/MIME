@@ -1,0 +1,3 @@
+r11wn2-3a	python batch12.py "stop-in FLAGSHIP .05 who=rad; stop-in FLAGSHIP .025 who=rad; stop-on FLAGSHIP .05 who=rad; stop-on FLAGSHIP .025 who=rad; go-in FLAGSHIP .05 who=rad; go-in FLAGSHIP .025 who=rad; go-on FLAGSHIP .05 who=rad; go-on FLAGSHIP .025 who=rad"
+r11wn2-3c	python batch12.py "stop-in FLAGSHIP .025 who=plain; stop-on FLAGSHIP .025 who=plain; go-in FLAGSHIP .025 who=plain; go-on FLAGSHIP .025 who=plain; stop-in HARD .025 who=plain; stop-on HARD .025 who=plain; go-in HARD .025 who=plain; go-on HARD .025 who=plain"
+r11wn2-3f	python batch12.py "pushed_FLAGSHIP FLAGSHIP .025 who=rad"
