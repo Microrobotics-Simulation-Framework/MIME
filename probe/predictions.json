@@ -1,0 +1,70 @@
+{
+ "written": "2027-01-02T07:24:06+00:00, committed before the probe ran: diag probe r11ja-34, 3 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "r11ja-34-a": "mkdir -p out ; timeout 3500 python ref.py M FLAGSHIP scenes=all.json dt=.00625 f=.7 ; timeout 1700 python ref.py T FLAGSHIP scenes=all.json dt=.00625 f=.7",
+   "r11ja-34-b": "mkdir -p out ; timeout 3500 python ref.py hE HARD scenes=all.json dt=.003125",
+   "r11ja-34-c": "mkdir -p out ; timeout 3500 python ref.py hF HARD scenes=all.json dt=.003125"
+  },
+  "files": [
+   "all.json",
+   "jref.py",
+   "outline.py",
+   "ref.py",
+   "rm.py",
+   "run.py",
+   "scene10.py",
+   "scene11.py",
+   "try.json",
+   "try2.json",
+   "try3.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "OMP_NUM_THREADS=4",
+   "MKL_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 5.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "738771ead724c5706b2f2d5922455641e9b2d6bf9ccd55f55ef2481ee6e46597",
+   "seat_commit": "45ff35b9af34a2f335f1b46f4e7c3b05dabdfc0f",
+   "committed": "2027-01-02T07:23:23+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
