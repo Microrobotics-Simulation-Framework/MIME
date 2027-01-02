@@ -1,0 +1,10 @@
+r11bld-7-a	python run.py scenes.json meet-off FLAGSHIP .05 out/meet-off_F_.05.json grid=.025
+r11bld-7-b	python run.py scenes.json meet-off HARD .05 out/meet-off_H_.05.json grid=.025
+r11bld-7-c	python run.py scenes.json free-box HARD .05 out/free-box_H_.05.json grid=.025
+r11bld-7-d	python run.py scenes.json meet FLAGSHIP .05 out/meet_F_.05.json grid=.025
+r11bld-7-e	python run.py soft_scenes.json pushed_HARD HARD .05 out/pushed_HARD_H_.05.json grid=.025
+r11bld-7-f	python run.py scenes.json strand HARD .025 out/strand_H_.025.json grid=.025
+r11bld-7-g	python run.py scenes.json corner HARD .025 out/corner_H_.025.json grid=.025
+r11bld-7-h	python run.py scenes.json faces HARD .025 out/faces_H_.025.json grid=.025
+r11bld-7-i	python run.py free.json close-box HARD .05 out/close-box_H_.05.json grid=.025
+r11bld-7-j	python run.py scenes.json free-disc HARD .025 out/free-disc_H_.025.json grid=.025
