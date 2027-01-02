@@ -1,0 +1,78 @@
+{
+ "written": "2027-01-02T00:57:03+00:00, committed before the probe ran: diag probe r11cat-1, 11 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11cat",
+  "arms": {
+   "r11cat-1-a": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .05 out/meet-off_F_.05_even.json who=cat prog=rad scenes=cat.json limit=54",
+   "r11cat-1-b": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .05 out/meet-off_F_.05_film.json who=cat prog=rad scenes=cat.json limit=54 way=film",
+   "r11cat-1-c": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .025 out/meet-off_F_.025_film.json who=cat prog=rad scenes=cat.json limit=54 way=film",
+   "r11cat-1-d": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .05 out/meet-off_F_.05_cut.json who=cat prog=rad scenes=cat.json limit=54 cut=4",
+   "r11cat-1-e": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .025 out/meet-off_F_.025_cut.json who=cat prog=rad scenes=cat.json limit=54 cut=4",
+   "r11cat-1-f": "mkdir -p out ; timeout 3540 python runc.py meet-off FLAGSHIP .05 out/meet-off_F_.05_rev.json who=cat prog=rad scenes=cat.json limit=54 way=rev",
+   "r11cat-1-g": "mkdir -p out ; timeout 3540 python runc.py meet-off HARD .05 out/meet-off_H_.05_film.json who=cat prog=rad scenes=cat.json limit=45 way=film",
+   "r11cat-1-h": "mkdir -p out ; timeout 3540 python runc.py meet-off HARD .05 out/meet-off_H_.05_cut.json who=cat prog=rad scenes=cat.json limit=52 cut=4",
+   "r11cat-1-i": "mkdir -p out ; timeout 3540 python runc.py meet-off HARD .025 out/meet-off_H_.025_first.json who=cat prog=rad1 scenes=cat.json limit=50",
+   "r11cat-1-j": "mkdir -p out ; timeout 3540 python runc.py meet FLAGSHIP .05 out/meet_F_.05_film.json who=cat prog=rad scenes=cat.json limit=25 way=film ; timeout 3540 python runc.py meet FLAGSHIP .05 out/meet_F_.05_cut.json who=cat prog=rad scenes=cat.json limit=28 cut=4",
+   "r11cat-1-k": "mkdir -p out ; timeout 3540 python runc.py pair FLAGSHIP .05 out/pair_F_.05_off.json who=cat prog=rad scenes=cat.json limit=20  ; timeout 3540 python runc.py pair FLAGSHIP .05 out/pair_F_.05_off2.json who=cat prog=rad scenes=cat.json limit=20 way=film cut=4 ; timeout 3540 python runc.py pair FLAGSHIP .05 out/pair_F_.05_told-even.json who=cat prog=rad scenes=cat.json limit=20 film1=1 ; timeout 3540 python runc.py pair FLAGSHIP .05 out/pair_F_.05_told-film.json who=cat prog=rad scenes=cat.json limit=20 film1=1 way=film"
+  },
+  "files": [
+   "cat.json",
+   "count.py",
+   "film.py",
+   "form.py",
+   "grid.py",
+   "kern.py",
+   "outline.py",
+   "rad.py",
+   "rad1.py",
+   "rsoft.py",
+   "runc.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "soft.py",
+   "soft_scenes.json",
+   "step.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "c7549d132af94633af970ec3cd93100a5d665c75871ed283a35290626c78495e",
+   "seat_commit": "b718bc9b83a59ec84d131e346ee70ac21aff42f0",
+   "committed": "2027-01-02T00:56:18+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
