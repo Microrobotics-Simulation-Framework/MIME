@@ -1,0 +1,1 @@
+r11c3d-ah1	python -W ignore c3d.py '{"dep": [0.01, 0.04, 0.15, 0.5], "nd": 4, "lat": [0.03, 0.12, 0.45], "n": 8, "hr": 0.5, "c": 0.5, "mir": [0, 1], "ax": 0, "cen": [-0.4375, 0, 1.3], "rho": 100, "dt": 0.05, "steps": 20, "eps": 1e-09, "thin": [0, 0.04, 0.15], "minutes": 57, "resume": "s5/along_FL_0.05_G5.npz", "tol": 1e-09, "refac": 1, "double": true, "out": "along_FL_0.05_G5"}'
