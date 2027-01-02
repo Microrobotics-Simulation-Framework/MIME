@@ -1,0 +1,3 @@
+r11jb-sa-rsq-h-ta	mkdir -p out ; timeout 3400 python drv.py out/T_rSQ_HARD_a.json scene=file file=jbs.json name=rSQ_HARD footh=0.0035 footw=.35 dt=.00625 f=1 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r11jb-sa-rsq-h-tb	mkdir -p out ; timeout 3400 python drv.py out/T_rSQ_HARD_b.json scene=file file=jbs.json name=rSQ_HARD footh=0.0035 footw=.35 dt=.003125 f=1 twin=32 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r11jb-sa-rsq-h-tm	mkdir -p out ; timeout 3400 python drv.py out/T_rSQ_HARD_m.json scene=file file=jbs.json name=rSQ_HARD footh=0.0035 footw=.35 dt=.00625 f=0.7 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
