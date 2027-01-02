@@ -1,0 +1,1 @@
+r11jb-ib-rz1-h-sab	mkdir -p out ; timeout 3400 python se.py rZ1 HARD N=7 lay=G dt=.005 c=.1 scenes=scenes.json tag=T_rZ1_HARD_a ; timeout 3400 python se.py rZ1 HARD N=7 lay=G dt=.0025 c=.05 scenes=scenes.json tag=T_rZ1_HARD_b
