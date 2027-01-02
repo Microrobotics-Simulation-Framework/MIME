@@ -1,0 +1,3 @@
+r11b3d-rtM	python -W ignore w3.py '{"scene":"to","rho":100,"dt":0.05,"steps":20,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22],"step":"rad"}' out/r.json
+r11b3d-rtMi	python -W ignore w3.py '{"scene":"to","rho":100,"dt":0.05,"steps":20,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22],"step":"rad","iter":1e-06}' out/r.json
+r11b3d-rtM2i	python -W ignore w3.py '{"scene":"to","rho":100,"dt":0.025,"steps":40,"n":3,"lay":[0.2],"H":0.45,"zw":[0.05,0.2],"far":5,"wall":3300,"keep":"out/state.npz","ww":[0.06,0.22],"step":"rad","iter":1e-06}' out/r.json
