@@ -1,0 +1,75 @@
+{
+ "written": "2027-01-02T03:56:53+00:00, committed before the probe ran: diag probe r11sk2-17, 6 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11sk2",
+  "arms": {
+   "r11sk2-17a": "python slide.py bullet HARD .25 0 2 out.json --plant 620417",
+   "r11sk2-17b": "python slide.py bullet HARD .25 1 2 out.json --plant 620417",
+   "r11sk2-17c": "python slide.py bullet HARD .25 0 2 out.json --plant 871350 --plain",
+   "r11sk2-17d": "python slide.py bullet HARD .25 1 2 out.json --plant 871350 --plain",
+   "r11sk2-17e": "python march.py bullet.json:bullet-glide --point HARD --dt .05 --out out_bullet-glide_law.json && python march.py bullet.json:bullet-wall --point HARD --dt .05 --out out_bullet-wall_law.json",
+   "r11sk2-17f": "python march.py bullet.json:bullet-glide --point HARD --dt .05 --plain --out out_bullet-glide_plain.json && python march.py bullet.json:bullet-wall --point HARD --dt .05 --plain --out out_bullet-wall_plain.json"
+  },
+  "files": [
+   "bend.py",
+   "bullet.json",
+   "cut.py",
+   "finder.py",
+   "form.py",
+   "march.py",
+   "matter.py",
+   "scenes.json",
+   "skin.py",
+   "slide.py",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 3.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ea82fcb2ea0ea8f399ffcf360fb4d322713adc7fda78777bbacf950abe49c0e7",
+   "seat_commit": "69fa77024662dc3bef659bdf0eaef190c00a3510",
+   "committed": "2027-01-02T03:56:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
