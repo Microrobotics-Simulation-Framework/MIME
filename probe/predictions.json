@@ -1,0 +1,64 @@
+{
+ "written": "2027-01-02T06:04:07+00:00, committed before the probe ran: diag probe r11jb-fgb, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "tss",
+  "arms": {
+   "r11jb-fgb-fsq-f-t": "mkdir -p out ; ( OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1 timeout 3250 python drv.py out/T_fSQ_FLAGSHIP_a.json scene=file file=jbs.json name=fSQ_FLAGSHIP footh=.0035 footw=.35 dt=.0125 f=1 twin=8 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 ) & ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python drv.py out/T_fSQ_FLAGSHIP_b.json scene=file file=jbs.json name=fSQ_FLAGSHIP footh=.0035 footw=.35 dt=.00625 f=1 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 ) & ( OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1 timeout 3250 python drv.py out/T_fSQ_FLAGSHIP_m.json scene=file file=jbs.json name=fSQ_FLAGSHIP footh=.0035 footw=.35 dt=.0125 f=0.7 twin=8 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 ) & wait",
+   "r11jb-fgb-fsn-f-t": "mkdir -p out ; ( OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1 timeout 3250 python drv.py out/T_fSN_FLAGSHIP_a.json scene=file file=jbs.json name=fSN_FLAGSHIP footh=0.00185 dt=.00625 f=1 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 ) & ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python drv.py out/T_fSN_FLAGSHIP_b.json scene=file file=jbs.json name=fSN_FLAGSHIP footh=0.00185 dt=.003125 f=1 twin=32 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 ) & ( OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1 timeout 3250 python drv.py out/T_fSN_FLAGSHIP_m.json scene=file file=jbs.json name=fSN_FLAGSHIP footh=0.00185 dt=.00625 f=0.7 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35 ) & wait"
+  },
+  "files": [
+   "drv.py",
+   "jbs.json",
+   "rm.py",
+   "run.py",
+   "scn.py",
+   "soft.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "OMP_NUM_THREADS=4",
+   "MKL_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 8.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "d32f7bba18da20667aaaa0f5e1e7f54e79092a673564d5e6d93a9e9ac5358fbd",
+   "seat_commit": "f397cc25d095e70a25138c3b8867e73e37251732",
+   "committed": "2027-01-02T05:25:34+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
