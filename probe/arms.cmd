@@ -1,0 +1,5 @@
+r11ja-24-a	mkdir -p out ; timeout 3500 python jref.py J FLAGSHIP scenes=all.json lay=.003 h0=2e-5 grow=1.095 hm=.005 out=J-FLAGSHIP-B ; timeout 3500 python jref.py J FLAGSHIP scenes=all.json lay=.003 h0=4e-5 grow=1.2 hm=.01 out=J-FLAGSHIP-A ; timeout 3500 python jref.py J FLAGSHIP scenes=all.json lay=.003 h0=4e-5 grow=1.2 hm=.01 f=1.4 out=J-FLAGSHIP-C
+r11ja-24-b	mkdir -p out ; timeout 3500 python ref.py G HARD scenes=all.json dt=.00625 ; timeout 3500 python ref.py X HARD scenes=all.json dt=.00625
+r11ja-24-c	mkdir -p out ; timeout 3500 python ref.py B HARD scenes=all.json dt=.00625 ; timeout 3500 python ref.py H HARD scenes=all.json dt=.00625
+r11ja-24-d	mkdir -p out ; timeout 3500 python ref.py S HARD scenes=all.json dt=.00625 ; timeout 3500 python ref.py R HARD scenes=all.json dt=.00625
+r11ja-24-e	mkdir -p out ; timeout 3500 python ref.py T FLAGSHIP scenes=all.json dt=.00625 ; timeout 3500 python ref.py T FLAGSHIP scenes=all.json dt=.003125 ; timeout 3500 python ref.py M FLAGSHIP scenes=all.json dt=.00625 ; timeout 3500 python ref.py M FLAGSHIP scenes=all.json dt=.003125
