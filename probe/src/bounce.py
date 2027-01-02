@@ -1,0 +1,8 @@
+"""bounce.py STATE H: the planted bounce. From a saved run with two discs at a closed gap: the step's end place is set 2.46e-3 wide along the centres (RAD's first freeze took such a place), the flow is settled for it by four more trials, and the alarm is read there. Then the same step settled as the program does."""
+import sys, pickle, json, numpy as np, form as fo, scene11 as sc, rad, step as st
+d = sc.load('meet-off', 'cat.json'); rho = d['rho']['HARD']; F = fo.Form(d['room'], d['bodies'], rho, d['mu'], mass=sc.mass(d, rho), n=64); m = rad.March(F, d['q0'], push_mean=sc.push_mean(d, rho), free=range(2), alarm=False)
+q = pickle.load(open(sys.argv[1], 'rb')); [setattr(m, k, v) for k, v in q['m'].items()]; m.M0 = m.mats(m.q, None, 1)[1]; m.todo = []; m.until = 0.; h = float(sys.argv[2]); m.dt = h; g0 = st.gaps(F, m.q).min(); print('start t %.6f gap %.3e' % (m.t, g0), flush=True)
+n = m.q[1, :2]-m.q[0, :2]; n /= np.hypot(*n); P = m.q.copy(); v = m.v; P += h*v; mm = F.mass[:, 0]; w = 2.46e-3-(st.gaps(F, P).min()-0); P[0, :2] -= n*w*mm[1]/mm.sum(); P[1, :2] += n*w*mm[0]/mm.sum(); line = None
+for i in range(5):
+    o = m.step(h, P, line); line = (o['a'], o['b']); miss = P.ravel()-m.q.ravel()-h*o['mid']; ge = st.gaps(F, P).min(); gs = st.gaps(F, (m.q.ravel()+h*o['mid']).reshape(-1, 3)).min(); ve = np.reshape(o['mid'], (-1, 3)); print('planted: gap %.3e, by its own mean speed %.3e: ALARM %.3g gaps of the closed gap; flow moves %.0e; speed along centres %.4f; books %.0e' % (ge, gs, abs(ge-gs)/min(ge, g0), o['change'][-1], (ve[1, :2]-ve[0, :2])@n, o['book1']), flush=True)
+m.dt = h; r = m.advance(h); print('settled: trials %d gap %.3e ALARM %.2g' % (r['trials'], r['gap'], r['miss']), flush=True)
