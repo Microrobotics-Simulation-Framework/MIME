@@ -1,0 +1,1 @@
+r11jb-db-rw1-f-b	mkdir -p out ; timeout 3400 python run.py scenes.json rW1 FLAGSHIP .05 out/B_rW1_FLAGSHIP_.05.json ; timeout 3400 python run.py scenes.json rW1 FLAGSHIP .025 out/B_rW1_FLAGSHIP_.025.json
