@@ -1,0 +1,1 @@
+r11jb-fub-fx1-f-c	mkdir -p out ; ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python run.py scenes.json fX1 FLAGSHIP .05 out/C_fX1_FLAGSHIP_.05.json grid=.025 ) & ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python run.py scenes.json fX1 FLAGSHIP .025 out/C_fX1_FLAGSHIP_.025.json grid=.025 ) & wait
