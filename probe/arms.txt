@@ -1,0 +1,6 @@
+r11b3d-wm0
+r11b3d-wm4
+r11b3d-wm1000
+r11b3d-wl1
+r11b3d-wl0
+r11b3d-wl4
