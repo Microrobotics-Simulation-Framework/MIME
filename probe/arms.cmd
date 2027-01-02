@@ -1,0 +1,1 @@
+r11sq2-16-a	python -W ignore rad.py '{"lat": [0.12, 0.45], "dep": [0.04, 0.15, 0.5], "n": 6, "nd": 3, "hr": 0.5, "c": 0.5, "fan": 2, "mir": [0, 1], "ax": 0, "cen": [-0.4375, 0, 1.3], "rho": 100, "dt": 0.025, "steps": 24, "eps": 1e-09, "thin": [0, 0.04, 0.15], "minutes": 46, "tol": 1e-07, "sym": 1, "out": "out/RADfan2_cube-along_FL_0.025_G2"}'
