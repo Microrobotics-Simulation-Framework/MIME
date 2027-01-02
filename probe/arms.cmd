@@ -1,0 +1,1 @@
+r11jb-wb-mu-f	mkdir -p out ; timeout 1700 python run.py scenes_mu.json rZ1 FLAGSHIP .025 out/B_rZ1_FLAGSHIP_.025mu.json ; timeout 1700 python run.py scenes_mu.json rB1 FLAGSHIP .025 out/B_rB1_FLAGSHIP_.025mu.json ; timeout 1700 python run.py scenes_mu.json rW1 FLAGSHIP .025 out/B_rW1_FLAGSHIP_.025mu.json
