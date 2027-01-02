@@ -1,0 +1,53 @@
+{
+ "written": "2027-01-02T03:29:25+00:00, committed before the probe ran: diag probe r11r3d-20, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11r3d-fl12": "python fit3.py '{\"scene\":\"cube-along\",\"hb\":0.35,\"he\":0.12,\"hr\":1.3,\"grade\":0.5,\"lay\":[0.04],\"dt\":0.025,\"T\":0.5,\"save\":0.4}' out/r.json",
+   "r11r3d-fl06": "python fit3.py '{\"scene\":\"cube-along\",\"hb\":0.35,\"he\":0.06,\"hr\":1.3,\"grade\":0.5,\"lay\":[0.04],\"dt\":0.025,\"T\":0.5,\"save\":0.4}' out/r.json"
+  },
+  "files": [
+   "fit3.py"
+  ],
+  "python": "3.13.18",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "mkl==2026.3.0",
+   "netgen-mesher==6.2.2608",
+   "netgen_occt==7.8.1",
+   "ngsolve==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libgl1",
+   "libglu1-mesa",
+   "libgomp1",
+   "libx11-6",
+   "libxmu6"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 7.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "b84b96e0bae510f4613f7f8f05a1d881d90bcc9fb2a00032a9bd9c68833dc68c",
+   "seat_commit": "32cd43e973a7f0d93d1a28c4b6bea692c3f5494b",
+   "committed": "2027-01-02T03:28:31+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
