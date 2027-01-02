@@ -1,0 +1,7 @@
+r11ja-19-a	mkdir -p out ; timeout 2500 python run.py all.json H HARD .025 out/H__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json H HARD .05 out/H__HARD__.05__0__new.json grid=.025
+r11ja-19-b	mkdir -p out ; timeout 2500 python run.py all.json B HARD .025 out/B__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json B HARD .05 out/B__HARD__.05__0__new.json grid=.025
+r11ja-19-c	mkdir -p out ; timeout 2500 python run.py all.json J HARD .025 out/J__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json J HARD .05 out/J__HARD__.05__0__new.json grid=.025
+r11ja-19-d	mkdir -p out ; timeout 2500 python run.py all.json V HARD .025 out/V__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json V HARD .05 out/V__HARD__.05__0__new.json grid=.025
+r11ja-19-e	mkdir -p out ; timeout 2500 python run.py all.json R FLAGSHIP .025 out/R__FLAGSHIP__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json R FLAGSHIP .05 out/R__FLAGSHIP__.05__0__new.json grid=.025
+r11ja-19-f	mkdir -p out ; timeout 2500 python run.py all.json S FLAGSHIP .025 out/S__FLAGSHIP__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json S FLAGSHIP .05 out/S__FLAGSHIP__.05__0__new.json grid=.025
+r11ja-19-g	mkdir -p out ; timeout 2500 python run.py all.json T FLAGSHIP .025 out/T__FLAGSHIP__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json T FLAGSHIP .05 out/T__FLAGSHIP__.05__0__new.json grid=.025
