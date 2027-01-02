@@ -1,0 +1,4 @@
+r11ja-16-a	mkdir -p out ; timeout 2500 python run.py all.json R HARD .025 out/R__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json R HARD .05 out/R__HARD__.05__0__new.json grid=.025
+r11ja-16-b	mkdir -p out ; timeout 2500 python run.py all.json S HARD .025 out/S__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json S HARD .05 out/S__HARD__.05__0__new.json grid=.025
+r11ja-16-c	mkdir -p out ; timeout 2500 python run.py all.json T HARD .025 out/T__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json T HARD .05 out/T__HARD__.05__0__new.json grid=.025
+r11ja-16-d	mkdir -p out ; timeout 2500 python run.py all.json G HARD .025 out/G__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json G HARD .05 out/G__HARD__.05__0__new.json grid=.025
