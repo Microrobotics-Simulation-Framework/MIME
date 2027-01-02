@@ -1,0 +1,81 @@
+{
+ "written": "2027-01-02T05:29:56+00:00, committed before the probe ran: diag probe r11wn2-13, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11wn2",
+  "arms": {
+   "r11wn2-13a": "python batch12.py \"three FLAGSHIP .025 who=rad scoat=.6\"",
+   "r11wn2-13b": "python batch12.py \"three FLAGSHIP .025 who=rad scoat=1\""
+  },
+  "files": [
+   "batch12.py",
+   "bend.py",
+   "count.py",
+   "cut.py",
+   "film.py",
+   "form.py",
+   "free.py",
+   "free12.py",
+   "lean.py",
+   "march.py",
+   "matter.py",
+   "rad.py",
+   "rad4.py",
+   "run12.py",
+   "scene10.py",
+   "scene11.py",
+   "scenes.json",
+   "soft.py",
+   "soft12.py",
+   "soft_scenes.json",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 9.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "0d1161d22f57cb1f8bf66122395d22598c372c157d780220a06a029b7e0ca2ad",
+   "seat_commit": "02fec7949512b196e64b01d9af5c8b9c8dc5cdc9",
+   "committed": "2027-01-02T05:29:53+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
