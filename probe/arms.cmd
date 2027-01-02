@@ -1,0 +1,1 @@
+r11jb-fwa-fb1-f-b	mkdir -p out ; ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python run.py scenes.json fB1 FLAGSHIP .05 out/B_fB1_FLAGSHIP_.05.json ) & ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python run.py scenes.json fB1 FLAGSHIP .025 out/B_fB1_FLAGSHIP_.025.json ) & wait
