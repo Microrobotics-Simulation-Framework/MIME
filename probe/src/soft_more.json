@@ -1,0 +1,86 @@
+{
+ "common": {
+  "units": "cell 1, water viscosity 1, water at rest at first, no slip on the walls and on the bodies, plane",
+  "room": [
+   8,
+   6
+  ],
+  "law": "G/2 * ((F00-F11)^2 + (F01+F10)^2), F = stretch from the rest shape; volume kept exactly; no viscosity inside; density inside = density of the water",
+  "ramp": "r(t) = z*z*(3-2*z), z = min(t/.25, 1)",
+  "drive": "push per area f_x/A, f_y/A and turning push per area T*(-(y-yc), x-xc)/I at every point of the body, (xc, yc) = its middle now, A area, I = sum of r^2. told = the body's mean speed (momentum/mass; turning: sum of (r cross u)/I) is this, and the push is what it takes; given = the push itself; free = no push",
+  "points": "FLAGSHIP: density 100. HARD: density 1000, stiffness (and pushes) also times ten"
+ },
+ "scenes": {
+  "glide_round_G1000_FLAGSHIP": {
+   "density": 100,
+   "G": 1000,
+   "rest": {
+    "kind": "outline",
+    "outline": {
+     "shape": "rbox",
+     "wh": [
+      2.0,
+      1.6
+     ],
+     "r": 0.2
+    }
+   },
+   "middle": [
+    3.65,
+    3.05
+   ],
+   "drive": {
+    "x": "told r(t)",
+    "y": "told 0",
+    "turn": "told 0"
+   },
+   "T": 1
+  },
+  "glide_round_G10000_HARD": {
+   "density": 1000,
+   "G": 10000,
+   "rest": {
+    "kind": "outline",
+    "outline": {
+     "shape": "rbox",
+     "wh": [
+      2.0,
+      1.6
+     ],
+     "r": 0.2
+    }
+   },
+   "middle": [
+    3.65,
+    3.05
+   ],
+   "drive": {
+    "x": "told r(t)",
+    "y": "told 0",
+    "turn": "told 0"
+   },
+   "T": 1
+  },
+  "glide_half_G10000_FLAGSHIP": {
+   "density": 100,
+   "G": 10000,
+   "rest": {
+    "kind": "outline",
+    "outline": {
+     "shape": "half",
+     "r": 0.8
+    }
+   },
+   "middle": [
+    3.65,
+    3.05
+   ],
+   "drive": {
+    "x": "told r(t)",
+    "y": "told 0",
+    "turn": "told 0"
+   },
+   "T": 1
+  }
+ }
+}
