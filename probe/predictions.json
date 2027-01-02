@@ -1,0 +1,53 @@
+{
+ "written": "2027-01-02T05:47:05+00:00, committed before the probe ran: diag probe r11r3d-21, 2 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11r3d-rc": "for h in 0.24 0.12 0.06; do for r in 100 1000; do python fit3.py '{\"scene\":\"slowcube_along_.3\",\"rest\":true,\"dt\":0.05,\"rho\":'$r',\"hb\":0.35,\"he\":'$h',\"hr\":1.3,\"grade\":0.5,\"lay\":[0.01,0.03]}' out/r_${h}_$r.json; done; done",
+   "r11r3d-rx": "for r in 100 1000; do python fit3.py '{\"scene\":\"slowcube_along_.3\",\"rest\":true,\"dt\":0.05,\"rho\":'$r',\"hb\":0.3,\"he\":0.1,\"hr\":1.0,\"grade\":0.5,\"lay\":[0.006,0.015]}' out/c_$r.json; python fit3.py '{\"scene\":\"cube-along\",\"rest\":true,\"dt\":0.05,\"rho\":'$r',\"hb\":0.3,\"he\":0.1,\"hr\":1.0,\"grade\":0.5,\"lay\":[0.006,0.015]}' out/s_$r.json; done"
+  },
+  "files": [
+   "fit3.py"
+  ],
+  "python": "3.13.18",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "mkl==2026.3.0",
+   "netgen-mesher==6.2.2608",
+   "netgen_occt==7.8.1",
+   "ngsolve==6.2.2608",
+   "ngsolve_openblas==0.3.33",
+   "numpy==2.5.5",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libgl1",
+   "libglu1-mesa",
+   "libgomp1",
+   "libx11-6",
+   "libxmu6"
+  ],
+  "threads": 4,
+  "env": [
+   "NT=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "a4d70ba86a3355cf56eb2c9c70709ba0d30f6e61ca72d34e587e6c25433e0317",
+   "seat_commit": "eefa0e7c90f0bd3b73785c35b7d43cfdfe80ca60",
+   "committed": "2027-01-02T05:46:22+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
