@@ -1,0 +1,61 @@
+{
+ "written": "2027-01-02T02:34:51+00:00, committed before the probe ran: diag probe r11c3d-rb, 1 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "pub",
+  "arms": {
+   "r11c3d-rb1": "python -W ignore rad.py '{\"dep\": [0.01, 0.04, 0.15, 0.5], \"nd\": 4, \"lat\": [0.03, 0.12, 0.45], \"n\": 8, \"hr\": 0.5, \"c\": 0.5, \"mir\": [0, 1], \"ax\": 0, \"cen\": [-0.4375, 0, 1.3], \"rho\": 100, \"dt\": 0.05, \"steps\": 20, \"eps\": 1e-09, \"thin\": [0, 0.04, 0.15], \"minutes\": 52, \"tol\": 1e-09, \"out\": \"rad_along_FL_0.05_G5\"}'"
+  },
+  "files": [
+   "c3d.py",
+   "form.py",
+   "rad.py",
+   "rules.py",
+   "wf.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4",
+   "OMP_NUM_THREADS=4",
+   "NUMBA_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 10.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "ae5f0635880f8e89f2858a406b3f56ed8a1a7a495e70de630952d306fc27009f",
+   "seat_commit": "b56cb3bee8a97283d4a06516589cdfc6ba3186d2",
+   "committed": "2027-01-02T02:34:08+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
