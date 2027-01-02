@@ -1,0 +1,1 @@
+r11jb-ba-rh1-f-sab	mkdir -p out ; timeout 3400 python se.py rH1 FLAGSHIP N=6  dt=.01 c=.1 scenes=scenes.json tag=T_rH1_FLAGSHIP_a ; timeout 3400 python se.py rH1 FLAGSHIP N=6  dt=.005 c=.05 scenes=scenes.json tag=T_rH1_FLAGSHIP_b
