@@ -1,0 +1,207 @@
+{
+"common": {
+"units": "cell 1, water viscosity 1, water at rest at first, no slip on the walls and on the bodies, plane",
+"room": [
+8,
+6
+],
+"law": "G/2 * ((F00-F11)^2 + (F01+F10)^2), F = stretch from the rest shape; volume kept exactly; no viscosity inside; density inside = density of the water",
+"ramp": "r(t) = z*z*(3-2*z), z = min(t/.25, 1)",
+"drive": "push per area f_x/A, f_y/A and turning push per area T*(-(y-yc), x-xc)/I at every point of the body, (xc, yc) = its middle now, A area, I = sum of r^2. told = the body's mean speed (momentum/mass; turning: sum of (r cross u)/I) is this, and the push is what it takes; given = the push itself; free = no push",
+"points": "FLAGSHIP: density 100. HARD: density 1000, stiffness (and pushes) also times ten"
+},
+"scenes": {
+"fSG_FLAGSHIP": {
+"density": 92.086,
+"G": 2806.0,
+"rest": {
+"kind": "box",
+"w": 1.7242,
+"h": 1.4225
+},
+"middle": [
+3.761,
+3.0187
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1
+},
+"fSG_HARD": {
+"density": 920.856,
+"G": 28060.0,
+"rest": {
+"kind": "box",
+"w": 1.7242,
+"h": 1.4225
+},
+"middle": [
+3.761,
+3.0187
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1
+},
+"fSR_FLAGSHIP": {
+"density": 92.086,
+"G": 2806.0,
+"rest": {
+"kind": "outline",
+"outline": {
+"shape": "rbox",
+"wh": [
+1.7242,
+1.4225
+],
+"r": 0.2
+}
+},
+"middle": [
+3.761,
+3.0187
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1
+},
+"fSR_HARD": {
+"density": 920.856,
+"G": 28060.0,
+"rest": {
+"kind": "outline",
+"outline": {
+"shape": "rbox",
+"wh": [
+1.7242,
+1.4225
+],
+"r": 0.2
+}
+},
+"middle": [
+3.761,
+3.0187
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1
+},
+"fSP_FLAGSHIP": {
+"density": 121.698,
+"G": 2119.0,
+"rest": {
+"kind": "box",
+"w": 2.1403,
+"h": 1.6646
+},
+"middle": [
+4.0729,
+2.9284
+],
+"turned": 0.1725,
+"T": 1,
+"push_per_area": "250*g(t)*([1,.3] + [[0,.5],[.5,0]] X), g = sin^2(pi t/.6) until .6, then 0; X = place in the block's own rest axes from its middle; push in room axes, carried by the matter"
+},
+"fSP_HARD": {
+"density": 1216.975,
+"G": 21190.0,
+"rest": {
+"kind": "box",
+"w": 2.1403,
+"h": 1.6646
+},
+"middle": [
+4.0729,
+2.9284
+],
+"turned": 0.1725,
+"T": 1,
+"push_per_area": "2500*g(t)*([1,.3] + [[0,.5],[.5,0]] X), g = sin^2(pi t/.6) until .6, then 0; X = place in the block's own rest axes from its middle; push in room axes, carried by the matter"
+},
+"fSN_FLAGSHIP": {
+"density": 99.026,
+"G": 3446.0,
+"rest": {
+"kind": "disc",
+"R": 0.795
+},
+"middle": [
+3.65,
+0.80118
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1
+},
+"fSN_HARD": {
+"density": 990.257,
+"G": 34460.0,
+"rest": {
+"kind": "disc",
+"R": 0.795
+},
+"middle": [
+3.65,
+0.80118
+],
+"drive": {
+"x": "told r(t)",
+"y": "told 0",
+"turn": "told 0"
+},
+"T": 1
+},
+"fSQ_FLAGSHIP": {
+"density": 112.994,
+"G": 1568.0,
+"rest": {
+"kind": "disc",
+"R": 0.8931
+},
+"middle": [
+4,
+0.92643
+],
+"drive": {
+"x": "told 0",
+"y": "given -126.618*r(t)",
+"turn": "told 0"
+},
+"T": 1.25
+},
+"fSQ_HARD": {
+"density": 1129.938,
+"G": 15680.0,
+"rest": {
+"kind": "disc",
+"R": 0.8931
+},
+"middle": [
+4,
+0.92643
+],
+"drive": {
+"x": "told 0",
+"y": "given -126.618*r(t)",
+"turn": "told 0"
+},
+"T": 1.25
+}
+}
+}
