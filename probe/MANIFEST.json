@@ -1,0 +1,57 @@
+[
+ {
+  "path": "bslide.py",
+  "sha256_local": "9a79fa9e5efe70aabe45f65a801ee70d74957730efef7c46fe20013fa3aba6f1",
+  "sha256_copied": "9a79fa9e5efe70aabe45f65a801ee70d74957730efef7c46fe20013fa3aba6f1"
+ },
+ {
+  "path": "finder.py",
+  "sha256_local": "e19270fe4fa2fb396809e057ceefe2b3b898a612d1f5be1dd339eb1695cc5f06",
+  "sha256_copied": "e19270fe4fa2fb396809e057ceefe2b3b898a612d1f5be1dd339eb1695cc5f06"
+ },
+ {
+  "path": "form.py",
+  "sha256_local": "fa7e8a1bdf5a2d44959e0a016ca6f9a08ced48f8b1f2f9b4c2b5cb21bae66e24",
+  "sha256_copied": "fa7e8a1bdf5a2d44959e0a016ca6f9a08ced48f8b1f2f9b4c2b5cb21bae66e24"
+ },
+ {
+  "path": "grid.py",
+  "sha256_local": "4f4a9bdfbe384c3f5b3c77e83297aad9d2f182c470df089e3aa180241a06aa43",
+  "sha256_copied": "4f4a9bdfbe384c3f5b3c77e83297aad9d2f182c470df089e3aa180241a06aa43"
+ },
+ {
+  "path": "kern.py",
+  "sha256_local": "958cbd26e83f291f0302f56f4326d6f6cf479b356d3cf7c507eb61666de1d546",
+  "sha256_copied": "958cbd26e83f291f0302f56f4326d6f6cf479b356d3cf7c507eb61666de1d546"
+ },
+ {
+  "path": "matter.py",
+  "sha256_local": "049dd62ad673518f6ce5c1737aafdd88611a7b3e7c4b1db71f7fb6dd1bf65722",
+  "sha256_copied": "049dd62ad673518f6ce5c1737aafdd88611a7b3e7c4b1db71f7fb6dd1bf65722"
+ },
+ {
+  "path": "outline.py",
+  "sha256_local": "160868b5e35fe1c867ca827baf30dd85c8ff5ec5e3442ce361bb8aabb49faf19",
+  "sha256_copied": "160868b5e35fe1c867ca827baf30dd85c8ff5ec5e3442ce361bb8aabb49faf19"
+ },
+ {
+  "path": "places.py",
+  "sha256_local": "0eff8bdbf28ac91e014ef56f58bfa34a581344a2fd21c02362b233fc47318e6f",
+  "sha256_copied": "0eff8bdbf28ac91e014ef56f58bfa34a581344a2fd21c02362b233fc47318e6f"
+ },
+ {
+  "path": "scene.py",
+  "sha256_local": "140a019198432e6c8559318d1a66463c779304f162d8e96f04be2b763fd7a0e7",
+  "sha256_copied": "140a019198432e6c8559318d1a66463c779304f162d8e96f04be2b763fd7a0e7"
+ },
+ {
+  "path": "solve.py",
+  "sha256_local": "728677dfda3f89cfdb8db049ae09d8067cca8440b73378bea21d257dfaa45737",
+  "sha256_copied": "728677dfda3f89cfdb8db049ae09d8067cca8440b73378bea21d257dfaa45737"
+ },
+ {
+  "path": "step.py",
+  "sha256_local": "923839b9342992b1c5623a5d88095612c86cccc51da8ae22bcb2faa203370ea5",
+  "sha256_copied": "923839b9342992b1c5623a5d88095612c86cccc51da8ae22bcb2faa203370ea5"
+ }
+]
