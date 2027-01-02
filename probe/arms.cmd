@@ -1,0 +1,6 @@
+r11wn2-10a	python batch12.py "strand HARD .05 who=rad first=.015 sides=128"
+r11wn2-10b	python batch12.py "strand HARD .05 who=rad first=.015 sides=128 q=4"
+r11wn2-10c	python batch12.py "strand HARD .05 who=rad first=.0075 sides=128"
+r11wn2-10d	python batch12.py "strand HARD .05 who=rad first=.0075 sides=128 q=4"
+r11wn2-10e	python batch12.py "strand HARD .05 who=rad first=.015 sides=256"
+r11wn2-10f	python batch12.py "strand HARD .05 who=rad first=.015 sides=256 q=4"
