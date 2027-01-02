@@ -1,0 +1,4 @@
+r11jb-ga-rsn-f-tm	mkdir -p out ; timeout 3400 python drv.py out/T_rSN_FLAGSHIP_m.json scene=file file=jbs.json name=rSN_FLAGSHIP footh=0.007878 dt=.00625 f=0.7 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r11jb-ga-rsq-f-ta	mkdir -p out ; timeout 3400 python drv.py out/T_rSQ_FLAGSHIP_a.json scene=file file=jbs.json name=rSQ_FLAGSHIP footh=0.0035 footw=.35 dt=.00625 f=1 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r11jb-ga-rsq-f-tb	mkdir -p out ; timeout 3400 python drv.py out/T_rSQ_FLAGSHIP_b.json scene=file file=jbs.json name=rSQ_FLAGSHIP footh=0.0035 footw=.35 dt=.003125 f=1 twin=32 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
+r11jb-ga-rsq-f-tm	mkdir -p out ; timeout 3400 python drv.py out/T_rSQ_FLAGSHIP_m.json scene=file file=jbs.json name=rSQ_FLAGSHIP footh=0.0035 footw=.35 dt=.00625 f=0.7 twin=16 g_lay=.02 g_laywall=.04 g_hc=.003 g_hmax=.35
