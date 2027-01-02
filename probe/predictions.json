@@ -1,0 +1,71 @@
+{
+ "written": "2027-01-02T04:46:20+00:00, committed before the probe ran: diag probe r11sq2-1, 8 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "ref",
+  "arms": {
+   "r11sq2-1-a": "mkdir -p out ; timeout 3400 python ref.py sq HARD scenes=sq.json dt=.003125",
+   "r11sq2-1-b": "mkdir -p out ; timeout 3400 python ref.py sq HARD scenes=sq.json dt=.00625 f=.7",
+   "r11sq2-1-c": "mkdir -p out ; timeout 3400 python ref.py sq HARD scenes=sq.json dt=.00625 ; timeout 3400 python ref.py sq FLAGSHIP scenes=sq.json dt=.00625",
+   "r11sq2-1-d": "mkdir -p out ; timeout 3400 python ref.py sq FLAGSHIP scenes=sq.json dt=.003125 ; timeout 3400 python ref.py sq FLAGSHIP scenes=sq.json dt=.00625 f=.7",
+   "r11sq2-1-e": "mkdir -p out ; timeout 3400 python ref.py sw HARD scenes=sq.json dt=.003125",
+   "r11sq2-1-f": "mkdir -p out ; timeout 3400 python ref.py sw HARD scenes=sq.json dt=.00625 f=.7",
+   "r11sq2-1-g": "mkdir -p out ; timeout 3400 python ref.py sw HARD scenes=sq.json dt=.00625 ; timeout 3400 python ref.py sw FLAGSHIP scenes=sq.json dt=.00625",
+   "r11sq2-1-h": "mkdir -p out ; timeout 3400 python ref.py sw FLAGSHIP scenes=sq.json dt=.003125 ; timeout 3400 python ref.py sw FLAGSHIP scenes=sq.json dt=.00625 f=.7"
+  },
+  "files": [
+   "jref.py",
+   "outline.py",
+   "ref.py",
+   "rm.py",
+   "run.py",
+   "scene10.py",
+   "scene11.py",
+   "sq.json"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "NUMBA_NUM_THREADS=4",
+   "NUMBA_THREADING_LAYER=workqueue",
+   "OMP_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "7171ca933fc5c69c15243f50febe31ca597cd96e5a9cdab97950476631ac08a8",
+   "seat_commit": "2cde2e75a9808e7493a285f42cee63d2bf59bad9",
+   "committed": "2027-01-02T04:44:50+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
