@@ -1,0 +1,4 @@
+r11ja-5-a	mkdir -p out ; timeout 3500 python ref.py tS FLAGSHIP scenes=try.json dt=.00625 ; timeout 3500 python ref.py tS FLAGSHIP scenes=try.json dt=.003125 ; timeout 3500 python ref.py tR FLAGSHIP scenes=try.json dt=.00625 ; timeout 3500 python ref.py tR FLAGSHIP scenes=try.json dt=.003125
+r11ja-5-b	mkdir -p out ; timeout 3500 python ref.py tT FLAGSHIP scenes=try.json dt=.00625 f=.7 ; timeout 3500 python ref.py tM FLAGSHIP scenes=try.json dt=.00625 f=.7
+r11ja-5-c	mkdir -p out ; timeout 3500 python ref.py tG FLAGSHIP scenes=try.json dt=.00625 f=.7 ; timeout 3500 python ref.py tX FLAGSHIP scenes=try.json dt=.00625 f=.7
+r11ja-5-d	mkdir -p out ; timeout 3500 python ref.py tB FLAGSHIP scenes=try.json dt=.00625 f=.7 g_laywall=.02 ; timeout 3500 python ref.py tH FLAGSHIP scenes=try.json dt=.00625 f=.7
