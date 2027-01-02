@@ -1,0 +1,2 @@
+r11ja-18-a	mkdir -p out ; timeout 2500 python run.py all.json M HARD .025 out/M__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json M HARD .05 out/M__HARD__.05__0__new.json grid=.025
+r11ja-18-b	mkdir -p out ; timeout 2500 python run.py all.json X HARD .025 out/X__HARD__.025__0__new.json grid=.025 ; timeout 1000 python run.py all.json X HARD .05 out/X__HARD__.05__0__new.json grid=.025
