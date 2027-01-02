@@ -1,0 +1,72 @@
+{
+ "written": "2027-01-02T02:17:57+00:00, committed before the probe ran: diag probe r11sk2-13b, 4 arm(s) on GitHub runners",
+ "labels": "the seat's own predictions, bars and controls are in its card, named by hash under operating_point.card and committed in the seat's repository before this file",
+ "operating_point": {
+  "instrument": "r11sk2",
+  "arms": {
+   "r11sk2-13e": "python slide.py box HARD .125 0 4 out.json --plant 671067 --min 50",
+   "r11sk2-13f": "python slide.py box HARD .125 1 4 out.json --plant 671067 --min 50",
+   "r11sk2-13g": "python slide.py box HARD .125 2 4 out.json --plant 671067 --min 50",
+   "r11sk2-13h": "python slide.py box HARD .125 3 4 out.json --plant 671067 --min 50"
+  },
+  "files": [
+   "bend.py",
+   "cut.py",
+   "finder.py",
+   "form.py",
+   "march.py",
+   "matter.py",
+   "scenes.json",
+   "skin.py",
+   "slide.py",
+   "step.py",
+   "table.py",
+   "way.py"
+  ],
+  "python": "3.12.15",
+  "requirements": [
+   "intel-cmplr-lib-ur==2026.3.0",
+   "intel-openmp==2026.3.0",
+   "llvmlite==0.50.0",
+   "mkl==2026.3.0",
+   "mpmath==1.4.1",
+   "numba==0.68.1",
+   "numpy==2.5.5",
+   "psutil==7.2.2",
+   "pypardiso==0.4.7",
+   "scipy==1.18.1",
+   "tbb==2023.3.0",
+   "tcmlib==1.7.0",
+   "triangle==20250106",
+   "umf==1.3.0"
+  ],
+  "system_packages": [
+   "libcap2",
+   "libgomp1",
+   "libhwloc15",
+   "libtbb12",
+   "libtbbmalloc2",
+   "libudev1"
+  ],
+  "threads": 4,
+  "env": [
+   "FORM_THREADS=4",
+   "NUMBA_NUM_THREADS=1",
+   "OPENBLAS_NUM_THREADS=1",
+   "MKL_NUM_THREADS=4"
+  ],
+  "platform": "GitHub runner (ubuntu-latest, CPU), one arm per runner",
+  "declared_mem_gib": 6.0,
+  "card": {
+   "file": "PRED.md",
+   "sha256": "200b1f0a005f48dd600587e42f4892bb81ef9697b9c36162671dbe94e425711f",
+   "seat_commit": "85500d9ba5fbf5947f19faa8f977dbc3e2616c37",
+   "committed": "2027-01-02T02:12:09+00:00"
+  }
+ },
+ "gate_card": {
+  "claim": "every read of these outputs is the card's (operating_point.card, by hash): this probe only runs the arms and stores what they write",
+  "kind": "as the card says"
+ },
+ "outcomes": null
+}
