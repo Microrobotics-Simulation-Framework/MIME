@@ -1,0 +1,2 @@
+r11ja-27-a	mkdir -p out ; timeout 2500 python run.py all.json H FLAGSHIP .025 out/H__FLAGSHIP__.025__0__new.json grid=.025 ; timeout 1700 python run.py all.json H FLAGSHIP .05 out/H__FLAGSHIP__.05__0__new.json grid=.025
+r11ja-27-b	mkdir -p out ; timeout 2500 python run.py all.json B FLAGSHIP .025 out/B__FLAGSHIP__.025__0__new.json grid=.025 ; timeout 1700 python run.py all.json B FLAGSHIP .05 out/B__FLAGSHIP__.05__0__new.json grid=.025
