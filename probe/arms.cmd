@@ -1,0 +1,3 @@
+r11jb-ab-ra1-f-sab	mkdir -p out ; timeout 3400 python se.py rA1 FLAGSHIP N=6 rot=0.5 dt=.01 c=.1 scenes=scenes.json tag=T_rA1_FLAGSHIP_a ; timeout 3400 python se.py rA1 FLAGSHIP N=6 rot=0.5 dt=.005 c=.05 scenes=scenes.json tag=T_rA1_FLAGSHIP_b
+r11jb-ab-rw1-f-sab	mkdir -p out ; timeout 3400 python se.py rW1 FLAGSHIP N=7 lay=F dt=.005 c=.1 scenes=scenes.json tag=T_rW1_FLAGSHIP_a ; timeout 3400 python se.py rW1 FLAGSHIP N=7 lay=F dt=.0025 c=.05 scenes=scenes.json tag=T_rW1_FLAGSHIP_b
+r11jb-ab-rz1-f-sab	mkdir -p out ; timeout 3400 python se.py rZ1 FLAGSHIP N=7 lay=G dt=.005 c=.1 scenes=scenes.json tag=T_rZ1_FLAGSHIP_a ; timeout 3400 python se.py rZ1 FLAGSHIP N=7 lay=G dt=.0025 c=.05 scenes=scenes.json tag=T_rZ1_FLAGSHIP_b
