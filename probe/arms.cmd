@@ -1,0 +1,1 @@
+r11few-9-a	mkdir -p out ; timeout 400 python runc.py meet-off HARD .025 out/meet-off_H_.025_m.json who=few prog=rad scenes=cat.json limit=6 steps=10 cut=4 moment=0 ; timeout 1700 python runc.py meet-off HARD .05 out/meet-off_H_.05_m.json who=few prog=rad scenes=cat.json limit=20 cut=4 moment=0
