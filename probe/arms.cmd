@@ -1,0 +1,2 @@
+r11ja-31-a	mkdir -p out ; timeout 3000 python run11.py R HARD .025 out/R__HARD__.025__0__bl2.json scenes=fresh.json lie=0 limit=45 prog=plain ; timeout 3000 python run11.py R HARD .05 out/R__HARD__.05__0__bl2.json scenes=fresh.json lie=0 limit=45 prog=plain
+r11ja-31-b	mkdir -p out ; timeout 3000 python run11.py S HARD .025 out/S__HARD__.025__0__bl2.json scenes=fresh.json lie=0 limit=45 prog=plain ; timeout 3000 python run11.py S HARD .05 out/S__HARD__.05__0__bl2.json scenes=fresh.json lie=0 limit=45 prog=plain
