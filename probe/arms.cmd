@@ -1,0 +1,1 @@
+r11jb-fjc-fsg-h-n	mkdir -p out ; ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python run.py jbs.json fSG_HARD HARD .05 out/N_fSG_HARD_.05.json grid=.025 ) & ( OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NUMBA_NUM_THREADS=2 timeout 3250 python run.py jbs.json fSG_HARD HARD .025 out/N_fSG_HARD_.025.json grid=.025 ) & wait
