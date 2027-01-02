@@ -1,0 +1,2 @@
+r11jb-ha-ra1-h-sab	mkdir -p out ; timeout 3400 python se.py rA1 HARD N=6 rot=0.5 dt=.01 c=.1 scenes=scenes.json tag=T_rA1_HARD_a ; timeout 3400 python se.py rA1 HARD N=6 rot=0.5 dt=.005 c=.05 scenes=scenes.json tag=T_rA1_HARD_b
+r11jb-ha-rw1-h-sab	mkdir -p out ; timeout 3400 python se.py rW1 HARD N=7 lay=F dt=.005 c=.1 scenes=scenes.json tag=T_rW1_HARD_a ; timeout 3400 python se.py rW1 HARD N=7 lay=F dt=.0025 c=.05 scenes=scenes.json tag=T_rW1_HARD_b
